@@ -8,5 +8,5 @@ Batch 3+ (leftovers, ~2-3 calls per system via web search): one system at a time
 
 
 ## Batch 3 progress (2026-11-28)
-Done: lab_bonuses 247275b, prayers 2513e97, statues 34e3fbf, worship 9030083, bubba bef6ab7, crystal_spawn_chance 6c55599, dancing_coral 111bcd9, divinity_coral_kid ebfe007, advice_fish ec893e2, cape_vine 26afd44, clam_work fa3705d, coral_reef e12f4fd, gallery 3711cdd, money (this commit).
-Next: zenith_market, then source rows basketball, meritocracy, merits. Batch 2 regex missed my_read rungs in gallery, money, zenith_market: read GOAL blocks directly. Skip cog_board, companions, guild_bonuses.
+Done: lab_bonuses 247275b, prayers 2513e97, statues 34e3fbf, worship 9030083, bubba bef6ab7, crystal_spawn_chance 6c55599, dancing_coral 111bcd9, divinity_coral_kid ebfe007, advice_fish ec893e2, cape_vine 26afd44, clam_work fa3705d, coral_reef e12f4fd, gallery 3711cdd, money 28a5c9e, zenith_market (this commit).
+Next: source rows basketball, meritocracy, merits. Batch 2 regex missed my_read rungs in gallery, money, zenith_market: read GOAL blocks directly. Skip cog_board, companions, guild_bonuses.

@@ -76,7 +76,7 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 68 | world_bosses | partial | 0 | stastic | no kill flag in save; Pulse 2026-09-08 newest | Zack decides: in-game daily check is fine as is |
 | 69 | world_progress | partial | 0 | UNASSIGNED | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 70 | worship | partial | 2 | every_character | T2 wave 28 my read; T4 Worship req for Equinox/Menagerie unread | Data: read Equinox/Menagerie unlock req; Source: Citric target |
-| 71 | zenith_market | partial | 1 | sticles | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
+| 71 | zenith_market | partial | 1 | sticles | buy order across tier 1/2 (Super Dupers vs Kruk vs cheap levels): no creator order, my read | Source: find Griffy/Pulse, else Zack decides |
 
 
 ## Batch 1 (Data) done 2026-11-28, save 20261128T0256
