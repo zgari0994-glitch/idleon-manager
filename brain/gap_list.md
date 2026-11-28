@@ -93,7 +93,7 @@ Every gap left is WAITING CREATOR. Not gaps: the two lists below.
 - none of the 8 undeposited capes owned: all owned capes are deposited
 No in-game checks left.
 ### Reminders (Zack handles)
-- spend Advice Fish coins | spend event points
+- spend Advice Fish coins (Advice Doodlefish, Doodle Reef W7: drop down the Coral Steps on the left, fish shows on the last platform; Zack 2026-11-28, location DigitalTQ fan 2026-09-09) | spend event points
 ### Quests to finish
 - Monolith 3 (loot 100K statues, 10,000 Kachow each): Ticles, Totle, Matic, Naut, Topher; Tachio Monolith 1-3 not started
 - Bellows 4: Cat, Bish, Matic | Djonnut 3: Bish | Djonnut 1-3: Topher
@@ -102,3 +102,9 @@ No in-game checks left.
 ### Leads Zack can feed in (closes a WAITING row)
 - Pulse cape names at UcgdzLvBLMc 00:02 / UAOXC4FBJas 00:04 (screenshot) -> cape_vine
 - Tango Bubba guide from Pulse Discord (paste) -> bubba
+
+
+## Creator re-check 2026-11-28 18:45 (Q&A thread)
+- No Griffy/Pulse upload found newer than what is tagged (Griffy 2026-11-07, Pulse 2026-11-16). Every WAITING CREATOR row stays waiting.
+- Fan only, no order: zenith_market (DigitalTQ upgrade list 2026-04-02), royal_armory (gameslikefinder/DigitalTQ 2026-09), event_points_shop (gameslikefinder 2026-09-01).
+- Re-check when a new Griffy/Pulse video is tagged.
