@@ -17,7 +17,7 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 8 | basketball | none | 1 | UNASSIGNED | no creator coverage; spendable points (vs 317 total) not in parser; data_map basketball path null (real: highs | Data: map from raw save, else in-game check; Source: find Griffy/Pulse, else Zack decides |
 | 9 | bribes | sourced | 0 | stopher | Flail unlock condition not in parser or creator rows. | Data: map from raw save, else in-game check |
 | 10 | bubba | partial | 1 | stopher | Pulse 2026-09-11 covers gifts/Smoker/point split/hard-break; no full upgrade order or exact Megaflesh readiness point; Santa's Little Helper + packs + coins unlocked unknown. | Source: Tango Bubba guide (Pulse Discord, Discord tier); Data: in-game check Gem Shop |
-| 11 | cape_vine | partial | 1 | stachio | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
+| 11 | cape_vine | partial | 1 | stachio | damage-first sourced (Pulse 2026-11-01/11-05); which owned cape gets the golden vine = my read; pack/event cape ownership not in parser. | Source: read Pulse cape names (UcgdzLvBLMc 00:02, UAOXC4FBJas 00:04); Data: in-game check owned capes |
 | 12 | cards | partial | 0 | stronaut | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 13 | clam_work | partial | 1 | sticles | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
 | 14 | colo_scores | partial | 0 | unassigned | ticket count not in parser; which golden foods drop where not in creator rows. | Data: map from raw save, else in-game check |
