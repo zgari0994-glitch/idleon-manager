@@ -26,6 +26,7 @@ ladder:
   - {tier: 3, target: "Shrine Collective Agreement: moves keep shrine XP", source: "Griffy", date: "2026-11-07"}   # __0_dvPFI_E 00:18:44
   - {tier: 4, target: "Slow burn: Shrine XP ballot is S tier, shrines are time gated", source: "Griffy", date: "2026-01-29"}   # Rr5KiEflTWE 00:09:09
 objective: {rung: 1, now: "9/9 placed on map 150, world tour on, levels 22-25 (lowest 22: Crystal, Summereading, Undead, Primordial)", target: null, eta_days: null}
+now_path: "shrines[*].shrineLevel|sum"
 check: {cadence: weekly, who: "anyone\"   # Zack 2026-11-28: anyone moves them", look_at: "account.shrines"}
 buffs: ["Shrine XP ballot week (S tier, Griffy 2026-01-29)"]
 triggers:
@@ -34,7 +35,7 @@ triggers:
 stall: {pulls_no_progress: 6, eta_over_days: 120}
 tasks:
   - {kind: routine, do: "Check which town gives the most shrine XP for where everyone is AFK now; move shrines there if map 150 is not it", stat: "shrine", gain_pct: null, unblocks: [], source: "Griffy", active_min: 3, wait_hr: null, cost: null, urgent: false}
-# gap: XP needed per level not in parser (only progress), Collective Agreement ownership unknown, map 150 name not mapped.
+# gap: XP needed per level not in parser: in-game check. Map 150 = Outer World Town (tb_static); Collective Bargaining Agreement owned (Jade Emporium) (2026-11-28).
 ```
 <!-- GOAL:END -->
 

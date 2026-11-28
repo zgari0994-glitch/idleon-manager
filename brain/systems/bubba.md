@@ -27,6 +27,7 @@ ladder:
   - {tier: 3, target: "Megaflesh 7 Golden (all Bubba bonuses 1.60x)", source: "Toolbox (parser)", date: "2026-11-28"}
   - {tier: 4, target: "Santa's Little Helper triples Bubba bonuses (older 2026-02-14: clicker option does not affect Bubba)", source: "Griffy", date: "2026-07-19"}   # 8C9vFwK6bUg 00:29:11
 objective: {rung: 2, now: "3.24T slices, 13.6B/min; Megaflesh lv5 next costs 459T", target: "459T", eta_days: 23}   # my read: (459T-3.24T)/13.6B per min, no other spending
+now_path: "bubba.upgrades[*].realLV|sum"
 check: {cadence: daily, who: "Autistopher", look_at: "bubba.meatSlices vs upgrades[].cost"}
 buffs:
   - {source: "Santa's Little Helper", world: null, owned: null, now: null, next: "3x Bubba bonuses", owner: "account"}   # ownership not in parser
@@ -37,7 +38,7 @@ tasks:
   - {kind: multiplier, do: "Buy the 12 affordable upgrades now (Dice Roll 1.4B, Buyer Grin 2.6B, Bargain 9.1B, Charisma 10B, Great Meat 20B, 2nd Slice 67B, 1st Slice 104B, Happi Boi 117B, Good Meat 444B, Super Chart 661B, More Sides unlock 956B, Smoker/Open Gift 2.9T)", stat: "slices/min + bonuses", gain_pct: null, unblocks: [], source: "my_read (parser costs)", active_min: 3, wait_hr: null, cost: "3.24T slices", urgent: false}
   - {kind: routine, do: "Decide: save for Megaflesh (459T, ~23 days) vs keep buying levels (my read: levels first, they raise slice rate)", stat: "", gain_pct: null, unblocks: [], source: "my_read", active_min: null, wait_hr: null, cost: null, urgent: false}
 # Zack 2026-11-28: there is known Bubba tech; find a source before ranking levels vs Megaflesh (task 2 on hold).
-# gap: lookup.py has no 'bubba' system; no creator upgrade order; Santa's Little Helper ownership unknown.
+# gap: no creator upgrade order; Santa's Little Helper not in Bubba data: in-game check Gem Shop. Megaflesh + upgrade levels now mapped (2026-11-28).
 ```
 <!-- GOAL:END -->
 

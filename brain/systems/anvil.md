@@ -25,6 +25,7 @@ ladder:
   - {tier: 2, target: "Carry capacity up so production storage stops overflowing", source: "Griffy", date: "2026-04-23"}   # kD7KZ5zX6Ss 00:08:39
   - {tier: 3, target: "Anvil Tab 4 (Void Bars + Eternal Lords) -> Lustre crafting + next tools; produce Purple Screws ahead of a Lustre set", source: "Griffy", date: "2026-11-07"}   # __0_dvPFI_E 00:27:25; C2oiRVIpmq8 01:11:34 / 01:26:28; 0qlwJ8Qm-4w 01:04:38
 objective: {rung: 1, now: "unspent points: Ticles 29, Totle 11, Cat 4, Tacular 3, Matic 3, Bish 2, Naut 2; Topher -435 (bad read); Bish cap 0", target: "0 unspent on all 11, no cap 0", eta_days: 0}
+now_path: "anvil[*].anvilStats.availablePoints|max"   # sum goes negative on some chars
 check: {cadence: daily, who: "every character (own anvil)", look_at: "characters[].anvil: producing, cap, availablePoints"}
 buffs: []   # not behind, routine system
 triggers:
@@ -37,7 +38,7 @@ tasks:
   - {kind: routine, do: "Confirm anvil tab level in game (Tab 4 gates Lustre + next tools per Griffy)", stat: "unlock", gain_pct: null, unblocks: [armor_sets], source: "Griffy 2026-10-28 C2oiRVIpmq8 01:11:34", active_min: 1, wait_hr: null, cost: null, urgent: false}
   - {kind: multiplier, do: "Point spare anvil production at Gas Shard + Historium bars as soon as they are craftable; stockpile now, months of grinding before they gate progress", stat: "bars stockpile", gain_pct: null, unblocks: [], source: "Zack 2026-11-28", active_min: 2, wait_hr: null, cost: null, urgent: false}
 # data now: all 11 produce item slot 2 (Tastic also slot 9; Totle, Matic, Naut, Topher run slot 9 too). Item names per slot not mapped.
-# gap: lookup.py has no 'anvil' system (data is characters[].anvil); tab level + item names not in parser.
+# gap: tab level not in parser (raw CYAnvilTabsOwned=7, meaning unconfirmed): in-game check Anvil > tab row. Points + item names now mapped (2026-11-28).
 ```
 <!-- GOAL:END -->
 

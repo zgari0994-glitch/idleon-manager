@@ -30,7 +30,7 @@ triggers:
   - {when: "a class swap or new class is planned", then: "check which family bonus it raises or drops"}
 stall: {pulls_no_progress: 6, eta_over_days: 90}
 tasks: []   # no direct action; Family Guy only buffs the character using it (Griffy 2026-10-04)
-# gap: family bonus formula per class not in model, so no "level X for +Y" ranking; Shaman/Beast Master/Bubonic have no roster character.
+# gap: family bonus formula per class not in model, so no 'level X for +Y' ranking; Shaman/Beast Master/Bubonic have no roster character. Values mapped @<char>.familyBonuses (2026-11-28).
 ```
 <!-- GOAL:END -->
 

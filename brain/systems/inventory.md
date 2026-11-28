@@ -24,6 +24,7 @@ ladder:
   - {tier: 1, target: "Carry capacity to Void, then Marble", source: "Griffy", date: "2026-04-23"}   # kD7KZ5zX6Ss 00:07:36
   - {tier: 2, target: "Clear useful gear sitting in inventories (Griffy warning)", source: "Griffy", date: "2026-04-23"}   # kD7KZ5zX6Ss 00:04:03
 objective: {rung: 1, now: null, target: "Marble", eta_days: null}
+now_path: "@Autistachio.inventorySlots"
 check: {cadence: weekly, who: "Autistotle", look_at: "characters[].carryCapBags, inventorySlots (92-96 now)"}
 buffs: []
 triggers: []
@@ -31,7 +32,7 @@ stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
   - {kind: qol, do: "Upgrade carry bags below Marble", stat: "carry cap", gain_pct: null, unblocks: [], source: "Griffy", active_min: 10, wait_hr: null, cost: null, urgent: false}
 # split rule: bag unlocks (Inventory Bag D, vendor bags) and chests stay in storage.md only, never here.
-# gap: carry bag tier per material not mapped (parser gives bag IDs, no names); slots 92-96 vs max unknown.
+# gap: max inventory slots unknown: in-game check. Slots + bag names now mapped (2026-11-28): Tachio 92, Tacular 93, Totle/Naut 94, Topher 95, rest 96.
 ```
 <!-- GOAL:END -->
 

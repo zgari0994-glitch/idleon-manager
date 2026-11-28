@@ -25,6 +25,7 @@ ladder:
   - {tier: 2, target: "Push palette levels during a palette week", source: "Pulse", date: "2026-11-16"}   # glvAam8Mol8 00:07:23
   - {tier: 3, target: "Bright Cyan (Artifact Find) with 2 black stars", source: "Pulse", date: "2026-10-31"}   # _wJJ9siUFLk 00:28:44
 objective: {rung: 1, now: "9/37 colors owned, black stars 2 (all on Light Cyan)", target: null, eta_days: null}
+now_path: "gaming.palette[level>0]|len"
 check: {cadence: weekly, who: "Autistastic\"   # Gaming owner (data_map gaming)", look_at: "account.gaming.palette + paletteLuck"}
 buffs: []
 triggers:
@@ -34,7 +35,7 @@ stall: {pulls_no_progress: 4, eta_over_days: 60}
 tasks:
   - {kind: routine, do: "Check black star count + where Pulse's doubler placements go; move/add stars", stat: "palette", gain_pct: null, unblocks: [], source: "Pulse", active_min: 5, wait_hr: null, cost: null, urgent: false}
 # data: active Minty Blue L23 (4.68x sprout speed), Offwhite L21 (3.52x bits), Light Cyan L18 (+83.72% double statues, 2 black stars); 6 more at L1; Bright Cyan L0. Palette Luck 3.55 (Rat King 1.75x), final bonus 68.
-# gap: color unlock condition, active slot count and black star source not in parser; Pulse's 8 placements not in our claims text.
+# gap: color unlock condition not in parser: in-game check Gaming > Palette; Pulse's 8 placements not in our claims text. Active/leveled/black stars now mapped (2026-11-28).
 ```
 <!-- GOAL:END -->
 

@@ -123,6 +123,8 @@ colo_scores:
   owners:
   - unassigned in jobs.yaml
   path: highscores
+  live:   # Batch 1 gap work 2026-11-28, save 20261128T0256
+    tickets: 'currencies.ColosseumTickets.totalAmount'
 companions:
   owners:
   - unassigned in jobs.yaml
@@ -218,6 +220,8 @@ family_bonuses:
   owners:
   - unassigned in jobs.yaml
   path: '@characters.familyBonuses'
+  live:   # Batch 1 gap work 2026-11-28, save 20261128T0256
+    per_class: '@<char>.familyBonuses.<Class>'
   tags:
   - class_exp
 farming:
@@ -283,6 +287,10 @@ inventory:
   owners:
   - unassigned in jobs.yaml
   path: '@characters.inventory'
+  live:   # Batch 1 gap work 2026-11-28, save 20261128T0256
+    slots: '@<char>.inventorySlots'
+    bags: '@<char>.carryCapBags[*].displayName'
+    caps: '@<char>.maxCarryCap'
   tags:
   - storage
 islands:
@@ -371,6 +379,8 @@ npc_tokens:
   owners:
   - unassigned in jobs.yaml
   path: quests
+  live:   # Batch 1 gap work 2026-11-28, save 20261128T0256
+    quest: '@<char>.questComplete.<Quest>  # 1 done, 0 open, -1 not started'
   tags:
   - quests
 obols:
@@ -379,6 +389,8 @@ obols:
   owners:
   - unassigned in jobs.yaml
   path: obols
+  live:   # Batch 1 gap work 2026-11-28, save 20261128T0256
+    filled: '@<char>.obols.list[rawName~Obol]|len'
 owl:
   owners:
   - Autistopher
@@ -429,6 +441,9 @@ royal_armory:
   owners:
   - Autistastic
   path: royalGuardian
+  live:   # Batch 1 gap work 2026-11-28, save 20261128T0256
+    total: 'royalGuardian.armory.totalLevels'
+    next: 'royalGuardian.armory.nextShelfAt'
 sailing:
   owners:
   - Autisticles
@@ -445,6 +460,9 @@ shrines:
   owners:
   - unassigned in jobs.yaml
   path: shrines
+  live:   # Batch 1 gap work 2026-11-28, save 20261128T0256
+    levels: 'shrines[*].shrineLevel|sum'
+    progress: 'shrines[*].progress'
 slab:
   owners:
   - Autistabish
@@ -538,12 +556,18 @@ anvil:
   owners:
   - every character (Do 1)
   path: '@characters.anvil'
+  live:   # Batch 1 gap work 2026-11-28, save 20261128T0256
+    points: '@<char>.anvil.anvilStats.availablePoints'
+    names: 'tb_static.anvil_products'
   kw:
   - anvil
 bubba:
   owners:
   - unassigned in jobs.yaml
   path: bubba
+  live:   # Batch 1 gap work 2026-11-28, save 20261128T0256
+    megaflesh: 'bubba.megafleshOwned'
+    upg_levels: 'bubba.upgrades[*].realLV|sum'
 poppy:
   owners:
   - unassigned in jobs.yaml
@@ -555,10 +579,17 @@ palette:
   owners:
   - Autistastic
   path: gaming.palette
+  live:   # Batch 1 gap work 2026-11-28, save 20261128T0256
+    active: 'gaming.palette[active=True]|len'
+    leveled: 'gaming.palette[level>0]|len'
+    black_stars: 'gaming.palette[*].blackStars|sum'
+    final_bonus: 'gaming.paletteFinalBonus'
 snail_mail:
   owners:
   - Autistastic
   path: gaming.snail
+  live:   # Batch 1 gap work 2026-11-28, save 20261128T0256
+    snail_level: 'gaming.snailLevel'
   kw:
   - snail
 super_talents:

@@ -77,3 +77,8 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 69 | world_progress | partial | 0 | UNASSIGNED | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 70 | worship | partial | 3 | every_character | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
 | 71 | zenith_market | partial | 1 | sticles | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
+
+
+## Batch 1 (Data) done 2026-11-28, save 20261128T0256
+Mapped to parser paths (model/data_map.yaml live:, GOAL now_path): 6 anvil (points, names), 10 bubba, 14 colo tickets, 27 family values, 34 inventory slots + bags, 47 npc per-char quests, 48 obols (bug fixed, 21/21 all), 49 palette, 57 shrines, 58 snail level.
+Still in-game checks: anvil tab level (Anvil tab row), Santa's Little Helper (Gem Shop), max inventory slots, palette unlock condition (Gaming > Palette), RGres names (Armory hover), shrine XP per level, Snail Mail balance (Gaming > Snail). Family formula still missing (partial).

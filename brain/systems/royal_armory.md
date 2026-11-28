@@ -34,7 +34,7 @@ triggers:
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
   - {kind: multiplier, do: "Buy the affordable armory levels each day (cheapest first, card lists them live), Royal Talent Points I 66 -> 200 when covered", stat: "armory levels", gain_pct: null, unblocks: ["shelf 260"], source: "Toolbox", active_min: 2, wait_hr: null, cost: null, urgent: false}
-# gap: resource names (RGres0-34) not named in the parser; no creator buy order (Griffy/Pulse) for armory upgrades.
+# gap: resource names (RGres0-34) not in parser or repo: in-game check Armory > hover each resource; no creator buy order (Griffy/Pulse).
 ```
 <!-- GOAL:END -->
 
