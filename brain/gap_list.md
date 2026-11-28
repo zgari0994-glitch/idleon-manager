@@ -22,7 +22,7 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 13 | clam_work | partial | 1 | sticles (split: Tachio AFK, Tastic active) | no creator first-page buy order (rung 1 my read); worker class 10M promotion figure unverified; locked unlock conditions not in parser. | Source: find Griffy/Pulse first-page order; Data: in-game check promotion cost |
 | 14 | colo_scores | partial | 0 | unassigned | ticket count not in parser; which golden foods drop where not in creator rows. | Data: map from raw save, else in-game check |
 | 16 | cooking | partial | 0 | szemo | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
-| 17 | coral_reef | partial | 1 | stachio | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
+| 17 | coral_reef | partial | 0 | stachio | no creator reef buy order; rescued Lil' Fishies not read from parser; Coral Restoration Pulse C (2026-09-25) vs Griffy must (2025-11-10). Coral Kid rung moved to divinity_coral_kid. | Data: in-game check fishies + Legend Talent; Source: find Griffy/Pulse reef order |
 | 18 | crystal_spawn_chance | partial | 1 | unassigned | crystal chance breakdown per source not in parser. | Data: map from raw save, else in-game check; Source: find Griffy/Pulse, else Zack decides |
 | 19 | dancing_coral | partial | 1 | stachio | no creator order; Char Coral drop source cut off in AutoReview; Magni Puffin (Gilded Coral) map unknown; daily coral sources fan-only. | Data: in-game check; Source: find Griffy/Pulse, else Zack decides |
 | 20 | darts | partial | 0 | unassigned | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |

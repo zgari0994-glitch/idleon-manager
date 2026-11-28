@@ -17,22 +17,25 @@ description: Coral Reef: state, how it works, links, plan, today
 <!-- DRAFT Phase A batch 7 2026-11-28: not approved, not in the pipeline (replaces the auto draft) -->
 ```yaml
 status: APPROVED   # Zack 2026-11-28
-role: feeder   # coral -> Coral Kid / Dancing Coral upgrades (Divinity, Lumi, DMG)
-goal: "Grow daily coral (Coral Restoration +60% first) and buy the cheap Coral Kid levels"
+role: feeder   # daily coral -> reef upgrades (Divinity, Lumi, DMG, Sneaking symbols)
+goal: "Grow daily coral, rescue every Lil' Fishy, stack Divinity PTS before Divinity ballot weeks"
 coverage: partial
 ladder:
-  - {tier: 1, target: "Coral Restoration (Red 10) +60% daily coral", source: "Griffy", date: "2025-11-10"}
-  - {tier: 2, target: "Coral Kid cheap levels: Transmute (1), Transmute base (9), Divinity EXP (121), Time Elapsed any AFK (2.2K)", source: "my read (costs from parser)", date: "2026-11-28"}
-  - {tier: 3, target: "Stack Divinity PTS ahead of Divinity ballot weeks for Coral Kid", source: "Pulse", date: "2026-10-14"}
-objective: {rung: 1, now: "336 coral owned, 3 corals unlocked, Coral Kid total 16 levels", target: "Coral Restoration owned", eta_days: null}
-check: {cadence: daily, who: "Autistachio", look_at: "coralReef owned + next Coral Kid costs"}
+  - {tier: 1, target: "Coral Restoration (Red 10) Legend Talent point, mid priority", source: "Pulse 2026-09-25 C tier (older: Griffy 2025-11-10 GIs09k2bhkY 00:12:52 'must'); Legend Talent + 30%/lv = gameslikefinder (fan)", date: "2026-09-25"}
+  - {tier: 2, target: "Rescue the new Lil' Fishy (new reef upgrade; save shows 3 corals unlocked)", source: "Pulse 2026-10-14 NlppEKJNCZM 00:04:29 + 2026-10-16 NEQ-qRLEfC4 00:01:32", date: "2026-10-16"}
+  - {tier: 3, target: "Stack Divinity PTS ahead of Divinity ballot weeks (W2 ballot)", source: "Pulse 2026-10-16 R2Tm1pY_1Ls 00:16:51", date: "2026-10-16"}
+objective: {rung: 1, now: "336 coral owned, 3 corals unlocked", target: "Coral Restoration Legend Talent owned", eta_days: null}
+check: {cadence: daily, who: "Autistachio", look_at: "coralReef owned + corals unlocked"}
 buffs: []
 triggers: []
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {kind: routine, do: "Check Coral Restoration (Red 10) is owned; if not it's the first coral buy", stat: "daily coral", gain_pct: 60, unblocks: [], source: "Griffy 2025-11-10 GIs09k2bhkY 00:12:52", active_min: 2, wait_hr: null, cost: null, urgent: false}
-  - {kind: multiplier, do: "Buy the 3 cheapest Coral Kid levels (1, 9, 121)", stat: "Divinity PTS / EXP", gain_pct: null, unblocks: [], source: "parser costs, my read", active_min: 2, wait_hr: null, cost: "1 / 9 / 121", urgent: false}
-# Coral Kid cost currency isn't named in the parser (verify in game). Pulse 2026-09-25 rates Coral Restoration C tier vs Griffy "absolute must"; newer is Pulse but Griffy ranks higher; flagged for Zack.
+  - {kind: routine, do: "Check Coral Restoration (Red 10) Legend Talent; put a point in when Legend points allow (mid priority)", stat: "daily coral", gain_pct: 60, unblocks: [], source: "Pulse 2026-09-25 C tier; older: Griffy 2025-11-10 GIs09k2bhkY 00:12:52", active_min: 2, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Find and rescue the new Lil' Fishy in World 7 (check in game which fish are missing)", stat: "reef upgrades", gain_pct: null, unblocks: [], source: "Pulse 2026-10-16 NEQ-qRLEfC4 00:01:32", active_min: 10, wait_hr: null, cost: null, urgent: false}
+# creator rule of thumb (Griffy 2025-11-10 00:13:00-00:13:31): coral only comes daily, so the reef is time-gated; each upgrade is small (7/5/3%). Green coral section gives Sneaking symbols (00:20:07).
+# fan (DigitalTQ / gameslikefinder): other daily coral = Clamworks +20% at 10B pearls, Jade Emporium +20%, Arcade +5% (C tier).
+# Coral Kid cheap levels moved to divinity_coral_kid 2026-11-28 (Zack) to avoid two cards for the same buys.
+# gap: no creator reef upgrade buy order; which Lil' Fishies are rescued not read from parser; Coral Restoration Pulse C vs Griffy must (newest wins).
 ```
 <!-- GOAL:END -->
 

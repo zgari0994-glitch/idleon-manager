@@ -32,6 +32,7 @@ triggers:
   - {when: "Total Divinity LV hits a gated upgrade's requirement", do: "add it to the buy list"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
+  - {kind: multiplier, do: "Buy the cheapest Coral Kid levels (Transmute 1, Transmute base 9, Divinity EXP 121, Time Elapsed any AFK 2.2K)", stat: "Divinity PTS / EXP", gain_pct: null, unblocks: [], source: "parser costs, my read (moved from coral_reef 2026-11-28)", active_min: 2, wait_hr: null, cost: "1 / 9 / 121 / 2.2K", urgent: false}
   - {kind: multiplier, do: "Buy Blessing max +4 (93.8M Div PTS) and volcano link (34.5M), then God Rank Class EXP (396M) (my read order)", stat: "divinity", gain_pct: null, unblocks: [], source: "my_read + Pulse 2026-10-13 PnEVVlBrUdQ", active_min: 3, wait_hr: null, cost: null, urgent: false}
   - {kind: routine, do: "Transmute after a big active-kill session (whoever farmed that day, my read), spend ~90% of the claim", stat: "Singularity spirals", gain_pct: null, unblocks: [], source: "Pulse 2026-11-07 pj3l9w3oOp8 00:32:57", active_min: 3, wait_hr: null, cost: null, urgent: false}
 # Creator rule of thumb (Griffy 2026-01-29 Rr5KiEflTWE 00:19:15): pick Divinity over Nugget because Coral Kid makes divinity endgame relevant.
