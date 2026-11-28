@@ -16,7 +16,7 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 7 | armor_sets | partial | 0 | stastic | (no gap logged) | Audited 2026-11-28 (group 3) |
 | 8 | basketball | none | 1 | UNASSIGNED | WAITING CREATOR: no creator coverage (Batch 3 search). | Data fixed 2026-11-28: highscores.minigameHighscores[name=hoops]. No owner needed (Zack 2026-11-28). |
 | 9 | bribes | sourced | 0 | stopher | (no gap logged) | Closed 2026-11-28: Flail is state 'available', price 99,999,999 coins vs 2.75e33 owned. Topher buys it NOW. |
-| 10 | bubba | partial | 1 | stopher | WAITING CREATOR: no full upgrade order / Megaflesh point (Batch 3 search). | Waiting on creator. Lead: Tango guide (Pulse Discord). Santa Snake + Santas_Little_Helper owned (Zack 2026-11-28). |
+| 10 | bubba | partial | 1 | stopher | CLOSED 2026-11-28 (fan): Tango44 Endgame Bubba Guide = full order; Megaflesh = optimizer app per gift, no fixed point. sources/findings/bubba_tango.md. Upgrade if Griffy/Pulse covers it. | Fan source (Discord tier). Santa Snake + Santas_Little_Helper owned (Zack 2026-11-28). |
 | 11 | cape_vine | partial | 1 | stachio | WAITING CREATOR: which cape gets the golden vine (Batch 3 search). | Waiting on creator. Lead: Pulse cape timestamps. All owned capes deposited; 8 not owned (Zack 2026-11-28). |
 | 12 | cards | partial | 0 | stronaut | (no gap logged) | Audited 2026-11-28 (group 1) |
 | 13 | clam_work | partial | 1 | sticles (split: Tachio AFK, Tastic active) | WAITING CREATOR: first-page buy order (Batch 3 search). | Waiting on creator. Zack 2026-11-28: 10M = the gamble cost to promote a worker to the next tier. Closed. |
@@ -101,7 +101,7 @@ No in-game checks left.
 - advice_fish keeps Spelunk-first; basketball, crystal_spawn_chance, prayers need no owner; crystal check dropped
 ### Leads Zack can feed in (closes a WAITING row)
 - Pulse cape names at UcgdzLvBLMc 00:02 / UAOXC4FBJas 00:04 (screenshot) -> cape_vine
-- Tango Bubba guide from Pulse Discord (paste) -> bubba
+- DONE 2026-11-28: Tango Bubba guide logged (sources/findings/bubba_tango.md)
 
 
 ## Creator re-check 2026-11-28 18:45 (Q&A thread)
