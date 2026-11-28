@@ -33,7 +33,7 @@ triggers:
 stall: {pulls_no_progress: 6, eta_over_days: 90}
 tasks: []   # no direct spend until the pet drops
 # data: account.kangaroo has allMultipliers (fish tiers); no data_map entry, lookup has no poppy system.
-# gap: pet Poppy drop source/odds unknown; kangaroo upgrade levels + fish balance not in lookup.
+# gap: none (Closed 2026-11-28: fish balance + levels in kangaroo (fish 3.35e19, bonuses, resetBonuses). In-game: pet Poppy drop source/odds.)
 ```
 <!-- GOAL:END -->
 

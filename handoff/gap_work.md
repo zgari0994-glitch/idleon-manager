@@ -14,3 +14,5 @@ Audit group 1 DONE 2026-11-28: cards, gaming, quests, trapping (all rungs alread
 Method: list non-creator rungs (gap_list Audit rows), grep sources/creators tags by system + keywords, edit, ~6 systems per script.
 Resolved 2026-11-28: Tachio is a Beginner (Zack); clam_work AFK + reroll moved to Totle (Voidwalker Lv 828).
 Audit groups 3-6 DONE 2026-11-28 (24 full rows): achievements, alchemy_cauldrons, alchemy_vials, armor_sets, cooking, death_note | divinity, drop_rate, equinox, farming, gemshop, hat_rack | jelly_operator, killroy, lab_chips, lab_jewels, menagerie, printer | sailing, saltlick, stamps, storage, summoning, talents. Step 0 (Griffy dates) DROPPED by Zack: undated claims are fine to cite when relevant. Audit rows finished (skipped: cog_board, companions, guild_bonuses).
+
+Gap sweep DONE 2026-11-28: every remaining gap_list gap is WAITING CREATOR; in-game checks + Zack decides + leads listed at the bottom of brain/gap_list.md.

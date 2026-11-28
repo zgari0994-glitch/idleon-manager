@@ -33,7 +33,7 @@ tasks:
   - {kind: routine, do: "Check Ask Cathy (top left) for free golden vines", stat: "golden vines", gain_pct: null, unblocks: [], source: "Pulse 2026-11-01 7EkdEAkWYng 00:01:04", active_min: 1, wait_hr: null, cost: null, urgent: false}
   - {kind: multiplier, do: "Move the golden vine off the Defence cape to the best damage or drop rate cape owned", stat: "damage/drop", gain_pct: null, unblocks: [emperor], source: "Pulse 2026-11-01 UcgdzLvBLMc 00:02:10 (damage first); which owned cape = my read", active_min: 1, wait_hr: null, cost: null, urgent: false}
 # creator rule of thumb (Pulse 2026-11-01 7EkdEAkWYng 00:01:16 + 00:07:39): deposited capes give 20%, golden vine gives 100%, and the Cape Vine bonus multi scales every cape. Damage cape on the vine first.
-# gap: no creator ranks owned capes for the golden vine (damage-first is sourced, the pick is my read); pack/event cape ownership not in parser. Pulse names the 6x damage / 2x kills capes at UcgdzLvBLMc 00:02 and UAOXC4FBJas 00:04 (not read yet).
+# gap: WAITING CREATOR: which cape gets the golden vine (Batch 3 search).
 # The 8 undeposited capes (Easter Egg Backpack, Giant Rose/Violet/Starflower, Dragonroll Mantlepiece, Beeg Egg, Bladed Rucksack, Lovely Balloon) look like event/pack capes; ownership not in parser. Paid packs are his call.
 ```
 <!-- GOAL:END -->

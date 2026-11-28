@@ -30,7 +30,7 @@ triggers: []
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
   - {kind: routine, do: "In game: check spendable hoops points; spend on Class EXP (3) and Damage (8)", stat: "class exp / dmg", gain_pct: null, unblocks: [], source: "my_read", active_min: 2, wait_hr: null, cost: null, urgent: false}
-# gap: no creator coverage; spendable points (vs 317 total) not in parser; data_map basketball path null (real: highscores.minigameHighscores).
+# gap: WAITING CREATOR: no creator coverage (Batch 3 search).
 # Tips (Pulse): play minigames (darts, hoops) on web, less laggy (2026-09-12 3VlaPX_gLkA 00:18:10); do basketball while AFK on Beans (2026-09-23 dnZqHGimZd0 00:15:06), see [[zenith_market]].
 # Fan (DigitalTQ 2025-12-01): Swishy Hoops = basketball with 3 lives, earns Ball Points for the shop.
 # gap: upgrade order (rung 2) = my read, no creator order.

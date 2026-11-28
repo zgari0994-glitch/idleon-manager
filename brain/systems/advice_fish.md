@@ -54,3 +54,4 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+# gap: WAITING CREATOR: no Griffy/Pulse order (Batch 3 search); Spelunk-first stays my read.

@@ -35,7 +35,7 @@ tasks:
 # creator rule of thumb (Griffy 2025-11-10 00:13:00-00:13:31): coral only comes daily, so the reef is time-gated; each upgrade is small (7/5/3%). Green coral section gives Sneaking symbols (00:20:07).
 # fan (DigitalTQ / gameslikefinder): other daily coral = Clamworks +20% at 10B pearls, Jade Emporium +20%, Arcade +5% (C tier).
 # Coral Kid cheap levels moved to divinity_coral_kid 2026-11-28 (Zack) to avoid two cards for the same buys.
-# gap: no creator reef upgrade buy order; which Lil' Fishies are rescued not read from parser; Coral Restoration Pulse C vs Griffy must (newest wins).
+# gap: WAITING CREATOR: reef buy order; Pulse C (2026-09-25) is newest, shown over Griffy must (2025-11-10) as older.
 ```
 <!-- GOAL:END -->
 

@@ -35,7 +35,7 @@ triggers:
 stall: {pulls_no_progress: 6, eta_over_days: 120}
 tasks:
   - {kind: routine, do: "Check which town gives the most shrine XP for where everyone is AFK now; move shrines there if map 150 is not it", stat: "shrine", gain_pct: null, unblocks: [], source: "Griffy", active_min: 3, wait_hr: null, cost: null, urgent: false}
-# gap: XP needed per level not in parser: in-game check. Map 150 = Outer World Town (tb_static); Collective Bargaining Agreement owned (Jade Emporium) (2026-11-28).
+# gap: none (Closed 2026-11-28: level + progress read (lowest 22-24, all on map 150). In-game: XP per level, Collective Agreement owned?)
 ```
 <!-- GOAL:END -->
 

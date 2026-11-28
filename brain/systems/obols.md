@@ -34,7 +34,7 @@ stall: {pulls_no_progress: 6, eta_over_days: 60}
 tasks:
   - {kind: multiplier, do: "Each character: check own obol slots for upgrades/rerolls", stat: "drop rate", gain_pct: null, unblocks: [], source: "my_read", active_min: 3, wait_hr: null, cost: null, urgent: false}
   - {kind: qol, do: "Sort the 116 loose obols: slot upgrades, trash junk", stat: "drop rate", gain_pct: null, unblocks: [], source: "my_read", active_min: 10, wait_hr: null, cost: null, urgent: false}
-# gap: Efaunt obol achievement postponed per Griffy. Slot bug fixed 2026-11-28: all 11 characters 21/21 filled (old 0/3 was a wrong path).
+# gap: none (Closed 2026-11-28: live spec fixed to @<char>.obols.list|len, every character 21 filled (bad filter was the 0/3). Efaunt obol achievement still postponed.)
 # gap (audit): no dated creator obol slot/upgrade order. Griffy RGUWbDv4woI 11:51:49 (undated, older): ovals only worth up to silver, then square golds. Griffy 2026-11-07 __0_dvPFI_E 01:02:48 skips the Chizoar obol upgrade (expensive).
 ```
 <!-- GOAL:END -->

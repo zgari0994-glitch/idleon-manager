@@ -38,7 +38,7 @@ tasks:
 # Bubba pet = +20% gallery bonus multi (Pulse 2026-08-29 00:11:49), see [[bubba]].
 # Fan (DigitalTQ 2026-09-22): duplicate nametags stack 1x/1.6x/2x/2.3x/2.5x for 1-5 copies. Unverified by creators.
 # Pulse 2026-08-26 COdTo4Ulrsc 00:09:47 + 2026-08-27 SJ81rSi7UTk 00:02:10: gallery bonus bug, swap any gear/trophy after opening the game for full bonuses (status after 08-27 unchecked).
-# gap: podium upgrade costs/order (rung 4) = my read.
+# gap: WAITING CREATOR: podium upgrade order rung 4 (Batch 3 search).
 # Beach Bro trophy = 50% money (Nocturne 2024-02-16 mV9FYO8jR10 00:10:33), see [[money]].
 # Podium upgrade costs/order not in claims or parser = my read. Pulse: Yolk Master pet ($35) A tier, paid.
 ```

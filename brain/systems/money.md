@@ -42,6 +42,6 @@ tasks:
 # Beach Bro trophy = 50% money (Nocturne 2024-02-16 mV9FYO8jR10 00:10:33, older); trophies are account-wide via [[gallery]].
 # Fungi Finger Pocketeer (lab): money per 1M Green Mushroom kills (Griffy 2022-12-06 OCFMMBCcHsw 00:09:30; Nocturne 2024-02-16 00:23:00, older). Fits the Green Mushroom method line.
 # Paid: Pot of Gold pack $13 = coin multi + Upgrade Vault levels (Pulse 2026-10-28 PWk2JH4H7MU 00:05:22).
-# gap: Baba Yaga / Dilapidated Slush money card priority (rung 5) = my read.
+# gap: WAITING CREATOR: Baba Yaga / Slush money card priority (Batch 3 search).
 ```
 <!-- GOAL:END -->

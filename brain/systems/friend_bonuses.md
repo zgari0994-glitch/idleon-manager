@@ -32,7 +32,7 @@ triggers: []
 stall: {pulls_no_progress: 6, eta_over_days: 90}
 tasks:
   - {kind: routine, do: "Decide slot picks (keep Drop Rate/Class EXP/Coins vs swap one to Total Damage or Skill Eff)", stat: "dmg / eff", gain_pct: null, unblocks: [], source: "Griffy", active_min: 5, wait_hr: null, cost: null, urgent: false}
-# gap: multiplier 1 (Piggy not owned?), Spearfish ownership not in parser; Griffy: bonuses cap at 12,000 account levels.
+# gap: none (Closed 2026-11-28: multiplier 1 = Piggy not doubling, 3 slots, 3 IdleOnLech bonuses read. In-game: Spearfish owned?)
 ```
 <!-- GOAL:END -->
 

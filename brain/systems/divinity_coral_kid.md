@@ -58,3 +58,4 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+# gap: WAITING CREATOR: Coral Kid buy order (Batch 3 search).

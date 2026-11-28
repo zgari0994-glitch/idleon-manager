@@ -31,8 +31,8 @@ triggers:
   - {when: "The Art of the Flail becomes buyable", then: "Topher buys it"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {kind: unlock, do: "Find what unlocks The Art of the Flail (likely the next Island/W7 gate, my read) and check it in game", stat: "+41 effect", gain_pct: null, unblocks: [], source: "my_read", active_min: 2, wait_hr: null, cost: null, urgent: false}
-# gap: Flail unlock condition not in parser or creator rows.
+  - {kind: unlock, do: "Buy The Art of the Flail now: available, 99,999,999 coins (2.75e33 owned)", stat: "+41 effect", gain_pct: null, unblocks: [], source: "save 20261128T0256", active_min: 1, wait_hr: null, cost: null, urgent: false}
+# gap: none (Closed 2026-11-28: Flail is state 'available', price 99,999,999 coins vs 2.75e33 owned. Topher buys it NOW.)
 ```
 <!-- GOAL:END -->
 

@@ -63,7 +63,7 @@ basketball:
   - basketball
   owners:
   - unassigned in jobs.yaml
-  path: highscores.minigameHighscores
+  path: highscores.minigameHighscores[name=hoops]
 beanstalk:
   owners:
   - Autiszemo
@@ -390,7 +390,7 @@ obols:
   - unassigned in jobs.yaml
   path: obols
   live:   # Batch 1 gap work 2026-11-28, save 20261128T0256
-    filled: '@<char>.obols.list[rawName~Obol]|len'
+    filled: '@<char>.obols.list|len'   # fixed 2026-11-28: filter matched nothing
 owl:
   owners:
   - Autistopher

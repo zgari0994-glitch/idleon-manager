@@ -66,7 +66,7 @@ tasks:
 # C  Snail mail double (bottom C): con = small amount of mail (00:07:56)
 # F  Beryllium PO boxes: con = Post Office is easy, beginners only (00:01:10)
 # F  Brain coral grind time: con = grind time fell off after W4, "garbage at any point" (00:02:48)
-# gap: active multi shows 1.00x (likely parser default); weekly options not in parser.
+# gap: WAITING CREATOR: no meritocracy pick order (Batch 3 search).
 ```
 <!-- GOAL:END -->
 

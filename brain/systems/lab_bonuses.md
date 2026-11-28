@@ -55,3 +55,4 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+# gap: WAITING CREATOR: T2 order + Banking Fury (Batch 3 search).

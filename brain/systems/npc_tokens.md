@@ -32,7 +32,7 @@ triggers: []
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
   - {kind: multiplier, do: "Run Bellows quest 3 on characters that lack it", stat: "Chizoar keys", gain_pct: null, unblocks: [weekly_boss], source: "Griffy", active_min: 15, wait_hr: null, cost: null, urgent: false}
-# gap: Griffy's key claims are 'he believes'. Per-char completion now mapped (2026-11-28): Bellows4 open on Cat/Bish/Matic, Djonnut3 not started on Bish, Djonnut1-3 not started on Topher.
+# gap: none (Closed 2026-11-28: per-char quests read. Open: Bellows 4 on Cat, Bish, Matic; Djonnut 3 not started on Bish; Djonnut 1-3 not started on Topher.)
 ```
 <!-- GOAL:END -->
 

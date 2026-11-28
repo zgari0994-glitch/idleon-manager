@@ -35,7 +35,7 @@ stall: {pulls_no_progress: 4, eta_over_days: 60}
 tasks:
   - {kind: routine, do: "Check black star count + where Pulse's doubler placements go; move/add stars", stat: "palette", gain_pct: null, unblocks: [], source: "Pulse", active_min: 5, wait_hr: null, cost: null, urgent: false}
 # data: active Minty Blue L23 (4.68x sprout speed), Offwhite L21 (3.52x bits), Light Cyan L18 (+83.72% double statues, 2 black stars); 6 more at L1; Bright Cyan L0. Palette Luck 3.55 (Rat King 1.75x), final bonus 68.
-# gap: color unlock condition not in parser: in-game check Gaming > Palette; Pulse's 8 placements not in our claims text. Active/leveled/black stars now mapped (2026-11-28).
+# gap: WAITING CREATOR: Pulse's 8 placements not tagged.
 ```
 <!-- GOAL:END -->
 

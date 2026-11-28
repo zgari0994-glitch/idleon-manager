@@ -34,7 +34,7 @@ triggers:
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
   - {kind: routine, do: "Rank the 42 unowned off-rotation items (Smiley Statue 1.30x statues, Golden Tome, Stamp Stack, Bubble Broth first, my read)", stat: "account boosts", gain_pct: null, unblocks: [], source: "my_read", active_min: 5, wait_hr: null, cost: null, urgent: false}
-# gap: no creator buy order beyond candles; stars earned + points balance not in parser; old objective 8->35 was an item cost, not progress.
+# gap: WAITING CREATOR: no Griffy/Pulse buy order beyond candles (web 2026-11-28: fan tier list only, gameslikefinder 2026-09-01).
 ```
 <!-- GOAL:END -->
 

@@ -39,7 +39,7 @@ tasks:
 # creator rule of thumb: half active, half park. Active on Royal Guardian, AFK on Void Walker + reroll (Pulse 2026-10-16/10-19, Griffy 2026-08-03). Arcane Cultist only for earlier accounts / low drop rate, ~12 clams on map (Pulse 2026-10-19 00:15:22).
 # Pollen Faction is a Scurge upgrade, not first page: gives more pearls that feed the first page (Pulse 2026-10-19 00:13:46).
 # fan (DigitalTQ 2026-06-18): first page = Pearl Value, Clam Comrades, Lucky Day, Multi-Scalping, Frugality, Pure Pearls (base 2M).
-# gap: no creator first-page buy order (rung 1 = my read); 10M promotion / 12.5% figure not found in transcripts; locked upgrade unlock conditions not in parser.
+# gap: WAITING CREATOR: first-page buy order (Batch 3 search).
 ```
 <!-- GOAL:END -->
 

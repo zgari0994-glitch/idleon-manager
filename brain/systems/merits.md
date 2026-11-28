@@ -37,7 +37,7 @@ tasks:
 # Griffy 2025-04-29 2uttzGUkj6o (older, pre-W7): Tab 4 +3 TP/level = low C / top F, leveling is easy with Vault + alchemy (00:25:02).
 # Griffy 2025-04-29 00:31:10-00:32:42: Tab 5 TP buffed to 100 for 20 points = bottom A, S once all masterclasses are out; masterclasses don't get alchemy talent points. So Tab 5 is the bigger one; Tab 4 first only because it is 1 point from max (my read).
 # Griffy 2025-04-29 00:37:16: boss armor recipe merits, buy order troll -> croc -> godshard -> emperor (Emperor armor was predicted better than Godshard).
-# gap: no W7-era (2026) creator ranking for these last 3 merits; order Tab 4 -> Tab 5 -> Emperor = my read on cost, Griffy values above.
+# gap: WAITING CREATOR: last 3 merits only graded pre-W7 (Griffy 2025-04-29).
 ```
 <!-- GOAL:END -->
 

@@ -41,7 +41,7 @@ tasks:
 # Crystal Week shadow-nerfed 40x -> 6x, killed meta cluster farming (Pulse 2026-09-23 sVgWWP15yak 00:00:58). See [[crystal_spawn_chance]].
 # Paid: Autumn Breeze pack (~$25) doubles statue drops + gold food, true multi (~10x F2P -> ~20x), "must buy" if paying (Pulse 2026-09-09 qJbJAPXIlTo 00:13:46). Pack name per transcript, verify.
 # Fan (DigitalTQ 2026-04-02): cost formulas do not match parser (Kruk 144 vs 74, True Zen ~26 vs 10); parser costs stand.
-# gap: buy order across tier 1/2 = my read (no creator order).
+# gap: WAITING CREATOR: tier 1/2 buy order (Batch 3 search).
 ```
 <!-- GOAL:END -->
 
