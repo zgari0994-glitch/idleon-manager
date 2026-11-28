@@ -20,7 +20,7 @@ description: Cards: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: feeder
 goal: "Get one Drop Rate Multi card started and doubled (Coralcave Guardian first), then the other multi cards; card sets via faster collection"
-coverage: partial       # per-role presets + set-tier farming order thin (gap logged)
+coverage: partial       # per-role presets + set-tier farming order thin (gap logged); audit 2026-11-28: all 5 rungs dated Pulse/Griffy
 ladder:
   - {tier: 1, target: "Coralcave Guardian 321 / 400,001 -> 1 star, then double it (~7% DR multi doubled)", source: "Pulse", date: "2026-09-07 / 2026-09-04"}
   - {tier: 2, target: "Mantaray 0 / 6,000,001 and Ancientfish 0 / 20,000,001 started; Ancientfish replaces the lowest additive DR card even at base", source: "Pulse", date: "2026-09-13"}

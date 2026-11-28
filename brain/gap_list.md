@@ -18,7 +18,7 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 9 | bribes | sourced | 0 | stopher | Flail unlock condition not in parser or creator rows. | Data: map from raw save, else in-game check |
 | 10 | bubba | partial | 1 | stopher | Pulse 2026-09-11 covers gifts/Smoker/point split/hard-break; no full upgrade order or exact Megaflesh readiness point; Santa's Little Helper + packs + coins unlocked unknown. | Source: Tango Bubba guide (Pulse Discord, Discord tier); Data: in-game check Gem Shop |
 | 11 | cape_vine | partial | 1 | stachio | damage-first sourced (Pulse 2026-11-01/11-05); which owned cape gets the golden vine = my read; pack/event cape ownership not in parser. | Source: read Pulse cape names (UcgdzLvBLMc 00:02, UAOXC4FBJas 00:04); Data: in-game check owned capes |
-| 12 | cards | partial | 0 | stronaut | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
+| 12 | cards | partial | 0 | stronaut | (no gap logged) | Audited 2026-11-28 (group 1) |
 | 13 | clam_work | partial | 1 | sticles (split: Tachio AFK, Tastic active) | no creator first-page buy order (rung 1 my read); worker class 10M promotion figure unverified; locked unlock conditions not in parser. | Source: find Griffy/Pulse first-page order; Data: in-game check promotion cost |
 | 14 | colo_scores | partial | 0 | unassigned | ticket count not in parser; which golden foods drop where not in creator rows. | Data: map from raw save, else in-game check |
 | 16 | cooking | partial | 0 | szemo | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
@@ -36,7 +36,7 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 28 | farming | partial | 0 | szemo | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 29 | friend_bonuses | sourced | 0 | Zack | multiplier 1 (Piggy not owned?), Spearfish ownership not in parser; Griffy: bonuses cap at 12,000 account leve | Data: map from raw save, else in-game check |
 | 30 | gallery | partial | 1 | stachio | podium upgrade costs/order (rung 4): no creator source, my read | Source: find Griffy/Pulse, else Zack decides |
-| 31 | gaming | partial | 0 | stastic | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
+| 31 | gaming | partial | 0 | stastic | (no gap logged) | Audited 2026-11-28 (group 1) |
 | 32 | gemshop | partial | 0 | stotle | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 33 | hat_rack | partial | 0 | UNASSIGNED | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 34 | inventory | partial | 0 | stotle | carry bag tier per material not mapped (parser gives bag IDs, no names); slots 92-96 vs max unknown. | Data: map from raw save, else in-game check |
@@ -58,20 +58,20 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 50 | poppy | partial | 0 | stopher"   # clickers job (Owl, Bubba, Poppy), Zack 2026-11-28 | pet Poppy drop source/odds unknown; kangaroo upgrade levels + fish balance not in lookup. | Data: map from raw save, else in-game check |
 | 51 | prayers | partial | 0 | (unassigned) | no post-2022 creator on/off list; Unending 10h curse fan-only, verify in game | Source: newer Griffy/Pulse on/off list |
 | 52 | printer | partial | 0 | every character (own prints) | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
-| 53 | quests | partial | 0 | UNASSIGNED | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
+| 53 | quests | partial | 0 | UNASSIGNED | (no gap logged) | Audited 2026-11-28 (group 1) |
 | 54 | royal_armory | partial | 0 | stastic | names of RGres0-34 + no creator buy order | Data: names from Toolbox RG static data if it has them; Source: Griffy/Pulse RA video |
 | 55 | sailing | partial | 0 | sticles | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 56 | saltlick | partial | 0 | stopher | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 57 | shrines | sourced | 0 | anyone"   # Zack 2026-11-28: anyone moves them | XP needed per level not in parser (only progress), Collective Agreement ownership unknown, map 150 name not ma | Data: map from raw save, else in-game check |
 | 58 | snail_mail | partial | 0 | stastic"   # Gaming owner | Snail Mail balance not in parser (gaming.envelopes = 0.05, meaning unknown). Cap: none per Zack 2026-11-28 (pa | Data: map from raw save, else in-game check |
-| 59 | spelunk | partial | 0 | stomatic | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
+| 59 | spelunk | partial | 0 | stomatic | (no gap logged) | Audited 2026-11-28 (group 1) |
 | 60 | stamps | partial | 0 | stopher | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 61 | statues | partial | 0 | sticles | Kachow rule Griffy 2023 only; Onyx mechanics fan-only; 100K quest status unread | Data: read 100K quest state; Source: newer Griffy/Pulse |
 | 62 | storage | partial | 0 | stotle | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 63 | summoning | partial | 0 | stocat | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 64 | talents | partial | 0 | every character (own talents, Zack 2026-11-28) | no per-talent "below cap" list in lookup; super_talents batch 8 flags Topher + Totle reset candidates. | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 65 | the_button | partial | 0 | sticles | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
-| 66 | trapping | partial | 0 | stacular | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
+| 66 | trapping | partial | 0 | stacular | (no gap logged) | Audited 2026-11-28 (group 1) |
 | 67 | weekly_boss | sourced | 0 | stastic | done-state (d_*) not read by Toolbox | RESOLVED Zack 2026-11-28: no done-state needed; daily reminder on the runner card with both picks (5 Skulls + trophy run) |
 | 68 | world_bosses | partial | 0 | stastic | no kill flag in save; Pulse 2026-09-08 newest | Zack decides: in-game daily check is fine as is |
 | 69 | world_progress | partial | 0 | UNASSIGNED | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |

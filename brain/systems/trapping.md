@@ -21,7 +21,7 @@ description: Trapping: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: feeder            # critters feed vials + anvil tab 4 (Penguins); "vials vs trapping" open
 goal: "Nature traps on every character, critters routed to vials and anvil, a 24h set-and-forget loop"
-coverage: partial
+coverage: partial   # audit 2026-11-28: 3 rungs dated Griffy; GAP 32 stays
 ladder:
   - {tier: 1, target: "Nature traps on all 11 characters", source: "Griffy", date: "2026-09-27"}
   - {tier: 2, target: "150,000 bunnies for Dung Beetles", source: "Griffy", date: "2026-11-07"}

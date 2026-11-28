@@ -20,7 +20,7 @@ description: Spelunk: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: blocker   # main account goal system
 goal: "Spelunking caves: Chucklemire (DONE) -> Lunarheim -> Bizarrio; each cave boss unlocks an account bonus"
-coverage: partial
+coverage: partial   # audit 2026-11-28: rungs 3-4 = game data (Toolbox boss rewards), cave order fixed by the game; buy order = my_read
 ladder:
   - {tier: 1, target: "POW 900K (Pillar Coral fish)", source: "Zack", date: "2026-11-21", done: true}   # DONE
   - {tier: 2, target: "Chucklemire boss (Teal Summoning)", source: "Toolbox", date: "2026-11-27", done: true}   # DONE
@@ -36,8 +36,10 @@ triggers:
   - {when: "Bizarrio boss down", then: "Ethereal sigils -> alchemy owner"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Push Lunarheim: amber shop buys ranked by POW per amber", stat: "POW", gain_pct: null, unblocks: ["cooking", "super_talents", "gallery"], source: "Toolbox", active_min: null, wait_hr: null, cost: null, urgent: false}
+  - {do: "Push Lunarheim: amber shop buys ranked by POW per amber", stat: "POW", gain_pct: null, unblocks: ["cooking", "super_talents", "gallery"], source: "my_read", active_min: null, wait_hr: null, cost: null, urgent: false}
 # GAP: no creator amber-shop buy order for our stage; Lunarheim boss POW requirement not in parser
+# audit 2026-11-28: searched tagged Griffy/Pulse/Nocturne claims: none on Lunarheim, Bizarrio or amber shop order. POW-per-amber ranking = my read (Toolbox numbers).
+# supports pushing the deepest cave: Pulse 2026-11-01 7EkdEAkWYng 00:05:39 (all characters on the final cavern after the Pit of Pages fix)
 ```
 <!-- GOAL:END -->
 

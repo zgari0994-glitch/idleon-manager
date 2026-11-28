@@ -19,7 +19,7 @@ description: Quests: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: independent
 goal: "Finish quests that unlock permanent things (Chizoar keys, Death Wish)"
-coverage: partial
+coverage: partial   # audit 2026-11-28: both rungs dated Griffy; owner gap stays
 ladder:
   - {tier: 1, target: "Bellows quest 3 (giant Neyeptune kill) -> daily Chizoar keys", source: "Griffy", date: "2026-11-07"}
   - {tier: 2, target: "Secret-area quest: 777 Bone Meal -> Death Wish", source: "Griffy", date: "2026-10-28"}

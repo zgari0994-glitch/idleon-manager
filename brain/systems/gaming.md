@@ -20,7 +20,7 @@ description: Gaming: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: independent       # back burner but checked daily
 goal: "Bits up toward the next Superbits (27 of 72 owned), then Duper/Zuper; Snail and imports kept rolling"
-coverage: partial       # method sourced; exact Superbits order not in claims (gap logged)
+coverage: partial       # method sourced; exact Superbits order not in claims (gap logged); audit 2026-11-28: 4 rungs dated Pulse/Griffy, rung 4 target 25 = 2024 bingo square (older)
 ladder:
   - {tier: 1, target: "sprout time toward ~0.1s by pushing speed and base bit value about equally (Sprout Speed 528, Value 452)", source: "Pulse", date: "2026-11-07"}
   - {tier: 2, target: "next Superbits, 27 -> 28+ of 72 (extra bits matter while W7 Superbits are unfinished)", source: "Griffy 2026-02-14; Toolbox", date: "2026-11-28"}
