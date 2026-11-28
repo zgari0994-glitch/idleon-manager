@@ -51,7 +51,7 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 43 | meritocracy | none | 0 | stotle | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
 | 44 | merits | my_read | 0 | stronaut | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
 | 45 | minehead | partial | 0 | sticles | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
-| 46 | money | partial | 1 | stomatic | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
+| 46 | money | partial | 1 | stomatic | Baba Yaga / Dilapidated Slush money card priority (rung 5): no creator source, my read | Source: find Griffy/Pulse, else Zack decides |
 | 47 | npc_tokens | sourced | 0 | UNASSIGNED | parser lists quests per NPC but per-character completion was not read, so who's missing Bellows 3 / Djonnut 2  | Data: map from raw save, else in-game check |
 | 48 | obols | sourced | 0 | EVERY CHARACTER (own obol slots, Zack 2026-11-28); system unowned | per-character obol slots read as 0/3 filled (parser path wrong, not real); Efaunt obol achievement postponed p | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 49 | palette | partial | 0 | stastic"   # Gaming owner (data_map gaming) | color unlock condition, active slot count and black star source not in parser; Pulse's 8 placements not in our | Data: map from raw save, else in-game check |
