@@ -35,7 +35,7 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 27 | family_bonuses | partial | 0 | UNASSIGNED | family bonus formula per class not in model, so no "level X for +Y" ranking; Shaman/Beast Master/Bubonic have  | Data: map from raw save, else in-game check |
 | 28 | farming | partial | 0 | szemo | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 29 | friend_bonuses | sourced | 0 | Zack | multiplier 1 (Piggy not owned?), Spearfish ownership not in parser; Griffy: bonuses cap at 12,000 account leve | Data: map from raw save, else in-game check |
-| 30 | gallery | partial | 1 | stachio | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
+| 30 | gallery | partial | 1 | stachio | podium upgrade costs/order (rung 4): no creator source, my read | Source: find Griffy/Pulse, else Zack decides |
 | 31 | gaming | partial | 0 | stastic | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 32 | gemshop | partial | 0 | stotle | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 33 | hat_rack | partial | 0 | UNASSIGNED | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
