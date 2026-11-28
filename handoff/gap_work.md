@@ -9,5 +9,5 @@ Batch 3+ (leftovers, ~2-3 calls per system via web search): one system at a time
 
 ## Batch 3 progress (2026-11-28)
 Done: lab_bonuses 247275b, prayers 2513e97, statues 34e3fbf, worship 9030083, bubba bef6ab7, crystal_spawn_chance 6c55599, dancing_coral 111bcd9, divinity_coral_kid ebfe007, advice_fish ec893e2, cape_vine 26afd44, clam_work fa3705d, coral_reef e12f4fd, gallery 3711cdd, money 28a5c9e, zenith_market 4618a63, basketball 229e43c, meritocracy 9808041, merits a0d9d1c, meritocracy tier list (this commit).
-Next: Batch 3 source rows done; pick the next system with Zack. Skip cog_board, companions, guild_bonuses.
+Next (Zack 2026-11-28): Audit rows, 35 systems / 70 rungs (Toolbox/AutoReview/Zack only, need a dated Griffy/Pulse/Nocturne claim or my_read + gap). Match against tagged claims in sources/creators (no web search), ~6 systems per script, commit per group, ~15-20 calls over 2 threads. Start: 4 clean ones (cards, gaming, quests, trapping = mark audited) + spelunk (main goal), then light rows (1-2 rungs), then full rows. Skip cog_board, companions, guild_bonuses.
 Resolved 2026-11-28: Tachio is a Beginner (Zack); clam_work AFK + reroll moved to Totle (Voidwalker Lv 828).
