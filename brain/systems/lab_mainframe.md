@@ -20,9 +20,9 @@ description: Lab Mainframe: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: feeder
 goal: "Max players connected and wired to the right bonuses (8 of 11 connected)"
-coverage: partial
+coverage: partial   # audit 2026-11-28: connect all 11 = my read; line width help Griffy 2026-11-07
 ladder:
-  - {tier: 1, target: "Connected players 8 -> 11", source: "Toolbox", date: "2026-11-27"}
+  - {tier: 1, target: "Connected players 8 -> 11", source: "my_read (Toolbox counts)", date: "2026-11-27"}
   - {tier: 2, target: "More line width/range: summoning range bonus, Wild Boar line width (Griffy 2026-10-16 / 11-07)", source: "Griffy", date: "2026-11-07"}
 objective: {rung: 1, now: 8, target: 11, eta_days: null}
 check: {cadence: weekly, who: "Autistocat", look_at: "who sits in lab vs who is AFK elsewhere"}
@@ -32,8 +32,9 @@ triggers:
   - {when: "a character's AFK job frees up", then: "park them in lab if they connect"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {kind: routine, do: "Name which 3 characters aren't connected and whether moving them costs a higher-score job", stat: "lab", gain_pct: null, unblocks: ["lab_bonuses"], source: "Toolbox", active_min: 3, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Name which 3 characters aren't connected and whether moving them costs a higher-score job", stat: "lab", gain_pct: null, unblocks: ["lab_bonuses"], source: "my_read", active_min: 3, wait_hr: null, cost: null, urgent: false}
 # NOTE: 3 of 11 off is a choice (AFK jobs) not a hole; Law 2 still checks it
+# audit: Griffy 2026-11-07 __0_dvPFI_E 00:14:31 Wild Boar pet line width = wider lab placement without Bubonic Conjuror. Griffy Lt1hV8p84Oc 18:48:53 (undated) line everyone to the end for more range. gap: no dated creator claim on connecting all 11.
 ```
 <!-- GOAL:END -->
 

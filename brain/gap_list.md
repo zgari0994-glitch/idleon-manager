@@ -9,7 +9,7 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 |---|---|---|---|---|---|---|
 | 1 | achievements | partial | 0 | stopher | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 2 | advice_fish | partial | 2 | sticles | no creator order (Spelunk-first = my read); currency coins + level req fan-only; balance not in parser. | Data: Toolbox or in-game check; Source: find Griffy/Pulse, else Zack decides |
-| 3 | alchemy_bubbles | partial | 0 | stocat | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
+| 3 | alchemy_bubbles | partial | 0 | stocat | (no gap logged) | Audited 2026-11-28 (group 2) |
 | 4 | alchemy_cauldrons | partial | 0 | stocat | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 5 | alchemy_vials | partial | 0 | stocat | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 6 | anvil | partial | 0 | every character (own anvil) | lookup.py has no 'anvil' system (data is characters[].anvil); tab level + item names not in parser. | Data: map from raw save, else in-game check |
@@ -25,7 +25,7 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 17 | coral_reef | partial | 0 | stachio | no creator reef buy order; rescued Lil' Fishies not read from parser; Coral Restoration Pulse C (2026-09-25) vs Griffy must (2025-11-10). Coral Kid rung moved to divinity_coral_kid. | Data: in-game check fishies + Legend Talent; Source: find Griffy/Pulse reef order |
 | 18 | crystal_spawn_chance | partial | 1 | unassigned | crystal chance breakdown per source not in parser. | Data: map from raw save, else in-game check; Source: find Griffy/Pulse, else Zack decides |
 | 19 | dancing_coral | partial | 1 | stachio | no creator order; Char Coral drop source cut off in AutoReview; Magni Puffin (Gilded Coral) map unknown; daily coral sources fan-only. | Data: in-game check; Source: find Griffy/Pulse, else Zack decides |
-| 20 | darts | partial | 0 | unassigned | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
+| 20 | darts | partial | 0 | unassigned | (no gap logged) | Audited 2026-11-28 (group 2) |
 | 21 | death_note | partial | 0 | szemo + stopher | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 22 | divinity | partial | 0 | stabish | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 23 | divinity_coral_kid | partial | 1 | stabish | Singularity sourced (Pulse 2026-10-19/11-07); no Coral Kid buy order; data_map points at divinity, not coralReef.coralKidUpgrades. | Data: fix data_map path; Source: find Griffy/Pulse buy order, else Zack decides |
@@ -45,15 +45,15 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 37 | lab_bonuses | partial | 1 | stocat | T2 order unsourced; Banking Fury unsourced (my read) | Source: find Griffy/Pulse T2 order + Banking Fury, else Zack decides |
 | 38 | lab_chips | partial | 0 | stocat | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 39 | lab_jewels | partial | 0 | stocat | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
-| 40 | lab_mainframe | partial | 0 | stocat | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
+| 40 | lab_mainframe | partial | 0 | stocat | (no gap logged) | Audited 2026-11-28 (group 2) |
 | 41 | meals | partial | 1 | szemo | speed meals (Egg/Turkey) after cannoli/giga chip: my read | T1-2 sourced Griffy/Pulse 2026-11-28; check rank 19 meal + cauliflower tier in game |
 | 42 | menagerie | partial | 0 | sticles | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 43 | meritocracy | partial | 0 | stotle | active multi shows 1.00x (likely parser default); weekly options not in parser | Source: find Griffy/Pulse, else Zack decides |
 | 44 | merits | partial | 0 | stronaut | last 3 merits graded only by Griffy 2025-04-29 (pre-W7); order Tab 4 -> Tab 5 -> Emperor = my read | Source: find Griffy/Pulse, else Zack decides |
-| 45 | minehead | partial | 0 | sticles | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
+| 45 | minehead | partial | 0 | sticles | (no gap logged) | Audited 2026-11-28 (group 2) |
 | 46 | money | partial | 1 | stomatic | Baba Yaga / Dilapidated Slush money card priority (rung 5): no creator source, my read | Source: find Griffy/Pulse, else Zack decides |
 | 47 | npc_tokens | sourced | 0 | UNASSIGNED | parser lists quests per NPC but per-character completion was not read, so who's missing Bellows 3 / Djonnut 2  | Data: map from raw save, else in-game check |
-| 48 | obols | sourced | 0 | EVERY CHARACTER (own obol slots, Zack 2026-11-28); system unowned | per-character obol slots read as 0/3 filled (parser path wrong, not real); Efaunt obol achievement postponed p | Audit: rungs without a dated creator source -> find one or mark my_read |
+| 48 | obols | sourced | 0 | EVERY CHARACTER (own obol slots, Zack 2026-11-28); system unowned | per-character obol slots read as 0/3 filled (parser path wrong, not real); Efaunt obol achievement postponed p | Audited 2026-11-28 (group 2) |
 | 49 | palette | partial | 0 | stastic"   # Gaming owner (data_map gaming) | color unlock condition, active slot count and black star source not in parser; Pulse's 8 placements not in our | Data: map from raw save, else in-game check |
 | 50 | poppy | partial | 0 | stopher"   # clickers job (Owl, Bubba, Poppy), Zack 2026-11-28 | pet Poppy drop source/odds unknown; kangaroo upgrade levels + fish balance not in lookup. | Data: map from raw save, else in-game check |
 | 51 | prayers | partial | 0 | (unassigned) | no post-2022 creator on/off list; Unending 10h curse fan-only, verify in game | Source: newer Griffy/Pulse on/off list |
@@ -70,11 +70,11 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 62 | storage | partial | 0 | stotle | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 63 | summoning | partial | 0 | stocat | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 64 | talents | partial | 0 | every character (own talents, Zack 2026-11-28) | no per-talent "below cap" list in lookup; super_talents batch 8 flags Topher + Totle reset candidates. | Audit: rungs without a dated creator source -> find one or mark my_read |
-| 65 | the_button | partial | 0 | sticles | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
+| 65 | the_button | partial | 0 | sticles | (no gap logged) | Audited 2026-11-28 (group 2) |
 | 66 | trapping | partial | 0 | stacular | (no gap logged) | Audited 2026-11-28 (group 1) |
 | 67 | weekly_boss | sourced | 0 | stastic | done-state (d_*) not read by Toolbox | RESOLVED Zack 2026-11-28: no done-state needed; daily reminder on the runner card with both picks (5 Skulls + trophy run) |
 | 68 | world_bosses | partial | 0 | stastic | no kill flag in save; Pulse 2026-09-08 newest | Zack decides: in-game daily check is fine as is |
-| 69 | world_progress | partial | 0 | UNASSIGNED | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
+| 69 | world_progress | partial | 0 | UNASSIGNED | (no gap logged) | Audited 2026-11-28 (group 2) |
 | 70 | worship | partial | 2 | every_character | T2 wave 28 my read; T4 Worship req for Equinox/Menagerie unread | Data: read Equinox/Menagerie unlock req; Source: Citric target |
 | 71 | zenith_market | partial | 1 | sticles | buy order across tier 1/2 (Super Dupers vs Kruk vs cheap levels): no creator order, my read | Source: find Griffy/Pulse, else Zack decides |
 

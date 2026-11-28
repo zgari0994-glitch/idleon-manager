@@ -20,10 +20,10 @@ description: Alchemy Bubbles: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: feeder            # big multi-resource bubbles drive prints (Griffy 2026-10-16)
 goal: "All bubbles unlocked, then big multi-resource bubbles toward caps"
-coverage: partial
+coverage: partial   # audit 2026-11-28: Warriors Rule value sourced, target levels = Toolbox numbers
 ladder:
   - {tier: 1, target: "Unlock 160 total bubbles (155 now), W8 colors 5/5 each", source: "Griffy", date: "2026-10-04"}
-  - {tier: 2, target: "Warriors Rule (Printing) 765 -> 950, Stronk Tools 615 -> 630", source: "Toolbox", date: "2026-11-27"}
+  - {tier: 2, target: "Warriors Rule (Printing) 765 -> 950, Stronk Tools 615 -> 630", source: "Toolbox levels; value Griffy 2026-09-21 + Nocturne 2023-08-28 (older)", date: "2026-11-27"}
   - {tier: 3, target: "Kill per Kill + Mr Massacre before W6 push", source: "Griffy", date: "2026-11-07"}
 objective: {rung: 1, now: 155, target: 160, eta_days: null}
 check: {cadence: daily, who: "Autistocat", look_at: "cauldron seats: everyone with hard bubbles left sits in a cauldron"}
@@ -33,7 +33,8 @@ triggers:
   - {when: "160 bubbles unlocked", then: "move cauldron seats to liquids (checklist question, confirm with Zack)"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {kind: multiplier, do: "Level Warriors Rule toward 950", stat: "print output", gain_pct: null, unblocks: [printer], source: "Griffy", active_min: 2, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Level Warriors Rule toward 950", stat: "print output", gain_pct: null, unblocks: [printer], source: "Griffy 2026-09-21; Nocturne 2023-08-28 (older)", active_min: 2, wait_hr: null, cost: null, urgent: false}
+# audit: Nocturne 2023-08-28 Z8LlqZNpMPE 00:14:24 Warriors Rule multiplies all orange bubbles 2.5x on warrior classes; Griffy 2026-09-21 KHuU392EW-4 01:07:19 Power of TriOne benefits from it. 950 / 630 targets = my read on Toolbox costs.
 ```
 <!-- GOAL:END -->
 

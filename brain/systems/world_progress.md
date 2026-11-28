@@ -20,7 +20,7 @@ description: World Progress: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: feeder   # later W7 maps unlock spelunking progression, Glimbo trades, research mining (Griffy)
 goal: "Push W7 maps to the next useful unlock, then pause (Griffy)"
-coverage: partial
+coverage: partial   # audit 2026-11-28: rung = parser fact (game data), no creator needed
 ladder:
   - {tier: 1, target: "W1-W6 finished", source: "Toolbox (parser)", date: "2026-11-28"}   # done
   - {tier: 2, target: "Push W7 instead of leveling every skill to 100; void tools on everyone first", source: "Griffy", date: "2026-01-29"}   # dliS5ZjijlA 01:39:59

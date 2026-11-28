@@ -19,11 +19,11 @@ description: Minehead: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: feeder
 goal: "Beat more Minehead opponents (9/32, next Threadhead) for its bonuses, 3 tries daily"
-coverage: partial
+coverage: partial   # audit 2026-11-28: no creator push order; Pulse 2026-11-12 rates it low ("only if you care")
 ladder:
-  - {tier: 1, target: "3 daily tries used every day", source: "Toolbox", date: "2026-11-28"}
+  - {tier: 1, target: "3 daily tries used every day", source: "my_read (Toolbox", date: "2026-11-28"}
   - {tier: 2, target: "Final-life damage all in (A tier, Pulse 2026-09-02) to beat Threadhead", source: "Pulse", date: "2026-09-02"}
-  - {tier: 3, target: "Extra Lives 1/7, Grid Expansion 4/16, Golden Tiles 1/16", source: "Toolbox", date: "2026-11-28"}
+  - {tier: 3, target: "Extra Lives 1/7, Grid Expansion 4/16, Golden Tiles 1/16", source: "my_read (Toolbox", date: "2026-11-28"}
 objective: {rung: 2, now: "9 beaten, best hit 2.85K, 1.18K currency at 103/hr", target: "Threadhead", eta_days: null}
 check: {cadence: daily, who: "Autisticles", look_at: "tries left, currency vs cheapest damage upgrade"}
 buffs: []
@@ -33,6 +33,7 @@ stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
   - {kind: routine, do: "Use 3 tries; spend currency on Base Damage I/Mega Damage I (cheapest damage)", stat: "minehead dmg", gain_pct: null, unblocks: [], source: "Pulse 2026-09-02 oRTdKQdYJv0 26:01", active_min: 5, wait_hr: null, cost: "137-172", urgent: false}
 # Owner = W7 minigames owner (Zack 2026-11-27). GAP: no Griffy guidance for Minehead; opponent HP not in parser; Pulse says rest of J6 points not worth it now
+# audit: Pulse 2026-11-12 6sAjlzBW2sk 00:14:21 minehead upgrades only if you care; 2026-11-07 pj3l9w3oOp8 00:10:12 its damage buff is small vs boost food. gap: no creator upgrade order.
 ```
 <!-- GOAL:END -->
 
