@@ -20,7 +20,7 @@ description: Stamps: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: feeder            # Ladle stamp feeds cooking; my read on POW link
 goal: "Total stamp levels 9,919 -> 11,000 -> 13,000 without spending reserved materials"
-coverage: partial
+coverage: partial   # audit 2026-11-28: r1 Griffy Multitool strongest; r2-r3 stamp totals = my_read benchmarks; r4 already Griffy
 ladder:
   - {tier: 1, target: "Ladle 160 -> 180, Multitool 180 -> 210", source: "Toolbox", date: "2026-11-27"}
   - {tier: 2, target: "Total stamp levels 11,000", source: "Toolbox", date: "2026-11-27"}
@@ -36,6 +36,9 @@ triggers:
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
   - {kind: multiplier, do: "Level Ladle stamp toward 180 if materials not reserved", stat: "cooking", gain_pct: null, unblocks: [cooking], source: "Toolbox", active_min: 2, wait_hr: null, cost: null, urgent: false}
+# audit 2026-11-28: r1 Multitool 180 -> 210: Griffy 2026-04-23 kD7KZ5zX6Ss 00:09:40 (one of the strongest stamps, esp. exalted); Griffy 2026-10-28 C2oiRVIpmq8 00:29:51 (exalt candidate). Ladle: no claim.
+# audit 2026-11-28: r2-r3 total 11K / 13K: Griffy 2024-10-17 x4_MMA9sNO4 00:04:40 (15K total is a bingo square). Steps = my read.
+# GAP: no creator claim on Ladle stamp target
 ```
 <!-- GOAL:END -->
 

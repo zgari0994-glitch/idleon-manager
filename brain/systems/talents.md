@@ -20,7 +20,7 @@ description: Talent points (both presets): state, how it works, links, plan, tod
 status: APPROVED   # Zack 2026-11-28
 role: feeder   # every character, damage + skilling; MERGED class_kill_talents (2026-11-28)
 goal: "Each character runs their own talents: one skilling + one fighting preset (break the standard only for a reason: masterclass or a niche focus that helps), every talent at cap, super points spent, multikill on the AFK bar"
-coverage: partial
+coverage: partial   # audit 2026-11-28: r3 Griffy raise library cap via sailing/summoning/Rift Slug; r1-r2 already Griffy
 ladder:
   - {tier: 1, target: "Multikill talent on the bar when going AFK (else no extra multikill per tier)", source: "Griffy", date: "2025-11-20"}   # GFmPSIRIPX4 00:47:39
   - {tier: 2, target: "Get the extra-kill talent for portals + Death Note", source: "Griffy", date: "2026-04-23"}   # kD7KZ5zX6Ss 01:01:14
@@ -39,6 +39,7 @@ tasks:
 # warning: stat-based kills-per-kill talent doesn't work in W7 after the nerf (Griffy 2025-11-28 fo2WwEKsty0 00:08:10).
 # data: talentPointsLeft per tab is large (e.g. Zemo 1436/1915/1471/311): points aren't the limit, caps are. account.talentPoints [8,8,12,7,0,3] meaning unknown.
 # gap: no per-talent "below cap" list in lookup; super_talents batch 8 flags Topher + Totle reset candidates.
+# audit 2026-11-28: r3 Library caps: Griffy 2026-09-21 KHuU392EW-4 01:08:20 (raise max library talent levels via sailing speed, artifact chance, summoning, Rift Slug). Book cap 299 = game data.
 ```
 <!-- GOAL:END -->
 

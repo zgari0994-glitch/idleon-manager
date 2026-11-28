@@ -20,7 +20,7 @@ description: Alchemy Vials: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: feeder            # vials are flat multipliers; critters from trapping
 goal: "Unlock and level every vial, all to level 4+ first"
-coverage: partial
+coverage: partial   # audit 2026-11-28: r1 Griffy; r2 Griffy unlock; r3 Nocturne vial mastery
 ladder:
   - {tier: 1, target: "Total level 4+ vials 77 -> 83 (Krabbo and library vial first)", source: "Griffy", date: "2026-03-27"}
   - {tier: 2, target: "Unlock vials 80 -> 82 -> 86", source: "Toolbox", date: "2026-11-27"}
@@ -34,6 +34,8 @@ triggers:
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
   - {kind: routine, do: "Use all vial attempts", stat: "vial levels", gain_pct: null, unblocks: [], source: "Griffy", active_min: 1, wait_hr: null, cost: null, urgent: true}
+# audit 2026-11-28: r2 Unlock vials: Griffy 2025-11-02 Sn28VbELcLw 01:04:42 (unlock by dropping items at the cauldron, once). Count targets 80/82/86 = game data.
+# audit 2026-11-28: r3 Maxed vials: Nocturne 2023-08-20 0WwgOEjn99s 00:24:06 (vial mastery +2% to all vials per maxed vial); Nocturne 2023-08-28 Z8LlqZNpMPE 00:18:28 every vial worth it with rift bonuses. Steps 52/56/60/65 = my read.
 ```
 <!-- GOAL:END -->
 

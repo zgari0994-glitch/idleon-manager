@@ -20,7 +20,7 @@ description: Hat Rack: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: independent   # Griffy: not an immediate concern, strong later
 goal: "Grow the Hat Rack multi (now 1.51x) as hats and multi sources come in"
-coverage: partial
+coverage: partial   # audit 2026-11-28: r1 Griffy hat rack; r3 Minehead/Sushi = game data, Pulse says slow; r2/r4 already Griffy
 ladder:
   - {tier: 1, target: "41 hats on the rack (+1% each) + Event shop 10%", source: "Toolbox (parser)", date: "2026-11-28"}   # done
   - {tier: 2, target: "Wild Boar companion +15% multi", source: "Griffy", date: "2026-07-19"}   # 8C9vFwK6bUg 00:25:35
@@ -38,6 +38,9 @@ stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
   - {kind: multiplier, do: "Ticles: push Minehead + Sushi hat-rack bonuses on his W7 minis lines (Zack 2026-11-28 approved)", stat: "hat multi", gain_pct: null, unblocks: [], source: "Zack + parser breakdown", active_min: null, wait_hr: null, cost: null, urgent: false}
 # Most hats come from paid packs (Pulse 2026-11-01, fan opinion). gap: owned-not-deposited hats not in parser; owner unassigned.
+# audit 2026-11-28: r1 41 hats + event shop: Griffy 2026-09-21 KHuU392EW-4 00:38:49 (rack bonus from premium hats, later sneaking hats). Pulse 2026-09-18 1r5m4CvmZ-0 00:03:34 tournament hats don't go on the rack.
+# audit 2026-11-28: r3 Minehead + Sushi multi: game data; Pulse 2026-11-12 6sAjlzBW2sk 00:18:27 (Minehead progress comes slowly). Order = my read.
+# GAP: no creator claim on Minehead/Sushi hat multi priority
 ```
 <!-- GOAL:END -->
 

@@ -20,7 +20,7 @@ description: Lab Jewels: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: feeder
 goal: "All 24 jewels (21/24 now); North Winds + Eternal Energy boost the whole lab"
-coverage: partial
+coverage: partial   # audit 2026-11-28: r2 Pulse Pure Opal Rhombol worth the farm; r1 my_read
 ladder:
   - {tier: 1, target: "North Winds Jewel + Eternal Energy Jewel: 1000 Dark Lantern, 10M Sticky Bun, 10K Bamboo Forest spice each", source: "Toolbox", date: "2026-11-27"}
   - {tier: 2, target: "Pure Opal Rhombol (boosts Depot Studies PhD): 5000 Tottoise, 100M Bill Jack Pep, 10K Lullaby Airway spice", source: "Toolbox", date: "2026-11-27"}
@@ -35,6 +35,9 @@ stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
   - {kind: multiplier, do: "Stock Sticky Bun (meal) + Bamboo Forest spice + Dark Lantern for the 2 lab-wide jewels", stat: "lab range", gain_pct: null, unblocks: ["lab_bonuses"], source: "Toolbox", active_min: null, wait_hr: null, cost: "2x (1000 / 10M / 10K)", urgent: false}
 # GAP: no creator ranking of North Winds vs Eternal Energy vs Pure Opal; my read: lab-wide ones first
+# audit 2026-11-28: r1 North Winds + Eternal Energy jewels: no creator claim found in tags; my read (Toolbox cost list).
+# audit 2026-11-28: r2 Pure Opal Rhombol: Pulse 2026-10-28 PWk2JH4H7MU 00:07:12 (fantastic, hard to get, well worth the farm).
+# GAP: no creator claim on North Winds / Eternal Energy jewel priority
 ```
 <!-- GOAL:END -->
 

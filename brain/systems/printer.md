@@ -20,7 +20,7 @@ description: Printer: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: feeder
 goal: "Samples near 90% size on the right items, refinery mats first (Griffy 2026-10-28)"
-coverage: partial
+coverage: partial   # audit 2026-11-28: r2 Griffy keep oak + copper samples; r3 sample targets my_read; r1 already Griffy
 ladder:
   - {tier: 1, target: "Island stamp to push sample size toward 90%", source: "Griffy", date: "2026-10-28"}
   - {tier: 2, target: "Oak Logs 4.42B -> 10B, Copper 1.34B -> 8B, Goldfish 111.85M -> 150M samples", source: "Toolbox", date: "2026-11-27"}
@@ -37,6 +37,9 @@ stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
   - {kind: multiplier, do: "Resample refinery monster drops on Wind Walker", stat: "refinery mats", gain_pct: null, unblocks: [refinery], source: "Griffy", active_min: 5, wait_hr: null, cost: null, urgent: false}
 # The Print timing question (checklist) not answered yet
+# audit 2026-11-28: r2 Oak/Copper samples: Griffy 2026-03-27 0qlwJ8Qm-4w 00:44:15 (keep copper on miners, oak on log chars); Griffy 2026-04-23 kD7KZ5zX6Ss 00:17:18 (Elemental Sorcerer for logs). Goldfish + 10B/8B targets = my read.
+# audit 2026-11-28: r3 Spore Cap / Fly targets: only old undated early-game Griffy print notes; my read.
+# GAP: no creator sample-size targets for Goldfish, Spore Cap, Fly
 ```
 <!-- GOAL:END -->
 

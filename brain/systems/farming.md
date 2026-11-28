@@ -21,7 +21,7 @@ description: Farming: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: independent
 goal: "Discover crops to unlock OG first, then land rank + shop upgrades (Griffy 2026-11-07)"
-coverage: partial
+coverage: partial   # audit 2026-11-28: r2 Nocturne rank/production caps, r3 Griffy Nutritious Soil first; r1 already Griffy
 ladder:
   - {tier: 1, target: "crop discoveries for OG unlock", source: "Griffy", date: "2026-11-07"}
   - {tier: 2, target: "Rank Boost 73 -> 100, More Beenz 92 -> 100", source: "Toolbox", date: "2026-11-27"}
@@ -36,6 +36,9 @@ stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
   - {kind: multiplier, do: "Spend 465 land rank points", stat: "rank XP", gain_pct: null, unblocks: [], source: "Toolbox", active_min: 3, wait_hr: null, cost: null, urgent: false}
 # GAP 38 Crop Depot Crayon unknown; Griffy's 13/19 crops note is his account, check ours in game
+# audit 2026-11-28: r2 Rank Boost + More Beenz to 100: Nocturne 2024-07-25 MgLk7zP1vh8 00:01:32 (Rank Boost = more land rank XP) + 00:08:41 (production caps at 100x). Older source, still current per mechanics.
+# audit 2026-11-28: r3 Stronger Vines 112 -> 170: Griffy 2026-11-07 __0_dvPFI_E 00:17:48 (both help, Nutritious Soil is the main focus). Newest wins: Nutritious Soil ranks above Stronger Vines.
+# GAP: 170 target for Stronger Vines = my read
 ```
 <!-- GOAL:END -->
 

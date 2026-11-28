@@ -21,7 +21,7 @@ description: Cooking: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: independent       # my read: no direct POW link found; recheck if a meal hits Spelunking
 goal: "Raise meal cooking speed so meals clear 120 -> 150 -> 180, because total meal levels drive Blood Marrow and every meal bonus"
-coverage: partial
+coverage: partial   # audit 2026-11-28: r3 Pulse NMLB 150, r4 Griffy blood marrow; r2 150 plates = my_read
 ladder:
   - {tier: 1, target: "Turkey + Egg past 111 (Egg = meal cooking speed, Turkey toward a power-of-ten breakpoint)", source: "Griffy", date: "2026-11-07"}
   - {tier: 2, target: "Unlock max level 150 plates (now 120)", source: "Toolbox", date: "2026-11-27"}
@@ -41,6 +41,10 @@ tasks:
   - {kind: multiplier, do: "Spend on the cheapest kitchen speed upgrade", stat: "meal cooking speed", gain_pct: null, unblocks: [meals], source: "Griffy", active_min: 2, wait_hr: null, cost: null, urgent: false}
   - {kind: routine, do: "Keep Egg on a kitchen until its next breakpoint", stat: "meal cooking speed", gain_pct: null, unblocks: [], source: "Griffy", active_min: 1, wait_hr: null, cost: null, urgent: false}
 # GAPS: mastery rank picks (gap 4) still unsourced, no picks until sourced
+# audit 2026-11-28: r2 Unlock 150 plates: no creator claim on the unlock order; my read (Toolbox).
+# audit 2026-11-28: r3 74 meals at 150: Pulse 2026-10-16 NEQ-qRLEfC4 00:05:39 (No Meal Left Behind caps at 150 for all meals, then cooking speed matters).
+# audit 2026-11-28: r4 180 plates / total levels: Griffy 2025-05-14 gLMTu-KUyX8 00:06:38 (Blood Marrow speed scales on total meal levels, level even weak meals).
+# GAP: no creator claim on 150-plate unlock order
 ```
 <!-- GOAL:END -->
 

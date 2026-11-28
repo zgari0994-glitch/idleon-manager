@@ -20,7 +20,7 @@ description: Alchemy Cauldrons: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: feeder
 goal: "Every cauldron brewing and liquids never capped; liquid is the current bottleneck (Griffy 2026-11-07)"
-coverage: partial
+coverage: partial   # audit 2026-11-28: r1 Griffy max speed 150; r2 Liquidvestment = Zack's call; r3 already Griffy
 ladder:
   - {tier: 1, target: "Quicc cauldron brew speed 0 -> brewing (697M/716M, 0 attempts)", source: "Toolbox", date: "2026-11-27"}
   - {tier: 2, target: "Equinox Liquidvestment 5 -> 11", source: "Zack", date: "2026-11-16"}
@@ -36,6 +36,9 @@ tasks:
   - {kind: multiplier, do: "Put a character on the Quicc cauldron", stat: "bubble unlock", gain_pct: null, unblocks: [], source: "my_read", active_min: 1, wait_hr: null, cost: null, urgent: true}
   - {kind: routine, do: "Spend most liquid daily", stat: "liquids", gain_pct: null, unblocks: [], source: "Griffy", active_min: 2, wait_hr: null, cost: null, urgent: false}
 # owner Cat (Zack 2026-11-27). Quicc brewer = active task quicc_brew, importance 1.
+# audit 2026-11-28: r1 Quicc brew speed: Griffy 2025-11-14 4nwsLYYOjtI 00:40:09 (cauldron maxes: speed 150, new bubble 125, boost 100). Pulse 2026-09-20 DWEVaYI4iWA 00:32:45 busy brewing only if behind in alchemy.
+# audit 2026-11-28: r2 Equinox Liquidvestment 5 -> 11: Zack's plan, no creator claim (kept as Zack).
+# GAP: no creator claim on Liquidvestment level target
 ```
 <!-- GOAL:END -->
 

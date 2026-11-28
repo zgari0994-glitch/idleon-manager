@@ -20,7 +20,7 @@ description: Summoning: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: feeder
 goal: "Teal Summoning (unlocked by Chucklemire): win the Teal battles, artifact find + damage first"
-coverage: partial
+coverage: partial   # audit 2026-11-28: r1 Nocturne fight winnable battles, r2 Griffy Slime Splits; r3 already Griffy
 ladder:
   - {tier: 1, target: "Teal battles 0 -> win: Danny 9.75x DMG, Monty 1.59x artifact find, Rhea +17.5% DR...", source: "AutoReview", date: "2026-11-27"}
   - {tier: 2, target: "Unlock the 11 locked upgrades (Teal Tirade, Teal Knowledge, Glombolic Units...)", source: "Toolbox", date: "2026-11-27"}
@@ -35,6 +35,8 @@ stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
   - {kind: unlock, do: "Attempt first Teal battle; buy essence upgrades that raise army DMG/HP", stat: "army power", gain_pct: null, unblocks: ["sailing"], source: "AutoReview", active_min: 5, wait_hr: null, cost: null, urgent: false}
 # GAP: no creator Teal order; jobs.yaml line 179 still says Chucklemire not reached (stale)
+# audit 2026-11-28: r1 Teal battles: Nocturne 2024-06-02 nm8jjcf_LAM 00:26:44 (fight battles you can win, hearts back). Per-battle rewards = game data.
+# audit 2026-11-28: r2 Unlock 11 upgrades: Griffy 2026-07-19 aUdMKlRf_v4 00:21:45 (Slime Splits first, stronger-unit upgrades fine). Griffy 2026-02-21 jvcxwsBebQI 00:10:14 Teal got 6 rounds, no new upgrades. Full unlock order = my read.
 ```
 <!-- GOAL:END -->
 

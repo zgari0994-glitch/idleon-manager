@@ -20,7 +20,7 @@ description: Jelly Operator: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: feeder
 goal: "Unlock all 8 cells (3/8 now); each lock is a Research level gate (Research Lv 41)"
-coverage: partial
+coverage: partial   # audit 2026-11-28: r1-r3 Pulse (organelle, Cell Mutilation, mitochondria meta); research numbers = game data
 ladder:
   - {tier: 1, target: "Buy Organelle Cell Cultivation 0/1 (314K, affordable: 11.3M bloodcells)", source: "Toolbox", date: "2026-11-28"}
   - {tier: 2, target: "Research 41 -> 42 (Organelle cell), 45-53 (Cell Mutilation, Immuno Weakening, Critical Status, Feverizer, Bloodletting II)", source: "Toolbox", date: "2026-11-28"}
@@ -35,6 +35,9 @@ stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
   - {kind: routine, do: "Buy Organelle Cell Cultivation now, then cheapest OK upgrades (Cell Biology 840K, Bloodletting I 1.07M, Daily Transfusion 7/20 1.53M)", stat: "bloodcells", gain_pct: null, unblocks: [], source: "Toolbox", active_min: 2, wait_hr: null, cost: "314K", urgent: true}
 # GAP 18 (Pink Jellyfish unlock) + 21 (unlock plan) still open; no creator upgrade order, cheapest-first is my read
+# audit 2026-11-28: r1 Organelle Cell Cultivation: Pulse 2026-09-18 Clh4jktUs48 00:07:07 (organelle boosts adjacent cell speed + DPS, keep cells together).
+# audit 2026-11-28: r2 Research 41-53: Pulse 2026-10-16 wL0qRyP7GGU 00:02:33 (Cell Mutilation = best doubler by far); Pulse 2026-09-18 1r5m4CvmZ-0 00:01:01 (Cellular Warfare multiplies all cell damage).
+# audit 2026-11-28: r3 Immunoid/Virus/Mitochondria/Gigacyst: Pulse 2026-10-31 _wJJ9siUFLk 00:21:00 (meta board 9 plasmids, 3 organelles, 2 mitochondria); Pulse 2026-10-21 WBhBkFer4bc 00:18:58 (Viral Injection ~4th, Strongroid better now). Research level gates = game data.
 ```
 <!-- GOAL:END -->
 

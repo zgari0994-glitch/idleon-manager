@@ -20,7 +20,7 @@ description: Killroy: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: feeder
 goal: "Killroy skull ratio 21.7% -> 66.7% and permanent upgrades bought in the sourced order"
-coverage: partial
+coverage: partial   # audit 2026-11-28: r1 Griffy warrior-first run, r3 Griffy masterclass drops; r2 my_read
 ladder:
   - {tier: 1, target: "Skulls upgrade 5 -> 16 (AutoReview target ratio)", source: "AutoReview", date: "2026-11-28"}
   - {tier: 2, target: "Dungeon Credits and Pearls: exactly 1 level each once available", source: "AutoReview", date: "2026-11-28"}
@@ -35,6 +35,10 @@ stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
   - {kind: routine, do: "Weekly Killroy fights on Cat first; spend skulls on Skulls upgrade toward 16", stat: "skull ratio", gain_pct: null, unblocks: ["sailing"], source: "AutoReview + Griffy", active_min: 5, wait_hr: null, cost: null, urgent: false}
 # GAP: no creator spend order for the permanent upgrades (AutoReview "Respawn: idk exacts yet"); weekly class rotates mage/warrior/archer: strongest fighter of that class gets the weekly check; AC is the mage (Zack 2026-11-27)
+# audit 2026-11-28: r1 Skulls upgrade: Griffy 2025-11-02 Sn28VbELcLw 00:13:15 (first runs on the warrior for the upgrade). Target 16 = AutoReview ratio.
+# audit 2026-11-28: r2 Dungeon Credits + Pearls 1 level each: no creator claim on those two; older Griffy (2022-09-17 iSC9tnCfe5g 00:04:35) pearls note is the W2 skull shop, not this. My read.
+# audit 2026-11-28: r3 Masterclass Drops over more candy: Griffy 2026-07-29 _maMoJLg6YE 01:50:18; bonuses list Griffy 2026-04-23 kD7KZ5zX6Ss 00:16:17 (crop evo, artifact chance, masterclass).
+# GAP: no creator claim on Killroy Dungeon Credits / Pearls upgrade
 ```
 <!-- GOAL:END -->
 

@@ -20,7 +20,7 @@ description: Menagerie: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: feeder
 goal: "Rank up the Menagerie (rank 6) to open its gates: plate cap +10, Breeding Crucible, Shiny OverLVs, Night Marina odds, Cooking T13"
-coverage: partial
+coverage: partial   # audit 2026-11-28: r1-r2 Pulse 2026-11-12 6sAjlzBW2sk; r3 already Pulse
 ladder:
   - {tier: 1, target: "Rank 6 -> 7 (needs 3 shells, have 0)", source: "Toolbox", date: "2026-11-27"}
   - {tier: 2, target: "Mission 6: Worship best waves 961 -> 1100", source: "Toolbox", date: "2026-11-27"}
@@ -38,6 +38,8 @@ tasks:
   - {kind: multiplier, do: "Buy cheapest boost (#4, Lv 6, 1.25K lumi) with the 6.49K on hand", stat: "boost", gain_pct: null, unblocks: [], source: "my_read", active_min: 1, wait_hr: null, cost: 1250, urgent: false}
   - {kind: unlock, do: "Push Worship waves 961 -> 1100 for Mission 6", stat: "mission", gain_pct: null, unblocks: ["shells"], source: "Toolbox", active_min: 20, wait_hr: null, cost: null, urgent: false}
 # feeds Cooking speed (account priority) via Cooking T13. Mission 6 depends on Worship (Bish drives it, Tacular runs totem waves).
+# audit 2026-11-28: r1 Rank 6 -> 7 shells: Pulse 2026-11-12 6sAjlzBW2sk 00:15:52 (Pink Jellyfish gives 7 shells, push coins).
+# audit 2026-11-28: r2 Worship best waves 1100: Pulse 2026-11-12 6sAjlzBW2sk 00:17:56 (good time for TD best waves now given low roast buff). 1100 target = game data.
 ```
 <!-- GOAL:END -->
 

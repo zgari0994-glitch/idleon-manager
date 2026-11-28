@@ -20,7 +20,7 @@ description: Saltlick: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: feeder            # Refinery Speed + Cooking Mastery lines feed other systems
 goal: "Max the 3 open Salt Lick lines, Refinery Speed first because Refinery is A-above-cooking (Griffy 2026-01-29)"
-coverage: partial
+coverage: partial   # audit 2026-11-28: r1-r3 no creator claim on salt lick levels; game data, order my_read
 ladder:
   - {tier: 1, target: "Explosive Salts (Refinery Speed) 76 -> 100", source: "Toolbox", date: "2026-11-27"}
   - {tier: 2, target: "Nullo Salt (Cooking Mastery) 35 -> 100", source: "Toolbox", date: "2026-11-27"}
@@ -35,6 +35,8 @@ stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
   - {kind: multiplier, do: "Level Explosive Salts when salts aren't reserved for Refinery", stat: "refinery speed", gain_pct: null, unblocks: [refinery], source: "Toolbox", active_min: 1, wait_hr: null, cost: null, urgent: false}
 # my read: rung order Refinery > Cooking Mastery > Damage, no creator order found
+# audit 2026-11-28: r1-r3 Explosive/Nullo/Purple salt upgrades: tags only have old undated Griffy salt-farming notes (iMPdXEXMj7g 00:31:18, gCL9dimuHPs 00:15:05), nothing on Salt Lick upgrade order. Targets 100/100/250 = my read (Toolbox max).
+# GAP: no creator Salt Lick upgrade order
 ```
 <!-- GOAL:END -->
 

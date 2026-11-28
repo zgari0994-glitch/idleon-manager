@@ -20,7 +20,7 @@ description: Death Note: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: feeder
 goal: "Push every mob to the next skull, closest first; kills feed damage, portals and Voidwalker"
-coverage: partial
+coverage: partial   # audit 2026-11-28: r1-r3 kill targets = game data, keep-leveling Griffy; order my_read
 ladder:
   - {tier: 1, target: "Gelatinous Cuboid 90% (102M left)", source: "Toolbox", date: "2026-11-27"}
   - {tier: 2, target: "Fire Spirit 83% (170M left)", source: "Toolbox", date: "2026-11-27"}
@@ -37,6 +37,8 @@ stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
   - {kind: multiplier, do: "Park a multikill AFK char on Gelatinous Cuboid", stat: "skull", gain_pct: null, unblocks: [], source: "my_read", active_min: 1, wait_hr: 24, cost: null, urgent: false}
 # ranks W1-W7: 300/220/280/220/200/240/195, minibosses 0. Griffy: Eclipse farming slow without big multikill.
+# audit 2026-11-28: r1-r3 (Cuboid, Fire Spirit, Soda/Worm/Crawler): Griffy 2026-07-26 RnnRamcdjQ0 00:17:19 keep leveling Death Note; Griffy 2025-11-14 4nwsLYYOjtI 00:28:10 multi-kill is the best mechanic; Griffy (undated) u5UdasU9IuA 11:58:49 100M = last bonus tier (10 pts), 250M cap gives nothing. Mob order by % done = my read.
+# GAP: no creator mob order for Death Note
 ```
 <!-- GOAL:END -->
 

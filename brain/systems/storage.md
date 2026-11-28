@@ -19,7 +19,7 @@ description: Storage: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: feeder
 goal: "Every storage chest and bag owned (46/50 chests); never lose loot to full storage"
-coverage: partial
+coverage: partial   # audit 2026-11-28: r1-r3 Griffy buy every bag/chest/stamp from shops
 ladder:
   - {tier: 1, target: "Inventory Bag D on every character missing it (Baba Yaga quest, Zack rule)", source: "AutoReview", date: "2026-11-28"}
   - {tier: 2, target: "Vendor bags: Loot Luggage + Rucksack Of Riches on characters missing them", source: "AutoReview", date: "2026-11-28"}
@@ -34,6 +34,9 @@ stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
   - {kind: qol, do: "Buy missing Loot Luggage from the vendor on each character that lacks it", stat: "slots", gain_pct: null, unblocks: [], source: "AutoReview", active_min: 5, wait_hr: null, cost: null, urgent: false}
 # GAP: 4th Anniversary Bag is limited/unbuyable now; which 4 chests are locked not named
+# audit 2026-11-28: r1 Bag D every character: Griffy 2024-04-27 25bteJumfjg 00:02:03 (inventory space S tier). Baba Yaga route = Zack rule.
+# audit 2026-11-28: r2 Vendor bags: Griffy 2025-10-31 Gkwf75q4NUk 00:44:04 (buy bags, stamps, storage in every shop, bags on every character).
+# audit 2026-11-28: r3 Storage chests 46 -> 50: same Griffy 2025-10-31 + Griffy 2022-08-25 9_xLy8t0MNA 00:13:18 (cheap, better than teleports).
 ```
 <!-- GOAL:END -->
 

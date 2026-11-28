@@ -19,7 +19,7 @@ description: Achievements: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: independent
 goal: "Clear the open AutoReview achievements for respawn, divinity and shop bonuses"
-coverage: partial
+coverage: partial   # audit 2026-11-28: r2 Pulse, r3 Griffy; r1 respawn pair = game data, order my_read
 ladder:
   - {tier: 1, target: "W1 Two-Time Savior + W2 Two Desserts (5% respawn each)", source: "Toolbox", date: "2026-11-27"}
   - {tier: 2, target: "W5 Legendary Wormhole (+10% divinity pts)", source: "Toolbox", date: "2026-11-27"}
@@ -34,6 +34,10 @@ stall: {pulls_no_progress: 3, eta_over_days: 60}
 tasks:
   - {kind: multiplier, do: "Do W1 Two-Time Savior and W2 Two Desserts", stat: "respawn", gain_pct: 5, unblocks: [], source: "Toolbox", active_min: null, wait_hr: null, cost: null, urgent: false}
 # parser gives a flat 420 list; lookup shows no done/total count. Requirements per achievement not in data.
+# audit 2026-11-28: r1 Two-Time Savior + Two Desserts: no creator claim on order; reward = game data (Toolbox), priority = my read.
+# audit 2026-11-28: r2 Legendary Wormhole +10% divinity pts: Pulse 2026-11-09 HBSm_S8tUEY 00:10:44.
+# audit 2026-11-28: r3 Sneaky Stealing: Griffy 2026-01-08 Rh_Oj08oB8A 00:21:32 (underground computer area); Griffy 2023-04-03 WsVRT090aPo 00:02:31 (run behind W5 merchant). Perfect Trade Deal: no claim.
+# GAP: no creator order for W1/W2 respawn achievements or Perfect Trade Deal
 ```
 <!-- GOAL:END -->
 
