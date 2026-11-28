@@ -56,7 +56,7 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 48 | obols | sourced | 0 | EVERY CHARACTER (own obol slots, Zack 2026-11-28); system unowned | per-character obol slots read as 0/3 filled (parser path wrong, not real); Efaunt obol achievement postponed p | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 49 | palette | partial | 0 | stastic"   # Gaming owner (data_map gaming) | color unlock condition, active slot count and black star source not in parser; Pulse's 8 placements not in our | Data: map from raw save, else in-game check |
 | 50 | poppy | partial | 0 | stopher"   # clickers job (Owl, Bubba, Poppy), Zack 2026-11-28 | pet Poppy drop source/odds unknown; kangaroo upgrade levels + fish balance not in lookup. | Data: map from raw save, else in-game check |
-| 51 | prayers | partial | 1 | every_character | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
+| 51 | prayers | partial | 0 | (unassigned) | no post-2022 creator on/off list; Unending 10h curse fan-only, verify in game | Source: newer Griffy/Pulse on/off list |
 | 52 | printer | partial | 0 | every character (own prints) | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 53 | quests | partial | 0 | UNASSIGNED | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 54 | royal_armory | partial | 0 | stastic | names of RGres0-34 + no creator buy order | Data: names from Toolbox RG static data if it has them; Source: Griffy/Pulse RA video |
