@@ -16,8 +16,8 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 7 | armor_sets | partial | 0 | stastic | (no gap logged) | Audited 2026-11-28 (group 3) |
 | 8 | basketball | none | 1 | UNASSIGNED | WAITING CREATOR: no creator coverage (Batch 3 search). | Data fixed 2026-11-28: highscores.minigameHighscores[name=hoops]. No owner needed (Zack 2026-11-28). |
 | 9 | bribes | sourced | 0 | stopher | (no gap logged) | Closed 2026-11-28: Flail is state 'available', price 99,999,999 coins vs 2.75e33 owned. Topher buys it NOW. |
-| 10 | bubba | partial | 1 | stopher | WAITING CREATOR: no full upgrade order / Megaflesh point (Batch 3 search). | Waiting on creator. Lead: Tango guide (Pulse Discord). Zack 2026-11-28: has Santa Snake; Santas_Little_Helper is a separate companion, ask. Pack: SUPADUPA_BUBBA bundle exists. |
-| 11 | cape_vine | partial | 1 | stachio | WAITING CREATOR: which cape gets the golden vine (Batch 3 search). | Waiting on creator. Lead: Pulse cape timestamps. Not deposited (8/23): Easter Egg Backpack, Giant Rose, Giant Violet, Giant Starflower, Dragonroll Mantlepiece, Beeg Egg, Bladed Rucksack, Lovely Balloon. Zack: has most, may lack 2026 ones. |
+| 10 | bubba | partial | 1 | stopher | WAITING CREATOR: no full upgrade order / Megaflesh point (Batch 3 search). | Waiting on creator. Lead: Tango guide (Pulse Discord). Santa Snake + Santas_Little_Helper owned (Zack 2026-11-28). |
+| 11 | cape_vine | partial | 1 | stachio | WAITING CREATOR: which cape gets the golden vine (Batch 3 search). | Waiting on creator. Lead: Pulse cape timestamps. All owned capes deposited; 8 not owned (Zack 2026-11-28). |
 | 12 | cards | partial | 0 | stronaut | (no gap logged) | Audited 2026-11-28 (group 1) |
 | 13 | clam_work | partial | 1 | sticles (split: Tachio AFK, Tastic active) | WAITING CREATOR: first-page buy order (Batch 3 search). | Waiting on creator. Zack 2026-11-28: 10M = the gamble cost to promote a worker to the next tier. Closed. |
 | 14 | colo_scores | partial | 0 | unassigned | ticket count not in parser; which golden foods drop where not in creator rows. | Data: map from raw save, else in-game check |
@@ -34,7 +34,7 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 26 | event_points_shop | partial | 0 | stotle | WAITING CREATOR: no Griffy/Pulse buy order beyond candles (web 2026-11-28: fan tier list only, gameslikefinder 2026-09-01). | Data closed 2026-11-28: _zack.web.eventShop. Reminder (Zack handles): spend event points at the event NPC. |
 | 27 | family_bonuses | partial | 0 | UNASSIGNED | family bonus formula per class not in model, so no "level X for +Y" ranking; Shaman/Beast Master/Bubonic have  | Data: map from raw save, else in-game check |
 | 28 | farming | partial | 0 | szemo | (no gap logged) | Audited 2026-11-28 (group 4) |
-| 29 | friend_bonuses | sourced | 0 | Zack | (no gap logged) | Closed 2026-11-28: Piggy not doubling, 3 slots read. Spearfish companion: phone save has no companion data (raw Pets only), so in-game or PC pull. |
+| 29 | friend_bonuses | sourced | 0 | Zack | (no gap logged) | Closed 2026-11-28: Piggy not doubling, 3 slots; Spearfish owned (Zack). |
 | 30 | gallery | partial | 1 | stachio | WAITING CREATOR: podium upgrade order rung 4 (Batch 3 search). | Waiting on creator. |
 | 31 | gaming | partial | 0 | stastic | (no gap logged) | Audited 2026-11-28 (group 1) |
 | 32 | gemshop | partial | 0 | stotle | (no gap logged) | Audited 2026-11-28 (group 4) |
@@ -46,7 +46,7 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 38 | lab_chips | partial | 0 | stocat | (no gap logged) | Audited 2026-11-28 (group 5) |
 | 39 | lab_jewels | partial | 0 | stocat | (no gap logged) | Audited 2026-11-28 (group 5) |
 | 40 | lab_mainframe | partial | 0 | stocat | (no gap logged) | Audited 2026-11-28 (group 2) |
-| 41 | meals | partial | 1 | szemo | WAITING CREATOR: Egg/Turkey speed meals after cannoli/giga chip. | T1-2 sourced Griffy/Pulse. Check: is the cauliflower meal ribbon T8+ (ribbons not in parser). |
+| 41 | meals | partial | 1 | szemo | WAITING CREATOR: Egg/Turkey speed meals after cannoli/giga chip. | T1-2 sourced Griffy/Pulse. Cauliflower ribbon T15 (Zack 2026-11-28), T18 in storage: place per rule (Yumi Peachring to T20 first). |
 | 42 | menagerie | partial | 0 | sticles | (no gap logged) | Audited 2026-11-28 (group 5) |
 | 43 | meritocracy | partial | 0 | stotle | WAITING CREATOR: no meritocracy pick order (Batch 3 search). | Data closed 2026-11-28: multi reads 1.2 (meritocracyMultBreakdown), 28 weekly options with selected flag in voteBallot.meritocracyBonuses. |
 | 44 | merits | partial | 0 | stronaut | WAITING CREATOR: last 3 merits only graded pre-W7 (Griffy 2025-04-29). | Waiting on creator. |
@@ -54,7 +54,7 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 46 | money | partial | 1 | stomatic | WAITING CREATOR: Baba Yaga / Slush money card priority (Batch 3 search). | Waiting on creator. |
 | 47 | npc_tokens | sourced | 0 | UNASSIGNED | (no gap logged) | Closed 2026-11-28: per-char quests read. Open: Bellows 4 on Cat, Bish, Matic; Djonnut 3 not started on Bish; Djonnut 1-3 not started on Topher. |
 | 48 | obols | sourced | 0 | EVERY CHARACTER (own obol slots, Zack 2026-11-28); system unowned | (no gap logged) | Closed 2026-11-28: live spec fixed to @<char>.obols.list|len, every character 21 filled (bad filter was the 0/3). Efaunt obol achievement still postponed. |
-| 49 | palette | partial | 0 | stastic"   # Gaming owner (data_map gaming) | WAITING CREATOR: Pulse's 8 placements not tagged. | Data 2026-11-28: 3 active, 9 leveled, 2 black stars. Black stars = research (Zack 2026-11-28, unverified). Color unlock: not in save, not found online; hover a locked color in Gaming > Palette. |
+| 49 | palette | partial | 0 | stastic"   # Gaming owner (data_map gaming) | WAITING CREATOR: Pulse's 8 placements not tagged. | Data 2026-11-28: 3 active, 9 leveled, 2 black stars. Black stars = research; colors unlock by chance from plants next to selected colors (Zack 2026-11-28). |
 | 50 | poppy | partial | 0 | stopher"   # clickers job (Owl, Bubba, Poppy), Zack 2026-11-28 | (no gap logged) | Closed 2026-11-28: Poppy comes from packs or shops (Zack). |
 | 51 | prayers | partial | 0 | (unassigned) | WAITING CREATOR: no post-2022 on/off list (Batch 3 search). | Waiting on creator. Unending Energy curse = max AFK 10h, confirmed from Toolbox game data 2026-11-28. No owner needed. |
 | 52 | printer | partial | 0 | every character (own prints) | (no gap logged) | Audited 2026-11-28 (group 5) |
@@ -86,12 +86,12 @@ Still in-game checks: anvil tab level (Anvil tab row), Santa's Little Helper (Ge
 
 ## Gap sweep 2026-11-28 (save 20261128T0256)
 Every gap left is WAITING CREATOR. Not gaps: the two lists below.
-### In-game checks (Zack, round 2 2026-11-28)
-- Spearfish companion owned? (phone save carries no companion data)
-- Santas_Little_Helper companion owned? (separate from Santa Snake)
-- cauliflower meal ribbon T8+?
-- palette: hover a locked color, what unlocks it
-- any of the 8 undeposited capes owned (row 11)
+### In-game checks answered (Zack 2026-11-28)
+- Spearfish companion: owned (friend slot) | Santas_Little_Helper: owned
+- cauliflower ribbon T15 (T8+ done); a T18 ribbon is in storage
+- palette colors unlock by chance from plants: unknown colors touching the selected ones
+- none of the 8 undeposited capes owned: all owned capes are deposited
+No in-game checks left.
 ### Reminders (Zack handles)
 - spend Advice Fish coins | spend event points
 ### Quests to finish
