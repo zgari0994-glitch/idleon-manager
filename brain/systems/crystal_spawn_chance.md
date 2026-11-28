@@ -22,8 +22,8 @@ role: feeder   # crystals -> drops/candy; Monolith farming
 goal: "Substantial crystal spawn chance + ~30x drop rate before farming the Monolith requirement"
 coverage: partial
 ladder:
-  - {tier: 1, target: "Lift the 3 low characters (Ticles, Naut, Tachio 0.674%) to the 1.46% the other 7 have", source: "my_read", date: "2026-11-28"}
-  - {tier: 2, target: "~30x drop rate + high crystal chance on the Monolith farmer", source: "Griffy", date: "2026-07-19"}   # old auto-draft claim
+  - {tier: 1, target: "Ticles, Naut, Tachio: check Non Predatory Loot Box points, Poop + Demon Genie equipped (doubled), picnic star talent; lift 0.674% to 1.46%", source: "Griffy (sources) + my_read (which is missing)", date: "2025-06-07"}   # yCkTzQzeLn8 00:03:35-00:03:53; YLtD_LcK9ZQ 00:01:15-00:03:49 (active kills only)
+  - {tier: 2, target: "Monolith farmer: ~30x drop rate + solid crystal chance (minimum ~10-15x)", source: "Griffy", date: "2026-11-07"}   # __0_dvPFI_E 00:28:35; older: 2026-07-19 auto-draft
 objective: {rung: 1, now: 3, target: 0, eta_days: null}   # characters below 1.46%
 check: {cadence: weekly, who: "unassigned", look_at: "characters[].crystalSpawnChance"}
 buffs: []
@@ -31,9 +31,12 @@ triggers:
   - {when: "all 10 non-Totle chars at 1.46%+", then: "rung 2"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {kind: routine, do: "Find what the 7 have that Ticles/Naut/Tachio lack (talent, star sign, or class bonus)", stat: "crystal %", gain_pct: 117, unblocks: [], source: "my_read", active_min: 5, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Ticles/Naut/Tachio in game: Non Predatory Loot Box, Poop + Demon Genie cards (doubled), picnic star talent", stat: "crystal %", gain_pct: 117, unblocks: [], source: "Griffy 2025-06-07 yCkTzQzeLn8 00:03:35 (sources) + my_read", active_min: 5, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Exalt the Crystalline stamp (2x: 64.2% -> 128%), run Choco Chip (75% crystal respawn) on the crystal farmer", stat: "crystal %", gain_pct: null, unblocks: [], source: "Griffy 2026-10-28 C2oiRVIpmq8 00:28:02; Griffy 2025-05-14 gLMTu-KUyX8 00:09:38", active_min: 5, wait_hr: null, cost: null, urgent: false}
 # my read: Totle 4.46% is the best crystal farmer. Griffy rates the daily-first-kill crystal merit F (2025-04-29).
-# gap: crystal chance breakdown per source not in parser.
+# Creator rule of thumb (Griffy 2024-10-06, 2025-12-08, 2026-10-28 C2oiRVIpmq8 00:31:23): crystal mobs hit hard; don't build crystal chance on a character that can't kill them. Crystals only spawn on active kills (Griffy 2023-05-08).
+# Fan (flag, skipped): gameslikefinder, DigitalTQ list the same sources.
+# GAP: crystal chance breakdown per source not in parser; which source the 3 low chars lack = in-game check. Owner unassigned (Zack 2026-11-28).
 ```
 <!-- GOAL:END -->
 
