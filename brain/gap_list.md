@@ -42,7 +42,7 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 34 | inventory | partial | 0 | stotle | carry bag tier per material not mapped (parser gives bag IDs, no names); slots 92-96 vs max unknown. | Data: map from raw save, else in-game check |
 | 35 | jelly_operator | partial | 0 | sticles | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 36 | killroy | partial | 0 | Tastic (warrior) / Tacular (archer) / Cat (mage), locked 2026-11-28 | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
-| 37 | lab_bonuses | my_read | 1 | stocat | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
+| 37 | lab_bonuses | partial | 1 | stocat | T2 order unsourced; Banking Fury unsourced (my read) | Source: find Griffy/Pulse T2 order + Banking Fury, else Zack decides |
 | 38 | lab_chips | partial | 0 | stocat | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 39 | lab_jewels | partial | 0 | stocat | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 40 | lab_mainframe | partial | 0 | stocat | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
