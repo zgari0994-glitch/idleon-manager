@@ -66,7 +66,7 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 58 | snail_mail | partial | 0 | stastic"   # Gaming owner | Snail Mail balance not in parser (gaming.envelopes = 0.05, meaning unknown). Cap: none per Zack 2026-11-28 (pa | Data: map from raw save, else in-game check |
 | 59 | spelunk | partial | 0 | stomatic | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 60 | stamps | partial | 0 | stopher | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
-| 61 | statues | partial | 1 | sticles | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
+| 61 | statues | partial | 0 | sticles | Kachow rule Griffy 2023 only; Onyx mechanics fan-only; 100K quest status unread | Data: read 100K quest state; Source: newer Griffy/Pulse |
 | 62 | storage | partial | 0 | stotle | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 63 | summoning | partial | 0 | stocat | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 64 | talents | partial | 0 | every character (own talents, Zack 2026-11-28) | no per-talent "below cap" list in lookup; super_talents batch 8 flags Topher + Totle reset candidates. | Audit: rungs without a dated creator source -> find one or mark my_read |

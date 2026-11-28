@@ -22,7 +22,7 @@ role: feeder
 goal: "Pull Kachow (Lv 27) up to the pack (240+) and keep every statue climbing; statues multiply damage, drop, skill power account-wide"
 coverage: partial
 ladder:
-  - {tier: 1, target: "Kachow 27 -> 240 (lowest statue by ~215 levels)", source: "my_read", date: "2026-11-27"}
+  - {tier: 1, target: "Kachow 27 -> Onyx: 100K statue quest pays 10,000 Kachow per character; deposit 20K to Onyx it first, hold the rest until deposit multipliers (Onyx count, Skinny 0 Cal) are up, then dump", source: "Griffy a027FWpMQbc @00:06:53-00:07:50", date: "2023-08-24"}
   - {tier: 2, target: "Startue Exp bubble 171 -> 240", source: "Toolbox", date: "2026-11-27"}
   - {tier: 3, target: "Onyx Lantern artifact 4 -> 7", source: "Toolbox", date: "2026-11-27"}
   - {tier: 4, target: "Statues 700-800 range via Double Ain't Nothing legend talent", source: "Pulse", date: "2026-09-25"}
@@ -33,13 +33,15 @@ buffs:
   - {source: "Meritocracy: all statues 1.5x", world: 0, owned: false, now: "not active", next: "vote when on ballot", owner: "Autistronaut"}
   - {source: "Smiley Statue (event shop)", world: 0, owned: false, now: 0, next: 1, owner: ""}
 triggers:
-  - {when: "Meritocracy statue bonus on the ballot", then: "vote it"}
+  - {when: "Meritocracy statue bonus on the ballot", then: "vote it (Pulse WlOf805X5uI @00:07:29, 2026-11-03)"}
   - {when: "drop rate >= 30x", then: "start Marble statue progression (Griffy 2026-11-07)"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {kind: multiplier, do: "Turn in Kachow statues first until it reaches 240", stat: "Kachow Lv", gain_pct: null, unblocks: [], source: "my_read", active_min: 2, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Check in game: is the 100K statue quest done? If not, finish it (10,000 Kachow per character)", stat: "Kachow", gain_pct: null, unblocks: [], source: "Griffy 2023-08-24", active_min: 3, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Deposit 20K Kachow to Onyx it, hold the rest until deposit multipliers are up", stat: "Kachow Lv", gain_pct: null, unblocks: [], source: "Griffy 2023-08-24", active_min: 2, wait_hr: null, cost: null, urgent: false}
   - {kind: multiplier, do: "Level Startue Exp bubble 171 -> 240", stat: "statue exp", gain_pct: null, unblocks: [], source: "Toolbox", active_min: 2, wait_hr: null, cost: null, urgent: false}
 # owner Ticles (Zack 2026-11-27); farmers (Bish, Tastic, Matic) keep their statue jobs on their own cards.
+# GAP: Kachow rule is Griffy 2023 only; Onyx 2x / +10% deposit is fan (DigitalTQ, gameslikefinder)
 # Tastic AFK line says "Dragon Statue 4 -> 150" but Dragon Statue is already Lv 187: AFK line is stale.
 ```
 <!-- GOAL:END -->
@@ -53,6 +55,8 @@ tasks:
 - Unlocks / is gated by :
 
 ## Creator rule of thumb (Griffy > Pulse = Nocturne; newest wins)
+- Kachow is extremely rare: get it from the 100K statue quest, Onyx with 20K, hold the rest for multiplied deposits (Griffy 2023-08-24).
+- Late-game benchmark is statues in the 800-900 range (Pulse 2026-11-10). Statue week is worth voting in Meritocracy (Pulse 2026-11-03).
 
 ## Plan
 - Now:
