@@ -1,0 +1,7 @@
+# Gap work queue (Zack 2026-11-28), pick up cold in a fresh thread
+Save at queue time: 20261128T0256. Rules: CLAUDE.md usage budget, one batch script per step, dry run, one commit at the end of each batch.
+
+Batch 1 (Data, ~8-12 calls): rows 6 anvil, 10 bubba, 14 colo, 27 family_bonuses, 34 inventory, 47 npc_tokens, 49 palette, 54 royal_armory, 57 shrines, 58 snail_mail + bug 48 obols (slots read 0/3, parser path wrong).
+  Method: find each value in raw save / tb_parsed (python queries, never read whole), add the path to model/data_map.yaml + GOAL now_path, else mark 'in-game check' with the exact screen. Show Zack a table (row, found path or not, value now) before committing.
+Batch 2 (Source + Audit, first pass ~3-5 calls): match every my_read / undated rung against the creator claims already tagged in sources/ (dated, Griffy > Pulse = Nocturne > Toolbox/wiki). Auto-resolve hits, list leftovers.
+Batch 3+ (leftovers, ~2-3 calls per system via web search): one system at a time, Zack picks the order. Fan sources flagged; no claim found = 'my read' + logged gap, Zack decides.

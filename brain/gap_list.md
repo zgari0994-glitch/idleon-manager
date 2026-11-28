@@ -1,6 +1,8 @@
 # GOAL gap list (Phase C finish 2026-11-28, save 20261128T0256)
 
 Every GOAL block with coverage partial/none/my_read, a my_read rung, or a logged `# gap:`. Skipped: guild_bonuses (Zack: guild ignored); cog_board (Zack: Toolbox optimizer, no creator guidance needed); class_kill_talents (merged).
+Zack 2026-11-28 picks: Data rows 6 10 14 27 34 47 49 54 57 58 + bug 48 first; then Source rows (find a creator claim) and Audit rows (find the dated source). Dropped: companions (ignored). Fixed: killroy owners. Resolved: weekly_boss. Kept: poppy (Poppy is still a live ballot/clicker task, only the odds gap is open).
+
 Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator claim, **Audit** = partial with no gap logged, **Zack decides**.
 
 | # | system | cov | my_read rungs | owner | gap | plan |
@@ -19,7 +21,6 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 12 | cards | partial | 0 | stronaut | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 13 | clam_work | partial | 1 | sticles | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
 | 14 | colo_scores | partial | 0 | unassigned | ticket count not in parser; which golden foods drop where not in creator rows. | Data: map from raw save, else in-game check |
-| 15 | companions | partial | 1 | unassigned | owned pets not in the pull at all (raw.data has no companion key; tournament matches/leaderboard empty, Gold d | Data: map from raw save, else in-game check; Source: find Griffy/Pulse, else Zack decides |
 | 16 | cooking | partial | 0 | szemo | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 17 | coral_reef | partial | 1 | stachio | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
 | 18 | crystal_spawn_chance | partial | 1 | unassigned | crystal chance breakdown per source not in parser. | Data: map from raw save, else in-game check; Source: find Griffy/Pulse, else Zack decides |
@@ -40,7 +41,7 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 33 | hat_rack | partial | 0 | UNASSIGNED | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 34 | inventory | partial | 0 | stotle | carry bag tier per material not mapped (parser gives bag IDs, no names); slots 92-96 vs max unknown. | Data: map from raw save, else in-game check |
 | 35 | jelly_operator | partial | 0 | sticles | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
-| 36 | killroy | partial | 0 | class of the week: szemo (warrior), stacular (archer), stocat (mage) | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
+| 36 | killroy | partial | 0 | Tastic (warrior) / Tacular (archer) / Cat (mage), locked 2026-11-28 | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 37 | lab_bonuses | my_read | 1 | stocat | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
 | 38 | lab_chips | partial | 0 | stocat | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 39 | lab_jewels | partial | 0 | stocat | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
@@ -71,7 +72,7 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 64 | talents | partial | 0 | every character (own talents, Zack 2026-11-28) | no per-talent "below cap" list in lookup; super_talents batch 8 flags Topher + Totle reset candidates. | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 65 | the_button | partial | 0 | sticles | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 66 | trapping | partial | 0 | stacular | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
-| 67 | weekly_boss | sourced | 0 | stastic | done-state (d_*) not read by Toolbox | Zack decides: keep daily line (current) or mark done by hand each week |
+| 67 | weekly_boss | sourced | 0 | stastic | done-state (d_*) not read by Toolbox | RESOLVED Zack 2026-11-28: no done-state needed; daily reminder on the runner card with both picks (5 Skulls + trophy run) |
 | 68 | world_bosses | partial | 0 | stastic | no kill flag in save; Pulse 2026-09-08 newest | Zack decides: in-game daily check is fine as is |
 | 69 | world_progress | partial | 0 | UNASSIGNED | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 70 | worship | partial | 3 | every_character | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
