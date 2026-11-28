@@ -35,7 +35,7 @@ triggers:
   - {when: "Pulse posts updated arcade tier list", then: "replace Griffy 2025 ladder"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Dump balls into Tab 1 talent points bonus", stat: "talent pts", gain_pct: null, unblocks: [], source: "Griffy", active_min: 2, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Dump balls into Tab 1 talent points bonus", stat: "talent pts", gain_pct: null, unblocks: [], source: "Griffy", active_min: 2, wait_hr: null, cost: null, urgent: false}
 # Base Damage (bonus 0, Lv 11) is Griffy F tier: stop buying it. Tier list is ~11 months old.
 # lookup shows "?" for every shop name (parser has bonusName/effect): lookup bug.
 ```

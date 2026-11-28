@@ -32,7 +32,7 @@ triggers:
   - {when: "ballot has feather + fish production", then: "push Owl hard that week"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Feather reset, then buy Shiny Feathers + the 5 cheap upgrades (all under 7e27, have 1.01e32)", stat: "all stat", gain_pct: null, unblocks: [], source: "Griffy 2026-09-21 KHuU392EW-4 00:49:43", active_min: 3, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Feather reset, then buy Shiny Feathers + the 5 cheap upgrades (all under 7e27, have 1.01e32)", stat: "all stat", gain_pct: null, unblocks: [], source: "Griffy 2026-09-21 KHuU392EW-4 00:49:43", active_min: 3, wait_hr: null, cost: null, urgent: false}
 # GAP: nextLvReq=0 in parser, so feathers needed per restart unknown
 ```
 <!-- GOAL:END -->

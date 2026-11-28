@@ -31,7 +31,7 @@ triggers:
   - {when: "a winning option boosts a goal system", then: "flag it on that system's owner card for the week"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Read the week's options, write pros/cons", stat: "weekly", gain_pct: null, unblocks: [], source: "Zack", active_min: 2, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Read the week's options, write pros/cons", stat: "weekly", gain_pct: null, unblocks: [], source: "Zack", active_min: 2, wait_hr: null, cost: null, urgent: false}
 # GAP: no Toolbox page mapped, no planner; "1.00x active" may be a parser default, verify in game
 ```
 <!-- GOAL:END -->

@@ -35,7 +35,7 @@ triggers:
   - {when: "legend points come up or are spendable", then: "full pick list from everything (tiers, goal chain, blockers), Zack 2026-11-27"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Next point: Inevitable Builder 3/3 (Construction slot, 2.5x faster)", stat: "construction", gain_pct: null, unblocks: [], source: "Pulse", active_min: 1, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Next point: Inevitable Builder 3/3 (Construction slot, 2.5x faster)", stat: "construction", gain_pct: null, unblocks: [], source: "Pulse", active_min: 1, wait_hr: null, cost: null, urgent: false}
 # Superb Gallerium is Pulse D: skip. Parser reads owned 58, spent 68, left -10: doesn't add up (needs fix).
 ```
 <!-- GOAL:END -->

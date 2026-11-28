@@ -31,9 +31,9 @@ buffs: []
 triggers: []
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Grind Nine Dart Finish (gets easier after a day or two; easier than Baller)", stat: "drop rate multi", gain_pct: 9, unblocks: [], source: "Pulse 2026-09-15 r43UqKC2axI 00:18:08", active_min: null, wait_hr: null, cost: null, urgent: false}
-  - {do: "Relic nametags: buy relic aquarium tags in W7 store, Cat hands them to Coral Cave Crab", stat: "nametag", gain_pct: null, unblocks: [], source: "Pulse 2026-09-04 ofuB4YV8gkM 00:08:48", active_min: null, wait_hr: null, cost: null, urgent: false}
-  - {do: "King of Food trophy (Picnic Stowaway daily quest, already working)", stat: "20% food effect", gain_pct: 20, unblocks: [], source: "AutoReview + Zack", active_min: null, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Grind Nine Dart Finish (gets easier after a day or two; easier than Baller)", stat: "drop rate multi", gain_pct: 9, unblocks: [], source: "Pulse 2026-09-15 r43UqKC2axI 00:18:08", active_min: null, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Relic nametags: buy relic aquarium tags in W7 store, Cat hands them to Coral Cave Crab", stat: "nametag", gain_pct: null, unblocks: [], source: "Pulse 2026-09-04 ofuB4YV8gkM 00:08:48", active_min: null, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "King of Food trophy (Picnic Stowaway daily quest, already working)", stat: "20% food effect", gain_pct: 20, unblocks: [], source: "AutoReview + Zack", active_min: null, wait_hr: null, cost: null, urgent: false}
 # Podium upgrade costs/order not in claims or parser = my read. Pulse: Yolk Master pet ($35) A tier, paid.
 ```
 <!-- GOAL:END -->

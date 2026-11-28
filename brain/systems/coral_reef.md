@@ -30,8 +30,8 @@ buffs: []
 triggers: []
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Check Coral Restoration (Red 10) is owned; if not it's the first coral buy", stat: "daily coral", gain_pct: 60, unblocks: [], source: "Griffy 2025-11-10 GIs09k2bhkY 00:12:52", active_min: 2, wait_hr: null, cost: null, urgent: false}
-  - {do: "Buy the 3 cheapest Coral Kid levels (1, 9, 121)", stat: "Divinity PTS / EXP", gain_pct: null, unblocks: [], source: "parser costs, my read", active_min: 2, wait_hr: null, cost: "1 / 9 / 121", urgent: false}
+  - {kind: routine, do: "Check Coral Restoration (Red 10) is owned; if not it's the first coral buy", stat: "daily coral", gain_pct: 60, unblocks: [], source: "Griffy 2025-11-10 GIs09k2bhkY 00:12:52", active_min: 2, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Buy the 3 cheapest Coral Kid levels (1, 9, 121)", stat: "Divinity PTS / EXP", gain_pct: null, unblocks: [], source: "parser costs, my read", active_min: 2, wait_hr: null, cost: "1 / 9 / 121", urgent: false}
 # Coral Kid cost currency isn't named in the parser (verify in game). Pulse 2026-09-25 rates Coral Restoration C tier vs Griffy "absolute must"; newer is Pulse but Griffy ranks higher; flagged for Zack.
 ```
 <!-- GOAL:END -->

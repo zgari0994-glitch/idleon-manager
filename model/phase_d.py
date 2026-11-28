@@ -189,6 +189,10 @@ def talent_name(i):
 
 # ---------- Guild (Toolbox needs the guild doc, the paste doesn't carry it) ----------
 def guild_lines():
+    return []   # Zack 2026-11-28: Guild not tracked (in his brother's guild)
+
+
+def _guild_lines_old():
     g = raw().get('Guild')
     g = json.loads(g) if isinstance(g, str) else g
     if not g: return ['  Guild: not in the raw save (not in a guild)']

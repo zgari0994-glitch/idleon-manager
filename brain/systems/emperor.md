@@ -32,8 +32,8 @@ buffs: []
 triggers: []
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Emperor fights on Cat: stand on the small platform next to the boss and auto (skulls bounce)", stat: "showdown", gain_pct: null, unblocks: [compass, grimoire, tesseract], source: "Griffy 2026-08-03 ypb7kpQov30 00:05:36 + Pulse 2026-10-31 6JgdYbiEKus 00:14:18", active_min: 5, wait_hr: null, cost: "1 attempt", urgent: false}
-  - {do: "Eat boost foods for the push (Cold Seekers, Midnight Cookies, Kebabs)", stat: "damage", gain_pct: null, unblocks: [], source: "Pulse 2026-10-31 6JgdYbiEKus 00:15:49", active_min: null, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Emperor fights on Cat: stand on the small platform next to the boss and auto (skulls bounce)", stat: "showdown", gain_pct: null, unblocks: [compass, grimoire, tesseract], source: "Griffy 2026-08-03 ypb7kpQov30 00:05:36 + Pulse 2026-10-31 6JgdYbiEKus 00:14:18", active_min: 5, wait_hr: null, cost: "1 attempt", urgent: false}
+  - {kind: routine, do: "Eat boost foods for the push (Cold Seekers, Midnight Cookies, Kebabs)", stat: "damage", gain_pct: null, unblocks: [], source: "Pulse 2026-10-31 6JgdYbiEKus 00:15:49", active_min: null, wait_hr: null, cost: null, urgent: false}
 # Owner = Cat per jobs.yaml (Zack 2026-11-25); lookup header still says Autistastic (stale owner map). Profile memory said Zemo does Emperor; jobs.yaml is newer.
 ```
 <!-- GOAL:END -->

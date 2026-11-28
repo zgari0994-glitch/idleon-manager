@@ -32,7 +32,7 @@ buffs:
 triggers: []
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Buy Kitchen Dream-mare, then cheapest open row the coins allow", stat: "meal speed", gain_pct: null, unblocks: [], source: "Griffy 2026-03-27 0qlwJ8Qm-4w 00:07:44", active_min: 3, wait_hr: null, cost: "1.22e32 coins", urgent: true}   # bank 1.62e33 covers it now
+  - {kind: multiplier, do: "Buy Kitchen Dream-mare, then cheapest open row the coins allow", stat: "meal speed", gain_pct: null, unblocks: [], source: "Griffy 2026-03-27 0qlwJ8Qm-4w 00:07:44", active_min: 3, wait_hr: null, cost: "1.22e32 coins", urgent: true}   # bank 1.62e33 covers it now
 # GAP: guild awnings (Pulse event shop) not in parser; guild is level 1 with every guild bonus at 0 (separate finding)
 ```
 <!-- GOAL:END -->

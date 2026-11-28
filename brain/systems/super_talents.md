@@ -33,9 +33,9 @@ triggers:
   - {when: "Lunarheim lore boss down", do: "+1 point on every character, spend per planner"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Topher: reset the Siege Breaker supers, re-super per DB list", stat: "DB kills", gain_pct: null, unblocks: [], source: "model/supertalents.py", active_min: 3, wait_hr: null, cost: null, urgent: false}
-  - {do: "Totle: reset Extra Bags (fight) and Happy Dude (skill), then spend", stat: "Maestro", gain_pct: null, unblocks: [], source: "model/supertalents.py", active_min: 3, wait_hr: null, cost: null, urgent: false}
-  - {do: "Tastic: super Brute Efficiency (skilling preset)", stat: "efficiency", gain_pct: null, unblocks: [], source: "Griffy+Pulse", active_min: 1, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Topher: reset the Siege Breaker supers, re-super per DB list", stat: "DB kills", gain_pct: null, unblocks: [], source: "model/supertalents.py", active_min: 3, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Totle: reset Extra Bags (fight) and Happy Dude (skill), then spend", stat: "Maestro", gain_pct: null, unblocks: [], source: "model/supertalents.py", active_min: 3, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Tastic: super Brute Efficiency (skilling preset)", stat: "efficiency", gain_pct: null, unblocks: [], source: "Griffy+Pulse", active_min: 1, wait_hr: null, cost: null, urgent: false}
 # Tachio holds 4+4 points: no sourced Beginner pick (held until next master class, Griffy). lookup.py has no super_talents system (gap).
 ```
 <!-- GOAL:END -->

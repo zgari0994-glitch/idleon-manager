@@ -36,7 +36,7 @@ triggers:
   - {when: "wave 14 reached on a totem", then: "souls obtainable there (Griffy 2026-10-28): add to soul cover on Bish"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "One proper push on Breezy Battle to wave 10", stat: "prayer unlocks", gain_pct: null, unblocks: [prayers, equinox, menagerie], source: "my_read", active_min: 15, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "One proper push on Breezy Battle to wave 10", stat: "prayer unlocks", gain_pct: null, unblocks: [prayers, equinox, menagerie], source: "my_read", active_min: 15, wait_hr: null, cost: null, urgent: false}
 # OWNER GAP: unassigned in jobs.yaml; needs Zack's pick
 ```
 <!-- GOAL:END -->

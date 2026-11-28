@@ -33,8 +33,8 @@ triggers:
   - {when: "a new bar tier is needed (anvil tab 4, Lustre set)", then: "raise its forge slot count"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Level Forge Stamp toward 240", stat: "forge cap", gain_pct: null, unblocks: [], source: "AutoReview", active_min: 2, wait_hr: null, cost: null, urgent: false}
-  - {do: "Check every character's thread/bar production in forge", stat: "bars", gain_pct: null, unblocks: [], source: "Griffy", active_min: 5, wait_hr: null, cost: null, urgent: false}   # GgGwaPlW90M 00:14:14
+  - {kind: multiplier, do: "Level Forge Stamp toward 240", stat: "forge cap", gain_pct: null, unblocks: [], source: "AutoReview", active_min: 2, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Check every character's thread/bar production in forge", stat: "bars", gain_pct: null, unblocks: [], source: "Griffy", active_min: 5, wait_hr: null, cost: null, urgent: false}   # GgGwaPlW90M 00:14:14
 # owner: none (Zack 2026-11-28, raised only when needed). gap: open gap 24 Siege Breaker forge AFK map; forge stamp cost not shown.
 ```
 <!-- GOAL:END -->

@@ -31,8 +31,8 @@ triggers:
   - {when: "Glacial Guard event appears", then: "do it now"}
 stall: {pulls_no_progress: 6, eta_over_days: 60}
 tasks:
-  - {do: "Each character: check own obol slots for upgrades/rerolls", stat: "drop rate", gain_pct: null, unblocks: [], source: "my_read", active_min: 3, wait_hr: null, cost: null, urgent: false}
-  - {do: "Sort the 116 loose obols: slot upgrades, trash junk", stat: "drop rate", gain_pct: null, unblocks: [], source: "my_read", active_min: 10, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Each character: check own obol slots for upgrades/rerolls", stat: "drop rate", gain_pct: null, unblocks: [], source: "my_read", active_min: 3, wait_hr: null, cost: null, urgent: false}
+  - {kind: qol, do: "Sort the 116 loose obols: slot upgrades, trash junk", stat: "drop rate", gain_pct: null, unblocks: [], source: "my_read", active_min: 10, wait_hr: null, cost: null, urgent: false}
 # gap: per-character obol slots read as 0/3 filled (parser path wrong, not real); Efaunt obol achievement postponed per Griffy.
 ```
 <!-- GOAL:END -->

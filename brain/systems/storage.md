@@ -32,7 +32,7 @@ triggers:
   - {when: "storage tight", then: "dump cereal/butterflies first, easy to re-farm (Griffy 2026-10-28)"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Buy missing Loot Luggage from the vendor on each character that lacks it", stat: "slots", gain_pct: null, unblocks: [], source: "AutoReview", active_min: 5, wait_hr: null, cost: null, urgent: false}
+  - {kind: qol, do: "Buy missing Loot Luggage from the vendor on each character that lacks it", stat: "slots", gain_pct: null, unblocks: [], source: "AutoReview", active_min: 5, wait_hr: null, cost: null, urgent: false}
 # GAP: 4th Anniversary Bag is limited/unbuyable now; which 4 chests are locked not named
 ```
 <!-- GOAL:END -->

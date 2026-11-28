@@ -31,7 +31,7 @@ triggers:
   - {when: "Total Divinity LV hits a gated upgrade's requirement", do: "add it to the buy list"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Buy Blessing max +4 (93.8M Div PTS) and volcano link (34.5M), then God Rank Class EXP (396M) (my read order)", stat: "divinity", gain_pct: null, unblocks: [], source: "my_read + Pulse 2026-10-13 PnEVVlBrUdQ", active_min: 3, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Buy Blessing max +4 (93.8M Div PTS) and volcano link (34.5M), then God Rank Class EXP (396M) (my read order)", stat: "divinity", gain_pct: null, unblocks: [], source: "my_read + Pulse 2026-10-13 PnEVVlBrUdQ", active_min: 3, wait_hr: null, cost: null, urgent: false}
 # Data lives at coralReef.coralKidUpgrades, but data_map.yaml points divinity_coral_kid at divinity (lookup shows divinity data). Griffy: Coral Kid makes divinity endgame relevant (2026-01-29), amplifies Arctis (2026-07-19).
 ```
 <!-- GOAL:END -->

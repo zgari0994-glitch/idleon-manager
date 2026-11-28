@@ -29,7 +29,7 @@ buffs: []   # minigame, low priority
 triggers: []
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "In game: check spendable hoops points; spend on Class EXP (3) and Damage (8)", stat: "class exp / dmg", gain_pct: null, unblocks: [], source: "my_read", active_min: 2, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "In game: check spendable hoops points; spend on Class EXP (3) and Damage (8)", stat: "class exp / dmg", gain_pct: null, unblocks: [], source: "my_read", active_min: 2, wait_hr: null, cost: null, urgent: false}
 # gap: no creator coverage; spendable points (vs 317 total) not in parser; data_map basketball path null (real: highscores.minigameHighscores).
 ```
 <!-- GOAL:END -->

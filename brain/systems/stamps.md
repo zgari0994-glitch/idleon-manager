@@ -35,7 +35,7 @@ triggers:
   - {when: "Ladle hits 180", then: "tell cooking owner, re-rank new-recipe speed"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Level Ladle stamp toward 180 if materials not reserved", stat: "cooking", gain_pct: null, unblocks: [cooking], source: "Toolbox", active_min: 2, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Level Ladle stamp toward 180 if materials not reserved", stat: "cooking", gain_pct: null, unblocks: [cooking], source: "Toolbox", active_min: 2, wait_hr: null, cost: null, urgent: false}
 ```
 <!-- GOAL:END -->
 

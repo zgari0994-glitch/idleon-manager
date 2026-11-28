@@ -35,7 +35,7 @@ triggers:
   - {when: "sample size buff gained", then: "resample top refinery mats"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Resample refinery monster drops on Wind Walker", stat: "refinery mats", gain_pct: null, unblocks: [refinery], source: "Griffy", active_min: 5, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Resample refinery monster drops on Wind Walker", stat: "refinery mats", gain_pct: null, unblocks: [refinery], source: "Griffy", active_min: 5, wait_hr: null, cost: null, urgent: false}
 # The Print timing question (checklist) not answered yet
 ```
 <!-- GOAL:END -->

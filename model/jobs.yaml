@@ -170,22 +170,22 @@ every_character:   # Zack 2026-11-19: systems every character considers in its o
 unassigned:
 
 active_tasks:   # Scorer candidates (model/score.py). Ids named in brain/plans.yaml show as Zack's plan instead. owner auto = jobs.yaml owner of the section. importance 1 = top. minutes = rough session length. Quick win = <= 15 min.
-  - {id: quicc_brew, owner: Autistocat, task: "Quicc cauldron brew speed is 0 (697M/716M): put a brewer on it.", importance: 1, minutes: 5, src: "Toolbox 20261127T2212"}
+  - {id: quicc_brew, kind: multiplier, owner: Autistocat, task: "Quicc cauldron brew speed is 0 (697M/716M): put a brewer on it.", importance: 1, minutes: 5, src: "Toolbox 20261127T2212"}
   - {id: cranium, owner: Autistocat, daily: false, section: Bubbles, task: "Cranium Cooking on the Wurms. Only on big alchemy days, not every day.", importance: 1, minutes: 480, notes: ["Disconnect Viaduct of the Gods in Lab", "Move sigil char to a liquid", "Cauldron pts -> W7 bubble rolls"], src: zack}
-  - {id: statues_es, owner: Autistabish, section: Statues, task: "Statues: Box at Penguins, then Seesaw at Cryosnakes, 25 -> 40.", importance: 2, minutes: 60, src: "AutoReview statue table"}
-  - {id: dk_crystals, owner: Autistomatic, section: Statues, task: "Farm DK crystals at the Minichiefs for the Essence statue, 2 -> 40.", importance: 2, minutes: 60, src: "AutoReview statue table"}
+  - {id: statues_es, kind: multiplier, owner: Autistabish, section: Statues, task: "Statues: Box at Penguins, then Seesaw at Cryosnakes, 25 -> 40.", importance: 2, minutes: 60, src: "AutoReview statue table"}
+  - {id: dk_crystals, kind: multiplier, owner: Autistomatic, section: Statues, task: "Farm DK crystals at the Minichiefs for the Essence statue, 2 -> 40.", importance: 2, minutes: 60, src: "AutoReview statue table"}
   - {id: greenstacks, owner: Autistotle, section: Greenstacks, task: "Greenstack runs on the closest items (use candy and skips).", importance: 3, minutes: 30, src: zack}
   - {id: observations, owner: Autistotle, section: Research, task: "Use the daily Research observation rolls.", importance: 2, minutes: 10, src: zack}
   - {id: achievements, owner: Autistopher, section: Achievements, task: "Knock out the easiest open achievements.", importance: 3, minutes: 30, src: zack}
-  - {id: crayon_crops, owner: Autiszemo, section: Farming, task: "Discover new crop types (125 now). Each one boosts shiny rate, about double at 330, and 200 finishes a Menagerie mission.", importance: 1, minutes: 20, src: "AutoReview Shiny Rate sources + Menagerie"}
+  - {id: crayon_crops, kind: multiplier, owner: Autiszemo, section: Farming, task: "Discover new crop types (125 now). Each one boosts shiny rate, about double at 330, and 200 finishes a Menagerie mission.", importance: 1, minutes: 20, src: "AutoReview Shiny Rate sources + Menagerie"}
   - {id: bag_sweep, owner: "best-DR RG", task: "Bag sweep: farm each missing bag once, store it, every character pulls one.", importance: 3, minutes: 45, src: zack}
-  - {id: green_mush, owner: Autistachio, task: "Kill 1M Green Mushrooms for the W2 weekly boss.", importance: 3, minutes: 240, src: AutoReview}
-  - {id: m_equinox, owner: auto, section: Equinox, slot: morning, task: "Spend the Equinox bar whenever you pass the PC.", importance: 3, minutes: 2, src: "Toolbox Equinox"}
-  - {id: m_arcade, owner: auto, section: Arcade, slot: morning, task: "Claim Arcade balls a couple of times (the bank caps).", importance: 2, minutes: 2, src: "Toolbox Arcade"}
-  - {id: m_gaming, owner: auto, section: Gaming, slot: morning, task: "Harvest the gaming garden every few hours (sprouts stop at 20).", importance: 2, minutes: 3, src: "Toolbox Gaming"}
-  - {id: m_hole, owner: auto, section: The Hole, slot: morning, task: "Check the Hole study timers and bump each level as it comes ready.", importance: 2, minutes: 3, src: "Toolbox Hole"}
-  - {id: m_owl, owner: auto, section: Owl, slot: morning, task: "Clickers: buy Owl, Bubba and Poppy upgrades as feathers stack up.", importance: 1, minutes: 3, src: "Toolbox Owl"}
-  - {id: m_prayers, owner: every character, section: Prayers, slot: morning, task: "Set prayers to what each character is doing today (AFK vs active).", importance: 1, minutes: 3, src: "zack: prayers stay fluid per task"}
+  - {id: green_mush, kind: routine, owner: Autistachio, task: "Kill 1M Green Mushrooms for the W2 weekly boss.", importance: 3, minutes: 240, src: AutoReview}
+  - {id: m_equinox, kind: routine, owner: auto, section: Equinox, slot: morning, task: "Spend the Equinox bar whenever you pass the PC.", importance: 3, minutes: 2, src: "Toolbox Equinox"}
+  - {id: m_arcade, kind: routine, owner: auto, section: Arcade, slot: morning, task: "Claim Arcade balls a couple of times (the bank caps).", importance: 2, minutes: 2, src: "Toolbox Arcade"}
+  - {id: m_gaming, kind: routine, owner: auto, section: Gaming, slot: morning, task: "Harvest the gaming garden every few hours (sprouts stop at 20).", importance: 2, minutes: 3, src: "Toolbox Gaming"}
+  - {id: m_hole, kind: routine, owner: auto, section: The Hole, slot: morning, task: "Check the Hole study timers and bump each level as it comes ready.", importance: 2, minutes: 3, src: "Toolbox Hole"}
+  - {id: m_owl, kind: routine, owner: auto, section: Owl, slot: morning, task: "Clickers: buy Owl, Bubba and Poppy upgrades as feathers stack up.", importance: 1, minutes: 3, src: "Toolbox Owl"}
+  - {id: m_prayers, kind: routine, owner: every character, section: Prayers, slot: morning, task: "Set prayers to what each character is doing today (AFK vs active).", importance: 1, minutes: 3, src: "zack: prayers stay fluid per task"}
   - {id: prints_redo, owner: Autistomatic, section: Sampling, task: "Redo all prints. Royal Sampler stays on for now (your call).", importance: 3, minutes: 20, src: zack}
 
 masterclass:   # Zack 2026-11-27: only these characters can push their masterclass system (all behind). Each works it daily and checks tier/state vs the account.

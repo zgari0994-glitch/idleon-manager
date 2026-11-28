@@ -34,7 +34,7 @@ triggers:
   - {when: "DR >= 30x", then: "start Marble statue progression (statues owner)"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Farm Crystal Glunko card (shared with cards rung 3)", stat: "drop rate", gain_pct: null, unblocks: [cards, statues], source: "Pulse", active_min: 5, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Farm Crystal Glunko card (shared with cards rung 3)", stat: "drop rate", gain_pct: null, unblocks: [cards, statues], source: "Pulse", active_min: 5, wait_hr: null, cost: null, urgent: false}
 # OWNER GAP; gaps 26 + 28 open; AutoReview "(0 -> 7)" means card stars 0 of 7 tiers
 ```
 <!-- GOAL:END -->

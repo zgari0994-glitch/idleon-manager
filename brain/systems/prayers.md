@@ -33,7 +33,7 @@ triggers:
   - {when: "worship unlocks a prayer", then: "add it to the on/off list"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Level Unending Energy to 50", stat: "AFK", gain_pct: null, unblocks: [], source: "Toolbox", active_min: 1, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Level Unending Energy to 50", stat: "AFK", gain_pct: null, unblocks: [], source: "Toolbox", active_min: 1, wait_hr: null, cost: null, urgent: false}
 # OWNER GAP: unassigned in jobs.yaml
 ```
 <!-- GOAL:END -->

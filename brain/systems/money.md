@@ -35,7 +35,7 @@ triggers:
   - {when: "Luminous Menagerie patch cost known", then: "set coin target to it"}
 stall: {pulls_no_progress: 4, eta_over_days: 30}
 tasks:
-  - {do: "In-game: check Bling Pendant / Corsair / Rumble chip / Golden Bread / Draw Breaker on Matic", stat: "monster cash", gain_pct: null, unblocks: [], source: "Pulse 2026-08-02..11-11", active_min: 5, wait_hr: null, cost: null, urgent: false}
-  - {do: "AFK Matic on final map Pufferfins with the money setup", stat: "coins", gain_pct: null, unblocks: [], source: "Pulse 2026-10-31", active_min: 2, wait_hr: 24, cost: null, urgent: false}
+  - {kind: routine, do: "In-game: check Bling Pendant / Corsair / Rumble chip / Golden Bread / Draw Breaker on Matic", stat: "monster cash", gain_pct: null, unblocks: [], source: "Pulse 2026-08-02..11-11", active_min: 5, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "AFK Matic on final map Pufferfins with the money setup", stat: "coins", gain_pct: null, unblocks: [], source: "Pulse 2026-10-31", active_min: 2, wait_hr: 24, cost: null, urgent: false}
 ```
 <!-- GOAL:END -->

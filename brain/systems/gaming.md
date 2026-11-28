@@ -42,9 +42,9 @@ triggers:
   - {when: "Nugget event week", then: "push nuggets"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Daily: log book, sprinkler, snail, mutate after harvest", stat: "bits", gain_pct: null, unblocks: [], source: "Griffy 2023-11-20 + 2026-02-06", active_min: 3, wait_hr: null, cost: null, urgent: false}
-  - {do: "Alternate Sprout Speed / Sprout Value buys", stat: "bits/hr", gain_pct: null, unblocks: [], source: "Pulse 2026-11-07; Griffy 2026-10-16", active_min: 2, wait_hr: null, cost: null, urgent: false}
-  - {do: "Buy the cheapest of Autumn Squirrel / Elegant Seashell / Snail", stat: "bits", gain_pct: null, unblocks: [], source: "Griffy 2026-11-07", active_min: 1, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Daily: log book, sprinkler, snail, mutate after harvest", stat: "bits", gain_pct: null, unblocks: [], source: "Griffy 2023-11-20 + 2026-02-06", active_min: 3, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Alternate Sprout Speed / Sprout Value buys", stat: "bits/hr", gain_pct: null, unblocks: [], source: "Pulse 2026-11-07; Griffy 2026-10-16", active_min: 2, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Buy the cheapest of Autumn Squirrel / Elegant Seashell / Snail", stat: "bits", gain_pct: null, unblocks: [], source: "Griffy 2026-11-07", active_min: 1, wait_hr: null, cost: null, urgent: false}
 ```
 <!-- GOAL:END -->
 

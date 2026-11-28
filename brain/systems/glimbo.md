@@ -30,8 +30,8 @@ buffs: []
 triggers: []
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Do every cheap Glimbo trade you can afford, except items reserved (Dreadnought+, candy)", stat: "trades / vault max", gain_pct: null, unblocks: [vault], source: "Pulse 2026-11-16 glvAam8Mol8 00:04:53", active_min: 5, wait_hr: null, cost: null, urgent: false}
-  - {do: "Don't craft 24 HR candies for Glimbo", stat: null, gain_pct: null, unblocks: [], source: "Griffy 2026-07-29 _maMoJLg6YE 01:51:21", active_min: null, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Do every cheap Glimbo trade you can afford, except items reserved (Dreadnought+, candy)", stat: "trades / vault max", gain_pct: null, unblocks: [vault], source: "Pulse 2026-11-16 glvAam8Mol8 00:04:53", active_min: 5, wait_hr: null, cost: null, urgent: false}
+  - {kind: qol, do: "Don't craft 24 HR candies for Glimbo", stat: null, gain_pct: null, unblocks: [], source: "Griffy 2026-07-29 _maMoJLg6YE 01:51:21", active_min: null, wait_hr: null, cost: null, urgent: false}
 # Pulse S tier: Glimbo VIP pass (+2 vault max per trade) and 1 point in Glimbo Insider. Dreadnought Captain makes prices 5x cheaper (Griffy 2026-07-19). Owned item counts not joined to the trade list = gap.
 ```
 <!-- GOAL:END -->

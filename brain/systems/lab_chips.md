@@ -33,7 +33,7 @@ triggers:
   - {when: "a missing chip enters rotation", then: "buy it that week; it takes a long time to come back (Griffy)"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Check which missing chip is in rotation and stock its mats", stat: "lab", gain_pct: null, unblocks: [], source: "Griffy", active_min: 2, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Check which missing chip is in rotation and stock its mats", stat: "lab", gain_pct: null, unblocks: [], source: "Griffy", active_min: 2, wait_hr: null, cost: null, urgent: false}
 # GAP: which missing chips are worth slotting is unsourced; rotation index -> chip name mapping is my read, verify in game
 ```
 <!-- GOAL:END -->

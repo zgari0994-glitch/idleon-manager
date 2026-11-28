@@ -35,7 +35,7 @@ triggers:
   - {when: "a W7 map gate blocks spelunking", then: "Law 1: map push becomes the blocker"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Confirm current W7 map in game and whether Litterfish is reached", stat: "unlock", gain_pct: null, unblocks: [spelunk, glimbo, research], source: "Griffy 2026-04-23 kD7KZ5zX6Ss 00:26:02", active_min: 1, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Confirm current W7 map in game and whether Litterfish is reached", stat: "unlock", gain_pct: null, unblocks: [spelunk, glimbo, research], source: "Griffy 2026-04-23 kD7KZ5zX6Ss 00:26:02", active_min: 1, wait_hr: null, cost: null, urgent: false}
 # Old auto draft had Blood Marrow 291->294 as 'now'; that's an AutoReview talent line, not map progress (removed).
 # Pinchy = reference only, owned by no one. gap: W7 map progress not in parser; owner unassigned.
 ```

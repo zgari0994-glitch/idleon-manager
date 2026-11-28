@@ -36,7 +36,7 @@ triggers:
   - {when: "Bob Joe Pickle count hits 100", then: "do the Equinox unlock (Zack 2026-11-21)"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Work the next dream (29 / 32 per AutoReview) and buy Laboratory Fuse when the bar fills", stat: "equinox", gain_pct: null, unblocks: ["lab_bonuses"], source: "AutoReview", active_min: 5, wait_hr: 2, cost: null, urgent: false}
+  - {kind: multiplier, do: "Work the next dream (29 / 32 per AutoReview) and buy Laboratory Fuse when the bar fills", stat: "equinox", gain_pct: null, unblocks: ["lab_bonuses"], source: "AutoReview", active_min: 5, wait_hr: 2, cost: null, urgent: false}
 # GAP 39 open (Breezy Battle 10 + Citric Conflict 28 push plan, worship 500+); ladle count needed at once not in parser
 ```
 <!-- GOAL:END -->

@@ -32,7 +32,7 @@ triggers:
   - {when: "new companion token", then: "spend on highest-tier unowned pet"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Find a data source for owned pets (Toolbox companions page / separate companion doc)", stat: "data", gain_pct: null, unblocks: [], source: "my_read", active_min: 5, wait_hr: null, cost: null, urgent: false}
+  - {kind: qol, do: "Find a data source for owned pets (Toolbox companions page / separate companion doc)", stat: "data", gain_pct: null, unblocks: [], source: "my_read", active_min: 5, wait_hr: null, cost: null, urgent: false}
 # gap: owned pets not in the pull at all (raw.data has no companion key; tournament matches/leaderboard empty, Gold division day 283).
 ```
 <!-- GOAL:END -->

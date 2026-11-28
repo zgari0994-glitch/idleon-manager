@@ -33,7 +33,7 @@ triggers:
   - {when: "a blessing hits 100", then: "move points to the next lowest rung deity"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Low offering + pray until high offering is 100%", stat: "divinity points", gain_pct: null, unblocks: [], source: "Toolbox", active_min: 1, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Low offering + pray until high offering is 100%", stat: "divinity points", gain_pct: null, unblocks: [], source: "Toolbox", active_min: 1, wait_hr: null, cost: null, urgent: false}
 ```
 <!-- GOAL:END -->
 

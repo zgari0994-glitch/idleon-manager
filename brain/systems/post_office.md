@@ -31,8 +31,8 @@ triggers:
   - {when: "a character has PO points", do: "spend on the lowest rung box on their card"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Potion Package to 400 on Tacular, Matic, Naut, Topher, Tachio", stat: "Cranium duration", gain_pct: null, unblocks: [], source: "Griffy 2025-06-07 yCkTzQzeLn8", active_min: 2, wait_hr: null, cost: null, urgent: false}
-  - {do: "Allocate fishing boxes before taking fishing print samples", stat: "prints", gain_pct: null, unblocks: [], source: "Griffy 2026-03-27 0qlwJ8Qm-4w", active_min: 1, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Potion Package to 400 on Tacular, Matic, Naut, Topher, Tachio", stat: "Cranium duration", gain_pct: null, unblocks: [], source: "Griffy 2025-06-07 yCkTzQzeLn8", active_min: 2, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Allocate fishing boxes before taking fishing print samples", stat: "prints", gain_pct: null, unblocks: [], source: "Griffy 2026-03-27 0qlwJ8Qm-4w", active_min: 1, wait_hr: null, cost: null, urgent: false}
 # Owner: every character, flag only (Zack 2026-11-28). Ladder kept as reference if he asks. Griffy skip: PO reset (event drop).
 ```
 <!-- GOAL:END -->

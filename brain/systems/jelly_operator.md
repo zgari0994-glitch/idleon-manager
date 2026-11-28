@@ -33,7 +33,7 @@ triggers:
   - {when: "Research level rises (Totle)", then: "re-check which jelly locks opened"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Buy Organelle Cell Cultivation now, then cheapest OK upgrades (Cell Biology 840K, Bloodletting I 1.07M, Daily Transfusion 7/20 1.53M)", stat: "bloodcells", gain_pct: null, unblocks: [], source: "Toolbox", active_min: 2, wait_hr: null, cost: "314K", urgent: true}
+  - {kind: routine, do: "Buy Organelle Cell Cultivation now, then cheapest OK upgrades (Cell Biology 840K, Bloodletting I 1.07M, Daily Transfusion 7/20 1.53M)", stat: "bloodcells", gain_pct: null, unblocks: [], source: "Toolbox", active_min: 2, wait_hr: null, cost: "314K", urgent: true}
 # GAP 18 (Pink Jellyfish unlock) + 21 (unlock plan) still open; no creator upgrade order, cheapest-first is my read
 ```
 <!-- GOAL:END -->

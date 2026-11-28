@@ -30,7 +30,7 @@ triggers:
   - {when: "highest alchemy level rises", then: "buy the new P2W level (minor, low score)"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Buy a 90% Bargain Tag + Dense Water daily, spend most liquid each day", stat: "alchemy", gain_pct: null, unblocks: ["alchemy_bubbles"], source: "Griffy 2026-11-07 __0_dvPFI_E 24:41", active_min: 1, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Buy a 90% Bargain Tag + Dense Water daily, spend most liquid each day", stat: "alchemy", gain_pct: null, unblocks: ["alchemy_bubbles"], source: "Griffy 2026-11-07 __0_dvPFI_E 24:41", active_min: 1, wait_hr: null, cost: null, urgent: false}
 ```
 <!-- GOAL:END -->
 

@@ -31,7 +31,7 @@ triggers:
   - {when: "all 10 non-Totle chars at 1.46%+", then: "rung 2"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Find what the 7 have that Ticles/Naut/Tachio lack (talent, star sign, or class bonus)", stat: "crystal %", gain_pct: 117, unblocks: [], source: "my_read", active_min: 5, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Find what the 7 have that Ticles/Naut/Tachio lack (talent, star sign, or class bonus)", stat: "crystal %", gain_pct: 117, unblocks: [], source: "my_read", active_min: 5, wait_hr: null, cost: null, urgent: false}
 # my read: Totle 4.46% is the best crystal farmer. Griffy rates the daily-first-kill crystal merit F (2025-04-29).
 # gap: crystal chance breakdown per source not in parser.
 ```

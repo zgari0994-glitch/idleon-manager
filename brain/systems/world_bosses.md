@@ -31,7 +31,7 @@ buffs: []
 triggers: []
 stall: {pulls_no_progress: 6, eta_over_days: 90}
 tasks:
-  - {do: "Daily world boss in a max party", stat: "loot", gain_pct: null, unblocks: ["tome"], source: "Pulse", active_min: 5, wait_hr: 24, cost: null, urgent: false}
+  - {kind: routine, do: "Daily world boss in a max party", stat: "loot", gain_pct: null, unblocks: ["tome"], source: "Pulse", active_min: 5, wait_hr: 24, cost: null, urgent: false}
 # gap: no kill/daily flag in the save (BossInfo = difficulty/hp/defence only, Toolbox speedrun.ts); no Griffy claim newer than Pulse 2026-09-08.
 ```
 <!-- GOAL:END -->

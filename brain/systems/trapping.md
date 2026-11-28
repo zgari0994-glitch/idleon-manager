@@ -34,7 +34,7 @@ triggers:
   - {when: "vial critter cost covered", then: "Cat levels the vial (feed alchemy_vials)"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Put Nature traps on every character missing one", stat: "critter gain", gain_pct: null, unblocks: [alchemy_vials, anvil], source: "Griffy", active_min: 10, wait_hr: 24, cost: null, urgent: false}
+  - {kind: multiplier, do: "Put Nature traps on every character missing one", stat: "critter gain", gain_pct: null, unblocks: [alchemy_vials, anvil], source: "Griffy", active_min: 10, wait_hr: 24, cost: null, urgent: false}
 # GAP 32: worth-it + Trapper Drone auto-grab unsourced; Autistotle shows 8 -> 0 traps in AutoReview
 ```
 <!-- GOAL:END -->

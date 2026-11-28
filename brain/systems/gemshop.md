@@ -32,7 +32,7 @@ triggers:
   - {when: "gems >= next rung price", then: "buy it, next rung"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Buy the next sample slot", stat: "print samples", gain_pct: null, unblocks: [printer], source: "Griffy", active_min: 1, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Buy the next sample slot", stat: "print samples", gain_pct: null, unblocks: [printer], source: "Griffy", active_min: 1, wait_hr: null, cost: null, urgent: false}
 # Skip: 6-star card offers (880 gems) too pricey for F2P (Griffy 2026-10-28)
 ```
 <!-- GOAL:END -->

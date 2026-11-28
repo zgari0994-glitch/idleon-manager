@@ -34,7 +34,7 @@ triggers:
   - {when: "a set completes", then: "next set by bonus vs main goal (Prehistoric first if W7 skills on POW chain)"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Craft/farm the cheapest missing part of the lowest open rung", stat: "set bonus", gain_pct: null, unblocks: [], source: "Griffy", active_min: 10, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Craft/farm the cheapest missing part of the lowest open rung", stat: "set bonus", gain_pct: null, unblocks: [], source: "Griffy", active_min: 10, wait_hr: null, cost: null, urgent: false}
 # Zack rollout item "anvil + armor": anvil block still missing (nothing bucket)
 ```
 <!-- GOAL:END -->

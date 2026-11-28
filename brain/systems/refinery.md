@@ -33,7 +33,7 @@ triggers:
   - {when: "gear craft needs salts", then: "hold refining that salt until crafted"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Set auto-refine: Red off, Green off, Purple off; cover the Orange deficit first (largest)", stat: "salts", gain_pct: null, unblocks: ["armor_sets"], source: "Griffy 2026-10-04 N5yJ4-tZLbY 19:26", active_min: 2, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Set auto-refine: Red off, Green off, Purple off; cover the Orange deficit first (largest)", stat: "salts", gain_pct: null, unblocks: ["armor_sets"], source: "Griffy 2026-10-04 N5yJ4-tZLbY 19:26", active_min: 2, wait_hr: null, cost: null, urgent: false}
 ```
 <!-- GOAL:END -->
 

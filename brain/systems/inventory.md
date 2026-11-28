@@ -29,7 +29,7 @@ buffs: []
 triggers: []
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Upgrade carry bags below Marble", stat: "carry cap", gain_pct: null, unblocks: [], source: "Griffy", active_min: 10, wait_hr: null, cost: null, urgent: false}
+  - {kind: qol, do: "Upgrade carry bags below Marble", stat: "carry cap", gain_pct: null, unblocks: [], source: "Griffy", active_min: 10, wait_hr: null, cost: null, urgent: false}
 # split rule: bag unlocks (Inventory Bag D, vendor bags) and chests stay in storage.md only, never here.
 # gap: carry bag tier per material not mapped (parser gives bag IDs, no names); slots 92-96 vs max unknown.
 ```

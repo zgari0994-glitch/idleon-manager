@@ -30,9 +30,9 @@ buffs: []
 triggers: []
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Stack golden food on one character (the active farmer) and deposit at 10K", stat: "golden food tier", gain_pct: null, unblocks: [], source: "Griffy 2026-11-07 __0_dvPFI_E 00:20:30", active_min: 5, wait_hr: null, cost: null, urgent: false}
-  - {do: "Golden Cake 1.90K -> 10K (Smithing)", stat: "tier 1", gain_pct: null, unblocks: [], source: "AutoReview", active_min: null, wait_hr: null, cost: null, urgent: false}
-  - {do: "Golden Peanut 10.9K -> 100K and Golden Bread 15.2K -> 100K (Smithing; Bread W3 Colo efficient / W5 Colo fast)", stat: "tier 2", gain_pct: null, unblocks: [], source: "AutoReview + Nocturne 2024-03-02 2sZ62Yvmod4", active_min: null, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Stack golden food on one character (the active farmer) and deposit at 10K", stat: "golden food tier", gain_pct: null, unblocks: [], source: "Griffy 2026-11-07 __0_dvPFI_E 00:20:30", active_min: 5, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Golden Cake 1.90K -> 10K (Smithing)", stat: "tier 1", gain_pct: null, unblocks: [], source: "AutoReview", active_min: null, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Golden Peanut 10.9K -> 100K and Golden Bread 15.2K -> 100K (Smithing; Bread W3 Colo efficient / W5 Colo fast)", stat: "tier 2", gain_pct: null, unblocks: [], source: "AutoReview + Nocturne 2024-03-02 2sZ62Yvmod4", active_min: null, wait_hr: null, cost: null, urgent: false}
 # Names of the 21 empty slots aren't mapped in the parser; some may be foods he doesn't own yet. Golden-food swap advice lives with golden food (Zack 2026-11-27).
 ```
 <!-- GOAL:END -->

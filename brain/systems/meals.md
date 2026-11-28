@@ -33,7 +33,7 @@ triggers:
   - {when: "shelf has 2 of the same ribbon", then: "combine and place on the top speed meal"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Combine shelf ribbons and place on Egg/Turkey", stat: "meal cooking speed", gain_pct: null, unblocks: [cooking], source: "Griffy", active_min: 3, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Combine shelf ribbons and place on Egg/Turkey", stat: "meal cooking speed", gain_pct: null, unblocks: [cooking], source: "Griffy", active_min: 3, wait_hr: null, cost: null, urgent: false}
 # GAP 5: which meals get ribbons and when, needs a creator order
 ```
 <!-- GOAL:END -->

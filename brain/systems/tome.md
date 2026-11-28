@@ -31,7 +31,7 @@ buffs: []
 triggers: []
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "None standalone. When working Bubbles/Menagerie/Arcade, note the Tome gain", stat: "tome points", gain_pct: null, unblocks: [], source: "Griffy 2026-04-23 kD7KZ5zX6Ss 00:42:49", active_min: null, wait_hr: null, cost: null, urgent: false}
+  - {kind: qol, do: "None standalone. When working Bubbles/Menagerie/Arcade, note the Tome gain", stat: "tome points", gain_pct: null, unblocks: [], source: "Griffy 2026-04-23 kD7KZ5zX6Ss 00:42:49", active_min: null, wait_hr: null, cost: null, urgent: false}
 # Resource Grade 0/870 = Royal Guardian resource grades (W7), rises with Royal Guardian work, not a Tome task
 ```
 <!-- GOAL:END -->

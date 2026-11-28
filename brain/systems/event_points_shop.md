@@ -33,7 +33,7 @@ triggers:
   - {when: "Glimmerwick Candles in shop", then: "buy first"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Rank the 42 unowned off-rotation items (Smiley Statue 1.30x statues, Golden Tome, Stamp Stack, Bubble Broth first, my read)", stat: "account boosts", gain_pct: null, unblocks: [], source: "my_read", active_min: 5, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Rank the 42 unowned off-rotation items (Smiley Statue 1.30x statues, Golden Tome, Stamp Stack, Bubble Broth first, my read)", stat: "account boosts", gain_pct: null, unblocks: [], source: "my_read", active_min: 5, wait_hr: null, cost: null, urgent: false}
 # gap: no creator buy order beyond candles; stars earned + points balance not in parser; old objective 8->35 was an item cost, not progress.
 ```
 <!-- GOAL:END -->

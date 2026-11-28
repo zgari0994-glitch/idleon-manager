@@ -53,11 +53,11 @@ triggers:
   - {when: "Bravery 750 AFK hrs", then: "+1 sword; run it"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Drop 12 blinding lanterns", stat: "daily lantern reward", gain_pct: null, unblocks: [], source: "Pulse 2026-11-03", active_min: 2, wait_hr: null, cost: null, urgent: true}
-  - {do: "Push Gambit 535K -> 710K", stat: "Gambit points", gain_pct: null, unblocks: ["death_note"], source: "Toolbox 2026-11-28", active_min: 5, wait_hr: null, cost: null, urgent: false}
-  - {do: "Run Bravery, take mining eff + reward multi", stat: "mining efficiency", gain_pct: null, unblocks: [], source: "Griffy 2026-01-29", active_min: 3, wait_hr: null, cost: null, urgent: false}
-  - {do: "Bell: coins + Lamp push", stat: "Divinity pts via W5 wishes", gain_pct: null, unblocks: ["divinity"], source: "Pulse 2026-11-12", active_min: 2, wait_hr: null, cost: null, urgent: false}
-  - {do: "Buy Harp strings before rupies, keep C notes going", stat: "schematic resources", gain_pct: null, unblocks: [], source: "Griffy 2026-10-28", active_min: 2, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Drop 12 blinding lanterns", stat: "daily lantern reward", gain_pct: null, unblocks: [], source: "Pulse 2026-11-03", active_min: 2, wait_hr: null, cost: null, urgent: true}
+  - {kind: multiplier, do: "Push Gambit 535K -> 710K", stat: "Gambit points", gain_pct: null, unblocks: ["death_note"], source: "Toolbox 2026-11-28", active_min: 5, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Run Bravery, take mining eff + reward multi", stat: "mining efficiency", gain_pct: null, unblocks: [], source: "Griffy 2026-01-29", active_min: 3, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Bell: coins + Lamp push", stat: "Divinity pts via W5 wishes", gain_pct: null, unblocks: ["divinity"], source: "Pulse 2026-11-12", active_min: 2, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Buy Harp strings before rupies, keep C notes going", stat: "schematic resources", gain_pct: null, unblocks: [], source: "Griffy 2026-10-28", active_min: 2, wait_hr: null, cost: null, urgent: false}
 # Warning: Hole farming over-levels mining/catching chars (Griffy 2026-10-28)
 ```
 <!-- GOAL:END -->

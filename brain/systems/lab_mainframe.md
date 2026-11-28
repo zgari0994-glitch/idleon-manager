@@ -32,7 +32,7 @@ triggers:
   - {when: "a character's AFK job frees up", then: "park them in lab if they connect"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Name which 3 characters aren't connected and whether moving them costs a higher-score job", stat: "lab", gain_pct: null, unblocks: ["lab_bonuses"], source: "Toolbox", active_min: 3, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Name which 3 characters aren't connected and whether moving them costs a higher-score job", stat: "lab", gain_pct: null, unblocks: ["lab_bonuses"], source: "Toolbox", active_min: 3, wait_hr: null, cost: null, urgent: false}
 # NOTE: 3 of 11 off is a choice (AFK jobs) not a hole; Law 2 still checks it
 ```
 <!-- GOAL:END -->

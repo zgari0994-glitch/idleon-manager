@@ -32,9 +32,9 @@ buffs: []
 triggers: []
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Buy Multi-Scalping Lv23 (331K pearls) now", stat: "multikill", gain_pct: null, unblocks: [], source: "parser cost, my read", active_min: 1, wait_hr: null, cost: "331K pearls", urgent: false}
-  - {do: "Active Clam Work on a Royal Guardian (late game)", stat: "pearls", gain_pct: null, unblocks: [], source: "Pulse 2026-10-19 DiimMepKdIs 00:15:26", active_min: 30, wait_hr: null, cost: null, urgent: false}
-  - {do: "Print the Clam Work resource on an early worker class before running (bigger print)", stat: "greenstack", gain_pct: null, unblocks: [greenstacks], source: "Pulse 2026-10-31 6JgdYbiEKus 00:05:07", active_min: null, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Buy Multi-Scalping Lv23 (331K pearls) now", stat: "multikill", gain_pct: null, unblocks: [], source: "parser cost, my read", active_min: 1, wait_hr: null, cost: "331K pearls", urgent: false}
+  - {kind: routine, do: "Active Clam Work on a Royal Guardian (late game)", stat: "pearls", gain_pct: null, unblocks: [], source: "Pulse 2026-10-19 DiimMepKdIs 00:15:26", active_min: 30, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Print the Clam Work resource on an early worker class before running (bigger print)", stat: "greenstack", gain_pct: null, unblocks: [greenstacks], source: "Pulse 2026-10-31 6JgdYbiEKus 00:05:07", active_min: null, wait_hr: null, cost: null, urgent: false}
 # Pollen Faction (Pulse's top pearl upgrade) not found by that name in the parser. Locked upgrade unlock conditions not in parser. Owner Ticles (W7 minis) vs Pulse "use a Royal Guardian": Zack's call.
 ```
 <!-- GOAL:END -->

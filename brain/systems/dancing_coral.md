@@ -31,8 +31,8 @@ triggers:
   - {when: "Char Coral >= 991", do: "unlock Class EXP bonus, next target = Research EXP cost"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Farm Char Coral to 991 for the Class EXP unlock", stat: "Class EXP", gain_pct: null, unblocks: [], source: "AutoReview", active_min: null, wait_hr: null, cost: 991, urgent: false}
-  - {do: "Shrine levels above 200 (Isaccian POW, Crystal amber): route to Autistastic's shrine work", stat: "Spelunking POW", gain_pct: null, unblocks: [spelunk], source: "my_read", active_min: null, wait_hr: null, cost: null, urgent: false}
+  - {kind: unlock, do: "Farm Char Coral to 991 for the Class EXP unlock", stat: "Class EXP", gain_pct: null, unblocks: [], source: "AutoReview", active_min: null, wait_hr: null, cost: 991, urgent: false}
+  - {kind: multiplier, do: "Shrine levels above 200 (Isaccian POW, Crystal amber): route to Autistastic's shrine work", stat: "Spelunking POW", gain_pct: null, unblocks: [spelunk], source: "my_read", active_min: null, wait_hr: null, cost: null, urgent: false}
 # Removed Griffy Red 4 / Red 10 rows: they're Coral Reef (batch 7). Drop source of Char Coral cut off in AutoReview ("Coralc...").
 ```
 <!-- GOAL:END -->

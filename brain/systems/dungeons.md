@@ -40,9 +40,9 @@ triggers:
   - {when: "Happy Hour live", then: "join carried runs, spend credits on upgrades"}
 stall: {pulls_no_progress: 4, eta_over_days: 45}
 tasks:
-  - {do: "Spend flurbos on weapon power then class XP / accuracy", stat: "dungeon dmg", gain_pct: null, unblocks: [], source: "Griffy 2026-10-04", active_min: 3, wait_hr: null, cost: null, urgent: false}
-  - {do: "Daily world boss in a full party (Tastic's world boss job)", stat: "keychain rolls", gain_pct: null, unblocks: [], source: "Pulse 2026-09-08", active_min: 5, wait_hr: null, cost: null, urgent: false}
-  - {do: "Happy Hour: Serrated Rex Rings", stat: "rings", gain_pct: null, unblocks: [], source: "Griffy 2026-09-27", active_min: 20, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Spend flurbos on weapon power then class XP / accuracy", stat: "dungeon dmg", gain_pct: null, unblocks: [], source: "Griffy 2026-10-04", active_min: 3, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Daily world boss in a full party (Tastic's world boss job)", stat: "keychain rolls", gain_pct: null, unblocks: [], source: "Pulse 2026-09-08", active_min: 5, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Happy Hour: Serrated Rex Rings", stat: "rings", gain_pct: null, unblocks: [], source: "Griffy 2026-09-27", active_min: 20, wait_hr: null, cost: null, urgent: false}
 ```
 <!-- GOAL:END -->
 

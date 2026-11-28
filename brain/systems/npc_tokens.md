@@ -30,7 +30,7 @@ buffs: []
 triggers: []
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Run Bellows quest 3 on characters that lack it", stat: "Chizoar keys", gain_pct: null, unblocks: [weekly_boss], source: "Griffy", active_min: 15, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Run Bellows quest 3 on characters that lack it", stat: "Chizoar keys", gain_pct: null, unblocks: [weekly_boss], source: "Griffy", active_min: 15, wait_hr: null, cost: null, urgent: false}
 # gap: parser lists quests per NPC but per-character completion was not read, so who's missing Bellows 3 / Djonnut 2 is unknown; Griffy's key claims are "he believes".
 ```
 <!-- GOAL:END -->

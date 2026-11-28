@@ -33,7 +33,7 @@ triggers:
   - {when: "Pure Opal Rhombol bought", then: "Depot Studies PhD bonus becomes worth wiring"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Stock Sticky Bun (meal) + Bamboo Forest spice + Dark Lantern for the 2 lab-wide jewels", stat: "lab range", gain_pct: null, unblocks: ["lab_bonuses"], source: "Toolbox", active_min: null, wait_hr: null, cost: "2x (1000 / 10M / 10K)", urgent: false}
+  - {kind: multiplier, do: "Stock Sticky Bun (meal) + Bamboo Forest spice + Dark Lantern for the 2 lab-wide jewels", stat: "lab range", gain_pct: null, unblocks: ["lab_bonuses"], source: "Toolbox", active_min: null, wait_hr: null, cost: "2x (1000 / 10M / 10K)", urgent: false}
 # GAP: no creator ranking of North Winds vs Eternal Energy vs Pure Opal; my read: lab-wide ones first
 ```
 <!-- GOAL:END -->

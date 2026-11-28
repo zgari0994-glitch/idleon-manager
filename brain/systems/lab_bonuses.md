@@ -31,7 +31,7 @@ triggers:
   - {when: "a lab-wide jewel or more line width lands", then: "re-layout and re-check which bonuses light"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Confirm in game why each of the 9 is off (out of range vs not unlocked)", stat: "lab", gain_pct: null, unblocks: [], source: "my_read", active_min: 5, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Confirm in game why each of the 9 is off (out of range vs not unlocked)", stat: "lab", gain_pct: null, unblocks: [], source: "my_read", active_min: 5, wait_hr: null, cost: null, urgent: false}
 # GAP: no creator order for lab bonuses; the parser doesn't say off-because-range vs locked
 ```
 <!-- GOAL:END -->

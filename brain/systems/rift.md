@@ -31,7 +31,7 @@ triggers:
   - {when: "Super CHOW done", then: "drop to a one-line check"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Fit the Rift Super CHOW into Topher's Super CHOW rotation", stat: "CHOW", gain_pct: null, unblocks: [], source: "AutoReview", active_min: null, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Fit the Rift Super CHOW into Topher's Super CHOW rotation", stat: "CHOW", gain_pct: null, unblocks: [], source: "AutoReview", active_min: null, wait_hr: null, cost: null, urgent: false}
 ```
 <!-- GOAL:END -->
 

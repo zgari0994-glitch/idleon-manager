@@ -44,9 +44,9 @@ triggers:
   - {when: "new mastery bottom floor", then: "black belts on everyone, sit for XP"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Keep the sneaking window open while AFK, stack flowers", stat: "door damage", gain_pct: null, unblocks: [], source: "Pulse 2026-11-03", active_min: 1, wait_hr: 24, cost: null, urgent: false}
-  - {do: "Use daily charm rolls on the lowest charms", stat: "charm levels", gain_pct: null, unblocks: [], source: "Pulse 2026-11-10", active_min: 5, wait_hr: null, cost: null, urgent: false}
-  - {do: "Buy Sneak EXP / actions-per-hr upgrades with discount on", stat: "sneak EXP", gain_pct: null, unblocks: [], source: "Griffy 2026-11-07", active_min: 2, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Keep the sneaking window open while AFK, stack flowers", stat: "door damage", gain_pct: null, unblocks: [], source: "Pulse 2026-11-03", active_min: 1, wait_hr: 24, cost: null, urgent: false}
+  - {kind: routine, do: "Use daily charm rolls on the lowest charms", stat: "charm levels", gain_pct: null, unblocks: [], source: "Pulse 2026-11-10", active_min: 5, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Buy Sneak EXP / actions-per-hr upgrades with discount on", stat: "sneak EXP", gain_pct: null, unblocks: [], source: "Griffy 2026-11-07", active_min: 2, wait_hr: null, cost: null, urgent: false}
 ```
 <!-- GOAL:END -->
 

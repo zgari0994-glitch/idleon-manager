@@ -105,12 +105,15 @@ UNLOCK_RE = re.compile(r'^\s*(unlock|open)\b|\bto unlock\b|\battempt first\b|\bf
 
 def kind_of(t):
     if t.get('kind'): return t['kind']
+    km = W.get('kind_map') or {}
+    if t.get('id') in km: return km[t['id']]
     if t.get('section') == goal(): return 'goal'
+    if str(t.get('id', '')).startswith('need:'): return 'multiplier'
     tx = str(t.get('task') or t.get('do') or '')
     tx = tx.split(':', 1)[1] if ':' in tx[:30] else tx   # drop the 'Section:' prefix
     if QOL_RE.search(tx): return 'qol'
     if UNLOCK_RE.search(tx): return 'unlock'
-    return 'routine'
+    return 'multiplier'   # Zack 2026-11-28 tagging pass: untagged = old need-based math; tag routine explicitly
 
 
 def score(t):
@@ -121,7 +124,7 @@ def score(t):
     KI = W.get('kind_impact') or {}
     if 'impact' in t: imp = t['impact']
     elif sec == g: imp = W['goal_impact']
-    elif t['kind'] in ('qol', 'unlock'): imp = KI.get(t['kind'], W['default_impact'])
+    elif t['kind'] in ('qol', 'unlock', 'routine'): imp = KI.get(t['kind'], W['default_impact'])   # routine = flat (tagging pass 2026-11-28)
     else:
         n = next((x for x in needs() if x['section'] == sec), None)
         top = max([x['score'] for x in needs()] or [1])

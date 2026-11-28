@@ -43,8 +43,8 @@ triggers:
   - {when: "Coralcave Guardian hits 1 star", then: "put it in a doubled slot"}
 stall: {pulls_no_progress: 4, eta_over_days: 60}
 tasks:
-  - {do: "Farm Coralcave Guardian cards with the DR preset", stat: "drop rate multi", gain_pct: null, unblocks: [], source: "Pulse 2026-09-07", active_min: null, wait_hr: 24, cost: null, urgent: false}
-  - {do: "Card farming on Elemental Sorcerer (Bish) when a slot is free", stat: "card drops", gain_pct: null, unblocks: [], source: "Griffy 2026-08-03", active_min: null, wait_hr: 8, cost: null, urgent: false}
+  - {kind: multiplier, do: "Farm Coralcave Guardian cards with the DR preset", stat: "drop rate multi", gain_pct: null, unblocks: [], source: "Pulse 2026-09-07", active_min: null, wait_hr: 24, cost: null, urgent: false}
+  - {kind: multiplier, do: "Card farming on Elemental Sorcerer (Bish) when a slot is free", stat: "card drops", gain_pct: null, unblocks: [], source: "Griffy 2026-08-03", active_min: null, wait_hr: 8, cost: null, urgent: false}
 ```
 <!-- GOAL:END -->
 

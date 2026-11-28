@@ -30,7 +30,7 @@ triggers:
   - {when: "tickets >= 30", then: "spend on W6 colo for golden food"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Spend tickets on W6 (and W5, lagging at 23.8M) for golden food", stat: "golden food", gain_pct: null, unblocks: ["golden_food"], source: "Griffy", active_min: 2, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Spend tickets on W6 (and W5, lagging at 23.8M) for golden food", stat: "golden food", gain_pct: null, unblocks: ["golden_food"], source: "Griffy", active_min: 2, wait_hr: null, cost: null, urgent: false}
 # my read: W5 score (23.8M) is below W4 (90.7M), the one lagging; worth a run if a W5 golden food is still missing.
 # gap: ticket count not in parser; which golden foods drop where not in creator rows.
 ```

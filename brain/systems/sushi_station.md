@@ -35,7 +35,7 @@ triggers:
   - {when: "research level 52", then: "start Griffy's high-tier sushi strategy"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Buy Fuel Capacity III (319M), Sushi Tier Vision (1.07B), Shake N' Bake (1.31B), then Fuel Capacity II/I + Fastburn I/II: 4.22T covers all", stat: "fuel cap, bucks", gain_pct: null, unblocks: [], source: "AutoReview + data", active_min: 5, wait_hr: null, cost: "~300B", urgent: true}
+  - {kind: multiplier, do: "Buy Fuel Capacity III (319M), Sushi Tier Vision (1.07B), Shake N' Bake (1.31B), then Fuel Capacity II/I + Fastburn I/II: 4.22T covers all", stat: "fuel cap, bucks", gain_pct: null, unblocks: [], source: "AutoReview + data", active_min: 5, wait_hr: null, cost: "~300B", urgent: true}
 # Research is under level 50 (next unlock at 50), so the tier-54 strategy is 2+ levels away (Totle)
 ```
 <!-- GOAL:END -->

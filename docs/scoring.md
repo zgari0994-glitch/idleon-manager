@@ -34,3 +34,8 @@ Run: `python3 model/score.py --top`. 166 tasks, 48 score 90+, 13 score 95+.
 4. Unowned rows in the top 10 (World Progress, NPC Tokens Bellows quest 3): no card shows them, so they hold a top-10 slot for nothing. Fix: owner from data_map owners, else LIGHT (every character), else drop from top 10 with a 'no owner' flag.
 5. Old sources at full confidence: Post Office Potion Package (Griffy 2025-06-07) conf 1.0 = same as a 2026-11 Griffy claim. Fix: conf x 0.9 per year of age, floor at the next tier down.
 - Impact kinds (Zack 2026-11-28): kind_impact in score_weights.yaml. unlock 1.0 (new content/system: "attempt first", "to unlock", "for the X unlock"), multiplier = needs-list share floored at 0.5, routine 0.3, qol 0.1 (filters, cosmetics, nametags, skins). Auto tag from task text (score.kind_of); a GOAL task's `kind:` overrides. Auto tag only catches 3 of 166 today: the rest need a tagging pass.
+
+## Task kinds (tagging pass, Zack 2026-11-28)
+Every scored task carries a kind by what it does: unlock (opens content/system) 1.0, multiplier (permanent boost: impact = need score, floor 0.5 in a needs-list system, else 0.3), routine (dailies/checks) flat 0.3, qol (filters, sorting, storage, meta) 0.1, goal = main goal section.
+Where the tag lives: GOAL block task `kind:` (brain/systems/*.md), jobs.yaml active_tasks `kind:`, dynamic tasks in score_weights.yaml `kind_map:`, `need:*` rows = multiplier. Untagged = multiplier (old math); new tasks should be tagged when written.
+goals.json is cached per save: re-run `python3 model/goals.py` after editing GOAL blocks.

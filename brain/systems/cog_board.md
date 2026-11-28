@@ -33,8 +33,8 @@ triggers:
   - {when: "a new cog maker roll finishes", then: "re-run the optimizer at the next pull: it decides slot or scrap"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Do the Toolbox optimizer drags listed on the card", stat: "build + con exp", gain_pct: 2.8, unblocks: [], source: "Toolbox", active_min: 5, wait_hr: null, cost: null, urgent: false}
-  - {do: "Scrap spare cogs the optimizer plan doesn't use", stat: "inventory", gain_pct: null, unblocks: [], source: "Griffy", active_min: 3, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Do the Toolbox optimizer drags listed on the card", stat: "build + con exp", gain_pct: 2.8, unblocks: [], source: "Toolbox", active_min: 5, wait_hr: null, cost: null, urgent: false}
+  - {kind: qol, do: "Scrap spare cogs the optimizer plan doesn't use", stat: "inventory", gain_pct: null, unblocks: [], source: "Griffy", active_min: 3, wait_hr: null, cost: null, urgent: false}
 # Zack 2026-11-28: the cog optimizer is what creators use; it IS the guidance, no creator layout needed.
 # dropped 2026-11-28: "board EXP mult above 1" (my read) - the multiplier is an input to the optimizer, not set by placement; what raises it is a gap.
 ```

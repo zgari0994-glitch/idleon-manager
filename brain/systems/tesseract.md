@@ -33,8 +33,8 @@ buffs: []
 triggers: []
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Buy the cheapest open levels until 2000 total (68 to go): Ring Drops 1.02M, Arcanist Defence III 1.21M, Ethereal Opals 1.22M, Villager Indoctrination 1.38M, Fastcasting 1.76M...", stat: "total levels", gain_pct: null, unblocks: [], source: "parser costs", active_min: 5, wait_hr: null, cost: "~1M+ tachyons each", urgent: false}
-  - {do: "Push Inviting a Plus One 48 -> 200+", stat: "extra mob chance", gain_pct: null, unblocks: [], source: "Pulse 2026-09-13 hM-HC11gshI 00:14:26", active_min: null, wait_hr: null, cost: "8.15M next", urgent: false}
+  - {kind: multiplier, do: "Buy the cheapest open levels until 2000 total (68 to go): Ring Drops 1.02M, Arcanist Defence III 1.21M, Ethereal Opals 1.22M, Villager Indoctrination 1.38M, Fastcasting 1.76M...", stat: "total levels", gain_pct: null, unblocks: [], source: "parser costs", active_min: 5, wait_hr: null, cost: "~1M+ tachyons each", urgent: false}
+  - {kind: multiplier, do: "Push Inviting a Plus One 48 -> 200+", stat: "extra mob chance", gain_pct: null, unblocks: [], source: "Pulse 2026-09-13 hM-HC11gshI 00:14:26", active_min: null, wait_hr: null, cost: "8.15M next", urgent: false}
 # Tachyons: Purple 383M, Brown 1.58B, Green 644K, Red 1.59M, Silver 4.98K, Gold 0. Which color each upgrade costs isn't in the parser, so "affordable" is unverified. Pulse's "One drops ~1200" doesn't match a parser name.
 ```
 <!-- GOAL:END -->

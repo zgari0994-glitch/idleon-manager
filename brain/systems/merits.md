@@ -32,7 +32,7 @@ triggers:
   - {when: "all 64 maxed", then: "drop to a one-line check"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Spend merit points: W5 Tab 4 last level, then W6 Tab 5", stat: "talent pts", gain_pct: null, unblocks: [], source: "my_read", active_min: 1, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Spend merit points: W5 Tab 4 last level, then W6 Tab 5", stat: "talent pts", gain_pct: null, unblocks: [], source: "my_read", active_min: 1, wait_hr: null, cost: null, urgent: false}
 # order is my read (talent pts before Emperor recipes); Emperor recipes likely tie to Zemo
 ```
 <!-- GOAL:END -->

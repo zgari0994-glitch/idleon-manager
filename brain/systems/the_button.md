@@ -31,8 +31,8 @@ triggers:
   - {when: "totalPresses > 0", do: "switch check to the current task requirement + weekly 2 insta skips"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Totle: W7 map push + Research level to unlock Jelly Operator / The Button", stat: "unlock", gain_pct: null, unblocks: [the_button, jelly_operator], source: "cards4 2026-11-28", active_min: null, wait_hr: null, cost: null, urgent: false}
-  - {do: "After unlock: spend both weekly insta skips on the hardest wall (Pulse S tier)", stat: "presses", gain_pct: null, unblocks: [], source: "Pulse 2026-09-02 oRTdKQdYJv0 00:22:26", active_min: 2, wait_hr: null, cost: null, urgent: false}
+  - {kind: unlock, do: "Totle: W7 map push + Research level to unlock Jelly Operator / The Button", stat: "unlock", gain_pct: null, unblocks: [the_button, jelly_operator], source: "cards4 2026-11-28", active_min: null, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "After unlock: spend both weekly insta skips on the hardest wall (Pulse S tier)", stat: "presses", gain_pct: null, unblocks: [], source: "Pulse 2026-09-02 oRTdKQdYJv0 00:22:26", active_min: 2, wait_hr: null, cost: null, urgent: false}
 # Presses are heavily time-gated (Pulse 2026-11-16); AutoReview lists 25 press requirements (Slab 500 items, Spelunk LV 27, 133x Class EXP ...). Exact unlock condition not in parser.
 ```
 <!-- GOAL:END -->

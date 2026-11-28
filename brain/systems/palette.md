@@ -32,7 +32,7 @@ triggers:
   - {when: "a new black star is available", then: "place it (rung 1)"}
 stall: {pulls_no_progress: 4, eta_over_days: 60}
 tasks:
-  - {do: "Check black star count + where Pulse's doubler placements go; move/add stars", stat: "palette", gain_pct: null, unblocks: [], source: "Pulse", active_min: 5, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Check black star count + where Pulse's doubler placements go; move/add stars", stat: "palette", gain_pct: null, unblocks: [], source: "Pulse", active_min: 5, wait_hr: null, cost: null, urgent: false}
 # data: active Minty Blue L23 (4.68x sprout speed), Offwhite L21 (3.52x bits), Light Cyan L18 (+83.72% double statues, 2 black stars); 6 more at L1; Bright Cyan L0. Palette Luck 3.55 (Rat King 1.75x), final bonus 68.
 # gap: color unlock condition, active slot count and black star source not in parser; Pulse's 8 placements not in our claims text.
 ```

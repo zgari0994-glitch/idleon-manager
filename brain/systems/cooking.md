@@ -38,8 +38,8 @@ triggers:
   - {when: "a ribbon rank threshold hit (1/5/10/25)", then: "re-rank ribbon placement (gap 5)"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}   # already flagged: "stuck at 111"
 tasks:
-  - {do: "Spend on the cheapest kitchen speed upgrade", stat: "meal cooking speed", gain_pct: null, unblocks: [meals], source: "Griffy", active_min: 2, wait_hr: null, cost: null, urgent: false}
-  - {do: "Keep Egg on a kitchen until its next breakpoint", stat: "meal cooking speed", gain_pct: null, unblocks: [], source: "Griffy", active_min: 1, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Spend on the cheapest kitchen speed upgrade", stat: "meal cooking speed", gain_pct: null, unblocks: [meals], source: "Griffy", active_min: 2, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Keep Egg on a kitchen until its next breakpoint", stat: "meal cooking speed", gain_pct: null, unblocks: [], source: "Griffy", active_min: 1, wait_hr: null, cost: null, urgent: false}
 # GAPS: mastery rank picks (gap 4) still unsourced, no picks until sourced
 ```
 <!-- GOAL:END -->

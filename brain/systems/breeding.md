@@ -43,9 +43,9 @@ triggers:
   - {when: "Crucible unlocked", then: "run the cheese team to round 250 once"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Wind Walker active on W4 breeding for shiny over levels", stat: "shiny levels", gain_pct: null, unblocks: [], source: "Pulse 2026-11-09", active_min: 30, wait_hr: null, cost: null, urgent: false}
-  - {do: "Fence the faster-shiny pets below Lv 24", stat: "Faster Shiny Lv Up", gain_pct: null, unblocks: [], source: "Pulse 2026-10-31 + my read", active_min: 3, wait_hr: 24, cost: null, urgent: false}
-  - {do: "Use eggs + claim spices before cap", stat: "eggs", gain_pct: null, unblocks: [], source: "Griffy 2025-12-27", active_min: 2, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Wind Walker active on W4 breeding for shiny over levels", stat: "shiny levels", gain_pct: null, unblocks: [], source: "Pulse 2026-11-09", active_min: 30, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Fence the faster-shiny pets below Lv 24", stat: "Faster Shiny Lv Up", gain_pct: null, unblocks: [], source: "Pulse 2026-10-31 + my read", active_min: 3, wait_hr: 24, cost: null, urgent: false}
+  - {kind: routine, do: "Use eggs + claim spices before cap", stat: "eggs", gain_pct: null, unblocks: [], source: "Griffy 2025-12-27", active_min: 2, wait_hr: null, cost: null, urgent: false}
 ```
 <!-- GOAL:END -->
 

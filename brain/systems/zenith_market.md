@@ -32,8 +32,8 @@ buffs: []
 triggers: []
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Buy Lamp Boost (6 clusters) now", stat: "Lamp bonus", gain_pct: null, unblocks: [], source: "Pulse 2026-11-15 hSzyEAfqjMM 00:14:16 (cheap upgrades)", active_min: 1, wait_hr: null, cost: "6 clusters", urgent: false}
-  - {do: "Then True Zen Lv9 (10) and Double Cluster Lv4 (15) as clusters come in", stat: "Zenith statues / cluster drops", gain_pct: null, unblocks: [], source: "Pulse 2026-11-15", active_min: 1, wait_hr: null, cost: "10 / 15 clusters", urgent: false}
+  - {kind: multiplier, do: "Buy Lamp Boost (6 clusters) now", stat: "Lamp bonus", gain_pct: null, unblocks: [], source: "Pulse 2026-11-15 hSzyEAfqjMM 00:14:16 (cheap upgrades)", active_min: 1, wait_hr: null, cost: "6 clusters", urgent: false}
+  - {kind: multiplier, do: "Then True Zen Lv9 (10) and Double Cluster Lv4 (15) as clusters come in", stat: "Zenith statues / cluster drops", gain_pct: null, unblocks: [], source: "Pulse 2026-11-15", active_min: 1, wait_hr: null, cost: "10 / 15 clusters", urgent: false}
 # Pulse 2026-10-20: Frogs is the best Zenith farming spot (Cat is already there overnight). Cluster income per day not in parser. Order between tier-1 rows is my read.
 ```
 <!-- GOAL:END -->

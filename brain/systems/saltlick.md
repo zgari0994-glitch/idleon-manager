@@ -33,7 +33,7 @@ triggers:
   - {when: "Explosive Salts hits 100", then: "switch buys to Nullo Salt, tell cooking owner"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Level Explosive Salts when salts aren't reserved for Refinery", stat: "refinery speed", gain_pct: null, unblocks: [refinery], source: "Toolbox", active_min: 1, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Level Explosive Salts when salts aren't reserved for Refinery", stat: "refinery speed", gain_pct: null, unblocks: [refinery], source: "Toolbox", active_min: 1, wait_hr: null, cost: null, urgent: false}
 # my read: rung order Refinery > Cooking Mastery > Damage, no creator order found
 ```
 <!-- GOAL:END -->

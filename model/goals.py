@@ -85,6 +85,7 @@ def parse():
     out, problems = {}, []
     for p in sorted(SYS.glob('*.md')):
         if p.name.startswith('_'): continue
+        if p.stem in set((yaml.safe_load(open(SYS.parent / 'goal_policy.yaml')) or {}).get('dropped') or []): continue   # Zack 2026-11-28
         slug = p.stem; m = BLOCK.search(p.read_text())
         if not m: problems.append(f'{slug}: no GOAL block'); continue
         try: y = yaml.safe_load(m.group(1)) or {}
@@ -199,7 +200,7 @@ def tasks():
                       'minutes': num(t.get('active_min')) or 30, 'wait_h': num(t.get('wait_hr')) or 0, 'src': t.get('source') or 'GOAL block',
                       'urgent': bool(t.get('urgent')) or g['role'].startswith('blocker'), 'unblocks': t.get('unblocks') or [],
                       'active': g['minigame'] or None, 'no_night': g['minigame'],
-                      'why': f"GOAL {g['title']} rung {g['rung']}/{g['rungs']} -> {short(g['target'], 60)}"})
+                      'kind': t.get('kind'), 'why': f"GOAL {g['title']} rung {g['rung']}/{g['rungs']} -> {short(g['target'], 60)}"})
     return T
 
 

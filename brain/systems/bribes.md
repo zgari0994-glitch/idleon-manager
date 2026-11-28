@@ -31,7 +31,7 @@ triggers:
   - {when: "The Art of the Flail becomes buyable", then: "Topher buys it"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Find what unlocks The Art of the Flail (likely the next Island/W7 gate, my read) and check it in game", stat: "+41 effect", gain_pct: null, unblocks: [], source: "my_read", active_min: 2, wait_hr: null, cost: null, urgent: false}
+  - {kind: unlock, do: "Find what unlocks The Art of the Flail (likely the next Island/W7 gate, my read) and check it in game", stat: "+41 effect", gain_pct: null, unblocks: [], source: "my_read", active_min: 2, wait_hr: null, cost: null, urgent: false}
 # gap: Flail unlock condition not in parser or creator rows.
 ```
 <!-- GOAL:END -->

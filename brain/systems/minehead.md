@@ -31,7 +31,7 @@ triggers:
   - {when: "an opponent falls", then: "note its bonus; re-check next opponent's HP"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Use 3 tries; spend currency on Base Damage I/Mega Damage I (cheapest damage)", stat: "minehead dmg", gain_pct: null, unblocks: [], source: "Pulse 2026-09-02 oRTdKQdYJv0 26:01", active_min: 5, wait_hr: null, cost: "137-172", urgent: false}
+  - {kind: routine, do: "Use 3 tries; spend currency on Base Damage I/Mega Damage I (cheapest damage)", stat: "minehead dmg", gain_pct: null, unblocks: [], source: "Pulse 2026-09-02 oRTdKQdYJv0 26:01", active_min: 5, wait_hr: null, cost: "137-172", urgent: false}
 # Owner = W7 minigames owner (Zack 2026-11-27). GAP: no Griffy guidance for Minehead; opponent HP not in parser; Pulse says rest of J6 points not worth it now
 ```
 <!-- GOAL:END -->

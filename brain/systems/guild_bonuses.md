@@ -31,7 +31,8 @@ triggers:
   - {when: "guild joined", then: "add daily GP line to every card"}
 stall: {pulls_no_progress: 3, eta_over_days: 14}
 tasks:
-  - {do: "Find and join an active guild (Griffy: Discord lists open guilds)", stat: "all guild bonuses", gain_pct: null, unblocks: [], source: "Griffy", active_min: 15, wait_hr: null, cost: null, urgent: true}
+  # DROPPED Zack 2026-11-28: in his brother's guild, not leaving, not tracked
+  # - {do: "Find and join an active guild (Griffy: Discord lists open guilds)", stat: "all guild bonuses", gain_pct: null, unblocks: [], source: "Griffy", active_min: 15, wait_hr: null, cost: null, urgent: true}
 # gap: confirm in game that the account really has no guild (parser could miss it); guild ballot = F tier (Griffy).
 ```
 <!-- GOAL:END -->

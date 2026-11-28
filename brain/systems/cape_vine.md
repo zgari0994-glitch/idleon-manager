@@ -30,8 +30,8 @@ buffs: []
 triggers: []
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Check Ask Cathy (top left) for free golden vines", stat: "golden vines", gain_pct: null, unblocks: [], source: "Pulse 2026-11-01 7EkdEAkWYng 00:01:04", active_min: 1, wait_hr: null, cost: null, urgent: false}
-  - {do: "Move the golden vine off the Defence cape to the best damage or drop rate cape owned", stat: "damage/drop", gain_pct: null, unblocks: [emperor], source: "my read", active_min: 1, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Check Ask Cathy (top left) for free golden vines", stat: "golden vines", gain_pct: null, unblocks: [], source: "Pulse 2026-11-01 7EkdEAkWYng 00:01:04", active_min: 1, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Move the golden vine off the Defence cape to the best damage or drop rate cape owned", stat: "damage/drop", gain_pct: null, unblocks: [emperor], source: "my read", active_min: 1, wait_hr: null, cost: null, urgent: false}
 # The 8 undeposited capes (Easter Egg Backpack, Giant Rose/Violet/Starflower, Dragonroll Mantlepiece, Beeg Egg, Bladed Rucksack, Lovely Balloon) look like event/pack capes; ownership not in parser. Paid packs are his call.
 ```
 <!-- GOAL:END -->

@@ -35,7 +35,7 @@ triggers:
   - {when: "weekly reset", do: "pros/cons on Totle's card, then week plan on the owner of the voted system (e.g. sailing week -> Ticles long trips)"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Get Poppy (companion): doubles Ballot + Meritocracy; Cuttlefish + Mashed Potato already owned (Zack 2026-11-28)", stat: "vote multi x2", gain_pct: 100, unblocks: [meritocracy], source: "Griffy 2026-09-21 KHuU392EW-4 00:04:47", active_min: null, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Get Poppy (companion): doubles Ballot + Meritocracy; Cuttlefish + Mashed Potato already owned (Zack 2026-11-28)", stat: "vote multi x2", gain_pct: 100, unblocks: [meritocracy], source: "Griffy 2026-09-21 KHuU392EW-4 00:04:47", active_min: null, wait_hr: null, cost: null, urgent: false}
 # Never recommend a vote (Zack 2026-11-21): pros/cons only.
 ```
 <!-- GOAL:END -->

@@ -33,7 +33,7 @@ triggers:
   - {when: "vial hits level 4", then: "next lowest vial"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Use all vial attempts", stat: "vial levels", gain_pct: null, unblocks: [], source: "Griffy", active_min: 1, wait_hr: null, cost: null, urgent: true}
+  - {kind: routine, do: "Use all vial attempts", stat: "vial levels", gain_pct: null, unblocks: [], source: "Griffy", active_min: 1, wait_hr: null, cost: null, urgent: true}
 ```
 <!-- GOAL:END -->
 

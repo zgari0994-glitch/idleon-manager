@@ -34,8 +34,8 @@ triggers:
   - {when: "Library checkout done", then: "re-rank next max talent"}
 stall: {pulls_no_progress: 4, eta_over_days: 60}
 tasks:
-  - {do: "Spend Totle's 1 + Tachio's 4 super talent points", stat: "talent", gain_pct: null, unblocks: [], source: "Toolbox", active_min: 3, wait_hr: null, cost: null, urgent: false}
-  - {do: "Check multikill talent is on every AFK character's bar", stat: "multikill", gain_pct: null, unblocks: [], source: "Griffy", active_min: 5, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Spend Totle's 1 + Tachio's 4 super talent points", stat: "talent", gain_pct: null, unblocks: [], source: "Toolbox", active_min: 3, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Check multikill talent is on every AFK character's bar", stat: "multikill", gain_pct: null, unblocks: [], source: "Griffy", active_min: 5, wait_hr: null, cost: null, urgent: false}
 # warning: stat-based kills-per-kill talent doesn't work in W7 after the nerf (Griffy 2025-11-28 fo2WwEKsty0 00:08:10).
 # data: talentPointsLeft per tab is large (e.g. Zemo 1436/1915/1471/311): points aren't the limit, caps are. account.talentPoints [8,8,12,7,0,3] meaning unknown.
 # gap: no per-talent "below cap" list in lookup; super_talents batch 8 flags Topher + Totle reset candidates.

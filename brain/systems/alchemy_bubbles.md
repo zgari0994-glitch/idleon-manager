@@ -33,7 +33,7 @@ triggers:
   - {when: "160 bubbles unlocked", then: "move cauldron seats to liquids (checklist question, confirm with Zack)"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Level Warriors Rule toward 950", stat: "print output", gain_pct: null, unblocks: [printer], source: "Griffy", active_min: 2, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Level Warriors Rule toward 950", stat: "print output", gain_pct: null, unblocks: [printer], source: "Griffy", active_min: 2, wait_hr: null, cost: null, urgent: false}
 ```
 <!-- GOAL:END -->
 

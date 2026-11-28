@@ -33,7 +33,7 @@ triggers:
   - {when: "Teal summoning artifact-find battles won", then: "re-run odds; recheck which missing artifact is reachable"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Daily captain shop/trades/boat upgrades per the card", stat: "artifact find", gain_pct: null, unblocks: [], source: "Griffy + Toolbox", active_min: 5, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Daily captain shop/trades/boat upgrades per the card", stat: "artifact find", gain_pct: null, unblocks: [], source: "Griffy + Toolbox", active_min: 5, wait_hr: null, cost: null, urgent: false}
 # Boat 400 out of reach for now (Zack 2026-11-26). 20 boats, 1 at 300
 ```
 <!-- GOAL:END -->

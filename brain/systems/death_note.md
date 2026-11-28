@@ -35,7 +35,7 @@ triggers:
   - {when: "mob hits 100%", then: "move that AFK char to next closest"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Park a multikill AFK char on Gelatinous Cuboid", stat: "skull", gain_pct: null, unblocks: [], source: "my_read", active_min: 1, wait_hr: 24, cost: null, urgent: false}
+  - {kind: multiplier, do: "Park a multikill AFK char on Gelatinous Cuboid", stat: "skull", gain_pct: null, unblocks: [], source: "my_read", active_min: 1, wait_hr: 24, cost: null, urgent: false}
 # ranks W1-W7: 300/220/280/220/200/240/195, minibosses 0. Griffy: Eclipse farming slow without big multikill.
 ```
 <!-- GOAL:END -->

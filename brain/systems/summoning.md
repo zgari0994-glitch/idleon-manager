@@ -33,7 +33,7 @@ triggers:
   - {when: "Monty/Jojo/Mr. K won", then: "tell sailing (Autisticles): artifact odds change"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Attempt first Teal battle; buy essence upgrades that raise army DMG/HP", stat: "army power", gain_pct: null, unblocks: ["sailing"], source: "AutoReview", active_min: 5, wait_hr: null, cost: null, urgent: false}
+  - {kind: unlock, do: "Attempt first Teal battle; buy essence upgrades that raise army DMG/HP", stat: "army power", gain_pct: null, unblocks: ["sailing"], source: "AutoReview", active_min: 5, wait_hr: null, cost: null, urgent: false}
 # GAP: no creator Teal order; jobs.yaml line 179 still says Chucklemire not reached (stale)
 ```
 <!-- GOAL:END -->

@@ -33,7 +33,7 @@ triggers:
   - {when: "Shrine XP ballot week", then: "note it, no action needed"}
 stall: {pulls_no_progress: 6, eta_over_days: 120}
 tasks:
-  - {do: "Check which town gives the most shrine XP for where everyone is AFK now; move shrines there if map 150 is not it", stat: "shrine", gain_pct: null, unblocks: [], source: "Griffy", active_min: 3, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Check which town gives the most shrine XP for where everyone is AFK now; move shrines there if map 150 is not it", stat: "shrine", gain_pct: null, unblocks: [], source: "Griffy", active_min: 3, wait_hr: null, cost: null, urgent: false}
 # gap: XP needed per level not in parser (only progress), Collective Agreement ownership unknown, map 150 name not mapped.
 ```
 <!-- GOAL:END -->

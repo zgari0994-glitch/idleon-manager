@@ -32,7 +32,7 @@ triggers:
   - {when: "Compass needed", then: "Tacular AFKs for Aethermoons (Zack 2026-11-27)"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Short daytime Tempest session: spend dust on dust-gain first, then Tempest damage/accuracy", stat: "dust", gain_pct: null, unblocks: [], source: "Griffy 2026-11-07 __0_dvPFI_E 37:01", active_min: 15, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Short daytime Tempest session: spend dust on dust-gain first, then Tempest damage/accuracy", stat: "dust", gain_pct: null, unblocks: [], source: "Griffy 2026-11-07 __0_dvPFI_E 37:01", active_min: 15, wait_hr: null, cost: null, urgent: false}
 # GAP: dust type per upgrade + locked unlock conditions not in parser
 ```
 <!-- GOAL:END -->

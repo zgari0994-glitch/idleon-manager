@@ -33,8 +33,8 @@ triggers:
   - {when: "research level up (grid point)", then: "spend on next ladder rung"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Use the 9 daily rolls", stat: "observations", gain_pct: null, unblocks: [], source: "Toolbox", active_min: 3, wait_hr: null, cost: null, urgent: false}
-  - {do: "Next grid point -> Optical Monocle", stat: "kaleidoscope", gain_pct: null, unblocks: [], source: "Pulse", active_min: 1, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Use the 9 daily rolls", stat: "observations", gain_pct: null, unblocks: [], source: "Toolbox", active_min: 3, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Next grid point -> Optical Monocle", stat: "kaleidoscope", gain_pct: null, unblocks: [], source: "Pulse", active_min: 1, wait_hr: null, cost: null, urgent: false}
 # W7 minis gate "Research ~10" in jobs.yaml is long done (Lv 41). Most grid squares show "Name" in lookup (parser gap).
 ```
 <!-- GOAL:END -->

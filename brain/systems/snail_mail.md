@@ -30,7 +30,7 @@ buffs: ["Pastel Yellow palette: +7.69% double Snail Mail"]
 triggers:
 stall: {pulls_no_progress: 4, eta_over_days: 60}
 tasks:
-  - {do: "Meadow run (normal, deepest) with 3-4 characters for Snail Mail + Blinding Lanterns", stat: "snail", gain_pct: null, unblocks: ["hole lanterns"], source: "Pulse", active_min: 10, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Meadow run (normal, deepest) with 3-4 characters for Snail Mail + Blinding Lanterns", stat: "snail", gain_pct: null, unblocks: ["hole lanterns"], source: "Pulse", active_min: 10, wait_hr: null, cost: null, urgent: false}
 # data: snail 14/30, success 66.0%, reset 16.4%, encouragement 10, holeBonus 44. Lanterns 12/12 unused.
 # gap: Snail Mail balance not in parser (gaming.envelopes = 0.05, meaning unknown). Cap: none per Zack 2026-11-28 (parser maxLevel 30 is something else).
 ```

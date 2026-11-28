@@ -33,7 +33,7 @@ triggers:
   - {when: "3rd weekly fight unlocked (1%/lvl perm)", then: "add a 3rd fight to the weekly"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Weekly Killroy fights on Cat first; spend skulls on Skulls upgrade toward 16", stat: "skull ratio", gain_pct: null, unblocks: ["sailing"], source: "AutoReview + Griffy", active_min: 5, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Weekly Killroy fights on Cat first; spend skulls on Skulls upgrade toward 16", stat: "skull ratio", gain_pct: null, unblocks: ["sailing"], source: "AutoReview + Griffy", active_min: 5, wait_hr: null, cost: null, urgent: false}
 # GAP: no creator spend order for the permanent upgrades (AutoReview "Respawn: idk exacts yet"); weekly class rotates mage/warrior/archer: strongest fighter of that class gets the weekly check; AC is the mage (Zack 2026-11-27)
 ```
 <!-- GOAL:END -->

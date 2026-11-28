@@ -31,7 +31,7 @@ triggers:
   - {when: "Chizoar keys unlocked", then: "add daily key to the owner card"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Kill a giant Neyeptune for Bellows quest 3", stat: "Chizoar keys", gain_pct: null, unblocks: [], source: "Griffy", active_min: 10, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Kill a giant Neyeptune for Bellows quest 3", stat: "Chizoar keys", gain_pct: null, unblocks: [], source: "Griffy", active_min: 10, wait_hr: null, cost: null, urgent: false}
 # OWNER GAP; 76 quests listed, only 2 creator-backed rungs
 ```
 <!-- GOAL:END -->

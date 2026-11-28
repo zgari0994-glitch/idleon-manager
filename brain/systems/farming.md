@@ -34,7 +34,7 @@ triggers:
   - {when: "OG unlocked", then: "switch spend to Rank Boost + exotic market"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Spend 465 land rank points", stat: "rank XP", gain_pct: null, unblocks: [], source: "Toolbox", active_min: 3, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Spend 465 land rank points", stat: "rank XP", gain_pct: null, unblocks: [], source: "Toolbox", active_min: 3, wait_hr: null, cost: null, urgent: false}
 # GAP 38 Crop Depot Crayon unknown; Griffy's 13/19 crops note is his account, check ours in game
 ```
 <!-- GOAL:END -->

@@ -31,7 +31,7 @@ buffs: []
 triggers: []
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Grab 40 easy Slab items (fish, catching tool, marbles, Bone Meal, Icebreaker)", stat: "slab items", gain_pct: null, unblocks: [sailing, sneaking], source: "Griffy 2026-04-23 kD7KZ5zX6Ss 00:47:59", active_min: 20, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Grab 40 easy Slab items (fish, catching tool, marbles, Bone Meal, Icebreaker)", stat: "slab items", gain_pct: null, unblocks: [sailing, sneaking], source: "Griffy 2026-04-23 kD7KZ5zX6Ss 00:47:59", active_min: 20, wait_hr: null, cost: null, urgent: false}
 # GAP: no "cheapest missing items" list in lookup (only AutoReview quest items)
 ```
 <!-- GOAL:END -->

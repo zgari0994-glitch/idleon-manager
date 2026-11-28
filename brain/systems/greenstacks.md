@@ -31,9 +31,9 @@ buffs: []
 triggers: []
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Greenstack runs on the closest items (candy + skips)", stat: "greenstacks", gain_pct: null, unblocks: [], source: "Zack plan + Griffy Lt1hV8p84Oc 18:36", active_min: 30, wait_hr: null, cost: null, urgent: false}
-  - {do: "Sample annoying craft resources (Clam Work resource, frisbees) for easy stacks", stat: "greenstacks", gain_pct: null, unblocks: [], source: "Pulse 2026-10-31 6JgdYbiEKus 00:05:37", active_min: null, wait_hr: null, cost: null, urgent: false}
-  - {do: "Turn in Equinox Dream 29 (greenstack dream)", stat: "equinox", gain_pct: null, unblocks: [], source: "AutoReview", active_min: 2, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Greenstack runs on the closest items (candy + skips)", stat: "greenstacks", gain_pct: null, unblocks: [], source: "Zack plan + Griffy Lt1hV8p84Oc 18:36", active_min: 30, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Sample annoying craft resources (Clam Work resource, frisbees) for easy stacks", stat: "greenstacks", gain_pct: null, unblocks: [], source: "Pulse 2026-10-31 6JgdYbiEKus 00:05:37", active_min: null, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Turn in Equinox Dream 29 (greenstack dream)", stat: "equinox", gain_pct: null, unblocks: [], source: "AutoReview", active_min: 2, wait_hr: null, cost: null, urgent: false}
 # Griffy 2026-11-07: spending below 10M doesn't break a stack. Endangered greenstacks (item in a quest turn-in) are listed by AutoReview; protect list is model/protect.json.
 ```
 <!-- GOAL:END -->

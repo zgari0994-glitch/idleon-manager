@@ -33,7 +33,7 @@ triggers:
   - {when: "a building finishes", then: "queue the next from the ladder"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {do: "Keep Talent Book Library + Death Note + Trapper Drone in the build slots", stat: "library speed, multikill", gain_pct: null, unblocks: [library, death_note], source: "Griffy 2026-10-28 C2oiRVIpmq8 01:02:26", active_min: 5, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Keep Talent Book Library + Death Note + Trapper Drone in the build slots", stat: "library speed, multikill", gain_pct: null, unblocks: [library, death_note], source: "Griffy 2026-10-28 C2oiRVIpmq8 01:02:26", active_min: 5, wait_hr: null, cost: null, urgent: false}
 # GAP: building costs/build time not in lookup; cog board optimization not covered; Poisonic towers salt-gated (Griffy)
 ```
 <!-- GOAL:END -->
