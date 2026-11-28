@@ -37,7 +37,7 @@ triggers:
   - {when: "drop rate >= 30x", then: "start Marble statue progression (Griffy 2026-11-07)"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {kind: routine, do: "Check in game: is the 100K statue quest done? If not, finish it (10,000 Kachow per character)", stat: "Kachow", gain_pct: null, unblocks: [], source: "Griffy 2023-08-24", active_min: 3, wait_hr: null, cost: null, urgent: false}
+  - {kind: routine, do: "Finish Monolith 3 (loot 100K statues, 10,000 Kachow each): Ticles, Totle, Matic, Naut, Topher; Tachio Monolith not started", stat: "Kachow", gain_pct: null, unblocks: [], source: "save 20261128T0256 + Griffy 2023-08-24", active_min: 3, wait_hr: null, cost: null, urgent: false}
   - {kind: multiplier, do: "Deposit 20K Kachow to Onyx it, hold the rest until deposit multipliers are up", stat: "Kachow Lv", gain_pct: null, unblocks: [], source: "Griffy 2023-08-24", active_min: 2, wait_hr: null, cost: null, urgent: false}
   - {kind: multiplier, do: "Level Startue Exp bubble 171 -> 240", stat: "statue exp", gain_pct: null, unblocks: [], source: "Toolbox", active_min: 2, wait_hr: null, cost: null, urgent: false}
 # owner Ticles (Zack 2026-11-27); farmers (Bish, Tastic, Matic) keep their statue jobs on their own cards.
