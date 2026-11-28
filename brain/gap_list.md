@@ -8,7 +8,7 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | # | system | cov | my_read rungs | owner | gap | plan |
 |---|---|---|---|---|---|---|
 | 1 | achievements | partial | 0 | stopher | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
-| 2 | advice_fish | sourced | 2 | sticles | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
+| 2 | advice_fish | partial | 2 | sticles | no creator order (Spelunk-first = my read); currency coins + level req fan-only; balance not in parser. | Data: Toolbox or in-game check; Source: find Griffy/Pulse, else Zack decides |
 | 3 | alchemy_bubbles | partial | 0 | stocat | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 4 | alchemy_cauldrons | partial | 0 | stocat | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 5 | alchemy_vials | partial | 0 | stocat | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |

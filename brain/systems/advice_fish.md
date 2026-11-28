@@ -20,11 +20,11 @@ description: Advice Fish: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: independent   # feeds Spelunking (main goal)
 goal: "Spelunking lines first while Spelunking is the goal: Being Tired (stamina) then Sleeping (AFK gains)"
-coverage: sourced   # Griffy only says it's expensive; order is my read
+coverage: partial   # Griffy: Life and Death helps clearing; Spelunk-first order is my read
 ladder:
-  - {tier: 1, target: "Advice on Being Tired 4 -> up (Spelunking max stamina)", source: "my read", date: "2026-11-28"}
+  - {tier: 1, target: "Advice on Being Tired 4 -> up (Spelunking max stamina, +0.08%/level per fan source)", source: "my read", date: "2026-11-28"}   # fan (DigitalTQ 2026-09-09): coins, diminishing returns
   - {tier: 2, target: "Advice on Sleeping 0 -> 1 (+Spelunking AFK gains), 1.03e31", source: "my read", date: "2026-11-28"}
-  - {tier: 3, target: "Life and Death 69 (W7 respawn) as funds allow", source: "Griffy", date: "2026-08-29"}
+  - {tier: 3, target: "Life and Death 69 (W7 respawn) as funds allow", source: "Griffy", date: "2026-08-29"}   # IbKDBxBJRzQ 00:20:09: not production, helps clearing mobs + militia; fan (DigitalTQ): +0.1% W7 respawn/level
 objective: {rung: 1, now: "Being Tired 4, next 1.80e29", target: null, eta_days: null}
 check: {cadence: weekly, who: "Autisticles", look_at: "currency vs next cost"}
 buffs: []
@@ -33,7 +33,7 @@ stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
   - {kind: multiplier, do: "Buy Advice on Being Tired when affordable", stat: "spelunk stamina", gain_pct: null, unblocks: [spelunk], source: "Griffy 2026-08-29 IbKDBxBJRzQ 00:20:09 (my read on order)", active_min: 2, wait_hr: null, cost: "1.80e29", urgent: false}
 # Zack 2026-11-28: no creator order, go with the Spelunk-first read. 73 total levels (data lives under Spelunking saveTotals)
-# GAP: Advice Fish currency + balance not exposed by the parser
+# GAP: no creator order (T1/T2 my read). Currency = coins, level req = total character levels (fan: DigitalTQ, verify); balance not exposed by the parser.
 ```
 <!-- GOAL:END -->
 

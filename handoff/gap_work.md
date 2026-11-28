@@ -5,3 +5,8 @@ Batch 1 (Data) DONE 2026-11-28 (see brain/gap_list.md): rows 6 anvil, 10 bubba, 
   Method: find each value in raw save / tb_parsed (python queries, never read whole), add the path to model/data_map.yaml + GOAL now_path, else mark 'in-game check' with the exact screen. Show Zack a table (row, found path or not, value now) before committing.
 Batch 2 (Source + Audit, first pass ~3-5 calls): match every my_read / undated rung against the creator claims already tagged in sources/ (dated, Griffy > Pulse = Nocturne > Toolbox/wiki). Auto-resolve hits, list leftovers.
 Batch 3+ (leftovers, ~2-3 calls per system via web search): one system at a time, Zack picks the order. Fan sources flagged; no claim found = 'my read' + logged gap, Zack decides.
+
+
+## Batch 3 progress (2026-11-28)
+Done: lab_bonuses 247275b, prayers 2513e97, statues 34e3fbf, worship 9030083, bubba bef6ab7, crystal_spawn_chance 6c55599, dancing_coral 111bcd9, divinity_coral_kid ebfe007, advice_fish (this commit).
+Next: cape_vine, clam_work, coral_reef, gallery, money, zenith_market, then source rows basketball, meritocracy, merits. Batch 2 regex missed my_read rungs in cape_vine, clam_work, coral_reef, gallery, money, zenith_market: read GOAL blocks directly. Skip cog_board, companions, guild_bonuses.
