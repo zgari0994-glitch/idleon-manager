@@ -16,7 +16,7 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 7 | armor_sets | partial | 0 | stastic | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 8 | basketball | none | 1 | UNASSIGNED | no creator coverage; spendable points (vs 317 total) not in parser; data_map basketball path null (real: highs | Data: map from raw save, else in-game check; Source: find Griffy/Pulse, else Zack decides |
 | 9 | bribes | sourced | 0 | stopher | Flail unlock condition not in parser or creator rows. | Data: map from raw save, else in-game check |
-| 10 | bubba | my_read | 1 | stopher | lookup.py has no 'bubba' system; no creator upgrade order; Santa's Little Helper ownership unknown. | Data: map from raw save, else in-game check; Source: find Griffy/Pulse, else Zack decides |
+| 10 | bubba | partial | 1 | stopher | Pulse 2026-09-11 covers gifts/Smoker/point split/hard-break; no full upgrade order or exact Megaflesh readiness point; Santa's Little Helper + packs + coins unlocked unknown. | Source: Tango Bubba guide (Pulse Discord, Discord tier); Data: in-game check Gem Shop |
 | 11 | cape_vine | partial | 1 | stachio | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
 | 12 | cards | partial | 0 | stronaut | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 13 | clam_work | partial | 1 | sticles | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
