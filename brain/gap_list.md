@@ -24,7 +24,7 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 16 | cooking | partial | 0 | szemo | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 17 | coral_reef | partial | 1 | stachio | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
 | 18 | crystal_spawn_chance | partial | 1 | unassigned | crystal chance breakdown per source not in parser. | Data: map from raw save, else in-game check; Source: find Griffy/Pulse, else Zack decides |
-| 19 | dancing_coral | partial | 1 | stachio | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
+| 19 | dancing_coral | partial | 1 | stachio | no creator order; Char Coral drop source cut off in AutoReview; Magni Puffin (Gilded Coral) map unknown; daily coral sources fan-only. | Data: in-game check; Source: find Griffy/Pulse, else Zack decides |
 | 20 | darts | partial | 0 | unassigned | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 21 | death_note | partial | 0 | szemo + stopher | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 22 | divinity | partial | 0 | stabish | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
