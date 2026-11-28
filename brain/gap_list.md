@@ -28,7 +28,7 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 20 | darts | partial | 0 | unassigned | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 21 | death_note | partial | 0 | szemo + stopher | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 22 | divinity | partial | 0 | stabish | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
-| 23 | divinity_coral_kid | partial | 1 | stabish | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
+| 23 | divinity_coral_kid | partial | 1 | stabish | Singularity sourced (Pulse 2026-10-19/11-07); no Coral Kid buy order; data_map points at divinity, not coralReef.coralKidUpgrades. | Data: fix data_map path; Source: find Griffy/Pulse buy order, else Zack decides |
 | 24 | drop_rate | partial | 0 | UNASSIGNED | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 25 | equinox | partial | 0 | stopher | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 26 | event_points_shop | partial | 0 | stotle | no creator buy order beyond candles; stars earned + points balance not in parser; old objective 8->35 was an i | Data: map from raw save, else in-game check; Source: find Griffy/Pulse, else Zack decides |
