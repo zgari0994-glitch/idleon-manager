@@ -48,7 +48,7 @@ Plan kinds: **Data** = map it (raw save / parser), **Source** = find a creator c
 | 40 | lab_mainframe | partial | 0 | stocat | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 41 | meals | partial | 1 | szemo | speed meals (Egg/Turkey) after cannoli/giga chip: my read | T1-2 sourced Griffy/Pulse 2026-11-28; check rank 19 meal + cauliflower tier in game |
 | 42 | menagerie | partial | 0 | sticles | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
-| 43 | meritocracy | none | 0 | stotle | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
+| 43 | meritocracy | partial | 0 | stotle | active multi shows 1.00x (likely parser default); weekly options not in parser; Griffy tier list Ks4F_wrmVRA unread | Source: find Griffy/Pulse, else Zack decides |
 | 44 | merits | my_read | 0 | stronaut | (no gap logged) | Source: find Griffy/Pulse, else Zack decides |
 | 45 | minehead | partial | 0 | sticles | (no gap logged) | Audit: rungs without a dated creator source -> find one or mark my_read |
 | 46 | money | partial | 1 | stomatic | Baba Yaga / Dilapidated Slush money card priority (rung 5): no creator source, my read | Source: find Griffy/Pulse, else Zack decides |
