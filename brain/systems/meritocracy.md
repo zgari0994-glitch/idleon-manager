@@ -38,7 +38,34 @@ tasks:
 # Tips: trap XP snapshots at set time and survives the week change, set traps on XP weeks (Griffy 2026-01-29 Rr5KiEflTWE 00:12:43). Verify the bonus applies before time skips (Pulse 2026-08-26 COdTo4Ulrsc 00:11:25, Poppy fish bug). Meritocracy ballot option boosts Bonus Ballot (Pulse 2026-08-26 ol6_8MzZ4SA 00:00:41).
 # Fan (DigitalTQ 2026-09-07): changes every Thursday.
 # Pets (Poppy, Puffer Blob) live here as comments; companions system stays skipped.
-# TODO: Griffy tier list "Ranking EVERY IdleOn World 7 Meritocracy" 2026-02-14 Ks4F_wrmVRA (23 min) = per-option pros/cons source, not yet read.
+# Griffy tier list 2026-02-14 Ks4F_wrmVRA (read 2026-11-28). Tier = Griffy + chat consensus. Pros/cons only, never a vote pick (Zack 2026-11-21).
+# S  Statues multi: pro = print week (~95% of prints from statues, hits Dragon statue); "always pick". con = true multi vs additive unconfirmed (00:19:21)
+# S  Killroy skull drop x5.3: pro = candy, balls, Killroy bonuses for everyone doing Killroy. con = only if you run Killroy (00:08:39)
+# S  AFK items (<=48h claims on a masterclass): pro = no build-up, full value once unlocked (Griffy: 2,000 arcane rocks in a week). con = claim inside 48h (00:09:12)
+# S  Masterclass resources (bones, dust, tachyons): pro = scales with MC multis. con = weak without them; swaps with AFK items by need (00:10:01)
+# S  Skill XP: pro = all skills, Spelunking to 300; snapshot traps with nature XP. con = none named (00:17:42)
+# S  Spelunking stamina regen: pro = depth, boss pushes, grand discoveries (main goal = Spelunking). con = Griffy argued it below Killroy (00:16:50)
+# S/A Monument reward multi: pro = multiplies the chests. con = needs huge monument hours, bad Justice/Bravery runs; Griffy's own read = top A (00:05:32, 00:18:04)
+# A  Crystal bombs: pro = Zenith farming. con = laggy, ~45 min sessions; bottom S if lag is fixed (00:02:19)
+# A  Star signs (+ infinity + chip doubler): pro = golden food, mob respawn, AFK stats, carry cap. con = Sheriff bonus coverage unknown (00:18:56)
+# A  Stamp max-level cost: pro = instant, no setup, big-quantity stamps. con = only matters when maxing stamps (00:16:12)
+# A  Vials: pro = Equinox fill, cog speed, turtle vial. con = bonuses modest (00:20:00)
+# A  Kattlekruk bubble levels: pro = main stat + linear bubbles snowball. con = main stat bubbles now diminish, stamp RNG; less for high bubbles (00:06:45)
+# A  Orion + Poppy feather/fish rate: pro = ~200x, years of progress, feather/fish items. con = not Bubba; true multi unconfirmed (00:12:13)
+# A  Ribbon count: pro = S tier without a peach ring ribbon. con = quantity not quality; less with T20 ribbons (00:13:18)
+# A  Gaming bits (low A): pro = helps players still in superbits. con = less once in duperbits (00:01:43)
+# B  Palette luck (top B): pro = many palette bonuses. con = chance not guaranteed, additive vs multi unknown (00:13:13)
+# B  Shiny critters: pro = solid if you babysit 20 min traps. con = no snapshot, back to normal after the week (00:14:07)
+# B  Sigils: pro = mob respawn / AFK, Sigil Syrup. con = small bonuses, needs a lot of sailing (00:14:37)
+# B  Class XP (multi, mid/low B): pro = talent points. con = W7 levels give no damage/stats once legend points are in (00:04:05)
+# B  Jade (below XP): pro = early mastery. con = capped by mastery 4-5, Windwalker covers jade (00:04:47)
+# B  Worship TD points (bottom B): pro = tome, max waves. con = 8-16 h of TD, additive bonuses (00:20:45)
+# C  Ballot bonus: pro = S if Ballot is Shrine XP the same week. con = needs both to line up; option not yet seen in rotation (00:00:29)
+# C  Damage: pro = new players chasing tags. con = situational vs Ballot (00:03:35)
+# C  Slab: pro = filler. con = mostly additive, needs most slab items (00:15:23)
+# C  Snail mail double (bottom C): con = small amount of mail (00:07:56)
+# F  Beryllium PO boxes: con = Post Office is easy, beginners only (00:01:10)
+# F  Brain coral grind time: con = grind time fell off after W4, "garbage at any point" (00:02:48)
 # gap: active multi shows 1.00x (likely parser default); weekly options not in parser.
 ```
 <!-- GOAL:END -->
