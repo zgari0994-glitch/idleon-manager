@@ -19,7 +19,7 @@ description: Merits: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: independent
 goal: "Max the last 3 merits (61/64 maxed)"
-coverage: my_read
+coverage: partial   # rungs = Toolbox counts; Tab 4/5 value + Emperor order graded by Griffy 2025-04-29 (pre-W7, older); no W7-era merit tier list
 ladder:
   - {tier: 1, target: "W5 Tab 4 Talent Points 19 -> 20", source: "Toolbox", date: "2026-11-27"}
   - {tier: 2, target: "W6 Tab 5 Talent Points 8 -> 20", source: "Toolbox", date: "2026-11-27"}
@@ -34,6 +34,10 @@ stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
   - {kind: multiplier, do: "Spend merit points: W5 Tab 4 last level, then W6 Tab 5", stat: "talent pts", gain_pct: null, unblocks: [], source: "my_read", active_min: 1, wait_hr: null, cost: null, urgent: false}
 # order is my read (talent pts before Emperor recipes); Emperor recipes likely tie to Zemo
+# Griffy 2025-04-29 2uttzGUkj6o (older, pre-W7): Tab 4 +3 TP/level = low C / top F, leveling is easy with Vault + alchemy (00:25:02).
+# Griffy 2025-04-29 00:31:10-00:32:42: Tab 5 TP buffed to 100 for 20 points = bottom A, S once all masterclasses are out; masterclasses don't get alchemy talent points. So Tab 5 is the bigger one; Tab 4 first only because it is 1 point from max (my read).
+# Griffy 2025-04-29 00:37:16: boss armor recipe merits, buy order troll -> croc -> godshard -> emperor (Emperor armor was predicted better than Godshard).
+# gap: no W7-era (2026) creator ranking for these last 3 merits; order Tab 4 -> Tab 5 -> Emperor = my read on cost, Griffy values above.
 ```
 <!-- GOAL:END -->
 
