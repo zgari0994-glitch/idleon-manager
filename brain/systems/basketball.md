@@ -19,7 +19,7 @@ description: Basketball: state, how it works, links, plan, today
 status: APPROVED   # Zack 2026-11-28
 role: independent
 goal: "Hoops shop upgrades bought as points come in (Damage, Coins, Class EXP, Skill Efficiency, no caps)"
-coverage: none   # AutoReview lists the shop only; Griffy's only line says Goldric's hoops quest is the catching minigame
+coverage: none   # AutoReview lists the shop only; creator 'hoops' hits are the Catching minigame, not Swishy Hoops (Nocturne 2022-05-01 V0gyVLIuARk 00:04:38 Goldric quest; Griffy 2022-01-11 DVEDOI-S0nE achievement)
 ladder:
   - {tier: 1, target: "All 4 upgrades unlocked (done: 80/100/20/117)", source: "Toolbox (parser)", date: "2026-11-28"}
   - {tier: 2, target: "my read: cheapest-gain first: Class EXP (cost 3), Damage (8), then Coins (403), Skill Eff (2,345)", source: "my_read", date: "2026-11-28"}
@@ -31,6 +31,9 @@ stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
   - {kind: routine, do: "In game: check spendable hoops points; spend on Class EXP (3) and Damage (8)", stat: "class exp / dmg", gain_pct: null, unblocks: [], source: "my_read", active_min: 2, wait_hr: null, cost: null, urgent: false}
 # gap: no creator coverage; spendable points (vs 317 total) not in parser; data_map basketball path null (real: highscores.minigameHighscores).
+# Tips (Pulse): play minigames (darts, hoops) on web, less laggy (2026-09-12 3VlaPX_gLkA 00:18:10); do basketball while AFK on Beans (2026-09-23 dnZqHGimZd0 00:15:06), see [[zenith_market]].
+# Fan (DigitalTQ 2025-12-01): Swishy Hoops = basketball with 3 lives, earns Ball Points for the shop.
+# gap: upgrade order (rung 2) = my read, no creator order.
 ```
 <!-- GOAL:END -->
 

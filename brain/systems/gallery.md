@@ -31,7 +31,7 @@ buffs: []
 triggers: []
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
-  - {kind: multiplier, do: "Grind Nine Dart Finish (gets easier after a day or two; easier than Baller)", stat: "drop rate multi", gain_pct: 9, unblocks: [], source: "Pulse 2026-09-15 r43UqKC2axI 00:18:08", active_min: null, wait_hr: null, cost: null, urgent: false}
+  - {kind: multiplier, do: "Grind Nine Dart Finish (gets easier after a day or two; easier than Baller)", stat: "drop rate multi", gain_pct: 9, unblocks: [], source: "Pulse 2026-09-15 r43UqKC2axI 00:18:08; play darts on web, less laggy (Pulse 2026-09-12 3VlaPX_gLkA 00:18:10)", active_min: null, wait_hr: null, cost: null, urgent: false}
   - {kind: multiplier, do: "Relic nametags: buy relic aquarium tags in W7 store, Cat hands them to Coral Cave Crab", stat: "nametag", gain_pct: null, unblocks: [], source: "Pulse 2026-09-04 ofuB4YV8gkM 00:08:48", active_min: null, wait_hr: null, cost: null, urgent: false}
   - {kind: routine, do: "King of Food trophy (Picnic Stowaway daily quest, already working)", stat: "20% food effect", gain_pct: 20, unblocks: [], source: "AutoReview + Zack", active_min: null, wait_hr: null, cost: null, urgent: false}
 # Rule of thumb (Pulse 2026-08-29 Pxeb4iWgXr4 00:11:59): gallery is "the strongest mechanic in the game"; any gallery bonus multi is top priority.
