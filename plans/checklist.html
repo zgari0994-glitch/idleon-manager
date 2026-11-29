@@ -29,4 +29,4 @@ document.querySelectorAll('.ln').forEach(l=>{const id=l.dataset.id,b=l.querySele
  b.addEventListener('change',()=>{done[id]=b.checked;if(b.checked)setTimeout(()=>{l.classList.add('done');counts()},350);save();counts()})});
 document.getElementById('reset').onclick=()=>{done={};save();document.querySelectorAll('.ln').forEach(l=>{l.classList.remove('done');l.querySelector('input').checked=false});counts()};
 counts();
-</script><!-- built 2026-11-29T17:10:34+00:00 --></body></html>
+</script><!-- built 2026-11-29T17:16:19+00:00 --></body></html>
