@@ -67,7 +67,7 @@
  },
  "Autisticles": {
   "class": "Siege Breaker",
-  "points": 4,
+  "points": 5,
   "presets": [
    {
     "preset": 1,
@@ -79,8 +79,9 @@
      "Briar Patch Runner",
      "Skill Ambidexterity"
     ],
-    "open": 0,
-    "picks": []
+    "open": 1,
+    "picks": [],
+    "skipped": []
    },
    {
     "preset": 2,
@@ -92,8 +93,14 @@
      "Garb Of Un'agi'ng Quality",
      "Archlord Of The Pirates"
     ],
-    "open": 0,
-    "picks": []
+    "open": 1,
+    "picks": [
+     [
+      "Homing Arrows",
+      "Griffy: more arrows and damage"
+     ]
+    ],
+    "skipped": []
    }
   ]
  },
