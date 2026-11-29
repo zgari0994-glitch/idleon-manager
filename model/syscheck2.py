@@ -170,6 +170,34 @@ def c_missables(name):
     return ('toolbox_alerts', f"Toolbox alerts ({len(rows)}): do these before AFK" + (f" ({len(unowned)} unowned, given to the lightest load)" if unowned else ''), subs)
 
 
+
+# Zack 2026-11-29: every card shows the next 10 AutoReview bubble goals with cauldron colour, in AutoReview's order.
+BUB_COL = {'power': 'orange', 'quicc': 'green', 'high-iq': 'purple', 'kazam': 'yellow'}
+def ar_bubbles(n=10):
+    import gzip, json, re as _re
+    from tbhelp import SNAP
+    try: rv = json.load(gzip.open(SNAP / 'review.json.gz'))
+    except Exception: return ['AutoReview bubble goals: review.json.gz missing from this save']
+    try:
+        from data import load; flat = load().get('account.alchemy.bubblesFlat') or []
+    except Exception: flat = []
+    key = lambda x: _re.sub(r'[^a-z0-9]', '', str(x).lower())
+    col = {key(b.get('bubbleName')): BUB_COL.get(b.get('cauldron'), b.get('cauldron')) for b in flat}
+    rows, seen = [], set()
+    def walk(o, sec=False):
+        if isinstance(o, dict):
+            sec2 = sec or str(o.get('name') or '').lower() == 'bubbles'
+            g = o.get('goal')
+            if sec2 and o.get('label') and g not in (None, '') and str(g) not in ('✔', 'True') and str(o.get('cur')) != str(g):
+                nm_ = _re.sub(r'\s*\(.*?\)\s*$', '', o['label']).strip(); k = key(nm_)
+                if k in col and k not in seen: seen.add(k); rows.append(f"{nm_} ({col[k]}): {o.get('cur')} -> {g}")
+            for v in o.values(): walk(v, sec2)
+        elif isinstance(o, list):
+            for v in o: walk(v, sec)
+    walk(rv)
+    if not rows: return ['AutoReview bubble goals: none open (or Bubbles section missing)']
+    return [f"AutoReview next {min(n, len(rows))} bubble goals (AutoReview order): " + rows[0]] + rows[1:n]
+
 # ---------- Alchemy: affordable bubble levels + vial print-swap (pending L4) ----------
 def c_bubbles():
     bc = Z.get('bubbleCosts')
@@ -181,6 +209,7 @@ def c_bubbles():
         subs.append('short for even 1 level: ' + '; '.join(
             f"{nm(b['name']).title()} lv {b['level']} needs " + ', '.join(f"{short(m['cost'])} {nm(m['name'])} (have {short(m['owned']) if m['owned'] is not None else 'not tracked'})" for m in b['next'] if (m['owned'] or 0) < m['cost'])
             for b in stuck[:5]))
+    subs = ar_bubbles() + subs
     return ('alchemy_bubbles', f"Bubbles: {len(ok)} / {len(bc)} can level now with what you own (Toolbox cost math; which to push = the bubble goals above, rest my read: biggest gain first)", subs)
 
 
