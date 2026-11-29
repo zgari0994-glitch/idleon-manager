@@ -448,55 +448,26 @@
     {
      "sec": "W4 Lab + Breeding + Cooking",
      "rank": 6,
-     "text": "Lab: 16 of 18 lab bonuses on, 20 of 24 jewels on (22 owned)",
-     "why": "Some bonuses are off: check connections",
+     "text": "Lab: 4 checks",
+     "why": "lab bonuses only count while connected",
      "subs": [
-      "Autistachio isn't souped up, so his lab range is lower"
+      "16 of 18 lab bonuses on, 20 of 24 jewels on (22 owned)",
+      "  Autistachio isn't souped up, so his lab range is lower",
+      "Jewels 22 / 24",
+      "  missing jewel Pure Opal Rhombol (Bolsters 'Depot Studies PhD'): needs 5K Tottoise, 100M Bill Jack Pep, 10K Lullaby Airway",
+      "  missing jewel Eternal Energy Jewel (Boosts entire Lab): needs 1K Dark Lantern, 10M Sticky Bun, 10K Bamboo Forest",
+      "  chips: 90 raw chips; 0 characters with an open chip slot",
+      "Positions: 9 / 11 connected; jewel end goal = all 24 (22 owned); 2 away from the lab",
+      "  Autistocat: not in the lab (no lab bonuses while away; fine if their job is elsewhere), chips Chocolatey Chip, Conductive Software, Silkrode Motherboard, Galvanic Software, Galvanic Nanochip, Omega Nanochip, Omega Motherboard",
+      "  Autistronaut: not in the lab (no lab bonuses while away; fine if their job is elsewhere), chips Grounded Software, Potato Chip, Grounded Software, Grounded Nanochip, Grounded Nanochip, Grounded Nanochip, Grounded Nanochip",
+      "Chip shop this rotation: 3 chips",
+      "  Conductive Nanochip (100K Veiny Logs, 100 Pizza, 100 Tree Interior)",
+      "  Grounded Processor (10K Pocket Sand, 100 Frenk Fries, 100 Jungle)",
+      "  Grounded Software (20K Goldfish, 100 Pie, 100 Jungle)"
      ],
-     "src": "plan.py:daily",
+     "src": "plan.py:daily + syscheck:lab_mainframe + syscheck:lab_chars + syscheck:lab_chips",
      "live": true,
      "id": "Cat.11"
-    },
-    {
-     "sec": "W4 Lab + Breeding + Cooking",
-     "rank": 6,
-     "text": "Lab: jewels 22 / 24",
-     "why": "lab bonuses only count while connected",
-     "subs": [
-      "missing jewel Pure Opal Rhombol (Bolsters 'Depot Studies PhD'): needs 5K Tottoise, 100M Bill Jack Pep, 10K Lullaby Airway",
-      "missing jewel Eternal Energy Jewel (Boosts entire Lab): needs 1K Dark Lantern, 10M Sticky Bun, 10K Bamboo Forest",
-      "chips: 90 raw chips; 0 characters with an open chip slot"
-     ],
-     "src": "syscheck:lab_mainframe",
-     "live": true,
-     "id": "Cat.12"
-    },
-    {
-     "sec": "W4 Lab + Breeding + Cooking",
-     "rank": 6,
-     "text": "Lab positions: 9 / 11 connected; jewel end goal = all 24 (22 owned); 2 away from the lab",
-     "why": "lab bonuses only count while connected",
-     "subs": [
-      "Autistocat: not in the lab (no lab bonuses while away; fine if their job is elsewhere), chips Chocolatey Chip, Conductive Software, Silkrode Motherboard, Galvanic Software, Galvanic Nanochip, Omega Nanochip, Omega Motherboard",
-      "Autistronaut: not in the lab (no lab bonuses while away; fine if their job is elsewhere), chips Grounded Software, Potato Chip, Grounded Software, Grounded Nanochip, Grounded Nanochip, Grounded Nanochip, Grounded Nanochip"
-     ],
-     "src": "syscheck:lab_chars",
-     "live": true,
-     "id": "Cat.13"
-    },
-    {
-     "sec": "W4 Lab + Breeding + Cooking",
-     "rank": 6,
-     "text": "Lab chip shop this rotation: 3 chips",
-     "why": "lab bonuses only count while connected",
-     "subs": [
-      "Conductive Nanochip (100K Veiny Logs, 100 Pizza, 100 Tree Interior)",
-      "Grounded Processor (10K Pocket Sand, 100 Frenk Fries, 100 Jungle)",
-      "Grounded Software (20K Goldfish, 100 Pie, 100 Jungle)"
-     ],
-     "src": "syscheck:lab_chips",
-     "live": true,
-     "id": "Cat.14"
     },
     {
      "sec": "W6",
@@ -511,7 +482,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Cat.15"
+     "id": "Cat.12"
     },
     {
      "sec": "W6",
@@ -523,7 +494,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Cat.16"
+     "id": "Cat.13"
     },
     {
      "sec": "Masterclass",
@@ -538,7 +509,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Cat.17"
+     "id": "Cat.14"
     },
     {
      "sec": "Masterclass",
@@ -555,7 +526,7 @@
      ],
      "src": "syscheck:tesseract",
      "live": true,
-     "id": "Cat.18"
+     "id": "Cat.15"
     },
     {
      "sec": "Points to spend",
@@ -565,7 +536,7 @@
      "subs": [],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Cat.19"
+     "id": "Cat.16"
     },
     {
      "sec": "Points to spend",
@@ -581,7 +552,7 @@
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "Cat.20"
+     "id": "Cat.17"
     },
     {
      "sec": "Points to spend",
@@ -594,7 +565,7 @@
      ],
      "src": "syscheck:talent_books",
      "live": true,
-     "id": "Cat.21"
+     "id": "Cat.18"
     }
    ],
    "park": {
