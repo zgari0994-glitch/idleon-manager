@@ -1,4 +1,4 @@
-# Buff sources · save 20261128T2357 vs 20261128T0256
+# Buff sources · save 20261129T0258 vs 20261128T2357
 25 stats, 204 sources owned, 210 missing
 
 ## Active: Sources of Crystal Spawn Chance  (12 owned / 3 missing)
@@ -18,7 +18,7 @@
 - [x] Best Crystal Spawn Chance on Non-Jman: 6.1979% (1 in 16.13)
 - [x] Best Crystal Spawn Chance on Jman: 20.9971% (1 in 4.76)
 
-## Drop Rate: Account wide sources of Drop Rate (+5158.4%)  (30 owned / 51 missing)
+## Drop Rate: Account wide sources of Drop Rate (+5158.9%)  (30 owned / 51 missing)
 - [ ] Bosses n Nightmares- Domeo Magmus card:+4.5/10.5% Total Drop Rate (Passive) 3 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Ancient Golem card:+12/28% Total Drop Rate (Passive) 3 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Crystal Glunko card:+0/42% Total Drop Rate (Passive) 0 -> 7 · Autistronaut
@@ -46,7 +46,7 @@
 - [ ] Breeding - Shiny Xylobone: +10/20% Drop Rate 10 -> 20 · Autistacular
 - [ ] Breeding - Shiny Choccie: +5/20% Drop Rate 5 -> 20 · Autistacular
 - [ ] Grey Tome Book: 1.50x higher bonuses from the Tome(1.00 per level: Not scaled by Writhing Grimoire) 50 -> 150 · Autistopher
-- [x] Tome- Red Pages:+183% Drop Rate36,592 Total Tome PointsIncreases every 100 points over 8000
+- [x] Tome- Red Pages:+183.5% Drop Rate36,614 Total Tome PointsIncreases every 100 points over 8000
 - [x] Cape Vine - Chains of the Gilded Vaultguard+11.5% Drop Rate MultiPlain Vine: 0.29x
 - [ ] Cape Vine - Lovely Balloon+250% Drop RateNot deposited 0 -> 1 · Autistachio
 - [x] Cape Vine - Molten Cloak+8.62% Drop RatePlain Vine: 0.29x
@@ -245,7 +245,7 @@
 - [ ] Sample It bubble: +9.23/10% 133 -> 200 · Autistocat
 - [x] Salt Lick bonus: +10/10%
 - [x] W3 merit: +5/5%
-- [x] Maestro Family Bonus: 5.37/4.5% at Class Level 887
+- [x] Maestro Family Bonus: 5.38/4.5% at Class Level 891
 - [x] Stamps - Amplestample Stamp: +7.43% Sample Size
 - [x] Stamps - Stample Stamp: +6.67% Sample Size
 - [x] Lab Bonus - Certified Stamp Book: 2/2x(Already applied to Stamps above)
@@ -341,7 +341,7 @@
 ## Library: Sources of Checkout Speed  (4 owned / 4 missing)
 - [ ] Meal - Fortune Cookie: +1,646.007% Library Checkout Spd 111 -> 180 · Autiszemo
 - [ ] Oxygen - Library Booker: 56/60% 28 -> 30 · Autistopher
-- [x] Talent Book Library building: 820/680%
+- [x] Talent Book Library building: 850/680%
 - [x] Ignore Overdues bubble: 69.8/100%
 - [ ] Vial - Chonker Chug: +46.8% 10 -> 13 · Autistocat
 - [ ] Stamps - Biblio Stamp: +42% Faster Books 42 -> 66 · Autistopher
@@ -368,7 +368,7 @@
 
 ## Breeding: Sources of Shiny Pet Level Rate  (4 owned / 6 missing)
 - [x] Summoning Bonus:15.78x Shiny EXP
-- [ ] Lamp Wish: World 4 Stuff: +212.1% 212.1 -> ∞ · Autistacular
+- [ ] Lamp Wish: World 4 Stuff: +232.3% 232.3 -> ∞ · Autistacular
 - [ ] Farming Crop Depot - Crayon:+3374.66/4971.6% Mobs 224 -> 330 · Autiszemo
 - [x] Lab Jewel - Emerald Ulthurite: +48/48%
 - [x] Faster Shiny Mob Lv Up Rate Shiny Pets: +168% total
@@ -399,7 +399,7 @@
 - [ ] Menagerie Unlock 21: Boost the Max Cooking LV by +10Costs 29.75M Lumi, needs a higher Menagerie Rank 0 -> 1 · Autiszemo
 
 ## Sailing: Sources of Sailing Speed  (10 owned / 12 missing)
-- [x] Total Sailing Speed bonus: 35891.77x
+- [x] Total Sailing Speed bonus: 35896.84x
 - [ ] Anyone Minor Linked to Purrmep: +0.00% 0 -> 1 · Autisticles
 - [ ] Smolderin' Plateau- Crawler card:+20/28% Sailing Speed (Passive) 5 -> 7 · Autistronaut
 - [ ] Bosses n Nightmares- Kattlekruk card:+24/42% Sailing Speed (Passive) 4 -> 7 · Autistronaut
@@ -415,7 +415,7 @@
 - [x] Vial - Oj Jooce: +121.68%
 - [x] Rift - Sailing Skill Mastery 200: +17%
 - [ ] MSA Sailing: +96% (+1% per 10 waves in Worship) 961 -> 2100 · Autisticles
-- [x] Upgrade Vault - Speedy Sailing: +115.00% Faster Sailing speed for all boats! Faster trips mean more CHESTS!(1.
+- [x] Upgrade Vault - Speedy Sailing: +117.00% Faster Sailing speed for all boats! Faster trips mean more CHESTS!(1.
 - [x] Star Signs - C. Shanti Minor: +38.97%
 - [ ] Star Sign - Seraph Cosmos: Multis Passive signs by 1.949/5x. Increases every 20 Summoning levels. 130 -> 140 · Autistocat
 - [ ] Silkrode Nanochip: None Owned. Would double other signs if equipped. 0 -> 1 · Autistopher
@@ -454,7 +454,7 @@
 - [ ] Event Shop - Coolral: Boosts daily gain for the Coral Reef in W7 by 1.30x 0 -> 1 · Autistotle
 - [x] Gem Shop - More Coral (W7): x3.0/x3.0 Daily Corals
 - [ ] You now generate 0% more Daily Coral for the Coral Reef back in W7 town! 0 -> ∞ · Autistachio
-- [x] +2% Daily Reef Coral per Woodular Shrine level above 200Total Bonus: +62% Daily Reef Coral
+- [x] +2% Daily Reef Coral per Woodular Shrine level above 200Total Bonus: +64% Daily Reef Coral
 - [ ] Clam Work: +0% Daily Corals past level 5 2 -> 6 · Autistachio
 - [ ] Killroy - Daily Coral: Permanently boosts daily coral gain by +0%0 purchase 0.00% -> 100% · Autistachio
 - [ ] Stamps - Unlock Corale Stamp 0 -> 1 · Autistopher

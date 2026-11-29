@@ -1,4 +1,4 @@
-# Mechanics layer · game save 2026-11-28 06:57 PM ET
+# Mechanics layer · game save 2026-11-28 09:58 PM ET
 
 Rule-changers and account-wide buffs you own. Facts from the save; sources for missing items added separately.
 
@@ -105,7 +105,7 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Wormhole Emperor (Damage): 570740 kills, value 5.4. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
 
 ## Family bonuses (top level of each class, account-wide)
-- Journeyman 887; Maestro 887; Voidwalker 887; Warrior 956; Barbarian 956; Squire 921; Blood Berserker 956; Death Bringer 956; Divine Knight 921; Royal Guardian 921; Archer 902; Bowman 884; Hunter 902; Siege Breaker 884; Wind Walker 902; Beast Master 902; Mage 914; Wizard 914; Shaman 878; Elemental Sorcerer 914; Bubonic Conjuror 878; Arcane Cultist 878
+- Journeyman 891; Maestro 891; Voidwalker 891; Warrior 959; Barbarian 959; Squire 921; Blood Berserker 959; Death Bringer 959; Divine Knight 921; Royal Guardian 921; Archer 902; Bowman 896; Hunter 902; Siege Breaker 896; Wind Walker 902; Beast Master 902; Mage 914; Wizard 914; Shaman 878; Elemental Sorcerer 914; Bubonic Conjuror 878; Arcane Cultist 878
 
 ## Divinity blessings
 - Snehebatu None; Arctis None; Nobisect None; Harriep None; Goharut None; Omniphau None; Purrmep None; Flutterbis None; Kattlekruk None; Bagur None

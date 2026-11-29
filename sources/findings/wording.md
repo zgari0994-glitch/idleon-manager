@@ -1,7 +1,7 @@
 # Wording: spots to check next card build
 One line per spot that keeps producing jargon/padding (count = lines this build, example). Raw labels were dropped from cards. Fix at the planner, then delete the line. Rewritten each build.
 
-- Account wide sources of Drop Rate (+5158.4%) (51x): Account wide sources of Drop Rate (+5158.4%) · Farming Crop Depot - Highlighter:+267/495% DR 224 -> 330
+- Account wide sources of Drop Rate (+5158.9%) (51x): Account wide sources of Drop Rate (+5158.9%) · Farming Crop Depot - Highlighter:+267/495% DR 224 -> 330
 - Statue Effect multis and Statue bonuses (35x): Statue Effect multis and Statue bonuses · Zenith Mutton Statue: +3,883% Cooking Exp 212 -> ∞
 - Sources of Printer Sample Rate (90% Hardcap) (13x): Sources of Printer Sample Rate (90% Hardcap) · Autiszemo: Prayer not needed. You may remove if desired. 👍 96.0% -> 90%
 - Sources of Sailing Speed (12x): Sources of Sailing Speed · Meal - Popped Corn: +2,790% Sailing Speed 111 -> 180
@@ -98,7 +98,7 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Boat 17 (Captain T): (1x): Boat 17 (Captain T): World's End -> Dungeon Cove (0.1% -> 0.1% a chest)
 - Boat 18 (Captain Q): (1x): Boat 18 (Captain Q): The Maw -> Crystal Enclave (100.0% -> 0.1% a chest)
 - Boat 19 (Captain R): (1x): Boat 19 (Captain R): World's End -> Dungeon Cove (0.1% -> 0.1% a chest)
-- Next goal: Fang of (1x): Next goal: Fang of the Gods 1 -> 4
+- Next goal: Fang of (1x): Next goal: Fang of the Gods 2 -> 4
 - Next goal: Anyone Minor (1x): Next goal: Anyone Minor Linked to Purrmep 0 -> 1
 - Next goal: Moai HeadGet (1x): Next goal: Moai HeadGet bonuses from all shrines from any map! You must be in same map/worl 6 -> 7
 - Next goal: Fly 131.29M (1x): Next goal: Fly 131.29M -> 454.0M
@@ -107,9 +107,9 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Next goal: Level 313/328 (1x): Next goal: Level 313/328 booked Orb of Remembrance talent (Divine Knight only) 313 -> 328
 - Next goal: Artifact - (1x): Next goal: Artifact - The Onyx Lantern 4 -> 7
 - Next goal: Shells needed (1x): Next goal: Shells needed for Menagerie Rank 7 0 -> 3
-- Next goal: Mission 1 (1x): Next goal: Mission 1 9816 -> 10000
+- Next goal: Mission 1 (1x): Next goal: Mission 1 9843 -> 10000
 - Next goal: Unlock 7 (1x): Next goal: Unlock 7 0 -> 1
-- Clam: buy Multi-Scalping (414K (1x): Clam: buy Multi-Scalping (414K pearls).
+- Clam: buy Pearl Value (1x): Clam: buy Pearl Value (4.1M pearls), Clam Comrades (6.9M pearls), Lucky Day (960K pearls), Multi-Scalping (414K pearls), Frugality (672K pearls), Pure Pearls (7
 - Sushi Station: Griffy: After (1x): Sushi Station: Griffy: After the cascade leaves one tier 28, merge tier-27 sushi to restart paired upgrades.
 - Advice Fish: Next goal: (1x): Advice Fish: Next goal: Advice on Life and Death:Level 69: +4.1/10% faster W7 mob respawn rate 40.8% -> 100%
 - Zenith Market: Next goal: (1x): Zenith Market: Next goal: TRUE ZEN:1.16x higher bonuses from Zenith Statues 8 -> 250
@@ -121,7 +121,7 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Refinery: Next goal: Rank (1x): Refinery: Next goal: Rank 40 Red Salt: deficit  -> -184
 - Refinery: Next goal: Red (1x): Refinery: Next goal: Red Salt 40 -> 14200
 - Refinery: Next goal: Green (1x): Refinery: Next goal: Green Salt 20 -> 14200
-- AutoReview's top atom is (1x): AutoReview's top atom is Helium: 459M particles, about 49.1 days away at your rate (7.94M a day).
+- AutoReview's top atom is (1x): AutoReview's top atom is Helium: 459M particles, about 23.4 days away at your rate (16.6M a day).
 - Next goal: Royal Talent (1x): Next goal: Royal Talent Points I 66 -> 200
 - Next goal: Plutus the (1x): Next goal: Plutus the Prosperous 0 -> 1
 - Next goal: Menagerie Unlock 18: Boosts max Flair LV of Statues to ElegantCosts 1 (1x): Next goal: Menagerie Unlock 18: Boosts max Flair LV of Statues to ElegantCosts 11.68M Lumi, 0 -> 1 · BLOCKED: needs a higher Menagerie Rank
@@ -132,6 +132,7 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Next goal: Complete the (1x): Next goal: Complete the Godshard Set 0 -> 1
 - Next goal: Doublestring Godshooter (1x): Next goal: Doublestring Godshooter 0 -> 1
 - Next goal: Emperor Kabuto (1x): Next goal: Emperor Kabuto 0 -> 1
+- SWAP print Godshard Ore (1x): SWAP print Godshard Ore -> Void Ore (sample 70.4M; runs out in 0.1 days). Changing a print does not take a sample, so Gold Relic keeps its days.
 - sources/findings/hole_caverns_1-5.md (1x): sources/findings/hole_caverns_1-5.md
 - Move Well buckets onto (1x): Move Well buckets onto the rock layer: Cobaltine 125K left gates #27, #30, #53 [Griffy gPQrOK53BDI + findings/hole_caverns_1-5.md]
 - Zack 2026-11-27: Bish drives (1x): Zack 2026-11-27: Bish drives Worship (system owner). Totem waves are Autistacular's. Prayers moved to every_character 2026-11-19
@@ -157,18 +158,18 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Next goal: Event Shop (1x): Next goal: Event Shop - Storage Chest 0 -> 1
 - Next goal: Autistotle not (1x): Next goal: Autistotle not best in Catching 100 -> 137
 - Next goal: Autistomatic can (1x): Next goal: Autistomatic can level Mining 137 -> 140
-- Next goal: Daily Operating (1x): Next goal: Daily Operating Procedure (G3):Gives you +2 more operations to start every day a 2 -> 4
+- Next goal: Daily Operating (1x): Next goal: Daily Operating Procedure (G3):Gives you +3 more operations to start every day a 3 -> 4
 - Next goal: Spadespire (Heaty (1x): Next goal: Spadespire (Heaty Hole)Found in World 2, at the enterance of Snakenhotep's Crypt 0 -> 1
 - Next goal: Adds another (1x): Next goal: Adds another shape to your Research Grid! 0 -> 1
 - Your call on the (1x): Your call on the free exalt: Pulse says the vendor shop stamp, AutoReview says Summoner Stone.
 - Greenstacks: Next goal: Collect (1x): Greenstacks: Next goal: Collect 200 Greenstacks 182 -> 200
-- Endangered Greenstacks: Next goal: (1x): Endangered Greenstacks: Next goal: Strange Rock- Stiltzcho: No Stone Unturned 0% -> 100%
+- Endangered Greenstacks: Next goal: (1x): Endangered Greenstacks: Next goal: Casual Confidante- Goldric: Only Winners have Portraits 0% -> 100%
 - Event Shop: Next goal: (1x): Event Shop: Next goal: Golden Tome: Adds a new DMG Multi bonus type to the Tome in World 4 8 -> 35
 - Bonus Ballot: Next goal: (1x): Bonus Ballot: Next goal: Equinox: Voter Rights: +0/44% Ballot Bonus 0 -> 44
 - Meritocracy: Next goal: Multiplies (1x): Meritocracy: Next goal: Multiplies all Gaming Bits gained by 8x  -> 73%
-- SWAP print Dreadlo Ore (1x): SWAP print Dreadlo Ore -> Void Ore (sample 72M; runs out in 1.3 days). Changing a print does not take a sample, so Gold Relic keeps its days.
+- SWAP print Dreadlo Ore (1x): SWAP print Dreadlo Ore -> Void Ore (sample 72M; runs out in 0.1 days). Changing a print does not take a sample, so Gold Relic keeps its days.
 - Next goal: Copper Ore (1x): Next goal: Copper Ore 1.34B -> 8.0B
-- Amber buys in sourced (1x): Amber buys in sourced order (you have 42.3T amber): Overpow Technique 1 -> 2: 134B amber (can buy). Griffy (Apr 2026): POW upgrades first | Depthing the POW 138
+- Amber buys in sourced (1x): Amber buys in sourced order (you have 42.3T amber): Overpow Technique 1 -> 2: 130B amber (can buy). Griffy (Apr 2026): POW upgrades first | Depthing the POW 138
 - Next goal: Lunarheim:+30 Max (1x): Next goal: Lunarheim:+30 Max LV for Cooking Meals! +1 Super Talent PTS! +2 Gallery Slots! 0 -> 1
 - Next goal: Level 85 (1x): Next goal: Level 85 7.8% -> 100%
 - Autistomatic- Kill 1M Crabcakes (1x): Autistomatic- Kill 1M Crabcakes for W2 Weekly Boss (7.05K -> 1000K)
@@ -190,7 +191,7 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Then Teh TOM 250 (1x): Then Teh TOM 250 -> 261.
 - Then Cooking Knowledge 400 (1x): Then Cooking Knowledge 400 -> 428.
 - Then Go Go Bubba (1x): Then Go Go Bubba the Seal 240 -> 247.
-- Then Mega Bits 237 (1x): Then Mega Bits 237 -> 246.
+- Then Mega Bits 239 (1x): Then Mega Bits 239 -> 246.
 - Then Smarter Villagers 37 (1x): Then Smarter Villagers 37 -> 41.
 - Next goal: Kitchen Dream-mare (1x): Next goal: Kitchen Dream-mare 315 -> 327
 - Next goal: Wicked Smart (1x): Next goal: Wicked Smart 395 -> 584
@@ -208,7 +209,7 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - AutoReview (tier ): King (1x): AutoReview (tier ): King of Food20% Food Effect 0->1; Dice Dynamo2% Luk 0->1; Ultra Unboxer3% Drop Rate 0->1; Megalodon15% Crit Chance10% Total Damage 0->1
 - Gallery: Next goal: King (1x): Gallery: Next goal: King of Food20% Food Effect 0 -> 1
 - Gallery: Next goal: Riftwalker (1x): Gallery: Next goal: Riftwalker Nametag63.15% Xp From MonstersLevel Multi: 1x 1 -> 5
-- Dancing Coral: Next goal: (1x): Dancing Coral: Next goal: 1.04x Class EXP gain per Pantheon Shrine level above 200Unlock for 991 Char Cora 255 -> 991
+- Dancing Coral: Next goal: (1x): Dancing Coral: Next goal: 1.04x Class EXP gain per Pantheon Shrine level above 200Unlock for 991 Char Cora 260 -> 991
 - Prayers on: none. (1x): Prayers on: none.
 - Autistachio- Kill 1M Green (1x): Autistachio- Kill 1M Green Mushrooms for W2 Weekly Boss (255.87K -> 1000K)
 - Autistachio- Kill 1M Crabcakes (1x): Autistachio- Kill 1M Crabcakes for W2 Weekly Boss (26.04K -> 1000K)
