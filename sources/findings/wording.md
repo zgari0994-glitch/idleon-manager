@@ -67,7 +67,7 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Vials: Next goal: Max (1x): Vials: Next goal: Max 56 total vials 52 -> 56
 - Vials: Next goal: Total (1x): Vials: Next goal: Total Vial Effect bonus: 4.68x 4.68x -> 5.96x
 - Sigils: Next goal: Artifact (1x): Sigils: Next goal: Artifact - Chilled Yarn: 6/8x 5 -> 7
-- Next goal: Maple and her Nostalgic SpearfishReward: 18.5x Total DMG 9 -> 10 (1x): Next goal: Maple and her Nostalgic SpearfishReward: 18.5x Total DMG 9 -> 10 · LOCKED -> UNLOCKED (Chucklemire boss done, save 2026-11-27): now fight the Teal ba
+- Next goal: Maple and (1x): Next goal: Maple and her Nostalgic SpearfishReward 9 -> 10
 - Next goal: Zerg SurpriseReward (1x): Next goal: Zerg SurpriseReward 100 -> 101
 - Next goal: 142.61x Total (1x): Next goal: 142.61x Total DMG 143 -> 360
 - AutoReview wants Ethereal Opals, (1x): AutoReview wants Ethereal Opals, Parallel Golden Food, Parallel Statues, Villager Indoctrination, Fractal Tesseract, My Talents, and Mine Alone, Astrology Culti

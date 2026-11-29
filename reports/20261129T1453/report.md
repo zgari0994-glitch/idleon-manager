@@ -433,8 +433,6 @@
 - [Autiszemo] Leave Royal Sampler on until print day.
 - [Autistocat] Prayers on: Skilled Dimwit, The Royal Sampler.
 - [Autistocat] giant-monster prayers: remove before the weekly reset so giant-kill quests still count.
-- [Autistocat] Midas Minded / Big Brain Time: drop rate / class EXP when you overkill the map (curse raises mob HP).
-- [Autistocat] Unending Energy: +Class & Skill EXP, but AFK caps at 10h: only when you claim within 10h.
 - [Autistocat] Leave Royal Sampler on until print day.
 - [Autisticles] Prayers on: Skilled Dimwit, The Royal Sampler.
 - [Autisticles] Midas Minded / Big Brain Time: drop rate / class EXP when you overkill the map (curse raises mob HP).
@@ -605,6 +603,7 @@
 
 ## summoning  (Autistocat)  AR Summoning: 0/0/?
 - TOP: claim the familiar EXP (39,468,032 EXP, 0.4d of it).
+- Teal battles: 9 of 18 won. Next: Maple (18.50x Total DMG).
 
 ## sushi_station  (Autisticles)  AR Sushi Station: /?
 - TOP dailies: use 5 Jelly operations, play 3 Minehead tries, spend Sushi fuel (nearly full).
@@ -728,7 +727,7 @@
 - [Autiszemo] Farming: Spend 3 Land Rank points, Toolbox's optimizer puts them into the Evolution boosts
 - [Autiszemo] Farming: Night Market (89.6K beans): buy Value Gmo, Exp Gmo, Og Fertilizer first
 - [Autiszemo] Farming: Day Market is paid in crops and 5 upgrades are waiting on them
-- [Autiszemo] Farming: Collect all crops, replant
+- [Autiszemo] Farming: Farming: Stacks for Evolution Gmo (200 crops) (221 / 180) READY
 - [Autiszemo] Cooking: push Unlock max level 150 plates to 150 (now 120)
 - [Autiszemo] Cooking: Lowest meals: Tasty Treat 66, Divorce Cake 67, Singing Seed 68, Giga Chip 69 (cap 120)
 - [Autiszemo] Cooking: Meals cap at level 120
@@ -750,6 +749,7 @@
 - [Autiszemo] Prayers: Prayers on: Midas Minded, Skilled Dimwit, The Royal Sampler
 - [Autiszemo] Prayers: Midas Minded / Big Brain Time: drop rate / class EXP when you overkill the map (curse raises mob HP)
 - [Autiszemo] Worship: worship level 98, charge full in 7d 13h
+- [Autiszemo] Talents: switch to talent preset 1 (skilling) for where he is parked
 - [Autiszemo] Cards: presets 3 not built to plan yet (card build session).
 - [Autiszemo] Traps: nothing needed
 - [Autiszemo] Divinity: nothing needed (Doot gives every god to everyone)
@@ -775,9 +775,8 @@
 - [Autiszemo] Talents to level next (Library checkouts): #31 Worming Undercover 257 -> 328 (Griffy: Sets fishing talents: fishing XP AFK gains and worming undercover up to 10 or even 20 and )
 - [Autiszemo] Talents to level next (Library checkouts): #45 Overflowing Ladle 289 -> 328 (Griffy: Use ladles on Deathbringer because Overflowing Ladles in the Blood Berserker tab grants 60)
 - [Autiszemo] Talents to level next (Library checkouts): #48 Symbols of Beyond R 295 -> 320 (AutoReview library priority)
-- [Autiszemo] PARK: [LAW] Death Note ZOW/CHOW maps. Why: Law 2, only he does this: his ZOWs and CHOWs only count on him. Finish: Coralcave Guardian at Coralcave Perimeter: 12K kills left (102 of 108 ZOWs). Source: zack
-then: [JOB] bones push map (Grimoire). Why: Zack 2026-11-27: after the small Death Note kills, Zemo pushes bones. Finish: finish line = GAP (no measurable target yet). Source: zack. Gap: bones map + finish line not set yet  [STALE CHECK: no finish line]
-- [Autistocat] Unblocks other characters (do these first): autistronaut is waiting on you: UNLOCKED (Chucklemire boss done, save 2026-11-27): now fight the Teal battles, see brain/s (unlocks Teal Summoning battles)
+- [Autiszemo] PARK: [LAW] W7 Spelunking cave 2 (Decaying Crevasse). Why: Law 1 goal Spelunking (lore boss 6/10 in cave 6 (boss at depth 50; best depth 33; next unbroken object there needs POW 36Q (you have 807T)). Unlocks: +30 Max LV for Cooking Meals!; +1 Super Talent PTS!; +2 Gallery Slots!). Why this cave: level 26: cave 2 is the deepest he runs well (my read). Finish: Chapter 2: % Spelunking EXP gain 8.9/66; cave 2 best depth 32. Source: goal review + spot rules (Zack 2026-11-27)
+now: Coralcave Guardian on Coralcave Perimeter (FIGHTING)
 - [Autistocat] Alchemy: push Warriors Rule (Printing!) to 950 (now 908)
 - [Autistocat] Alchemy: Sigils are the weakest part of Alchemy (tier 1/8)
 - [Autistocat] Alchemy: The Loot Pile sigil (more sailing chests) would take one character about 4 days
@@ -787,6 +786,8 @@ then: [JOB] bones push map (Grimoire). Why: Zack 2026-11-27: after the small Dea
 - [Autistocat] Lab: 16 of 18 lab bonuses on, 20 of 24 jewels on (22 owned)
 - [Autistocat] Lab: Autistachio isn't souped up, so his lab range is lower
 - [Autistocat] Summoning: claim the familiar EXP (39.5M EXP, 0.4d of it)
+- [Autistocat] Summoning: Teal battles: 9 of 18 won
+- [Autistocat] Summoning: Push Maple and her Nostalgic SpearfishReward to 10 (now 9)
 - [Autistocat] Summoning: Push Zerg SurpriseReward to 101 (now 100)
 - [Autistocat] Summoning: Push 142.61x Total DMG to 360 (now 143)
 - [Autistocat] Tesseract: push Total Tesseract Upgrades to 2750 (now 2384)
@@ -800,14 +801,12 @@ then: [JOB] bones push map (Grimoire). Why: Zack 2026-11-27: after the small Dea
 - [Autistocat] Kilroy (weekly, mage line): Killroy: 2 rooms this week
 - [Autistocat] Kilroy (weekly, mage line): Push Current Skull Ratio to 66.7% (now 21.7%)
 - [Autistocat] Kilroy (weekly, mage line): Push Artifact Find to 100% (now 50.8%)
-- [Autistocat] Unlock: Teal Summoning battles (Danny 9.75x DMG, Monty 1.59x artifact find...): nothing needed
 - [Autistocat] Prayers: leave Royal Sampler on until print day
 - [Autistocat] Prayers: Prayers on: Skilled Dimwit, The Royal Sampler
 - [Autistocat] Prayers: giant-monster prayers: remove before the weekly reset so giant-kill quests still count
-- [Autistocat] Prayers: Midas Minded / Big Brain Time: drop rate / class EXP when you overkill the map (curse raises mob HP)
-- [Autistocat] Prayers: Unending Energy: +Class & Skill EXP, but AFK caps at 10h: only when you claim within 10h
 - [Autistocat] Worship: worship level 95, charge full in 18d 19h
 - [Autistocat] 3D Printer slots: printing: Jungle Logs (1.7B), Oak Logs (4B) | samples held: Oak Logs 4B, Bleach Logs 2.5B, Jungle Logs 1.7B, Potty Rolls 514M, Wispy Lumber 241M
+- [Autistocat] Talents: switch to talent preset 1 (skilling) for where he is parked
 - [Autistocat] Cards: presets 3 not built to plan yet (card build session).
 - [Autistocat] Traps: nothing needed
 - [Autistocat] Divinity: nothing needed (Doot gives every god to everyone)
@@ -820,10 +819,8 @@ then: [JOB] bones push map (Grimoire). Why: Zack 2026-11-27: after the small Dea
 - [Autistocat] Talents to level next (Library checkouts): #33 Arcane Crystals 266 -> 328 (Griffy: Super Arcane Crystals to create more arcane monsters.)
 - [Autistocat] Talents to level next (Library checkouts): #38 Essential Essence 271 -> 328 (Griffy: Super Essential Essences to reduce summoning upgrade costs and push Endless faster.)
 - [Autistocat] Talents to level next (Library checkouts): #44 Passion of the Summon 287 -> 328 (AutoReview library priority)
-- [Autistocat] PARK: [ZACK'S PLAN] W1 / Froggy Fields / Frog. Why: Zack's plan (brain/plans.yaml cat_frogs): AFK for crystals on the frog map while Zack is at work, active there overnight. Finish: Zack's plan: until we pick the next map together. Source: zack
+- [Autistocat] PARK: [LAW] W7 Spelunking cave 2 (Decaying Crevasse). Why: Law 1 goal Spelunking (lore boss 6/10 in cave 6 (boss at depth 50; best depth 33; next unbroken object there needs POW 36Q (you have 807T)). Unlocks: +30 Max LV for Cooking Meals!; +1 Super Talent PTS!; +2 Gallery Slots!). Why this cave: level 25: cave 2 is the deepest he runs well (my read). Finish: Chapter 2: % Spelunking EXP gain 8.9/66; cave 2 best depth 32. Source: goal review + spot rules (Zack 2026-11-27)
 now: Eggroll on Sushi Perimeter (FIGHTING)
-then: [LAW] W7 Spelunking cave 2 (Decaying Crevasse). Why: Law 1 goal Spelunking (lore boss 6/10 in cave 6 (boss at depth 50; best depth 33; next unbroken object there needs POW 36Q (you have 807T)). Unlocks: +30 Max LV for Cooking Meals!; +1 Super Talent PTS!; +2 Gallery Slots!). Why this cave: level 25: cave 2 is the deepest he runs well (my read). Finish: Chapter 2: % Spelunking EXP gain 8.9/66; cave 2 best depth 32. Source: goal review + spot rules (Zack 2026-11-27)
-then: [CLASS] Active-first (Cranium Cooking active). Why: master class progress is active-only without its AFK mechanic. Finish: finish line = GAP (no measurable target yet). Source: Griffy N5yJ4-tZLbY 00:52 (2026-10-04). Gap: plain AFK spot not sourced  [STALE CHECK: no finish line]
 - [Autisticles] Sailing: claim chests every time you're on
 - [Autisticles] Sailing: GOAL: raise artifact find so new tiers are reachable
 - [Autisticles] Sailing: 1
@@ -883,7 +880,7 @@ then: [CLASS] Active-first (Cranium Cooking active). Why: master class progress 
 - [Autisticles] Talents to level next (Library checkouts): #29 Elusive Efficiency 254 -> 328 (Pulse: Elusive efficiency same notes as previous classes; great)
 - [Autisticles] Talents to level next (Library checkouts): #43 Symbols of Beyond G 269 -> 320 (AutoReview library priority)
 - [Autisticles] Talents to level next (Library checkouts): #47 Teleki-net-ic Logs 298 -> 328 (AutoReview library priority)
-- [Autisticles] PARK: [LAW] W7 Spelunking cave 3 (Buried Church). Why: Law 1 goal Spelunking (lore boss 6/10 in cave 6 (boss at depth 50; best depth 33; next unbroken object there needs POW 36Q (you have 807T)). Unlocks: +30 Max LV for Cooking Meals!; +1 Super Talent PTS!; +2 Gallery Slots!). Why this cave: level 62: cave 3 has the bigger open page need, Chapter 3 96% short (weakest % extra Overstim Fill Rate 0/550). Close call vs cave 4: your call in the moment. Finish: Chapter 3: % extra Overstim Fill Rate 0/550; and 4 more
+- [Autisticles] PARK: [LAW] W7 Spelunking cave 2 (Decaying Crevasse). Why: Law 1 goal Spelunking (lore boss 6/10 in cave 6 (boss at depth 50; best depth 33; next unbroken object there needs POW 36Q (you have 807T)). Unlocks: +30 Max LV for Cooking Meals!; +1 Super Talent PTS!; +2 Gallery Slots!). Why this cave: level 62: cave 2 has the bigger open page need, Chapter 2 80% short (weakest % Spelunking EXP gain 8.9/66). Close call vs cave 4: your call in the moment. Finish: Chapter 2: % Spelunking EXP gain 8.9/66; and 4 more
 - [Autistastic] Construction: keep the Spore Cap, Copper, Goldfish, Fly and Pocket Sand prints, they feed the salts
 - [Autistastic] Construction: The salts use 2 Dune Soul per cycle and 5 Frigid Soul per cycle and 2 Breezy Soul per cycle
 - [Autistastic] Construction: Salt Lick Refinery Speed is 76/100, Autistopher can buy 3 more now
@@ -997,7 +994,7 @@ retired: Cavern 15 Temple (Dragon Statue 187 / 150): target hit, removed
 - [Autistabish] Talents to level next (Library checkouts): #10 Mana Is Life 212 -> 328 (Pulse: Mana is life is okay but no need to super)
 - [Autistabish] Talents to level next (Library checkouts): #17 Leaf Thief 225 -> 328 (Pulse: Leaf thief good; deforesting all doubt scales with wisdom and is good)
 - [Autistabish] Talents to level next (Library checkouts): #21 Deforesting All Doubt 228 -> 328 (Pulse: Leaf thief good; deforesting all doubt scales with wisdom and is good)
-- [Autistabish] PARK: [LAW] W7 Spelunking cave 2 (Decaying Crevasse). Why: Law 1 goal Spelunking (lore boss 6/10 in cave 6 (boss at depth 50; best depth 33; next unbroken object there needs POW 36Q (you have 807T)). Unlocks: +30 Max LV for Cooking Meals!; +1 Super Talent PTS!; +2 Gallery Slots!). Why this cave: level 61: cave 2 has the bigger open page need, Chapter 2 80% short (weakest % Spelunking EXP gain 8.9/66). Close call vs cave 4: your call in the moment. Finish: Chapter 2: % Spelunking EXP gain 8.9/66; cave 2 best depth 32. Source: goal review + spot rules (Zack 2026-11-27)
+- [Autistabish] PARK: [LAW] W7 Spelunking cave 3 (Buried Church). Why: Law 1 goal Spelunking (lore boss 6/10 in cave 6 (boss at depth 50; best depth 33; next unbroken object there needs POW 36Q (you have 807T)). Unlocks: +30 Max LV for Cooking Meals!; +1 Super Talent PTS!; +2 Gallery Slots!). Why this cave: level 61: cave 3 has the bigger open page need, Chapter 3 96% short (weakest % extra Overstim Fill Rate 0/550). Close call vs cave 4: your call in the moment. Finish: Chapter 3: % extra Overstim Fill Rate 0/550; cave 3 best depth 40. Source: goal review + spot rules (Zack 2026-11-27)
 now: Decaying Crevasse on Barnacle Curb (SPELUNKING)
 keep? Bish has been on Decaying Crevasse (Barnacle Curb) for 2 pulls. Say "Bish active <activity>" to pin it, or move him back
 then: [CLASS] Candy or Active ES on the statue mob. Why: ES clears statue mobs fast. Finish: finish line = GAP (no measurable target yet). Source: AutoReview  [STALE CHECK: no finish line]
@@ -1056,7 +1053,7 @@ retired: Cryosnakes map (Seesaw Statue 190 / 40): target hit, removed
 - [Autistacular] Talents to level next (Library checkouts): #30 Eternal Hunt 256 -> 328 (Griffy: Eternal Hunt summons a reindeer whose death helps respawns and temporarily increases dust )
 - [Autistacular] Talents to level next (Library checkouts): #46 Eagle Eye 290 -> 328 (Griffy: Next priority is another shiny frog to raise vial chance for higher Eagle Eye procs.)
 - [Autistacular] PARK: [MASTERCLASS] Fighting AFK (no candy) on a Stardust map, your pick (per-map AFK dust rates aren't in the data). Why: Compass is the #2 need and Stardust is the biggest gap to To reach Tier 5 (needs at least 0.2x your balance, next-level costs only, my read). idleon.wiki Wind Walker (fan wiki, flagged): dust + medallions drop only while ACTIVE in Tempest Form. AFK banks Aethermoons only from non-candy FIGHTING AFK, and only after 1000 Aether Fragments; 1 moon = 1h of dust at the AFK Info rate of the map he stands on when used (1 moon per 2h vs per 1h AFK: UNCONFIRMED). Spelunking AFK = 0 moons. Finish: Compass AutoReview 3/10 (To reach Tier 5); medallions 38; next abomination #19. Source: idleon.wiki Wind Walker (fan wiki, flagged) + save
-then: [LAW] W7 Spelunking cave 3 (Buried Church). Why: Law 1 goal Spelunking (lore boss 6/10 in cave 6 (boss at depth 50; best depth 33; and 4 more
+then: [LAW] W7 Spelunking cave 2 (Decaying Crevasse). Why: Law 1 goal Spelunking (lore boss 6/10 in cave 6 (boss at depth 50; best depth 33; and 4 more
 - [Autistotle] Unblocks other characters (do these first): autisticles is waiting on you: W7 map push + Research level (unlocks Jelly Operator / The Button)
 - [Autistotle] Unblocks other characters (do these first): Autistronaut is waiting on you: Gem shop rotation (watch) (unlocks Elite Class Swap Token)
 - [Autistotle] Storage: push 4th Anniversary Bag (Limited Availability): 0/8 slots to 1 (now 0)
@@ -1125,7 +1122,7 @@ then: [LAW] W7 Spelunking cave 3 (Buried Church). Why: Law 1 goal Spelunking (lo
 - [Autistotle] Talents to level next (Library checkouts): #3 Cmon Out Crystals 185 -> 328 (AutoReview library priority)
 - [Autistotle] Talents to level next (Library checkouts): #13 One Step Ahead 213 -> 328 (Griffy: Maestro already has the Pawn One Step Ahead Checkmate ability.)
 - [Autistotle] Talents to level next (Library checkouts): #26 Printer Go Brrr 217 -> 298 (Griffy: Printer Go Brrr grants printer progress with a cooldown-reset chance; both scale, reaching)
-- [Autistotle] PARK: [LAW] W7 Spelunking cave 2 (Decaying Crevasse). Why: Law 1 goal Spelunking (lore boss 6/10 in cave 6 (boss at depth 50; best depth 33; next unbroken object there needs POW 36Q (you have 807T)). Unlocks: +30 Max LV for Cooking Meals!; +1 Super Talent PTS!; +2 Gallery Slots!). Why this cave: level 68: cave 2 has the bigger open page need, Chapter 2 80% short (weakest % Spelunking EXP gain 8.9/66). Close call vs cave 4: your call in the moment. CHECK IN GAME: open the AFK window on caves 1-4 and keep him on the highest Spelunking EXP/hr (idleon.wiki: EXP comes from Spelunking Efficiency). Finish: Chapter 2: % Spelunking EXP gain 8.9/66; and 2 more
+- [Autistotle] PARK: [LAW] W7 Spelunking cave 3 (Buried Church). Why: Law 1 goal Spelunking (lore boss 6/10 in cave 6 (boss at depth 50; best depth 33; next unbroken object there needs POW 36Q (you have 807T)). Unlocks: +30 Max LV for Cooking Meals!; +1 Super Talent PTS!; +2 Gallery Slots!). Why this cave: level 68: cave 3 has the bigger open page need, Chapter 3 96% short (weakest % extra Overstim Fill Rate 0/550). Close call vs cave 4: your call in the moment. CHECK IN GAME: open the AFK window on caves 2-4 and keep him on the highest Spelunking EXP/hr (idleon.wiki: EXP comes from Spelunking Efficiency). Finish: Chapter 3: % extra Overstim Fill Rate 0/550; and 2 more
 - [Autistomatic] Construction #2: nothing needed
 - [Autistomatic] Ore prints: SWAP print Dreadlo Ore -> Platinum Ore (sample 180M; runs out in 3.4 days)
 - [Autistomatic] Ore prints: Printing: Dreadlo Ore (18.1M), Prehistrium Ore (2.5M) | samples held: Copper Ore 1.3B, Iron Ore 732M, Gold Ore 366M, Platinum Ore 180M, Void Ore 72M
@@ -1176,7 +1173,6 @@ now: Pirate Underling on Pirate Upper Deck (FIGHTING)
 - [Autistronaut] Log prints: push Oak Logs to 10.0B (now 4.42B)
 - [Autistronaut] Log prints: Printing: Oak Logs (4.4B), Oak Logs (4.4B) | samples held: Oak Logs 4.4B, Bleach Logs 269M, Jungle Logs 183M, Potty Rolls 55.5M, Wispy Lumber 26M
 - [Autistronaut] Lab #2: nothing needed
-- [Autistronaut] Unlock: Teal Summoning battles (Danny 9.75x DMG, Monty 1.59x artifact find...): nothing needed
 - [Autistronaut] Unlock: Elite Class Swap Token: gem shop rotation (watch)
 - [Autistronaut] Unlock: BLOCKED on Autistotle's job
 - [Autistronaut] Prayers: leave Royal Sampler on until print day

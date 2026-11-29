@@ -2,7 +2,7 @@
  "meta": {
   "game_save_utc": "2026-11-29T14:53:06.867000+00:00",
   "game_save_et": "2026-11-29 09:53 AM ET",
-  "review_run_et": "2026-11-29 10:24 AM ET",
+  "review_run_et": "2026-11-29 12:08 PM ET",
   "autoreview_last_update": "Nov 29, 2026, 2:53:06 PM UTC",
   "switches": {
    "autoloot": "on",
@@ -32,9 +32,8 @@
    "class": "Death Bringer",
    "level": 959,
    "afk": {
-    "text": "Death Note ZOW/CHOW maps",
-    "src": "zack",
-    "park_rule": "with Autiszemo"
+    "text": "GAP",
+    "src": "GAP"
    },
    "save_map": "W7 map 312",
    "money": 1.27394652402793e+31,
@@ -986,8 +985,8 @@
     "Loot Luggage: 1 slots (Vendor)"
    ],
    "park": {
-    "text": "Death Note ZOW/CHOW maps",
-    "src": "zack"
+    "text": "GAP",
+    "src": "GAP"
    },
    "toward": {
     "first": "Farming",
@@ -1035,7 +1034,6 @@
       "Spend 3 Land Rank points, Toolbox's optimizer puts them into the Evolution boosts.",
       "Night Market (89.6K beans): buy Value Gmo, Exp Gmo, Og Fertilizer first.",
       "Day Market is paid in crops and 5 upgrades are waiting on them. Holding crops fixes this too.",
-      "Collect all crops, replant",
       "Farming: Griffy: Before Overgrowth, focus on crop discoveries and possibly additional plots.",
       "Farming: Griffy: Develop farming and summoning before heavily pushing World 7 because World 6 skills accelerate account progress.",
       "Farming: Stacks for Evolution Gmo (200 crops) (221 / 180) READY",
@@ -1192,7 +1190,7 @@
    "level": 881,
    "afk": {
     "text": "GAP",
-    "src": "zack"
+    "src": "GAP"
    },
    "save_map": "W7 map 318",
    "money": 2.4490578983502057e+31,
@@ -1656,7 +1654,7 @@
        "state": "open",
        "items": [
         {
-         "locked": "LOCKED -> UNLOCKED (Chucklemire boss done, save 2026-11-27): now fight the Teal battles, see brain/systems/summoning.md",
+         "locked": "",
          "section": "Summoning",
          "group": "Regular Battles",
          "label": "Maple and her Nostalgic SpearfishReward: 18.5x Total DMG",
@@ -1667,7 +1665,7 @@
          "infinite": false
         },
         {
-         "locked": "LOCKED -> UNLOCKED (Chucklemire boss done, save 2026-11-27): now fight the Teal battles, see brain/systems/summoning.md",
+         "locked": "",
          "section": "Summoning",
          "group": "Regular Battles",
          "label": "Mr. K and his Crusty CrabsReward: 1.81x Artifact Find",
@@ -1799,7 +1797,7 @@
      ],
      "next": [
       {
-       "locked": "LOCKED -> UNLOCKED (Chucklemire boss done, save 2026-11-27): now fight the Teal battles, see brain/systems/summoning.md",
+       "locked": "",
        "section": "Summoning",
        "group": "Regular Battles",
        "label": "Maple and her Nostalgic SpearfishReward: 18.5x Total DMG",
@@ -1810,7 +1808,7 @@
        "infinite": false
       },
       {
-       "locked": "LOCKED -> UNLOCKED (Chucklemire boss done, save 2026-11-27): now fight the Teal battles, see brain/systems/summoning.md",
+       "locked": "",
        "section": "Summoning",
        "group": "Regular Battles",
        "label": "Mr. K and his Crusty CrabsReward: 1.81x Artifact Find",
@@ -1821,7 +1819,7 @@
        "infinite": false
       },
       {
-       "locked": "LOCKED -> UNLOCKED (Chucklemire boss done, save 2026-11-27): now fight the Teal battles, see brain/systems/summoning.md",
+       "locked": "",
        "section": "Summoning",
        "group": "Regular Battles",
        "label": "Frankton and his Crab Army of DoomReward: 4.15x Crop EVO",
@@ -2275,15 +2273,7 @@
      "src": "zack"
     }
    ],
-   "locked": [
-    {
-     "feature": "Teal Summoning battles (Danny 9.75x DMG, Monty 1.59x artifact find...)",
-     "match": "Regular Battles/Teal",
-     "unlock": "UNLOCKED (Chucklemire boss done, save 2026-11-27): now fight the Teal battles, see brain/systems/summoning.md",
-     "src": "Toolbox source (summoning.ts TEAL_ROCK_LORE_CAVE=4; game text 'Teal Summoning is now available')",
-     "owner": "Autistronaut, Autistocat"
-    }
-   ],
+   "locked": [],
    "talents": {
     "Skilling High": [
      "Essential Essence 271/328",
@@ -2325,7 +2315,7 @@
    ],
    "park": {
     "text": "GAP",
-    "src": "zack"
+    "src": "GAP"
    },
    "toward": {
     "first": null,
@@ -2372,13 +2362,6 @@
      ]
     },
     {
-     "block": "Unblocks other characters (do these first)",
-     "kind": "prereq",
-     "steps": [
-      "Autistronaut is waiting on you: UNLOCKED (Chucklemire boss done, save 2026-11-27): now fight the Teal battles, see brain/s (unlocks Teal Summoning battles)."
-     ]
-    },
-    {
      "block": "Alchemy",
      "kind": "playbook",
      "steps": [
@@ -2422,9 +2405,10 @@
      "kind": "playbook",
      "steps": [
       "TOP: claim the familiar EXP (39.5M EXP, 0.4d of it).",
+      "Teal battles: 9 of 18 won. Next: Maple (18.50x Total DMG).",
       "Griffy: Place summons near clustered enemies so spike area damage hits multiple targets.",
       "Griffy: Sometimes concentrating summons along the top or bottom can win using the Zerg strategy.",
-      "Next goal: Maple and her Nostalgic SpearfishReward: 18.5x Total DMG 9 -> 10 \u00b7 LOCKED -> UNLOCKED (Chucklemire boss done, save 2026-11-27): now fight the Teal battles, see brain/systems/summoning.md",
+      "Next goal: Maple and her Nostalgic SpearfishReward 9 -> 10",
       "Next goal: Zerg SurpriseReward 100 -> 101",
       "Next goal: 142.61x Total DMG 143 -> 360"
      ]
@@ -2467,11 +2451,6 @@
      ]
     },
     {
-     "block": "Unlock: Teal Summoning battles (Danny 9.75x DMG, Monty 1.59x artifact find...)",
-     "kind": "playbook",
-     "steps": []
-    },
-    {
      "block": "Levers for other jobs",
      "kind": "lever",
      "steps": [
@@ -2487,8 +2466,6 @@
      "steps": [
       "Prayers on: Skilled Dimwit, The Royal Sampler.",
       "giant-monster prayers: remove before the weekly reset so giant-kill quests still count.",
-      "Midas Minded / Big Brain Time: drop rate / class EXP when you overkill the map (curse raises mob HP).",
-      "Unending Energy: +Class & Skill EXP, but AFK caps at 10h: only when you claim within 10h.",
       "Leave Royal Sampler on until print day."
      ]
     },
@@ -8407,7 +8384,7 @@
          "locked": "",
          "section": "Endangered Greenstacks",
          "group": "Still obtainable",
-         "label": "Triumphant Treason- Goldric: Only Winners have Portraits",
+         "label": "Casual Confidante- Goldric: Only Winners have Portraits",
          "cur": "0%",
          "goal": "100%",
          "score": 126,
@@ -10108,13 +10085,6 @@
    "active": [],
    "locked": [
     {
-     "feature": "Teal Summoning battles (Danny 9.75x DMG, Monty 1.59x artifact find...)",
-     "match": "Regular Battles/Teal",
-     "unlock": "UNLOCKED (Chucklemire boss done, save 2026-11-27): now fight the Teal battles, see brain/systems/summoning.md",
-     "src": "Toolbox source (summoning.ts TEAL_ROCK_LORE_CAVE=4; game text 'Teal Summoning is now available')",
-     "owner": "Autistronaut, Autistocat"
-    },
-    {
      "feature": "Elite Class Swap Token",
      "unlock": "Gem shop rotation (watch)",
      "owner": "Autistronaut"
@@ -10220,11 +10190,6 @@
     },
     {
      "block": "Lab #2",
-     "kind": "playbook",
-     "steps": []
-    },
-    {
-     "block": "Unlock: Teal Summoning battles (Danny 9.75x DMG, Monty 1.59x artifact find...)",
      "kind": "playbook",
      "steps": []
     },
@@ -12384,9 +12349,9 @@
    ],
    "runout": [
     {
-     "item": "Battleaxe Statue",
+     "item": "Seesaw Statue",
      "owned": 0,
-     "rate_hr": -8087.007186940329,
+     "rate_hr": -232.6120943264388,
      "runout_days": 0
     },
     {
@@ -12396,21 +12361,21 @@
      "runout_days": 0
     },
     {
-     "item": "Boat Statue",
+     "item": "Battleaxe Statue",
      "owned": 0,
-     "rate_hr": -165.4317060733157,
-     "runout_days": 0
-    },
-    {
-     "item": "Seesaw Statue",
-     "owned": 0,
-     "rate_hr": -232.6120943264388,
+     "rate_hr": -8087.007186940329,
      "runout_days": 0
     },
     {
      "item": "Egg Statue",
      "owned": 0,
      "rate_hr": -30845.03551156832,
+     "runout_days": 0
+    },
+    {
+     "item": "Boat Statue",
+     "owned": 0,
+     "rate_hr": -165.4317060733157,
      "runout_days": 0
     },
     {
@@ -13479,28 +13444,14 @@
   "active_plan": {
    "overnight": [
     {
-     "who": "Autistocat",
-     "do": "Zack's plan (2026-11-27): Active overnight on W1 Froggy Fields (Frogs), boosting that map's crystal drop rate",
-     "src": "zack",
-     "need": 0,
-     "section": ""
-    },
-    {
-     "who": "Autistocat",
-     "do": "Night watch: 3 active task(s) beat the frogs 3 pulls in a row. Reconsider? Tacular: Compass: Short daytime Tempest session: spend dust on dust-gain first, then Tempest damage/accuracy (2.1 vs frogs 0.5) | Cat: Short daytime Tesseract session + Arcanist Form map push: kill the map's crystal mobs before the timer to open the next map (1.5 vs frogs 0.5) | Cat: Tesseract: Push Inviting a Plus One 48 -> 200+ (1.2 vs frogs 0.5)",
+     "who": null,
+     "do": "Night watch: 3 active task(s) beat the frogs 4 pulls in a row. Reconsider? Tacular: Compass: Short daytime Tempest session: spend dust on dust-gain first, then Tempest damage/accuracy (2.1 vs frogs 0.5) | Cat: Short daytime Tesseract session + Arcanist Form map push: kill the map's crystal mobs before the timer to open the next map (1.5 vs frogs 0.5) | Cat: Tesseract: Push Inviting a Plus One 48 -> 200+ (1.2 vs frogs 0.5)",
      "src": "night watch (score.py)",
      "need": 0,
      "section": ""
     }
    ],
    "tonight": [
-    {
-     "who": "Autistopher",
-     "do": "Bribes: Buy The Art of the Flail now: available, 100M coins (2.8e33 owned) (score 82.8)",
-     "src": "save 20261128T0256",
-     "need": 0,
-     "section": "Bribes"
-    },
     {
      "who": "every character",
      "do": "Prayers: Level Unending Energy to 50 (score 81.7)",
@@ -13528,6 +13479,13 @@
      "src": "Griffy",
      "need": 0,
      "section": "Vials"
+    },
+    {
+     "who": "Autistocat",
+     "do": "Alchemy P2W: Buy a 90% Bargain Tag + Dense Water daily, spend most liquid each day (score 72.8)",
+     "src": "Griffy 2026-11-07 __0_dvPFI_E 24:41",
+     "need": 0,
+     "section": "Pay2Win"
     }
    ],
    "morning": [

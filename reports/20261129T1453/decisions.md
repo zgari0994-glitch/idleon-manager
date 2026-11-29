@@ -136,13 +136,13 @@ DO 33 · HOLD 0 · NOTHING 35 · GLANCE 14 · BUILD 25 · FIX 0
 ### Autistocat
 - alchemy_bubbles: Seats follow the biggest need: move someone onto sigils only while something is waiting on them, and never empty the cauldrons. Griffy: finish unlocking bubbles before worrying about sigils.
 - post_office: Post Office: get Myriad Crate to 100000 (it's at 1455).
-- card_engine: Unblocks other characters (do these first): autistronaut is waiting on you: UNLOCKED (Chucklemire boss done, save 2026-11-27): now fight the Teal battles, see brain/s (unlocks Teal Summoning battles)
 - card_engine: Alchemy: Sigils are the weakest part of Alchemy (tier 1/8)
 - card_engine: Alchemy: The Loot Pile sigil (more sailing chests) would take one character about 4 days
 - card_engine: Alchemy: Bubble goals: Warriors Rule (Printing!) 908 -> 950; Multorange 423 -> 570; Slabi Orefish 79 -> 540; Slabi Strength 77 -> 540
 - card_engine: Lab: 16 of 18 lab bonuses on, 20 of 24 jewels on (22 owned)
 - card_engine: Lab: Autistachio isn't souped up, so his lab range is lower
 - card_engine: Summoning: claim the familiar EXP (39.5M EXP, 0.4d of it)
+- card_engine: Summoning: Teal battles: 9 of 18 won
 - card_engine: Tesseract: 32 Tesseract upgrades are affordable, cheapest first: Ring Drops, Arcanist Defence III, Parallel Golden Food, Villager Indoctrination, Eternal Stream
 - card_engine: Tesseract: 216 more levels unlock Arcanist Accuracy IV
 - card_engine: Emperor showdowns: use your 2 Emperor attempts on Autistocat and push past showdown 79
@@ -150,9 +150,8 @@ DO 33 · HOLD 0 · NOTHING 35 · GLANCE 14 · BUILD 25 · FIX 0
 - card_engine: Kilroy (weekly, mage line): Killroy: 2 rooms this week
 - card_engine: Prayers: leave Royal Sampler on until print day
 - card_engine: Prayers: giant-monster prayers: remove before the weekly reset so giant-kill quests still count
-- card_engine: Prayers: Midas Minded / Big Brain Time: drop rate / class EXP when you overkill the map (curse raises mob HP)
-- card_engine: Prayers: Unending Energy: +Class & Skill EXP, but AFK caps at 10h: only when you claim within 10h
 - card_engine: Worship: worship level 95, charge full in 18d 19h
+- card_engine: Talents: switch to talent preset 1 (skilling) for where he is parked
 - card_engine: Cards: presets 3 not built to plan yet (card build session).
 - card_engine: Missing bag: Loot Luggage: 1 slots (Vendor)
 - card_engine: Lab jewels: missing ones unlock from Royal Armory upgrades
@@ -407,7 +406,7 @@ DO 33 · HOLD 0 · NOTHING 35 · GLANCE 14 · BUILD 25 · FIX 0
 - card_engine: Farming: hold 200 or more of every crop you've found (221 of 225 so far)
 - card_engine: Farming: Weakest families: Earthy (23 of 25), Bulbo (14 of 15), Mushie (22 of 23)
 - card_engine: Farming: Day Market is paid in crops and 5 upgrades are waiting on them
-- card_engine: Farming: Collect all crops, replant
+- card_engine: Farming: Farming: Stacks for Evolution Gmo (200 crops) (221 / 180) READY
 - card_engine: Cooking: Lowest meals: Tasty Treat 66, Divorce Cake 67, Singing Seed 68, Giga Chip 69 (cap 120)
 - card_engine: Cooking: Meals cap at level 120
 - card_engine: Cooking: Cooking Mastery is level 5
@@ -421,6 +420,7 @@ DO 33 · HOLD 0 · NOTHING 35 · GLANCE 14 · BUILD 25 · FIX 0
 - card_engine: Prayers: leave Royal Sampler on until print day
 - card_engine: Prayers: Midas Minded / Big Brain Time: drop rate / class EXP when you overkill the map (curse raises mob HP)
 - card_engine: Worship: worship level 98, charge full in 7d 13h
+- card_engine: Talents: switch to talent preset 1 (skilling) for where he is parked
 - card_engine: Cards: presets 3 not built to plan yet (card build session).
 - card_engine: ZOWs: 102 of 108 done. Closest:
 - card_engine: ZOWs: Coralcave Guardian at Coralcave Perimeter: 12K kills left
@@ -588,7 +588,7 @@ DO 33 · HOLD 0 · NOTHING 35 · GLANCE 14 · BUILD 25 · FIX 0
 | obols | BUILD | lean AutoReview check only, no planner |  |  |  |  |
 | owl | DO |  | 1 | 0 | 0 | 1 |
 | post_office | DO |  | 19 | 0 | 0 |  |
-| prayers | DO |  | 3 | 40 | 0 | 1 |
+| prayers | DO |  | 3 | 38 | 0 | 1 |
 | printer | DO |  | 3 | 15 | 0 | 1 |
 | quests | BUILD | lean AutoReview check only, no planner |  |  |  |  |
 | refinery | DO |  | 1 | 1 | 1 |  |
@@ -605,7 +605,7 @@ DO 33 · HOLD 0 · NOTHING 35 · GLANCE 14 · BUILD 25 · FIX 0
 | star_signs | NOTHING | planner returned nothing (needs a reason) | 0 | 0 | 0 |  |
 | statues | DO |  | 1 | 2 | 0 |  |
 | storage | GLANCE | lean AutoReview check only, no planner |  |  |  |  |
-| summoning | NOTHING | 1 info lines, no action | 0 | 1 | 0 | 1 |
+| summoning | NOTHING | 2 info lines, no action | 0 | 2 | 0 | 1 |
 | sushi_station | DO |  | 3 | 4 | 0 |  |
 | tesseract | NOTHING | 3 info lines, no action | 0 | 3 | 0 |  |
 | the_button | DO |  | 3 | 4 | 0 |  |
@@ -624,5 +624,5 @@ DO 33 · HOLD 0 · NOTHING 35 · GLANCE 14 · BUILD 25 · FIX 0
 | palette | BUILD | lean AutoReview check only, no planner |  |  |  |  |
 | talents | BUILD | lean AutoReview check only, no planner |  |  |  |  |
 | super_talents | NOTHING | planner returned nothing (needs a reason) | 0 | 0 | 0 |  |
-| card_engine | DO |  | 420 | 118 | 3 |  |
+| card_engine | DO |  | 420 | 117 | 3 |  |
 | autoreview_alerts | DO |  | 1 | 9 | 0 |  |

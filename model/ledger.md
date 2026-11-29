@@ -6,11 +6,11 @@
 - Copper Bar: 492,624,170 / target 1,000,000,000, short 507,375,830, +16,709,049/hr, ETA 1.3 d · Autistocat: Barium Mixture 12 -> 13 needs 1B Copper Bars (Toolbox map finding)
 
 ## Falling, out within 7 days
-- Battleaxe Statue: 0 at -8,087/hr -> 0.0 d
-- Ol Reliable Statue: 0 at -3,487/hr -> 0.0 d
-- Boat Statue: 0 at -165/hr -> 0.0 d
 - Seesaw Statue: 0 at -233/hr -> 0.0 d
+- Ol Reliable Statue: 0 at -3,487/hr -> 0.0 d
+- Battleaxe Statue: 0 at -8,087/hr -> 0.0 d
 - Egg Statue: 0 at -30,845/hr -> 0.0 d
+- Boat Statue: 0 at -165/hr -> 0.0 d
 - Void Ore: 23,063,196 at -18,984,509/hr -> 0.1 d
 - Guardian Mace: 42,047 at -5,340/hr -> 0.3 d
 - Platinum Ore: 770,625,852 at -9,492,254/hr -> 3.4 d

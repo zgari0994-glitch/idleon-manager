@@ -150,7 +150,7 @@
       "Spend 3 Land Rank points, Toolbox's optimizer puts them into the Evolution boosts",
       "Night Market (89.6K beans): buy Value Gmo, Exp Gmo, Og Fertilizer first",
       "Day Market is paid in crops and 5 upgrades are waiting on them",
-      "Collect all crops, replant"
+      "Farming: Stacks for Evolution Gmo (200 crops) (221 / 180) READY"
      ],
      "src": "plan.py:daily",
      "live": true,
@@ -204,6 +204,16 @@
     {
      "sec": "Points to spend",
      "rank": 11,
+     "text": "Talents: switch to talent preset 1 (skilling) for where he is parked",
+     "why": "the other preset holds the wrong talents for this job",
+     "subs": [],
+     "src": "plan.py:daily",
+     "live": true,
+     "id": "Zemo.15"
+    },
+    {
+     "sec": "Points to spend",
+     "rank": 11,
      "text": "Talents to level next (Library checkouts)",
      "why": "ranked across all 11 characters",
      "subs": [
@@ -215,7 +225,7 @@
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "Zemo.15"
+     "id": "Zemo.16"
     },
     {
      "sec": "Points to spend",
@@ -228,7 +238,7 @@
      ],
      "src": "syscheck:talent_books",
      "live": true,
-     "id": "Zemo.16"
+     "id": "Zemo.17"
     },
     {
      "sec": "Other checks",
@@ -241,7 +251,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Zemo.17"
+     "id": "Zemo.18"
     },
     {
      "sec": "Other checks",
@@ -255,7 +265,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Zemo.18"
+     "id": "Zemo.19"
     }
    ],
    "park": {
@@ -494,6 +504,8 @@
      "text": "Summoning: claim the familiar EXP (39.5M EXP, 0.4d of it)",
      "why": "winner bonuses are big multipliers",
      "subs": [
+      "Teal battles: 9 of 18 won",
+      "Push Maple and her Nostalgic SpearfishReward to 10 (now 9)",
       "Push Zerg SurpriseReward to 101 (now 100)",
       "Push 142.61x Total DMG to 360 (now 143)"
      ],
@@ -548,6 +560,16 @@
     {
      "sec": "Points to spend",
      "rank": 11,
+     "text": "Talents: switch to talent preset 1 (skilling) for where he is parked",
+     "why": "the other preset holds the wrong talents for this job",
+     "subs": [],
+     "src": "plan.py:daily",
+     "live": true,
+     "id": "Cat.19"
+    },
+    {
+     "sec": "Points to spend",
+     "rank": 11,
      "text": "Talents to level next (Library checkouts)",
      "why": "ranked across all 11 characters",
      "subs": [
@@ -559,7 +581,7 @@
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "Cat.19"
+     "id": "Cat.20"
     },
     {
      "sec": "Points to spend",
@@ -572,7 +594,7 @@
      ],
      "src": "syscheck:talent_books",
      "live": true,
-     "id": "Cat.20"
+     "id": "Cat.21"
     }
    ],
    "park": {
