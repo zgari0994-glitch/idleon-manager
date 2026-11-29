@@ -5,7 +5,7 @@
 const REPO = 'zgari0994-glitch/idleon-manager';
 const PATH = 'inbox/zack/raw.json.gz';
 const EXPECT_FIRST = 'Autiszemo';
-const PASS_SHA256 = '41e3a6ebf6616b23d061dda9491ada7fd8686be6dc7576a2532b517df586bfab';
+const PASS_SHA256 = 'ca4f5a70956bf03d02efdbb39026bf73690403de471d04ab47888fb19b612412';
 
 async function sha256(s) {
   const d = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s));

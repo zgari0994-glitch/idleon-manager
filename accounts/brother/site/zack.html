@@ -27,6 +27,7 @@ body{padding-bottom:70px}
 </ol>
 <label>Passcode</label>
 <input id="pc" type="password" autocomplete="current-password">
+<label style="font-size:14px"><input type="checkbox" style="width:auto;margin-right:6px" onchange="pc.type=this.checked?'text':'password'">Show passcode</label>
 <label>Raw data</label>
 <textarea id="raw" placeholder="Paste here"></textarea>
 <p><button id="go">Update</button></p>
