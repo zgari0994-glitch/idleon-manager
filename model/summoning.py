@@ -19,9 +19,12 @@ def build():
             c = u.get('colour', 0); held = S['essences'][c] if isinstance(c, int) and c < len(S['essences']) else None
             ups.append({'name': u['name'].replace('_', ' '), 'lv': u['level'], 'max': u['maxLvl'], 'cost': u['cost'] * u.get('costExponent', 1) ** u['level'] if u.get('cost') else None,
                         'held': held, 'colour': COL[c] if isinstance(c, int) and c < len(COL) else c, 'daily': 'Familiar' in u['name'] and u.get('cost') == 1})
+    tb7 = (S.get('allBattles') or [[]] * 8)[7] if len(S.get('allBattles') or []) > 7 else []
+    nxt = next((b for b in tb7 if not b.get('won')), None)
+    teal = (sum(1 for b in tb7 if b.get('won')), len(tb7), (nxt['territoryName'].split('_and_')[0].replace('_', ' '), nxt['bonus']['bonus']) if nxt else None) if tb7 else None
     fe = S['familiarExp']
     unc = (f"{fe['expPerHour'] * fe['savedSeconds'] / 3600:,.0f} EXP", f"{fe['savedSeconds'] / 86400:.1f}d unclaimed") if fe.get('savedSeconds') else None
-    return save('summoning', {'unclaimed': unc, 'endless': S['highestEndlessLevel'], 'essence': ess, 'upgrades': ups, 'teal': None, 'wins': S['totalWins']})
+    return save('summoning', {'unclaimed': unc, 'endless': S['highestEndlessLevel'], 'essence': ess, 'upgrades': ups, 'teal': teal, 'wins': S['totalWins']})
 
 def card_lines(o):
     L = []
@@ -29,7 +32,9 @@ def card_lines(o):
     if [x for x in o['upgrades'] if x['daily'] and x['lv'] < x['max']]: L.append('Buy Familiar every day. It costs 1 essence and the price resets daily.')
     aff = [x for x in o['upgrades'] if x['cost'] and x['held'] and x['cost'] <= x['held'] * 0.01 and x['lv'] < x['max'] and not x['daily']]
     if aff: L.append(f"{len(aff)} upgrades are basically free right now: " + ', '.join(x['name'] for x in aff[:6]) + '.')
-    if o['teal']: L.append(f"Teal battles ({o['teal'][0]} of {o['teal'][1]}) open up after Autistomatic's Spelunking cave.")
+    t = o['teal']
+    if t and t[2]: L.append(f"Teal battles: {t[0]} of {t[1]} won. Next: {t[2][0]} ({t[2][1]}).")
+    elif t: L.append(f"Teal battles: all {t[1]} won.")
     return L
 
 
