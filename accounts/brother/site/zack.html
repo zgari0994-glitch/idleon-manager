@@ -4,12 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zack: IdleOn pull</title>
+<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="IdleOn"><meta name="theme-color" content="#141018">
 <style>
   body{font-family:system-ui,sans-serif;background:#141018;color:#eee;max-width:640px;margin:32px auto;padding:0 16px}
   h1{font-size:22px} ol{line-height:1.6} textarea{width:100%;height:140px;background:#1e1924;color:#ddd;border:1px solid #3a3242;border-radius:8px;padding:8px;font-size:12px}
   input{width:100%;padding:8px;background:#1e1924;color:#eee;border:1px solid #3a3242;border-radius:8px;margin:6px 0 12px}
   button{background:#c9a227;color:#141018;border:0;border-radius:8px;padding:12px 18px;font-weight:700;font-size:16px;cursor:pointer}
   #msg{margin-top:14px;font-weight:600} a{color:#c9a227}
+  .tabs{position:fixed;left:0;right:0;bottom:0;display:flex;background:#141018;border-top:1px solid #3a3242;padding-bottom:env(safe-area-inset-bottom);z-index:9}
+.tabs a{flex:1;text-align:center;padding:12px 0;color:#bbb;text-decoration:none;font:600 15px system-ui,sans-serif}.tabs a.on{color:#c9a227}
+body{padding-bottom:70px}
 </style>
 </head>
 <body>
@@ -43,9 +49,11 @@ $('go').onclick = async () => {
     body: JSON.stringify({ passcode: $('pc').value, first: bare ? null : j.charNames[0], gz_b64: btoa(b) }) });
   const t = await r.text();
   if (r.ok) { try { localStorage.setItem('zpc', $('pc').value); } catch (e) {} $('raw').value = '';
-    msg.textContent = 'Uploaded. Pull started: snapshot + cards land in the repo in about 5-10 minutes.'; }
+    try { localStorage.setItem('zup', new Date().toISOString()); } catch (e) {}
+    location.href = '/cards.html'; }
   else msg.textContent = 'Upload failed: ' + t;
 };
 </script>
+<nav class="tabs"><a href="/zack.html" class=on>Upload</a><a href="/cards.html">Cards</a></nav>
 </body>
 </html>

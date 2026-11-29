@@ -226,7 +226,9 @@ def html(cards):
                     f'{len(cd["lines"])}</span></summary>{goal}{"".join(rows)}</details>')
     nav = ''.join(f'<a href="#{e(c["nick"])}">{e(c["nick"])}</a>' for c in cards)
     return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Zack cards</title><style>
+<title>IdleOn cards</title><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="IdleOn"><meta name="theme-color" content="#141018"><style>
 :root{{color-scheme:light dark;--bg:#fff;--fg:#1b1b1b;--mut:#6b6b6b;--line:#e3e3e3;--acc:#2f6fdb;--warn:#b5361b}}
 @media(prefers-color-scheme:dark){{:root{{--bg:#141414;--fg:#ececec;--mut:#9a9a9a;--line:#2c2c2c;--acc:#7aa7ff;--warn:#ff8a6b}}}}
 body{{margin:0;font:16px/1.4 system-ui,sans-serif;background:var(--bg);color:var(--fg)}}
@@ -239,10 +241,14 @@ main{{padding:0 12px 40px}} details{{border-bottom:1px solid var(--line)}} summa
 .ln span,.park{{display:flex;flex-direction:column}} i{{color:var(--mut);font-size:14px}} small{{color:var(--mut);font-size:11px}}
 ul{{margin:4px 0 0;padding-left:18px;font-size:14px}} .ln.done{{display:none}} .goal{{margin:4px 0;font-size:14px}}
 .park{{margin:12px 0 16px;padding:10px;border:1px solid var(--line);border-radius:8px}} button{{font:inherit;font-size:13px;margin-left:8px}}
+.tabs{{position:fixed;left:0;right:0;bottom:0;display:flex;background:#141018;border-top:1px solid #3a3242;padding-bottom:env(safe-area-inset-bottom);z-index:9}}
+.tabs a{{flex:1;text-align:center;padding:12px 0;color:#bbb;text-decoration:none;font:600 15px system-ui,sans-serif}}.tabs a.on{{color:#c9a227}}
+body{{padding-bottom:70px}}
+#bld{{display:none;margin-top:6px;padding:8px;border-radius:8px;background:#c9a22722;color:var(--fg);font-size:14px}}
 </style></head><body><header><div><span id="age">Save {e(saved[:16].replace("T", " "))} UTC</span>
-<button id="reset">Unhide ticked</button></div><nav>{nav}</nav></header><main>{"".join(body)}</main>
+<button id="reset">Unhide ticked</button></div><div id="bld"></div><nav>{nav}</nav></header><main>{"".join(body)}</main><nav class="tabs"><a href="/zack.html">Upload</a><a href="/cards.html" class=on>Cards</a></nav>
 <script>
-const SAVE="{e(SAVE)}", SAVED=new Date("{e(saved)}");
+const SAVE="{e(SAVE)}", SAVED=new Date("{e(saved)}"), BUILT="{built}";
 function age(){{const h=(Date.now()-SAVED)/36e5,el=document.getElementById('age');
  el.textContent='Save is '+(h<1?Math.round(h*60)+' min':h.toFixed(1)+' h')+' old ('+SAVED.toLocaleString([], {{weekday:'short',hour:'numeric',minute:'2-digit'}})+')';
  el.className=h>12?'old':''}}
@@ -256,6 +262,15 @@ document.querySelectorAll('.ln').forEach(l=>{{const id=l.dataset.id,b=l.querySel
  b.addEventListener('change',()=>{{done[id]=b.checked;if(b.checked)setTimeout(()=>{{l.classList.add('done');counts()}},350);save();counts()}})}});
 document.getElementById('reset').onclick=()=>{{done={{}};save();document.querySelectorAll('.ln').forEach(l=>{{l.classList.remove('done');l.querySelector('input').checked=false}});counts()}};
 counts();
+// live build status after an upload (upload page stores the upload time in 'zup')
+let up=null; try{{up=localStorage.getItem('zup')}}catch(e){{}}
+if(up && new Date(up)>new Date(BUILT)){{const b=document.getElementById('bld'),t0=new Date(up);b.style.display='block';
+ const tick=async()=>{{const m=Math.floor((Date.now()-t0)/6e4),s=Math.floor((Date.now()-t0)/1e3)%60;
+  if(m>=12){{b.innerHTML='Still not built after 12 min. <a href="https://github.com/zgari0994-glitch/idleon-manager/actions/workflows/zack-pull.yml">Check the run</a>';return}}
+  b.textContent='Building your new cards... '+m+':'+String(s).padStart(2,'0')+' (usually about 3 min). These are the old ones.';
+  try{{const r=await fetch('/cards.html?t='+Date.now(),{{cache:'no-store'}}),x=(await r.text()).match(/BUILT="([^"]+)"/);
+   if(x&&new Date(x[1])>t0){{location.replace('/cards.html?t='+Date.now());return}}}}catch(e){{}}
+  setTimeout(tick,10000)}};tick()}}
 </script><!-- built {built} --></body></html>
 '''
 
