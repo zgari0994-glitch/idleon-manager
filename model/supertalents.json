@@ -6,7 +6,7 @@
    {
     "preset": 1,
     "role": "skill",
-    "skill_share": 0.26,
+    "skill_share": 0.23,
     "have": [
      "Brute Efficiency",
      "Apocalypse Chow",
@@ -35,20 +35,24 @@
  },
  "Autistocat": {
   "class": "Arcane Cultist",
-  "points": 4,
+  "points": 5,
   "presets": [
    {
     "preset": 1,
     "role": "skill",
-    "skill_share": 0.16,
+    "skill_share": 0.14,
     "have": [
      "Smart Efficiency",
      "Log On Logs",
      "Essential Essence",
-     "Passion Of The Summon"
+     "Passion Of The Summon",
+     "Leaf Thief"
     ],
     "open": 0,
-    "picks": []
+    "picks": [],
+    "odd": [
+     "Leaf Thief"
+    ]
    },
    {
     "preset": 2,
@@ -60,8 +64,14 @@
      "Memorial Skulls",
      "Sizzling Skull"
     ],
-    "open": 0,
-    "picks": []
+    "open": 1,
+    "picks": [
+     [
+      "Arcane Skulls",
+      "Griffy: longer duration, more kills"
+     ]
+    ],
+    "skipped": []
    }
   ]
  },
@@ -72,35 +82,30 @@
    {
     "preset": 1,
     "role": "skill",
-    "skill_share": 0.13,
+    "skill_share": 0.11,
     "have": [
      "Teleki'net'ic Logs",
      "Elusive Efficiency",
      "Briar Patch Runner",
-     "Skill Ambidexterity"
+     "Skill Ambidexterity",
+     "Garb Of Un'agi'ng Quality"
     ],
-    "open": 1,
-    "picks": [],
-    "skipped": []
+    "open": 0,
+    "picks": []
    },
    {
     "preset": 2,
     "role": "fight",
-    "skill_share": 0.03,
+    "skill_share": 0.01,
     "have": [
-     "Stacked Skulls",
+     "Homing Arrows",
+     "Suppressing Fire",
      "Pirate Flag",
-     "Garb Of Un'agi'ng Quality",
+     "Stacked Skulls",
      "Archlord Of The Pirates"
     ],
-    "open": 1,
-    "picks": [
-     [
-      "Homing Arrows",
-      "Griffy: more arrows and damage"
-     ]
-    ],
-    "skipped": []
+    "open": 0,
+    "picks": []
    }
   ]
  },
@@ -111,7 +116,7 @@
    {
     "preset": 1,
     "role": "skill",
-    "skill_share": 0.19,
+    "skill_share": 0.16,
     "have": [
      "Big Pick",
      "Motherlode Miner",
@@ -130,7 +135,7 @@
    {
     "preset": 2,
     "role": "fight",
-    "skill_share": 0.09,
+    "skill_share": 0.08,
     "have": [
      "Shockwave Slash",
      "Orb Of Remembrance",
@@ -155,27 +160,25 @@
      "Dimensional Wormhole",
      "Tornado",
      "Meteor Shower",
-     "Memorial Skulls"
+     "Memorial Skulls",
+     "Radiant Chainbolt"
     ],
-    "open": 1,
-    "picks": [],
-    "skipped": [
-     "Shared Beliefs"
-    ]
+    "open": 0,
+    "picks": []
    },
    {
     "preset": 2,
     "role": "skill",
-    "skill_share": 0.1,
+    "skill_share": 0.09,
     "have": [
      "Smart Efficiency",
      "Log On Logs",
      "Leaf Thief",
-     "Skill Wiz"
+     "Skill Wiz",
+     "Unt'wis'ted Robes"
     ],
-    "open": 1,
-    "picks": [],
-    "skipped": []
+    "open": 0,
+    "picks": []
    }
   ]
  },
@@ -186,7 +189,7 @@
    {
     "preset": 1,
     "role": "fight",
-    "skill_share": 0.07,
+    "skill_share": 0.06,
     "have": [
      "Eternal Hunt",
      "Price Recession",
@@ -200,7 +203,7 @@
    {
     "preset": 2,
     "role": "skill",
-    "skill_share": 0.11,
+    "skill_share": 0.09,
     "have": [
      "Price Recession",
      "Sneaky Skilling",
@@ -215,46 +218,38 @@
  },
  "Autistotle": {
   "class": "Voidwalker",
-  "points": 4,
+  "points": 5,
   "presets": [
    {
     "preset": 1,
     "role": "fight",
-    "skill_share": 0.18,
+    "skill_share": 0.1,
     "have": [
-     "One Step Ahead",
-     "Extra Bags",
-     "Gimme Gimme"
+     "Void Trial Rerun",
+     "Void Radius",
+     "Bossing Vain",
+     "Quad Jab",
+     "One Step Ahead"
     ],
-    "open": 1,
-    "picks": [],
-    "odd": [
-     "Extra Bags"
-    ],
-    "skipped": [
-     "Void Radius"
-    ]
+    "open": 0,
+    "picks": []
    },
    {
     "preset": 2,
     "role": "skill",
-    "skill_share": 0.21,
+    "skill_share": 0.15,
     "have": [
      "Happy Dude",
      "Printer Go Brrr",
-     "Left Hand Of Learning"
+     "Left Hand Of Learning",
+     "Right Hand Of Action",
+     "Maestro Transfusion"
     ],
-    "open": 1,
-    "picks": [
-     [
-      "Right Hand Of Action",
-      "Griffy+Pulse: others get skill efficiency, bigger prints"
-     ]
-    ],
+    "open": 0,
+    "picks": [],
     "odd": [
      "Happy Dude"
-    ],
-    "skipped": []
+    ]
    }
   ]
  },
@@ -265,7 +260,7 @@
    {
     "preset": 1,
     "role": "fight",
-    "skill_share": 0.05,
+    "skill_share": 0.04,
     "have": [
      "Shockwave Slash",
      "Orb Of Remembrance",
@@ -284,27 +279,22 @@
    {
     "preset": 2,
     "role": "skill",
-    "skill_share": 0.2,
+    "skill_share": 0.17,
     "have": [
      "Big Pick",
      "Copper Collector",
      "Motherlode Miner",
-     "Tool Proficiency"
+     "Tool Proficiency",
+     "Brute Efficiency"
     ],
-    "open": 1,
-    "picks": [
-     [
-      "Brute Efficiency",
-      "Griffy+Pulse: efficiency on skilling setups"
-     ]
-    ],
-    "skipped": []
+    "open": 0,
+    "picks": []
    }
   ]
  },
  "Autistronaut": {
   "class": "Elemental Sorcerer",
-  "points": 4,
+  "points": 5,
   "presets": [
    {
     "preset": 1,
@@ -316,21 +306,25 @@
      "Meteor Shower",
      "Memorial Skulls"
     ],
-    "open": 0,
-    "picks": []
+    "open": 1,
+    "picks": [],
+    "skipped": [
+     "Shared Beliefs"
+    ]
    },
    {
     "preset": 2,
     "role": "skill",
-    "skill_share": 0.16,
+    "skill_share": 0.14,
     "have": [
      "Smart Efficiency",
      "Leaf Thief",
      "Log On Logs",
      "Skill Wiz"
     ],
-    "open": 0,
-    "picks": []
+    "open": 1,
+    "picks": [],
+    "skipped": []
    }
   ]
  },
@@ -360,7 +354,7 @@
    {
     "preset": 2,
     "role": "skill",
-    "skill_share": 0.24,
+    "skill_share": 0.21,
     "have": [
      "Apocalypse Chow",
      "Waiting To Cool",
