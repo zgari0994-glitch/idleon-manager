@@ -128,6 +128,13 @@ def lines_for(name):
     import goldfood as GF
     gf = GF.line(name)
     if gf: add('golden food', gf['text'], gf['why'], gf['subs'], gf['src'])
+    # Lab: one line per card, the separate checks as sub-lines (Zack 2026-11-29: "merge them if it helps")
+    lab = [x for x in L if x['src'].startswith('syscheck:lab') or re.match(r'lab\b', x['text'], re.I)]
+    if len(lab) > 1:
+        subs = []
+        for x in lab: subs += [re.sub(r'^lab:?\s*', '', x['text'], flags=re.I).capitalize()] + [f"  {s}" for s in x['subs']]
+        L = [x for x in L if x not in lab] + [{**lab[0], 'text': f"Lab: {len(lab)} checks", 'why': WHY['W4 Lab + Breeding + Cooking'],
+                                              'subs': subs, 'src': ' + '.join(x['src'] for x in lab)}]
     # dedupe identical text, sort by in-game order (stable inside a section)
     seen, out = set(), []
     for x in sorted(L, key=lambda x: x['rank']):
@@ -171,7 +178,7 @@ def md(cd):
     for x in cd['lines']:
         if x['sec'] != sec: sec = x['sec']; out.append(f"\n**{sec}**")
         out.append(f"- [ ] {x['text']}" + (f" _(why: {x['why']})_" if x['why'] else '') + f"  `{x['id']}`")
-        out += [f"    - {s}" for s in x['subs'][:10]]
+        out += [f"    - {s}" for s in x['subs'][:14]]
     p = cd['park']; out += ['', f"**{p['text']}**" + (f" _(why: {p['why']})_" if p['why'] else '') + f"  `{cd['nick']}.park`"]
     return out
 
@@ -207,7 +214,7 @@ def html(cards):
         for x in cd['lines']:
             if x['sec'] != sec:
                 sec = x['sec']; rows.append(f'<h3>{e(sec)}</h3>')
-            subs = ''.join(f'<li>{e(s)}</li>' for s in x['subs'][:10])
+            subs = ''.join(f'<li>{e(s)}</li>' for s in x['subs'][:14])
             rows.append(f'<label class="ln" data-id="{e(x["id"])}"><input type="checkbox"><span><b>{e(x["text"])}</b>'
                         + (f'<i>why: {e(x["why"])}</i>' if x['why'] else '') + (f'<ul>{subs}</ul>' if subs else '')
                         + f'<small>{e(x["id"])}</small></span></label>')
