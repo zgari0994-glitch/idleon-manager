@@ -6,10 +6,11 @@ NICK = {'zemo':'Autiszemo','cat':'Autistocat','ticles':'Autisticles','tastic':'A
         'tacular':'Autistacular','totle':'Autistotle','matic':'Autistomatic','naut':'Autistronaut',
         'topher':'Autistopher','tachio':'Autistachio'}
 save = (R/'snapshots'/'LATEST').read_text().strip()
-f = R/'plans'/f'cards4_{save}.md'
+f = R/'plans'/f'checklist_{save}.md'
+if not f.exists(): f = R/'plans'/f'cards4_{save}.md'   # fallback: pre-checklist pulls
 if not f.exists(): sys.exit(f'MISSING {f.name}: the last pull did not build cards4. Tell Zack to re-run the pull.')
 secs = re.split(r'(?m)^(?=## )', f.read_text())
-def sec(prefix): return next((s for s in secs if s.startswith('## '+prefix)), '')
+def sec(prefix): return next((s for s in secs if s.startswith('## '+prefix) or s.startswith('## ') and f'({prefix})' in s.split('\n')[0]), '')
 q = (sys.argv[1] if len(sys.argv) > 1 else 'goal').strip().lower()
 name = NICK.get(q) or next((v for v in NICK.values() if v.lower() == q), None)
 print(f'save {save}'); print(sec('Account goal').strip())

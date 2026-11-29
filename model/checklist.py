@@ -192,3 +192,67 @@ if __name__ == '__main__':
     else:
         json.dump({'save': SAVE, 'cards': cards}, open(ROOT / 'plans' / 'checklist.json', 'w'), indent=1)
         (ROOT / 'plans' / f'checklist_{SAVE}.md').write_text(text); print('wrote', f'plans/checklist_{SAVE}.md')
+
+
+# ---- phone page (step C, 2026-11-29): one page, all 11 cards, published by zack-pull to idleon-brother.pages.dev/cards.html ----
+def html(cards):
+    import html as H, datetime as dt
+    e = lambda s: H.escape(str(s or ''))
+    meta = json.load(open(ROOT / 'snapshots' / SAVE / 'meta.json'))
+    saved = meta['game_save_utc']
+    built = dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
+    body = []
+    for cd in cards:
+        rows, sec = [], None
+        for x in cd['lines']:
+            if x['sec'] != sec:
+                sec = x['sec']; rows.append(f'<h3>{e(sec)}</h3>')
+            subs = ''.join(f'<li>{e(s)}</li>' for s in x['subs'][:10])
+            rows.append(f'<label class="ln" data-id="{e(x["id"])}"><input type="checkbox"><span><b>{e(x["text"])}</b>'
+                        + (f'<i>why: {e(x["why"])}</i>' if x['why'] else '') + (f'<ul>{subs}</ul>' if subs else '')
+                        + f'<small>{e(x["id"])}</small></span></label>')
+        p = cd['park']
+        rows.append(f'<div class="park"><b>{e(p["text"])}</b>' + (f'<i>why: {e(p["why"])}</i>' if p['why'] else '')
+                    + f'<small>{e(cd["nick"])}.park</small></div>')
+        goal = ''.join(f'<p class="goal">Goal: {e(g)}</p>' for g in cd['goal'])
+        body.append(f'<details id="{e(cd["nick"])}"><summary>{e(cd["nick"])} <span class="cnt" data-n="{len(cd["lines"])}">'
+                    f'{len(cd["lines"])}</span></summary>{goal}{"".join(rows)}</details>')
+    nav = ''.join(f'<a href="#{e(c["nick"])}">{e(c["nick"])}</a>' for c in cards)
+    return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zack cards</title><style>
+:root{{color-scheme:light dark;--bg:#fff;--fg:#1b1b1b;--mut:#6b6b6b;--line:#e3e3e3;--acc:#2f6fdb;--warn:#b5361b}}
+@media(prefers-color-scheme:dark){{:root{{--bg:#141414;--fg:#ececec;--mut:#9a9a9a;--line:#2c2c2c;--acc:#7aa7ff;--warn:#ff8a6b}}}}
+body{{margin:0;font:16px/1.4 system-ui,sans-serif;background:var(--bg);color:var(--fg)}}
+header{{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 12px;z-index:2}}
+#age{{font-weight:600}} #age.old{{color:var(--warn)}} nav{{display:flex;gap:6px;overflow-x:auto;margin-top:6px}}
+nav a{{color:var(--acc);text-decoration:none;font-size:14px;padding:2px 6px;border:1px solid var(--line);border-radius:6px;white-space:nowrap}}
+main{{padding:0 12px 40px}} details{{border-bottom:1px solid var(--line)}} summary{{font-size:20px;font-weight:700;padding:12px 0;cursor:pointer}}
+.cnt{{font-size:13px;color:var(--mut);font-weight:400}} h3{{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);margin:14px 0 4px}}
+.ln{{display:flex;gap:10px;padding:7px 0;align-items:flex-start}} .ln input{{width:20px;height:20px;margin-top:2px;flex:none}}
+.ln span,.park{{display:flex;flex-direction:column}} i{{color:var(--mut);font-size:14px}} small{{color:var(--mut);font-size:11px}}
+ul{{margin:4px 0 0;padding-left:18px;font-size:14px}} .ln.done{{display:none}} .goal{{margin:4px 0;font-size:14px}}
+.park{{margin:12px 0 16px;padding:10px;border:1px solid var(--line);border-radius:8px}} button{{font:inherit;font-size:13px;margin-left:8px}}
+</style></head><body><header><div><span id="age">Save {e(saved[:16].replace("T", " "))} UTC</span>
+<button id="reset">Unhide ticked</button></div><nav>{nav}</nav></header><main>{"".join(body)}</main>
+<script>
+const SAVE="{e(SAVE)}", SAVED=new Date("{e(saved)}");
+function age(){{const h=(Date.now()-SAVED)/36e5,el=document.getElementById('age');
+ el.textContent='Save is '+(h<1?Math.round(h*60)+' min':h.toFixed(1)+' h')+' old ('+SAVED.toLocaleString([], {{weekday:'short',hour:'numeric',minute:'2-digit'}})+')';
+ el.className=h>12?'old':''}}
+age(); setInterval(age,60000);
+let done={{}}; try{{done=JSON.parse(localStorage.getItem('ck_'+SAVE)||'{{}}')}}catch(e){{}}
+function save(){{try{{localStorage.setItem('ck_'+SAVE,JSON.stringify(done))}}catch(e){{}}}}
+function counts(){{document.querySelectorAll('details').forEach(d=>{{const c=d.querySelector('.cnt');
+ const left=d.querySelectorAll('.ln:not(.done)').length; c.textContent=left?left+' left':'all done'}})}}
+document.querySelectorAll('.ln').forEach(l=>{{const id=l.dataset.id,b=l.querySelector('input');
+ if(done[id]){{l.classList.add('done');b.checked=true}}
+ b.addEventListener('change',()=>{{done[id]=b.checked;if(b.checked)setTimeout(()=>{{l.classList.add('done');counts()}},350);save();counts()}})}});
+document.getElementById('reset').onclick=()=>{{done={{}};save();document.querySelectorAll('.ln').forEach(l=>{{l.classList.remove('done');l.querySelector('input').checked=false}});counts()}};
+counts();
+</script><!-- built {built} --></body></html>
+'''
+
+
+if __name__ == '__main__' and not sys.argv[1:]:
+    (ROOT / 'plans' / 'checklist.html').write_text(html(json.load(open(ROOT / 'plans' / 'checklist.json'))['cards']))
+    print('wrote plans/checklist.html')

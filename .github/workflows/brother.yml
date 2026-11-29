@@ -46,10 +46,6 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: |
-          cd accounts/brother/site
-          rm -rf _out && mkdir _out && cp ../dashboard/index.html upload.html zack.html _out/
-          npx -y wrangler@4 pages project create idleon-brother --production-branch main 2>/dev/null || true
-          echo "${{ secrets.UPLOAD_PASSCODE }}" | npx -y wrangler@4 pages secret put UPLOAD_PASSCODE --project-name idleon-brother
-          echo "${{ secrets.UPLOAD_GH_TOKEN }}" | npx -y wrangler@4 pages secret put UPLOAD_GH_TOKEN --project-name idleon-brother
-          npx -y wrangler@4 pages deploy _out --project-name idleon-brother --branch main --commit-dirty=true
+          UPLOAD_PASSCODE: ${{ secrets.UPLOAD_PASSCODE }}
+          UPLOAD_GH_TOKEN: ${{ secrets.UPLOAD_GH_TOKEN }}
+        run: tools/site_build.sh   # shared with zack-pull: keeps cards.html alive on every brother deploy

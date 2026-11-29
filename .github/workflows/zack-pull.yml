@@ -2,6 +2,7 @@
 # inbox/zack/raw.json.gz -> this runs the same pipeline as the PC pull thread -> commits snapshot + cards.
 # Runs on GitHub's free runners: no Claude usage. Manual rerun: Actions -> zack-pull -> Run workflow.
 # Skipped vs the PC pull: dashboard timers (browser only) and the artifact republish.
+# Publishes the checklist cards with tools/site_build.sh (shared with brother-dashboard, so neither wipes the other).
 # (The Toolbox public-profile API refuses non-browser requests (403), so the save comes from the upload page.)
 name: zack-pull
 on:
@@ -77,6 +78,9 @@ jobs:
             (cd "$AR" && PYTHONPATH=".:$REPO/model" python3 "$REPO/model/$s.py") || { echo "::error::$s failed"; exit 1; }
           done
           test -f "plans/cards4_$(cat snapshots/LATEST).md" || { echo "::error::cards4 missing"; exit 1; }
+          # checklist cards (step C 2026-11-29): the cards Zack reads, published to idleon-brother.pages.dev/cards.html
+          python3 model/checklist.py || { echo "::error::checklist cards failed"; exit 1; }
+          test -f plans/checklist.html || { echo "::error::checklist.html missing"; exit 1; }
 
       - name: Save to the repo
         run: |
@@ -89,3 +93,13 @@ jobs:
           ok=0; for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && { ok=1; break; }; sleep 5; done
           [ $ok = 1 ] || { echo "::error::push failed"; exit 1; }
           python3 -c "import json,datetime as d;m=json.load(open('snapshots/$S/meta.json'));print('Save', m['game_save_utc'], 'UTC')" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Publish cards page (idleon-brother.pages.dev/cards.html)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          UPLOAD_PASSCODE: ${{ secrets.UPLOAD_PASSCODE }}
+          UPLOAD_GH_TOKEN: ${{ secrets.UPLOAD_GH_TOKEN }}
+        run: |
+          tools/site_build.sh
+          echo "Cards: https://idleon-brother.pages.dev/cards.html" >> "$GITHUB_STEP_SUMMARY"
