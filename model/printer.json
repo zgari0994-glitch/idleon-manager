@@ -1,5 +1,5 @@
 {
- "snapshot": "20261128T0256",
+ "snapshot": "20261128T2357",
  "per_char": {
   "Autiszemo": {
    "samples": [
@@ -340,10 +340,10 @@
  },
  "close_buffs": [
   {
-   "label": "Rift: Skill Mastery: base 7%Additional 1% per Skill at 750: 13/18%",
-   "cur": "20%",
+   "label": "Rift: Skill Mastery: base 7%Additional 1% per Skill at 750: 14/18%",
+   "cur": "21%",
    "goal": "25%",
-   "frac": 0.8
+   "frac": 0.84
   },
   {
    "label": "Sample It bubble: +9.23/10%",
@@ -352,16 +352,16 @@
    "frac": 0.67
   },
   {
-   "label": "Sailing: Level 6 Gold Relic:3.59x (37/140 days)",
-   "cur": "37",
+   "label": "Sailing: Level 6 Gold Relic:3.66x (38/140 days)",
+   "cur": "38",
    "goal": "140",
-   "frac": 0.26
+   "frac": 0.27
   },
   {
-   "label": "Compass: Nomadic-3: Moon of Print: 1.31x (15/100 days)",
-   "cur": "15",
+   "label": "Compass: Nomadic-3: Moon of Print: 1.33x (16/100 days)",
+   "cur": "16",
    "goal": "100",
-   "frac": 0.15
+   "frac": 0.16
   },
   {
    "label": "Arcade Bonus 5: +0/8.04% Sample Size",
@@ -389,6 +389,10 @@
   }
  ],
  "needs": {
+  "Void Ore": "runs out in 1.3 days",
+  "Godshard Ore": "runs out in 1.4 days",
+  "Frigid Soul": "runs out in 3.9 days",
+  "Prehistrium Ore": "runs out in 4.6 days",
   "Tangled Cords": "Dream of Ironfish 68 -> 70 (exact cost: check bubble cost)",
   "Void Bar": "ran out before (Zack); construction/printer use",
   "Copper Bar": "Barium Mixture 12 -> 13 needs 1B Copper Bars (Toolbox map finding)",
@@ -399,11 +403,19 @@
   "Dust Mote": "Multitool Stamp next max raise needs 2.57e+10 (have 1.01e+09)",
   "Cramped Material Pouch": "Matty Bag Stamp next max raise needs 203 (have 0)"
  },
- "swaps": [],
+ "swaps": [
+  {
+   "char": "Autistomatic",
+   "from": "Dreadlo Ore",
+   "to": "Void Ore",
+   "sample": 72013288.6537443,
+   "why": "runs out in 1.3 days"
+  }
+ ],
  "gold_relic": [
-  37,
+  38,
   140,
-  3.59
+  3.66
  ],
  "x1": {
   "Supreme Wiring (event shop)": [
@@ -415,7 +427,7 @@
    20
   ],
   "Moon of Print (compass)": [
-   15,
+   16,
    100
   ]
  },

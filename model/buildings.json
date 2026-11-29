@@ -33,8 +33,18 @@
  ],
  "buildings": [
   {
+   "name": "Talent Book Library",
+   "lv": 165,
+   "max": 101,
+   "slot": "building",
+   "ready": false,
+   "left": null,
+   "have": null,
+   "need": null
+  },
+  {
    "name": "Atom Collider",
-   "lv": 130,
+   "lv": 131,
    "max": 200,
    "slot": "building",
    "ready": false,
@@ -43,18 +53,8 @@
    "need": null
   },
   {
-   "name": "Stormcaller",
-   "lv": 119,
-   "max": 50,
-   "slot": "building",
-   "ready": false,
-   "left": null,
-   "have": null,
-   "need": null
-  },
-  {
    "name": "Party Starter",
-   "lv": 124,
+   "lv": 125,
    "max": 50,
    "slot": "building",
    "ready": false,
@@ -64,7 +64,7 @@
   },
   {
    "name": "Poisonic Elder",
-   "lv": 120,
+   "lv": 122,
    "max": 50,
    "slot": "building",
    "ready": false,
@@ -74,7 +74,7 @@
   },
   {
    "name": "Voidinator",
-   "lv": 67,
+   "lv": 68,
    "max": 50,
    "slot": "building",
    "ready": false,
@@ -84,7 +84,7 @@
   },
   {
    "name": "Woodular Shrine",
-   "lv": 227,
+   "lv": 231,
    "max": 100,
    "slot": "building",
    "ready": false,
@@ -94,7 +94,7 @@
   },
   {
    "name": "Isaccian Shrine",
-   "lv": 212,
+   "lv": 218,
    "max": 100,
    "slot": "building",
    "ready": false,
@@ -104,7 +104,7 @@
   },
   {
    "name": "Crystal Shrine",
-   "lv": 221,
+   "lv": 232,
    "max": 100,
    "slot": "building",
    "ready": false,
@@ -166,14 +166,14 @@
    "group": "A Tier",
    "tab": "default",
    "label": "Poisonic Elder",
-   "cur": "120",
+   "cur": "122",
    "goal": "240"
   },
   {
    "group": "A Tier",
    "tab": "default",
    "label": "Stormcaller",
-   "cur": "119",
+   "cur": "120",
    "goal": "240"
   },
   {
@@ -194,21 +194,21 @@
    "group": "C Tier",
    "tab": "default",
    "label": "Voidinator",
-   "cur": "67",
+   "cur": "68",
    "goal": "240"
   },
   {
    "group": "C Tier",
    "tab": "default",
    "label": "Atom Collider",
-   "cur": "130",
+   "cur": "131",
    "goal": "200"
   },
   {
    "group": "C Tier",
    "tab": "default",
    "label": "Talent Book Library",
-   "cur": "132",
+   "cur": "165",
    "goal": "201"
   },
   {
@@ -243,7 +243,7 @@
    "group": "C Tier",
    "tab": "default",
    "label": "Party Starter",
-   "cur": "124",
+   "cur": "125",
    "goal": "240"
   },
   {
@@ -261,5 +261,5 @@
    "goal": "200"
   }
  ],
- "snapshot": "20261128T0256"
+ "snapshot": "20261128T2357"
 }

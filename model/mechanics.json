@@ -470,7 +470,7 @@
   },
   {
    "name": "Console Chip",
-   "lv": 4,
+   "lv": 6,
    "max": 7,
    "section": "Bonuses"
   },
@@ -980,7 +980,7 @@
   },
   {
    "name": "Greatest Drop Party Ever",
-   "lv": 4,
+   "lv": 5,
    "max": 5,
    "effect": "+{% Drop Rate for all players! This bonus is additive, not a multiplier."
   },
@@ -1034,7 +1034,7 @@
   },
   {
    "name": "Picasso Gaming",
-   "lv": 4,
+   "lv": 5,
    "max": 5,
    "effect": "All the bonuses from your Gaming Palette colours are }x higher"
   },
@@ -1052,7 +1052,7 @@
   },
   {
    "name": "Blue Ribbon Certification",
-   "lv": 0,
+   "lv": 2,
    "max": 4,
    "effect": "Get +{ more Ribbons every day for your Ribbon Shelf in Cooking"
   },
@@ -1172,7 +1172,7 @@
   },
   {
    "name": "Inevitable Builder",
-   "lv": 2,
+   "lv": 3,
    "max": 3,
    "effect": "Gives 1 additional Trimmed Construction Slot, and makes them }x faster for a total bonus speed of $x!"
   },
@@ -1233,7 +1233,7 @@
   },
   {
    "name": "Daily Operating Procedure",
-   "lv": 1,
+   "lv": 2,
    "effect": "Gives you +| more operations to start every day at the Jelly Operator game!"
   },
   {
@@ -1352,6 +1352,11 @@
    "effect": "Gives you +| more Daily Rolls for getting new Observations! Also, +{% Research EXP gain!"
   },
   {
+   "name": "Oracular Spectacular",
+   "lv": 1,
+   "effect": "Taking only what you need from it, your Optical Monocles generate +{% more Insight!"
+  },
+  {
    "name": "Adequate Sized, Actually",
    "lv": 1,
    "effect": "All Tiny Cogs you get have a {% chance be 1 Tier higher than they otherwise would've been! Huge, honestly!"
@@ -1395,93 +1400,93 @@
  "family_bonuses": [
   {
    "class": "Journeyman",
-   "level": 828,
+   "level": 887,
    "value": null
   },
   {
    "class": "Maestro",
-   "level": 828,
-   "value": 5.332591768631813
+   "level": 887,
+   "value": 5.3736951983298535
   },
   {
    "class": "Voidwalker",
-   "level": 828,
+   "level": 887,
    "value": null
   },
   {
    "class": "Warrior",
-   "level": 943,
+   "level": 956,
    "value": null
   },
   {
    "class": "Barbarian",
-   "level": 943,
+   "level": 956,
    "value": null
   },
   {
    "class": "Squire",
-   "level": 917,
+   "level": 921,
    "value": null
   },
   {
    "class": "Blood Berserker",
-   "level": 943,
+   "level": 956,
    "value": null
   },
   {
    "class": "Death Bringer",
-   "level": 943,
+   "level": 956,
    "value": null
   },
   {
    "class": "Divine Knight",
-   "level": 917,
+   "level": 921,
    "value": null
   },
   {
    "class": "Royal Guardian",
-   "level": 917,
-   "value": 4.962216624685139
+   "level": 921,
+   "value": 4.974874371859296
   },
   {
    "class": "Archer",
-   "level": 877,
+   "level": 902,
    "value": null
   },
   {
    "class": "Bowman",
-   "level": 871,
+   "level": 884,
    "value": null
   },
   {
    "class": "Hunter",
-   "level": 877,
+   "level": 902,
    "value": null
   },
   {
    "class": "Siege Breaker",
-   "level": 871,
+   "level": 884,
    "value": null
   },
   {
    "class": "Wind Walker",
-   "level": 877,
+   "level": 902,
    "value": null
   },
   {
    "class": "Beast Master",
-   "level": 877,
+   "level": 902,
    "value": null
   },
   {
    "class": "Mage",
-   "level": 879,
+   "level": 914,
    "value": null
   },
   {
    "class": "Wizard",
-   "level": 879,
-   "value": 142
+   "level": 914,
+   "value": 148
   },
   {
    "class": "Shaman",
@@ -1490,8 +1495,8 @@
   },
   {
    "class": "Elemental Sorcerer",
-   "level": 879,
-   "value": 13.96551724137931
+   "level": 914,
+   "value": 14.142259414225942
   },
   {
    "class": "Bubonic Conjuror",
@@ -1508,22 +1513,22 @@
   {
    "name": "Archlord of the Pirates",
    "type": "Drop Rate and Class EXP",
-   "kills": 6208,
-   "value": 16.551026727982073,
+   "kills": 6209,
+   "value": 16.562596488787776,
    "how": "Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day"
   },
   {
    "name": "King of the Remembered",
    "type": "Printer Output",
-   "kills": 2796426,
-   "value": 22.89908272463161,
+   "kills": 2796747,
+   "value": 23.006136941945943,
    "how": "Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from"
   },
   {
    "name": "Wormhole Emperor",
    "type": "Damage",
-   "kills": 570665,
-   "value": 4.360022041573928,
+   "kills": 570740,
+   "value": 5.39664941575272,
    "how": "Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns"
   }
  ],

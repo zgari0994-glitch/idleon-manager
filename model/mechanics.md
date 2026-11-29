@@ -1,4 +1,4 @@
-# Mechanics layer · game save 2026-11-27 09:56 PM ET
+# Mechanics layer · game save 2026-11-28 06:57 PM ET
 
 Rule-changers and account-wide buffs you own. Facts from the save; sources for missing items added separately.
 
@@ -13,7 +13,7 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Not owned: Starter Pack, Dungeon Bundle, Eggscellent Pack, Gem Motherlode Pack, Valenslime Day Pack, The Robot Pack, Glimbo Pack, Heavy Armor Pack, Vanillie Pack, Potluck Pack, Eggroll Pack, Wicker Spirit Anniversary Pack, Time Traveler Pack, Beeg Egg Pack, Spooker Pack, Boaring Pack, Coralcave Guardian Pack, Daydreamer Pack, Gelatinous Pack, Alpha Omega Pack, Imperial Power Pack, Pack of Magnificence, Halloween Pack, Cathie's Big Day Pack
 
 ## Gem shop upgrades owned (64)
-- Parallel Villagers 5/5; Resource Boost 10/10; Item Backpack Space 6/6; Storage Chest Space 12/12; Carry Capacity 10/10; Food Slot 2/2; More Storage Space 10/10; Card Presets 5/5; Daily Minigame Plays 1/4; Subclass Swap Token 1/2; Complete Class Redo 1/1; Ancient Card Pack 3/100000; Eternal Card Pack 3/100000; Extra Card Slot 4/4; 4 Star Cardifier 9/100000; Biggy Arcade Balls 2/100000; Tier 3 Keychain 2/100000; Legion Commander Hat 10/1; World 6 Kills Ring 1/2; Legend Tier Ribbon 5/10; Infinity Hammer 1/1; Brimstone Forge Slot 16/16; Ivory Bubble Cauldrons 4/4; Bleach Liquid Cauldrons 4/4; Obol Storage Space 2/12; Sigil Supercharge 10/10; Crystal 3D Printer 1/1; More Sample Spaces 6/6; Burning Bad Books 4/4; Zen Cogs 8/8; Cog Inventory Space 10/20; Tower Building Slots 4/4; Fluorescent Flaggies 6/6; Royal Egg Cap 5/5; Richelin Kitchen 10/10; Console Chip 4/7; Mainframe Jewel 2/2; Souped Up Tube 5/5; Mob Storage 3/12; Fenceyard Space 6/6; New Meal 5/100000; Davey Jones Training 8/8; Chest Sluggo 12/12; Divinity Sparkie 8/8; Golden Sprinkler 4/4; Lava Sprouts 6/6; Snehebatu Link 1/1; Plot Of Land 12/12; Shroom Familiar 6/6; Novelty Jade Coins 7/7; Instagrow Generator 8/8; King Of All Winners 5/5; Gallery Showcases 6/6; More Coral 10/10; Legend Talent Pts 5/5; Super Auto Mode 4/4; Bling Bags 8/8; Professional Papers 10/10; Parallel Villagers The Explorer 1/1; Parallel Villagers The Engineer 1/1; Parallel Villagers The Conjuror 1/1; Parallel Villagers The Measurer 1/1; Parallel Villagers The Librarian 1/1; Dragonic Liquid Cauldron 1/4
+- Parallel Villagers 5/5; Resource Boost 10/10; Item Backpack Space 6/6; Storage Chest Space 12/12; Carry Capacity 10/10; Food Slot 2/2; More Storage Space 10/10; Card Presets 5/5; Daily Minigame Plays 1/4; Subclass Swap Token 1/2; Complete Class Redo 1/1; Ancient Card Pack 3/100000; Eternal Card Pack 3/100000; Extra Card Slot 4/4; 4 Star Cardifier 9/100000; Biggy Arcade Balls 2/100000; Tier 3 Keychain 2/100000; Legion Commander Hat 10/1; World 6 Kills Ring 1/2; Legend Tier Ribbon 5/10; Infinity Hammer 1/1; Brimstone Forge Slot 16/16; Ivory Bubble Cauldrons 4/4; Bleach Liquid Cauldrons 4/4; Obol Storage Space 2/12; Sigil Supercharge 10/10; Crystal 3D Printer 1/1; More Sample Spaces 6/6; Burning Bad Books 4/4; Zen Cogs 8/8; Cog Inventory Space 10/20; Tower Building Slots 4/4; Fluorescent Flaggies 6/6; Royal Egg Cap 5/5; Richelin Kitchen 10/10; Console Chip 6/7; Mainframe Jewel 2/2; Souped Up Tube 5/5; Mob Storage 3/12; Fenceyard Space 6/6; New Meal 5/100000; Davey Jones Training 8/8; Chest Sluggo 12/12; Divinity Sparkie 8/8; Golden Sprinkler 4/4; Lava Sprouts 6/6; Snehebatu Link 1/1; Plot Of Land 12/12; Shroom Familiar 6/6; Novelty Jade Coins 7/7; Instagrow Generator 8/8; King Of All Winners 5/5; Gallery Showcases 6/6; More Coral 10/10; Legend Talent Pts 5/5; Super Auto Mode 4/4; Bling Bags 8/8; Professional Papers 10/10; Parallel Villagers The Explorer 1/1; Parallel Villagers The Engineer 1/1; Parallel Villagers The Conjuror 1/1; Parallel Villagers The Measurer 1/1; Parallel Villagers The Librarian 1/1; Dragonic Liquid Cauldron 1/4
 
 ## Event shop (16 owned)
 - Equinox Enhancement: Get 1.5x faster Bar Fill Rate in Equinox Valley in World 3
@@ -34,17 +34,18 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Extra Lumi: +50% Lumi Gains for the Menagerie in World 7
 - Not owned: Golden Tome (35 pts): Adds a new DMG Multi bonus type to the Tome in World 4; Stamp Stack (30 pts): Get +3 Stamp LVs every day for a random Stamp; Bubble Broth (20 pts): Get +5 LVs for a random Alchemy Bubble every day; Supreme Wiring (45 pts): +2% Printer Output per day, taking new sample resets this; Village Encouragement (40 pts): All Villagers in World 5 Camp get 1.25x EXP Gain; Extra Page (20 pts): Get +1 more Filter Page. Find it on the left side of Cards; Storage Chest (20 pts): Get +12 storage slots for your storage chest; Storage Vault (40 pts): Get +16 storage slots for your storage chest; Ribbon Connoisseur (60 pts): Get +3 more ribbons every day for your Ribbon Shelf; Another Page (50 pts): Get +1 more Filter Page. Find it on the left side of Cards; Extra Exaltedness (35 pts): Get +1 Exalted Stamp use, and +20% Exalt Bonus.; Smiley Statue (90 pts): All statues give 1.30x higher bonuses, forever!; Government Subsidy (17 pts): Get 1.60x more coins from defeating monsters!; Automated Mail (15 pts): Get +5 Boxes at the Post Office every day you play!; Fossil Meritocracy (45 pts): Get +20% higher Meritocracy Bonus in World 7; Coolral (30 pts): Boosts daily gain for the Coral Reef in W7 by 1.30x; Singed Tome (125 pts): Adds a new Drop Rate Multi bonus to the Tome in World 4; Worldclass Showcase (180 pts): Turns a Gallery Slot in World 7 to Grade 4; Omega Bubble (90 pts): Kattlekruk divinity gives 1.50x more daily bubbles; Kaleidoscope (35 pts): Gives you 1 more Kaleidoscope for Research in World 7; Magnifying Glass (25 pts): Gives you 1 more Magnifier for Research in World 7; Keen Observations (33 pts): Get +3 more Daily Attempts at finding Observations!; Shape Obsession (200 pts): Get +1 more Shape for your Research Grid in World 7; Rift Guy Sticker (75 pts): Increases all Sticker Bonuses by +30%; Glimbo Coupon (60 pts): Lowers the cost of all Glimbo Trades in World 7 by 25%; Tiny Cog Twins (175 pts): Daily producion of Tiny Cogs is now double!; Glimbo VIP Pass (210 pts): Each Glimbo Trade boosts Vault Max LV by +2 not +1; Golden Registrant (15 pts): Registering for Grand Tournament gives 1000 Gold Balls; Glass Dice (35 pts): +50% total Crystal Mob Spawn Chance; Magnate Exotica (170 pts): +8 weekly Exotic Market purchases and +30% are free; Minehead Money (35 pts): Earn 2x more currency for World 7's Depth Charge; Sushi Stackz (20 pts): Earn 2x more currency for World 7's Sushi Station; Research Registrant (150 pts): Registering for Tournament gives 12hrs Research gains; Monumental Reverence (175 pts): +100 LVs for all Monument bonuses every day forever; Noble Sluggo (90 pts): Roams your dock, giving 1.50x Artifact Find chance; Doggie Sticker (250 pts): Boosts Sticker odds by 2x daily, resets when finding one; 6 Star Cardifiers (200 pts): Gives you EIGHT usable 6star cardifiers!; Elegant Ribbons (190 pts): New ribbons have 25% chance to be +1 Tier higher!; Fishmaxxing (275 pts): 5x Fish and 75% cheaper upgrades for Poppy!; Dough Roller (50 pts): 2x Cooking Speed; Bejeweled Ladle (250 pts): +5 Purple and Yellow PTS for Cooking Mastery!; Boat Discount (100 pts): All sailing boat upgrades are 30% cheaper; Ivory Locket (100 pts): +3 Slot Unlocks for Jelly Operator; Meatmaxxing (250 pts): 3x Fish and 50% cheaper upgrades for Bubba!; Smol Pouch (25 pts): Get +2 Inventory slots for your Items Backpack; A North Star (60 pts): +1 Black Star to use in the Gaming Palette; Organic Label (90 pts): +5 uses, doubles your choice of Exotic Market upgrade!; Menagerie Shell (250 pts): Instantly get +5 Shells for the Luminous Menagerie; Graduate Thesis (15 pts): Get +1 Research PTS; Gilded Awnings (120 pts): +25 Max LV for most of the Upgrade Vault; Full Kitchen Simmer (190 pts): 10x Max Fuel Capacity for the Sushi Station; Slot of Friendship (200 pts): Adds +1 more slot for your Friend Bonuses
 
-## Legend talents (26 leveled)
+## Legend talents (27 leveled)
 - Coral Restoration 2/2: +{% more Daily Coral gained each and every day!
-- Greatest Drop Party Ever 4/5: +{% Drop Rate for all players! This bonus is additive, not a multiplier.
+- Greatest Drop Party Ever 5/5: +{% Drop Rate for all players! This bonus is additive, not a multiplier.
 - Double Aint Enough 3/3: ''2x Statue and Gold Food drops'' now drop in bundles of $x instead!
 - Extended Database 3/3: +{ Max LV for 5th column of Farming Land Rank Database
 - Familiar Firesale 2/2: Whenever you buy a Summoning Familiar, there's a {% chance for the cost to not go up at all... almost like it's free!)
 - Super Duper Talents 5/5: Super Talent PTS give +{ more LVs to talents than they normally do
 - Superb Gallerium 2/3: The first { normal showcase slots in your Gallery are 1 grade higher (i.e. they become Featured, and give 150% bonuses)
-- Picasso Gaming 4/5: All the bonuses from your Gaming Palette colours are }x higher
+- Picasso Gaming 5/5: All the bonuses from your Gaming Palette colours are }x higher
 - Davey Jones Returns 4/4: }x bonus to all the same stats that 'Davey Jones Training' gives, check it in W5 Gemshop. Also, -{% Minimum Travel Time
 - Opa Opal Style 3/3: Villagers at the Hole in World 5 gain }x more EXP
+- Blue Ribbon Certification 2/4: Get +{ more Ribbons every day for your Ribbon Shelf in Cooking
 - Recycled Particle Upgrades 1/1: {% of Unspent 'Alternate Particle Upgrades' each day are spent equally across the 1st bubbles of each colour, for free!
 - Thanatos's Teachings 3/3: +{% extra kills, for opening portals and Deathnote. This bonus is additive, not a multiplier.
 - Cog Lover 2/2: You can claim +{ more Jeweled Cogs every day, if you have them unlocked...
@@ -55,7 +56,7 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - May the Best Man Win 1/1: The Multi Meritocracy gives a +{% higher multiplier for the winning bonus of the week
 - Furry Friends Forever 2/2: The 'rest-of-the-game' bonuses from your friends Orion and Poppy are all }x bigger
 - Lightning Fast Naps 2/2: }x faster Stamina regeneration for Spelunking
-- Inevitable Builder 2/3: Gives 1 additional Trimmed Construction Slot, and makes them }x faster for a total bonus speed of $x!
+- Inevitable Builder 3/3: Gives 1 additional Trimmed Construction Slot, and makes them }x faster for a total bonus speed of $x!
 - Obsolete No More 1/1: The Metal Detector bonus from Equinox Valley no longer resets when you find a new best nugget. Also, }x Equinox Bar Fill Rate
 - Wowa Woowa 5/5: The bonus from Prisma Bubbles and Exalted Stamps is +{% higher
 - 6 O'Clock Crystals 1/1: }x more Guaranteed Crystal Mobs every day. You currently get $ daily guaranteed.
@@ -88,6 +89,7 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Sticker Depot: Unlocks the Sticker mechanic for Farming! Also, boosts Megacrop growth chance by }x
 - Tiny Cogs: Unlocks the Tiny Cog board, and generates a single Tiny Cog per day! Also boosts Flaggy Rate by }x
 - Observationalistic: Gives you +| more Daily Rolls for getting new Observations! Also, +{% Research EXP gain!
+- Oracular Spectacular: Taking only what you need from it, your Optical Monocles generate +{% more Insight!
 - Adequate Sized, Actually: All Tiny Cogs you get have a {% chance be 1 Tier higher than they otherwise would've been! Huge, honestly!
 - Takin' Notes: Multiplies Research EXP gain by }x, TRUE multiplier style! So this bonus will never be additive!
 - Powered Down Research: Further increases your Research AFK Gains rate by +{%, in your unending quest for 100%
@@ -98,12 +100,12 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Smart Eye: Raises the minimum possible Roll by +1 for each failed Roll, up to +$. This resets back to 0 upon a successful Roll. Also +{% Research EXP Gain.
 
 ## Kill-count talents
-- Archlord of the Pirates (Drop Rate and Class EXP): 6208 kills, value 16.55. Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day
-- King of the Remembered (Printer Output): 2796426 kills, value 22.9. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
-- Wormhole Emperor (Damage): 570665 kills, value 4.36. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
+- Archlord of the Pirates (Drop Rate and Class EXP): 6209 kills, value 16.56. Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day
+- King of the Remembered (Printer Output): 2796747 kills, value 23.01. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
+- Wormhole Emperor (Damage): 570740 kills, value 5.4. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
 
 ## Family bonuses (top level of each class, account-wide)
-- Journeyman 828; Maestro 828; Voidwalker 828; Warrior 943; Barbarian 943; Squire 917; Blood Berserker 943; Death Bringer 943; Divine Knight 917; Royal Guardian 917; Archer 877; Bowman 871; Hunter 877; Siege Breaker 871; Wind Walker 877; Beast Master 877; Mage 879; Wizard 879; Shaman 878; Elemental Sorcerer 879; Bubonic Conjuror 878; Arcane Cultist 878
+- Journeyman 887; Maestro 887; Voidwalker 887; Warrior 956; Barbarian 956; Squire 921; Blood Berserker 956; Death Bringer 956; Divine Knight 921; Royal Guardian 921; Archer 902; Bowman 884; Hunter 902; Siege Breaker 884; Wind Walker 902; Beast Master 902; Mage 914; Wizard 914; Shaman 878; Elemental Sorcerer 914; Bubonic Conjuror 878; Arcane Cultist 878
 
 ## Divinity blessings
 - Snehebatu None; Arctis None; Nobisect None; Harriep None; Goharut None; Omniphau None; Purrmep None; Flutterbis None; Kattlekruk None; Bagur None

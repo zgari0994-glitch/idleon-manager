@@ -1,6 +1,6 @@
 {
  "v": 2,
- "save": "20261128T0256",
+ "save": "20261128T2357",
  "day": "2026-11-28",
  "systems": {
   "achievements": {
@@ -66,7 +66,7 @@
    "now_src": "written",
    "now_path": null,
    "op": ">=",
-   "target": "Advice on Being Tired 4 -> up (Spelunking max stamina)",
+   "target": "Advice on Being Tired 4 -> up (Spelunking max stamina, +0.08%/level per fan source)",
    "src": "my read",
    "finished": false,
    "flags": [],
@@ -97,7 +97,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Advice Fish [independent] rung 1/3: now not in save (last written: Being Tired 4, next 1.80e29) -> Advice on Being Tired 4 -> up (Spelunking max stamina). Next: Buy Advice on Being Tired when affordable [Griffy 2026-08-29 IbKDBxBJRzQ 00:20:09 (my read on order)]"
+   "summary": "Advice Fish [independent] rung 1/3: now not in save (last written: Being Tired 4, next 1.80e29) -> Advice on Being Tired 4 -> up (Spelunking max stamina, +0.08%/level per fan source). Next: Buy Advice on Being Tired when affordable [Griffy 2026-08-29 IbKDBxBJRzQ 00:20:09 (my read on order)]"
   },
   "alchemy_bubbles": {
    "slug": "alchemy_bubbles",
@@ -141,7 +141,7 @@
      "unblocks": [
       "printer"
      ],
-     "source": "Griffy",
+     "source": "Griffy 2026-09-21; Nocturne 2023-08-28 (older)",
      "active_min": 2,
      "wait_hr": null,
      "cost": null,
@@ -150,7 +150,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Alchemy Bubbles [feeder] rung 1/3: now not in save (last written: 155) -> 160. Next: Level Warriors Rule toward 950 [Griffy]"
+   "summary": "Alchemy Bubbles [feeder] rung 1/3: now not in save (last written: 155) -> 160. Next: Level Warriors Rule toward 950 [Griffy 2026-09-21; Nocturne 2023-08-28 (older)]"
   },
   "alchemy_cauldrons": {
    "slug": "alchemy_cauldrons",
@@ -327,9 +327,9 @@
    "section": "Anvil",
    "rung": 1,
    "rungs": 3,
-   "now": "not in save (last written: unspent points: Ticles 29, Totle 11, Cat 4, Tac...)",
-   "now_src": "written",
-   "now_path": null,
+   "now": 11.0,
+   "now_src": "live",
+   "now_path": "anvil[*].anvilStats.availablePoints|max",
    "op": ">=",
    "target": "0 unspent on all 11, no cap 0",
    "src": "Griffy",
@@ -423,7 +423,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Anvil [feeder] rung 1/3: now not in save (last written: unspent points: Ticles 29, Totle 11, Cat 4, Tac...) -> 0 unspent on all 11, no cap 0. Next: Spend 29 anvil points on Ticles, 11 on Totle (then the 2-4 on the rest) [my_read (data)] (+3 more scored)"
+   "summary": "Anvil [feeder] rung 1/3: now 11 (live) -> 0 unspent on all 11, no cap 0. Next: Spend 29 anvil points on Ticles, 11 on Totle (then the 2-4 on the rest) [my_read (data)] (+3 more scored)"
   },
   "arcade": {
    "slug": "arcade",
@@ -433,7 +433,7 @@
    "section": "Arcade",
    "rung": 1,
    "rungs": 3,
-   "now": 294,
+   "now": 152,
    "now_src": "live",
    "now_path": "arcade.balls",
    "op": "<=",
@@ -474,7 +474,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Arcade [feeder] rung 1/3: now 294 (live) -> Spend 292 balls on S tier (Tab 1 talent points first). Next: Dump balls into Tab 1 talent points bonus [Griffy]"
+   "summary": "Arcade [feeder] rung 1/3: now 152 (live) -> Spend 292 balls on S tier (Tab 1 talent points first). Next: Dump balls into Tab 1 talent points bonus [Griffy]"
   },
   "armor_sets": {
    "slug": "armor_sets",
@@ -885,12 +885,12 @@
    "tasks": [
     {
      "kind": "unlock",
-     "do": "Find what unlocks The Art of the Flail (likely the next Island/W7 gate, my read) and check it in game",
+     "do": "Buy The Art of the Flail now: available, 99,999,999 coins (2.75e33 owned)",
      "stat": "+41 effect",
      "gain_pct": null,
      "unblocks": [],
-     "source": "my_read",
-     "active_min": 2,
+     "source": "save 20261128T0256",
+     "active_min": 1,
      "wait_hr": null,
      "cost": null,
      "urgent": false
@@ -898,7 +898,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Bribes [independent] rung 2/2: now 40 (live) -> 41. Next: Find what unlocks The Art of the Flail (likely the next Island/W7 gate, my read) and check it in game [my_read]"
+   "summary": "Bribes [independent] rung 2/2: now 40 (live) -> 41. Next: Buy The Art of the Flail now: available, 99,999,999 coins (2.75e33 owned) [save 20261128T0256]"
   },
   "bubba": {
    "slug": "bubba",
@@ -908,16 +908,16 @@
    "section": "Bubba",
    "rung": 2,
    "rungs": 4,
-   "now": "not in save (last written: 3.24T slices, 13.6B/min; Megaflesh lv5 next cos...)",
-   "now_src": "written",
-   "now_path": null,
+   "now": 1783.0,
+   "now_src": "live",
+   "now_path": "bubba.upgrades[*].realLV|sum",
    "op": ">=",
    "target": "459T",
-   "src": "Toolbox (parser)",
+   "src": "Pulse + Toolbox (parser)",
    "finished": false,
    "flags": [],
    "cadence": "daily",
-   "look_at": "bubba.meatSlices vs upgrades[].cost",
+   "look_at": "bubba.meatSlices vs upgrades[].cost; in game: Gem Shop Santa's Little Helper + Pot of Gold + Best Friend Bubba packs, coins unlocked?",
    "who": "Autistopher",
    "owner_kind": "one",
    "owners": [
@@ -936,11 +936,11 @@
    "tasks": [
     {
      "kind": "multiplier",
-     "do": "Buy the 12 affordable upgrades now (Dice Roll 1.4B, Buyer Grin 2.6B, Bargain 9.1B, Charisma 10B, Great Meat 20B, 2nd Slice 67B, 1st Slice 104B, Happi Boi 117B, Good Meat 444B, Super Chart 661B, More Sides unlock 956B, Smoker/Open Gift 2.9T)",
+     "do": "Buy the 12 affordable upgrades now (Dice Roll 1.4B, Buyer Grin 2.6B, Bargain 9.1B, Charisma 10B, Great Meat 20B, 2nd Slice 67B, 1st Slice 104B, Happi Boi 117B, Good Meat 444B, Super Chart 661B, More Sides unlock 956B, Smoker/Open Gift 2.9T). Guard: before coins unlock, cap First Slice + Good Meat at ~10 points (Pulse 00:05:46)",
      "stat": "slices/min + bonuses",
      "gain_pct": null,
      "unblocks": [],
-     "source": "my_read (parser costs)",
+     "source": "my_read (parser costs) + Pulse 2026-09-11 cap",
      "active_min": 3,
      "wait_hr": null,
      "cost": "3.24T slices",
@@ -948,11 +948,11 @@
     },
     {
      "kind": "routine",
-     "do": "Decide: save for Megaflesh (459T, ~23 days) vs keep buying levels (my read: levels first, they raise slice rate)",
+     "do": "Levels first, don't rush Megaflesh (459T, ~23 days): Mindful max, Hustle/Savvy even, Joy 5-15, RZ to 120",
      "stat": "",
      "gain_pct": null,
      "unblocks": [],
-     "source": "my_read",
+     "source": "Pulse 2026-09-11 rLwW3ZGz5bE 00:06:15, 00:09:23",
      "active_min": null,
      "wait_hr": null,
      "cost": null,
@@ -961,7 +961,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Bubba [feeder] rung 2/4: now not in save (last written: 3.24T slices, 13.6B/min; Megaflesh lv5 next cos...) -> 459T. Next: Buy the 12 affordable upgrades now (Dice Roll 1.4B, Buyer Grin 2.6B, Bargain 9.1B, Charisma 10B, Great Meat... [my_read (parser costs)] (+1 more scored)"
+   "summary": "Bubba [feeder] rung 2/4: now 1,783 (live) -> 459T. Next: Buy the 12 affordable upgrades now (Dice Roll 1.4B, Buyer Grin 2.6B, Bargain 9.1B, Charisma 10B, Great Meat... [my_read (parser costs) + Pulse 2026-09-11 cap] (+1 more scored)"
   },
   "cape_vine": {
    "slug": "cape_vine",
@@ -975,8 +975,8 @@
    "now_src": "written",
    "now_path": null,
    "op": ">=",
-   "target": "23/23",
-   "src": "AutoReview",
+   "target": "every non-pack cape (8 undeposited look pack/event)",
+   "src": "Pulse 2026-11-01 7EkdEAkWYng 00:00:55 + UcgdzLvBLMc 00:00:47; count AutoReview 2026-11-28",
    "finished": false,
    "flags": [],
    "cadence": "weekly",
@@ -1009,7 +1009,7 @@
      "unblocks": [
       "emperor"
      ],
-     "source": "my read",
+     "source": "Pulse 2026-11-01 UcgdzLvBLMc 00:02:10 (damage first); which owned cape = my read",
      "active_min": 1,
      "wait_hr": null,
      "cost": null,
@@ -1018,7 +1018,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Cape Vine [multiplier] rung 1/3: now not in save (last written: 15/23 capes, 1 golden vine (on Radiant Amarok B...) -> 23/23. Next: Check Ask Cathy (top left) for free golden vines [Pulse 2026-11-01 7EkdEAkWYng 00:01:04] (+1 more scored)"
+   "summary": "Cape Vine [multiplier] rung 1/3: now not in save (last written: 15/23 capes, 1 golden vine (on Radiant Amarok B...) -> every non-pack cape (8 undeposited look pack/event). Next: Check Ask Cathy (top left) for free golden vines [Pulse 2026-11-01 7EkdEAkWYng 00:01:04] (+1 more scored)"
   },
   "cards": {
    "slug": "cards",
@@ -1028,7 +1028,7 @@
    "section": "Cards",
    "rung": 1,
    "rungs": 5,
-   "now": 321,
+   "now": 330,
    "now_src": "live",
    "now_path": "cards.Coralcave_Guardian.amount",
    "op": ">=",
@@ -1081,7 +1081,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Cards [feeder] rung 1/5: now 321 (live) -> 400001. Next: Farm Coralcave Guardian cards with the DR preset [Pulse 2026-09-07] (+1 more scored)"
+   "summary": "Cards [feeder] rung 1/5: now 330 (live) -> 400001. Next: Farm Coralcave Guardian cards with the DR preset [Pulse 2026-09-07] (+1 more scored)"
   },
   "caverns": {
    "slug": "caverns",
@@ -1204,16 +1204,16 @@
    "slug": "clam_work",
    "title": "Clam Work",
    "role": "feeder",
-   "goal": "Active Clam Work on a Royal Guardian; pearls into Pollen Faction-style pearl gain, Scurge points mostly into Reckoning",
+   "goal": "Totle (Voidwalker) AFKs clams and rerolls into Pure Pearls; Tastic runs active clams when needed; Scurge: Reckoning + Even Better together, Pollen Faction long term",
    "section": "Clam Work",
    "rung": 1,
    "rungs": 3,
-   "now": 444936.965626986,
+   "now": 483182.076809112,
    "now_src": "live",
    "now_path": "clamWork.ownedPearls",
    "op": ">=",
    "target": "Multi-Scalping Lv23",
-   "src": "my read (costs from parser)",
+   "src": "my read (costs from parser; no creator first-page order)",
    "finished": false,
    "flags": [],
    "cadence": "daily",
@@ -1240,11 +1240,23 @@
     },
     {
      "kind": "routine",
-     "do": "Active Clam Work on a Royal Guardian (late game)",
+     "do": "Totle: after each AFK session on clams, reroll the loot into Pure Pearls (bug: no Pure Pearl benefit unless rerolled into)",
      "stat": "pearls",
      "gain_pct": null,
      "unblocks": [],
-     "source": "Pulse 2026-10-19 DiimMepKdIs 00:15:26",
+     "source": "Pulse 2026-10-16 R2Tm1pY_1Ls 00:16:16-00:16:42; Griffy 2026-08-03 ypb7kpQov30 00:12:24",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "routine",
+     "do": "Tastic: active Clam Work on the Royal Guardian when needed (Orb of Remembrance stacking)",
+     "stat": "pearls",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-10-19 DiimMepKdIs 00:14:52-00:15:39",
      "active_min": 30,
      "wait_hr": null,
      "cost": null,
@@ -1266,8 +1278,11 @@
     }
    ],
    "helpers": [],
-   "split": null,
-   "summary": "Clam Work [feeder] rung 1/3: now 444,936.97 (live) -> Multi-Scalping Lv23. Next: Buy Multi-Scalping Lv23 (331K pearls) now [parser cost, my read] (+2 more scored)"
+   "split": {
+    "afk": "Autistotle",
+    "active": "Autistastic"
+   },
+   "summary": "Clam Work [feeder] rung 1/3: now 483,182.08 (live) -> Multi-Scalping Lv23. Next: Buy Multi-Scalping Lv23 (331K pearls) now [parser cost, my read] (+3 more scored)"
   },
   "cog_board": {
    "slug": "cog_board",
@@ -1340,9 +1355,9 @@
    "section": "none (AutoReview does not rate it)",
    "rung": 2,
    "rungs": 2,
-   "now": "not in save",
-   "now_src": "written",
-   "now_path": null,
+   "now": 181,
+   "now_src": "live",
+   "now_path": "currencies.ColosseumTickets.totalAmount",
    "op": ">=",
    "target": "Farm W5 + W6 colos for golden foods",
    "src": "Griffy",
@@ -1381,7 +1396,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Colo Scores [independent] rung 2/2: now not in save -> Farm W5 + W6 colos for golden foods. Next: Spend tickets on W6 (and W5, lagging at 23.8M) for golden food [Griffy]"
+   "summary": "Colo Scores [independent] rung 2/2: now 181 (live) -> Farm W5 + W6 colos for golden foods. Next: Spend tickets on W6 (and W5, lagging at 23.8M) for golden food [Griffy]"
   },
   "companions": {
    "slug": "companions",
@@ -1613,20 +1628,20 @@
    "slug": "coral_reef",
    "title": "Coral Reef",
    "role": "feeder",
-   "goal": "Grow daily coral (Coral Restoration +60% first) and buy the cheap Coral Kid levels",
+   "goal": "Grow daily coral, rescue every Lil' Fishy, stack Divinity PTS before Divinity ballot weeks",
    "section": "Coral Reef",
    "rung": 1,
    "rungs": 3,
-   "now": "not in save (last written: 336 coral owned, 3 corals unlocked, Coral Kid t...)",
+   "now": "not in save (last written: 336 coral owned, 3 corals unlocked)",
    "now_src": "written",
    "now_path": null,
    "op": ">=",
-   "target": "Coral Restoration owned",
-   "src": "Griffy",
+   "target": "Coral Restoration Legend Talent owned",
+   "src": "Pulse 2026-09-25 C tier (older: Griffy 2025-11-10 GIs09k2bhkY 00:12:52 'must'); Legend Talent + 30%/lv = gameslikefinder (fan)",
    "finished": false,
    "flags": [],
    "cadence": "daily",
-   "look_at": "coralReef owned + next Coral Kid costs",
+   "look_at": "coralReef owned + corals unlocked",
    "who": "Autistachio",
    "owner_kind": "one",
    "owners": [
@@ -1637,32 +1652,32 @@
    "tasks": [
     {
      "kind": "routine",
-     "do": "Check Coral Restoration (Red 10) is owned; if not it's the first coral buy",
+     "do": "Check Coral Restoration (Red 10) Legend Talent; put a point in when Legend points allow (mid priority)",
      "stat": "daily coral",
      "gain_pct": 60,
      "unblocks": [],
-     "source": "Griffy 2025-11-10 GIs09k2bhkY 00:12:52",
+     "source": "Pulse 2026-09-25 C tier; older: Griffy 2025-11-10 GIs09k2bhkY 00:12:52",
      "active_min": 2,
      "wait_hr": null,
      "cost": null,
      "urgent": false
     },
     {
-     "kind": "multiplier",
-     "do": "Buy the 3 cheapest Coral Kid levels (1, 9, 121)",
-     "stat": "Divinity PTS / EXP",
+     "kind": "routine",
+     "do": "Find and rescue the new Lil' Fishy in World 7 (check in game which fish are missing)",
+     "stat": "reef upgrades",
      "gain_pct": null,
      "unblocks": [],
-     "source": "parser costs, my read",
-     "active_min": 2,
+     "source": "Pulse 2026-10-16 NEQ-qRLEfC4 00:01:32",
+     "active_min": 10,
      "wait_hr": null,
-     "cost": "1 / 9 / 121",
+     "cost": null,
      "urgent": false
     }
    ],
    "helpers": [],
    "split": null,
-   "summary": "Coral Reef [feeder] rung 1/3: now not in save (last written: 336 coral owned, 3 corals unlocked, Coral Kid t...) -> Coral Restoration owned. Next: Check Coral Restoration (Red 10) is owned; if not it's the first coral buy [Griffy 2025-11-10 GIs09k2bhkY 00:12:52] (+1 more scored)"
+   "summary": "Coral Reef [feeder] rung 1/3: now not in save (last written: 336 coral owned, 3 corals unlocked) -> Coral Restoration Legend Talent owned. Next: Check Coral Restoration (Red 10) Legend Talent; put a point in when Legend points allow (mid priority) [Pulse 2026-09-25 C tier; older: Griffy 2025-11-10 GIs09k2bhkY 00:12:52] (+1 more scored)"
   },
   "crystal_spawn_chance": {
    "slug": "crystal_spawn_chance",
@@ -1676,8 +1691,8 @@
    "now_src": "written",
    "now_path": null,
    "op": ">=",
-   "target": "Lift the 3 low characters (Ticles, Naut, Tachio 0.674%) to the 1.46% the other 7 have",
-   "src": "my_read",
+   "target": "Ticles, Naut, Tachio: check Non Predatory Loot Box points, Poop + Demon Genie equipped (doubled), picnic star talent; lift 0.674% to 1.46%",
+   "src": "Griffy (sources) + my_read (which is missing)",
    "finished": false,
    "flags": [],
    "cadence": "weekly",
@@ -1698,11 +1713,23 @@
    "tasks": [
     {
      "kind": "routine",
-     "do": "Find what the 7 have that Ticles/Naut/Tachio lack (talent, star sign, or class bonus)",
+     "do": "Ticles/Naut/Tachio in game: Non Predatory Loot Box, Poop + Demon Genie cards (doubled), picnic star talent",
      "stat": "crystal %",
      "gain_pct": 117,
      "unblocks": [],
-     "source": "my_read",
+     "source": "Griffy 2025-06-07 yCkTzQzeLn8 00:03:35 (sources) + my_read",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Exalt the Crystalline stamp (2x: 64.2% -> 128%), run Choco Chip (75% crystal respawn) on the crystal farmer",
+     "stat": "crystal %",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2026-10-28 C2oiRVIpmq8 00:28:02; Griffy 2025-05-14 gLMTu-KUyX8 00:09:38",
      "active_min": 5,
      "wait_hr": null,
      "cost": null,
@@ -1711,7 +1738,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Crystal Spawn Chance [feeder] rung 1/2: now not in save (last written: 3) -> Lift the 3 low characters (Ticles, Naut, Tachio 0.674%) to the 1.46% the other 7 have. Next: Find what the 7 have that Ticles/Naut/Tachio lack (talent, star sign, or class bonus) [my_read]"
+   "summary": "Crystal Spawn Chance [feeder] rung 1/2: now not in save (last written: 3) -> Ticles, Naut, Tachio: check Non Predatory Loot Box points, Poop + Demon Genie equipped .... Next: Ticles/Naut/Tachio in game: Non Predatory Loot Box, Poop + Demon Genie cards (doubled), picnic star talent [Griffy 2025-06-07 yCkTzQzeLn8 00:03:35 (sources) + my_read] (+1 more scored)"
   },
   "dancing_coral": {
    "slug": "dancing_coral",
@@ -1772,11 +1799,23 @@
      "wait_hr": null,
      "cost": null,
      "urgent": false
+    },
+    {
+     "kind": "routine",
+     "do": "Speed up the 991: Coral Restoration legend talent (+30% daily coral), Arcade 5% daily coral (fan sources, verify in game)",
+     "stat": "daily coral",
+     "gain_pct": 30,
+     "unblocks": [],
+     "source": "fan: DigitalTQ legend talents, gameslikefinder arcade (C tier); my_read that daily coral = Char Coral",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
     }
    ],
    "helpers": [],
    "split": null,
-   "summary": "Dancing Coral [feeder] rung 1/3: now not in save (last written: 159 Char Coral) -> 991. Next: Farm Char Coral to 991 for the Class EXP unlock [AutoReview] (+1 more scored)"
+   "summary": "Dancing Coral [feeder] rung 1/3: now not in save (last written: 159 Char Coral) -> 991. Next: Farm Char Coral to 991 for the Class EXP unlock [AutoReview] (+2 more scored)"
   },
   "darts": {
    "slug": "darts",
@@ -1816,7 +1855,7 @@
      "stat": "trophy",
      "gain_pct": null,
      "unblocks": [],
-     "source": "Griffy",
+     "source": "Griffy 2025-11-11",
      "active_min": 3,
      "wait_hr": null,
      "cost": null,
@@ -1825,7 +1864,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Darts [independent] rung 1/2: now not in save (last written: 199) -> Darter Trophy. Next: Check Darter Trophy status + spendable dart points in game [Griffy]"
+   "summary": "Darts [independent] rung 1/2: now not in save (last written: 199) -> Darter Trophy. Next: Check Darter Trophy status + spendable dart points in game [Griffy 2025-11-11]"
   },
   "death_note": {
    "slug": "death_note",
@@ -1937,7 +1976,7 @@
    "goal": "Coral Kid shop (Divinity tree, paid in Divinity PTS) bought out in a sourced order; 3.21B banked",
    "section": "Divinity Coral Kid",
    "rung": 2,
-   "rungs": 3,
+   "rungs": 4,
    "now": "not in save (last written: volcano 13, blessing +2 levels, class EXP 1, re...)",
    "now_src": "written",
    "now_path": null,
@@ -1966,6 +2005,18 @@
    "tasks": [
     {
      "kind": "multiplier",
+     "do": "Buy the cheapest Coral Kid levels (Transmute 1, Transmute base 9, Divinity EXP 121, Time Elapsed any AFK 2.2K)",
+     "stat": "Divinity PTS / EXP",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "parser costs, my read (moved from coral_reef 2026-11-28)",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": "1 / 9 / 121 / 2.2K",
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
      "do": "Buy Blessing max +4 (93.8M Div PTS) and volcano link (34.5M), then God Rank Class EXP (396M) (my read order)",
      "stat": "divinity",
      "gain_pct": null,
@@ -1975,11 +2026,23 @@
      "wait_hr": null,
      "cost": null,
      "urgent": false
+    },
+    {
+     "kind": "routine",
+     "do": "Transmute after a big active-kill session (whoever farmed that day, my read), spend ~90% of the claim",
+     "stat": "Singularity spirals",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-11-07 pj3l9w3oOp8 00:32:57",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
     }
    ],
    "helpers": [],
    "split": null,
-   "summary": "Divinity Coral Kid [feeder] rung 2/3: now not in save (last written: volcano 13, blessing +2 levels, class EXP 1, re...) -> blessing + volcano + class EXP bought. Next: Buy Blessing max +4 (93.8M Div PTS) and volcano link (34.5M), then God Rank Class EXP (396M) (my read order) [my_read + Pulse 2026-10-13 PnEVVlBrUdQ]"
+   "summary": "Divinity Coral Kid [feeder] rung 2/4: now not in save (last written: volcano 13, blessing +2 levels, class EXP 1, re...) -> blessing + volcano + class EXP bought. Next: Buy the cheapest Coral Kid levels (Transmute 1, Transmute base 9, Divinity EXP 121, Time Elapsed any AFK 2.2K) [parser costs, my read (moved from coral_reef 2026-11-28)] (+2 more scored)"
   },
   "drop_rate": {
    "slug": "drop_rate",
@@ -2511,7 +2574,7 @@
      "stat": "drop rate multi",
      "gain_pct": 9,
      "unblocks": [],
-     "source": "Pulse 2026-09-15 r43UqKC2axI 00:18:08",
+     "source": "Pulse 2026-09-15 r43UqKC2axI 00:18:08; play darts on web, less laggy (Pulse 2026-09-12 3VlaPX_gLkA 00:18:10)",
      "active_min": null,
      "wait_hr": null,
      "cost": null,
@@ -2544,7 +2607,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Gallery [multiplier] rung 2/4: now not in save (last written: 15 podiums (11 Lv2, 2 Lv3, 0 Lv4), bonus multi ...) -> Nine Dart Finish. Next: Grind Nine Dart Finish (gets easier after a day or two; easier than Baller) [Pulse 2026-09-15 r43UqKC2axI 00:18:08] (+2 more scored)"
+   "summary": "Gallery [multiplier] rung 2/4: now not in save (last written: 15 podiums (11 Lv2, 2 Lv3, 0 Lv4), bonus multi ...) -> Nine Dart Finish. Next: Grind Nine Dart Finish (gets easier after a day or two; easier than Baller) [Pulse 2026-09-15 r43UqKC2axI 00:18:08; play darts on web, less laggy (Pulse 2026-09-12 3VlaPX_gLkA 00:18:10)] (+2 more scored)"
   },
   "gaming": {
    "slug": "gaming",
@@ -2927,9 +2990,9 @@
    "section": "none (AutoReview does not rate it)",
    "rung": 1,
    "rungs": 2,
-   "now": "not in save",
-   "now_src": "written",
-   "now_path": null,
+   "now": 92,
+   "now_src": "live",
+   "now_path": "@Autistachio.inventorySlots",
    "op": ">=",
    "target": "Marble",
    "src": "Griffy",
@@ -2960,7 +3023,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Inventory [feeder] rung 1/2: now not in save -> Marble. Next: Upgrade carry bags below Marble [Griffy]"
+   "summary": "Inventory [feeder] rung 1/2: now 92 (live) -> Marble. Next: Upgrade carry bags below Marble [Griffy]"
   },
   "islands": {
    "slug": "islands",
@@ -2970,7 +3033,7 @@
    "section": "Islands",
    "rung": 2,
    "rungs": 3,
-   "now": 512.125,
+   "now": 519.125,
    "now_src": "live",
    "now_path": "islands.bottles",
    "op": ">=",
@@ -3023,7 +3086,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Islands [independent] rung 2/3: now 512.12 (live) -> 570. Next: Collect trash; buy any missing island stamp [Griffy 2026-09-21 KHuU392EW-4 00:58:30] (+1 more scored)"
+   "summary": "Islands [independent] rung 2/3: now 519.12 (live) -> 570. Next: Collect trash; buy any missing island stamp [Griffy 2026-09-21 KHuU392EW-4 00:58:30] (+1 more scored)"
   },
   "jelly_operator": {
    "slug": "jelly_operator",
@@ -3135,16 +3198,16 @@
    "slug": "lab_bonuses",
    "title": "Lab Bonuses",
    "role": "feeder",
-   "goal": "Every lab bonus that matters connected (9 of 18 off now)",
+   "goal": "Every lab bonus that matters connected (7 that matter)",
    "section": "none (AutoReview does not rate it)",
    "rung": 1,
-   "rungs": 2,
+   "rungs": 3,
    "now": "not in save (last written: 9/18 on)",
    "now_src": "written",
    "now_path": null,
    "op": ">=",
-   "target": "Off now: Animal Farm, Gilded Cyclical Tubing, Viaduct of the Gods, My 1st Chemistry Set, Unadulterated Banking Fury, Sigils of Olden Alchemy, Viral Connection, Spiritual Growth, Depot Studies PhD",
-   "src": "Toolbox",
+   "target": "Rush Viral Connection first: it gates the other bonuses",
+   "src": "Griffy yxgmoZQ59mY @01:01:31",
    "finished": false,
    "flags": [],
    "cadence": "weekly",
@@ -3180,7 +3243,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Lab Bonuses [feeder] rung 1/2: now not in save (last written: 9/18 on) -> Off now: Animal Farm, Gilded Cyclical Tubing, Viaduct of the Gods, My 1st Chemistry Set.... Next: Confirm in game why each of the 9 is off (out of range vs not unlocked) [my_read]"
+   "summary": "Lab Bonuses [feeder] rung 1/3: now not in save (last written: 9/18 on) -> Rush Viral Connection first: it gates the other bonuses. Next: Confirm in game why each of the 9 is off (out of range vs not unlocked) [my_read]"
   },
   "lab_chips": {
    "slug": "lab_chips",
@@ -3306,7 +3369,7 @@
    "now_path": null,
    "op": ">=",
    "target": 11,
-   "src": "Toolbox",
+   "src": "my_read (Toolbox counts)",
    "finished": false,
    "flags": [],
    "cadence": "weekly",
@@ -3335,7 +3398,7 @@
      "unblocks": [
       "lab_bonuses"
      ],
-     "source": "Toolbox",
+     "source": "my_read",
      "active_min": 3,
      "wait_hr": null,
      "cost": null,
@@ -3344,7 +3407,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Lab Mainframe [feeder] rung 1/2: now not in save (last written: 8) -> 11. Next: Name which 3 characters aren't connected and whether moving them costs a higher-score job [Toolbox]"
+   "summary": "Lab Mainframe [feeder] rung 1/2: now not in save (last written: 8) -> 11. Next: Name which 3 characters aren't connected and whether moving them costs a higher-score job [my_read]"
   },
   "legend_talents": {
    "slug": "legend_talents",
@@ -3419,7 +3482,7 @@
    "section": "Library",
    "rung": 1,
    "rungs": 3,
-   "now": 58,
+   "now": 97,
    "now_src": "live",
    "now_path": "libraryTimes.bookCount",
    "op": ">=",
@@ -3460,7 +3523,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Library [feeder] rung 1/3: now 58 (live) -> Book the card's #1-9 ranked talents to 328 (e.g. Archlord Of The Pirates 223, Dank Rank.... Next: Spend books on the top ranked talent (always show #1-55 rank) [AutoReview + Griffy 2026-10-04]"
+   "summary": "Library [feeder] rung 1/3: now 97 (live) -> Book the card's #1-9 ranked talents to 328 (e.g. Archlord Of The Pirates 223, Dank Rank.... Next: Spend books on the top ranked talent (always show #1-55 rank) [AutoReview + Griffy 2026-10-04]"
   },
   "meals": {
    "slug": "meals",
@@ -3469,13 +3532,13 @@
    "goal": "Ribbons on the meals that matter, all meals 150 then 180",
    "section": "Cooking",
    "rung": 1,
-   "rungs": 3,
+   "rungs": 5,
    "now": "not in save (last written: 25/74 meals ribboned, lowest rank 4, highest 19)",
    "now_src": "written",
    "now_path": null,
    "op": ">=",
-   "target": "ribbon the speed meals first (Egg, Turkey), lowest ribbon 4 -> higher",
-   "src": "my_read",
+   "target": "Yumi Peachring ribbon to T20 first",
+   "src": "Griffy 2026-08-03 ypb7kpQov30 @08:21; Griffy 2026-04-23 kD7KZ5zX6Ss @40:27; Pulse 2026-09-07 Cultyk6dIVA @03:42",
    "finished": false,
    "flags": [],
    "cadence": "daily",
@@ -3489,7 +3552,7 @@
    "triggers": [
     {
      "when": "shelf has 2 of the same ribbon",
-     "then": "combine and place on the top speed meal",
+     "then": "combine and place on Yumi Peachring until T20, then cauliflower",
      "state": "manual",
      "cur": null,
      "val": null
@@ -3498,7 +3561,7 @@
    "tasks": [
     {
      "kind": "multiplier",
-     "do": "Combine shelf ribbons and place on Egg/Turkey",
+     "do": "Combine shelf ribbons and place on Yumi Peachring (T20), then cauliflower T8-9",
      "stat": "meal cooking speed",
      "gain_pct": null,
      "unblocks": [
@@ -3513,7 +3576,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Meals [independent] rung 1/3: now not in save (last written: 25/74 meals ribboned, lowest rank 4, highest 19) -> ribbon the speed meals first (Egg, Turkey), lowest ribbon 4 -> higher. Next: Combine shelf ribbons and place on Egg/Turkey [Griffy]"
+   "summary": "Meals [independent] rung 1/5: now not in save (last written: 25/74 meals ribboned, lowest rank 4, highest 19) -> Yumi Peachring ribbon to T20 first. Next: Combine shelf ribbons and place on Yumi Peachring (T20), then cauliflower T8-9 [Griffy]"
   },
   "menagerie": {
    "slug": "menagerie",
@@ -3594,7 +3657,7 @@
    "goal": "Each week: pros/cons for him and for the server, never what to vote (Zack 2026-11-21)",
    "section": "Meritocracy",
    "rung": 1,
-   "rungs": 1,
+   "rungs": 2,
    "now": "not in save (last written: 28 options, active shows 1.00x (no vote read))",
    "now_src": "written",
    "now_path": null,
@@ -3636,7 +3699,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Meritocracy [independent] rung 1/1: now not in save (last written: 28 options, active shows 1.00x (no vote read)) -> weekly vote read and weighed into that week's plan. Next: Read the week's options, write pros/cons [Zack]"
+   "summary": "Meritocracy [independent] rung 1/2: now not in save (last written: 28 options, active shows 1.00x (no vote read)) -> weekly vote read and weighed into that week's plan. Next: Read the week's options, write pros/cons [Zack]"
   },
   "merits": {
    "slug": "merits",
@@ -3776,7 +3839,7 @@
    "tasks": [
     {
      "kind": "routine",
-     "do": "In-game: check Bling Pendant / Corsair / Rumble chip / Golden Bread / Draw Breaker on Matic",
+     "do": "In-game: check Bling Pendant / Corsair / Rumble chip / Golden Bread / Jawbreaker on Matic",
      "stat": "monster cash",
      "gain_pct": null,
      "unblocks": [],
@@ -3801,7 +3864,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Money [feeder] rung 1/5: now not in save -> 4. Next: In-game: check Bling Pendant / Corsair / Rumble chip / Golden Bread / Draw Breaker on Matic [Pulse 2026-08-02..11-11] (+1 more scored)"
+   "summary": "Money [feeder] rung 1/5: now not in save -> 4. Next: In-game: check Bling Pendant / Corsair / Rumble chip / Golden Bread / Jawbreaker on Matic [Pulse 2026-08-02..11-11] (+1 more scored)"
   },
   "npc_tokens": {
    "slug": "npc_tokens",
@@ -3811,9 +3874,9 @@
    "section": "none (AutoReview does not rate it)",
    "rung": 1,
    "rungs": 3,
-   "now": "not in save",
-   "now_src": "written",
-   "now_path": null,
+   "now": -1,
+   "now_src": "live",
+   "now_path": "@Autistopher.questComplete.Djonnut2",
    "op": ">=",
    "target": 10,
    "src": "Griffy",
@@ -3844,7 +3907,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Npc Tokens [feeder] rung 1/3: now not in save -> 10. Next: Run Bellows quest 3 on characters that lack it [Griffy]"
+   "summary": "Npc Tokens [feeder] rung 1/3: now -1 (live) -> 10. Next: Run Bellows quest 3 on characters that lack it [Griffy]"
   },
   "obols": {
    "slug": "obols",
@@ -3854,9 +3917,9 @@
    "section": "none (AutoReview does not rate it)",
    "rung": 1,
    "rungs": 3,
-   "now": "not in save (last written: 124% family DR)",
-   "now_src": "written",
-   "now_path": null,
+   "now": 21,
+   "now_src": "live",
+   "now_path": "@Autiszemo.obols.list[rawName~Obol]|len",
    "op": ">=",
    "target": "Glacial Guard random event every time it shows (1/60 BiS drop-rate obol)",
    "src": "Griffy",
@@ -3917,7 +3980,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Obols [feeder] rung 1/3: now not in save (last written: 124% family DR) -> Glacial Guard random event every time it shows (1/60 BiS drop-rate obol). Next: Each character: check own obol slots for upgrades/rerolls [my_read] (+1 more scored)"
+   "summary": "Obols [feeder] rung 1/3: now 21 (live) -> Glacial Guard random event every time it shows (1/60 BiS drop-rate obol). Next: Each character: check own obol slots for upgrades/rerolls [my_read] (+1 more scored)"
   },
   "owl": {
    "slug": "owl",
@@ -3978,9 +4041,9 @@
    "section": "Palette",
    "rung": 1,
    "rungs": 3,
-   "now": "not in save (last written: 9/37 colors owned, black stars 2 (all on Light ...)",
-   "now_src": "written",
-   "now_path": null,
+   "now": 9,
+   "now_src": "live",
+   "now_path": "gaming.palette[level>0]|len",
    "op": ">=",
    "target": "Pick up a black star or two (first 8 doubler placements are solved)",
    "src": "Pulse",
@@ -4026,7 +4089,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Palette [feeder] rung 1/3: now not in save (last written: 9/37 colors owned, black stars 2 (all on Light ...) -> Pick up a black star or two (first 8 doubler placements are solved). Next: Check black star count + where Pulse's doubler placements go; move/add stars [Pulse]"
+   "summary": "Palette [feeder] rung 1/3: now 9 (live) -> Pick up a black star or two (first 8 doubler placements are solved). Next: Check black star count + where Pulse's doubler placements go; move/add stars [Pulse]"
   },
   "poppy": {
    "slug": "poppy",
@@ -4191,6 +4254,18 @@
    ],
    "tasks": [
     {
+     "kind": "routine",
+     "do": "Verify Unending Energy curse text at the Prayer Rock; if max AFK 10h, take it off anyone parked AFK past 10h",
+     "stat": "AFK",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "fan (gameslikefinder/DigitalTQ), verify",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
      "kind": "multiplier",
      "do": "Level Unending Energy to 50",
      "stat": "AFK",
@@ -4205,7 +4280,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Prayers [feeder] rung 2/3: now not in save (last written: Midas 35, Unending 40) -> 50. Next: Level Unending Energy to 50 [Toolbox]"
+   "summary": "Prayers [feeder] rung 2/3: now not in save (last written: Midas 35, Unending 40) -> 50. Next: Verify Unending Energy curse text at the Prayer Rock; if max AFK 10h, take it off anyone parked AFK past 10h [fan (gameslikefinder/DigitalTQ), verify] (+1 more scored)"
   },
   "printer": {
    "slug": "printer",
@@ -4533,7 +4608,7 @@
      "then": "buy Resource Grades once 270 armory levels unlock it",
      "source": "Toolbox",
      "state": "armed",
-     "cur": 3327.56434476914,
+     "cur": 17415.8038268706,
      "val": 61824
     },
     {
@@ -4564,7 +4639,7 @@
     "Autistomatic"
    ],
    "split": null,
-   "summary": "Royal Armory [feeder] rung 1/3: now 230 (live) -> 260. Next: Buy the affordable armory levels each day (cheapest first, card lists them live), Royal Talent Points I 66 ... [Toolbox] | next: Resource Grades cost covered (61.8K RGres10) (3,327.56 / 61,824)"
+   "summary": "Royal Armory [feeder] rung 1/3: now 230 (live) -> 260. Next: Buy the affordable armory levels each day (cheapest first, card lists them live), Royal Talent Points I 66 ... [Toolbox] | next: Resource Grades cost covered (61.8K RGres10) (17,415.80 / 61,824)"
   },
   "sailing": {
    "slug": "sailing",
@@ -4678,9 +4753,9 @@
    "section": "none (AutoReview does not rate it)",
    "rung": 1,
    "rungs": 4,
-   "now": "not in save (last written: 9/9 placed on map 150, world tour on, levels 22...)",
-   "now_src": "written",
-   "now_path": null,
+   "now": 209.0,
+   "now_src": "live",
+   "now_path": "shrines[*].shrineLevel|sum",
    "op": ">=",
    "target": "All shrines on the farming map for damage + drop rate",
    "src": "Griffy",
@@ -4724,7 +4799,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Shrines [feeder] rung 1/4: now not in save (last written: 9/9 placed on map 150, world tour on, levels 22...) -> All shrines on the farming map for damage + drop rate. Next: Check which town gives the most shrine XP for where everyone is AFK now; move shrines there if map 150 is n... [Griffy]"
+   "summary": "Shrines [feeder] rung 1/4: now 209 (live) -> All shrines on the farming map for damage + drop rate. Next: Check which town gives the most shrine XP for where everyone is AFK now; move shrines there if map 150 is n... [Griffy]"
   },
   "slab": {
    "slug": "slab",
@@ -4734,7 +4809,7 @@
    "section": "Slab",
    "rung": 1,
    "rungs": 3,
-   "now": 1557,
+   "now": 1561,
    "now_src": "live",
    "now_path": "looty.lootedItems",
    "op": ">=",
@@ -4770,7 +4845,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Slab [independent] rung 1/3: now 1,557 (live) -> 1,600. Next: Grab 40 easy Slab items (fish, catching tool, marbles, Bone Meal, Icebreaker) [Griffy 2026-04-23 kD7KZ5zX6Ss 00:47:59]"
+   "summary": "Slab [independent] rung 1/3: now 1,561 (live) -> 1,600. Next: Grab 40 easy Slab items (fish, catching tool, marbles, Bone Meal, Icebreaker) [Griffy 2026-04-23 kD7KZ5zX6Ss 00:47:59]"
   },
   "snail_mail": {
    "slug": "snail_mail",
@@ -4780,9 +4855,9 @@
    "section": "Snail Mail",
    "rung": 1,
    "rungs": 3,
-   "now": "not in save (last written: 14)",
-   "now_src": "written",
-   "now_path": null,
+   "now": 14,
+   "now_src": "live",
+   "now_path": "gaming.snailLevel",
    "op": ">=",
    "target": "Snail Mail comes from Meadow runs: normal run (no shortcut), go as deep as possible, 3-4 characters",
    "src": "Pulse",
@@ -4815,7 +4890,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Snail Mail [feeder] rung 1/3: now not in save (last written: 14) -> Snail Mail comes from Meadow runs: normal run (no shortcut), go as deep as possible, 3-.... Next: Meadow run (normal, deepest) with 3-4 characters for Snail Mail + Blinding Lanterns [Pulse]"
+   "summary": "Snail Mail [feeder] rung 1/3: now 14 (live) -> Snail Mail comes from Meadow runs: normal run (no shortcut), go as deep as possible, 3-.... Next: Meadow run (normal, deepest) with 3-4 characters for Snail Mail + Blinding Lanterns [Pulse]"
   },
   "sneaking": {
    "slug": "sneaking",
@@ -4949,7 +5024,7 @@
       "super_talents",
       "gallery"
      ],
-     "source": "Toolbox",
+     "source": "my_read",
      "active_min": null,
      "wait_hr": null,
      "cost": null,
@@ -4958,7 +5033,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Spelunk [blocker] rung 3/4: now 5 (live) -> Lunarheim boss. Next: Push Lunarheim: amber shop buys ranked by POW per amber [Toolbox]"
+   "summary": "Spelunk [blocker] rung 3/4: now 5 (live) -> Lunarheim boss. Next: Push Lunarheim: amber shop buys ranked by POW per amber [my_read]"
   },
   "stamps": {
    "slug": "stamps",
@@ -4968,7 +5043,7 @@
    "section": "Stamps",
    "rung": 2,
    "rungs": 4,
-   "now": 9919.0,
+   "now": 9929.0,
    "now_src": "live",
    "now_path": "stamps.*[*].level|sum",
    "op": ">=",
@@ -5011,7 +5086,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Stamps [feeder] rung 2/4: now 9,919 (live) -> 11000. Next: Level Ladle stamp toward 180 if materials not reserved [Toolbox]"
+   "summary": "Stamps [feeder] rung 2/4: now 9,929 (live) -> 11000. Next: Level Ladle stamp toward 180 if materials not reserved [Toolbox]"
   },
   "star_signs": {
    "slug": "star_signs",
@@ -5064,7 +5139,7 @@
    "now_path": null,
    "op": ">=",
    "target": 240,
-   "src": "my_read",
+   "src": "Griffy a027FWpMQbc @00:06:53-00:07:50",
    "finished": false,
    "flags": [],
    "cadence": "daily",
@@ -5078,7 +5153,7 @@
    "triggers": [
     {
      "when": "Meritocracy statue bonus on the ballot",
-     "then": "vote it",
+     "then": "vote it (Pulse WlOf805X5uI @00:07:29, 2026-11-03)",
      "state": "manual",
      "cur": null,
      "val": null
@@ -5093,12 +5168,24 @@
    ],
    "tasks": [
     {
+     "kind": "routine",
+     "do": "Finish Monolith 3 (loot 100K statues, 10,000 Kachow each): Ticles, Totle, Matic, Naut, Topher; Tachio Monolith not started",
+     "stat": "Kachow",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "save 20261128T0256 + Griffy 2023-08-24",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
      "kind": "multiplier",
-     "do": "Turn in Kachow statues first until it reaches 240",
+     "do": "Deposit 20K Kachow to Onyx it, hold the rest until deposit multipliers are up",
      "stat": "Kachow Lv",
      "gain_pct": null,
      "unblocks": [],
-     "source": "my_read",
+     "source": "Griffy 2023-08-24",
      "active_min": 2,
      "wait_hr": null,
      "cost": null,
@@ -5123,7 +5210,7 @@
     "Autistomatic"
    ],
    "split": null,
-   "summary": "Statues [feeder] rung 1/4: now not in save (last written: 27) -> 240. Next: Turn in Kachow statues first until it reaches 240 [my_read] (+1 more scored)"
+   "summary": "Statues [feeder] rung 1/4: now not in save (last written: 27) -> 240. Next: Finish Monolith 3 (loot 100K statues, 10,000 Kachow each): Ticles, Totle, Matic, Naut, Topher; Tachio Monol... [save 20261128T0256 + Griffy 2023-08-24] (+2 more scored)"
   },
   "storage": {
    "slug": "storage",
@@ -5336,7 +5423,7 @@
    "section": "Sushi Station",
    "rung": 1,
    "rungs": 3,
-   "now": 4221107031193.3745,
+   "now": 1656675232249.28,
    "now_src": "live",
    "now_path": "sushiStation.currency.bucks",
    "op": ">=",
@@ -5384,7 +5471,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Sushi Station [independent] rung 1/3: now 4.22e+12 (live) -> Fuel Capacity III 1. Next: Buy Fuel Capacity III (319M), Sushi Tier Vision (1.07B), Shake N' Bake (1.31B), then Fuel Capacity II/I + F... [AutoReview + data]"
+   "summary": "Sushi Station [independent] rung 1/3: now 1.66e+12 (live) -> Fuel Capacity III 1. Next: Buy Fuel Capacity III (319M), Sushi Tier Vision (1.07B), Shake N' Bake (1.31B), then Fuel Capacity II/I + F... [AutoReview + data]"
   },
   "talents": {
    "slug": "talents",
@@ -5479,16 +5566,18 @@
    "role": "masterclass",
    "goal": "Raise total Tesseract levels to the next unlocks (2000 Jewel of the North Winds, 2050 Arcanist Damage IV)",
    "section": "The Tesseract",
-   "rung": 1,
+   "rung": 2,
    "rungs": 4,
-   "now": 1932,
+   "now": 2384,
    "now_src": "live",
    "now_path": "tesseract.totalUpgradeLevels",
    "op": ">=",
-   "target": 2000,
-   "src": "data",
+   "target": "Inviting a Plus One above 200 (extra mob spawn)",
+   "src": "Pulse",
    "finished": false,
-   "flags": [],
+   "flags": [
+    "TARGET HIT (live 2,384 >= 2,000): rung 1 done, now rung 2 -> Inviting a Plus One above 200 (extra mob spawn)"
+   ],
    "cadence": "daily",
    "look_at": "tesseract total levels + cheapest open upgrades",
    "who": "Autistocat",
@@ -5526,7 +5615,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Tesseract [masterclass] rung 1/4: now 1,932 (live) -> 2000. Next: Buy the cheapest open levels until 2000 total (68 to go): Ring Drops 1.02M, Arcanist Defence III 1.21M, Eth... [parser costs] (+1 more scored)"
+   "summary": "Tesseract [masterclass] rung 2/4: now 2,384 (live) -> Inviting a Plus One above 200 (extra mob spawn). Next: Buy the cheapest open levels until 2000 total (68 to go): Ring Drops 1.02M, Arcanist Defence III 1.21M, Eth... [parser costs] (+1 more scored) | TARGET HIT (live 2,384 >= 2,000): rung 1 done, now rung 2 -> Inviting a Plus One above 200 (extra mob spawn)"
   },
   "the_button": {
    "slug": "the_button",
@@ -5602,7 +5691,7 @@
    "section": "none (AutoReview does not rate it)",
    "rung": 1,
    "rungs": 3,
-   "now": 36230,
+   "now": 36579,
    "now_src": "live",
    "now_path": "tome.totalPoints",
    "op": ">=",
@@ -5633,7 +5722,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Tome [independent] rung 1/3: now 36,230 (live) -> No Tome-only pushes; rank follows account progress. Next: None standalone. When working Bubbles/Menagerie/Arcade, note the Tome gain [Griffy 2026-04-23 kD7KZ5zX6Ss 00:42:49]"
+   "summary": "Tome [independent] rung 1/3: now 36,579 (live) -> No Tome-only pushes; rank follows account progress. Next: None standalone. When working Bubbles/Menagerie/Arcade, note the Tome gain [Griffy 2026-04-23 kD7KZ5zX6Ss 00:42:49]"
   },
   "trapping": {
    "slug": "trapping",
@@ -5697,7 +5786,7 @@
    "section": "Upgrade Vault",
    "rung": 1,
    "rungs": 3,
-   "now": 10102,
+   "now": 10292,
    "now_src": "live",
    "now_path": "upgradeVault.totalUpgradeLevels",
    "op": ">=",
@@ -5730,7 +5819,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Vault [independent] rung 1/3: now 10,102 (live) -> Kitchen Dream-mare 327. Next: Buy Kitchen Dream-mare, then cheapest open row the coins allow [Griffy 2026-03-27 0qlwJ8Qm-4w 00:07:44]"
+   "summary": "Vault [independent] rung 1/3: now 10,292 (live) -> Kitchen Dream-mare 327. Next: Buy Kitchen Dream-mare, then cheapest open row the coins allow [Griffy 2026-03-27 0qlwJ8Qm-4w 00:07:44]"
   },
   "weekly_boss": {
    "slug": "weekly_boss",
@@ -5907,8 +5996,8 @@
    "now_src": "written",
    "now_path": null,
    "op": ">=",
-   "target": 10,
-   "src": "my_read",
+   "target": 14,
+   "src": "Griffy 2026-10-28 (wave 14 souls); Nocturne n4FfhencDKc (2025-09-08) setup",
    "finished": false,
    "flags": [],
    "cadence": "daily",
@@ -5948,15 +6037,15 @@
    "tasks": [
     {
      "kind": "multiplier",
-     "do": "One proper push on Breezy Battle to wave 10",
-     "stat": "prayer unlocks",
+     "do": "One proper push on Breezy Battle to wave 14 (Nocturne setup)",
+     "stat": "souls",
      "gain_pct": null,
      "unblocks": [
       "prayers",
       "equinox",
       "menagerie"
      ],
-     "source": "my_read",
+     "source": "Griffy 2026-10-28 + Nocturne 2025-09-08",
      "active_min": 15,
      "wait_hr": null,
      "cost": null,
@@ -5965,7 +6054,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Worship [feeder] rung 1/4: now not in save -> 10. Next: One proper push on Breezy Battle to wave 10 [my_read]"
+   "summary": "Worship [feeder] rung 1/4: now not in save -> 14. Next: One proper push on Breezy Battle to wave 14 (Nocturne setup) [Griffy 2026-10-28 + Nocturne 2025-09-08]"
   },
   "zenith_market": {
    "slug": "zenith_market",
