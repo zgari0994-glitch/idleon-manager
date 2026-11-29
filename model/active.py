@@ -11,7 +11,7 @@ def build():
     ov = [{'who': p['who'], 'do': f"Zack's plan ({p['date']}): {p['do']}", 'src': 'zack', 'need': 0, 'section': ''}
           for p in S.P['plans'] if p.get('slot') == 'overnight_active']
     fl = S.cat_flag()
-    if fl: ov.append({'who': S.P['slots']['overnight_active'], 'do': fl, 'src': 'night watch (score.py)', 'need': 0, 'section': ''})
+    if fl: ov.append({'who': (S.P.get('slots') or {}).get('overnight_active'), 'do': fl, 'src': 'night watch (score.py)', 'need': 0, 'section': ''})
     top3 = {x['section'] for x in S.needs()[:3]}
     row = lambda t: {'who': t['owner'], 'do': f"{t['task']} (score {t['score']})", 'src': t['src'], 'need': int(t.get('section') in top3), 'section': t.get('section', '')}
     mor = sorted([t for t in T if t.get('slot') == 'morning'], key=lambda t: -t['score'])[:6]

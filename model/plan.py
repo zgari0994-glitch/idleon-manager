@@ -13,6 +13,7 @@ move -> quick wins -> active -> AFK -> every sub-system (current -> goal) -> loc
 Plus an account block: alerts, money, salts, ranked active list, unassigned jobs.
 Reads jobs.yaml (layer 2), AutoReview review.json, chars.json, raw money, rinse scores.
 Writes plans/<save>.md and plans/latest.json (dashboard feed). Usage: python3 model/plan.py"""
+import sys as _s0; _s0.path.insert(0, __import__('os').path.dirname(__file__)); from ignore import PATTERNS as _IGN
 import json, gzip, os, re, yaml, datetime as dt
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 stamp = open(os.path.join(R, 'snapshots', 'LATEST')).read().strip()
@@ -150,7 +151,7 @@ def pick(e, who):
     """open leaves of one section entry for one character."""
     out = []
     for g, path, a in leaves(e['s']):
-        if not is_open(a) or any(re.search(x, a['label'], re.I) for x in Y.get('exclude', [])) or any(x in path for x in Y.get('exclude_paths', [])): continue
+        if not is_open(a) or any(re.search(x, a['label'], re.I) for x in (Y.get('exclude') or []) + _IGN) or any(x in path for x in Y.get('exclude_paths', [])): continue
         tab_owner = owner_of_tab(path)
         if tab_owner and tab_owner != who: continue
         mw = re.search(r'with (Autis\w+)', g.get('name', '') + ' ' + path)

@@ -1,0 +1,36 @@
+# Never-suggest list (Zack 2026-11-29). Checked by model/checklist.py (card lines + sub lines) and model/score.py (top 10s).
+# Each entry: id, match (regex, case-insensitive, tested on the line text), why, date. Zack adds more over time.
+# Also replaces jobs.yaml `exclude:` (plan.py reads this file too).
+- id: flail_bribe
+  match: 'Art of the Flail'
+  why: "can't buy it"
+  date: 2026-11-29
+- id: gem_shop_sample_slot
+  match: 'sample slot'
+  why: Zack's call, not buying it
+  date: 2026-11-29
+- id: printer_gem_shop
+  match: '(3D printer|printer).{0,40}gem shop|gem shop.{0,40}(3D printer|print|sample)'
+  why: Zack's call, not buying 3D printer gem shop items
+  date: 2026-11-29
+- id: card_presets
+  match: 'card presets?|\bpresets? \d+ not built|^Cards: presets'
+  why: Zack's call, not building card presets
+  date: 2026-11-29
+# moved from model/jobs.yaml exclude: (audit 2026-11-29)
+- id: prayer_not_needed
+  match: 'Prayer not needed'
+  why: Royal Sampler stays on (Zack)
+  date: 2026-11-16
+- id: wows
+  match: 'more WOWs with'
+  why: WOWs skipped (Griffy weak scaling, findings/death_note_two_dbs.md)
+  date: 2026-11-27
+- id: legend_talents_held
+  match: '^Blue Ribbon Certification|^Extended Database'
+  why: Legend Talents held (Zack 11/16); when legend points are spendable, give a full pick list instead
+  date: 2026-11-16
+- id: confirm_w7_map
+  match: 'Confirm current W7 map in game'
+  why: static line, dropped in the step A audit
+  date: 2026-11-29

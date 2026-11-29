@@ -177,7 +177,10 @@ def dynamic():
     sp = J('spelunking')
     if sp:
         T.append({'id': 'spelunk_goal', 'section': 'Spelunking', 'minutes': 60, 'task': f"Spelunking: {goal_target()}", 'src': 'save (goalpick.py)'})
-    for t in T: t['owner'] = owner_of(t['section'])
+    try:
+        import achievements as AC; T += AC.tasks()   # step B 2026-11-29: open count achievements, live
+    except Exception as e: print('achievements failed:', e, file=sys.stderr)
+    for t in T: t['owner'] = owner_of(t['section']) or 'every character'
     return T
 
 
@@ -204,7 +207,8 @@ def tasks():
                 T.append({'id': f"need:{n['section']}", 'owner': o, 'section': n['section'], 'minutes': 60, 'src': 'AutoReview tiers (priority.py)',
                           'task': f"Push {n['section']} {n['cur'].replace('T ', 'tier ')} -> {n['goal'].replace('T ', 'tier ')}" if n.get('cur') else f"Push {n['section']}",
                           'why': f"#{i} need: {n['why']}"})
-    return [score(t) for t in T]
+    import ignore as IG   # never-suggest list (brain/ignore.yaml)
+    return [score(t) for t in T if not IG.hit(t.get('task'))]
 
 
 def duties(name):
@@ -283,7 +287,7 @@ def pick(name, T=None):
         ch = challenge(p, name, T)
         if ch: txt += f" | challenge? {ch}"
         steps.append({'step': 'plan', 'text': f"Zack's plan ({p['date']}): {txt}", 'why': p.get('finish') or p.get('gap') or 'Zack set it', 'src': 'zack'})
-    if name == P['slots'].get('overnight_active') and cat_flag():
+    if name == (P.get('slots') or {}).get('overnight_active') and cat_flag():
         steps.append({'step': 'flag', 'text': cat_flag(), 'why': 'flag only, never switched', 'src': 'night watch'})
     d = duties(name)
     if d: steps.append({'step': 'duties', 'text': 'Law 2 duties, every day: ' + ', '.join(d), 'why': 'focus never means neglect', 'src': 'jobs.yaml'})
