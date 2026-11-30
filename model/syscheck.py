@@ -311,6 +311,13 @@ def lines(name, only=None):
             out.append((k, l, subs))
     except Exception as e:
         out.append(('syscheck2', f"syscheck2 failed ({type(e).__name__}: {str(e)[:60]}), fix in model/syscheck2.py", []))
+    try:   # Sailing Lv 400 push (Zack 2026-11-30, model/sail400.py), on the Sailing owner's card
+        if name in owners('sailing') and (not only or 'sailing400' in only):
+            import sail400 as _SL
+            L = _SL.card_lines()
+            out.append(('sailing400', L[0], L[1:]))
+    except Exception as e:
+        out.append(('sailing400', f"Sailing 400 plan failed ({type(e).__name__}: {str(e)[:60]}), fix in model/sail400.py", []))
     lg = ledger_lines(name)
     if lg: out.append(('materials', 'Materials to watch (ledger): ' + lg[0], lg[1:]))
     return out

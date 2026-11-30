@@ -350,25 +350,10 @@ def goal_lines(o):
 
 
 def card_lines(o):
-    """Daily lines for the Siege Breaker's Sailing block. Top move first."""
-    L = goal_lines(o)
-    mv = [m for m in o['moves'] if m['from'] != m['to']]
-    L.append(f"Claim chests every time you're on. The pile holds 30 and fills in about {o['pile_fill_min']} minutes, and every chest is an artifact roll.")
-    if mv:
-        L.append(f"TOP: move {len(mv)} boats to the islands with the best odds for what's left to find:")
-        for m in sorted(mv, key=lambda m: m['boat']):
-            L.append(f"  Boat {m['boat']} (Captain {m['captain']}): {m['from']} -> {m['to']} ({m['pct_from']}% -> {m['pct_to']}% a chest)")
-    for w in o['speed_swaps']:
-        L.append(f"  Swap Captain {w['captain']} onto Boat {w['to_boat']} (Captain {w['other']} goes to Boat {w['from_boat']}). That cuts the World's End trip to about {w['we_trip_h']}h.")
-    if o['we_boats']: L.append(f"{' and '.join('Boat ' + k for k in o['we_boats'])} go to World's End to hunt the ones you've never found.")
-    und = [a['name'] for a in o['artifacts'] if a['acq'] == 0]
-    if und: L.append(f"Never found: {', '.join(und)}. Four of them are in The Maw, which opens from the Research grid node The Maw (not clouds).")
-    try:
-        pm = json.load(open(ROOT / 'model' / 'divinity.json')).get('purrmep_shown') or []
-    except Exception:
-        pm = []
-    if pm: L.append(f"Check in game that {pm[0][0]} is linked to Purrmep in Divinity (boat speed). Toolbox says yes, AutoReview says no.")
-    L.append("When the Sailing Speed ballot is up, World's End trips take half as long.")
+    """Daily lines for the Siege Breaker's Sailing block (Lv 400 push, Zack 2026-11-30; see model/sail400.py)."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent)); import sail400
+    L = sail400.card_lines()
+    L.append(f"Claim chests about every hour. The pile holds 30 and fills in about {o['pile_fill_min']} minutes.")
     L += daily_checks(o)
     return L
 
