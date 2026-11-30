@@ -46,9 +46,9 @@ def mastery_plan():
     D = load(); M = D.get('account.cooking.cookingMastery', True)
     if not M: return {}
     lad = D.item_count('Ladle') if hasattr(D, 'item_count') else None
-    return {'Autiszemo': [step(f"Cooking mastery level {M.get('level')} (rank {M.get('rank')}): use your ladles" + (f" ({lad:,.0f} owned)" if lad else ''),
-        'mastery ranks unlock with ladles used and Divorce Cake levels',
-        ['Use your ladles on Divorce Cake, one at a time, claiming each kitchen between (Griffy 2026-11). That counts as ladles used and levels the cake (my read: both conditions at once)',
+    return {'Autiszemo': [step(f"Cooking mastery level {M.get('level')} (rank {M.get('rank')}): ladles held for the Equinox dream (100K at once" + (f", {lad:,.0f} owned" if lad else '') + ")",
+        'mastery ranks unlock with ladles used and Divorce Cake levels; the Equinox dream comes first (Zack 2026-11-30)',
+        ['After the dream: ladles one at a time on Divorce Cake, claiming each kitchen between (Griffy 2026-11)',
          'Pulse: the daily ladle system dumps all ladles on your lowest-timer meal, so do this before it runs',
          'Pulse: push mastery to 15'])]}
 

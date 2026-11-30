@@ -1562,20 +1562,20 @@
    "slug": "cooking",
    "title": "Cooking",
    "role": "independent",
-   "goal": "Raise meal cooking speed so meals clear 120 -> 150 -> 180, because total meal levels drive Blood Marrow and every meal bonus",
+   "goal": "All 74 meals to max level (180), because total meal levels drive Blood Marrow and every meal bonus",
    "section": "Cooking",
    "rung": 1,
    "rungs": 4,
-   "now": "not in save (last written: 111)",
+   "now": "not in save (last written: 60)",
    "now_src": "written",
    "now_path": null,
    "op": ">=",
-   "target": "Turkey + Egg past 111 (Egg = meal cooking speed, Turkey toward a power-of-ten breakpoint)",
-   "src": "Griffy",
+   "target": 74,
+   "src": "Toolbox",
    "finished": false,
    "flags": [],
    "cadence": "daily",
-   "look_at": "kitchens on speed meals, cheap kitchen upgrade, mastery points",
+   "look_at": "play daily (NMLB), kitchens on the 10 cheapest next levels, every spice into Speed, ladles held for Equinox",
    "who": "Autiszemo",
    "owner_kind": "one",
    "owners": [
@@ -1584,15 +1584,29 @@
    "minigame": false,
    "triggers": [
     {
-     "when": "max plates reach 150",
-     "then": "switch focus to NMLB triggers, then 180",
+     "when": "Equinox dream bought",
+     "then": "ladle reserve lifts: ladles go to the cheapest meal levels / mastery",
      "state": "manual",
      "cur": null,
      "val": null
     },
     {
-     "when": "a ribbon rank threshold hit (1/5/10/25)",
-     "then": "re-rank ribbon placement (gap 5)",
+     "when": "all 74 meals at 111",
+     "then": "kitchens have nothing cheap left: NMLB carries meals, kitchens on meal-speed meals",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "Blue Jellyfish map reached",
+     "then": "re-plan ladles (Pulse: daily jelly ladles, split vs stack unconfirmed)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "lowest meal at 150",
+     "then": "NMLB done: cooking speed is the only lever",
      "state": "manual",
      "cur": null,
      "val": null
@@ -1600,26 +1614,56 @@
    ],
    "tasks": [
     {
+     "kind": "routine",
+     "do": "Point all 10 kitchens at the cheapest meal levels shown on the card (never a meal at 111: the cost wall)",
+     "stat": "meal levels",
+     "gain_pct": null,
+     "unblocks": [
+      "meals"
+     ],
+     "source": "Toolbox",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": true
+    },
+    {
+     "kind": "routine",
+     "do": "Play every day: No Meal Left Behind levels the lowest meal +1 only on days you play",
+     "stat": "meal levels",
+     "gain_pct": null,
+     "unblocks": [
+      "meals"
+     ],
+     "source": "wiki",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": true
+    },
+    {
      "kind": "multiplier",
-     "do": "Spend on the cheapest kitchen speed upgrade",
+     "do": "Spend every spice on kitchen Speed (each kitchen uses its own spice); no Fire or Luck, all recipes are unlocked",
      "stat": "meal cooking speed",
      "gain_pct": null,
      "unblocks": [
       "meals"
      ],
-     "source": "Griffy",
+     "source": "wiki",
      "active_min": 2,
      "wait_hr": null,
      "cost": null,
      "urgent": false
     },
     {
-     "kind": "routine",
-     "do": "Keep Egg on a kitchen until its next breakpoint",
-     "stat": "meal cooking speed",
+     "kind": "multiplier",
+     "do": "Next ribbons: Ratatouey and Durian Fruit (cheaper kitchen upgrades), then Burned Mello and Egg (meal speed)",
+     "stat": "kitchen costs",
      "gain_pct": null,
-     "unblocks": [],
-     "source": "Griffy",
+     "unblocks": [
+      "meals"
+     ],
+     "source": "my_read",
      "active_min": 1,
      "wait_hr": null,
      "cost": null,
@@ -1628,7 +1672,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Cooking [independent] rung 1/4: now not in save (last written: 111) -> Turkey + Egg past 111 (Egg = meal cooking speed, Turkey toward a power-of-ten breakpoint). Next: Spend on the cheapest kitchen speed upgrade [Griffy] (+1 more scored)"
+   "summary": "Cooking [independent] rung 1/4: now not in save (last written: 60) -> 74. Next: Point all 10 kitchens at the cheapest meal levels shown on the card (never a meal at 111: the cost wall) [Toolbox] (+3 more scored)"
   },
   "coral_reef": {
    "slug": "coral_reef",
@@ -4880,7 +4924,9 @@
    "target": "Snail Mail comes from Meadow runs: normal run (no shortcut), go as deep as possible, 3-4 characters",
    "src": "Pulse",
    "finished": false,
-   "flags": [],
+   "flags": [
+    "STALL: live now unchanged 4 pulls"
+   ],
    "cadence": "daily",
    "look_at": "account.gaming.snailLevel / snail",
    "who": "Autistastic\"   # Gaming owner",
@@ -4908,7 +4954,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Snail Mail [feeder] rung 1/3: now 14 (live) -> Snail Mail comes from Meadow runs: normal run (no shortcut), go as deep as possible, 3-.... Next: Meadow run (normal, deepest) with 3-4 characters for Snail Mail + Blinding Lanterns [Pulse]"
+   "summary": "Snail Mail [feeder] rung 1/3: now 14 (live) -> Snail Mail comes from Meadow runs: normal run (no shortcut), go as deep as possible, 3-.... Next: Meadow run (normal, deepest) with 3-4 characters for Snail Mail + Blinding Lanterns [Pulse] | STALL: live now unchanged 4 pulls"
   },
   "sneaking": {
    "slug": "sneaking",
