@@ -1,0 +1,280 @@
+{
+ "module": "w7minis",
+ "systems": [
+  "legend_talents",
+  "jelly_operator",
+  "clam_work",
+  "sushi_station",
+  "minehead",
+  "glimbo",
+  "zenith_market",
+  "the_button"
+ ],
+ "ok": true,
+ "card_lines": [
+  "TOP dailies: use 6 Jelly operations, play 3 Minehead tries.",
+  "Spend -10 Legend Talent points: Coral Restoration first (Griffy: +60% daily coral, an absolute must). Keep Blue Ribbon and Extended Database on hold.",
+  "Cheap Sushi upgrades: Hourly Wage Meter, Fastburn Fuel I, Fuel Capacity I, Customer Surcharge I, Fastburn Fuel II.",
+  "Minehead: buy Base Damage I, Bettah Numbahs, Mega Damage I, Miney Farmey I.",
+  "Beat Threadhead next: +80 max lvs for blessing upgrades, for all divinities.",
+  "Glimbo: make 12 trades (Char Coral, Divinity Pearl, Dioxide Synthesis, Purple Salt...). Each one raises a Vault max level. Pulse: push to about 1,000 total trades (you're at 250)."
+ ],
+ "char_lines": {},
+ "routed": {},
+ "build": {
+  "legend": {
+   "points": 68,
+   "unspent": "-10"
+  },
+  "jelly": {
+   "ops": "6",
+   "next": null,
+   "removed": "12 / 71"
+  },
+  "clam": {
+   "pearls": 316504.36592776485,
+   "ready": []
+  },
+  "sushi": {
+   "fuel": [
+    "2,538,920",
+    "3,324,548"
+   ],
+   "next": null,
+   "bucks": 48897019222598.18,
+   "unique": 23,
+   "cheap": [
+    [
+     "Hourly Wage Meter",
+     323,
+     298182220124.7661
+    ],
+    [
+     "Fastburn Fuel I",
+     274,
+     1257145951423.8389
+    ],
+    [
+     "Fuel Capacity I",
+     312,
+     306924583609.83453
+    ],
+    [
+     "Customer Surcharge I",
+     174,
+     136884840734.72498
+    ],
+    [
+     "Fastburn Fuel II",
+     198,
+     224199128111.7747
+    ],
+    [
+     "Superior Sushi Skillz",
+     16,
+     92802920216.96121
+    ],
+    [
+     "Fuel Capacity II",
+     184,
+     26387396139.214207
+    ],
+    [
+     "Sushi Tier Vision",
+     84,
+     7726171576.310721
+    ],
+    [
+     "Customer Surcharge II",
+     112,
+     234747766913.43918
+    ],
+    [
+     "Quickpay Fee",
+     11,
+     41556642008.68749
+    ],
+    [
+     "Fastburn Fuel III",
+     70,
+     748785879792.3099
+    ],
+    [
+     "Fuel Capacity III",
+     68,
+     687295709742.5958
+    ],
+    [
+     "Customer Surcharge III",
+     0,
+     7050012716.860709
+    ],
+    [
+     "Quality Freshness",
+     0,
+     40368609249.62438
+    ],
+    [
+     "Pepper Shaker",
+     0,
+     716442222972.6853
+    ],
+    [
+     "Milktoast Slot",
+     0,
+     1458468144824.9683
+    ]
+   ]
+  },
+  "minehead": {
+   "tries": "3 / 3",
+   "cur": 2174.7392393305176,
+   "next": null,
+   "buy": [
+    [
+     "Base Damage I",
+     42,
+     136.9092480937327
+    ],
+    [
+     "Bettah Numbahs",
+     28,
+     225.29525429530133
+    ],
+    [
+     "Mega Damage I",
+     32,
+     215.386300776651
+    ],
+    [
+     "Miney Farmey I",
+     37,
+     481.87565144809696
+    ],
+    [
+     "Base Damage II",
+     14,
+     305.3687346978877
+    ],
+    [
+     "Golden Tiles",
+     1,
+     1489.3196260133268
+    ],
+    [
+     "Big Hit Combos",
+     1,
+     552.2302185430573
+    ]
+   ],
+   "opp": [
+    [
+     "Threadhead",
+     "tenth",
+     38164.32746680321,
+     "+80 Max LVs for blessing upgrades, for all Divinities"
+    ]
+   ]
+  },
+  "glimbo": {
+   "total": 250,
+   "trades": [
+    [
+     "Char Coral",
+     288,
+     18
+    ],
+    [
+     "Divinity Pearl",
+     13857,
+     130
+    ],
+    [
+     "Dioxide Synthesis",
+     1411760,
+     11739
+    ],
+    [
+     "Purple Salt",
+     16680,
+     136
+    ],
+    [
+     "Neon Coral",
+     71,
+     1
+    ],
+    [
+     "Nullo Salt",
+     1025847,
+     188
+    ],
+    [
+     "Diamond Duck",
+     245,
+     17
+    ],
+    [
+     "Crosslink Salt",
+     246,
+     7
+    ],
+    [
+     "Deepsea Soul",
+     0,
+     1
+    ],
+    [
+     "Zenith Cluster",
+     0,
+     1
+    ],
+    [
+     "Pirate Anchor",
+     0,
+     1
+    ],
+    [
+     "Voodofish",
+     2194,
+     3
+    ],
+    [
+     "Cooking Ladle",
+     75431,
+     16
+    ],
+    [
+     "Tuttle",
+     59103028,
+     624075
+    ],
+    [
+     "Chapter Five 'Sunken Plunder'",
+     0,
+     1
+    ],
+    [
+     "Silver Pen",
+     204449,
+     903
+    ]
+   ]
+  },
+  "gates": {
+   "zenith": false,
+   "button": false,
+   "button_req": [
+    [
+     "Find at least 500 items, as shown by the Slab",
+     "1579 / 500"
+    ]
+   ]
+  },
+  "zenith": {
+   "clusters": 11
+  },
+  "advice": null,
+  "snapshot": "20261130T1316"
+ }
+}

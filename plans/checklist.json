@@ -1,5 +1,5 @@
 {
- "save": "20261129T2321",
+ "save": "20261130T1316",
  "cards": [
   {
    "name": "Autiszemo",
@@ -19,14 +19,16 @@
     {
      "sec": "Claim ready stuff",
      "rank": 1,
-     "text": "Ready to claim (6): do these before AFK",
+     "text": "Ready to claim (8): do these before AFK",
      "why": "ready now, sitting idle until claimed",
      "subs": [
-      "cooking spices: 49",
+      "cooking spices: 100",
       "farming exotic purchases: 4 available",
-      "farming plots (28): ...",
+      "farming plots (32): ...",
       "anvil unspent points: 3",
       "bags (8): Mining, Chopping, Souls, Fishing, Critters, Foods, bCraft, Bugs",
+      "cards text: Autiszemo is skilling but has fighting card set (30% Dmg, Drop, and EXP)",
+      "post office unspent points: ready",
       "tools (4): Dementia Net, Forbidden Traps, Cultist Skull, Ergonomic DNA Splicer"
      ],
      "src": "syscheck:toolbox_alerts",
@@ -46,11 +48,12 @@
     {
      "sec": "Gear + food",
      "rank": 2,
-     "text": "Golden food: 3 golden on (Grilled Cheese Nomwich 142K, Dumpling 184K, Kebabs 123K). Equip more golden food for fighting",
+     "text": "Golden food: 3 golden on (Grilled Cheese Nomwich 142K, Dumpling 184K, Kebabs 123K). Equip more golden food for spelunking",
      "why": "golden food is never eaten and works all the time; the bigger stack, the bigger the bonus (which effect fits = my read)",
      "subs": [
-      "take Golden Nomwich from storage (5.68M, BaseDamage)",
       "take Golden Nigiri from storage (3.58M, ClassEXP)",
+      "take Golden Ham from storage (601K, SkillExp)",
+      "take Golden Cheese from storage (442K, ShrineEffect)",
       "swap out to make room: Coldseeker Bullet, Spicy Space Ribs, Cupcake (keep a health food only if he dies there)"
      ],
      "src": "goldfood.py: characters.food + account.storage.list",
@@ -73,7 +76,7 @@
      "text": "Fish prints: push Goldfish to 150.0M (now 111.85M)",
      "why": "prints feed resources while you sleep",
      "subs": [
-      "Gold Relic is at 0 of 140 days (1.0x print output)",
+      "Gold Relic is at 1 of 140 days (1.07x print output)",
       "1 print swaps are listed on the owners' cards",
       "Print day is when all 6 print buffs are done"
      ],
@@ -87,7 +90,7 @@
      "text": "Cooking: push Unlock max level 150 plates to 150 (now 120)",
      "why": "meals are account-wide buffs",
      "subs": [
-      "Lowest meals: Tasty Treat 66, Divorce Cake 67, Singing Seed 68, Giga Chip 69 (cap 120)",
+      "Lowest meals: Divorce Cake 67, Singing Seed 68, Tasty Treat 69, Giga Chip 69 (cap 120)",
       "Meals cap at level 120",
       "Cooking Mastery is level 5",
       "Ribbons: lowest rank 4, highest 19",
@@ -131,7 +134,7 @@
      "text": "Cooking: 0 / 74 meals at cap 120 (Lunarheim lore boss: +30 cap)",
      "why": "lab bonuses only count while connected",
      "subs": [
-      "lowest: Tasty Treat 66, Divorce Cake 67, Singing Seed 68, Giga Chip 69, Cookies 77, Woahtermelon 78"
+      "lowest: Divorce Cake 67, Singing Seed 68, Tasty Treat 69, Giga Chip 69, Cookies 77, Woahtermelon 78"
      ],
      "src": "syscheck:meals",
      "live": true,
@@ -140,14 +143,14 @@
     {
      "sec": "W6",
      "rank": 8,
-     "text": "Farming: hold 200 or more of every crop you've found (225 of 229 so far)",
+     "text": "Farming: hold 200 or more of every crop you've found (226 of 230 so far)",
      "why": "Each one raises the chance to discover new crops. Lock them before bean trades so a trade can't empty them (Griffy does this)",
      "subs": [
       "Weakest families: Earthy (23 of 25), Bulbo (14 of 15), Mushie (22 of 23)",
       "Night Market (89.6K beans): buy Value Gmo, Exp Gmo, Og Fertilizer first",
       "Day Market is paid in crops and 5 upgrades are waiting on them",
-      "Farming: Stacks for Evolution Gmo (200 crops) (225 / 180) READY",
-      "Farming: Stacks for Speed Gmo (1000 crops) (225 / 180) READY"
+      "Farming: Stacks for Evolution Gmo (200 crops) (226 / 180) READY",
+      "Farming: Stacks for Speed Gmo (1000 crops) (226 / 180) READY"
      ],
      "src": "plan.py:daily",
      "live": true,
@@ -170,7 +173,7 @@
      "why": "bone upgrades are account buffs",
      "subs": [
       "107 more upgrade levels unlock Talents for Me, not for Thee",
-      "Cheap and on AutoReview's list: Talents for Me, not for Thee (7.15K Cranium), Writhing Grimoire (13K Ribcage), Skull of Major Talent (27.9K Bovinae)",
+      "Cheap and on AutoReview's list: Talents for Me, not for Thee (6.77K Cranium), Writhing Grimoire (12.3K Ribcage), Skull of Major Talent (26.5K Bovinae)",
       "These also help other systems: Ribbon Winning for Cooking, Land Rank Database Maxim for Farming, Sacrifice of Harvest for Farming, Grey Tome Book for Talents, Superior Crop Research for Farming",
       "Push Ribbon Winning to 35 (now 32)",
       "Push Knockout Stacks to 63 (now 51)"
@@ -201,41 +204,31 @@
     {
      "sec": "Points to spend",
      "rank": 11,
-     "text": "Talents: switch to talent preset 1 (skilling) for where he is parked",
-     "why": "the other preset holds the wrong talents for this job",
-     "subs": [],
-     "src": "plan.py:daily",
+     "text": "Talents to level next (Library checkouts)",
+     "why": "ranked across all 11 characters",
+     "subs": [
+      "#5 Detonation 201 -> 332 (Griffy: Prioritize Sentinel Axes and Graveyard Shift and Detonation outside Wraith mode.)",
+      "#11 Dank Ranks 213 -> 332 (Griffy: Dank Ranks strengthens every land-rank database bonus.)",
+      "#30 Worming Undercover 257 -> 332 (Griffy: Sets fishing talents: fishing XP AFK gains and worming undercover up to 10 or even 20 and )",
+      "#45 Overflowing Ladle 289 -> 332 (Griffy: Use ladles on Deathbringer because Overflowing Ladles in the Blood Berserker tab grants 60)",
+      "#48 Symbols of Beyond R 295 -> 320"
+     ],
+     "src": "plan.py:house",
      "live": true,
      "id": "Zemo.15"
     },
     {
      "sec": "Points to spend",
      "rank": 11,
-     "text": "Talents to level next (Library checkouts)",
-     "why": "ranked across all 11 characters",
-     "subs": [
-      "#6 Detonation 201 -> 332 (Griffy: Prioritize Sentinel Axes and Graveyard Shift and Detonation outside Wraith mode.)",
-      "#12 Dank Ranks 213 -> 332 (Griffy: Dank Ranks strengthens every land-rank database bonus.)",
-      "#31 Worming Undercover 257 -> 332 (Griffy: Sets fishing talents: fishing XP AFK gains and worming undercover up to 10 or even 20 and )",
-      "#45 Overflowing Ladle 289 -> 332 (Griffy: Use ladles on Deathbringer because Overflowing Ladles in the Blood Berserker tab grants 60)",
-      "#48 Symbols of Beyond R 295 -> 320"
-     ],
-     "src": "plan.py:house",
-     "live": true,
-     "id": "Zemo.16"
-    },
-    {
-     "sec": "Points to spend",
-     "rank": 11,
-     "text": "Talent books: perfect checkout = 2 a day on this character (60 books in the library now)",
+     "text": "Talent books: perfect checkout = 2 a day on this character (73 books in the library now)",
      "why": "unspent points do nothing",
      "subs": [
-      "checkouts today (2): #6 Detonation 201 -> 332; #12 Dank Ranks 213 -> 332",
-      "sub-200 bumps (book lifts these the most): Big Pick 0 -> 285, Copper Collector 0 -> 299, Motherlode Miner 0 -> 253, Tool Proficiency 0 -> 271, Worming Undercover 0 -> 257, Bobbin' Bobbers 0 -> 269"
+      "checkouts today (2): #5 Detonation 201 -> 332; #11 Dank Ranks 213 -> 332",
+      "sub-200 bumps (book lifts these the most): Mana Booster 0 -> 127, Sharpened Axe 0 -> 299, Gilded Sword 0 -> 299, Meat Shank 0 -> 100, Critikill 0 -> 341, Idle Brawling 0 -> 255"
      ],
      "src": "syscheck:talent_books",
      "live": true,
-     "id": "Zemo.17"
+     "id": "Zemo.16"
     },
     {
      "sec": "Other checks",
@@ -247,7 +240,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Zemo.18"
+     "id": "Zemo.17"
     },
     {
      "sec": "Other checks",
@@ -260,12 +253,12 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Zemo.19"
+     "id": "Zemo.18"
     }
    ],
    "park": {
     "text": "Park AFK: W7 Spelunking cave 2 (Decaying Crevasse)",
-    "why": "main goal is Spelunking. Why this cave: level 26: cave 2 is the deepest he runs well (my read). Until: Chapter 2: % Spelunking EXP gain 8.91/66; cave 2 best depth 32",
+    "why": "main goal is Spelunking. Why this cave: level 63: cave 2 has the bigger open page need, Chapter 2 80% short (weakest % Spelunking EXP gain 8.91/66). Close call vs cave 4: your call in the moment. Until: Chapter 2: % Spelunking EXP gain 8.91/66; cave 2 best depth 32",
     "src": "afk.py:law"
    }
   },
@@ -279,17 +272,21 @@
     {
      "sec": "Claim ready stuff",
      "rank": 1,
-     "text": "Ready to claim (9): do these before AFK",
+     "text": "Ready to claim (13): do these before AFK",
      "why": "ready now, sitting idle until claimed",
      "subs": [
       "arcanist daily drops (2): weapon 100 left, ring 100 left",
+      "alchemy alternate particles: 90",
+      "alchemy bargain tag: ready",
       "alchemy gems: ready",
-      "summoning battle attempts: 2",
+      "sigils ready to tier up: LOOT PILE",
+      "alchemy vials attempts: ready",
+      "summoning battle attempts: 3",
       "summoning doublers: 3",
       "anvil unspent points: 1",
       "bags (8): Mining, Chopping, Souls, Fishing, Critters, Foods, bCraft, Bugs",
-      "cards text: Autistocat is skilling but has fighting card set (30% Dmg, Drop, and EXP)",
       "post office unspent points: ready",
+      "talents super talent left to spend: 1",
       "tools (5): Dementia Rod for Fishing, Dementia Net, Forbidden Traps, Crystal Skull of Esquire Vnoze, Ergonomic DNA Splicer"
      ],
      "src": "syscheck:toolbox_alerts",
@@ -309,11 +306,10 @@
     {
      "sec": "Gear + food",
      "rank": 2,
-     "text": "Golden food: 2 golden on (Grilled Cheese Nomwich 249K, Nigiri 413K). Equip more golden food for spelunking",
+     "text": "Golden food: 2 golden on (Grilled Cheese Nomwich 249K, Nigiri 413K). Equip more golden food for fighting",
      "why": "golden food is never eaten and works all the time; the bigger stack, the bigger the bonus (which effect fits = my read)",
      "subs": [
-      "take Golden Ham from storage (601K, SkillExp)",
-      "take Golden Cheese from storage (442K, ShrineEffect)",
+      "take Golden Nomwich from storage (5.69M, BaseDamage)",
       "swap out to make room: Raw Nigiri, Dumpling, Potent Life Potion (keep a health food only if he dies there)"
      ],
      "src": "goldfood.py: characters.food + account.storage.list",
@@ -337,7 +333,7 @@
      "why": "bubbles and vials are account-wide",
      "subs": [
       "Sigils are the weakest part of Alchemy (tier 1/8)",
-      "The Loot Pile sigil (more sailing chests) would take one character about 4 days",
+      "The Loot Pile sigil (more sailing chests) would take one character about 0 days",
       "Seats follow the biggest need: move someone onto sigils only while something is waiting on them, and never empty the cauldrons",
       "Bubble goals: Slabi Orefish 86 -> 540; Slabi Strength 77 -> 540; Stronk Tools 632 -> 1330; Dream Of Ironfish 534 -> 570",
       "Push Premigreen to 270 (now 77)"
@@ -371,22 +367,22 @@
       "Stronk Tools (orange): 632 -> 1330",
       "Dream Of Ironfish (orange): 534 -> 570",
       "Tome Strength (orange): 757 -> 1140",
-      "Roid Ragin (orange): 2920 -> 10000",
+      "Roid Ragin (orange): 2943 -> 10000",
       "Warriors Rule (orange): 953 -> 4950",
       "Hearty Diggy (orange): 905 -> 9900",
       "Multorange (orange): 571 -> 2970",
       "Premigreen (green): 77 -> 270",
-      "Ninja Looter (kazam) lv 229: +625 levels affordable now (runs out of Liquid4 first)",
-      "Tome Strength (power) lv 757: +384 levels affordable now (runs out of Liquid4 first)",
-      "Crop Chapter (power) lv 885: +348 levels affordable now (runs out of Liquid4 first)",
-      "Endgame Eff Iii (high-iq) lv 157: +164 levels affordable now (runs out of Liquid3 first)",
+      "Ninja Looter (kazam) lv 229: +647 levels affordable now (runs out of Liquid4 first)",
+      "Tome Strength (power) lv 757: +402 levels affordable now (runs out of Liquid4 first)",
+      "Crop Chapter (power) lv 885: +364 levels affordable now (runs out of Liquid4 first)",
+      "Endgame Eff Iii (high-iq) lv 157: +286 levels affordable now (runs out of Liquid3 first)",
+      "Smarter Spells (high-iq) lv 575: +151 levels affordable now (runs out of Liquid3 first)",
       "Wand Pawur (high-iq) lv 83: +93 levels affordable now (runs out of Liquid3 first)",
-      "Smarter Spells (high-iq) lv 575: +76 levels affordable now (runs out of Liquid3 first)",
       "Stealth Chapter (quicc) lv 1: +74 levels affordable now (runs out of Liquid4 first)",
       "Bow Power (quicc) lv 113: +63 levels affordable now (runs out of Liquid3 first)",
       "Spear Powah (power) lv 118: +58 levels affordable now (runs out of Liquid3 first)",
-      "Pious At Heart (high-iq) lv 83: +46 levels affordable now (runs out of Liquid3 first)",
-      "short for even 1 level: Laaarrrryyyy lv 2435 needs 1B Dementia Ore (have 339M); Quickdraw Quiver lv 1340 needs 1B Error Item (have not tracked); Cookin Roadkill lv 1008 needs 1B Potty Rolls (have 660M); Lotto Skills lv 1005 needs 1B Thread (have 139M); Hocus Choppus lv 884 needs 1B Trusty Nails (have 940M)"
+      "Pious At Heart (high-iq) lv 83: +48 levels affordable now (runs out of Liquid3 first)",
+      "short for even 1 level: Roid Ragin lv 2943 needs 1B Copper Ore (have 875M); Laaarrrryyyy lv 2458 needs 1B Dementia Ore (have 339M); Quickdraw Quiver lv 1340 needs 1B Error Item (have not tracked); Lotto Skills lv 1028 needs 1B Thread (have 139M); Cookin Roadkill lv 1008 needs 1B Potty Rolls (have 660M)"
      ],
      "src": "syscheck:alchemy_bubbles",
      "live": true,
@@ -395,22 +391,22 @@
     {
      "sec": "W2 Alchemy",
      "rank": 4,
-     "text": "Vials to max: 27 open item vials (13 = max), closest first, print-swap check per vial",
+     "text": "Vials to max: 25 open item vials (13 = max), closest first, print-swap check per vial",
      "why": "bubbles and vials are account-wide",
      "subs": [
-      "Refreshment 9 -> 10: costs 5M Breezy Soul, you have 10.9M: level it now",
-      "Wriggle Water 7 -> 8: costs 500K Earl Tail, you have 514K: level it now",
-      "Barium Mixture 12/13: 538M / 1B Copper Bar to max, NOT printed: swap a print to it if this vial matters now (Matic prints)",
-      "Bubonic Burp 12/13: 224M / 1B Mousey to max, NOT printed: swap a print to it if this vial matters now (Matic prints)",
-      "Trash Drank 12/13: 66.2M / 1B Litterbug to max, NOT printed: swap a print to it if this vial matters now (Matic prints)",
-      "Turtle Tisane 12/13: 59.1M / 1B Tuttle to max, NOT printed: swap a print to it if this vial matters now (Matic prints)",
-      "Barley Brew 11/13: 15.7M / 1.1B Iron Bar to max, NOT printed: swap a print to it if this vial matters now (Matic prints)",
+      "Spook Pint 8 -> 9: costs 1M Squishy Soul, you have 3.28M: level it now",
+      "Bubonic Burp 12/13: 223M / 1B Mousey to max, NOT printed (gaining -660K/day): swap a print to it if this vial matters now (Matic prints)",
+      "Trash Drank 12/13: 70.2M / 1B Litterbug to max, NOT printed (gaining 6.86M/day): swap a print to it if this vial matters now (Matic prints)",
+      "Turtle Tisane 12/13: 59.1M / 1B Tuttle to max, NOT printed (gaining -94.91/day): swap a print to it if this vial matters now (Matic prints)",
+      "Refreshment 10/13: 23.2M / 1.12B Breezy Soul to max, NOT printed (gaining 21.2M/day): swap a print to it if this vial matters now (Matic prints)",
       "Bloat Draft 10/13: 14.1M / 1.12B Blobfish to max, NOT printed: swap a print to it if this vial matters now (Matic prints)",
-      "Chonker Chug 12/13: 10.3M / 1B Dune Soul to max, NOT printed: swap a print to it if this vial matters now (Matic prints)",
-      "Red Malt 10/13: 9.66M / 1.12B Redox Salts to max, NOT printed: swap a print to it if this vial matters now (Matic prints)",
+      "Chonker Chug 12/13: 10.1M / 1B Dune Soul to max, NOT printed (gaining -336K/day): swap a print to it if this vial matters now (Matic prints)",
+      "Red Malt 10/13: 9.8M / 1.12B Redox Salts to max, NOT printed (gaining 254K/day): swap a print to it if this vial matters now (Matic prints)",
       "Sippy Seaweed 10/13: 5.91M / 1.12B Seaweed Logs to max, NOT printed: swap a print to it if this vial matters now (Matic prints)",
-      "Oozie Ooblek 9/13: 1.84M / 1.13B Oozie Soul to max, NOT printed: swap a print to it if this vial matters now (Matic prints)",
-      "... 15 more vials further from max"
+      "Dreadnog 10/13: 4.01M / 1.12B Dreadlo Bar to max, NOT printed (gaining 5.82M/day): swap a print to it if this vial matters now (Matic prints)",
+      "Oozie Ooblek 9/13: 3.77M / 1.13B Oozie Soul to max, NOT printed (gaining 3.32M/day): swap a print to it if this vial matters now (Matic prints)",
+      "Dabar Special 9/13: 3M / 1.13B Godshard Bar to max, NOT printed (gaining 2.69M/day): swap a print to it if this vial matters now (Matic prints)",
+      "... 13 more vials further from max"
      ],
      "src": "syscheck:alchemy_vials",
      "live": true,
@@ -419,10 +415,10 @@
     {
      "sec": "W2 Alchemy",
      "rank": 4,
-     "text": "Materials to watch: Tangled Cords: 11M (Dream of Ironfish 68 -> 70 (exact cost: check bubble cost))",
+     "text": "Materials to watch: Tangled Cords: 11.6M (Dream of Ironfish 68 -> 70 (exact cost: check bubble cost))",
      "why": "bubbles and vials are account-wide",
      "subs": [
-      "Copper Bar: 538M / 1B, short 462M ETA 3.6 d (Barium Mixture 12 -> 13 needs 1B Copper Bars)"
+      "Copper Bar: 57.4M / 1B, short 943M RUNS OUT in 0.1 d (Barium Mixture 12 -> 13 needs 1B Copper Bars)"
      ],
      "src": "syscheck:materials",
      "live": true,
@@ -444,14 +440,15 @@
      "text": "Lab: 4 checks",
      "why": "lab bonuses only count while connected",
      "subs": [
-      "16 of 18 lab bonuses on, 20 of 24 jewels on (22 owned)",
+      "10 of 18 lab bonuses on, 15 of 24 jewels on (22 owned)",
       "  Autistachio isn't souped up, so his lab range is lower",
       "Jewels 22 / 24",
       "  missing jewel Pure Opal Rhombol (Bolsters 'Depot Studies PhD'): needs 5K Tottoise, 100M Bill Jack Pep, 10K Lullaby Airway",
       "  missing jewel Eternal Energy Jewel (Boosts entire Lab): needs 1K Dark Lantern, 10M Sticky Bun, 10K Bamboo Forest",
       "  chips: 90 raw chips; 0 characters with an open chip slot",
-      "Positions: 9 / 11 connected; jewel end goal = all 24 (22 owned); 2 away from the lab",
+      "Positions: 8 / 11 connected; jewel end goal = all 24 (22 owned); 3 away from the lab",
       "  Autistocat: not in the lab (no lab bonuses while away; fine if their job is elsewhere), chips Chocolatey Chip, Conductive Software, Silkrode Motherboard, Galvanic Software, Galvanic Nanochip, Omega Nanochip, Omega Motherboard",
+      "  Autistabish: not in the lab (no lab bonuses while away; fine if their job is elsewhere), chips Chocolatey Chip, Potato Chip, Grounded Software, Grounded Software, Galvanic Nanochip, Poker Chip, Grounded Nanochip",
       "  Autistronaut: not in the lab (no lab bonuses while away; fine if their job is elsewhere), chips Grounded Software, Potato Chip, Grounded Software, Grounded Nanochip, Grounded Nanochip, Grounded Nanochip, Grounded Nanochip",
       "Chip shop this rotation: 3 chips",
       "  Conductive Nanochip (100K Veiny Logs, 100 Pizza, 100 Tree Interior)",
@@ -465,7 +462,7 @@
     {
      "sec": "W6",
      "rank": 8,
-     "text": "Summoning: claim the familiar EXP (126M EXP, 0.3d of it)",
+     "text": "Summoning: claim the familiar EXP (81.8M EXP, 0.9d of it)",
      "why": "winner bonuses are big multipliers",
      "subs": [
       "Teal battles: 9 of 18 won",
@@ -480,7 +477,7 @@
     {
      "sec": "W6",
      "rank": 8,
-     "text": "Emperor showdowns: use your 2 Emperor attempts on Autistocat and push past showdown 79",
+     "text": "Emperor showdowns: use your 3 Emperor attempts on Autistocat and push past showdown 79",
      "why": "Pulse: stand on the small platform next to the boss and auto attack so the skulls bounce; Skull + Aura only, 2nd-page damage talents, boost foods. Big pushes are best saved for statue week",
      "subs": [
       "Push Showdown 80HP to 80 (now 79)"
@@ -524,6 +521,16 @@
     {
      "sec": "Points to spend",
      "rank": 11,
+     "text": "Talents: switch to talent preset 1 (skilling) for where he is parked",
+     "why": "the other preset holds the wrong talents for this job",
+     "subs": [],
+     "src": "plan.py:daily",
+     "live": true,
+     "id": "Cat.16"
+    },
+    {
+     "sec": "Points to spend",
+     "rank": 11,
      "text": "Super talents: spend the open points",
      "why": "every pick is from Griffy or Pulse (resettable if needed)",
      "subs": [
@@ -532,7 +539,7 @@
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "Cat.16"
+     "id": "Cat.17"
     },
     {
      "sec": "Points to spend",
@@ -540,33 +547,33 @@
      "text": "Talents to level next (Library checkouts)",
      "why": "ranked across all 11 characters",
      "subs": [
-      "#23 Tesseract 240 -> 332 (Griffy: Tesseract supplies Prisma bubble bonuses and double gold-food and statue drop chances that)",
-      "#25 Smart Efficiency 251 -> 332 (Griffy: Use Smart Efficiency and Mana Booster and Active AFKer because Hocus Choppus scales choppi)",
-      "#33 Arcane Crystals 266 -> 332 (Griffy: Super Arcane Crystals to create more arcane monsters.)",
-      "#38 Essential Essence 271 -> 332 (Griffy: Super Essential Essences to reduce summoning upgrade costs and push Endless faster.)",
-      "#44 Passion of the Summon 287 -> 332"
+      "#22 Tesseract 240 -> 332 (Griffy: Tesseract supplies Prisma bubble bonuses and double gold-food and statue drop chances that)",
+      "#24 Smart Efficiency 251 -> 332 (Griffy: Use Smart Efficiency and Mana Booster and Active AFKer because Hocus Choppus scales choppi)",
+      "#32 Arcane Crystals 266 -> 332 (Griffy: Super Arcane Crystals to create more arcane monsters.)",
+      "#37 Essential Essence 271 -> 332 (Griffy: Super Essential Essences to reduce summoning upgrade costs and push Endless faster.)",
+      "#43 Passion of the Summon 287 -> 332"
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "Cat.17"
+     "id": "Cat.18"
     },
     {
      "sec": "Points to spend",
      "rank": 11,
-     "text": "Talent books: perfect checkout = 2 a day on this character (60 books in the library now)",
+     "text": "Talent books: perfect checkout = 2 a day on this character (73 books in the library now)",
      "why": "unspent points do nothing",
      "subs": [
-      "checkouts today (2): #23 Tesseract 240 -> 332; #25 Smart Efficiency 251 -> 332",
-      "sub-200 bumps (book lifts these the most): Energy Bolt 0 -> 229, Mini Fireball 0 -> 202, Teleport 0 -> 223, You'Re Next 0 -> 214, Knowledge Is Power 0 -> 228, Power Overwhelming 0 -> 178"
+      "checkouts today (2): #22 Tesseract 240 -> 332; #24 Smart Efficiency 251 -> 332",
+      "sub-200 bumps (book lifts these the most): Smart Efficiency 0 -> 251, Log On Logs 0 -> 313, Tampered Injection 0 -> 100, Plague Stricken 0 -> 100, Purple Tube 0 -> 186, Green Tube 0 -> 131"
      ],
      "src": "syscheck:talent_books",
      "live": true,
-     "id": "Cat.18"
+     "id": "Cat.19"
     }
    ],
    "park": {
     "text": "Park AFK: W7 Spelunking cave 2 (Decaying Crevasse)",
-    "why": "main goal is Spelunking. Why this cave: level 36: cave 2 has the bigger open page need, Chapter 2 80% short (weakest % Spelunking EXP gain 8.91/66). Close call vs cave 3: your call in the moment. Until: Chapter 2: % Spelunking EXP gain 8.91/66; cave 2 best depth 32",
+    "why": "main goal is Spelunking. Why this cave: level 55: moved down to cover cave 2 so Chapter 2 pages keep coming (every cave needs someone). Until: Chapter 2: % Spelunking EXP gain 8.91/66; cave 2 best depth 32",
     "src": "afk.py:law"
    }
   },
@@ -578,23 +585,26 @@
     {
      "sec": "Claim ready stuff",
      "rank": 1,
-     "text": "Ready to claim (14): do these before AFK",
+     "text": "Ready to claim (17): do these before AFK",
      "why": "ready now, sitting idle until claimed",
      "subs": [
       "arcade unmaxed rotation (7)",
-      "printer atoms (11): Hermit Can, Goldfish, Jungle Logs, Oak Logs, Fly, Copper Ore, Godshard Ore, Effervescent Logs ...",
-      "sailing captains (1)",
-      "sailing chests: ready",
+      "printer atoms (12): Hermit Can, Goldfish, Jungle Logs, Oak Logs, Fly, Iron Ore, Godshard Ore, Effervescent Logs ...",
+      "sailing captains (2)",
+      "jelly operator operations left: 6 / 6 left",
       "menagerie blue jelly: 75.4K",
+      "menagerie cost: 8.4K",
+      "menagerie level: 10",
       "menagerie pink jelly (1): Lumi rate",
       "minehead currency upgrades (1): Miney Farmey I",
       "minehead daily tries: 3 / 3 left",
+      "sushi station shaker uses (1): Salt",
       "the button task ready: ready",
-      "anvil unspent points: 2",
+      "anvil unspent points: 4",
       "bags (8): Mining, Souls, Chopping, Fishing, Critters, Foods, bCraft, Bugs",
-      "cards text: Autisticles is skilling but has fighting card set (30% Dmg, Drop, and EXP)",
       "post office unspent points: ready",
-      "tools (6): Void Imperium Pik, Starfire Rod, Prehistoric Netting, Egalitarian Traps, Dreadnaught Skull, Ergonomic DNA Splicer"
+      "quests picnic daily: ready",
+      "tools (6): Void Imperium Pik, Starfire Rod, Prehistoric Netting, Egalitarian Traps, Cultist Skull, Ergonomic DNA Splicer"
      ],
      "src": "syscheck:toolbox_alerts",
      "live": true,
@@ -613,7 +623,7 @@
     {
      "sec": "Gear + food",
      "rank": 2,
-     "text": "Golden food: 2 golden on (Grilled Cheese Nomwich 142K, Hampter Gummy Candy 529K). Equip more golden food for spelunking",
+     "text": "Golden food: 2 golden on (Grilled Cheese Nomwich 142K, Hampter Gummy Candy 529K). Equip more golden food for nothing",
      "why": "golden food is never eaten and works all the time; the bigger stack, the bigger the bonus (which effect fits = my read)",
      "subs": [
       "take Golden Nigiri from storage (3.58M, ClassEXP)",
@@ -641,7 +651,7 @@
     {
      "sec": "W1",
      "rank": 3,
-     "text": "Anvil (daily): producing Boring Brick x3; points speed 1561 / cap 423 / exp 0; unspent 2 -> spend them",
+     "text": "Anvil (daily): producing Boring Brick x3; points speed 1561 / cap 423 / exp 0; unspent 4 -> spend them",
      "why": "keep production and points moving",
      "subs": [],
      "src": "goals.anvil_line",
@@ -651,7 +661,7 @@
     {
      "sec": "W2 Alchemy",
      "rank": 4,
-     "text": "Arcade: 81 balls, 214 gold balls. Spend gold balls in this order from the current rotation",
+     "text": "Arcade: 87 balls, 214 gold balls. Spend gold balls in this order from the current rotation",
      "why": "arcade shop bonuses are account-wide",
      "subs": [
       "+% Multikill per Tier (level 25) (Griffy: strong)",
@@ -669,7 +679,7 @@
      "text": "Bug prints: push Fly to 454.0M (now 131.29M)",
      "why": "prints feed resources while you sleep",
      "subs": [
-      "Push Sailing to 140 (now 0)"
+      "Push Sailing to 140 (now 1)"
      ],
      "src": "plan.py:daily",
      "live": true,
@@ -706,11 +716,11 @@
     {
      "sec": "W5",
      "rank": 7,
-     "text": "Artifacts: 38 / 41 found",
+     "text": "Artifacts: 39 / 41 found",
      "why": "daily W5 upkeep",
      "subs": [
-      "tiers: none 3, Sovereign 17, Omnipotent 13, Transcendent 8",
-      "not found (3): Nomenclature, Me First Dollar, Bloodclot (find levers: Maw = Research grid node, Vault Artifact Find, Arcade, Teal Summoning, Glowing Veil, Noble Sluggo)"
+      "tiers: none 2, Sovereign 18, Omnipotent 13, Transcendent 8",
+      "not found (2): Me First Dollar, Bloodclot (find levers: Maw = Research grid node, Vault Artifact Find, Arcade, Teal Summoning, Glowing Veil, Noble Sluggo)"
      ],
      "src": "syscheck:sailing",
      "live": true,
@@ -732,11 +742,11 @@
      "text": "W7 minis: spend -10 Legend Talent points: Coral Restoration first (Griffy: +60% daily coral, an absolute must)",
      "why": "Keep Blue Ribbon and Extended Database on hold",
      "subs": [
-      "TOP dailies: play 3 Minehead tries",
-      "Cheap Sushi upgrades: Hourly Wage Meter, Fuel Capacity I, Customer Surcharge I, Fastburn Fuel II, Superior Sushi Skillz",
-      "Clam: buy Multi-Scalping (414K pearls), Frugality (672K pearls), Pure Pearls (789K pearls)",
+      "TOP dailies: use 6 Jelly operations, play 3 Minehead tries",
+      "Cheap Sushi upgrades: Hourly Wage Meter, Fastburn Fuel I, Fuel Capacity I, Customer Surcharge I, Fastburn Fuel II",
       "Minehead: buy Base Damage I, Bettah Numbahs, Mega Damage I, Miney Farmey I",
-      "Beat Threadhead next: +80 max lvs for blessing upgrades, for all divinities"
+      "Beat Threadhead next: +80 max lvs for blessing upgrades, for all divinities",
+      "Glimbo: make 12 trades (Char Coral, Divinity Pearl, Dioxide Synthesis, Purple Salt...)"
      ],
      "src": "plan.py:daily",
      "live": true,
@@ -755,31 +765,41 @@
     {
      "sec": "Points to spend",
      "rank": 11,
-     "text": "Talents to level next (Library checkouts)",
-     "why": "ranked across all 11 characters",
-     "subs": [
-      "#24 Suppressing Fire 237 -> 320 (Pulse: Cannonball suppressing fire fire bomb great; pirate flag is how this works; yes great)",
-      "#27 Firebomb 244 -> 324",
-      "#29 Elusive Efficiency 254 -> 332 (Pulse: Elusive efficiency same notes as previous classes; great)",
-      "#43 Symbols of Beyond G 269 -> 320",
-      "#47 Teleki-net-ic Logs 298 -> 332"
-     ],
-     "src": "plan.py:house",
+     "text": "Talents: switch to talent preset 1 (skilling) for where he is parked",
+     "why": "the other preset holds the wrong talents for this job",
+     "subs": [],
+     "src": "plan.py:daily",
      "live": true,
      "id": "Ticles.14"
     },
     {
      "sec": "Points to spend",
      "rank": 11,
-     "text": "Talent books: perfect checkout = 2 a day on this character (60 books in the library now)",
+     "text": "Talents to level next (Library checkouts)",
+     "why": "ranked across all 11 characters",
+     "subs": [
+      "#23 Suppressing Fire 237 -> 320 (Pulse: Cannonball suppressing fire fire bomb great; pirate flag is how this works; yes great)",
+      "#26 Firebomb 244 -> 324",
+      "#28 Elusive Efficiency 254 -> 332 (Pulse: Elusive efficiency same notes as previous classes; great)",
+      "#42 Symbols of Beyond G 269 -> 320",
+      "#47 Teleki-net-ic Logs 298 -> 332"
+     ],
+     "src": "plan.py:house",
+     "live": true,
+     "id": "Ticles.15"
+    },
+    {
+     "sec": "Points to spend",
+     "rank": 11,
+     "text": "Talent books: perfect checkout = 2 a day on this character (73 books in the library now)",
      "why": "unspent points do nothing",
      "subs": [
-      "checkouts today (2): #24 Suppressing Fire 237 -> 320; #27 Firebomb 244 -> 324",
-      "sub-200 bumps (book lifts these the most): Mana Booster 0 -> 291, Sharpened Axe 0 -> 156, Gilded Sword 0 -> 275, I See You 0 -> 100, Idle Shooting 0 -> 218, Piercing Arrow 0 -> 212"
+      "checkouts today (2): #23 Suppressing Fire 237 -> 320; #26 Firebomb 244 -> 324",
+      "sub-200 bumps (book lifts these the most): Teleki'Net'Ic Logs 0 -> 298, Briar Patch Runner 0 -> 298, Bug Enthusiast 0 -> 212, Sunset On The Hives 0 -> 210"
      ],
      "src": "syscheck:talent_books",
      "live": true,
-     "id": "Ticles.15"
+     "id": "Ticles.16"
     },
     {
      "sec": "Other checks",
@@ -787,15 +807,15 @@
      "text": "Luminous Menagerie (own intervention): claim 3 missions",
      "why": "",
      "subs": [
-      "Buy Research EXP gains, Cooking Speed with Lumi (you have 6,258)",
+      "Buy more Menagerie Missions, Research EXP gains, Cooking Speed with Lumi (you have 9,544)",
       "Next rank unlocks: +0 Organic Labels to use in the Exotic Market (rank 8 required)",
-      "Missions in progress: Account LV 10,093 / 12,000, Sneaking Mastery 2 / 3, Total Depths, including Manic 248 / 500, Crops Discovered 229 / 250",
+      "Missions in progress: Account LV 10,255 / 12,000, Sneaking Mastery 2 / 3, Total Depths, including Manic 265 / 500, Crops Discovered 230 / 250",
       "Push Shells needed for Menagerie Rank 7 to 3 (now 2)",
-      "Push Mission 1 to 12000 (now 10093)"
+      "Push Mission 1 to 12000 (now 10255)"
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Ticles.16"
+     "id": "Ticles.17"
     },
     {
      "sec": "Other checks",
@@ -803,13 +823,13 @@
      "text": "Sushi: spend bucks in this order",
      "why": "new sushi types give bonuses",
      "subs": [
-      "Fuel 1.7M / 3.2M, 22 sushi types unlocked",
+      "Fuel 2.5M / 3.3M, 23 sushi types unlocked",
       "Then Fastburn Fuel I and II (fuel per hour)",
       "Then Hourly Wage Meter and Customer Surcharge I (more bucks)"
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Ticles.17"
+     "id": "Ticles.18"
     },
     {
      "sec": "Other checks",
@@ -819,39 +839,39 @@
      "subs": [],
      "src": "plan.py:house",
      "live": true,
-     "id": "Ticles.18"
-    },
-    {
-     "sec": "Other checks",
-     "rank": 12,
-     "text": "Menagerie: rank 6, Shells 2 / 3 to rank up (+1 per claimed mission), Lumi 6.26K (+240.56/hr)",
-     "why": "",
-     "subs": [
-      "closest: Turkey Meal LVs 111 / 120 (Level up your Turkey Meal to Lv.120)",
-      "closest: Crops Discovered 229 / 250 (Discover 250 different Farming Crop types)",
-      "closest: Best Waves 961 / 1.1K (Reach 1,100 total Best Waves in Worship)",
-      "closest: Successful Operations 12 / 14 (Remove 14 obstructions in Jelly Operator)",
-      "affordable boosts: 2.20x Research EXP gains lv 12 (2.4K Lumi); 51.00x Cooking Speed lv 10 (3.55K Lumi) (buy order = gap, my read: cheapest first)",
-      "next unlock: Mobs drop Omega Arcade Balls, 1 in 19 chance for 6.38K Lumi"
-     ],
-     "src": "syscheck:menagerie",
-     "live": true,
      "id": "Ticles.19"
     },
     {
      "sec": "Other checks",
      "rank": 12,
-     "text": "Clam Work: Buy Multi-Scalping Lv23 (331K pearls) now (split: {'afk': 'Autistotle', 'active': 'Autistastic'}) (now 1,004,614.23, goal Multi-Scalping Lv23)",
+     "text": "Menagerie: rank 6, Shells 2 / 3 to rank up (+1 per claimed mission), Lumi 9.54K (+240.56/hr)",
+     "why": "",
+     "subs": [
+      "closest: Best Waves 1.03K / 1.1K (Reach 1,100 total Best Waves in Worship)",
+      "closest: Turkey Meal LVs 111 / 120 (Level up your Turkey Meal to Lv.120)",
+      "closest: Crops Discovered 230 / 250 (Discover 250 different Farming Crop types)",
+      "closest: Successful Operations 12 / 14 (Remove 14 obstructions in Jelly Operator)",
+      "affordable boosts: +10 more Menagerie Missions lv 10 (8.4K Lumi); 2.20x Research EXP gains lv 12 (2.4K Lumi); 51.00x Cooking Speed lv 10 (3.55K Lumi) (buy order = gap, my read: cheapest first)",
+      "next unlock: Mobs drop Omega Arcade Balls, 1 in 19 chance for 6.38K Lumi (can buy)"
+     ],
+     "src": "syscheck:menagerie",
+     "live": true,
+     "id": "Ticles.20"
+    },
+    {
+     "sec": "Other checks",
+     "rank": 12,
+     "text": "Clam Work: Buy Multi-Scalping Lv23 (331K pearls) now (split: {'afk': 'Autistotle', 'active': 'Autistastic'}) (now 316,504.37, goal Multi-Scalping Lv23)",
      "why": "",
      "subs": [],
      "src": "goals:Clam Work (parser cost, my read)",
      "live": true,
-     "id": "Ticles.20"
+     "id": "Ticles.21"
     }
    ],
    "park": {
     "text": "Park AFK: W7 Spelunking cave 2 (Decaying Crevasse)",
-    "why": "main goal is Spelunking. Why this cave: level 75: cave 2 has the bigger open page need, Chapter 2 80% short (weakest % Spelunking EXP gain 8.91/66). Close call vs cave 4: your call in the moment. Until: Chapter 2: % Spelunking EXP gain 8.91/66; cave 2 best depth 32",
+    "why": "main goal is Spelunking. Why this cave: level 77: cave 2 has the bigger open page need, Chapter 2 80% short (weakest % Spelunking EXP gain 8.91/66). Close call vs cave 4: your call in the moment. Until: Chapter 2: % Spelunking EXP gain 8.91/66; cave 2 best depth 32",
     "src": "afk.py:law"
    }
   },
@@ -873,23 +893,29 @@
     {
      "sec": "Claim ready stuff",
      "rank": 1,
-     "text": "Ready to claim (15): do these before AFK",
+     "text": "Ready to claim (21): do these before AFK",
      "why": "ready now, sitting idle until claimed",
      "subs": [
       "islands shimmer island: Get as much total stats as possible, STR AGI WIS and LUK combined.",
+      "islands unclaimed days: 1",
+      "kangaroo fisheroo reset: ready",
       "kangaroo shiny threshold: 100",
-      "gaming shovel: 152",
-      "gaming squirrel: 251",
+      "construction buildings (7): Talent Book Library, Atom Collider, Poisonic Elder, Voidinator, Woodular Shrine, Isaccian Shrine, Crystal Shrine",
+      "gaming bog log: ready",
+      "gaming drops: 41",
+      "gaming shovel: 199",
+      "gaming sprouts: 20",
+      "gaming squirrel: 299",
+      "royal guardian missing workers: 3 (Tunnels Entrance, Freefall Caverns, Tucked Away)",
       "royal guardian orblets: 133",
       "royal guardian upgrades (8): EMULSION, HYDRATION, TALENTED, FULL CLEAR, GLORIFICATION, INTERVENE, STRONK RANK, BARGAIN",
-      "royal guardian overkill workers: 8 (Spore Meadows, Froggy Fields, Valley Of The Beans, Jungle Perimeter, Winding Willows, Vegetable Patch, Forest Outskirts,)",
+      "royal guardian overkill workers: 4 (Valley Of The Beans, Hollowed Trunk, Winding Willows, The Mimic Hole)",
       "royal guardian unspent pts: 1 (Motherlode Pit)",
       "royal guardian unwired outposts (12): Spore Meadows, Froggy Fields, The Ol' Straightaway, Slip Slidy Ledges, The Base Of The Bark, Jungle Perimeter, Birch Enclave, Vegetable Patch ...",
       "anvil unspent points: 1",
       "bags (8): Souls, Chopping, Mining, Fishing, Critters, Foods, bCraft, Bugs",
-      "cards text: Autistastic is skilling but has fighting card set (30% Dmg, Drop, and EXP)",
-      "talents super talent left to spend: 1",
-      "talents (1): REFINERY THROTTLE",
+      "post office unspent points: ready",
+      "quests picnic daily: ready",
       "tools (4): Marbiglass Pickaxe, Void Imperium Net, Forbidden Traps, Cultist Skull"
      ],
      "src": "syscheck:toolbox_alerts",
@@ -909,10 +935,10 @@
     {
      "sec": "Gear + food",
      "rank": 2,
-     "text": "Golden food: 5 golden on (Bread 14.9K, Cake 1.23K, Dumpling 437K, Butter Bar 682K, Saltwater Taffy 6.04K). Equip more golden food for spelunking",
+     "text": "Golden food: 5 golden on (Bread 14.9K, Cake 1.23K, Dumpling 437K, Butter Bar 682K, Saltwater Taffy 6.04K). Equip more golden food for fighting",
      "why": "golden food is never eaten and works all the time; the bigger stack, the bigger the bonus (which effect fits = my read)",
      "subs": [
-      "take Golden Nigiri from storage (3.58M, ClassEXP)",
+      "take Golden Nomwich from storage (5.69M, BaseDamage)",
       "swap out to make room: Cupcake (keep a health food only if he dies there)"
      ],
      "src": "goldfood.py: characters.food + account.storage.list",
@@ -944,7 +970,7 @@
     {
      "sec": "W2 Alchemy",
      "rank": 4,
-     "text": "Materials to watch: Void Bar: 29.9M (ran out before (Zack); construction/printer use)",
+     "text": "Materials to watch: Void Bar: 44.8M (ran out before (Zack); construction/printer use)",
      "why": "bubbles and vials are account-wide",
      "subs": [],
      "src": "syscheck:materials",
@@ -998,17 +1024,18 @@
     {
      "sec": "W3",
      "rank": 5,
-     "text": "Construction: 6 trimmed slots at 21.9x speed; 21 buildings not maxed (Tastic + Matic share this list)",
+     "text": "Construction: 5 trimmed slots at 21.9x speed; 21 buildings not maxed (Tastic + Matic share this list)",
      "why": "keeps W3 production moving",
      "subs": [
-      "1. Talent Book Library 184/201 [in trimmed slot], next level 0.3 h (Griffy 2026-10-28: faster checkouts)",
+      "READY to level now: Talent Book Library, Atom Collider, Poisonic Elder, Voidinator, Woodular Shrine, Isaccian Shrine, Crystal Shrine",
+      "1. Talent Book Library 187/201 [in trimmed slot], next level READY: claim it (Griffy 2026-10-28: faster checkouts)",
       "2. Trapper Drone 27/50, next level under 6 min (Griffy 2026-10-04: build toward it)",
-      "3. Pantheon Shrine 100/210, next level under 6 min (my read: quickest in a trimmed slot)",
-      "4. Clover Shrine 100/210, next level under 6 min (my read: quickest in a trimmed slot)",
-      "5. Summereading Shrine 100/210, next level under 6 min (my read: quickest in a trimmed slot)",
-      "6. Undead Shrine 72/210, next level under 6 min (my read: quickest in a trimmed slot)",
-      "7. Primordial Shrine 70/210, next level under 6 min (my read: quickest in a trimmed slot)",
-      "8. Crescent Shrine 102/210, next level under 6 min (my read: quickest in a trimmed slot)"
+      "3. Woodular Shrine 236/310 [in trimmed slot], next level READY: claim it (my read: quickest in a trimmed slot)",
+      "4. Poisonic Elder 126/240 [in trimmed slot], next level READY: claim it (my read: quickest in a trimmed slot)",
+      "5. Isaccian Shrine 227/310 [in trimmed slot], next level READY: claim it (my read: quickest in a trimmed slot)",
+      "6. Crystal Shrine 244/310 [in a slot], next level READY: claim it (my read: quickest in a trimmed slot)",
+      "7. Voidinator 70/240 [in trimmed slot], next level READY: claim it (my read: quickest in a trimmed slot)",
+      "8. Atom Collider 134/200 [in a slot], next level READY: claim it (my read: quickest in a trimmed slot)"
      ],
      "src": "syscheck:construction_slots",
      "live": true,
@@ -1017,15 +1044,15 @@
     {
      "sec": "W3",
      "rank": 5,
-     "text": "Atoms: 80.2M particles, +8.97K/hr (215K/day); cheapest next levels below (buy order = gap, my read: cheapest first)",
+     "text": "Atoms: 82.5M particles, +8.47K/hr (203K/day); cheapest next levels below (buy order = gap, my read: cheapest first)",
      "why": "keeps W3 production moving",
      "subs": [
       "Aluminium - Stamp Supercharger 0/50: next 91.6K particles (can buy now)",
-      "Lithium - Bubble Insta Expander 40/50: next 1.47M particles (can buy now)",
+      "Silicon - Minehead Currency Printer 0/50: next 115K particles (can buy now)",
+      "Lithium - Bubble Insta Expander 40/50: next 1.46M particles (can buy now)",
       "Nitrogen - Construction Trimmer 25/50: next 1.64M particles (can buy now)",
-      "Hydrogen - Stamp Decreaser 40/50: next 3.15M particles (can buy now)",
-      "Beryllium - Post Office Penner 40/50: next 4.15M particles (can buy now)",
-      "Carbon - Wizard Maximizer 30/50: next 4.77M particles (can buy now)"
+      "Hydrogen - Stamp Decreaser 40/50: next 3.14M particles (can buy now)",
+      "Beryllium - Post Office Penner 40/50: next 4.15M particles (can buy now)"
      ],
      "src": "syscheck:atom_collider",
      "live": true,
@@ -1034,12 +1061,14 @@
     {
      "sec": "W5",
      "rank": 7,
-     "text": "Gaming: push Current Snail Rank to 49 (now 14)",
-     "why": "bits and nuggets",
+     "text": "Gaming: the garden is full, harvest it",
+     "why": "Nothing new grows until you do",
      "subs": [
-      "Dig with the shovel and collect the squirrel's acorns, neither has been touched in 6d",
+      "Dig with the shovel and collect the squirrel's acorns, neither has been touched in 8d",
       "Snail is level 14 of 30 (77% success, 13% reset chance)",
-      "Next superbit: Jar Jar Collectible at 8.0e57 bits (you have 1.3e57)"
+      "Next superbit: Jar Jar Collectible at 8.0e57 bits (you have 1.7e57)",
+      "Step 2: Choose a safety level. 90.0% safety = 15 unspent mail (11 / 15) READY",
+      "Step 2: Choose a safety level. 95.0% safety = 24 unspent mail (11 / 24) READY"
      ],
      "src": "plan.py:daily",
      "live": true,
@@ -1051,6 +1080,7 @@
      "text": "Islands: push Unlock Fractal Island to 1 (now 0)",
      "why": "daily W5 upkeep",
      "subs": [
+      "Islands: collect 11 garbage",
       "Push 1 in 100000 chance for Master of Nothing Trophy per hour of Nothing AFK to 24 (now 0)",
       "Push Grumbie the Hatchet Hammer (Mega Grumblo) to 1 (now 0)"
      ],
@@ -1064,7 +1094,7 @@
      "text": "Fractal Island: locked, 530.12 / 570 bottles, ~4 days at 9/day",
      "why": "daily W5 upkeep",
      "subs": [
-      "unclaimed island days: 0 (claim bottles daily so they don't cap)"
+      "unclaimed island days: 1 (claim bottles daily so they don't cap)"
      ],
      "src": "syscheck:islands",
      "live": true,
@@ -1080,11 +1110,21 @@
       "Armory upgrades to push: Royal Talent Points I, Solo Militia Status, Blunder Outpost PTS",
       "Affordable Armory upgrades: Resource Replenish, Solo Militia Status, Greater Education, Blunder Outpost PTS, Royal Talent Points I",
       "Armory levels 233 / 260 for the next shelf",
-      "Next unlock at 260 armory levels (have 233): Mighty Militia costs 9,510 RGres5 (have 308K)"
+      "Next unlock at 260 armory levels (have 233): Mighty Militia costs 9,510 RGres5 (have 360K)"
      ],
      "src": "plan.py:daily",
      "live": true,
      "id": "Tastic.16"
+    },
+    {
+     "sec": "Points to spend",
+     "rank": 11,
+     "text": "Talents: switch to talent preset 1 (skilling) for where he is parked",
+     "why": "the other preset holds the wrong talents for this job",
+     "subs": [],
+     "src": "plan.py:daily",
+     "live": true,
+     "id": "Tastic.17"
     },
     {
      "sec": "Points to spend",
@@ -1096,7 +1136,7 @@
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "Tastic.17"
+     "id": "Tastic.18"
     },
     {
      "sec": "Points to spend",
@@ -1112,7 +1152,7 @@
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "Tastic.18"
+     "id": "Tastic.19"
     },
     {
      "sec": "Points to spend",
@@ -1120,28 +1160,28 @@
      "text": "Talents to level next (Library checkouts)",
      "why": "ranked across all 11 characters",
      "subs": [
-      "#15 Copper Collector 225 -> 332 (Griffy: Mana stamp needs more copper but doesn't want to lose the copper collector buff.)",
-      "#19 Tool Proficiency 226 -> 332 (Pulse: Copper collector decent and mother load similar; tool proficiency weakest but still worth )",
-      "#21 Big Pick 231 -> 332 (Griffy: Big pick is the best mining talent; plus efficiency and firmly grasp it)",
-      "#37 Brute Efficiency 269 -> 332 (Pulse: Brute efficiency gives a lot of total efficiency; super it for skilling setups)",
+      "#14 Copper Collector 225 -> 332 (Griffy: Mana stamp needs more copper but doesn't want to lose the copper collector buff.)",
+      "#18 Tool Proficiency 226 -> 332 (Pulse: Copper collector decent and mother load similar; tool proficiency weakest but still worth )",
+      "#20 Big Pick 231 -> 332 (Griffy: Big pick is the best mining talent; plus efficiency and firmly grasp it)",
+      "#36 Brute Efficiency 269 -> 332 (Pulse: Brute efficiency gives a lot of total efficiency; super it for skilling setups)",
       "#49 Built Different 100 -> 332 (Griffy: Built Different grants a large amount of base strength.)"
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "Tastic.19"
+     "id": "Tastic.20"
     },
     {
      "sec": "Points to spend",
      "rank": 11,
-     "text": "Talent books: perfect checkout = 2 a day on this character (60 books in the library now)",
+     "text": "Talent books: perfect checkout = 2 a day on this character (73 books in the library now)",
      "why": "unspent points do nothing",
      "subs": [
-      "checkouts today (2): #15 Copper Collector 225 -> 332; #19 Tool Proficiency 226 -> 332",
-      "sub-200 bumps (book lifts these the most): Mana Booster 0 -> 212, Sharpened Axe 0 -> 274, Gilded Sword 0 -> 274, Meat Shank 0 -> 344, Critikill 0 -> 100, Idle Brawling 0 -> 182"
+      "checkouts today (2): #14 Copper Collector 225 -> 332; #18 Tool Proficiency 226 -> 332",
+      "sub-200 bumps (book lifts these the most): Brute Efficiency 0 -> 269, Idle Skilling 0 -> 271, Balanced Spirit 0 -> 145, Skill Strengthen 0 -> 157, Undying Passion 0 -> 166, 1000 Hours Played 0 -> 231"
      ],
      "src": "syscheck:talent_books",
      "live": true,
-     "id": "Tastic.20"
+     "id": "Tastic.21"
     },
     {
      "sec": "Other checks",
@@ -1156,7 +1196,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Tastic.21"
+     "id": "Tastic.22"
     },
     {
      "sec": "Other checks",
@@ -1172,7 +1212,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Tastic.22"
+     "id": "Tastic.23"
     },
     {
      "sec": "Other checks",
@@ -1182,7 +1222,7 @@
      "subs": [],
      "src": "syscheck:world_bosses",
      "live": true,
-     "id": "Tastic.23"
+     "id": "Tastic.24"
     },
     {
      "sec": "Other checks",
@@ -1190,11 +1230,11 @@
      "text": "Drop rate: best Royal Guardian = Autistastic 260% -> they do the bag sweep (Zack's plan)",
      "why": "",
      "subs": [
-      "all: Autistastic 260, Autistachio 170, Autiszemo 161, Autistocat 160, Autistabish 159, Autistacular 159, Autistotle 159, Autisticles 158, Autistopher 157, Autistomatic 156, Autistronaut 156"
+      "all: Autistastic 260, Autistachio 170, Autistocat 163, Autisticles 161, Autiszemo 161, Autistacular 159, Autistotle 159, Autistabish 159, Autistopher 157, Autistomatic 157, Autistronaut 156"
      ],
      "src": "syscheck:drop_rate",
      "live": true,
-     "id": "Tastic.24"
+     "id": "Tastic.25"
     },
     {
      "sec": "Other checks",
@@ -1204,12 +1244,12 @@
      "subs": [],
      "src": "goals:Snail Mail (Pulse)",
      "live": true,
-     "id": "Tastic.25"
+     "id": "Tastic.26"
     }
    ],
    "park": {
     "text": "Park AFK: W7 Spelunking cave 4 (One Way Opening)",
-    "why": "main goal is Spelunking. Why this cave: Royal Guardian, level 81: RG talents suit the deepest cave. Until: Chapter 4: % Spelunking EXP gain 0/110; cave 4 best depth 51",
+    "why": "main goal is Spelunking. Why this cave: Royal Guardian, level 99: RG talents suit the deepest cave. Until: Chapter 4: % chance to not use up Elixir 0/6.6; cave 4 best depth 51",
     "src": "afk.py:law"
    }
   },
@@ -1234,20 +1274,24 @@
     {
      "sec": "Claim ready stuff",
      "rank": 1,
-     "text": "Ready to claim (12): do these before AFK",
+     "text": "Ready to claim (16): do these before AFK",
      "why": "ready now, sitting idle until claimed",
      "subs": [
       "statues ready to upgrade (1): SPELUNKY -> Onyx",
       "hole bells (1): ring",
+      "hole bravery percent: 4%",
       "hole gambit: ready",
       "hole jars: 120",
+      "hole justice percent: 4%",
       "hole lanterns: 12",
+      "hole study level up (1): Temple",
       "hole the harp: ready",
-      "hole villagers level up (2): Measure, Studies",
-      "anvil overdue (1): Boring Brick",
+      "hole villagers level up (3): Bonuses, Measure, Studies",
+      "hole wisdom percent: 4%",
       "anvil unspent points: 4",
       "bags (8): Souls, Chopping, Mining, Fishing, Critters, Foods, bCraft, Bugs",
-      "cards text: Autistabish is skilling but has fighting card set (30% Dmg, Drop, and EXP)",
+      "post office unspent points: ready",
+      "quests picnic daily: ready",
       "tools (7): Void Imperium Pik, Prehistoric Choppah, Starfire Rod, Void Imperium Net, Forbidden Traps, Crystal Skull of Esquire Vnoze, Ergonomic DNA Splicer"
      ],
      "src": "syscheck:toolbox_alerts",
@@ -1267,13 +1311,11 @@
     {
      "sec": "Gear + food",
      "rank": 2,
-     "text": "Golden food: 1 golden on (Grilled Cheese Nomwich 142K). Equip more golden food for spelunking",
+     "text": "Golden food: 1 golden on (Grilled Cheese Nomwich 142K). Equip more golden food for fighting",
      "why": "golden food is never eaten and works all the time; the bigger stack, the bigger the bonus (which effect fits = my read)",
      "subs": [
+      "take Golden Nomwich from storage (5.69M, BaseDamage)",
       "take Golden Nigiri from storage (3.58M, ClassEXP)",
-      "take Golden Ham from storage (601K, SkillExp)",
-      "take Golden Cheese from storage (442K, ShrineEffect)",
-      "take Golden Ribs from storage (190K, FishingEff)",
       "swap out to make room: Dumpling, Spicy Space Ribs, Cupcake, Potent Mana Potion, Potent Life Potion (keep a health food only if he dies there)"
      ],
      "src": "goldfood.py: characters.food + account.storage.list",
@@ -1342,10 +1384,10 @@
     {
      "sec": "W5",
      "rank": 7,
-     "text": "The Hole (all 15 caverns + villagers): glowshroom Tunnels: Level 1 1000000 Opals: +1 Opal (6 / 4) READY",
+     "text": "The Hole (all 15 caverns + villagers): glowshroom Tunnels: Level 1 Another Try: Reset investments for Opals, Conjuror PTS, Jar Collectible (11 / 6) READY",
      "why": "daily W5 upkeep",
      "subs": [
-      "Glowshroom Tunnels: Level 14 Bring Them Back: +12 AFK Hours to any unlocked Monument (6 / 2) READY"
+      "Glowshroom Tunnels: Level 1 1000000 Opals: +1 Opal (11 / 4) READY"
      ],
      "src": "plan.py:daily",
      "live": true,
@@ -1376,12 +1418,12 @@
      "subs": [
       "Motherlode: layer 11, 6 breaks left on this layer",
       "Den: best 2.91M -> next opal at 4.34M",
-      "Bravery Monument: 371 hrs",
-      "Justice Monument: 280 hrs",
-      "Wisdom Monument: 143 hrs",
+      "Bravery Monument: 371 hrs, fight ready",
+      "Justice Monument: 280 hrs, fight ready",
+      "Wisdom Monument: 143 hrs, fight ready",
       "Bell: 189 rings, 6 methods owned",
       "Harp: next note 1.26T / 3.59B (can buy), strings 11",
-      "Lamp: 6 wishes banked (+4.4/day): spend them",
+      "Lamp: 11 wishes banked (+4.4/day): spend them",
       "Hive: layer 15",
       "Grotto: layer 11, 1.03B kills to the Monarch",
       "Jars: 120 jars, 2 slots, new jar costs 1.87M",
@@ -1391,7 +1433,7 @@
       "Well: opal 5.32B / 21B",
       "Fountain (#16): 1 spaces, 0 waters (just found: build it up)",
       "Bottomless Trench: layer 1",
-      "Villagers: Explore 16 (60 opals), Engineer 32 (40 opals), Bonuses 40 (30 opals), Measure 18 (30 opals) LEVEL READY, Studies 83 (20 opals) LEVEL READY",
+      "Villagers: Explore 16 (60 opals), Engineer 32 (40 opals), Bonuses 40 (30 opals) LEVEL READY, Measure 18 (30 opals) LEVEL READY, Studies 83 (20 opals) LEVEL READY",
       "Study (Bolaia): Temple",
       "Schematics: 105 owned, 103 unlocked"
      ],
@@ -1402,50 +1444,61 @@
     {
      "sec": "Points to spend",
      "rank": 11,
-     "text": "Talents to level next (Library checkouts)",
-     "why": "ranked across all 11 characters",
-     "subs": [
-      "#8 Log on Logs 212 -> 332 (Griffy: Prioritize Log On Logs and Leaf Thief and Deforesting All Doubt and Inner Peace before man)",
-      "#9 Smart Efficiency 212 -> 332 (Griffy: Use Smart Efficiency and Mana Booster and Active AFKer because Hocus Choppus scales choppi)",
-      "#10 Mana Is Life 212 -> 332 (Pulse: Mana is life is okay but no need to super)",
-      "#16 Leaf Thief 225 -> 332 (Pulse: Leaf thief good; deforesting all doubt scales with wisdom and is good)",
-      "#20 Deforesting All Doubt 228 -> 332 (Pulse: Leaf thief good; deforesting all doubt scales with wisdom and is good)"
-     ],
-     "src": "plan.py:house",
+     "text": "Talents: switch to talent preset 2 (skilling) for where he is parked",
+     "why": "the other preset holds the wrong talents for this job",
+     "subs": [],
+     "src": "plan.py:daily",
      "live": true,
      "id": "Bish.13"
     },
     {
      "sec": "Points to spend",
      "rank": 11,
-     "text": "Talent books: perfect checkout = 2 a day on this character (60 books in the library now)",
-     "why": "unspent points do nothing",
+     "text": "Talents to level next (Library checkouts)",
+     "why": "ranked across all 11 characters",
      "subs": [
-      "checkouts today (2): #8 Log on Logs 212 -> 332; #9 Smart Efficiency 212 -> 332"
+      "#7 Log on Logs 212 -> 332 (Griffy: Prioritize Log On Logs and Leaf Thief and Deforesting All Doubt and Inner Peace before man)",
+      "#8 Smart Efficiency 212 -> 332 (Griffy: Use Smart Efficiency and Mana Booster and Active AFKer because Hocus Choppus scales choppi)",
+      "#9 Mana Is Life 212 -> 332 (Pulse: Mana is life is okay but no need to super)",
+      "#15 Leaf Thief 225 -> 332 (Pulse: Leaf thief good; deforesting all doubt scales with wisdom and is good)",
+      "#19 Deforesting All Doubt 228 -> 332 (Pulse: Leaf thief good; deforesting all doubt scales with wisdom and is good)"
      ],
-     "src": "syscheck:talent_books",
+     "src": "plan.py:house",
      "live": true,
      "id": "Bish.14"
     },
     {
-     "sec": "Other checks",
-     "rank": 12,
-     "text": "Slab: slab: 342 items you've never picked up",
-     "why": "Each new one raises the slab bonus",
-     "subs": [],
-     "src": "plan.py:daily",
+     "sec": "Points to spend",
+     "rank": 11,
+     "text": "Talent books: perfect checkout = 2 a day on this character (73 books in the library now)",
+     "why": "unspent points do nothing",
+     "subs": [
+      "checkouts today (2): #7 Log on Logs 212 -> 332; #8 Smart Efficiency 212 -> 332",
+      "sub-200 bumps (book lifts these the most): Smart Efficiency 0 -> 212, Active Afk'Er 0 -> 249, Log On Logs 0 -> 212, Leaf Thief 0 -> 225, Deforesting All Doubt 0 -> 228, Ice Shards 0 -> 125"
+     ],
+     "src": "syscheck:talent_books",
      "live": true,
      "id": "Bish.15"
     },
     {
      "sec": "Other checks",
      "rank": 12,
-     "text": "Slab: 1572 / 1938 items looted (342 missing), +6.01/day, ETA 61 d (long: bottleneck)",
+     "text": "Slab: slab: 335 items you've never picked up",
+     "why": "Each new one raises the slab bonus",
+     "subs": [],
+     "src": "plan.py:daily",
+     "live": true,
+     "id": "Bish.16"
+    },
+    {
+     "sec": "Other checks",
+     "rank": 12,
+     "text": "Slab: 1579 / 1938 items looted (335 missing), +8.09/day, ETA 44 d",
      "why": "",
      "subs": [],
      "src": "syscheck:slab",
      "live": true,
-     "id": "Bish.16"
+     "id": "Bish.17"
     },
     {
      "sec": "Other checks",
@@ -1453,13 +1506,13 @@
      "text": "Triggers: 3 fired (do now), 11 next",
      "why": "",
      "subs": [
-      "[divinity] DO NOW: buy Coral Kid #3 (Divinity Skill LV boosts minor links) (fired: total Divinity LV reaches Coral Kid #3, 2,177 / 1,200)",
-      "[divinity] DO NOW: buy Coral Kid #4 (+Divinity PTS per Coral Reef upgrade) (fired: total Divinity LV reaches Coral Kid #4, 2,177 / 1,500)",
-      "[divinity] DO NOW: buy Coral Kid #5 (more daily coral) (fired: total Divinity LV reaches Coral Kid #5, 2,177 / 1,750)"
+      "[divinity] DO NOW: buy Coral Kid #3 (Divinity Skill LV boosts minor links) (fired: total Divinity LV reaches Coral Kid #3, 2,203 / 1,200)",
+      "[divinity] DO NOW: buy Coral Kid #4 (+Divinity PTS per Coral Reef upgrade) (fired: total Divinity LV reaches Coral Kid #4, 2,203 / 1,500)",
+      "[divinity] DO NOW: buy Coral Kid #5 (more daily coral) (fired: total Divinity LV reaches Coral Kid #5, 2,203 / 1,750)"
      ],
      "src": "syscheck:triggers",
      "live": true,
-     "id": "Bish.17"
+     "id": "Bish.18"
     },
     {
      "sec": "Other checks",
@@ -1469,12 +1522,12 @@
      "subs": [],
      "src": "goals:Caverns (Pulse 2026-11-03)",
      "live": true,
-     "id": "Bish.18"
+     "id": "Bish.19"
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Spelunking cave 2 (Decaying Crevasse)",
-    "why": "main goal is Spelunking. Why this cave: level 69: cave 2 has the bigger open page need, Chapter 2 80% short (weakest % Spelunking EXP gain 8.91/66). Close call vs cave 4: your call in the moment. Until: Chapter 2: % Spelunking EXP gain 8.91/66; cave 2 best depth 32",
+    "text": "Park AFK: W7 Spelunking cave 3 (Buried Church)",
+    "why": "main goal is Spelunking. Why this cave: level 72: cave 3 has the bigger open page need, Chapter 3 96% short (weakest % extra Overstim Fill Rate 0/550). Close call vs cave 4: your call in the moment. Until: Chapter 3: % extra Overstim Fill Rate 0/550; cave 3 best depth 40",
     "src": "afk.py:law"
    }
   },
@@ -1498,7 +1551,7 @@
     {
      "sec": "Claim ready stuff",
      "rank": 1,
-     "text": "Ready to claim (15): do these before AFK",
+     "text": "Ready to claim (17): do these before AFK",
      "why": "ready now, sitting idle until claimed",
      "subs": [
       "breeding pets (1): Green Mushroom",
@@ -1507,12 +1560,14 @@
       "breeding pets (1): Green Mushroom",
       "breeding threshold: 5",
       "sneaking last looted: ready",
-      "sneaking remaining pristine rolls: 99 left",
-      "sneaking remaining symbol rolls: 54 left",
-      "anvil unspent points: 7",
-      "bags (8): Mining, Chopping, Souls, Fishing, Critters, Foods, bCraft, Bugs",
+      "sneaking remaining pristine rolls: 120 left",
+      "sneaking remaining symbol rolls: 75 left",
+      "anvil unspent points: 9",
+      "bags (7): Chopping, Souls, Fishing, Critters, Foods, bCraft, Bugs",
       "cards text: Autistacular is fighting but has skilling card set (48% Skill Efficiency)",
       "equipment available upgrades slots (2): Void Imperium Pik, Lustre Logger",
+      "post office unspent points: ready",
+      "quests picnic daily: ready",
       "talents super talent left to spend: 1",
       "talents (1): ARENA SPIRIT",
       "tools (5): Starfire Hatchet, Platinet, Forbidden Traps, Cultist Skull, Ergonomic DNA Splicer"
@@ -1557,7 +1612,7 @@
      "text": "Golden food: 1 golden on (Grilled Cheese Nomwich 142K). Equip more golden food for fighting",
      "why": "golden food is never eaten and works all the time; the bigger stack, the bigger the bonus (which effect fits = my read)",
      "subs": [
-      "take Golden Nomwich from storage (5.68M, BaseDamage)",
+      "take Golden Nomwich from storage (5.69M, BaseDamage)",
       "take Golden Nigiri from storage (3.58M, ClassEXP)",
       "swap out to make room: Spicy Space Ribs, Cupcake (keep a health food only if he dies there)"
      ],
@@ -1568,7 +1623,7 @@
     {
      "sec": "W1",
      "rank": 3,
-     "text": "Anvil (daily): producing Boring Brick x3; points speed 1353 / cap 499 / exp 0; unspent 7 -> spend them",
+     "text": "Anvil (daily): producing Boring Brick x3; points speed 1353 / cap 499 / exp 0; unspent 9 -> spend them",
      "why": "keep production and points moving",
      "subs": [],
      "src": "goals.anvil_line",
@@ -1600,10 +1655,10 @@
     {
      "sec": "W3",
      "rank": 5,
-     "text": "Worship totems (waves): use charge from Autistotle and Autistopher first, they fill up soonest",
+     "text": "Worship totems (waves): use charge from Autistabish and Autistopher first, they fill up soonest",
      "why": "charge and souls keep worship moving",
      "subs": [
-      "Worship level 99, charge full in 6d 9h",
+      "Worship level 104, charge full in 9d 8h",
       "Runs the totems: spend charge on the prayer-unlock waves first, then the lowest totem",
       "Closest prayer unlocks: Clash of Cans to wave 131 for Glitterbug"
      ],
@@ -1617,7 +1672,7 @@
      "text": "Worship: runs the totems: spend charge on the prayer-unlock waves first, then the lowest totem",
      "why": "charge and souls keep worship moving",
      "subs": [
-      "Worship level 99, charge full in 6d 9h"
+      "Worship level 104, charge full in 9d 8h"
      ],
      "src": "plan.py:daily",
      "live": true,
@@ -1626,12 +1681,12 @@
     {
      "sec": "W3",
      "rank": 5,
-     "text": "Worship totems: 961 total best waves -> 1,100 (Menagerie mission), push the lowest first",
+     "text": "Worship totems: 1031 total best waves -> 1,100 (Menagerie mission), push the lowest first",
      "why": "keeps W3 production moving",
      "subs": [
       "Pufferblob (Puffpuff Overpass): best wave 0",
-      "Clash of Cans (Mountainous Deugh): best wave 70",
-      "Tower Defence 6 (OJ Bay): best wave 90"
+      "Tower Defence 6 (OJ Bay): best wave 90",
+      "Tower Defence 7 (Above the Clouds): best wave 110"
      ],
      "src": "syscheck:worship",
      "live": true,
@@ -1657,7 +1712,7 @@
       "Quickest shiny goals: Walking Stick for base critters per trap, Choccie for drop rate, Mashed Potato for base efficiency for all skills",
       "Zack's plan (2026-11-21): while pushing Dead DNA, hatch and trash as many eggs as possible (no multiplying focus)",
       "The Crucible (big cooking speed) opens through the Menagerie on Autisticles",
-      "Push Farming Crop Depot - Crayon:+3,450/4971.6% Mobs to 330 (now 229)"
+      "Push Farming Crop Depot - Crayon:+3,465/4971.6% Mobs to 330 (now 230)"
      ],
      "src": "plan.py:daily",
      "live": true,
@@ -1669,7 +1724,7 @@
      "text": "Breedability: 0 / 68 pets at heart 7 (side goal: one shiny slot breeds one pet at a time)",
      "why": "lab bonuses only count while connected",
      "subs": [
-      "focus next: Green Mushroom heart 5, Dig Doug heart 5, Bop Box heart 5"
+      "focus next: Green Mushroom heart 6, Dig Doug heart 5, Bop Box heart 5"
      ],
      "src": "syscheck:breeding",
      "live": true,
@@ -1678,7 +1733,7 @@
     {
      "sec": "W6",
      "rank": 8,
-     "text": "Sneaking: use today's charm rolls (54 symbol, 99 pristine left)",
+     "text": "Sneaking: use today's charm rolls (75 symbol, 120 pristine left)",
      "why": "They don't carry over",
      "subs": [
       "Autiszemo, Autisticles, Autistabish, Autistomatic are behind on floors (everyone else is on 7)",
@@ -1693,15 +1748,15 @@
     {
      "sec": "W6",
      "rank": 8,
-     "text": "Ninja knowledge: 3.02e+39 jade, 11 upgrades affordable (buy order = gap, my read: cheapest first)",
+     "text": "Ninja knowledge: 2.17e+40 jade, 20 upgrades affordable (buy order = gap, my read: cheapest first)",
      "why": "daily W6 upkeep",
      "subs": [
-      "Kunai Knowledge lv 150: 6.69e+25 jade (can buy)",
-      "Thick Skin lv 202: 5.66e+36 jade (can buy)",
-      "Star Sweeping lv 25: 9.25e+36 jade (can buy)",
-      "Looting Ambition lv 331: 1.73e+37 jade (can buy)",
-      "Respectful Minded lv 736: 5.94e+37 jade (can buy)",
-      "Currency Conduit lv 907: 1.09e+38 jade (can buy)"
+      "Kunai Knowledge lv 150: 1.89e+25 jade (can buy)",
+      "Thick Skin lv 202: 1.60e+36 jade (can buy)",
+      "Star Sweeping lv 25: 2.62e+36 jade (can buy)",
+      "Looting Ambition lv 331: 4.89e+36 jade (can buy)",
+      "Respectful Minded lv 736: 1.68e+37 jade (can buy)",
+      "Currency Conduit lv 907: 3.08e+37 jade (can buy)"
      ],
      "src": "syscheck:sneaking",
      "live": true,
@@ -1714,10 +1769,10 @@
      "why": "It's abomination #19 and it lets Tempest Form into the W3 town",
      "subs": [
       "Next Compass tier needs: Elemental Path 15 -> 20, Fighter Path 19 -> 22, Exalted Stamps 5 -> 6, Medallion Magnate 3 -> 4, Moon of Damage 33 -> 120, Opa Opa Opa! 0 -> 8, Abominations Slain 18 -> 25, Medallions Collected 38 -> 50",
-      "Elemental Path's next level costs 50.5M stardust, you have 3.43B: buy it",
+      "Elemental Path's next level costs 47.9M stardust, you have 3.43B: buy it",
       "60 upgrades cost almost nothing right now, just buy them: Stone Failsafe, Printer Sale I, Jade Coinage, Ring Drops II, Critter Culture, Moon of Sneak",
-      "Exalted Stamps (259M) + Elemental Path (50.5M) = 310M stardust, you have 3.43B: buy both, no trade-off",
-      "Print day: Moon of Print is 102 of 200, next level 49.9K stardust"
+      "Exalted Stamps (246M) + Elemental Path (47.9M) = 294M stardust, you have 3.43B: buy both, no trade-off",
+      "Print day: Moon of Print is 102 of 200, next level 47.2K stardust"
      ],
      "src": "plan.py:daily",
      "live": true,
@@ -1726,7 +1781,7 @@
     {
      "sec": "Masterclass",
      "rank": 10,
-     "text": "Compass: Elemental Path's next level costs 50.5M stardust, you have 3.43B: buy it. Exalted Stamps (259M) + Elemental Path (50.5M) = 310M stardust, you have 3.43B: buy both, no trade-off.",
+     "text": "Compass: Elemental Path's next level costs 47.9M stardust, you have 3.43B: buy it. Exalted Stamps (246M) + Elemental Path (47.9M) = 294M stardust, you have 3.43B: buy both, no trade-off.",
      "why": "Elemental Path is the Compass tier gate (save)",
      "subs": [],
      "src": "plan.py:house",
@@ -1752,10 +1807,10 @@
      "text": "Talents to level next (Library checkouts)",
      "why": "ranked across all 11 characters",
      "subs": [
-      "#7 Spirit Ballista 210 -> 332 (Griffy: Prioritize Spirit Ballista and Ten Commandments and the reindeer talent plus Unreal Agilit)",
-      "#17 Compass 225 -> 332 (Griffy: Upgrade stones have differing success chances; a Compass upgrade guarantees success when u)",
-      "#22 Invasive Species 235 -> 332",
-      "#30 Eternal Hunt 256 -> 332 (Griffy: Eternal Hunt summons a reindeer whose death helps respawns and temporarily increases dust )",
+      "#6 Spirit Ballista 210 -> 332 (Griffy: Prioritize Spirit Ballista and Ten Commandments and the reindeer talent plus Unreal Agilit)",
+      "#16 Compass 225 -> 332 (Griffy: Upgrade stones have differing success chances; a Compass upgrade guarantees success when u)",
+      "#21 Invasive Species 235 -> 332",
+      "#29 Eternal Hunt 256 -> 332 (Griffy: Eternal Hunt summons a reindeer whose death helps respawns and temporarily increases dust )",
       "#46 Eagle Eye 290 -> 332 (Griffy: Next priority is another shiny frog to raise vial chance for higher Eagle Eye procs.)"
      ],
      "src": "plan.py:house",
@@ -1765,10 +1820,11 @@
     {
      "sec": "Points to spend",
      "rank": 11,
-     "text": "Talent books: perfect checkout = 2 a day on this character (60 books in the library now)",
+     "text": "Talent books: perfect checkout = 2 a day on this character (73 books in the library now)",
      "why": "unspent points do nothing",
      "subs": [
-      "checkouts today (2): #7 Spirit Ballista 210 -> 332; #17 Compass 225 -> 332"
+      "checkouts today (2): #6 Spirit Ballista 210 -> 332; #16 Compass 225 -> 332",
+      "sub-200 bumps (book lifts these the most): Broken Time 0 -> 253, Price Recession 0 -> 299, Sneaky Skilling 0 -> 299, Pumpin' Power 20 -> 100, Dustwalker 68 -> 100, Book Of The Wise 160 -> 400"
      ],
      "src": "syscheck:talent_books",
      "live": true,
@@ -1811,6 +1867,16 @@
     {
      "sec": "First",
      "rank": 0,
+     "text": "Spend the unspent super talent point (5 unspent)",
+     "why": "Zack 2026-11-28: on the card until spent (super_talents notes Totle as a reset candidate, check before spending)",
+     "subs": [],
+     "src": "brain/cant_miss.yaml",
+     "live": true,
+     "id": "Totle.02"
+    },
+    {
+     "sec": "First",
+     "rank": 0,
      "text": "Unblocks other characters (do these first): autisticles is waiting on you: W7 map push + Research level (unlocks Jelly Operator / The Button)",
      "why": "time-limited or someone else is waiting on it",
      "subs": [
@@ -1818,24 +1884,29 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Totle.02"
+     "id": "Totle.03"
     },
     {
      "sec": "Claim ready stuff",
      "rank": 1,
-     "text": "Ready to claim (6): do these before AFK",
+     "text": "Ready to claim (11): do these before AFK",
      "why": "ready now, sitting idle until claimed",
      "subs": [
-      "items (57): Cue Tape x6.66K, Crude Oil x1.33K, Power Statue x4, Sculpting Tools x5, Mana Stamp, Darts, Cranberry Jam x1.33K, Silver Antique ...",
+      "items (58): Cue Tape x6.66K, Crude Oil x1.33K, Power Statue x4, Sculpting Tools x5, Mana Stamp, Darts, Cranberry Jam x1.33K, Silver Antique ...",
+      "research observation rolls left: 9 / 9 left",
       "bags (8): Mining, Chopping, Souls, Fishing, Critters, Foods, bCraft, Bugs",
-      "equipment available upgrades slots (6): Mittens of the Gods, Prehistoric Pickaxe, Prehistoric Choppah, Prehistoric Rod, Containment of the Zrgyios, Crystal Skull of Esquire Vnoze",
+      "cards text: Autistotle is fighting but has skilling card set (25% Skill EXP Gain)",
+      "equipment available upgrades slots (5): Prehistoric Pickaxe, Prehistoric Choppah, Prehistoric Rod, Containment of the Zrgyios, Crystal Skull of Esquire Vnoze",
       "post office unspent points: ready",
-      "right hand skills (2)",
+      "quests picnic daily: ready",
+      "right hand skills (1)",
+      "talents super talent left to spend: 5",
+      "talents (1): VOID TRIAL RERUN",
       "tools (1): Ergonomic DNA Splicer"
      ],
      "src": "syscheck:toolbox_alerts",
      "live": true,
-     "id": "Totle.03"
+     "id": "Totle.04"
     },
     {
      "sec": "Gear + food",
@@ -1845,22 +1916,31 @@
      "subs": [],
      "src": "plan.py:house",
      "live": true,
-     "id": "Totle.04"
+     "id": "Totle.05"
     },
     {
      "sec": "Gear + food",
      "rank": 2,
-     "text": "Golden food: 3 golden on (Ribs 142K, Grilled Cheese Nomwich 142K, Peanut 10.9K). Equip more golden food for catching",
+     "text": "Inventory: Upgrade carry bags below Marble (now 92, goal Marble)",
+     "why": "always-on bonuses",
+     "subs": [],
+     "src": "goals:Inventory (Griffy)",
+     "live": true,
+     "id": "Totle.06"
+    },
+    {
+     "sec": "Gear + food",
+     "rank": 2,
+     "text": "Golden food: 3 golden on (Ribs 142K, Grilled Cheese Nomwich 142K, Peanut 10.9K). Equip more golden food for fighting",
      "why": "golden food is never eaten and works all the time; the bigger stack, the bigger the bonus (which effect fits = my read)",
      "subs": [
+      "take Golden Nomwich from storage (5.69M, BaseDamage)",
       "take Golden Nigiri from storage (3.58M, ClassEXP)",
-      "take Golden Ham from storage (601K, SkillExp)",
-      "take Golden Cheese from storage (442K, ShrineEffect)",
       "swap out to make room: Critter Numnums, Icing Ironbite, Saucy Logfries (keep a health food only if he dies there)"
      ],
      "src": "goldfood.py: characters.food + account.storage.list",
      "live": true,
-     "id": "Totle.05"
+     "id": "Totle.07"
     },
     {
      "sec": "W1",
@@ -1870,7 +1950,19 @@
      "subs": [],
      "src": "goals.anvil_line",
      "live": true,
-     "id": "Totle.06"
+     "id": "Totle.08"
+    },
+    {
+     "sec": "W3",
+     "rank": 5,
+     "text": "Secret Class Path (Vman): push Autistotle not best in Worship to 132 (now 122)",
+     "why": "keeps W3 production moving",
+     "subs": [
+      "Push Autistomatic can level Mining to 140 (now 137)"
+     ],
+     "src": "plan.py:daily",
+     "live": true,
+     "id": "Totle.09"
     },
     {
      "sec": "W3",
@@ -1878,12 +1970,11 @@
      "text": "Traps: move all to Honker at W3 Wam Wonderland, Royal traps, 40 hours",
      "why": "Goosey Glug 0% toward 9",
      "subs": [
-      "Now on Owlio",
-      "8 traps on a short timer, use 40 hours"
+      "Now on Blobfish"
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Totle.07"
+     "id": "Totle.10"
     },
     {
      "sec": "W3",
@@ -1893,7 +1984,7 @@
      "subs": [],
      "src": "syscheck:ballot",
      "live": true,
-     "id": "Totle.08"
+     "id": "Totle.11"
     },
     {
      "sec": "W7",
@@ -1912,7 +2003,7 @@
      ],
      "src": "syscheck:rotation",
      "live": true,
-     "id": "Totle.09"
+     "id": "Totle.12"
     },
     {
      "sec": "W7",
@@ -1932,7 +2023,17 @@
      ],
      "src": "syscheck:event_points_shop",
      "live": true,
-     "id": "Totle.10"
+     "id": "Totle.13"
+    },
+    {
+     "sec": "Points to spend",
+     "rank": 11,
+     "text": "Talents: switch to talent preset 2 (skilling) for where he is parked",
+     "why": "the other preset holds the wrong talents for this job",
+     "subs": [],
+     "src": "plan.py:daily",
+     "live": true,
+     "id": "Totle.14"
     },
     {
      "sec": "Points to spend",
@@ -1940,11 +2041,15 @@
      "text": "Super talents: spend the open points",
      "why": "every pick is from Griffy or Pulse (resettable if needed)",
      "subs": [
+      "Talent preset 1 (fighting): super One Step Ahead (Griffy: more Voidwalker talent points)",
+      "Talent preset 1 (fighting): super Gimme Gimme (Griffy: more double loot)",
+      "Talent preset 1 (fighting): super Void Radius (Griffy: bigger range, multikill helps prints)",
+      "Talent preset 1 (fighting): hold the other 2 (no more sourced picks)",
       "Talent preset 2 (skilling): Happy Dude is supered but isn't in his tree (left from an old class?). Reset it before spending"
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "Totle.11"
+     "id": "Totle.15"
     },
     {
      "sec": "Points to spend",
@@ -1956,7 +2061,7 @@
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "Totle.12"
+     "id": "Totle.16"
     },
     {
      "sec": "Points to spend",
@@ -1964,28 +2069,28 @@
      "text": "Talents to level next (Library checkouts)",
      "why": "ranked across all 11 characters",
      "subs": [
-      "#1 Bossing Vain 100 -> 332 (Griffy: Super Bossing Vain during speedruns for respawn and larger green mushroom spore samples.)",
-      "#2 Gimme Gimme 179 -> 332 (Griffy: Book Gimme Gimme to increase the chance of double drops; his level-133 book produces a fif)",
-      "#3 Cmon Out Crystals 185 -> 332",
-      "#26 Printer Go Brrr 217 -> 298 (Griffy: Printer Go Brrr grants printer progress with a cooldown-reset chance; both scale, reaching)",
-      "#28 Void Radius 252 -> 332 (Griffy: Void Radius grants enormous multikill and makes Void Walker an exceptionally strong monste)"
+      "#1 Gimme Gimme 179 -> 332 (Griffy: Book Gimme Gimme to increase the chance of double drops; his level-133 book produces a fif)",
+      "#2 Cmon Out Crystals 185 -> 332",
+      "#25 Printer Go Brrr 217 -> 298 (Griffy: Printer Go Brrr grants printer progress with a cooldown-reset chance; both scale, reaching)",
+      "#27 Void Radius 252 -> 332 (Griffy: Void Radius grants enormous multikill and makes Void Walker an exceptionally strong monste)",
+      "#44 Master of the System 287 -> 332"
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "Totle.13"
+     "id": "Totle.17"
     },
     {
      "sec": "Points to spend",
      "rank": 11,
-     "text": "Talent books: perfect checkout = 2 a day on this character (60 books in the library now)",
+     "text": "Talent books: perfect checkout = 2 a day on this character (73 books in the library now)",
      "why": "unspent points do nothing",
      "subs": [
-      "checkouts today (2): #1 Bossing Vain 100 -> 332; #2 Gimme Gimme 179 -> 332",
-      "sub-200 bumps (book lifts these the most): Sharpened Axe 0 -> 222, Gilded Sword 0 -> 170, Knucklebuster 0 -> 146, Sleepin' On The Job 0 -> 378, Indiana Attack 0 -> 212, Breakin' The Bank 0 -> 146"
+      "checkouts today (2): #1 Gimme Gimme 179 -> 332; #2 Cmon Out Crystals 185 -> 332",
+      "sub-200 bumps (book lifts these the most): Happy Dude 0 -> 686, Lucky Horseshoe 100 -> 393"
      ],
      "src": "syscheck:talent_books",
      "live": true,
-     "id": "Totle.14"
+     "id": "Totle.18"
     },
     {
      "sec": "Other checks",
@@ -1997,19 +2102,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Totle.15"
-    },
-    {
-     "sec": "Other checks",
-     "rank": 12,
-     "text": "Secret Class Path (Vman): push Autistotle not best in Catching to 137 (now 105)",
-     "why": "",
-     "subs": [
-      "Push Autistomatic can level Mining to 140 (now 137)"
-     ],
-     "src": "plan.py:daily",
-     "live": true,
-     "id": "Totle.16"
+     "id": "Totle.19"
     },
     {
      "sec": "Other checks",
@@ -2019,7 +2112,7 @@
      "subs": [],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Totle.17"
+     "id": "Totle.20"
     },
     {
      "sec": "Other checks",
@@ -2027,14 +2120,15 @@
      "text": "Research: level 50 unlocks Posty Note: adds another shape to your research grid",
      "why": "research unlocks W7 upgrades",
      "subs": [
-      "Research is level 43, next level in 76% of the level left",
+      "Research is level 43, next level in 40% of the level left",
+      "Use today's 9 observation rolls (17 found)",
       "Push Jelly Operator Linguistics (H3):You can now speak to the Jelly found in the Jell to 4 (now 1)",
       "Push Spadespire (Heaty Hole)Found in World 2, at the enterance of Snakenhotep's Crypt to 1 (now 0)",
       "Push Adds another shape to your Research Grid! to 1 (now 0)"
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Totle.18"
+     "id": "Totle.21"
     },
     {
      "sec": "Other checks",
@@ -2050,7 +2144,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Totle.19"
+     "id": "Totle.22"
     },
     {
      "sec": "Other checks",
@@ -2066,7 +2160,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Totle.20"
+     "id": "Totle.23"
     },
     {
      "sec": "Other checks",
@@ -2074,15 +2168,15 @@
      "text": "Greenstacks: your closest five you can farm yourself",
      "why": "each one counts for Equinox",
      "subs": [
+      "Dreadlo Bar (40%): skill it",
+      "Godshard Bar (30%): smelt in the Forge",
+      "Equinox Flesh (27%): farm the monster",
       "Pingy (24%): skill it",
-      "Pirate Emblem I (23%): farm the monster",
-      "Eye of Koi (16%): farm the monster",
-      "Dung Beat (14%): skill it",
-      "Godshard Bar (14%): smelt in the Forge"
+      "Pirate Emblem I (23%): farm the monster"
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Totle.21"
+     "id": "Totle.24"
     },
     {
      "sec": "Other checks",
@@ -2101,26 +2195,26 @@
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "Totle.22"
+     "id": "Totle.25"
     },
     {
      "sec": "Other checks",
      "rank": 12,
-     "text": "Research: 0 observation rolls left today",
+     "text": "Research: 9 observation rolls left today (use them)",
      "why": "",
      "subs": [
-      "observations found 17 / 43; daily rolls left 0",
+      "observations found 17 / 43; daily rolls left 9",
       "magnifiers 8 (2/slot), monocles 0, kaleidoscopes 4",
       "grid points 0 open (60 / 60 spent), next unlock at Research lv 50"
      ],
      "src": "syscheck:research",
      "live": true,
-     "id": "Totle.23"
+     "id": "Totle.26"
     }
    ],
    "park": {
     "text": "Park AFK: W7 Spelunking cave 3 (Buried Church)",
-    "why": "main goal is Spelunking. Why this cave: level 86: cave 3 has the bigger open page need, Chapter 3 96% short (weakest % extra Overstim Fill Rate 0/550). Close call vs cave 4: your call in the moment. CHECK IN GAME: open t. Until: Chapter 3: % extra Overstim Fill Rate 0/550; cave 3 best depth 40",
+    "why": "main goal is Spelunking. Why this cave: level 102: cave 3 has the bigger open page need, Chapter 3 96% short (weakest % extra Overstim Fill Rate 0/550). Close call vs cave 4: your call in the moment. CHECK IN GAME: open . Until: Chapter 3: % extra Overstim Fill Rate 0/550; cave 3 best depth 40",
     "src": "afk.py:law"
    }
   },
@@ -2128,7 +2222,7 @@
    "name": "Autistomatic",
    "nick": "Matic",
    "goal": [
-    "Reach depth 50 in Lunarheim (best 33) and beat its lore boss (account goal)"
+    "Reach depth 50 in Lunarheim (best 49) and beat its lore boss (account goal)"
    ],
    "lines": [
     {
@@ -2148,15 +2242,17 @@
     {
      "sec": "Claim ready stuff",
      "rank": 1,
-     "text": "Ready to claim (7): do these before AFK",
+     "text": "Ready to claim (9): do these before AFK",
      "why": "ready now, sitting idle until claimed",
      "subs": [
+      "spelunking full stamina characters: 1",
       "spelunking page reads: 8 available",
-      "anvil overdue (1): Boring Brick",
       "anvil unspent points: 6",
       "bags (8): Souls, Chopping, Mining, Fishing, Critters, Foods, bCraft, Bugs",
+      "cards text: Autistomatic is fighting but has skilling card set (48% Skill Efficiency)",
       "equipment available upgrades slots (2): Neutron Ice Ring, Sappy DNA Splicer",
       "post office unspent points: ready",
+      "quests picnic daily: ready",
       "tools (4): Prehistoric Pickaxe, Golden Net, Forbidden Traps, Ergonomic DNA Splicer"
      ],
      "src": "syscheck:toolbox_alerts",
@@ -2176,13 +2272,11 @@
     {
      "sec": "Gear + food",
      "rank": 2,
-     "text": "Golden food: 1 golden on (Grilled Cheese Nomwich 142K). Equip more golden food for spelunking",
+     "text": "Golden food: 1 golden on (Grilled Cheese Nomwich 142K). Equip more golden food for fighting",
      "why": "golden food is never eaten and works all the time; the bigger stack, the bigger the bonus (which effect fits = my read)",
      "subs": [
+      "take Golden Nomwich from storage (5.69M, BaseDamage)",
       "take Golden Nigiri from storage (3.58M, ClassEXP)",
-      "take Golden Ham from storage (601K, SkillExp)",
-      "take Golden Cheese from storage (442K, ShrineEffect)",
-      "take Golden Ribs from storage (190K, FishingEff)",
       "swap out to make room: Dumpling, Cupcake, Spicy Space Ribs, Quotient EXP Potion, Potent Mana Potion (keep a health food only if he dies there)"
      ],
      "src": "goldfood.py: characters.food + account.storage.list",
@@ -2212,22 +2306,22 @@
     {
      "sec": "W2 Alchemy",
      "rank": 4,
-     "text": "Vials to max: 27 open item vials (13 = max), closest first, print-swap check per vial",
+     "text": "Vials to max: 25 open item vials (13 = max), closest first, print-swap check per vial",
      "why": "bubbles and vials are account-wide",
      "subs": [
-      "Refreshment 9 -> 10: costs 5M Breezy Soul, you have 10.9M: level it now",
-      "Wriggle Water 7 -> 8: costs 500K Earl Tail, you have 514K: level it now",
-      "Barium Mixture 12/13: 538M / 1B Copper Bar to max, NOT printed: swap a print to it if this vial matters now (Matic prints)",
-      "Bubonic Burp 12/13: 224M / 1B Mousey to max, NOT printed: swap a print to it if this vial matters now (Matic prints)",
-      "Trash Drank 12/13: 66.2M / 1B Litterbug to max, NOT printed: swap a print to it if this vial matters now (Matic prints)",
-      "Turtle Tisane 12/13: 59.1M / 1B Tuttle to max, NOT printed: swap a print to it if this vial matters now (Matic prints)",
-      "Barley Brew 11/13: 15.7M / 1.1B Iron Bar to max, NOT printed: swap a print to it if this vial matters now (Matic prints)",
+      "Spook Pint 8 -> 9: costs 1M Squishy Soul, you have 3.28M: level it now",
+      "Bubonic Burp 12/13: 223M / 1B Mousey to max, NOT printed (gaining -660K/day): swap a print to it if this vial matters now (Matic prints)",
+      "Trash Drank 12/13: 70.2M / 1B Litterbug to max, NOT printed (gaining 6.86M/day): swap a print to it if this vial matters now (Matic prints)",
+      "Turtle Tisane 12/13: 59.1M / 1B Tuttle to max, NOT printed (gaining -94.91/day): swap a print to it if this vial matters now (Matic prints)",
+      "Refreshment 10/13: 23.2M / 1.12B Breezy Soul to max, NOT printed (gaining 21.2M/day): swap a print to it if this vial matters now (Matic prints)",
       "Bloat Draft 10/13: 14.1M / 1.12B Blobfish to max, NOT printed: swap a print to it if this vial matters now (Matic prints)",
-      "Chonker Chug 12/13: 10.3M / 1B Dune Soul to max, NOT printed: swap a print to it if this vial matters now (Matic prints)",
-      "Red Malt 10/13: 9.66M / 1.12B Redox Salts to max, NOT printed: swap a print to it if this vial matters now (Matic prints)",
+      "Chonker Chug 12/13: 10.1M / 1B Dune Soul to max, NOT printed (gaining -336K/day): swap a print to it if this vial matters now (Matic prints)",
+      "Red Malt 10/13: 9.8M / 1.12B Redox Salts to max, NOT printed (gaining 254K/day): swap a print to it if this vial matters now (Matic prints)",
       "Sippy Seaweed 10/13: 5.91M / 1.12B Seaweed Logs to max, NOT printed: swap a print to it if this vial matters now (Matic prints)",
-      "Oozie Ooblek 9/13: 1.84M / 1.13B Oozie Soul to max, NOT printed: swap a print to it if this vial matters now (Matic prints)",
-      "... 15 more vials further from max"
+      "Dreadnog 10/13: 4.01M / 1.12B Dreadlo Bar to max, NOT printed (gaining 5.82M/day): swap a print to it if this vial matters now (Matic prints)",
+      "Oozie Ooblek 9/13: 3.77M / 1.13B Oozie Soul to max, NOT printed (gaining 3.32M/day): swap a print to it if this vial matters now (Matic prints)",
+      "Dabar Special 9/13: 3M / 1.13B Godshard Bar to max, NOT printed (gaining 2.69M/day): swap a print to it if this vial matters now (Matic prints)",
+      "... 13 more vials further from max"
      ],
      "src": "syscheck:alchemy_vials",
      "live": true,
@@ -2236,7 +2330,7 @@
     {
      "sec": "W3",
      "rank": 5,
-     "text": "Ore prints: SWAP print Void Ore -> Platinum Ore (sample 180M; runs out in 0.9 days)",
+     "text": "Ore prints: SWAP print Dreadlo Ore -> Platinum Ore (sample 180M; runs out in 1.3 days)",
      "why": "Changing a print does not take a sample, so Gold Relic keeps its days",
      "subs": [
       "Push Copper Ore to 8.0B (now 1.34B)"
@@ -2260,17 +2354,18 @@
     {
      "sec": "W3",
      "rank": 5,
-     "text": "Construction: 6 trimmed slots at 21.9x speed; 21 buildings not maxed (Tastic + Matic share this list)",
+     "text": "Construction: 5 trimmed slots at 21.9x speed; 21 buildings not maxed (Tastic + Matic share this list)",
      "why": "keeps W3 production moving",
      "subs": [
-      "1. Talent Book Library 184/201 [in trimmed slot], next level 0.3 h (Griffy 2026-10-28: faster checkouts)",
+      "READY to level now: Talent Book Library, Atom Collider, Poisonic Elder, Voidinator, Woodular Shrine, Isaccian Shrine, Crystal Shrine",
+      "1. Talent Book Library 187/201 [in trimmed slot], next level READY: claim it (Griffy 2026-10-28: faster checkouts)",
       "2. Trapper Drone 27/50, next level under 6 min (Griffy 2026-10-04: build toward it)",
-      "3. Pantheon Shrine 100/210, next level under 6 min (my read: quickest in a trimmed slot)",
-      "4. Clover Shrine 100/210, next level under 6 min (my read: quickest in a trimmed slot)",
-      "5. Summereading Shrine 100/210, next level under 6 min (my read: quickest in a trimmed slot)",
-      "6. Undead Shrine 72/210, next level under 6 min (my read: quickest in a trimmed slot)",
-      "7. Primordial Shrine 70/210, next level under 6 min (my read: quickest in a trimmed slot)",
-      "8. Crescent Shrine 102/210, next level under 6 min (my read: quickest in a trimmed slot)"
+      "3. Woodular Shrine 236/310 [in trimmed slot], next level READY: claim it (my read: quickest in a trimmed slot)",
+      "4. Poisonic Elder 126/240 [in trimmed slot], next level READY: claim it (my read: quickest in a trimmed slot)",
+      "5. Isaccian Shrine 227/310 [in trimmed slot], next level READY: claim it (my read: quickest in a trimmed slot)",
+      "6. Crystal Shrine 244/310 [in a slot], next level READY: claim it (my read: quickest in a trimmed slot)",
+      "7. Voidinator 70/240 [in trimmed slot], next level READY: claim it (my read: quickest in a trimmed slot)",
+      "8. Atom Collider 134/200 [in a slot], next level READY: claim it (my read: quickest in a trimmed slot)"
      ],
      "src": "syscheck:construction_slots",
      "live": true,
@@ -2283,7 +2378,7 @@
      "why": "Spelunking is the account goal",
      "subs": [
       "Spelunking is the biggest thing holding the account back",
-      "Amber buys in sourced order (you have 26.9Q amber): Overpow Technique 1 -> 2: 130B amber (can buy)",
+      "Amber buys in sourced order (you have 187Q amber): Overpow Technique 1 -> 2: 123B amber (can buy)",
       "Push Level 85 to 100% (now 7.8%)"
      ],
      "src": "plan.py:daily",
@@ -2293,7 +2388,7 @@
     {
      "sec": "W7",
      "rank": 9,
-     "text": "Spelunking target: NEXT lore boss: Lunarheim (#6): first discovery needs 60T POW (OK), boss found at cave level 50, best cave 33",
+     "text": "Spelunking target: NEXT lore boss: Lunarheim (#6): first discovery needs 60T POW (OK), boss found at cave level 50, best cave 49",
      "why": "W7 progress",
      "subs": [
       "reward: +30 Max LV for Cooking Meals! @ +1 Super Talent PTS! @ +2 Gallery Slots!"
@@ -2308,8 +2403,8 @@
      "text": "Spelunking upgrades: Toolbox optimizer on Autistotle (highest Spelunking)",
      "why": "W7 progress",
      "subs": [
-      "POW buy order: The Sturdy Mallet > Depthing the POW (next 2.8T amber)",
-      "amber gain buy order: Amber from 'Em All > Amber on the Rocks > Amber from the Depths (next 1.11T amber)"
+      "POW buy order: The Unaffiliated Warhammer > The Sturdy Mallet > Hauling the POW > The Risque Flail (next 1.42Q amber)",
+      "amber gain buy order: Deep Pockets > Amber from 'Em All > Amber from the Depths (next 44.9T amber)"
      ],
      "src": "syscheck:spelunk",
      "live": true,
@@ -2318,12 +2413,10 @@
     {
      "sec": "Points to spend",
      "rank": 11,
-     "text": "Super talents: spend the open points",
-     "why": "every pick is from Griffy or Pulse (resettable if needed)",
-     "subs": [
-      "Talent preset 1 (fighting): super Mega Mongorang (Griffy: size and more targets)"
-     ],
-     "src": "plan.py:house",
+     "text": "Talents: switch to talent preset 2 (skilling) for where he is parked",
+     "why": "the other preset holds the wrong talents for this job",
+     "subs": [],
+     "src": "plan.py:daily",
      "live": true,
      "id": "Matic.14"
     },
@@ -2349,10 +2442,10 @@
      "text": "Talents to level next (Library checkouts)",
      "why": "ranked across all 11 characters",
      "subs": [
-      "#18 Big Pick 225 -> 332 (Griffy: Big pick is the best mining talent; plus efficiency and firmly grasp it)",
-      "#40 Tool Proficiency 273 -> 332 (Pulse: Copper collector decent and mother load similar; tool proficiency weakest but still worth )",
-      "#41 Brute Efficiency 274 -> 332 (Pulse: Brute efficiency gives a lot of total efficiency; super it for skilling setups)",
-      "#42 Copper Collector 274 -> 332 (Griffy: Mana stamp needs more copper but doesn't want to lose the copper collector buff.)",
+      "#17 Big Pick 225 -> 332 (Griffy: Big pick is the best mining talent; plus efficiency and firmly grasp it)",
+      "#39 Tool Proficiency 273 -> 332 (Pulse: Copper collector decent and mother load similar; tool proficiency weakest but still worth )",
+      "#40 Brute Efficiency 274 -> 332 (Pulse: Brute efficiency gives a lot of total efficiency; super it for skilling setups)",
+      "#41 Copper Collector 274 -> 332 (Griffy: Mana stamp needs more copper but doesn't want to lose the copper collector buff.)",
       "#50 Built Different 100 -> 332 (Griffy: Built Different grants a large amount of base strength.)"
      ],
      "src": "plan.py:house",
@@ -2362,11 +2455,11 @@
     {
      "sec": "Points to spend",
      "rank": 11,
-     "text": "Talent books: perfect checkout = 2 a day on this character (60 books in the library now)",
+     "text": "Talent books: perfect checkout = 2 a day on this character (73 books in the library now)",
      "why": "unspent points do nothing",
      "subs": [
-      "checkouts today (2): #18 Big Pick 225 -> 332; #40 Tool Proficiency 273 -> 332",
-      "sub-200 bumps (book lifts these the most): Sharpened Axe 0 -> 268, Gilded Sword 0 -> 249, Meat Shank 0 -> 277, Critikill 0 -> 100, Idle Brawling 0 -> 257, Power Strike 0 -> 186"
+      "checkouts today (2): #17 Big Pick 225 -> 332; #39 Tool Proficiency 273 -> 332",
+      "sub-200 bumps (book lifts these the most): Big Pick 0 -> 225, Copper Collector 0 -> 274, Motherlode Miner 0 -> 274, Tool Proficiency 0 -> 273, Tempestuous Emotions 0 -> 164, Refinery Throttle 0 -> 294"
      ],
      "src": "syscheck:talent_books",
      "live": true,
@@ -2395,7 +2488,7 @@
     {
      "sec": "Other checks",
      "rank": 12,
-     "text": "Amber spend: Overpow Technique 1 -> 2: 130B amber (can buy). Griffy (Apr 2026): POW upgrades first | Depthing the POW 138 -> 139: 11.7T amber (can buy). Griffy (Apr 2026): POW upgrades first | Discovering the POW 221 -> 222: 23.7T amber (can buy). Griffy (Apr 2026): POW upgrades first; Toolbox optimizer top POW buy | Amber on the Brain 172 -> 173: 1.01T amber (can buy). Griffy: useful early upgrade",
+     "text": "Amber spend: Overpow Technique 1 -> 2: 123B amber (can buy). Griffy (Apr 2026): POW upgrades first | Depthing the POW 174 -> 175: 1.12Q amber (can buy). Griffy (Apr 2026): POW upgrades first | Discovering the POW 256 -> 257: 995T amber (can buy). Griffy (Apr 2026): POW upgrades first; Toolbox optimizer top POW buy | Amber on the Brain 223 -> 224: 251T amber (can buy). Griffy: useful early upgrade",
      "why": "POW upgrades first (Griffy)",
      "subs": [],
      "src": "plan.py:house",
@@ -2408,7 +2501,7 @@
      "text": "Drop rate: best Royal Guardian = Autistastic 260% -> they do the bag sweep (Zack's plan)",
      "why": "",
      "subs": [
-      "all: Autistastic 260, Autistachio 170, Autiszemo 161, Autistocat 160, Autistabish 159, Autistacular 159, Autistotle 159, Autisticles 158, Autistopher 157, Autistomatic 156, Autistronaut 156"
+      "all: Autistastic 260, Autistachio 170, Autistocat 163, Autisticles 161, Autiszemo 161, Autistacular 159, Autistotle 159, Autistabish 159, Autistopher 157, Autistomatic 157, Autistronaut 156"
      ],
      "src": "syscheck:drop_rate",
      "live": true,
@@ -2417,7 +2510,7 @@
    ],
    "park": {
     "text": "Park AFK: W7 Spelunking cave 4 (One Way Opening)",
-    "why": "main goal is Spelunking. Why this cave: Royal Guardian, level 82: RG talents suit the deepest cave. Until: Chapter 4: % Spelunking EXP gain 0/110; cave 4 best depth 51",
+    "why": "main goal is Spelunking. Why this cave: Royal Guardian, level 86: RG talents suit the deepest cave. Until: Chapter 4: % chance to not use up Elixir 0/6.6; cave 4 best depth 51",
     "src": "afk.py:law"
    }
   },
@@ -2441,14 +2534,16 @@
     {
      "sec": "Claim ready stuff",
      "rank": 1,
-     "text": "Ready to claim (8): do these before AFK",
+     "text": "Ready to claim (10): do these before AFK",
      "why": "ready now, sitting idle until claimed",
      "subs": [
       "anvil unspent points: 2",
       "bags (8): Souls, Chopping, Mining, Fishing, Critters, Foods, bCraft, Bugs",
+      "cards text: Autistronaut is fighting but has skilling card set (48% Skill Efficiency)",
       "divinity style text: doesn't have tranQi style equipped",
       "equipment available upgrades slots (1): Sappy DNA Splicer",
       "post office unspent points: ready",
+      "quests picnic daily: ready",
       "talents super talent left to spend: 1",
       "tools (5): Lustre Pickaxe, Prehistoric Choppah, Copper Netted Net, Egalitarian Traps, Ergonomic DNA Splicer",
       "worship charge overdue: ready"
@@ -2480,13 +2575,11 @@
     {
      "sec": "Gear + food",
      "rank": 2,
-     "text": "Golden food: 1 golden on (Grilled Cheese Nomwich 142K). Equip more golden food for spelunking",
+     "text": "Golden food: 1 golden on (Grilled Cheese Nomwich 142K). Equip more golden food for fighting",
      "why": "golden food is never eaten and works all the time; the bigger stack, the bigger the bonus (which effect fits = my read)",
      "subs": [
+      "take Golden Nomwich from storage (5.69M, BaseDamage)",
       "take Golden Nigiri from storage (3.58M, ClassEXP)",
-      "take Golden Ham from storage (601K, SkillExp)",
-      "take Golden Cheese from storage (442K, ShrineEffect)",
-      "take Golden Ribs from storage (190K, FishingEff)",
       "swap out to make room: Decent Life Potion, Potent Mana Potion, Spicy Space Ribs, Cupcake (keep a health food only if he dies there)"
      ],
      "src": "goldfood.py: characters.food + account.storage.list",
@@ -2538,6 +2631,16 @@
     {
      "sec": "Points to spend",
      "rank": 11,
+     "text": "Talents: switch to talent preset 2 (skilling) for where he is parked",
+     "why": "the other preset holds the wrong talents for this job",
+     "subs": [],
+     "src": "plan.py:daily",
+     "live": true,
+     "id": "Naut.10"
+    },
+    {
+     "sec": "Points to spend",
+     "rank": 11,
      "text": "Super talents: spend the open points",
      "why": "every pick is from Griffy or Pulse (resettable if needed)",
      "subs": [
@@ -2546,7 +2649,7 @@
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "Naut.10"
+     "id": "Naut.11"
     },
     {
      "sec": "Points to spend",
@@ -2554,28 +2657,28 @@
      "text": "Talents to level next (Library checkouts)",
      "why": "ranked across all 11 characters",
      "subs": [
-      "#4 Lightning Barrage 190 -> 332 (Griffy: After reaching level 200 and allocating 100 Memorial Skulls points, invest more in Lightni)",
-      "#5 Radiant Chainbolt 199 -> 332 (Griffy: Lightning Barrage and Radiant Chainbolt plus Meteor Shower and Tornado provide strong clea)",
-      "#11 Deforesting All Doubt 212 -> 332 (Pulse: Leaf thief good; deforesting all doubt scales with wisdom and is good)",
-      "#34 Smart Efficiency 266 -> 332 (Griffy: Use Smart Efficiency and Mana Booster and Active AFKer because Hocus Choppus scales choppi)",
-      "#35 Leaf Thief 266 -> 332 (Pulse: Leaf thief good; deforesting all doubt scales with wisdom and is good)"
+      "#3 Lightning Barrage 190 -> 332 (Griffy: After reaching level 200 and allocating 100 Memorial Skulls points, invest more in Lightni)",
+      "#4 Radiant Chainbolt 199 -> 332 (Griffy: Lightning Barrage and Radiant Chainbolt plus Meteor Shower and Tornado provide strong clea)",
+      "#10 Deforesting All Doubt 212 -> 332 (Pulse: Leaf thief good; deforesting all doubt scales with wisdom and is good)",
+      "#33 Smart Efficiency 266 -> 332 (Griffy: Use Smart Efficiency and Mana Booster and Active AFKer because Hocus Choppus scales choppi)",
+      "#34 Leaf Thief 266 -> 332 (Pulse: Leaf thief good; deforesting all doubt scales with wisdom and is good)"
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "Naut.11"
+     "id": "Naut.12"
     },
     {
      "sec": "Points to spend",
      "rank": 11,
-     "text": "Talent books: perfect checkout = 2 a day on this character (60 books in the library now)",
+     "text": "Talent books: perfect checkout = 2 a day on this character (73 books in the library now)",
      "why": "unspent points do nothing",
      "subs": [
-      "checkouts today (2): #4 Lightning Barrage 190 -> 332; #5 Radiant Chainbolt 199 -> 332",
-      "sub-200 bumps (book lifts these the most): Sharpened Axe 0 -> 183, Gilded Sword 0 -> 254, Overclocked Energy 0 -> 389, Farsight 0 -> 100, Idle Casting 0 -> 250, Energy Bolt 0 -> 224"
+      "checkouts today (2): #3 Lightning Barrage 190 -> 332; #4 Radiant Chainbolt 199 -> 332",
+      "sub-200 bumps (book lifts these the most): Teleport 0 -> 236, Log On Logs 0 -> 297, Leaf Thief 0 -> 266, Deforesting All Doubt 0 -> 212, Ice Shards 0 -> 100, Charge Syphon 0 -> 295"
      ],
      "src": "syscheck:talent_books",
      "live": true,
-     "id": "Naut.12"
+     "id": "Naut.13"
     },
     {
      "sec": "Other checks",
@@ -2585,7 +2688,7 @@
      "subs": [],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Naut.13"
+     "id": "Naut.14"
     }
    ],
    "park": {
@@ -2616,12 +2719,12 @@
      "why": "ready now, sitting idle until claimed",
      "subs": [
       "owl feather restart: ready",
-      "equinox bar: ready",
-      "library books: 60",
-      "anvil overdue (1): Boring Brick",
-      "bags (8): Chopping, Souls, Mining, Fishing, Critters, Foods, bCraft, Bugs",
+      "stamps gilded stamps: 1",
+      "library books: 73",
+      "bags (8): Mining, Souls, Chopping, Fishing, Critters, Foods, bCraft, Bugs",
       "equipment available upgrades slots (2): The Divine Scarf, Double Barreled DNA Splicer",
       "post office unspent points: ready",
+      "quests picnic daily: ready",
       "talents super talent left to spend: 1",
       "talents (1): TASTE TEST",
       "tools (5): Platinum Pickaxe, Void Imperium Axe, Prehistoric Netting, Forbidden Traps, Ergonomic DNA Splicer"
@@ -2646,7 +2749,7 @@
      "text": "Golden food: 0 golden on (none). Equip more golden food for fighting",
      "why": "golden food is never eaten and works all the time; the bigger stack, the bigger the bonus (which effect fits = my read)",
      "subs": [
-      "take Golden Nomwich from storage (5.68M, BaseDamage)",
+      "take Golden Nomwich from storage (5.69M, BaseDamage)",
       "take Golden Nigiri from storage (3.58M, ClassEXP)",
       "take Golden Grilled Cheese Nomwich from storage (279K, AllStat)",
       "take Golden Plop from storage (7.24K, )",
@@ -2666,7 +2769,7 @@
      "subs": [
       "Max-level raises still short: Multitool (24.7B more Dust Mote), Potion (750 more Icing Ironbite), Matty Bag (203 more Cramped Material Pouch)",
       "If a stamp material is also used by another system, the card flags it",
-      "Push Total Stamp Levels to 11000 (now 9949)",
+      "Push Total Stamp Levels to 11000 (now 9959)",
       "Push Skill to 180 (now 160)",
       "Push Skill to 1 (now 0)"
      ],
@@ -2694,7 +2797,7 @@
      "subs": [
       "Combat: 42 / 44 owned; lowest Intellectostampo 7, Agile Stamp 20, Violence Stamp 27",
       "Skills: 50 / 57 owned; lowest Summoner Stone Stamp 8, Triad Essence Stamp 8, Flowin Stamp 20",
-      "Misc: 21 / 27 owned; lowest Kruker Stamp 3, Talent IV Stamp 26, Talent II Stamp 28"
+      "Misc: 21 / 27 owned; lowest Kruker Stamp 3, Talent II Stamp 28, Talent S Stamp 30"
      ],
      "src": "syscheck:stamps",
      "live": true,
@@ -2713,8 +2816,8 @@
     {
      "sec": "W3",
      "rank": 5,
-     "text": "Equinox: spend the Equinox bar (it is full)",
-     "why": "It refills in about 401 minutes, so spend it every time you're on",
+     "text": "Equinox: spend the Equinox bar",
+     "why": "It refills in about 430 minutes, so spend it every time you're on",
      "subs": [
       "Faster bar: Defeat the Caustic Glaciaxus (0 / 1) gives +25% fill; Get 2000 kills in a single Killroy run (1517 / 2000) gives +35% fill",
       "Locked: Equinox Symbols, Voter Rights, Nonstop Studies, Hmm... (unlocks: Dream 29; Dream 32; Nightmare 1 (unlock with Research: Equinox Nightmares))",
@@ -2756,9 +2859,9 @@
      "text": "Salt Lick: 8 / 11 maxed",
      "why": "keeps W3 production moving",
      "subs": [
-      "+% Refinery Speed for all cycle types. In other words, cycle: 80 -> 100 (Explosive Salts owned 178K)",
-      "+% Total Damage dealt.: 195 -> 250 (Purple Salt owned 18.9K)",
-      "+% Cooking Mastery EXP gain, a feature unlocked via Rift 61 : 37 -> 100 (Nullo Salt owned 959K)"
+      "+% Refinery Speed for all cycle types. In other words, cycle: 80 -> 100 (Explosive Salts owned 177K)",
+      "+% Total Damage dealt.: 195 -> 250 (Purple Salt owned 16.7K)",
+      "+% Cooking Mastery EXP gain, a feature unlocked via Rift 61 : 37 -> 100 (Nullo Salt owned 1.03M)"
      ],
      "src": "syscheck:saltlick",
      "live": true,
@@ -2767,14 +2870,14 @@
     {
      "sec": "W3",
      "rank": 5,
-     "text": "Equinox: bar 6.64K / 6.64K (993/hr), 54 upgrade levels",
+     "text": "Equinox: bar 252.15 / 7.15K (999/hr), 56 upgrade levels",
      "why": "keeps W3 production moving",
      "subs": [
       "challenge: Use a stack of 100,000 cooking Ladles in a single usage 0 / 1",
       "challenge: Defeat the Caustic Glaciaxus in a party with others or alone. That's the 3rd and final W3 Dungeon boss 0 / 1",
       "challenge: Upgrade the Bobjoepickle vial to Lv 2. It will still do nothing, but one can dream! 1 / 2",
       "challenge: Get 2000 kills in a single Killroy run. Seems like a lot, but compared to your deathnote, it really isn't huh... 1517 / 2000",
-      "challenge: Reach wave 121 on first 6 Tower Defence Worship Summons 4 / 6"
+      "challenge: Reach wave 121 on first 6 Tower Defence Worship Summons 5 / 6"
      ],
      "src": "syscheck:equinox",
      "live": true,
@@ -2812,14 +2915,14 @@
     {
      "sec": "Points to spend",
      "rank": 11,
-     "text": "Super CHOWs: 37 of 40 done. Closest",
+     "text": "Super CHOWs: 39 of 40 done. Closest",
      "why": "only his own kills count, account buff tier",
      "subs": [
       "Eggroll at Sushi Perimeter: 37M kills left",
-      "Equinox Broadbass at Refraction Bend: 46M kills left",
       "Stiltmole at The Great Molehill: 58M kills left",
       "Trench Fish at Deep End of the Koipond: 60M kills left",
-      "Jellofish at Jellofish Fields: 67M kills left"
+      "Gigafrog at Tucked Away: 69M kills left",
+      "Balloonfish at Balloon Bay: 75M kills left"
      ],
      "src": "plan.py:daily",
      "live": true,
@@ -2854,11 +2957,11 @@
      "text": "Talents to level next (Library checkouts)",
      "why": "ranked across all 11 characters",
      "subs": [
-      "#13 Graveyard Shift 219 -> 332 (Griffy: Prioritize Sentinel Axes and Graveyard Shift and Detonation outside Wraith mode.)",
-      "#14 Grimoire 224 -> 332 (Griffy: Wraith mode has separate progression: farm bones and spend them on Grimoire upgrades.)",
-      "#32 Marauder Style 264 -> 332 (Griffy: Marauder Style grants wraith damage and accuracy per hundred Grimoire upgrades.)",
-      "#36 Detonation 266 -> 332 (Griffy: Prioritize Sentinel Axes and Graveyard Shift and Detonation outside Wraith mode.)",
-      "#39 Dank Ranks 272 -> 332 (Griffy: Dank Ranks strengthens every land-rank database bonus.)"
+      "#12 Graveyard Shift 219 -> 332 (Griffy: Prioritize Sentinel Axes and Graveyard Shift and Detonation outside Wraith mode.)",
+      "#13 Grimoire 224 -> 332 (Griffy: Wraith mode has separate progression: farm bones and spend them on Grimoire upgrades.)",
+      "#31 Marauder Style 264 -> 332 (Griffy: Marauder Style grants wraith damage and accuracy per hundred Grimoire upgrades.)",
+      "#35 Detonation 266 -> 332 (Griffy: Prioritize Sentinel Axes and Graveyard Shift and Detonation outside Wraith mode.)",
+      "#38 Dank Ranks 272 -> 332 (Griffy: Dank Ranks strengthens every land-rank database bonus.)"
      ],
      "src": "plan.py:house",
      "live": true,
@@ -2867,11 +2970,11 @@
     {
      "sec": "Points to spend",
      "rank": 11,
-     "text": "Talent books: perfect checkout = 2 a day on this character (60 books in the library now)",
+     "text": "Talent books: perfect checkout = 2 a day on this character (73 books in the library now)",
      "why": "unspent points do nothing",
      "subs": [
-      "checkouts today (2): #13 Graveyard Shift 219 -> 332; #14 Grimoire 224 -> 332",
-      "sub-200 bumps (book lifts these the most): Big Pick 0 -> 294, Copper Collector 0 -> 154, Motherlode Miner 0 -> 299, Tool Proficiency 0 -> 161, Tempestuous Emotions 0 -> 100, Worming Undercover 0 -> 278"
+      "checkouts today (2): #12 Graveyard Shift 219 -> 332; #13 Grimoire 224 -> 332",
+      "sub-200 bumps (book lifts these the most): Brute Efficiency 0 -> 164, Idle Skilling 0 -> 241, Big Pick 0 -> 294, Copper Collector 0 -> 154, Motherlode Miner 0 -> 299, Tool Proficiency 0 -> 161"
      ],
      "src": "syscheck:talent_books",
      "live": true,
@@ -2881,7 +2984,7 @@
      "sec": "Other checks",
      "rank": 12,
      "text": "Upgrade Vault: buy Teh TOM first: 250 -> 261",
-     "why": "Autistastic has the coins for about 16 levels",
+     "why": "Autistastic has the coins for about 18 levels",
      "subs": [
       "Then Cooking Knowledge 400 -> 428",
       "Then Mega Bits 239 -> 246",
@@ -2906,7 +3009,7 @@
     {
      "sec": "Other checks",
      "rank": 12,
-     "text": "Achievements: 216 / 420 done, +0.00/day: not moving (bottleneck)",
+     "text": "Achievements: 217 / 420 done, +0.35/day, ETA 577 d (long: bottleneck)",
      "why": "",
      "subs": [
       "open: Hitting the Mark: Chop 15 yellow sections in a row during the Choppin' Minigame.",
@@ -2914,7 +3017,7 @@
       "open: Spike Minigame Master: Get a score of 13 in the spike minigame. Remember to say 'If u love me let me go'",
       "open: Minecart Master: Get a score of 103+ in the Mining Minigame, beating the developers highscore!",
       "open: Choppin' to the Beat: Get a score of 141+ in the Choppin' Minigame, beating the developers highscore!",
-      "+190 more open"
+      "+189 more open"
      ],
      "src": "syscheck:achievements",
      "live": true,
@@ -2943,7 +3046,7 @@
    ],
    "park": {
     "text": "Park AFK: Death Note Super CHOW maps",
-    "why": "Law 2, only he does this: Super CHOWs only count on him (cooking speed 1.1x each). Until: Eggroll at Sushi Perimeter: 37M kills left (37 of 40 Super CHOWs)",
+    "why": "Law 2, only he does this: Super CHOWs only count on him (cooking speed 1.1x each). Until: Eggroll at Sushi Perimeter: 37M kills left (39 of 40 Super CHOWs)",
     "src": "afk.py:law"
    }
   },
@@ -2979,15 +3082,18 @@
     {
      "sec": "Claim ready stuff",
      "rank": 1,
-     "text": "Ready to claim (16): do these before AFK (8 unowned, given to the lightest load)",
+     "text": "Ready to claim (19): do these before AFK (11 unowned, given to the lightest load)",
      "why": "ready now, sitting idle until claimed",
      "subs": [
+      "daily crystals: 8",
       "free companion: ready",
       "mini bosses (1): Dilapidated Slush",
-      "gems from bosses: 144",
+      "random events: ready",
+      "gems from bosses: 150",
       "tasks ready to claim in world 0, 1, 2, 3",
-      "forge empty slots: 3",
-      "post office: 1 daily shipments to send",
+      "forge empty slots: 10",
+      "post office: 6 daily shipments to send",
+      "weekly bosses daily: ready",
       "beanstalk ready to plant (2): Golden Nomwich, Golden Saltwater Taffy",
       "legend talents cheaper masterclass upgrades: 32 available",
       "anvil unspent points: 5",
@@ -3039,7 +3145,7 @@
      "text": "Golden food: 0 golden on (none). Equip more golden food for fighting",
      "why": "golden food is never eaten and works all the time; the bigger stack, the bigger the bonus (which effect fits = my read)",
      "subs": [
-      "take Golden Nomwich from storage (5.68M, BaseDamage)",
+      "take Golden Nomwich from storage (5.69M, BaseDamage)",
       "take Golden Nigiri from storage (3.58M, ClassEXP)",
       "take Golden Grilled Cheese Nomwich from storage (279K, AllStat)",
       "take Golden Plop from storage (7.24K, )",
@@ -3080,7 +3186,7 @@
      "text": "Worship: lowest worship level on the account, sit at a totem for a few hours to catch up (my read)",
      "why": "charge and souls keep worship moving",
      "subs": [
-      "Worship level 70, charge full in 3d 3h"
+      "Worship level 70, charge full in 1d 16h"
      ],
      "src": "plan.py:daily",
      "live": true,
@@ -3104,9 +3210,9 @@
      "text": "Dancing Coral (Barnacle Curb, right side platform): level these when you have the coral",
      "why": "raises shrine caps; Vibrant Coral is +5% POW",
      "subs": [
-      "Reef Coral level 235: +2% Daily Reef Coral",
-      "Vibrant Coral level 225: +5% Spelunking POW",
-      "Glowing Coral level 241: +3% Spelunking Amber gain"
+      "Reef Coral level 236: +2% Daily Reef Coral",
+      "Vibrant Coral level 227: +5% Spelunking POW",
+      "Glowing Coral level 244: +3% Spelunking Amber gain"
      ],
      "src": "plan.py:daily",
      "live": true,
@@ -3115,7 +3221,7 @@
     {
      "sec": "W7",
      "rank": 9,
-     "text": "Minehead: 3 / 3 tries left today, 9 / 32 opponents beaten, 588.03 currency",
+     "text": "Minehead: 3 / 3 tries left today, 9 / 32 opponents beaten, 2.17K currency",
      "why": "W7 progress",
      "subs": [
       "affordable: Boosts your base damage in the classic game of Depth Charge (136.91)",
@@ -3160,10 +3266,10 @@
     {
      "sec": "Points to spend",
      "rank": 11,
-     "text": "Talent books: perfect checkout = 2 a day on this character (60 books in the library now)",
+     "text": "Talent books: perfect checkout = 2 a day on this character (73 books in the library now)",
      "why": "unspent points do nothing",
      "subs": [
-      "sub-200 bumps (book lifts these the most): Fist Of Rage 130 -> 678, Quickness Boots 130 -> 690, Book Of The Wise 130 -> 672"
+      "sub-200 bumps (book lifts these the most): Fist Of Rage 130 -> 678, Quickness Boots 130 -> 442, Book Of The Wise 130 -> 400"
      ],
      "src": "syscheck:talent_books",
      "live": true,
@@ -3246,7 +3352,7 @@
    ],
    "park": {
     "text": "Park AFK: W7 Spelunking cave 1 (Fearful Tunnel)",
-    "why": "main goal is Spelunking. Why this cave: level 1: cave 1 is the deepest he runs well (my read). Until: Chapter 1: % Faster Spelunking Speed 1.42/66; cave 1 best depth 32",
+    "why": "main goal is Spelunking. Why this cave: level 1: cave 1 is the deepest he runs well (my read). Until: Chapter 1: % Faster Spelunking Speed 1.42/66; cave 1 best depth 33",
     "src": "afk.py:law"
    }
   }

@@ -1,11 +1,11 @@
 {
- "snapshot": "20261129T2321",
+ "snapshot": "20261130T1316",
  "souls": {
-  "Forest Soul": 244127923,
-  "Dune Soul": 10341942,
+  "Forest Soul": 327822443,
+  "Dune Soul": 10147388,
   "Rooted Soul": 3199916,
-  "Frigid Soul": 1381399,
-  "Squishy Soul": 784913
+  "Frigid Soul": 1040599,
+  "Squishy Soul": 3278873
  },
  "prayers": [
   {
@@ -294,7 +294,7 @@
    "unlock": "Wave 21 in Clash of Cans",
    "wave_need": 21,
    "totem": "Clash of Cans",
-   "wave_now": 70,
+   "wave_now": 140,
    "locked": false
   },
   {
@@ -311,25 +311,25 @@
    "unlock": "Wave 51 in Clash of Cans",
    "wave_need": 51,
    "totem": "Clash of Cans",
-   "wave_now": 70,
+   "wave_now": 140,
    "locked": false
   },
   {
    "name": "Glitterbug",
-   "lv": 0,
+   "lv": 1,
    "max": 30,
    "maxed": false,
    "bonus": "+{% chance for Giant Mobs to summon 2 Crystal Mobs",
    "curse": "Giant Mobs are {% less likely to spawn.",
    "equipped_by": [],
    "to_max": null,
-   "next": 7000,
+   "next": 40040,
    "soul": "Squishy Soul",
    "unlock": "Wave 131 in Clash of Cans",
    "wave_need": 131,
    "totem": "Clash of Cans",
-   "wave_now": 70,
-   "locked": true
+   "wave_now": 140,
+   "locked": false
   }
  ],
  "tasks": {
@@ -413,29 +413,42 @@
    {
     "item": "Beefy For Real 25/40",
     "currency": "Frigid Soul",
-    "balance": 1381399,
+    "balance": 1040599,
     "cost": 2158358,
     "gain_pct": null,
     "stat": "+{% Total Damage",
     "weight": 1,
     "note": "AutoReview 25 -> 40",
-    "share": 1.5624435807467647,
+    "share": 2.0741496003743998,
     "afford": false,
     "score": null
    }
   ],
   "Squishy Soul": [
    {
+    "item": "Glitterbug 1/30",
+    "currency": "Squishy Soul",
+    "balance": 3278873,
+    "cost": 40040,
+    "gain_pct": null,
+    "stat": "+{% chance for Giant Mobs to summon 2 Cr",
+    "weight": 1,
+    "note": "AutoReview 1 -> 25",
+    "share": 0.0122115129192256,
+    "afford": true,
+    "score": null
+   },
+   {
     "item": "Balance of Proficiency 29/50",
     "currency": "Squishy Soul",
-    "balance": 784913,
+    "balance": 3278873,
     "cost": 829512,
     "gain_pct": null,
     "stat": "+{% Skill EXP Gain",
     "weight": 1,
     "note": "",
-    "share": 1.0568203100216202,
-    "afford": false,
+    "share": 0.25298692569062603,
+    "afford": true,
     "score": null
    }
   ]
@@ -452,14 +465,14 @@
    "Situational Prayers you may consider leveling"
   ],
   "Glitterbug": [
-   "0",
+   "1",
    "25",
    "Situational Prayers you may consider leveling"
   ]
  },
  "gold_relic": [
-  0,
+  1,
   140,
-  1.0
+  1.07
  ]
 }

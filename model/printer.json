@@ -1,5 +1,5 @@
 {
- "snapshot": "20261129T2321",
+ "snapshot": "20261130T1316",
  "per_char": {
   "Autiszemo": {
    "samples": [
@@ -128,8 +128,8 @@
    ],
    "printing": [
     [
-     "Copper Ore",
-     1304082171.38939
+     "Iron Ore",
+     714262962.308138
     ],
     [
      "Godshard Ore",
@@ -260,8 +260,8 @@
    ],
    "printing": [
     [
-     "Void Ore",
-     72013288.6537443
+     "Dreadlo Ore",
+     18073923.4268221
     ],
     [
      "Prehistrium Ore",
@@ -356,21 +356,21 @@
    "frac": 0.7
   },
   {
-   "label": "Compass: Nomadic-3: Moon of Print: 1.35x (17/100 days)",
-   "cur": "17",
+   "label": "Compass: Nomadic-3: Moon of Print: 1.37x (18/100 days)",
+   "cur": "18",
    "goal": "100",
-   "frac": 0.17
+   "frac": 0.18
+  },
+  {
+   "label": "Sailing: Level 6 Gold Relic:1.07x (1/140 days)",
+   "cur": "1",
+   "goal": "140",
+   "frac": 0.01
   },
   {
    "label": "Arcade Bonus 5: +0/8.04% Sample Size",
    "cur": "0",
    "goal": "101",
-   "frac": 0.0
-  },
-  {
-   "label": "Sailing: Level 6 Gold Relic:1.00x (0/140 days)",
-   "cur": "0",
-   "goal": "140",
    "frac": 0.0
   },
   {
@@ -393,53 +393,53 @@
   }
  ],
  "needs": {
-  "Plasma Barrel": "runs out in 0.0 days",
-  "Bullseye Statue": "runs out in 0.0 days",
-  "Power Statue": "runs out in 0.0 days",
-  "Beholder Statue": "runs out in 0.0 days",
-  "Lumberbob Statue": "runs out in 0.0 days",
-  "Mining Statue": "runs out in 0.0 days",
-  "Speed Statue": "runs out in 0.0 days",
-  "Feasty Statue": "runs out in 0.0 days",
+  "Essence Statue": "runs out in 0.0 days",
+  "Starfire Ore": "runs out in 0.0 days",
+  "Oceanman Statue": "runs out in 0.0 days",
+  "Magma Barrel": "runs out in 0.0 days",
+  "Lustre Ore": "runs out in 0.0 days",
+  "Stealth Statue": "runs out in 0.0 days",
+  "Anvil Statue": "runs out in 0.0 days",
+  "Ol Reliable Statue": "runs out in 0.0 days",
+  "Thicc Skin Statue": "runs out in 0.0 days",
   "Health Statue": "runs out in 0.0 days",
-  "Stacked Rice Cake": "runs out in 0.0 days",
-  "Hampter": "runs out in 0.0 days",
-  "Pearler Shell": "runs out in 0.1 days",
-  "Leafy Branch": "runs out in 0.1 days",
-  "Oozie Soul": "runs out in 0.4 days",
-  "Squishy Soul": "runs out in 0.4 days",
-  "Rooted Soul": "runs out in 0.4 days",
-  "Godshard Bar": "runs out in 0.5 days",
-  "Frigid Soul": "runs out in 0.6 days",
-  "Seaweed Logs": "runs out in 0.7 days",
-  "Platinum Ore": "runs out in 0.9 days",
-  "Glass Shard": "runs out in 0.9 days",
-  "Dream Particulate": "runs out in 1.3 days",
-  "Thingymabob": "runs out in 3.3 days",
-  "Caulifish": "runs out in 3.4 days",
-  "Dark Lantern": "runs out in 4.3 days",
+  "Feasty Statue": "runs out in 0.0 days",
+  "Speed Statue": "runs out in 0.0 days",
+  "Beholder Statue": "runs out in 0.0 days",
+  "Mining Statue": "runs out in 0.0 days",
+  "Lumberbob Statue": "runs out in 0.0 days",
+  "Power Statue": "runs out in 0.0 days",
+  "Marble Ore": "runs out in 0.0 days",
+  "Earl Tail": "runs out in 0.0 days",
+  "EhExPee Statue": "runs out in 0.0 days",
+  "Copper Bar": "runs out in 0.1 days",
+  "Compost Statue": "runs out in 0.2 days",
+  "Exp Book Statue": "runs out in 0.2 days",
+  "Cauldron Statue": "runs out in 0.6 days",
+  "Platinum Ore": "runs out in 1.3 days",
+  "Bullseye Statue": "runs out in 1.7 days",
   "Tangled Cords": "Dream of Ironfish 68 -> 70 (exact cost: check bubble cost)",
   "Void Bar": "ran out before (Zack); construction/printer use",
-  "Copper Bar": "Barium Mixture 12 -> 13 needs 1B Copper Bars (Toolbox map finding)",
   "Icing Ironbite": "Potion Stamp next max raise needs 2.92e+05 (have 2.91e+05)",
   "Jungle Logs": "Lil' Mining Baggy Stamp next max raise needs 1.93e+09 (have 1.05e+09)",
   "Carrot Cube": "Choppin' Bag Stamp next max raise needs 1.93e+09 (have 2.02e+08)",
+  "Glass Shard": "Mason Jar Stamp next max raise needs 1.16e+05 (have 6.07e+03)",
   "Dust Mote": "Multitool Stamp next max raise needs 2.57e+10 (have 1.01e+09)",
   "Cramped Material Pouch": "Matty Bag Stamp next max raise needs 203 (have 0)"
  },
  "swaps": [
   {
    "char": "Autistomatic",
-   "from": "Void Ore",
+   "from": "Dreadlo Ore",
    "to": "Platinum Ore",
    "sample": 179750816.580817,
-   "why": "runs out in 0.9 days"
+   "why": "runs out in 1.3 days"
   }
  ],
  "gold_relic": [
-  0,
+  1,
   140,
-  1.0
+  1.07
  ],
  "x1": {
   "Supreme Wiring (event shop)": [
@@ -451,7 +451,7 @@
    20
   ],
   "Moon of Print (compass)": [
-   17,
+   18,
    100
   ]
  },

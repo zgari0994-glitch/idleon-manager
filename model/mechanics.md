@@ -1,4 +1,4 @@
-# Mechanics layer · game save 2026-11-29 06:21 PM ET
+# Mechanics layer · game save 2026-11-30 08:16 AM ET
 
 Rule-changers and account-wide buffs you own. Facts from the save; sources for missing items added separately.
 
@@ -102,17 +102,17 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 
 ## Kill-count talents
 - Archlord of the Pirates (Drop Rate and Class EXP): 6209 kills, value 16.56. Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day
-- King of the Remembered (Printer Output): 2962529 kills, value 23.1. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
-- Wormhole Emperor (Damage): 571654 kills, value 5.47. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
+- King of the Remembered (Printer Output): 2962584 kills, value 23.01. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
+- Wormhole Emperor (Damage): 571654 kills, value 5.4. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
 
 ## Family bonuses (top level of each class, account-wide)
-- Journeyman 902; Maestro 902; Voidwalker 902; Warrior 972; Barbarian 972; Squire 927; Blood Berserker 972; Death Bringer 972; Divine Knight 927; Royal Guardian 927; Archer 935; Bowman 903; Hunter 935; Siege Breaker 903; Wind Walker 935; Beast Master 935; Mage 923; Wizard 914; Shaman 923; Elemental Sorcerer 914; Bubonic Conjuror 923; Arcane Cultist 923
+- Journeyman 904; Maestro 904; Voidwalker 904; Warrior 976; Barbarian 976; Squire 936; Blood Berserker 976; Death Bringer 976; Divine Knight 936; Royal Guardian 936; Archer 961; Bowman 921; Hunter 961; Siege Breaker 921; Wind Walker 961; Beast Master 961; Mage 948; Wizard 948; Shaman 946; Elemental Sorcerer 948; Bubonic Conjuror 946; Arcane Cultist 946
 
 ## Divinity blessings
 - Snehebatu None; Arctis None; Nobisect None; Harriep None; Goharut None; Omniphau None; Purrmep None; Flutterbis None; Kattlekruk None; Bagur None
 
-## Achievements: 216 done, 52 open
-- Open: Hitting the Mark, Minecart Maniac, Spike Minigame Master, Minecart Master, Choppin' to the Beat, Decked Out in Gold, Two-Time Savior, What a View!, Seriousleaf-ast!, Heyo!, Golden Fly, Wassup Yo!, Fishing Finesse, Catching Coronation, A Fish Too Far, Monocle No More, Threadin' the Needle, Two Desserts!, WAAAAAAAHH!, Fish Aint Biting, Wazzzzam!, Just Passing By, Good Times Roll, Giant Slayer, There Can Be Only 1, Knock on Wood, Sepia Vision, A Most Nice Sale, Kingpin Defeated, Capitalist Win, Matrix Wickermen, Lv. 5 Nothing, I LOVE These Mobs, Hunned Times a Day, Space Party!!!, Soda Poisoning, The True Pirate, The True Emperor, Maple Logger, No Krakens? ):, POiNG Champion, Chemical Collector, Perfect Trade Deal, Legendary Flag, Legendary Wormhole, Sneaky Stealing, Hug from Timmy, That's MY Crown, Leet Lanterns, Legumulucky, Yellow Belt, Penta Defence
+## Achievements: 217 done, 51 open
+- Open: Hitting the Mark, Minecart Maniac, Spike Minigame Master, Minecart Master, Choppin' to the Beat, Decked Out in Gold, Two-Time Savior, What a View!, Seriousleaf-ast!, Heyo!, Golden Fly, Wassup Yo!, Fishing Finesse, Catching Coronation, A Fish Too Far, Monocle No More, Threadin' the Needle, Two Desserts!, WAAAAAAAHH!, Fish Aint Biting, Wazzzzam!, Just Passing By, Good Times Roll, Giant Slayer, There Can Be Only 1, Knock on Wood, Sepia Vision, A Most Nice Sale, Kingpin Defeated, Capitalist Win, Matrix Wickermen, Lv. 5 Nothing, I LOVE These Mobs, Hunned Times a Day, Space Party!!!, The True Pirate, The True Emperor, Maple Logger, No Krakens? ):, POiNG Champion, Chemical Collector, Perfect Trade Deal, Legendary Flag, Legendary Wormhole, Sneaky Stealing, Hug from Timmy, That's MY Crown, Leet Lanterns, Legumulucky, Yellow Belt, Penta Defence
 
 ## Cosmetics with stats
 - Hats on rack: 41
