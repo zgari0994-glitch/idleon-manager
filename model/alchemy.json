@@ -1,5 +1,5 @@
 {
- "snapshot": "20261130T1316",
+ "snapshot": "20261201T1300",
  "seats": {
   "Autiszemo": "Purple",
   "Autistocat": "Orange",
@@ -9,11 +9,11 @@
   "Autistacular": "Orange",
   "Autistotle": "Purple",
   "Autistomatic": "Yellow",
-  "Autistronaut": "Loot Pile",
+  "Autistronaut": "Pea Pod",
   "Autistopher": "Orange",
-  "Autistachio": "Loot Pile"
+  "Autistachio": "Pea Pod"
  },
- "sigil_speed": 236.31577797670647,
+ "sigil_speed": 237.22011091363638,
  "sigils": [
   {
    "name": "Big Muscle",
@@ -70,7 +70,7 @@
    "state": "Unlocked",
    "cur": 52.9543884687244,
    "goal": 1250,
-   "hours_1char": 5.1,
+   "hours_1char": 5.0,
    "charging": false,
    "desc": "Boosts Mana Regeneration by +{% both inside and outside of dungeon",
    "next_gives": null
@@ -80,7 +80,7 @@
    "state": "Unlocked",
    "cur": 24.2180196878523,
    "goal": 2500,
-   "hours_1char": 10.5,
+   "hours_1char": 10.4,
    "charging": false,
    "desc": "Decreases the cost of upgrading stamp MAX LEVELS by -{%",
    "next_gives": null
@@ -100,7 +100,7 @@
    "state": "Unlocked",
    "cur": 165.031066454853,
    "goal": 7000,
-   "hours_1char": 28.9,
+   "hours_1char": 28.8,
    "charging": false,
    "desc": "Boosts defence by nothing. Also gives +{% Class EXP",
    "next_gives": null
@@ -110,7 +110,7 @@
    "state": "Unlocked",
    "cur": 25.8741691976112,
    "goal": 10000,
-   "hours_1char": 42.2,
+   "hours_1char": 42.0,
    "charging": false,
    "desc": "Gives +{ Star Talent points to spend as you wish",
    "next_gives": null
@@ -120,7 +120,7 @@
    "state": "Boosted",
    "cur": 13738.9362997967,
    "goal": 320000,
-   "hours_1char": 1296.0,
+   "hours_1char": 1291.0,
    "charging": false,
    "desc": "Increases the speed of refinery cycles by +{%",
    "next_gives": null
@@ -130,7 +130,7 @@
    "state": "Unlocked",
    "cur": 3396.65837415868,
    "goal": 14000,
-   "hours_1char": 44.9,
+   "hours_1char": 44.7,
    "charging": false,
    "desc": "Boosts drop rate by +{%",
    "next_gives": null
@@ -138,10 +138,10 @@
   {
    "name": "Pea Pod",
    "state": "Boosted",
-   "cur": 74214.1976927023,
+   "cur": 121574.51279314376,
    "goal": 420000,
-   "hours_1char": 1463.2,
-   "charging": false,
+   "hours_1char": 1258.0,
+   "charging": true,
    "desc": "All sigils charge {% faster than normal",
    "next_gives": null
   },
@@ -150,7 +150,7 @@
    "state": "Unlocked",
    "cur": 313.901154366412,
    "goal": 25000,
-   "hours_1char": 104.5,
+   "hours_1char": 104.1,
    "charging": false,
    "desc": "Boosts movement speed by +{% if under 175%",
    "next_gives": null
@@ -160,7 +160,7 @@
    "state": "Unlocked",
    "cur": 340.130573581626,
    "goal": 33000,
-   "hours_1char": 138.2,
+   "hours_1char": 137.7,
    "charging": false,
    "desc": "Boosts the bonus of all golden food by +{%",
    "next_gives": null
@@ -170,7 +170,7 @@
    "state": "Unlocked",
    "cur": 453.228310143282,
    "goal": 42000,
-   "hours_1char": 175.8,
+   "hours_1char": 175.1,
    "charging": false,
    "desc": "Boosts VIP Membership in the library by +{%",
    "next_gives": null
@@ -180,7 +180,7 @@
    "state": "Unlocked",
    "cur": 277.326988137133,
    "goal": 50000,
-   "hours_1char": 210.4,
+   "hours_1char": 209.6,
    "charging": false,
    "desc": "Boosts all Skill AFK gain rates by +{%",
    "next_gives": null
@@ -190,7 +190,7 @@
    "state": "Unlocked",
    "cur": 394.04724499696,
    "goal": 60000,
-   "hours_1char": 252.2,
+   "hours_1char": 251.3,
    "charging": false,
    "desc": "Boosts weapon power by +{",
    "next_gives": null
@@ -200,7 +200,7 @@
    "state": "Unlocked",
    "cur": 8538.76772679136,
    "goal": 70000,
-   "hours_1char": 260.1,
+   "hours_1char": 259.1,
    "charging": false,
    "desc": "Decreases the cost of all kitchen upgrades by -{%",
    "next_gives": null
@@ -210,7 +210,7 @@
    "state": "Unlocked",
    "cur": 4465.14568053994,
    "goal": 80000,
-   "hours_1char": 319.6,
+   "hours_1char": 318.4,
    "charging": false,
    "desc": "Boosts Lab EXP gain by +{%",
    "next_gives": null
@@ -220,37 +220,37 @@
    "state": "Unlocked",
    "cur": 12755.8639371014,
    "goal": 120000,
-   "hours_1char": 453.8,
+   "hours_1char": 452.1,
    "charging": false,
    "desc": "Boosts the regeneration rate of all alchemy liquids by +{%",
    "next_gives": null
   },
   {
    "name": "Loot Pile",
-   "state": "Undiscovered",
-   "cur": 27501.827333159283,
-   "goal": 23000,
-   "hours_1char": 0.0,
-   "charging": true,
+   "state": "Unlocked",
+   "cur": 12878.541329594,
+   "goal": 160000,
+   "hours_1char": 620.2,
+   "charging": false,
    "desc": "All sailing treasure chests give +{% more treasure!",
    "next_gives": null
   },
   {
    "name": "Div Spiral",
-   "state": "Undiscovered",
-   "cur": 0,
-   "goal": 26000,
-   "hours_1char": 110.0,
+   "state": "Unlocked",
+   "cur": 19030.332775291397,
+   "goal": 200000,
+   "hours_1char": 762.9,
    "charging": false,
    "desc": "Boosts Divinity EXP gain by +{%",
    "next_gives": null
   },
   {
    "name": "Cool Coin",
-   "state": "Undiscovered",
-   "cur": 0,
-   "goal": 30000,
-   "hours_1char": 126.9,
+   "state": "Unlocked",
+   "cur": 10762.509407640715,
+   "goal": 250000,
+   "hours_1char": 1008.5,
    "charging": false,
    "desc": "Boosts Jade Coin gain in Sneaking by +{%",
    "next_gives": null
@@ -266,20 +266,20 @@
  },
  "vials_next": [],
  "bubble_targets": [
-  "Slabi Orefish 86 -> 540",
-  "Slabi Strength 77 -> 540",
-  "Stronk Tools 632 -> 1330",
-  "Dream Of Ironfish 534 -> 570",
-  "Slabi Orefish 86 -> 1140",
-  "Slabi Strength 77 -> 1140",
+  "Slabi Orefish 90 -> 540",
+  "Slabi Strength 80 -> 540",
+  "Stronk Tools 899 -> 1330",
+  "Slabi Orefish 90 -> 1140",
+  "Slabi Strength 80 -> 1140",
   "Tome Strength 757 -> 1140",
-  "Roid Ragin 2943 -> 10000",
+  "Roid Ragin 2967 -> 10000",
   "Warriors Rule (Printing!) 953 -> 4950",
   "Hearty Diggy (Printing!) 905 -> 9900",
-  "Stronk Tools 632 -> 6930",
+  "Stronk Tools 899 -> 6930",
   "Multorange 571 -> 2970",
-  "Dream Of Ironfish 534 -> 2970",
-  "Slabi Orefish 86 -> 5940"
+  "Dream Of Ironfish 572 -> 2970",
+  "Slabi Orefish 90 -> 5940",
+  "Slabi Strength 80 -> 5940"
  ],
  "sigil_tier2": []
 }

@@ -1,0 +1,519 @@
+{
+ "module": "prayers",
+ "systems": [
+  "prayers"
+ ],
+ "ok": true,
+ "card_lines": [
+  "Print day: Royal Sampler only comes off by clearing samples, so it waits for print day. Pulse uses statue week; Gold Relic is at 2 of 140 days.",
+  "Griffy before print day: book talents first, and the Royal Sampler EXP hit is smaller than it looks.",
+  "Set each character's prayers to what they're doing today, the cards show each one."
+ ],
+ "char_lines": {
+  "Autiszemo": [
+   "Prayers on: Midas Minded, Skilled Dimwit, The Royal Sampler.",
+   "Midas Minded / Big Brain Time: drop rate / class EXP when you overkill the map (curse raises mob HP).",
+   "Leave Royal Sampler on until print day."
+  ],
+  "Autistocat": [
+   "Prayers on: Big Brain Time, Skilled Dimwit, The Royal Sampler.",
+   "giant-monster prayers: remove before the weekly reset so giant-kill quests still count.",
+   "Leave Royal Sampler on until print day."
+  ],
+  "Autisticles": [
+   "Prayers on: Skilled Dimwit, The Royal Sampler.",
+   "Midas Minded / Big Brain Time: drop rate / class EXP when you overkill the map (curse raises mob HP).",
+   "Leave Royal Sampler on until print day."
+  ],
+  "Autistastic": [
+   "Prayers on: Skilled Dimwit, The Royal Sampler, Vacuous Tissue.",
+   "giant-monster prayers: remove before the weekly reset so giant-kill quests still count.",
+   "Leave Royal Sampler on until print day."
+  ],
+  "Autistabish": [
+   "Prayers on: Skilled Dimwit, The Royal Sampler, Balance of Pain.",
+   "Unending Energy: +Class & Skill EXP, but AFK caps at 10h: only when you claim within 10h.",
+   "Leave Royal Sampler on until print day."
+  ],
+  "Autistacular": [
+   "Prayers on: The Royal Sampler, Shiny Snitch, Skilled Dimwit.",
+   "Skilled Dimwit + Unending Energy: equip while PLACING traps, unequip after (snapshotted).",
+   "Shiny Snitch: only while trapping (bundles of shiny critters; curse lowers shiny chance).",
+   "giant-monster prayers: remove before the weekly reset so giant-kill quests still count.",
+   "Midas Minded / Big Brain Time: drop rate / class EXP when you overkill the map (curse raises mob HP).",
+   "Skilled Dimwit doesn't fit a fighting job, swap it.",
+   "Leave Royal Sampler on until print day."
+  ],
+  "Autistotle": [
+   "Prayers on: The Royal Sampler, Skilled Dimwit.",
+   "Midas Minded / Big Brain Time: drop rate / class EXP when you overkill the map (curse raises mob HP).",
+   "Leave Royal Sampler on until print day."
+  ],
+  "Autistomatic": [
+   "Prayers on: Skilled Dimwit, The Royal Sampler.",
+   "Midas Minded / Big Brain Time: drop rate / class EXP when you overkill the map (curse raises mob HP).",
+   "Leave Royal Sampler on until print day."
+  ],
+  "Autistronaut": [
+   "Prayers on: The Royal Sampler, Skilled Dimwit.",
+   "Leave Royal Sampler on until print day."
+  ],
+  "Autistopher": [
+   "Prayers on: Skilled Dimwit, Balance of Precision, The Royal Sampler.",
+   "Midas Minded / Big Brain Time: drop rate / class EXP when you overkill the map (curse raises mob HP).",
+   "Leave Royal Sampler on until print day."
+  ],
+  "Autistachio": [
+   "Prayers on: none.",
+   "Skilled Dimwit + Unending Energy: equip while PLACING traps, unequip after (snapshotted).",
+   "Shiny Snitch: only while trapping (bundles of shiny critters; curse lowers shiny chance)."
+  ]
+ },
+ "routed": {},
+ "build": {
+  "snapshot": "20261201T1300",
+  "souls": {
+   "Forest Soul": 327822443,
+   "Dune Soul": 9909936,
+   "Rooted Soul": 7246931,
+   "Frigid Soul": 1197640,
+   "Squishy Soul": 133130554
+  },
+  "prayers": [
+   {
+    "name": "Big Brain Time",
+    "lv": 50,
+    "max": 50,
+    "maxed": true,
+    "bonus": "+{% Class EXP",
+    "curse": "+{% Max HP for all monsters",
+    "equipped_by": [],
+    "to_max": null,
+    "next": 836337,
+    "soul": "Forest Soul",
+    "unlock": "Wave 10 in Goblin Gorefest",
+    "wave_need": 10,
+    "totem": "Goblin Gorefest",
+    "wave_now": 190,
+    "locked": false
+   },
+   {
+    "name": "Skilled Dimwit",
+    "lv": 50,
+    "max": 50,
+    "maxed": true,
+    "bonus": "+{% Skill Efficiency",
+    "curse": "-{% Skill EXP Gain",
+    "equipped_by": [],
+    "to_max": null,
+    "next": 2632001,
+    "soul": "Forest Soul",
+    "unlock": "Wave 25 in Goblin Gorefest",
+    "wave_need": 25,
+    "totem": "Goblin Gorefest",
+    "wave_now": 190,
+    "locked": false
+   },
+   {
+    "name": "Unending Energy",
+    "lv": 50,
+    "max": 50,
+    "maxed": true,
+    "bonus": "+{% Class and Skill EXP",
+    "curse": "Max AFK time is now 10 hours. Use with caution",
+    "equipped_by": [],
+    "to_max": null,
+    "next": 5509983,
+    "soul": "Forest Soul",
+    "unlock": "Wave 51 in Goblin Gorefest",
+    "wave_need": 51,
+    "totem": "Goblin Gorefest",
+    "wave_now": 190,
+    "locked": false
+   },
+   {
+    "name": "Shiny Snitch",
+    "lv": 50,
+    "max": 50,
+    "maxed": true,
+    "bonus": "Shiny Critters drop in bundles of { instead of 1.",
+    "curse": "Your Shiny chance is now x{ lower.",
+    "equipped_by": [],
+    "to_max": null,
+    "next": 9593275,
+    "soul": "Forest Soul",
+    "unlock": "Wave 81 in Goblin Gorefest",
+    "wave_need": 81,
+    "totem": "Goblin Gorefest",
+    "wave_now": 190,
+    "locked": false
+   },
+   {
+    "name": "Zerg Rushogen",
+    "lv": 20,
+    "max": 20,
+    "maxed": true,
+    "bonus": "+{% AFK Gain Rate",
+    "curse": "-{% Carry Capacity",
+    "equipped_by": [],
+    "to_max": null,
+    "next": 410517,
+    "soul": "Forest Soul",
+    "unlock": "Wave 121 in Goblin Gorefest",
+    "wave_need": 121,
+    "totem": "Goblin Gorefest",
+    "wave_now": 190,
+    "locked": false
+   },
+   {
+    "name": "Tachion of the Titans",
+    "lv": 2,
+    "max": 2,
+    "maxed": true,
+    "bonus": "Giant Monsters can now spawn on Monster Kill",
+    "curse": "Giant Monsters can now spawn...",
+    "equipped_by": [],
+    "to_max": null,
+    "next": 940,
+    "soul": "Dune Soul",
+    "unlock": "Wave 11 in Wakawaka War",
+    "wave_need": 11,
+    "totem": "Wakawaka War",
+    "wave_now": 161,
+    "locked": false
+   },
+   {
+    "name": "Balance of Precision",
+    "lv": 50,
+    "max": 50,
+    "maxed": true,
+    "bonus": "+{% Total Accuracy",
+    "curse": "-{% Total Damage",
+    "equipped_by": [],
+    "to_max": null,
+    "next": 2705795,
+    "soul": "Dune Soul",
+    "unlock": "Wave 31 in Wakawaka War",
+    "wave_need": 31,
+    "totem": "Wakawaka War",
+    "wave_now": 161,
+    "locked": false
+   },
+   {
+    "name": "Midas Minded",
+    "lv": 50,
+    "max": 50,
+    "maxed": true,
+    "bonus": "+{% Drop Rate",
+    "curse": "+{% Max HP for all monsters",
+    "equipped_by": [],
+    "to_max": null,
+    "next": 7863206,
+    "soul": "Dune Soul",
+    "unlock": "Wave 71 in Wakawaka War",
+    "wave_need": 71,
+    "totem": "Wakawaka War",
+    "wave_now": 161,
+    "locked": false
+   },
+   {
+    "name": "Jawbreaker",
+    "lv": 50,
+    "max": 50,
+    "maxed": true,
+    "bonus": "+{% Coins from Monsters",
+    "curse": "+{% Max HP for all monsters",
+    "equipped_by": [],
+    "to_max": null,
+    "next": 17464680,
+    "soul": "Dune Soul",
+    "unlock": "Wave 101 in Wakawaka War",
+    "wave_need": 101,
+    "totem": "Wakawaka War",
+    "wave_now": 161,
+    "locked": false
+   },
+   {
+    "name": "The Royal Sampler",
+    "lv": 20,
+    "max": 20,
+    "maxed": true,
+    "bonus": "+{% 3d Printer Sample Size",
+    "curse": "-{% All Exp Gain. Remove all samples to Unequip.",
+    "equipped_by": [],
+    "to_max": null,
+    "next": 255929,
+    "soul": "Rooted Soul",
+    "unlock": "Wave 21 in Acorn Assault",
+    "wave_need": 21,
+    "totem": "Acorn Assault",
+    "wave_now": 170,
+    "locked": false
+   },
+   {
+    "name": "Antifun Spirit",
+    "lv": 10,
+    "max": 10,
+    "maxed": true,
+    "bonus": "+{% Minigame Reward Multi",
+    "curse": "Minigames cost { plays per attempt.",
+    "equipped_by": [],
+    "to_max": null,
+    "next": 16918,
+    "soul": "Rooted Soul",
+    "unlock": "Wave 41 in Acorn Assault",
+    "wave_need": 41,
+    "totem": "Acorn Assault",
+    "wave_now": 170,
+    "locked": false
+   },
+   {
+    "name": "Circular Criticals",
+    "lv": 20,
+    "max": 20,
+    "maxed": true,
+    "bonus": "+{% Critical Hit Chance",
+    "curse": "-{% Critical Damage",
+    "equipped_by": [],
+    "to_max": null,
+    "next": 350308,
+    "soul": "Rooted Soul",
+    "unlock": "Wave 71 in Acorn Assault",
+    "wave_need": 71,
+    "totem": "Acorn Assault",
+    "wave_now": 170,
+    "locked": false
+   },
+   {
+    "name": "Ruck Sack",
+    "lv": 38,
+    "max": 50,
+    "maxed": false,
+    "bonus": "+{% Carry Capacity",
+    "curse": "-{% AFK Gain Rate",
+    "equipped_by": [],
+    "to_max": null,
+    "next": 11705655,
+    "soul": "Rooted Soul",
+    "unlock": "Wave 111 in Acorn Assault",
+    "wave_need": 111,
+    "totem": "Acorn Assault",
+    "wave_now": 170,
+    "locked": false
+   },
+   {
+    "name": "Fibers of Absence",
+    "lv": 50,
+    "max": 50,
+    "maxed": true,
+    "bonus": "+{% Kills for Deathnote and opening portals",
+    "curse": "-{% Total Damage",
+    "equipped_by": [],
+    "to_max": null,
+    "next": 1369296,
+    "soul": "Frigid Soul",
+    "unlock": "Wave 21 in Frosty Firefight",
+    "wave_need": 21,
+    "totem": "Frosty Firefight",
+    "wave_now": 170,
+    "locked": false
+   },
+   {
+    "name": "Vacuous Tissue",
+    "lv": 1,
+    "max": 1,
+    "maxed": true,
+    "bonus": "+100% Dungeon Credits and Flurbos",
+    "curse": "Use 2x Dungeon Passes per run.",
+    "equipped_by": [],
+    "to_max": null,
+    "next": 56,
+    "soul": "Frigid Soul",
+    "unlock": "Wave 51 in Frosty Firefight",
+    "wave_need": 51,
+    "totem": "Frosty Firefight",
+    "wave_now": 170,
+    "locked": false
+   },
+   {
+    "name": "Beefy For Real",
+    "lv": 29,
+    "max": 40,
+    "maxed": false,
+    "bonus": "+{% Total Damage",
+    "curse": "-{% Total Defence and Accuracy",
+    "equipped_by": [],
+    "to_max": null,
+    "next": 3927470,
+    "soul": "Frigid Soul",
+    "unlock": "Wave 121 in Frosty Firefight",
+    "wave_need": 121,
+    "totem": "Frosty Firefight",
+    "wave_now": 170,
+    "locked": false
+   },
+   {
+    "name": "Balance of Pain",
+    "lv": 30,
+    "max": 30,
+    "maxed": true,
+    "bonus": "+{% Multikill per Damage Tier",
+    "curse": "-{% Total Defence and Accuracy",
+    "equipped_by": [],
+    "to_max": null,
+    "next": 93500,
+    "soul": "Squishy Soul",
+    "unlock": "Wave 21 in Clash of Cans",
+    "wave_need": 21,
+    "totem": "Clash of Cans",
+    "wave_now": 170,
+    "locked": false
+   },
+   {
+    "name": "Balance of Proficiency",
+    "lv": 50,
+    "max": 50,
+    "maxed": true,
+    "bonus": "+{% Skill EXP Gain",
+    "curse": "-{% Skill Efficiency",
+    "equipped_by": [],
+    "to_max": null,
+    "next": 15332841,
+    "soul": "Squishy Soul",
+    "unlock": "Wave 51 in Clash of Cans",
+    "wave_need": 51,
+    "totem": "Clash of Cans",
+    "wave_now": 170,
+    "locked": false
+   },
+   {
+    "name": "Glitterbug",
+    "lv": 30,
+    "max": 30,
+    "maxed": true,
+    "bonus": "+{% chance for Giant Mobs to summon 2 Crystal Mobs",
+    "curse": "Giant Mobs are {% less likely to spawn.",
+    "equipped_by": [],
+    "to_max": null,
+    "next": 6902026,
+    "soul": "Squishy Soul",
+    "unlock": "Wave 131 in Clash of Cans",
+    "wave_need": 131,
+    "totem": "Clash of Cans",
+    "wave_now": 170,
+    "locked": false
+   }
+  ],
+  "tasks": {
+   "Autiszemo": "{} Farming Cooking Grimoire + Wraith Form (bones) Fish prints ZOWs + CHOWs W1-W6 crayon_crops",
+   "Autistocat": "{} Alchemy Lab Summoning Tesseract Emperor showdowns Kilroy (weekly, mage line) cranium",
+   "Autisticles": "{'tier': 'job', 'world': 'W1', 'map': 'Green Mushroom map (Spore Meadows)', 'mob': 'Green Mushroom', 'why': 'Smelting Every Day = chance per kill (multi-kill counts) of instant forge progress, so the easiest mob = most bars; side goal (Law 3), back to Spelunking when hit', 'finish': {'kind': 'bars', 'item': 'CopperBar', 'label': 'Copper Bars (Barium Mixture vial)', 'to': 1000000000}, 'src': 'Griffy gWnmQ6u_2oY 03:03 (2024-08-01, map); mechanic Griffy ypb7kpQov30 01:31 (2026-08-03) + Pulse DWEVaYI4iWA 38:25 (2026-09-20)', 'gap': 'no 2026 creator names a map; vial level costs not in parser', 'forge_plan': 'Zack 2026-11-27: only bars with a vial left to level (Barium Mixture Copper 12, Barley Brew Iron 11, Dreadnog Dreadlo 8, Dabar Special Godshard 9). Max the vial, and keep at least a green stack (10M) of that bar before moving to the next bar. Then Godshard for the remaining Gods gear: ~2.4M bars total (9 armor sets x 150K + 2 Godbreaker + 2 Godshooter + 3 Godcaster at 150K each; idleon.wiki Godshard Bar), +150K if Tachio gets a set. Then Prehistrium the same way. While on Godshard the last forge slot runs Prehistrium. 1-hour candies only (Griffy rNBsiYzqBUk 04:03). Zack 2026-11-27: Godshard = gear first, vial after (Dabar Special lists 1.14B Godshard on idleon.wiki); Prehistrium vial already maxed, gear only; Copper/Iron/Dreadlo = vial first'} Sailing Bug prints Statue turn-ins (farmed by others) Luminous Menagerie (own intervention) Minehead W7 minis",
+   "Autistastic": "{'tier': 'job', 'world': 'W5', 'map': 'Cavern 15 Temple', 'mob': 'Ancient Golem', 'why': 'Dragon Statue + golem card', 'finish': {'kind': 'statue', 'name': 'Dragon', 'to': 150}, 'src': 'AutoReview statue table'} Construction Cog board (construction branch) Gaming Royal Guardian #1 (top unlock) Islands Godshard set World bosses + minibosses (DK drop rate) Statue: Dragon (AFK golems) Kilroy (weekly, warrior line)",
+   "Autistabish": "{'tier': 'job', 'world': 'W3', 'map': 'Penguins map', 'mob': 'Penguin', 'why': 'Box Statue (ES statue)', 'finish': {'kind': 'statue', 'name': 'Box', 'to': 40}, 'src': 'AutoReview statue table'} {'tier': 'job', 'world': 'W3', 'map': 'Cryosnakes map', 'mob': 'Cryosnake', 'why': 'Seesaw Statue (ES statue)', 'finish': {'kind': 'statue', 'name': 'Seesaw', 'to': 40}, 'src': 'AutoReview statue table'} {'tier': 'class', 'where': 'Candy or Active ES on the statue mob', 'why': 'ES clears statue mobs fast', 'src': 'AutoReview'} Worship: souls (town) Divinity The Hole (all 15 caverns + villagers) Slab Statues: ES (Box, Seesaw)",
+   "Autistacular": "{'tier': 'master', 'dyn': 'compass', 'when': 'top_need:Compass', 'where': 'Fighting AFK for Aethermoons (no candy)', 'why': 'Compass is a top need', 'finish': {'kind': 'compass'}, 'src': 'idleon.wiki Wind Walker (fan wiki, flagged; no Griffy/Pulse)', 'date': datetime.date(2026, 11, 27)} Sneaking Breeding Trapping (collect + set) Compass Worship totems (waves) Kilroy (weekly, archer line)",
+   "Autistotle": "{'tier': 'job', 'where': 'Maestro: AFK his worst-ranked skill (see finish)', 'why': 'Maestro: #1 in every skill', 'finish': {'kind': 'maestro'}, 'src': 'zack', 'date': datetime.date(2026, 11, 27)} Storage Secret Class Path (Vman) Maestro: #1 in every skill Research Greenstacks Gem / Event shops + votes greenstacks observations",
+   "Autistomatic": "{} Construction #2 Ore prints Statues: DK crystals Money Royal Guardian #2 Spelunking dk_crystals",
+   "Autistronaut": "{'tier': 'job', 'world': 'W5', 'map': 'Divinity altar', 'where': 'W5 Divinity altar, Mindful style', 'why': 'nobody else earns divinity points', 'finish': {'kind': 'divpoints'}, 'src': 'Pulse 2026-11-09 (Mindful best style) + my read'} Merits Cards Log prints Lab #2",
+   "Autistopher": "{'tier': 'job', 'exclusive': True, 'where': 'Death Note Super CHOW maps', 'why': 'Super CHOWs only count on him (cooking speed 1.1x each)', 'finish': {'kind': 'deathnote', 'set': 'Super CHOW'}, 'src': 'griffy', 'park_rule': 'Super CHOWs with Autistopher', 'note': 'Zack 2026-11-27: Topher takes the big remaining kills, steady background job'} Super CHOWs (cooking speed 1.1x each, count only on him) Stamps Upgrade Vault Equinox Salt Lick Library (account-wide) Achievements Clickers: Owl, Bubba, Poppy (all three) Tome (account-wide) Maintenance (maxed tiers): Bribes, Rift, Star Signs achievements",
+   "Autistachio": "{'tier': 'job', 'exclusive': True, 'where': 'Divinity (Divinity slippers)', 'why': 'Divinity to 40 first', 'finish': {'kind': 'divinity_level', 'to': 40}, 'src': 'zack', 'date': datetime.date(2026, 11, 17)} Divinity to 40 Monuments (after Divinity) Traps Gallery + capes W7 reef"
+  },
+  "equipped": {
+   "Autiszemo": [
+    "Midas Minded",
+    "Skilled Dimwit",
+    "The Royal Sampler"
+   ],
+   "Autistocat": [
+    "Big Brain Time",
+    "Skilled Dimwit",
+    "The Royal Sampler"
+   ],
+   "Autisticles": [
+    "Skilled Dimwit",
+    "The Royal Sampler"
+   ],
+   "Autistastic": [
+    "Skilled Dimwit",
+    "The Royal Sampler",
+    "Vacuous Tissue"
+   ],
+   "Autistabish": [
+    "Skilled Dimwit",
+    "The Royal Sampler",
+    "Balance of Pain"
+   ],
+   "Autistacular": [
+    "The Royal Sampler",
+    "Shiny Snitch",
+    "Skilled Dimwit"
+   ],
+   "Autistotle": [
+    "The Royal Sampler",
+    "Skilled Dimwit"
+   ],
+   "Autistomatic": [
+    "Skilled Dimwit",
+    "The Royal Sampler"
+   ],
+   "Autistronaut": [
+    "The Royal Sampler",
+    "Skilled Dimwit"
+   ],
+   "Autistopher": [
+    "Skilled Dimwit",
+    "Balance of Precision",
+    "The Royal Sampler"
+   ],
+   "Autistachio": []
+  },
+  "ranked": {
+   "Rooted Soul": [
+    {
+     "item": "Ruck Sack 38/50",
+     "currency": "Rooted Soul",
+     "balance": 7246931,
+     "cost": 11705655,
+     "gain_pct": null,
+     "stat": "+{% Carry Capacity",
+     "weight": 2,
+     "note": "AutoReview 38 -> 50",
+     "share": 1.6152568583859843,
+     "afford": false,
+     "score": null
+    }
+   ],
+   "Frigid Soul": [
+    {
+     "item": "Beefy For Real 29/40",
+     "currency": "Frigid Soul",
+     "balance": 1197640,
+     "cost": 3927470,
+     "gain_pct": null,
+     "stat": "+{% Total Damage",
+     "weight": 1,
+     "note": "AutoReview 29 -> 40",
+     "share": 3.2793410373735012,
+     "afford": false,
+     "score": null
+    }
+   ]
+  },
+  "targets": {
+   "Ruck Sack": [
+    "38",
+    "50",
+    "Recommended Prayer"
+   ],
+   "Beefy For Real": [
+    "29",
+    "40",
+    "Situational Prayer you may consider leveling"
+   ]
+  },
+  "gold_relic": [
+   2,
+   140,
+   1.1400000000000001
+  ]
+ }
+}

@@ -1,8 +1,8 @@
 {
  "fill_hr": 999,
  "bar": [
-  252.15109919999972,
-  7153.550076101193
+  270.8240534999998,
+  8875.319523759981
  ],
  "upgrades": [
   {
@@ -39,15 +39,15 @@
   },
   {
    "name": "Matching Scims",
-   "lv": 27,
-   "max": 27,
+   "lv": 28,
+   "max": 37,
    "locked": false,
    "unlock": null,
    "progress": null
   },
   {
    "name": "Slow Roast Wiz",
-   "lv": 6,
+   "lv": 11,
    "max": 19,
    "locked": false,
    "unlock": null,
@@ -120,12 +120,6 @@
  ],
  "challenges": [
   {
-   "task": "Use a stack of 100,000 cooking Ladles in a single usage",
-   "state": null,
-   "reward": "+10 Max LV for 'Matching Scims' Equinox Upgrade",
-   "progress": "0 / 1"
-  },
-  {
    "task": "Defeat the Caustic Glaciaxus in a party with others or alone. That's the 3rd and final W3 Dungeon boss",
    "state": null,
    "reward": "+25% Equinox Bar fill rate",
@@ -148,6 +142,12 @@
    "state": null,
    "reward": "+200 Starting Points in Worship TD",
    "progress": "5 / 6"
+  },
+  {
+   "task": "Greenstack 200 different items in your Storage Chest",
+   "state": null,
+   "reward": "Unlock next Equinox upgrade",
+   "progress": "189 / 200"
   }
  ],
  "ar_tier": "9/12",
@@ -180,7 +180,7 @@
    "group": "Unlock more Equinox Bonuses",
    "tab": "Complete Dreams",
    "label": "Complete all 76 possible Dreams",
-   "cur": "23",
+   "cur": "24",
    "goal": "76"
   },
   {
@@ -209,30 +209,30 @@
   },
   {
    "group": "Upgrade more Equinox Bonuses",
-   "tab": "Recommended Upgrades: 53/305",
+   "tab": "Recommended Upgrades: 59/305",
    "label": "Metal Detector",
    "cur": "0",
    "goal": "20"
   },
   {
    "group": "Upgrade more Equinox Bonuses",
-   "tab": "Recommended Upgrades: 53/305",
+   "tab": "Recommended Upgrades: 59/305",
    "label": "Slow Roast Wiz (Increase max level by completing Dream 33)",
-   "cur": "6",
+   "cur": "11",
    "goal": "25"
   },
   {
    "group": "Upgrade more Equinox Bonuses",
-   "tab": "Recommended Upgrades: 53/305",
+   "tab": "Recommended Upgrades: 59/305",
    "label": "Faux Jewels (Increase max level by completing Dream 22)",
    "cur": "0",
    "goal": "35"
   },
   {
    "group": "Upgrade more Equinox Bonuses",
-   "tab": "Recommended Upgrades: 53/305",
-   "label": "Matching Scims (Increase max level by completing Dream 19, Dream 35, Nightmare 4)",
-   "cur": "27",
+   "tab": "Recommended Upgrades: 59/305",
+   "label": "Matching Scims (Increase max level by completing Dream 35, Nightmare 4)",
+   "cur": "28",
    "goal": "57"
   },
   {
@@ -250,5 +250,5 @@
    "goal": "28"
   }
  ],
- "snapshot": "20261130T1316"
+ "snapshot": "20261201T1300"
 }

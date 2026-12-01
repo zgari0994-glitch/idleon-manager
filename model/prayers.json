@@ -1,11 +1,11 @@
 {
- "snapshot": "20261130T1316",
+ "snapshot": "20261201T1300",
  "souls": {
   "Forest Soul": 327822443,
-  "Dune Soul": 10147388,
-  "Rooted Soul": 3199916,
-  "Frigid Soul": 1040599,
-  "Squishy Soul": 3278873
+  "Dune Soul": 9909936,
+  "Rooted Soul": 7246931,
+  "Frigid Soul": 1197640,
+  "Squishy Soul": 133130554
  },
  "prayers": [
   {
@@ -214,14 +214,14 @@
   },
   {
    "name": "Ruck Sack",
-   "lv": 36,
+   "lv": 38,
    "max": 50,
    "maxed": false,
    "bonus": "+{% Carry Capacity",
    "curse": "-{% AFK Gain Rate",
    "equipped_by": [],
    "to_max": null,
-   "next": 8848483,
+   "next": 11705655,
    "soul": "Rooted Soul",
    "unlock": "Wave 111 in Acorn Assault",
    "wave_need": 111,
@@ -265,14 +265,14 @@
   },
   {
    "name": "Beefy For Real",
-   "lv": 25,
+   "lv": 29,
    "max": 40,
    "maxed": false,
    "bonus": "+{% Total Damage",
    "curse": "-{% Total Defence and Accuracy",
    "equipped_by": [],
    "to_max": null,
-   "next": 2158358,
+   "next": 3927470,
    "soul": "Frigid Soul",
    "unlock": "Wave 121 in Frosty Firefight",
    "wave_need": 121,
@@ -294,41 +294,41 @@
    "unlock": "Wave 21 in Clash of Cans",
    "wave_need": 21,
    "totem": "Clash of Cans",
-   "wave_now": 140,
+   "wave_now": 170,
    "locked": false
   },
   {
    "name": "Balance of Proficiency",
-   "lv": 29,
+   "lv": 50,
    "max": 50,
-   "maxed": false,
+   "maxed": true,
    "bonus": "+{% Skill EXP Gain",
    "curse": "-{% Skill Efficiency",
    "equipped_by": [],
    "to_max": null,
-   "next": 829512,
+   "next": 15332841,
    "soul": "Squishy Soul",
    "unlock": "Wave 51 in Clash of Cans",
    "wave_need": 51,
    "totem": "Clash of Cans",
-   "wave_now": 140,
+   "wave_now": 170,
    "locked": false
   },
   {
    "name": "Glitterbug",
-   "lv": 1,
+   "lv": 30,
    "max": 30,
-   "maxed": false,
+   "maxed": true,
    "bonus": "+{% chance for Giant Mobs to summon 2 Crystal Mobs",
    "curse": "Giant Mobs are {% less likely to spawn.",
    "equipped_by": [],
    "to_max": null,
-   "next": 40040,
+   "next": 6902026,
    "soul": "Squishy Soul",
    "unlock": "Wave 131 in Clash of Cans",
    "wave_need": 131,
    "totem": "Clash of Cans",
-   "wave_now": 140,
+   "wave_now": 170,
    "locked": false
   }
  ],
@@ -367,7 +367,8 @@
   ],
   "Autistabish": [
    "Skilled Dimwit",
-   "The Royal Sampler"
+   "The Royal Sampler",
+   "Balance of Pain"
   ],
   "Autistacular": [
    "The Royal Sampler",
@@ -396,83 +397,50 @@
  "ranked": {
   "Rooted Soul": [
    {
-    "item": "Ruck Sack 36/50",
+    "item": "Ruck Sack 38/50",
     "currency": "Rooted Soul",
-    "balance": 3199916,
-    "cost": 8848483,
+    "balance": 7246931,
+    "cost": 11705655,
     "gain_pct": null,
     "stat": "+{% Carry Capacity",
     "weight": 2,
-    "note": "AutoReview 36 -> 50",
-    "share": 2.765223524617521,
+    "note": "AutoReview 38 -> 50",
+    "share": 1.6152568583859843,
     "afford": false,
     "score": null
    }
   ],
   "Frigid Soul": [
    {
-    "item": "Beefy For Real 25/40",
+    "item": "Beefy For Real 29/40",
     "currency": "Frigid Soul",
-    "balance": 1040599,
-    "cost": 2158358,
+    "balance": 1197640,
+    "cost": 3927470,
     "gain_pct": null,
     "stat": "+{% Total Damage",
     "weight": 1,
-    "note": "AutoReview 25 -> 40",
-    "share": 2.0741496003743998,
+    "note": "AutoReview 29 -> 40",
+    "share": 3.2793410373735012,
     "afford": false,
-    "score": null
-   }
-  ],
-  "Squishy Soul": [
-   {
-    "item": "Glitterbug 1/30",
-    "currency": "Squishy Soul",
-    "balance": 3278873,
-    "cost": 40040,
-    "gain_pct": null,
-    "stat": "+{% chance for Giant Mobs to summon 2 Cr",
-    "weight": 1,
-    "note": "AutoReview 1 -> 25",
-    "share": 0.0122115129192256,
-    "afford": true,
-    "score": null
-   },
-   {
-    "item": "Balance of Proficiency 29/50",
-    "currency": "Squishy Soul",
-    "balance": 3278873,
-    "cost": 829512,
-    "gain_pct": null,
-    "stat": "+{% Skill EXP Gain",
-    "weight": 1,
-    "note": "",
-    "share": 0.25298692569062603,
-    "afford": true,
     "score": null
    }
   ]
  },
  "targets": {
   "Ruck Sack": [
-   "36",
+   "38",
    "50",
    "Recommended Prayer"
   ],
   "Beefy For Real": [
-   "25",
+   "29",
    "40",
-   "Situational Prayers you may consider leveling"
-  ],
-  "Glitterbug": [
-   "1",
-   "25",
-   "Situational Prayers you may consider leveling"
+   "Situational Prayer you may consider leveling"
   ]
  },
  "gold_relic": [
-  1,
+  2,
   140,
-  1.07
+  1.1400000000000001
  ]
 }

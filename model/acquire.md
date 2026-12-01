@@ -2,12 +2,11 @@
 
 kind: in-game = obtainable by playing; paid = gem shop/bundle; event = limited-time; trophies/nametags count only in a Gallery showcase slot.
 
-## Trophies missing (11)
+## Trophies missing (10)
 - **Baller** [in-game] 3% All Stats, 3% All AFK Gain · Swishy Hoops minigame (40+ points)
 - **Dice Dynamo** [in-game] 2% LUK, +5 LUK · Special Talents: Roll Da Dice book (W1 monster drop)
 - **Heroic Spirit** [in-game] 10% AFK Gains Multi, 20% Damage Multi · Potti: Spirit of the Hero quest
 - **Idle Skiller** [in-game] 15% Skill Efficiency, +20 all stats · Idle Skilling crossover (Steam)
-- **King of Food** [in-game] 20% Food Effect, +10 all stats · Picnic Stowaway quest line (King of Food)
 - **Luckiest Lad** [in-game] 777% Drop Rate · Rare drop: Crystal Cuttlefish, Equinox Broadbass, Doodlefish, Eamsy Earl, Shellslug, Balloonfish and more
 - **Master of Nothing** [in-game] 10% All AFK Gain, 70% Skill Exp, +26 all stats · Island Expeditions (Fractal Island)
 - **Megalodon** [in-game] 15% Crit Chance, 10% Total Damage · Catch the Megalodon in the Fishing minigame
@@ -111,23 +110,19 @@ kind: in-game = obtainable by playing; paid = gem shop/bundle; event = limited-t
 - **Witch Hat (Halloween 2026)** [event] 1% Class Exp Multi · Halloween Treat, Halloween Grave
 - **Yellow Beanie** [event] 2% Bonus Kills · Summer Cooler, Summer Spirit
 
-## Achievements open (51)
+## Achievements open (47)
 - **Hitting the Mark**: Chop 15 yellow sections in a row during the Choppin' Minigame → +5% Chopping EXP for all characters
 - **Minecart Maniac**: Slam on a yellow ore vein in the Mining Minigame, which gives 3 points! → +5% Mining EXP Bonus for all characters
 - **Spike Minigame Master**: Get a score of 13 in the spike minigame. Remember to say 'If u love me let me go' → 20 Gem , 4 HR Time Candy (Score means winning at least 13 Gems, not getting to round 13.)
 - **Minecart Master**: Get a score of 103-- in the Mining Minigame, beating the developers highscore! → 25 Gem , 2 4 HR Time Candy
 - **Choppin' to the Beat**: Get a score of 141-- in the Choppin' Minigame, beating the developer's highscore! → 25 Gem , 4 HR Time Candy
-- **Decked Out in Gold**: Equip Gold Helmet , Chestplate, Pants, Shoes, two Golden tools, and the Defenders Dignity ring. → +3% Arcade balls/hr
 - **Two-Time Savior**: Equip the Blunder Hero Trophy, while also having another in your inventory. → +5% Faster Respawn for all Blunder Hills mobs
-- **What a View!**: Climb the 2nd tallest tree in all of Blunder Hills, and say 'Great view, 1 star' → +1% Arcade balls/hr (Climb the rightmost tree in the Birch Enclave and type 'Great view, 1 star' into chat.)
 - **Seriousleaf-ast!**: Score a point in the Choppin' Minigame while the leaf is zooming at hyperspeed → +1% Arcade balls/hr (Every time the leaf hits the side, it speeds up (you need to score points to see the speed increase). "Hyperspeed" is around 30 minutes of waiting.)
-- **Heyo!**: Say 'Hi' to 250 different people without closing the game. → +5 Tab 1 Talent Pts, +1% Arcade balls/hr (World changing is allowed and is Case-Sensitive)
 - **Golden Fly**: Pass through the small golden hoop in the Catching Minigame. It's worth 3 points! → +5% Catching Efficiency
 - **Wassup Yo!**: Say 'Hi' to 100 unique people without closing the game or changing Servers. → +2 Tab 2 Talent Pts, +2% Arcade balls/hr
 - **Fishing Finesse**: Get a score of 67+ in the Fishing Minigame, beating the developers highscore! → 25 Gem , 2 4 HR Time Candy
 - **Catching Coronation**: Get a score of 128+ in the Catching Minigame, beating the developers highscore! → 25 Gem , 4 HR Time Candy
 - **A Fish Too Far**: Catch a total of 1000 fish across all Fishing Minigame plays. → ">30px|link= Beach Background for Title Screen (This means landing your bobber on 1000 total fish within the minigame, not collecting fish item drops.)
-- **Monocle No More**: Defeat 160 Sand Giants within 10 minutes of entering the map. Auto must be off. → ">30px|link= Twilight Desert BG for Title Screen
 - **Threadin' the Needle**: Pass through the teenie tiny Lava hoop in the Catching Minigame. It only appears if you go through 20 hoops in a row! → +5% catching EXP for all characters
 - **Two Desserts!**: Have the YumYum Sheriff trophy equipped, while also having another in your inventory. → +5% faster respawn for YumYum Desert Monsters
 - **WAAAAAAAHH!**: Complete all available Treasure Hunts! You can find them on Youtube, just search for it! → +3% Arcade balls/hr
