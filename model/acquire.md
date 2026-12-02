@@ -24,11 +24,10 @@ kind: in-game = obtainable by playing; paid = gem shop/bundle; event = limited-t
 - **Giant Violet** [paid/event] 10% All Stats · Gem Shop, Choco Box
 - **Lovely Balloon** [paid] 250% Drop Rate · Gem Shop
 
-## Nametags missing (24)
+## Nametags missing (23)
 - **Reliquarium Nametag** [in-game] 20% Drop Rate Multi, 20% AFK Gains Multi · Secrets
 - **Tome Elite Nametag** [in-game] 12% Damage Multi, 12% Multikill per Tier · Tome rank reward (Tome score tiers)
 - **Tome Expert Nametag** [in-game] 10% Total Damage, 10% Mob Respawn · Tome rank reward (Tome score tiers)
-- **Tome Journeyman Nametag** [in-game] 7% Fight AFK, 7% Skill AFK · Tome rank reward (Tome score tiers)
 - **Tome Master Nametag** [in-game] 17% Bonus Kills, 17% All Stats · Tome rank reward (Tome score tiers)
 - **Tome Pro Nametag** [in-game] 15% Class Exp Multi, 15% Money · Tome rank reward (Tome score tiers)
 - **Trash Tuna Nametag** [in-game] 200% Fishing XP · Island Expedition (Trash Island shop)
@@ -50,7 +49,7 @@ kind: in-game = obtainable by playing; paid = gem shop/bundle; event = limited-t
 - **Treasure Nametag** [event] 25% Drop Rate, 25% Money · Summer Cooler, Events, Summer Event
 - **Wonderful 5th Year Nametag** [event] 25% Kills in World 7, 55% Class Exp Multi · Events
 
-## Hats (rack) missing (58)
+## Hats (rack) missing (57)
 - **Festive Beast Mask** [in-game] 15% Bonus Money · Lantern Spirit
 - **Funky Hat** [in-game] 1% Afk Gains Multi · River Spirit
 - **Heiress Headdress** [in-game] 5% Masterclass Drops · Mama Troll
@@ -58,7 +57,6 @@ kind: in-game = obtainable by playing; paid = gem shop/bundle; event = limited-t
 - **Shiny Bored Beanie** [in-game] 1% Damage Multi · Smithing (Tab 5, Recipe 34)
 - **The Crow Perch** [in-game] 1% Damage Multi · The Crow Perch
 - **3rd Anniversary Ice Cream Topper** [event] 4% XP From Monsters, 3% Drop Rate · Anniversary Box, IdleOn 4th Anniversary
-- **Bamboo Hat** [event] 1% Drop Rate Multi · Edible Coin, Bamboo Spirit, Luckulyte
 - **Bandit Bob Mask** [paid/event] 2% Drop Rate · Halloween Treat, Spring Baggie, Spring Splendor, Halloween Pumpkin, Gem Shop
 - **Bedsheet with Holes** [event] 2% Bonus Kills · Halloween Treat, Giftmas Present, Giftmas Gift, Big Ol Giftmas Box, Halloween Pumpkin, Halloween Grave
 - **Big Pretty Bow** [event] 5% XP From Monsters · Anniversary Box, Choco Box, Chocco Box, Valenslimes Day Event

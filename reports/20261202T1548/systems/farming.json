@@ -1,0 +1,1444 @@
+{
+ "module": "farming",
+ "systems": [
+  "farming"
+ ],
+ "ok": true,
+ "card_lines": [
+  "TOP: hold 200 or more of every crop you've found (7 of 232 so far). Each one raises the chance to discover new crops. Lock them before bean trades so a trade can't empty them (Griffy does this).",
+  "Weakest families: Mushie (0 of 23), Medal (0 of 43), Glassy (2 of 82). Pulse: farm the low ones first. Basic grows fastest if you want quick stacks.",
+  "Day Market is paid in crops and 7 upgrades are waiting on them. Holding crops fixes this too.",
+  "Exotic Market: 0 buys left this rotation (None left). Pulse likes Bountiful I and Scienterrific."
+ ],
+ "char_lines": {},
+ "routed": {},
+ "build": {
+  "snapshot": "20261202T1548",
+  "found": 232,
+  "night_rank": [
+   {
+    "item": "Value Gmo 56/500",
+    "currency": "beans",
+    "balance": 161.8031200170517,
+    "cost": 31644,
+    "gain_pct": 0.28349821656908275,
+    "stat": "+2.696% crop value per per crop you have",
+    "weight": 1,
+    "share": 195.57101245430363,
+    "afford": false,
+    "score": 0.001449592212114379
+   },
+   {
+    "item": "Speed Gmo 100/500",
+    "currency": "beans",
+    "balance": 161.8031200170517,
+    "cost": 13055964,
+    "gain_pct": 0.35170178282009723,
+    "stat": "+7.75% growth speed per crop you have 10",
+    "weight": 1,
+    "share": 80690.43414381682,
+    "afford": false,
+    "score": 4.35865523034923e-06
+   },
+   {
+    "item": "Exp Gmo 38/100",
+    "currency": "beans",
+    "balance": 161.8031200170517,
+    "cost": 543,
+    "gain_pct": null,
+    "stat": "+9.15% farming EXP gain crop you have 25",
+    "weight": 1,
+    "share": 3.3559303426459,
+    "afford": false,
+    "score": null
+   },
+   {
+    "item": "Og Fertilizer 228/500",
+    "currency": "beans",
+    "balance": 161.8031200170517,
+    "cost": 6783718,
+    "gain_pct": null,
+    "stat": "}x higher chance for Overgrowth to occur",
+    "weight": 1,
+    "share": 41925.75519733547,
+    "afford": false,
+    "score": null
+   },
+   {
+    "item": "Evolution Gmo 216/500",
+    "currency": "beans",
+    "balance": 161.8031200170517,
+    "cost": 71662667,
+    "gain_pct": null,
+    "stat": "}x crop evolution chance per crop you ha",
+    "weight": 2,
+    "share": 442900.4026155231,
+    "afford": false,
+    "score": null
+   }
+  ],
+  "stacks": {
+   "Evolution GMO": 7,
+   "Speed GMO": 7,
+   "EXP GMO": 7,
+   "Value GMO": 7,
+   "Super GMO": 6
+  },
+  "beans": 161.8031200170517,
+  "evo_base": null,
+  "evo_multi": null,
+  "evo_chance": null,
+  "evo_gmo_x": null,
+  "per_stack": 2.13,
+  "stacks_for_next_crop": 0,
+  "under_200": [
+   {
+    "crop": 1,
+    "family": "Basic",
+    "have": 0.0
+   },
+   {
+    "crop": 2,
+    "family": "Basic",
+    "have": 0.0
+   },
+   {
+    "crop": 3,
+    "family": "Basic",
+    "have": 0.0
+   },
+   {
+    "crop": 4,
+    "family": "Basic",
+    "have": 0.0
+   },
+   {
+    "crop": 5,
+    "family": "Basic",
+    "have": 0.0
+   },
+   {
+    "crop": 6,
+    "family": "Basic",
+    "have": 0.0
+   },
+   {
+    "crop": 7,
+    "family": "Basic",
+    "have": 0.0
+   },
+   {
+    "crop": 8,
+    "family": "Basic",
+    "have": 0.0
+   },
+   {
+    "crop": 9,
+    "family": "Basic",
+    "have": 0.0
+   },
+   {
+    "crop": 10,
+    "family": "Basic",
+    "have": 0.0
+   },
+   {
+    "crop": 11,
+    "family": "Basic",
+    "have": 0.0
+   },
+   {
+    "crop": 12,
+    "family": "Basic",
+    "have": 0.0
+   },
+   {
+    "crop": 13,
+    "family": "Basic",
+    "have": 0.0
+   },
+   {
+    "crop": 14,
+    "family": "Basic",
+    "have": 0.0
+   },
+   {
+    "crop": 15,
+    "family": "Basic",
+    "have": 0.0
+   },
+   {
+    "crop": 16,
+    "family": "Basic",
+    "have": 0.0
+   },
+   {
+    "crop": 17,
+    "family": "Basic",
+    "have": 0.0
+   },
+   {
+    "crop": 18,
+    "family": "Basic",
+    "have": 0.0
+   },
+   {
+    "crop": 19,
+    "family": "Basic",
+    "have": 0.0
+   },
+   {
+    "crop": 20,
+    "family": "Basic",
+    "have": 0.0
+   },
+   {
+    "crop": 22,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 23,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 24,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 25,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 26,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 27,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 28,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 29,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 30,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 31,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 32,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 33,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 34,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 35,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 36,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 37,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 38,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 39,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 40,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 41,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 42,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 43,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 44,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 45,
+    "family": "Earthy",
+    "have": 0.0
+   },
+   {
+    "crop": 47,
+    "family": "Bulbo",
+    "have": 0.0
+   },
+   {
+    "crop": 49,
+    "family": "Bulbo",
+    "have": 0.0
+   },
+   {
+    "crop": 50,
+    "family": "Bulbo",
+    "have": 0.0
+   },
+   {
+    "crop": 51,
+    "family": "Bulbo",
+    "have": 0.0
+   },
+   {
+    "crop": 52,
+    "family": "Bulbo",
+    "have": 0.0
+   },
+   {
+    "crop": 53,
+    "family": "Bulbo",
+    "have": 0.0
+   },
+   {
+    "crop": 54,
+    "family": "Bulbo",
+    "have": 0.0
+   },
+   {
+    "crop": 55,
+    "family": "Bulbo",
+    "have": 0.0
+   },
+   {
+    "crop": 56,
+    "family": "Bulbo",
+    "have": 0.0
+   },
+   {
+    "crop": 57,
+    "family": "Bulbo",
+    "have": 0.0
+   },
+   {
+    "crop": 58,
+    "family": "Bulbo",
+    "have": 0.0
+   },
+   {
+    "crop": 59,
+    "family": "Bulbo",
+    "have": 0.0
+   },
+   {
+    "crop": 60,
+    "family": "Bulbo",
+    "have": 0.0
+   },
+   {
+    "crop": 62,
+    "family": "Sushi",
+    "have": 0.0
+   },
+   {
+    "crop": 63,
+    "family": "Sushi",
+    "have": 0.0
+   },
+   {
+    "crop": 64,
+    "family": "Sushi",
+    "have": 0.0
+   },
+   {
+    "crop": 65,
+    "family": "Sushi",
+    "have": 0.0
+   },
+   {
+    "crop": 66,
+    "family": "Sushi",
+    "have": 0.0
+   },
+   {
+    "crop": 67,
+    "family": "Sushi",
+    "have": 0.0
+   },
+   {
+    "crop": 68,
+    "family": "Sushi",
+    "have": 0.0
+   },
+   {
+    "crop": 69,
+    "family": "Sushi",
+    "have": 0.0
+   },
+   {
+    "crop": 70,
+    "family": "Sushi",
+    "have": 0.0
+   },
+   {
+    "crop": 71,
+    "family": "Sushi",
+    "have": 0.0
+   },
+   {
+    "crop": 72,
+    "family": "Sushi",
+    "have": 0.0
+   },
+   {
+    "crop": 73,
+    "family": "Sushi",
+    "have": 0.0
+   },
+   {
+    "crop": 74,
+    "family": "Sushi",
+    "have": 0.0
+   },
+   {
+    "crop": 75,
+    "family": "Sushi",
+    "have": 0.0
+   },
+   {
+    "crop": 76,
+    "family": "Sushi",
+    "have": 0.0
+   },
+   {
+    "crop": 77,
+    "family": "Sushi",
+    "have": 0.0
+   },
+   {
+    "crop": 78,
+    "family": "Sushi",
+    "have": 0.0
+   },
+   {
+    "crop": 79,
+    "family": "Sushi",
+    "have": 0.0
+   },
+   {
+    "crop": 80,
+    "family": "Sushi",
+    "have": 0.0
+   },
+   {
+    "crop": 81,
+    "family": "Sushi",
+    "have": 0.0
+   },
+   {
+    "crop": 82,
+    "family": "Sushi",
+    "have": 0.0
+   },
+   {
+    "crop": 83,
+    "family": "Sushi",
+    "have": 0.0
+   },
+   {
+    "crop": 84,
+    "family": "Mushie",
+    "have": 0.0
+   },
+   {
+    "crop": 85,
+    "family": "Mushie",
+    "have": 0.0
+   },
+   {
+    "crop": 86,
+    "family": "Mushie",
+    "have": 0.0
+   },
+   {
+    "crop": 87,
+    "family": "Mushie",
+    "have": 0.0
+   },
+   {
+    "crop": 88,
+    "family": "Mushie",
+    "have": 0.0
+   },
+   {
+    "crop": 89,
+    "family": "Mushie",
+    "have": 0.0
+   },
+   {
+    "crop": 90,
+    "family": "Mushie",
+    "have": 0.0
+   },
+   {
+    "crop": 91,
+    "family": "Mushie",
+    "have": 0.0
+   },
+   {
+    "crop": 92,
+    "family": "Mushie",
+    "have": 0.0
+   },
+   {
+    "crop": 93,
+    "family": "Mushie",
+    "have": 0.0
+   },
+   {
+    "crop": 94,
+    "family": "Mushie",
+    "have": 0.0
+   },
+   {
+    "crop": 95,
+    "family": "Mushie",
+    "have": 0.0
+   },
+   {
+    "crop": 96,
+    "family": "Mushie",
+    "have": 0.0
+   },
+   {
+    "crop": 97,
+    "family": "Mushie",
+    "have": 0.0
+   },
+   {
+    "crop": 98,
+    "family": "Mushie",
+    "have": 0.0
+   },
+   {
+    "crop": 99,
+    "family": "Mushie",
+    "have": 0.0
+   },
+   {
+    "crop": 100,
+    "family": "Mushie",
+    "have": 0.0
+   },
+   {
+    "crop": 101,
+    "family": "Mushie",
+    "have": 0.0
+   },
+   {
+    "crop": 102,
+    "family": "Mushie",
+    "have": 0.0
+   },
+   {
+    "crop": 103,
+    "family": "Mushie",
+    "have": 0.0
+   },
+   {
+    "crop": 104,
+    "family": "Mushie",
+    "have": 0.0
+   },
+   {
+    "crop": 105,
+    "family": "Mushie",
+    "have": 0.0
+   },
+   {
+    "crop": 106,
+    "family": "Mushie",
+    "have": 0.0
+   },
+   {
+    "crop": 107,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 108,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 109,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 110,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 111,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 112,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 113,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 114,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 115,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 116,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 117,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 118,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 119,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 120,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 121,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 122,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 123,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 124,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 125,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 126,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 127,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 128,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 129,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 130,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 131,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 132,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 133,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 134,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 135,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 136,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 137,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 138,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 139,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 140,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 141,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 142,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 143,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 144,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 145,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 146,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 147,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 148,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 149,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 150,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 151,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 152,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 153,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 154,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 155,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 156,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 157,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 158,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 159,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 160,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 161,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 162,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 163,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 164,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 165,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 166,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 167,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 168,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 169,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 170,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 171,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 172,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 173,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 174,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 175,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 176,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 177,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 178,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 179,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 180,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 181,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 182,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 183,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 184,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 185,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 186,
+    "family": "Glassy",
+    "have": 0.0
+   },
+   {
+    "crop": 230,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 231,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 232,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 233,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 234,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 235,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 236,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 237,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 238,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 239,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 240,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 241,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 242,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 243,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 244,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 245,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 246,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 247,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 248,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 249,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 250,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 251,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 252,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 253,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 254,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 255,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 256,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 257,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 258,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 259,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 260,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 261,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 262,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 263,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 264,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 265,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 266,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 267,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 268,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 269,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 270,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 271,
+    "family": "Medal",
+    "have": 0.0
+   },
+   {
+    "crop": 272,
+    "family": "Medal",
+    "have": 0.0
+   }
+  ],
+  "family_stacks": {
+   "Basic": [
+    1,
+    21
+   ],
+   "Earthy": [
+    1,
+    25
+   ],
+   "Bulbo": [
+    2,
+    15
+   ],
+   "Sushi": [
+    1,
+    23
+   ],
+   "Mushie": [
+    0,
+    23
+   ],
+   "Glassy": [
+    2,
+    82
+   ],
+   "Medal": [
+    0,
+    43
+   ]
+  },
+  "rank_unspent": 0,
+  "rank_plan": [],
+  "night": [
+   {
+    "name": "Evolution Gmo",
+    "lv": 216,
+    "max": 500,
+    "market": "Night",
+    "maxed": false,
+    "have": 161.8031200170517,
+    "cost": 71662667,
+    "desc": "}x crop evolution chance per crop you have 200 of"
+   },
+   {
+    "name": "Speed Gmo",
+    "lv": 100,
+    "max": 500,
+    "market": "Night",
+    "maxed": false,
+    "have": 161.8031200170517,
+    "cost": 13055964,
+    "desc": "+7.75% growth speed per crop you have 1000 of"
+   },
+   {
+    "name": "Og Fertilizer",
+    "lv": 228,
+    "max": 500,
+    "market": "Night",
+    "maxed": false,
+    "have": 161.8031200170517,
+    "cost": 6783718,
+    "desc": "}x higher chance for Overgrowth to occur"
+   },
+   {
+    "name": "Exp Gmo",
+    "lv": 38,
+    "max": 100,
+    "market": "Night",
+    "maxed": false,
+    "have": 161.8031200170517,
+    "cost": 543,
+    "desc": "+9.15% farming EXP gain crop you have 2500 of"
+   },
+   {
+    "name": "Value Gmo",
+    "lv": 56,
+    "max": 500,
+    "market": "Night",
+    "maxed": false,
+    "have": 161.8031200170517,
+    "cost": 31644,
+    "desc": "+2.696% crop value per per crop you have 10000 of"
+   }
+  ],
+  "day": [
+   {
+    "name": "Stronger Vines",
+    "lv": 112,
+    "max": 500,
+    "market": "Day",
+    "maxed": false,
+    "have": 0.0,
+    "cost": 507558,
+    "desc": "+224% chance for +1 crop when fully grown"
+   },
+   {
+    "name": "Nutritious Soil",
+    "lv": 160,
+    "max": 500,
+    "market": "Day",
+    "maxed": false,
+    "have": 0.0,
+    "cost": 64814982,
+    "desc": "+160% growth speed for all land"
+   },
+   {
+    "name": "Smarter Seeds",
+    "lv": 179,
+    "max": 500,
+    "market": "Day",
+    "maxed": false,
+    "have": 162060.0,
+    "cost": 44372348,
+    "desc": "+537% farming EXP gain from all sources"
+   },
+   {
+    "name": "Biology Boost",
+    "lv": 212,
+    "max": 500,
+    "market": "Day",
+    "maxed": false,
+    "have": 1150617368.0,
+    "cost": 1717591090.8719597,
+    "desc": "+3180% chance of crop evolution, or 'next crop' chance"
+   },
+   {
+    "name": "Product Doubler",
+    "lv": 134,
+    "max": 500,
+    "market": "Day",
+    "maxed": false,
+    "have": 0.0,
+    "cost": 176217385998.0523,
+    "desc": "+402% chance for crops to be worth 2x when collected"
+   },
+   {
+    "name": "More Beenz",
+    "lv": 92,
+    "max": 500,
+    "market": "Day",
+    "maxed": false,
+    "have": 40155.0,
+    "cost": 2765743,
+    "desc": "+184% magic beans gained when trading in crops"
+   },
+   {
+    "name": "Rank Boost",
+    "lv": 73,
+    "max": 500,
+    "market": "Day",
+    "maxed": false,
+    "have": 0.0,
+    "cost": 5212220,
+    "desc": "Plots earn +219% more Rank XP when a crop is collected"
+   }
+  ],
+  "exotic_left": [
+   0,
+   6
+  ],
+  "exotic_next": null,
+  "exotic_rotation": [
+   {
+    "name": "Sproutluck Iv",
+    "lv": 53,
+    "returns": "",
+    "desc": "1.4x crop evolution chance",
+    "creator": null
+   },
+   {
+    "name": "Legumioso I",
+    "lv": 36,
+    "returns": "",
+    "desc": "+8.69% Extra Beans from Legumulyte",
+    "creator": null
+   },
+   {
+    "name": "Bountiful I",
+    "lv": 57,
+    "returns": "",
+    "desc": "+2.7% chance for +1 crop when fully grown",
+    "creator": "Pulse 2026-11: worth the points, rare return"
+   },
+   {
+    "name": "Better Day I",
+    "lv": 0,
+    "returns": "",
+    "desc": "+0% cheaper Day Market upgrades",
+    "creator": null
+   },
+   {
+    "name": "Scienterrific",
+    "lv": 63,
+    "returns": "",
+    "desc": "+1.19% higher bonuses from Crop Scientist",
+    "creator": "Pulse 2026-10: amazing (Crop Scientist bonuses)"
+   },
+   {
+    "name": "Exalted Eldou",
+    "lv": 0,
+    "returns": "",
+    "desc": "+0% Exalted Stamp Bonus @ (Not Farming Related)",
+    "creator": null
+   },
+   {
+    "name": "Grapevine",
+    "lv": 0,
+    "returns": "",
+    "desc": "0x Villager EXP gain @ (Not Farming Related)",
+    "creator": null
+   },
+   {
+    "name": "Snapegrass",
+    "lv": 0,
+    "returns": "",
+    "desc": "0x Jade Gain in Sneaking @ (Not Farming Related)",
+    "creator": null
+   }
+  ],
+  "growth_speed": 204.23437877700002,
+  "crop_value": 1984,
+  "vine": 4
+ }
+}

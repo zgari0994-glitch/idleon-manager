@@ -1,8 +1,5 @@
-# Buff sources · save 20261201T1300 vs 20261130T1316
-25 stats, 207 sources owned, 206 missing
-
-## Newly unlocked since last save
-- Sources of daily Corals: Jade Emporium - Coral Conservationism:Boosts daily coral gain at the Coral Reef 
+# Buff sources · save 20261202T1548 vs 20261201T1300
+25 stats, 210 sources owned, 203 missing
 
 ## Active: Sources of Crystal Spawn Chance  (12 owned / 3 missing)
 - [x] Chocolatey Chip for more Crystal Mobs
@@ -10,18 +7,18 @@
 - [x] Blunder Hills- Poop card:+70/70% Crystal Mob Spawn Chance
 - [x] Omega Nanochip: Top Left card doubler
 - [x] Omega Motherboard: Bottom Right card doubler
-- [ ] Stamps - Crystallin: +213.5% Spawn Chance 180 -> 270 · Autistopher
-- [ ] Level 24 Crescent Shrine: +300%Shrines have no Max level. Goal of 32 is arbitrary 24 -> 32 · Autistastic
+- [ ] Stamps - Crystallin: +216.94% Spawn Chance 180 -> 270 · Autistopher
+- [ ] Level 25 Crescent Shrine: +310%Shrines have no Max level. Goal of 32 is arbitrary 25 -> 32 · Autistastic
 - [x] Chaotic Chizoar card to increase Shrine (1.35x multi already included)
 - [x] Artifact - Moai Head: Shrines apply everywhere
 - [ ] Level 185/332 booked Cmon Out Crystals talent (Jman only) 185 -> 332 · Autistopher
 - [x] Crystals 4 Dayys star talent: 2.16x at level 100
 - [x] Non Predatory Loot Box: +39% at 400 crates
-- [x] Note: Crescent Shrine and PO Box are additive: 4.394xThe cards also add together. Everything else is a unique 
-- [x] Best Crystal Spawn Chance on Non-Jman: 6.6943% (1 in 14.94)
-- [x] Best Crystal Spawn Chance on Jman: 22.7117% (1 in 4.40)
+- [x] Note: Crescent Shrine and PO Box are additive: 4.495xThe cards also add together. Everything else is a unique 
+- [x] Best Crystal Spawn Chance on Non-Jman: 6.9238% (1 in 14.44)
+- [x] Best Crystal Spawn Chance on Jman: 23.7310% (1 in 4.21)
 
-## Drop Rate: Account wide sources of Drop Rate (+5226.4%)  (30 owned / 50 missing)
+## Drop Rate: Account wide sources of Drop Rate (+5499.3%)  (30 owned / 50 missing)
 - [ ] Bosses n Nightmares- Domeo Magmus card:+4.5/10.5% Total Drop Rate (Passive) 3 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Ancient Golem card:+12/28% Total Drop Rate (Passive) 3 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Crystal Glunko card:+0/42% Total Drop Rate (Passive) 0 -> 7 · Autistronaut
@@ -31,7 +28,7 @@
 - [ ] Codex - Drop Rate Friend Bonus: +11.24/37.5% Drop RateFrom IdleOnLech (1844) 11.24 -> 37.5 · account
 - [x] Upgrade Vault - Drops for Days: +76.50% Drop Rate, also known by the IdleOn community as DR(1.53 per level aft
 - [x] Gem Shop - Deathbringer Pack: +200/200% Drop Rate
-- [ ] Skull of Major Droprate: +0.0% Drop Rate bonus for all characters, always!(1.00 per level after Writhing Grimo 0 -> 999999 · account
+- [ ] Skull of Major Droprate: +0.0% Drop Rate bonus for all characters, always!(1.50 per level after Writhing Grimo 0 -> 999999 · account
 - [ ] Plutus the Prosperous: Not built (1/50)1.00x Drop Rate 0 -> 1 · account
 - [ ] Owl - Drop Rate:+287.5% Drop Rate 11 -> ∞ · Autistopher
 - [ ] Stamps - Golden Sixes Stamp: +26.47% Drop RateNote: Can be increased by Exalting the stamp 90 -> 210 · Autistopher
@@ -43,13 +40,13 @@
 - [x] Weekly Ballot - Drop Rate: +0.0/69.92%(Buff is Inactive)
 - [ ] Equinox: Faux Jewels: +0/175% Drop Rate 0 -> 35 · Autistopher
 - [x] Armor Set - Efaunt Set: +25.0% Drop Rate
-- [x] Hat Rack - Drop Rate: +176.67%41 hats, 1.51x multi
-- [x] Hat Rack - Drop Rate Multi: +1.51%41 hats, 1.51x multi
+- [x] Hat Rack - Drop Rate: +177.84%42 hats, 1.52x multi
+- [x] Hat Rack - Drop Rate Multi: +3.04%42 hats, 1.52x multi
 - [ ] Breeding - Shiny Slime: +5/20% Drop Rate 5 -> 20 · Autistacular
 - [ ] Breeding - Shiny Xylobone: +10/20% Drop Rate 10 -> 20 · Autistacular
 - [ ] Breeding - Shiny Choccie: +5/20% Drop Rate 5 -> 20 · Autistacular
-- [ ] Grey Tome Book: 1.50x higher bonuses from the Tome(1.00 per level: Not scaled by Writhing Grimoire) 50 -> 150 · Autistopher
-- [x] Tome- Red Pages:+187.9% Drop Rate37,646 Total Tome PointsIncreases every 100 points over 8000
+- [ ] Grey Tome Book: 1.75x higher bonuses from the Tome(1.00 per level: Not scaled by Writhing Grimoire) 75 -> 150 · Autistopher
+- [x] Tome- Red Pages:+216.8% Drop Rate38,043 Total Tome PointsIncreases every 100 points over 8000
 - [x] Cape Vine - Chains of the Gilded Vaultguard+11.5% Drop Rate MultiPlain Vine: 0.29x
 - [ ] Cape Vine - Lovely Balloon+250% Drop RateNot deposited 0 -> 1 · Autistachio
 - [x] Cape Vine - Molten Cloak+8.62% Drop RatePlain Vine: 0.29x
@@ -60,8 +57,8 @@
 - [ ] Cavern 13- Wisdom Monument:+0.0% Player Drop Rate 0 -> ∞ · Autistabish
 - [x] Achievements - Big Big Hampter: +4/4% Drop Rate
 - [x] Achievements - Summoning GM: +6/6% Drop Rate
-- [ ] Farming Crop Depot - Highlighter:+279.79/495.01% DR 230 -> 330 · Autiszemo
-- [x] Land Ranks - Seed of Loot:Increases the Drop Rate of all characters by +851.63%
+- [ ] Farming Crop Depot - Highlighter:+428.2/746.1% DR 232 -> 330 · Autiszemo
+- [x] Land Ranks - Seed of Loot:Increases the Drop Rate of all characters by +947.24%
 - [ ] Exotic Market - POMMELION SEED:+0/25% Drop Rate 0 -> ∞ · Autiszemo
 - [x] Summoning Bonus:+416.32% Drop Rate
 - [ ] Emperor Showdown:+30% Drop Rate 3 -> ∞ · Autistocat
@@ -73,7 +70,7 @@
 - [x] Gallery - One of the Divine106.24% Drop RatePodium Multi: 2x
 - [x] Gallery - Luckiest Lad777% Drop Rate
 - [x] Gallery - Luckier Lad126.47% Drop RatePodium Multi: 2x
-- [x] Gallery - Lucky Lad13.28% Drop RatePodium Multi: 1.5x
+- [x] Gallery - Lucky Lad17.71% Drop RatePodium Multi: 2x
 - [x] Gallery - Ultra Unboxer3% Drop Rate
 - [x] Gallery - Balling Nametag126.47% Drop RateLevel Multi: 2.5x
 - [ ] Gallery - Treasure Nametag25% Drop Rate 0 -> 5 · Autistachio
@@ -89,7 +86,7 @@
 - [ ] Companions - Crystal Glunko:1.50x Damage, 1.40x Class EXP, 1.30x Drop Rate, and 1.20x extra Kills 0 -> 1 · account
 - [ ] Companions - Mallay:1.30x Drop Rate 0 -> 1 · account
 - [x] These bonuses are applied after the flat account-wide and character-specific bonuses in the shown order.
-- [ ] Siege Breaker Talent - Archlord of the Pirates: 1.16563/1.19015x Drop Rate MULTILevel 401/762 with your curren 0.01M -> 1.00M · account
+- [ ] Siege Breaker Talent - Archlord of the Pirates: 1.16893/1.19015x Drop Rate MULTILevel 432/762 with your curren 0.01M -> 1.00M · account
 - [x] Rift - Sneaking Mastery: +30/30% Drop Rate
 - [x] Gem Shop - Island Explorer Pack: 1.2/1.2x Drop Rate MULTI
 - [x] Map-specific: Drop Rate MULTI from Arcane Cultist's 'Overwhelming Energy' talent. See character-specific secti
@@ -121,16 +118,16 @@
 - [x] Journeyman Talent - Cards Galore: +44.2% Card Drop Chance if maxedJman only
 - [x] Star Talent - Cardiovascular!: +33.53% Card Drop Chance if maxed
 
-## Stamps: Sources of Carry Capacity  (14 owned / 12 missing)
+## Stamps: Sources of Carry Capacity  (15 owned / 11 missing)
 - [x] Jade Emporium - Level Exemption:Completely and utterly removes the UNDER-LEVELED bonus reduction of all stamps
 - [x] Lab Bonus - Certified Stamp Book: 2/2x
 - [x] Pristine Charms - Liqorice Rolle:1.25x Bigger Bonuses of Non Misc Stamps
 - [ ] Lil' Mining Baggy Stamp: +550 Mining Carry Cap 220 -> 310 · Autistopher
-- [ ] Choppin' Bag Stamp: +1364 Choppin Carry Cap 220 -> 330 · Autistopher
-- [ ] Matty Bag Stamp: +1302 Material Carry Cap 210 -> 410 · Autistopher
+- [ ] Choppin' Bag Stamp: +1386 Choppin Carry Cap 220 -> 330 · Autistopher
+- [ ] Matty Bag Stamp: +1323 Material Carry Cap 210 -> 410 · Autistopher
 - [ ] Bag o Heads Stamp: +300% Fish Carry Cap 120 -> 224 · Autistopher
 - [ ] Bugsack Stamp: +320% Bug Carry Cap 128 -> 224 · Autistopher
-- [ ] Mason Jar Stamp: +248% All Carry Cap 100 -> 160 · Autistopher
+- [ ] Mason Jar Stamp: +252% All Carry Cap 100 -> 160 · Autistopher
 - [x] Bribe: Bottomless Bags: +5/5%
 - [ ] Guild Bonus - Rucksack:+18.53% Total Carry Cap 18 -> 50 · account
 - [ ] Level 25 Pantheon Shrine: +78%Shrines have no Max level. Goal of 32 is arbitrary 25 -> 32 · Autistastic
@@ -145,7 +142,7 @@
 - [ ] Jman's Extra Bags talent (Materials only) 250 -> 441 · Autistopher
 - [x] 113 available Inventory Slots
 - [x] Highest Type-Specific Capacity Bag crafted
-- [ ] Prayer: Ruck Sack: 141/177% 38 -> 50 · Autistopher
+- [x] Prayer: Ruck Sack: 177/177%
 - [x] Prayer: REMOVE ZERG RUSHOGEN (-34.8% Carry Capacity)
 - [x] Star Talent: Telekinetic Storage
 
@@ -173,41 +170,41 @@
 - [ ] TRUE ZEN:1.16x higher bonuses from Zenith Statues 8 -> 250 · Autisticles
 - [x] MeritocracyAll of your Statues give 1.5x higher bonuses than normalBonus not active
 - [ ] Event Shop - Smiley Statue: 1/1.3x 0 -> 1 · Autisticles
-- [x] Level 187 Dragon Statue: 5.304x
+- [x] Level 202 Dragon Statue: 5.65x
 - [x] Upgrade Vault - Statue Bonanza: 2.53x higher bonuses from Power, Speed, Mining, and Lumberbob Statues(3.06 per
-- [x] Total Multi for all statues: 61.05xVault statues: 154.46x
-- [ ] Zenith Power Statue: +202,959.67 Base Damage 438 -> ∞ · Autisticles
-- [ ] Zenith Speed Statue: +7,166.92% Move Speed 464 -> ∞ · Autisticles
-- [ ] Zenith Mining Statue: +18,396.12 Mining Power 397 -> ∞ · Autisticles
-- [ ] Zenith Feasty Statue: +24,298.36% Food Effect 398 -> ∞ · Autisticles
-- [ ] Zenith Health Statue: +68,682.55 Base Health 375 -> ∞ · Autisticles
-- [ ] Onyx Kachow Statue: +529.6% Crit Damage 36 -> ∞ · Autisticles
-- [ ] Zenith Lumberbob Statue: +18,396.12 Choppin Power 397 -> ∞ · Autisticles
-- [ ] Zenith Thicc Skin Statue: +19,780.57 Base Defence 324 -> ∞ · Autisticles
-- [ ] Zenith Oceanman Statue: +5,989.12 Fishing Power 327 -> ∞ · Autisticles
-- [ ] Zenith Ol Reliable Statue: +5,934.17 Catchin Power 324 -> ∞ · Autisticles
-- [ ] Zenith Exp Statue: +1,611.75% Class Exp 264 -> ∞ · Autisticles
-- [ ] Zenith Anvil Statue: +8,852.42% Product Spd 290 -> ∞ · Autisticles
-- [ ] Zenith Cauldron Statue: +8,425.06% Alchemy Exp 276 -> ∞ · Autisticles
-- [ ] Zenith Beholder Statue: +4,847.46% Crit Chance 397 -> ∞ · Autisticles
-- [ ] Zenith Bullseye Statue: +18,071.14% Accuracy 370 -> ∞ · Autisticles
-- [ ] Zenith Box Statue: +4,084.32 Trappin Power 223 -> ∞ · Autisticles
-- [ ] Zenith Twosoul Statue: +3,681.38 Worship Power 201 -> ∞ · Autisticles
-- [ ] Zenith Ehexpee Statue: +1,550.7% Skill Exp 254 -> ∞ · Autisticles
-- [ ] Zenith Seesaw Statue: +5,799.86% Cons Exp 190 -> ∞ · Autisticles
-- [ ] Zenith Pecunia Statue: +14,408.07% Coins 236 -> ∞ · Autisticles
-- [ ] Zenith Mutton Statue: +4,102.64% Cooking Exp 224 -> ∞ · Autiszemo
-- [ ] Zenith Egg Statue: +5,763.23% Breeding Exp 236 -> ∞ · Autistacular
-- [ ] Zenith Battleaxe Statue: +2,893.82% Damage 237 -> ∞ · Autisticles
-- [ ] Zenith Spiral Statue: +11,782.87% Divinity Exp 193 -> ∞ · Autistabish
-- [ ] Zenith Boat Statue: +6,440.9% Sailing Spd 211 -> ∞ · Autisticles
-- [ ] Zenith Compost Statue: +5,934.17% Farming Exp 243 -> ∞ · Autiszemo
-- [ ] Zenith Stealth Statue: +5,512.92% Stealth 301 -> ∞ · Autisticles
-- [ ] Zenith Essence Statue: +4,652.1% White Ess 127 -> ∞ · Autisticles
-- [ ] Zenith Villager Statue: +3,846.22% Villager Exp 210 -> ∞ · Autisticles
-- [ ] Zenith Dragon Statue: +430.45% Statues Bonus 187 -> ∞ · Autisticles
-- [ ] Gold Spelunky Statue: +158.6% Spelunk Exp 138 -> ∞ · Autisticles
-- [ ] Gold Coral Statue: +8.73% Daily Coral 38 -> ∞ · Autisticles
+- [x] Total Multi for all statues: 65.03xVault statues: 164.51x
+- [ ] Zenith Power Statue: +216,170.72 Base Damage 438 -> ∞ · Autisticles
+- [ ] Zenith Speed Statue: +7,715.68% Move Speed 469 -> ∞ · Autisticles
+- [ ] Zenith Mining Statue: +19,790.97 Mining Power 401 -> ∞ · Autisticles
+- [ ] Zenith Feasty Statue: +26,140.09% Food Effect 402 -> ∞ · Autisticles
+- [ ] Zenith Health Statue: +73,153.23 Base Health 375 -> ∞ · Autisticles
+- [ ] Onyx Kachow Statue: +564.07% Crit Damage 36 -> ∞ · Autisticles
+- [ ] Zenith Lumberbob Statue: +19,790.97 Choppin Power 401 -> ∞ · Autisticles
+- [ ] Zenith Thicc Skin Statue: +22,368.63 Base Defence 344 -> ∞ · Autisticles
+- [ ] Zenith Oceanman Statue: +6,730.1 Fishing Power 345 -> ∞ · Autisticles
+- [ ] Zenith Ol Reliable Statue: +6,710.59 Catchin Power 344 -> ∞ · Autisticles
+- [ ] Zenith Exp Statue: +1,846.71% Class Exp 284 -> ∞ · Autisticles
+- [ ] Zenith Anvil Statue: +10,013.86% Product Spd 308 -> ∞ · Autisticles
+- [ ] Zenith Cauldron Statue: +9,591.2% Alchemy Exp 295 -> ∞ · Autisticles
+- [ ] Zenith Beholder Statue: +5,215.01% Crit Chance 401 -> ∞ · Autisticles
+- [ ] Zenith Bullseye Statue: +19,455.51% Accuracy 374 -> ∞ · Autisticles
+- [ ] Zenith Box Statue: +4,350.18 Trappin Power 223 -> ∞ · Autisticles
+- [ ] Zenith Twosoul Statue: +3,921.01 Worship Power 201 -> ∞ · Autisticles
+- [ ] Zenith Ehexpee Statue: +2,015.78% Skill Exp 310 -> ∞ · Autisticles
+- [ ] Zenith Seesaw Statue: +6,177.38% Cons Exp 190 -> ∞ · Autisticles
+- [ ] Zenith Pecunia Statue: +15,345.92% Coins 236 -> ∞ · Autisticles
+- [ ] Zenith Mutton Statue: +4,408.7% Cooking Exp 226 -> ∞ · Autiszemo
+- [ ] Zenith Egg Statue: +6,138.37% Breeding Exp 236 -> ∞ · Autistacular
+- [ ] Zenith Battleaxe Statue: +3,992.54% Damage 307 -> ∞ · Autisticles
+- [ ] Zenith Spiral Statue: +18,662.2% Divinity Exp 287 -> ∞ · Autistabish
+- [ ] Zenith Boat Statue: +9,526.18% Sailing Spd 293 -> ∞ · Autisticles
+- [ ] Zenith Compost Statue: +7,074.73% Farming Exp 272 -> ∞ · Autiszemo
+- [ ] Zenith Stealth Statue: +5,949.8% Stealth 305 -> ∞ · Autisticles
+- [ ] Zenith Essence Statue: +9,051.49% White Ess 232 -> ∞ · Autisticles
+- [ ] Zenith Villager Statue: +4,096.58% Villager Exp 210 -> ∞ · Autisticles
+- [ ] Zenith Dragon Statue: +464.98% Statues Bonus 202 -> ∞ · Autisticles
+- [ ] Gold Spelunky Statue: +168.93% Spelunk Exp 138 -> ∞ · Autisticles
+- [ ] Gold Coral Statue: +9.3% Daily Coral 38 -> ∞ · Autisticles
 
 ## Vials: Sources of bonus Vial Effect  (3 owned / 2 missing)
 - [ ] Total Vial Effect bonus: 4.84x 4.84x -> 5.96x · Autistocat
@@ -216,10 +213,10 @@
 - [ ] You have 56/84 maxed Vials 56 -> 84 · Autistocat
 - [x] Lab Bonus - My 1st Chemistry Set: 2/2x
 
-## Sigils: Sources of Sigil Charging Speed. Grand total: 424.592x  (5 owned / 5 missing)
+## Sigils: Sources of Sigil Charging Speed. Grand total: 567.381x  (5 owned / 5 missing)
 - [x] W2 Achievement: Vial Junkee: +20/20%
 - [x] Gem Shop - Sigil Supercharge (W1&2): +200/200%
-- [ ] Level 2 Pea Pod: +300/4800% 2 -> 5 · Autistocat
+- [ ] Level 3 Pea Pod: +600/4800% 3 -> 5 · Autistocat
 - [x] Vial - Willow Sippy (Willow Logs): +251.680
 - [ ] Stamps - Sigil Stamp: +20.39% Sigil Charge rate 156 -> 324 · Autistopher
 - [x] Summoning Bonus:14.32x Sigil SPD
@@ -272,20 +269,20 @@
 - [ ] Autistopher: Prayer not needed. You may remove if desired. 👍 97.1% -> 90% · Autiszemo
 - [ ] Autistachio: Prayer not needed, not worn. 👍 97.1% -> 90% · Autiszemo
 
-## Sampling: Sources of Printer Output. Grand Total: 17.071 - 102.426x  (8 owned / 6 missing)
+## Sampling: Sources of Printer Output. Grand Total: 16.566 - 99.397x  (8 owned / 6 missing)
 - [x] Blue Dot before your sample = Only 2x from Lab is active
 - [x] Yellow Star = Only 3x from Harriep is active
 - [x] Purple Swirl = 6x total from Lab and Harriep
 - [x] Lab Bonus: Wired In: 2x (Thanks Doot!)
 - [x] Divinity: Harriep Major Link bonus: 3x (Thanks Doot!)
-- [x] DK's King of the Remembered: 1.232xNot max booked!Not max leveled in any preset!
-- [ ] Sailing: Level 6 Gold Relic:1.14x (2/140 days) 2 -> 140 · Autisticles
+- [x] DK's King of the Remembered: 1.238xNot max booked!Not max leveled in any preset!
+- [ ] Sailing: Level 6 Gold Relic:1.07x (1/140 days) 1 -> 140 · Autisticles
 - [ ] Event Shop: Supreme Wiring:1.00x (0/50 days) 0 -> 50 · Autistotle
 - [ ] Companions - Biggole Mole:3d Printer samples grow +1%/day for 100 days 0 -> 1 · Autiszemo
-- [ ] Compass: Nomadic-3: Moon of Print: 1.39x (19/100 days) 19 -> 100 · Autistacular
+- [ ] Compass: Nomadic-3: Moon of Print: 1.41x (20/100 days) 20 -> 100 · Autistacular
 - [ ] Legend Talent: Yet Another Printer Multi (Lv 0/2):1.00x (0/20 days) 0 -> 20 · Autisticles
 - [x] Weekly Ballot - 1.000/1.368x(Buff is Inactive)
-- [ ] Rift: Skill Mastery: base 7%Additional 1% per Skill at 750: 14/18% 21% -> 25% · Autiszemo
+- [ ] Rift: Skill Mastery: base 7%Additional 1% per Skill at 750: 16/18% 23% -> 25% · Autiszemo
 - [x] Pristine Charms - Lolly Flower:+25% Printer Output
 
 ## Library: Sources of Max Book Levels (332/441)  (5 owned / 2 missing)
@@ -297,53 +294,53 @@
 - [x] Salt Lick: +20/20
 - [ ] Summoning Bonus:+62 Library Max 62 -> 96 · Autistocat
 
-## Library: Sources of bonus talent levels beyond book levels  (36 owned / 5 missing)
+## Library: Sources of bonus talent levels beyond book levels  (37 owned / 4 missing)
 - [x] Set bonus: Kattlekruk Set: +5/5
 - [x] Companion: Rift Slug: +25/25
-- [ ] ES Family Bonus: +14.Next increase at Class Level: 973 -> 1118 · account
+- [ ] ES Family Bonus: +14.Next increase at Class Level: 994 -> 1118 · account
 - [ ] Equinox: Equinox Symbols: +0/23 0 -> 23 · Autistopher
 - [x] W5 Achievement: Maroon Warship: +1/1
 - [ ] Rift: Sneaking Mastery: +0/5 (Mastery III) 2 -> 3 · Autistacular
-- [ ] Grimoire: Skull of Major Talent: +0/30 0 -> 30 · Autiszemo
+- [x] Grimoire: Skull of Major Talent: +30/30
 - [ ] Tesseract: Universe Talent: +0/5 0 -> 5 · Autistocat
 - [x] Divinity: Arctis Minor Link: +17/17
 - [x] Symbols of Beyond: +15/17
-- [x] Final talent level: 409
+- [x] Final talent level: 439
 - [x] Divinity: Arctis Minor Link: +17/17
 - [x] Symbols of Beyond: +15/17
-- [x] Final talent level: 409
+- [x] Final talent level: 439
 - [x] Divinity: Arctis Minor Link: +17/17
 - [x] Symbols of Beyond: +14/17
-- [x] Final talent level: 408
+- [x] Final talent level: 438
 - [x] Divinity: Arctis Minor Link: +17/17
-- [x] Symbols of Beyond: +15/17
-- [x] Final talent level: 409
+- [x] Symbols of Beyond: +17/17
+- [x] Final talent level: 441
 - [x] Divinity: Arctis Minor Link: +17/17
 - [x] Symbols of Beyond: +14/17
 - [x] ES Family Guy: +5
-- [x] Final talent level: 413
+- [x] Final talent level: 443
 - [x] Divinity: Arctis Minor Link: +17/17
 - [x] Symbols of Beyond: +15/17
-- [x] Final talent level: 409
+- [x] Final talent level: 439
 - [x] Divinity: Arctis Minor Link: +17/17
-- [x] Final talent level: 394
+- [x] Final talent level: 424
 - [x] Divinity: Arctis Minor Link: +17/17
 - [x] Symbols of Beyond: +15/17
-- [x] Final talent level: 409
+- [x] Final talent level: 439
 - [x] Divinity: Arctis Minor Link: +17/17
 - [x] Symbols of Beyond: +15/17
 - [x] ES Family Guy: +5
-- [x] Final talent level: 414
+- [x] Final talent level: 444
 - [x] Divinity: Arctis Minor Link: +17/17
 - [x] Symbols of Beyond: +16/17
-- [x] Final talent level: 410
+- [x] Final talent level: 440
 - [x] Divinity: Arctis Minor Link: +11/11
-- [x] Final talent level: 388
+- [x] Final talent level: 418
 
-## Library: Sources of Checkout Speed  (4 owned / 4 missing)
+## Library: Sources of Checkout Speed  (5 owned / 3 missing)
 - [ ] Meal - Fortune Cookie: +1,719.266% Library Checkout Spd 111 -> 180 · Autiszemo
-- [ ] Oxygen - Library Booker: 56/60% 28 -> 30 · Autistopher
-- [x] Talent Book Library building: 960/680%
+- [x] Oxygen - Library Booker: 60/60%
+- [x] Talent Book Library building: 990/680%
 - [x] Ignore Overdues bubble: 69.8/100%
 - [ ] Vial - Chonker Chug: +58.08% 12 -> 13 · Autistocat
 - [ ] Stamps - Biblio Stamp: +42% Faster Books 42 -> 66 · Autistopher
@@ -358,20 +355,20 @@
 
 ## Atom Collider: Sources of Atom Collider Cost Reduction  (5 owned / 5 missing)
 - [x] W5 Taskboard Merit: 28/28%The in-game display is incorrect. Don't @ me.
-- [ ] Neon - Damage N' Cheapener: 32/50% 32 -> 50 · Autistastic
+- [ ] Neon - Damage N' Cheapener: 37/50% 37 -> 50 · Autistastic
 - [x] Superbit: Atom Redux: 10/10%
-- [ ] Atom Collider building: 13.7/20.0% 137 -> 200 · Autistastic
+- [ ] Atom Collider building: 14.0/20.0% 140 -> 200 · Autistastic
 - [x] Atom Split bubble: 9.94/14%
 - [ ] Stamps - Atomic Stamp: +12.59% lower Atom upgrade costs 136 -> 144 · Autistopher
-- [ ] Death of the Atom Price: All Atoms are +0.0% cheaper to upgrade(1.00 per level after Writhing Grimoire)Require 0 -> 999999 · Autistastic
+- [ ] Death of the Atom Price: All Atoms are +0.0% cheaper to upgrade(1.50 per level after Writhing Grimoire)Require 0 -> 999999 · Autistastic
 - [ ] Nomadic-15: Atomic Cost Crash: All Atoms are +4.00% cheaper to upgrade(1.00 per level) 4 -> 999999 · Autistastic
-- [x] Remaining cost: 47.57%
-- [x] Total discount: 52.43% off
+- [x] Remaining cost: 46.40%
+- [x] Total discount: 53.60% off
 
 ## Breeding: Sources of Shiny Pet Level Rate  (4 owned / 6 missing)
 - [x] Summoning Bonus:16.82x Shiny EXP
 - [ ] Lamp Wish: World 4 Stuff: +232.3% 232.3 -> ∞ · Autistacular
-- [ ] Farming Crop Depot - Crayon:+3465.05/4971.6% Mobs 230 -> 330 · Autiszemo
+- [ ] Farming Crop Depot - Crayon:+5268.1/7493.42% Mobs 232 -> 330 · Autiszemo
 - [x] Lab Jewel - Emerald Ulthurite: +48/48%
 - [x] Faster Shiny Mob Lv Up Rate Shiny Pets: +168% total
 - [ ] Breeding Upgrade - Grand Martial of Shinytown: +240% 48 -> 300 · Autistacular
@@ -401,7 +398,7 @@
 - [ ] Menagerie Unlock 21: Boost the Max Cooking LV by +10Costs 29.75M Lumi, needs a higher Menagerie Rank 0 -> 1 · Autiszemo
 
 ## Sailing: Sources of Sailing Speed  (10 owned / 12 missing)
-- [x] Total Sailing Speed bonus: 37066.3x
+- [x] Total Sailing Speed bonus: 45130.66x
 - [ ] Anyone Minor Linked to Purrmep: +0.00% 0 -> 1 · Autisticles
 - [ ] Smolderin' Plateau- Crawler card:+20/28% Sailing Speed (Passive) 5 -> 7 · Autistronaut
 - [ ] Bosses n Nightmares- Kattlekruk card:+24/42% Sailing Speed (Passive) 4 -> 7 · Autistronaut
@@ -410,14 +407,14 @@
 - [x] Purrmep Blessing: +399%
 - [x] Weekly Ballot - 1.000/1.920x(Buff is Inactive)
 - [ ] Bagur Blessing: +315% 63 -> 100 · Autisticles
-- [ ] Artifact - 10 AD Tablet: +3967.7/5554.79% 5 -> 7 · Autisticles
+- [ ] Artifact - 10 AD Tablet: +4035.53/5649.74% 5 -> 7 · Autisticles
 - [ ] Stamps - Sailboat Stamp: +237.5% Sailing Speed 95 -> 160 · Autistopher
-- [ ] Statues - Zenith Boat Statue: +6,440.9% Sailing Spd 211 -> ∞ · Autisticles
+- [ ] Statues - Zenith Boat Statue: +9,526.18% Sailing Spd 293 -> ∞ · Autisticles
 - [ ] Meal - Popped Corn: +3,043.101% Sailing Speed 111 -> 180 · Autiszemo
 - [x] Vial - Oj Jooce: +125.84%
 - [x] Rift - Sailing Skill Mastery 200: +17%
-- [ ] MSA Sailing: +106% (+1% per 10 waves in Worship) 1061 -> 2100 · Autisticles
-- [x] Upgrade Vault - Speedy Sailing: +117.00% Faster Sailing speed for all boats! Faster trips mean more CHESTS!(1.
+- [ ] MSA Sailing: +111% (+1% per 10 waves in Worship) 1111 -> 2100 · Autisticles
+- [x] Upgrade Vault - Speedy Sailing: +121.00% Faster Sailing speed for all boats! Faster trips mean more CHESTS!(1.
 - [x] Star Signs - C. Shanti Minor: +38.97%
 - [ ] Star Sign - Seraph Cosmos: Multis Passive signs by 1.949/5x. Increases every 20 Summoning levels. 131 -> 140 · Autistocat
 - [ ] Silkrode Nanochip: None Owned. Would double other signs if equipped. 0 -> 1 · Autistopher
@@ -425,12 +422,12 @@
 - [x] Legend Talent - Davey Jones Returns: 1.6x bonus to all the same stats that 'Davey Jones Training' gives, check
 
 ## Farming: Sources of Magic Bean Bonus  (3 owned / 7 missing)
-- [x] Magic Beans Bonus: 5.453x
+- [x] Magic Beans Bonus: 5.984x
 - [ ] More Beenz:+184/1000% magic beans gained when trading in crops 92 -> 500 · Autiszemo
 - [x] Jade Emporium - Deal Sweetening:Earn +25% more Magic Beans from the mysterious Legumulyte bean merchant found 
 - [x] W6 Achievement: Crop Flooding: +5/5%
-- [ ] Upgrade Vault - Bigger Better Beans: Get +62.00% more Magic Beans to spend at the Night Market!(2.00 per level 31 -> 50 · Autiszemo
-- [ ] LEGUMIOSO I:Level 0: +0/250% Extra Beans from Legumulyte 0.00% -> 100% · Autiszemo
+- [ ] Upgrade Vault - Bigger Better Beans: Get +72.00% more Magic Beans to spend at the Night Market!(2.00 per level 36 -> 50 · Autiszemo
+- [ ] LEGUMIOSO I:Level 36: +8.69/250% Extra Beans from Legumulyte 3.47% -> 100% · Autiszemo
 - [ ] LEGUMIOSO II:Level 0: +0/350% Extra Beans from Legumulyte 0.00% -> 100% · Autiszemo
 - [ ] LEGUMIOSO III:Level 0: +0/420% Extra Beans from Legumulyte 0.00% -> 100% · Autiszemo
 - [ ] LARGUMES I:Level 0: 1/1.9x more Beans from Lugumulyte 0.00% -> 100% · Autiszemo
@@ -456,7 +453,7 @@
 - [ ] Event Shop - Coolral: Boosts daily gain for the Coral Reef in W7 by 1.30x 0 -> 1 · Autistotle
 - [x] Gem Shop - More Coral (W7): x3.0/x3.0 Daily Corals
 - [ ] You now generate 0% more Daily Coral for the Coral Reef back in W7 town! 0 -> ∞ · Autistachio
-- [x] +2% Daily Reef Coral per Woodular Shrine level above 200Total Bonus: +78% Daily Reef Coral
+- [x] +2% Daily Reef Coral per Woodular Shrine level above 200Total Bonus: +86% Daily Reef Coral
 - [ ] Clam Work: +0% Daily Corals past level 5 2 -> 6 · Autistachio
 - [ ] Killroy - Daily Coral: Permanently boosts daily coral gain by +0%0 purchase 0.00% -> 100% · Autistachio
 - [ ] Stamps - Unlock Corale Stamp 0 -> 1 · Autistopher
@@ -465,4 +462,4 @@
 - [ ] Arcade Bonus 57: +2.37/20.1% Daily Coral 31 -> 101 · Autisticles
 - [x] Jade Emporium - Coral Conservationism:Boosts daily coral gain at the Coral Reef in World 7 in Shimmerfin Deep 
 - [ ] Shimmerfin Deep- Demonblub card:+2/14% Daily Coral (Passive) 1 -> 7 · Autistronaut
-- [ ] Statues - Gold Coral Statue: +8.73% Daily Coral 38 -> ∞ · Autisticles
+- [ ] Statues - Gold Coral Statue: +9.3% Daily Coral 38 -> ∞ · Autisticles

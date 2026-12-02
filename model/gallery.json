@@ -19,6 +19,7 @@
   "Snowflake Nametag",
   "Timeless Nametag",
   "Tome Apprentice Nametag",
+  "Tome Journeyman Nametag",
   "Tome Legend Nametag",
   "Vman Nametag"
  ],
@@ -32,7 +33,6 @@
   "4th Anniversary IdleOn Nametag",
   "Deadbones Nametag",
   "Treasure Nametag",
-  "Tome Journeyman Nametag",
   "Tome Expert Nametag",
   "Tome Elite Nametag",
   "Tome Pro Nametag",
@@ -185,13 +185,6 @@
   {
    "group": "Get and bring to Codfrey",
    "tab": "Nametag",
-   "label": "Tome Journeyman Nametag7% Fight Afk Gain7% Skill Afk Gain",
-   "cur": "0",
-   "goal": "1"
-  },
-  {
-   "group": "Get and bring to Codfrey",
-   "tab": "Nametag",
    "label": "Tome Expert Nametag10% Total Damage10% Mob Respawn",
    "cur": "0",
    "goal": "1"
@@ -290,25 +283,25 @@
   {
    "group": "Gallery Showcase",
    "tab": "Trophy podium",
-   "label": "One of the Divine106.24% Drop Rate88.53% Total DamagePodium Multi: 2x",
-   "cur": "",
-   "goal": "",
-   "completed": true,
-   "res": "gallery-slot-2"
-  },
-  {
-   "group": "Gallery Showcase",
-   "tab": "Trophy podium",
-   "label": "Gladiator25.29% Damage MultiPodium Multi: 2x",
-   "cur": "",
-   "goal": "",
-   "completed": true,
-   "res": "gallery-slot-2"
-  },
-  {
-   "group": "Gallery Showcase",
-   "tab": "Trophy podium",
    "label": "Luckier Lad126.47% Drop Rate12.65% LukPodium Multi: 2x",
+   "cur": "",
+   "goal": "",
+   "completed": true,
+   "res": "gallery-slot-2"
+  },
+  {
+   "group": "Gallery Showcase",
+   "tab": "Trophy podium",
+   "label": "Lucky Lad17.71% Drop RatePodium Multi: 2x",
+   "cur": "",
+   "goal": "",
+   "completed": true,
+   "res": "gallery-slot-2"
+  },
+  {
+   "group": "Gallery Showcase",
+   "tab": "Trophy podium",
+   "label": "One of the Divine106.24% Drop Rate88.53% Total DamagePodium Multi: 2x",
    "cur": "",
    "goal": "",
    "completed": true,
@@ -380,7 +373,7 @@
   {
    "group": "Gallery Showcase",
    "tab": "Trophy podium",
-   "label": "Lucky Lad13.28% Drop RatePodium Multi: 1.5x",
+   "label": "Gladiator18.97% Damage MultiPodium Multi: 1.5x",
    "cur": "",
    "goal": "",
    "completed": true,
@@ -501,6 +494,13 @@
   {
    "group": "Gallery Showcase",
    "tab": "Nametag",
+   "label": "Tome Journeyman Nametag8.85% Fight Afk Gain8.85% Skill Afk GainLevel Multi: 1x",
+   "cur": "1",
+   "goal": "5"
+  },
+  {
+   "group": "Gallery Showcase",
+   "tab": "Nametag",
    "label": "Tome Legend Nametag25.29% Drop Rate Multi25.29% Afk Gains MultiLevel Multi: 1x",
    "cur": "1",
    "goal": "5"
@@ -522,7 +522,7 @@
   {
    "group": "Gallery Bonuses",
    "tab": "default",
-   "label": "164.41 Weapon Power",
+   "label": "166.31 Weapon Power",
    "cur": "",
    "goal": "",
    "completed": true
@@ -554,7 +554,7 @@
   {
    "group": "Gallery Bonuses",
    "tab": "default",
-   "label": "628.69 LUK",
+   "label": "633.11 LUK",
    "cur": "",
    "goal": "",
    "completed": true
@@ -578,7 +578,7 @@
   {
    "group": "Gallery Bonuses",
    "tab": "default",
-   "label": "399.65% Drop Rate",
+   "label": "404.07% Drop Rate",
    "cur": "",
    "goal": "",
    "completed": true
@@ -602,7 +602,7 @@
   {
    "group": "Gallery Bonuses",
    "tab": "default",
-   "label": "13.28% Skill Afk Gain",
+   "label": "22.13% Skill Afk Gain",
    "cur": "",
    "goal": "",
    "completed": true
@@ -682,7 +682,7 @@
   {
    "group": "Gallery Bonuses",
    "tab": "default",
-   "label": "228.66% Damage Multi",
+   "label": "222.34% Damage Multi",
    "cur": "",
    "goal": "",
    "completed": true
@@ -722,7 +722,7 @@
   {
    "group": "Gallery Bonuses",
    "tab": "default",
-   "label": "12.65% Fight Afk Gain",
+   "label": "21.5% Fight Afk Gain",
    "cur": "",
    "goal": "",
    "completed": true
@@ -825,5 +825,5 @@
   }
  ],
  "tier": "",
- "snapshot": "20261201T1300"
+ "snapshot": "20261202T1548"
 }

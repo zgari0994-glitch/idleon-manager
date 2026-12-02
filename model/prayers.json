@@ -1,11 +1,11 @@
 {
- "snapshot": "20261201T1300",
+ "snapshot": "20261202T1548",
  "souls": {
   "Forest Soul": 327822443,
-  "Dune Soul": 9909936,
-  "Rooted Soul": 7246931,
-  "Frigid Soul": 1197640,
-  "Squishy Soul": 133130554
+  "Dune Soul": 9462622,
+  "Rooted Soul": 539844254,
+  "Frigid Soul": 471240,
+  "Squishy Soul": 551983922
  },
  "prayers": [
   {
@@ -214,14 +214,14 @@
   },
   {
    "name": "Ruck Sack",
-   "lv": 38,
+   "lv": 50,
    "max": 50,
-   "maxed": false,
+   "maxed": true,
    "bonus": "+{% Carry Capacity",
    "curse": "-{% AFK Gain Rate",
    "equipped_by": [],
    "to_max": null,
-   "next": 11705655,
+   "next": 59773482,
    "soul": "Rooted Soul",
    "unlock": "Wave 111 in Acorn Assault",
    "wave_need": 111,
@@ -362,13 +362,15 @@
   ],
   "Autistastic": [
    "Skilled Dimwit",
+   "Ruck Sack",
    "The Royal Sampler",
    "Vacuous Tissue"
   ],
   "Autistabish": [
    "Skilled Dimwit",
    "The Royal Sampler",
-   "Balance of Pain"
+   "Balance of Pain",
+   "Zerg Rushogen"
   ],
   "Autistacular": [
    "The Royal Sampler",
@@ -381,7 +383,8 @@
   ],
   "Autistomatic": [
    "Skilled Dimwit",
-   "The Royal Sampler"
+   "The Royal Sampler",
+   "Balance of Pain"
   ],
   "Autistronaut": [
    "The Royal Sampler",
@@ -395,43 +398,23 @@
   "Autistachio": []
  },
  "ranked": {
-  "Rooted Soul": [
-   {
-    "item": "Ruck Sack 38/50",
-    "currency": "Rooted Soul",
-    "balance": 7246931,
-    "cost": 11705655,
-    "gain_pct": null,
-    "stat": "+{% Carry Capacity",
-    "weight": 2,
-    "note": "AutoReview 38 -> 50",
-    "share": 1.6152568583859843,
-    "afford": false,
-    "score": null
-   }
-  ],
   "Frigid Soul": [
    {
     "item": "Beefy For Real 29/40",
     "currency": "Frigid Soul",
-    "balance": 1197640,
+    "balance": 471240,
     "cost": 3927470,
     "gain_pct": null,
     "stat": "+{% Total Damage",
     "weight": 1,
     "note": "AutoReview 29 -> 40",
-    "share": 3.2793410373735012,
+    "share": 8.33433070197776,
     "afford": false,
     "score": null
    }
   ]
  },
  "targets": {
-  "Ruck Sack": [
-   "38",
-   "50",
-   "Recommended Prayer"
-  ],
   "Beefy For Real": [
    "29",
    "40",
@@ -439,8 +422,8 @@
   ]
  },
  "gold_relic": [
-  2,
+  1,
   140,
-  1.1400000000000001
+  1.07
  ]
 }
