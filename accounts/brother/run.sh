@@ -50,7 +50,7 @@ export PYTHONPATH="$W/ar/mysite"
 # 3) snapshot (skip if this game save is already stored)
 STAMP=$(python3 -c "import json;m=json.load(open('$W/review.json'))['meta'];print(m['game_save_utc'][:16].replace(':','').replace('-',''))")
 D="$B/snapshots/$STAMP"
-if [ -f "$D/meta.json" ] && [ "${FORCE:-0}" != 1 ]; then echo "save $STAMP already stored, nothing new"; exit 0; fi
+if [ -f "$D/meta.json" ] && [ "${FORCE:-0}" != 1 ]; then echo "save $STAMP already stored, nothing new"; python3 "$B/jellyblock.py"; exit 0; fi
 mkdir -p "$D"
 gzip -c "$RAW" > "$D/raw.json.gz"; gzip -c "$W/review.json" > "$D/review.json.gz"
 cp "$W/review_chars.json" "$D/chars.json"; cp "$W/review_systems.json.gz" "$D/systems.json.gz"
@@ -64,4 +64,5 @@ for s in model/ledger.py model/coins.py model/buffs.py model/mechanics.py rinse/
 done
 (cd "$W/ar/mysite" && PYTHONPATH=".:$W/code/model" python3 "$W/code/model/cards2.py")
 cp "$W/code/dashboard/cards.html" "$B/dashboard/index.html"
+python3 "$B/jellyblock.py"
 echo "brother dashboard built for save $STAMP"

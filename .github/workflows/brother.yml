@@ -3,7 +3,7 @@
 name: brother-dashboard
 on:
   push:
-    paths: ['accounts/brother/inbox/**', 'accounts/brother/site/**']
+    paths: ['accounts/brother/inbox/**', 'accounts/brother/site/**', 'accounts/brother/results/corgan/**']   # results = runner finished: re-inject jelly block
   workflow_dispatch:
     inputs:
       force: {description: 'Rebuild even if this save was already stored', type: boolean, default: false}
@@ -32,10 +32,12 @@ jobs:
           git config user.name "brother-dashboard[bot]"
           git config user.email "brother-dashboard@users.noreply.github.com"
           git add accounts/brother
+          git diff --cached --name-only | grep -q 'accounts/brother/snapshots/LATEST' && echo "NEWSAVE=1" >> $GITHUB_ENV || true
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
           git commit -q -m "brother: refresh $(cat accounts/brother/snapshots/LATEST)"
           for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done; exit 1
       - name: Ping private cog runner
+        if: env.NEWSAVE == '1'   # Thread 9: only on a new save (runner results also trigger this workflow; no loop)
         continue-on-error: true
         env: {T: "${{ secrets.RUNNER_DISPATCH_TOKEN }}"}
         run: |

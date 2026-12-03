@@ -13,6 +13,8 @@ def text():
         return f'Cog plan: pending (corgan runner has not finished for save {save})'
     from cogbar import gain, WORTH_IT_PCT
     out = [f"Cog board (corgan {j['corgan_commit'][:7]}{', FALLBACK commit' if j.get('corgan_fallback') else ''}, save {save}, best of {j.get('runs', 1)} runs, worth-it bar {WORTH_IT_PCT}% per goal):"]
+    if any('error' in r for r in j['goals'].values()):  # Thread 9: crash inside corgan's optimizer (brother board), reported to corgan later
+        return 'Cog plan: corgan error on this board'
     for g, r in j['goals'].items():
         c, gn = r['change_pct'], gain(g, r)
         if gn < WORTH_IT_PCT:
