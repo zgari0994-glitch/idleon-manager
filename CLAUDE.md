@@ -1,16 +1,14 @@
 # IdleOn Manager (Zack, profile Autiszemo, 11 characters)
 Lean core. Details live in docs/ and are opened ONLY when a task needs them. Plan of record: Project doc claude/Rebuild-Plan.md.
 
-## LAWS
-1. Main goal = biggest account need each pull (model/goalpick.py), measurable target (now Spelunking: next lore boss). If another system blocks it, that system's owner hard-focuses the unblock. Goal switches only when its target is hit or another need outranks it 2 pulls in a row, and Zack confirms.
-2. Focus never means neglect: every character still does every system and duty they own, every day.
-3. Side goals: a short personal goal that also helps the account, finished fast, then back to the main goal.
+## Main goal (Laws retired, Zack 2026-12-03)
+Main goal = biggest account need, recomputed every pull (model/goalpick.py = top of model/priority.py). Changes fluidly, no confirm step. Switching cost not modeled yet (Phase 4 allocation), so until then the pick is "my read". Every system is checked on every card. Exclusive resources (AFK slots, currencies, skill training) go to the highest-value use.
 
-## Card jobs (from the model, never hand-written)
-Order: Zack's one-day intent (brain/plans.yaml, drops next pull) > Law 2 duties > masterclass duty (Tacular Compass, Zemo Grimoire with Topher bench only if needed, Cat Tesseract) > top-scored task (model/score.py). No standing plans: overnight and parks are decided in the moment from the latest save (Zack 2026-11-29).
+## Cards (from the model, never hand-written)
+Built in zack-pull by model/checklist.py. GLOBAL section = jobs anyone can do (table in model/scope.py, Zack approves), done on whichever character Zack is on. Character cards = class, masterclass and personal jobs only. Order: Zack's one-day intent, then scored tasks. Overnight and parks decided in the moment from the latest save.
 
 ## Usage (the weekly limit is the #1 constraint)
-- Normal question: at most 2 tool calls. Call 1 = `python3 tools/card.py <nickname>` or `python3 tools/lookup.py <system> [terms]`.
+- Normal question: at most 2 tool calls. Call 1 = read plans/brief.md (small, rebuilt every pull: save age, main goal, Global list, one line per character). Drill down only if needed: `python3 tools/card.py <nickname>` (Global + that card) or `python3 tools/lookup.py <system> [terms]`.
 - Repo blocked? Read ONLY https://idleon-brother.pages.dev/cards.html and give its save age. Never answer from Project docs (legacy, weeks old).
 - Bigger work: ask Zack first with a call estimate. Answer follow-ups from what's loaded. Recommend a fresh thread at ~15 calls or 20 turns.
 - Never pull or re-run the pipeline unless Zack says "pull" or "after work". No scheduled tasks.

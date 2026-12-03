@@ -1,7 +1,6 @@
-"""Main account goal = the biggest need from the review each pull (Zack 2026-11-27, Law 1 v2).
-- Candidate goal = #1 need in model/priority.py (score, owners, why).
-- The current goal stays until its target is hit OR another need outranks it on 2 pulls in a row.
-  Then the card shows "switch goal to X?" and Zack confirms. Nothing switches silently.
+"""Main account goal = the biggest need, recomputed every pull (Zack 2026-12-03: Laws retired, goal changes fluidly).
+- Goal = #1 need in model/priority.py (score, owners, why). No 2-pull rule, no confirm step.
+- Switching cost is not modeled yet (Phase 4 allocation); until then the pick is the scorer's (my read).
 - Spelunking's measurable target = the next lore boss (not "every boss"). When it falls, re-check from the review.
 State: state/goal_state.json (written only by record(), i.e. on a pull).
 """
@@ -48,20 +47,13 @@ def target(section):
 def status(st=None):
     st = st or _state()
     needs = _needs()
-    g = st['goal']
+    g = needs[0]['section'] if needs else st['goal']   # top need every pull
     gn = next((x for x in needs if x['section'] == g), None)
     tgt, hit = target(g)
     top = needs[0] if needs else None
     out = {'goal': g, 'target': tgt, 'hit': hit, 'score': gn['score'] if gn else 0, 'owners': gn['owners'] if gn else [],
            'why': gn['why'] if gn else 'not in the needs list anymore', 'prompt': None,
            'runners_up': [f"{x['section']} {x['score']}" for x in needs[:4] if x['section'] != g][:3]}
-    if hit or not gn:
-        if top: out['prompt'] = f"goal target hit: switch goal to {top['section']} (score {top['score']}: {top['why']})?"
-    else:
-        for sec, n in st.get('lead', {}).items():
-            if n >= LEAD_PULLS:
-                x = next((y for y in needs if y['section'] == sec), None)
-                if x: out['prompt'] = f"{sec} has outranked {g} for {n} pulls ({x['score']} vs {out['score']}): switch goal?"
     return out
 
 

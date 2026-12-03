@@ -179,7 +179,7 @@ def md(cd):
         if x['sec'] != sec: sec = x['sec']; out.append(f"\n**{sec}**")
         out.append(f"- [ ] {x['text']}" + (f" _(why: {x['why']})_" if x['why'] else '') + f"  `{x['id']}`")
         out += [f"    - {s}" for s in x['subs'][:14]]
-    p = cd['park']; out += ['', f"**{p['text']}**" + (f" _(why: {p['why']})_" if p['why'] else '') + f"  `{cd['nick']}.park`"]
+    p = cd['park']; out += (['', f"**{p['text']}**" + (f" _(why: {p['why']})_" if p['why'] else '') + f"  `{cd['nick']}.park`"] if p['text'] else [])
     return out
 
 
@@ -192,6 +192,11 @@ if __name__ == '__main__':
     want = {v.lower(): k for k, v in NICK.items()}
     names = [want[a.lower()] for a in sys.argv[1:]] or list(NICK)
     cards = [card(n) for n in names]
+    import scope as SCP   # Phase 3: GLOBAL vs CHARACTER split + Q&A brief (Zack 2026-12-02)
+    gcard, cards = SCP.split(cards)
+    if not sys.argv[1:]:
+        (ROOT / 'plans' / 'brief.md').write_text(SCP.brief(SAVE, save_age(), gcard, cards))
+        cards = [gcard] + cards
     head = [f"# Checklist cards, save {SAVE} ({save_age():.1f} h old at build)", '']
     text = '\n'.join(head + sum((md(c) + [''] for c in cards), [])) + '\n'
     if sys.argv[1:]:
