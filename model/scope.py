@@ -2,7 +2,7 @@
 GLOBAL = a job truly anyone can do from any character (account UI: upgrade, claim, spend, assign), so it gets done on
 whoever Zack is on and nothing stalls on characters he plays less. Everything else stays on its character's card.
 The table is keyed by the card line's label (text before the first ':' or '('). Unknown label = CHARACTER (safe default).
-DRAFT table = my read of the game, not sourced: Zack approves/edits it. Labels in UNSURE stay CHARACTER until he says.
+Table = my read of the game, Zack-reviewed 2026-12-03.
 Writes plans/brief.md each pull: the one small file Q&A threads read first.
 """
 import json, re
@@ -28,9 +28,11 @@ GLOBAL = {
     # account
     'Caverns', 'Bubba', 'Clam Work', 'Palette', 'Snail Mail', 'Vault', 'Upgrade Vault', 'Achievements', 'Gallery',
     'Gallery + capes', 'Cape Vine', 'Gem / Event shops + votes', 'Voting', 'Menagerie', 'Luminous Menagerie', 'Research',
-    'Slab', 'Storage', 'Sushi', 'Minigames', 'Library',
+    'Slab', 'Storage', 'Sushi', 'Minigames', 'Library', 'Merits',
 }
-UNSURE = {'Summoning', 'Prayers', 'Worship', 'Merits', 'Emperor showdowns', 'Kilroy'}   # character until Zack rules
+# Zack 2026-12-03: Merits = anyone. Prayers: leveling = anyone, selections = per character. Summoning, Worship, Emperor showdowns,
+# Kilroy = character jobs, stay on their owner.
+PRAYER_LEVEL = re.compile(r'\b(level|upgrade)', re.I)
 
 
 def label(text):
@@ -38,7 +40,9 @@ def label(text):
 
 
 def is_global(text):
-    return label(text) in GLOBAL
+    lb = label(text)
+    if lb == 'Prayers': return bool(PRAYER_LEVEL.search(text)) and not re.search(r'\b(equip|select)', text, re.I)
+    return lb in GLOBAL
 
 
 def split(cards):
@@ -79,8 +83,11 @@ def brief(save, age_h, gcard, cards):
         L.append(f"Timers: Defecaus {t.get('defecaus', '?')}; Baba " + ('up' if t.get('baba_up') else f"back {t.get('baba_back') or '?'}"))
     except Exception:
         pass
-    L += ['', f"## Global ({len(gcard['lines'])}): anyone, on whoever you're on"]
-    L += [f"- {x['id']} {_short(x['text'], 60)}" for x in gcard['lines']]
+    L += ['', f"## Global ({len(gcard['lines'])}): anyone, on whoever you're on, by world"]
+    by = {}
+    for x in gcard['lines']: by.setdefault(x['sec'], []).append(x)
+    for sec, xs in by.items():
+        L.append(f"- **{sec}** ({len(xs)}): " + ' | '.join(f"{x['id']} {_short(x['text'], 50)}" for x in xs))
     L += ['', '## Characters (full card: python3 tools/card.py <nick>)']
     for cd in cards:
         top = [x for x in cd['lines'] if x['sec'] in ('First', 'Masterclass')][:3] or cd['lines'][:2]

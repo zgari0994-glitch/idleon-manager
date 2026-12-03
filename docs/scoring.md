@@ -3,7 +3,7 @@
 One score ranks every task across every system, so "what next" is not only Zack's call or AutoReview's next tier. Replaces nothing: it merges the inputs of `model/spend.py` (gain per share of balance) and `model/priority.py` (biggest need) into one ranking. Built 2026-11-27: `model/score.py`, weights in `model/score_weights.yaml` (all my read). K = 0.5, effort unit = 30 active minutes. Night watch compares value without effort (a full night either way). Candidates: jobs.yaml active_tasks (ids in brain/plans.yaml show as Zack's plan instead), data-driven tasks (Compass, Tesseract, Grimoire, Emperor, Spelunking), and one push task per owned need (priority.py, top 12).
 
 ## Rules that win over the score
-- Law 1: the score never changes the main goal. Law 2: the score ranks, it never removes a duty from a card.
+- The main goal is the top need every pull (goalpick.py). The score ranks, it never removes a duty from a card.
 - A sourced order beats the score inside one system (docs/guidance.md). The score ranks across systems.
 
 ## Formula

@@ -33,7 +33,7 @@ triggers:
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
   - {kind: routine, do: "Name which 3 characters aren't connected and whether moving them costs a higher-score job", stat: "lab", gain_pct: null, unblocks: ["lab_bonuses"], source: "my_read", active_min: 3, wait_hr: null, cost: null, urgent: false}
-# NOTE: 3 of 11 off is a choice (AFK jobs) not a hole; Law 2 still checks it
+# NOTE: 3 of 11 off is a choice (AFK jobs) not a hole; the card still checks it
 # audit: Griffy 2026-11-07 __0_dvPFI_E 00:14:31 Wild Boar pet line width = wider lab placement without Bubonic Conjuror. Griffy Lt1hV8p84Oc 18:48:53 (undated) line everyone to the end for more range. gap: no dated creator claim on connecting all 11.
 ```
 <!-- GOAL:END -->

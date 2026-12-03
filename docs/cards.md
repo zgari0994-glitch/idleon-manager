@@ -30,15 +30,15 @@ Game save = `data.TimeAway.GlobalTime` (UTC epoch). Store UTC, show Eastern. Alw
 - Lesson 2026-11-21: the 40 gaps logged 11-17 were never closed and weekly boss / anvil / Jade / Bubba / Poppy fell out when the old docs system was replaced (Daily-Rotation step 9 and KB section 26 held the weekly boss how-to). When replacing anything, carry every checked item over and list what moved where.
 
 ## AFK park lines v2 (Zack 2026-11-27, model/afk.py + model/goalpick.py)
-- Rebuilt every pull. Ranked candidates: LAW (weekly override, Law 2 duties only he does, Law 1 goal) > JOB (jobs.yaml afk list, live finish line) > CLASS (sourced spot) > MY READ (+ gap). Each line: world/map/mob, why, finish line, source.
+- Rebuilt every pull. Ranked candidates: NEED (weekly override, duties only he does, main goal) > JOB (jobs.yaml afk list, live finish line) > CLASS (sourced spot) > MY READ (+ gap). Each line: world/map/mob, why, finish line, source.
 - Hit targets retire automatically (card "retired: X", state/retired.json) and never stay on a card. A line with no finish line is flagged. Goal target hit -> re-check.
 - "now: X" when the save shows him elsewhere. Same off-line spot 2 pulls -> "keep?" prompt. `tools/afk_pin.py <nick> active <activity>` pins 3 pulls, `<nick> clear` removes.
 - Spelunking spots (re-checked every pull): cave N drops Chapter N pages (1 Fearful Tunnel, 2 Decaying Crevasse, 3 Buried Church, 4 One Way Opening, 5 Plunder Cranny (Pirate Upper Deck; idleon.wiki)). Every cave 1-4 covered; Royal Guardians + strongest on the deepest; everyone else on their most efficient cave (my read: level 50+ cave 4, 30+ cave 3, 10+ cave 2), then spread by page need, cave 1 fewest. XP only matters for Totle: his card says check the AFK window. Close calls flagged: Zack decides in the moment. Nobody fit for cave 4 -> goal card says what it takes. GAP: XP per cave not in the parser.
 - Not tracked (Zack 2026-11-27): monument placement outside monument week. Zemo bones-mob line removed.
 
 ## Card jobs v3 (Zack 2026-11-27, model/score.py)
-- cards3 prints "Jobs (in order)" above Park: Zack's plan > Law 2 duties > masterclass duty > top-scored task. Hand-written jobs only come from brain/plans.yaml.
-- AFK engine tiers now: ZACK'S PLAN > MASTERCLASS (only while that system is a top-10 need: `when: top_need:<section>`) > LAW > JOB > CLASS > MY READ. needs.park() delegates to model/afk.py (no character special-cased, dead first-cave rule gone).
+- cards3 prints "Jobs (in order)" above Park: Zack's plan > owned duties > masterclass duty > top-scored task. Hand-written jobs only come from brain/plans.yaml.
+- AFK engine tiers now: ZACK'S PLAN > MASTERCLASS (only while that system is a top-10 need: `when: top_need:<section>`) > NEED > JOB > CLASS > MY READ. needs.park() delegates to model/afk.py (no character special-cased, dead first-cave rule gone).
 - Compass (model/compass.py plan/park_fields, idleon.wiki Wind Walker only, flagged): dust + medallions only active in Tempest Form; AFK banks Aethermoons only from non-candy fighting AFK after 1000 Aether Fragments; 1 moon = 1h of dust at the AFK Info rate of the map he stands on when used (1 per 2h vs 1 per 1h unconfirmed); Spelunking AFK = 0. While Compass is a top-10 need Tacular parks fighting AFK on the dust type with the biggest gap; Zack picks the map. Daytime line = next medallion (easiest unfound, from the save) + next abomination.
 - State for 2-pulls rules is recorded on every phone pull before cards2: goalpick.record, afk.record, score.record (state/*.json). Before 2026-11-27 nothing called them.
 

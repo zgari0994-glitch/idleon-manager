@@ -20,7 +20,7 @@ A. Live "now" + real stall [~8] DONE 2026-11-28 (docs/planners.md Phase C A+B)
    - TARGET HIT works anywhere now + target are numbers.
 B. Machine triggers + goal challenge [~6] DONE 2026-11-28
    - Trigger rows get `when_path` + op/value; fired triggers put "then" on the target system owner's card, armed ones show as "next".
-   - Rule: objectives recomputed each pull; Zack-written objectives kept but flagged "challenge?" when a sourced order or score says it's inefficient. Update CLAUDE.md LAWS/Card jobs, docs/planners.md, Project memory, give Zack Project description text.
+   - Rule: objectives recomputed each pull; Zack-written objectives kept but flagged "challenge?" when a sourced order or score says it's inefficient. Update CLAUDE.md Card jobs, docs/planners.md, Project memory, give Zack Project description text.
    - Optional: tie-break equal scores by value (impact x reach) so the quick top 10 orders sensibly. No effort floor.
 C. Anvil setup + lookup systems + trophies [~8, took ~16] DONE 2026-11-28 (docs/planners.md Phase C C)
    - Anvil: decode anvilSelected/anvilProduction to item names (Toolbox item list in tools/tbparse) and point split (speed/cap/exp); per-character "producing X, Y; points S/C/E; unspent N" on Do 1. Gas Shard + Historium = Godshard + Prehistrium bars (forge), live. Verify Topher -435 / Bish cap 0.

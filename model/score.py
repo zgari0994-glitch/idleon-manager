@@ -1,10 +1,10 @@
 """Task Score + card job picker (Zack 2026-11-27). Formula: docs/scoring.md. Weights: model/score_weights.yaml.
-Card job order (never overrides the Laws):
+Card job order:
   1. Zack's one-day intent (brain/plans.yaml, "I'm doing X today", drops next pull; standing plans retired 2026-11-29)
-  2. Law 2 duties (every owned system, every day)
+  2. owned duties (every owned system, every day)
   3. masterclass duty (jobs.yaml masterclass:). Top-10 need -> NOW alongside Spelunking. A Death Bringer drops to
      Spelunking only when Grimoire is in a good spot (not a top-10 need).
-  4. top-scored task in that character's systems (Reach doubles on the goal chain). No personal goal -> main goal (Law 3).
+  4. top-scored task in that character's systems (Reach doubles on the goal chain). No personal goal -> main goal.
   python3 score.py          dry run, one line per character, writes nothing
   python3 score.py --top    account top 10s (quick < 10 min, long 10+ min) with inputs
 build() -> model/score.json."""
@@ -239,7 +239,7 @@ def pick(name, T=None):
         if p.get('rule') == 'best_dr_rg': txt += " (whichever of Tastic / Matic has the higher drop rate: per-character DR isn't in the parser, check in game)"
         steps.append({'step': 'plan', 'text': f"Zack today ({p['date']}): {txt}", 'why': p.get('finish') or 'one-day intent, drops next pull', 'src': 'zack'})
     d = duties(name)
-    if d: steps.append({'step': 'duties', 'text': 'Law 2 duties, every day: ' + ', '.join(d), 'why': 'focus never means neglect', 'src': 'jobs.yaml'})
+    if d: steps.append({'step': 'duties', 'text': 'Owned duties, every day: ' + ', '.join(d), 'why': 'focus never means neglect', 'src': 'jobs.yaml'})
     steps += masterclass(name)
     mine = [t for t in T if t['owner'] == name and not str(t.get('slot')) == 'morning']
     hold = is_db(name) and not grimoire_ok()
@@ -250,7 +250,7 @@ def pick(name, T=None):
         t = mine[0]; r = rank.index(t) + 1
         steps.append({'step': 'scored', 'text': t['task'], 'why': t.get('why') or f"top task in his systems, score {t['score']} (#{r} of {len(T)})", 'src': t['src'], 'score': t['score']})
     if not plans_for(name) and not hold:
-        steps.append({'step': 'goal', 'text': f"Main goal (Law 3, no personal goal): {goal()}", 'why': goal_target(), 'src': 'goalpick.py'})
+        steps.append({'step': 'goal', 'text': f"Main goal (no personal goal): {goal()}", 'why': goal_target(), 'src': 'goalpick.py'})
     if hold: steps.append({'step': 'hold', 'text': f"No Spelunking until Grimoire is in a good spot (Grimoire is the #{need_rank('The Grimoire')} need)", 'why': 'masterclass rule', 'src': 'zack'})
     return steps
 

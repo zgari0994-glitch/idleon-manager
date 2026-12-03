@@ -32,7 +32,7 @@ buffs:
   - {source: "Kills per kill ballot week", world: 2, owned: true, now: null, next: null, owner: "Autistotle"}   # Griffy 2026-01-29 dliS5ZjijlA 01:43:06
 triggers:
   - {when: "kills per kill wins the ballot", then: "push week: best fighter on the next W7 portal"}
-  - {when: "a W7 map gate blocks spelunking", then: "Law 1: map push becomes the blocker"}
+  - {when: "a W7 map gate blocks spelunking", then: "map push becomes the blocker"}
 stall: {pulls_no_progress: 3, eta_over_days: 30}
 tasks:
   - {kind: routine, do: "Confirm current W7 map in game and whether Litterfish is reached", stat: "unlock", gain_pct: null, unblocks: [spelunk, glimbo, research], source: "Griffy 2026-04-23 kD7KZ5zX6Ss 00:26:02", active_min: 1, wait_hr: null, cost: null, urgent: false}

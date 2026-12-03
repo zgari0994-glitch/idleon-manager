@@ -19,14 +19,14 @@ Moved verbatim from CLAUDE.md on 2026-11-26 (usage cleanup). Rules here still ap
 ## Per-system goal standard (Zack 2026-11-27, approved; replaces the Plan: Now/Next/Stop/Waiting section)
 Auto-drafts (2026-11-28): `python3 tools/draft_goals.py [system]` writes a DRAFT block (status: DRAFT, auto: true) from lookup (creator priority/target/how_to/blocker claims first, then AutoReview); non-sourced ones are logged in brain/goal_gaps.md. Drafts are never approved until Zack says so. Trigger rows live in brain/triggers.yaml (evaluated per owner card by model/syscheck2.py).
 Every file in brain/systems/ gets one GOAL block (template: brain/systems/_TEMPLATE_goal.md). Mapping of the old fields: Now + Next -> objective + ladder; Stop point + Waiting on -> stall + triggers. Human notes stay below the block.
-1. role: blocker / feeder / independent vs the main goal. Blocker -> Law 1 (owner hard-focuses, every task aims at the unblock).
+1. role: blocker / feeder / independent vs the main goal. Blocker -> owner hard-focuses, every task aims at the unblock.
 2. goal: end state + why.
 3. ladder: measurable rungs from creator guidance, each with source + date. No creator coverage -> "my read" rungs from the data + log the gap.
 4. objective: next rung, now vs target, ETA from model/rates.py.
-5. check: daily or weekly, who, what to look at -> card Do line (Law 2).
+5. check: daily or weekly, who, what to look at -> card Do line.
 6. buffs: sources across W1-W7, owned/missing, owner + next level. Only for systems that are behind or need a push (split from model/buffs.md); timed self-running systems get one line.
 7. triggers: when X hits Y -> do Z (rung done, unlock, reserve freed, feed next system).
-8. stall: no progress in 3 pulls OR ETA over 30 days, whichever first. Card + report flag with reason; reason = another system -> Law 1 routes it.
+8. stall: no progress in 3 pulls OR ETA over 30 days, whichever first. Card + report flag with reason; reason = another system -> that system becomes the need.
 9. tasks: each with score inputs, ranked by docs/scoring.md.
 Plus coverage grade (sourced / partial / my read / none), used by the audit.
 

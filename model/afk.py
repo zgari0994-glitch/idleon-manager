@@ -1,7 +1,7 @@
 """AFK park lines v2 (Zack 2026-11-27). Rebuilt every pull, nothing is a fixed spot.
 
 Order of candidates per character (first live one wins, the rest show as fallbacks):
-  1. LAW    weekly override, a duty that only counts on this character (Law 2), then the account goal (Law 1: Spelunking POW)
+  1. NEED   weekly override, a duty that only counts on this character, then the main goal (top need, e.g. Spelunking POW)
   2. JOB    jobs.yaml afk candidates with a live finish line from this save
   3. CLASS  sourced class spot (creator / AutoReview)
   4. READ   my read, plus the gap that is still missing
@@ -29,7 +29,7 @@ NICK = {'Zemo': 'Autiszemo', 'Cat': 'Autistocat', 'Ticles': 'Autisticles', 'Tast
         'Tacular': 'Autistacular', 'Totle': 'Autistotle', 'Matic': 'Autistomatic', 'Naut': 'Autistronaut', 'Topher': 'Autistopher',
         'Tachio': 'Autistachio'}
 NAME2NICK = {v: k for k, v in NICK.items()}
-TIER_ORDER = {'plan': -2, 'master': -1, 'law': 0, 'job': 1, 'class': 2, 'read': 3}
+TIER_ORDER = {'plan': -2, 'master': -1, 'need': 0, 'job': 1, 'class': 2, 'read': 3}
 
 D = load()
 CFG = yaml.safe_load((ROOT / 'model' / 'jobs.yaml').read_text())
@@ -200,10 +200,10 @@ def law_lines(name):
     import goalpick as G
     for who, do, why in _soft(lambda: N.weekly()['notes'], []) or []:
         if who == name and 'parked' in do:
-            out.append({'tier': 'law', 'where': 'Monument (Hole)', 'why': f"weekly override: {why}", 'src': 'save votes', 'fin': ('until the week rolls', False, True)})
+            out.append({'tier': 'need', 'where': 'Monument (Hole)', 'why': f"weekly override: {why}", 'src': 'save votes', 'fin': ('until the week rolls', False, True)})
     for c in afk_cfg(name):
         if c.get('exclusive'):
-            out.append(dict(c, tier='law', why=f"Law 2, only he does this: {c['why']}"))
+            out.append(dict(c, tier='need', why=f"only he does this: {c['why']}"))
     gs = _soft(G.status, {}) or {}
     goal = gs.get('goal', 'Spelunking')
     if any(c.get('exclusive') and not finish(c.get('finish'), name)[1] for c in afk_cfg(name)): return out
@@ -211,11 +211,11 @@ def law_lines(name):
         spot = spelunk_spots().get(name)
         if spot:
             cave, why, fin = spot
-            out.append({'tier': 'law', 'kind': 'spelunk', 'where': f"W7 Spelunking cave {cave} ({CAVE_NAMES[cave - 1]})", 'cave': cave,
-                        'why': f"Law 1 goal Spelunking ({gs.get('target', '?')}). Why this cave: {why}", 'fin': (fin, False, True),
+            out.append({'tier': 'need', 'kind': 'spelunk', 'where': f"W7 Spelunking cave {cave} ({CAVE_NAMES[cave - 1]})", 'cave': cave,
+                        'why': f"main goal Spelunking ({gs.get('target', '?')}). Why this cave: {why}", 'fin': (fin, False, True),
                         'src': 'goal review + spot rules (Zack 2026-11-27)', 'goal': True})
     elif name in gs.get('owners', []):
-        out.append({'tier': 'law', 'where': f"{goal}: hard-focus (goal owner)", 'why': f"Law 1 goal {goal}: {gs.get('why')}",
+        out.append({'tier': 'need', 'where': f"{goal}: hard-focus (goal owner)", 'why': f"main goal {goal}: {gs.get('why')}",
                     'fin': (gs.get('target', 'GAP'), gs.get('hit', False), True), 'src': 'goal review (model/goalpick.py)'})
     return out
 
@@ -326,7 +326,7 @@ def candidates(name):
         if c.get('dyn') == 'compass': c.update(_soft(lambda: __import__('compass').park_fields(), {}) or {})
         c['fin'] = c.get('fin') or finish(c.get('finish'), name)
         if c['fin'][1]: retired.append(c); continue
-        c['stale'] = stale(c) + ([] if c.get('finish') or c.get('fin', (0, 0, False))[2] or c['tier'] == 'law' else ['no finish line'])
+        c['stale'] = stale(c) + ([] if c.get('finish') or c.get('fin', (0, 0, False))[2] or c['tier'] == 'need' else ['no finish line'])
         rows.append(c)
     rows.sort(key=lambda c: TIER_ORDER.get(c['tier'], 9))
     return rows, retired
@@ -334,7 +334,7 @@ def candidates(name):
 
 def fmt(c):
     loc = c.get('where') or ' / '.join(x for x in (c.get('world'), c.get('map'), c.get('mob')) if x) or 'spot = GAP'
-    tag = {'plan': "ZACK'S PLAN", 'master': 'MASTERCLASS', 'law': 'LAW', 'job': 'JOB', 'class': 'CLASS', 'read': 'MY READ'}[c['tier']]
+    tag = {'plan': "ZACK'S PLAN", 'master': 'MASTERCLASS', 'need': 'NEED', 'job': 'JOB', 'class': 'CLASS', 'read': 'MY READ'}[c['tier']]
     s = f"[{tag}] {loc}. Why: {c.get('why', '?')}. Finish: {c['fin'][0]}. Source: {c.get('src', 'GAP')}"
     if c.get('gap'): s += f". Gap: {c['gap']}"
     if c.get('stale'): s += f"  [STALE CHECK: {'; '.join(c['stale'])}]"

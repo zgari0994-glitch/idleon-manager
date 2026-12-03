@@ -1,7 +1,6 @@
 """Goal + needs + weekly buffs + parks, recomputed every build (Zack 2026-11-25).
 - goal(): the main account goal (Spelunking caves: next lore boss) with its status from this save.
-- ranked(): biggest needs (model/priority.py) next to the goal; flags when a need outranks the goal (LAW 1: goal only switches when its
-  target is hit or Zack OKs it).
+- ranked(): biggest needs (model/priority.py) next to the goal; flags when a need outranks the goal (goal = top need every pull, Zack 2026-12-03).
 - weekly(): this week's Ballot + Meritocracy bonus from the save, with what each one changes this week.
 - personal(name): a character's own goal when one of their systems is a top need (impact warrants it).
 - park(name, card): where each character sits, from current needs + Zack's standing rules. Nothing is a fixed list.
@@ -94,7 +93,7 @@ _IN_PARK = set()
 
 def park(name, card_park=''):
     """(where, why). Weekly override, the Divinity-points rule, then the AFK engine's chosen line (model/afk.py, from jobs.yaml +
-    plans.yaml + Laws). No character is special-cased here (Zack 2026-11-27 clean-up)."""
+    plans.yaml). No character is special-cased here (Zack 2026-11-27 clean-up)."""
     for who, do, why in weekly()['notes']:
         if who == name and 'parked' in do: return ('Monument (Hole) this week', why)
     if name == 'Autistronaut':
@@ -110,4 +109,4 @@ def park(name, card_park=''):
             pass
         finally:
             _IN_PARK.discard(name)
-    return (f"Spelunking: {goal().get('next') or 'next cave'}", f"account goal: {goal().get('next') or 'Spelunking'} (Law 3: no personal goal)")
+    return (f"Spelunking: {goal().get('next') or 'next cave'}", f"account goal: {goal().get('next') or 'Spelunking'} (no personal goal)")

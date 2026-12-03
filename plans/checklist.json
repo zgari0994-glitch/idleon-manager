@@ -1052,6 +1052,17 @@
     {
      "sec": "Other checks",
      "rank": 12,
+     "text": "Merits: zack 2026-11-27: lowest load takes merits",
+     "why": "Left: W5 Tab 4 Talent Pts 19/20, W6 Tab 5 Talent Pts 8/20, W6 Emperor Recipes 4/9",
+     "subs": [],
+     "src": "plan.py:daily",
+     "live": true,
+     "id": "G.70",
+     "from": "Naut"
+    },
+    {
+     "sec": "Other checks",
+     "rank": 12,
      "text": "Upgrade Vault: buy Wicked Smart first: 416 -> 497",
      "why": "Autistocat has the coins for about 1 levels",
      "subs": [
@@ -1063,7 +1074,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.70",
+     "id": "G.71",
      "from": "Topher"
     },
     {
@@ -1074,7 +1085,7 @@
      "subs": [],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.71",
+     "id": "G.72",
      "from": "Topher"
     },
     {
@@ -1092,7 +1103,7 @@
      ],
      "src": "syscheck:achievements",
      "live": true,
-     "id": "G.72",
+     "id": "G.73",
      "from": "Topher"
     },
     {
@@ -1103,7 +1114,7 @@
      "subs": [],
      "src": "goals:Bubba (my_read (parser costs) + Pulse 2026-09-11 cap)",
      "live": true,
-     "id": "G.73",
+     "id": "G.74",
      "from": "Topher"
     },
     {
@@ -1114,7 +1125,7 @@
      "subs": [],
      "src": "goals:Vault (Griffy 2026-03-27 0qlwJ8Qm-4w 00:07:44)",
      "live": true,
-     "id": "G.74",
+     "id": "G.75",
      "from": "Topher"
     },
     {
@@ -1131,7 +1142,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.75",
+     "id": "G.76",
      "from": "Tachio"
     },
     {
@@ -1151,7 +1162,7 @@
      ],
      "src": "syscheck:cape_vine",
      "live": true,
-     "id": "G.76",
+     "id": "G.77",
      "from": "Tachio"
     },
     {
@@ -1165,7 +1176,7 @@
      ],
      "src": "syscheck:gallery",
      "live": true,
-     "id": "G.77",
+     "id": "G.78",
      "from": "Tachio"
     }
    ],
@@ -1300,7 +1311,7 @@
     {
      "sec": "Masterclass",
      "rank": 10,
-     "text": "Death Note: lowest mob per world (Law 3: Zemo bursts small kills, Topher grinds the big ones)",
+     "text": "Death Note: lowest mob per world (Zemo bursts small kills, Topher grinds the big ones)",
      "why": "only this class can push it",
      "subs": [
       "World 1: lowest Red Mushroom 1.1B kills",
@@ -1394,7 +1405,7 @@
    "park": {
     "text": "Park AFK: W7 Spelunking cave 2 (Decaying Crevasse)",
     "why": "main goal is Spelunking. Why this cave: level 66: cave 2 has the bigger open page need, Chapter 2 79% short (weakest % Spelunking EXP gain 8.91/66). Close call vs cave 4: your call in the moment. Until: Chapter 2: % Spelunking EXP gain 8.91/66; cave 2 best depth 105",
-    "src": "afk.py:law"
+    "src": "afk.py:need"
    }
   },
   {
@@ -1624,7 +1635,7 @@
    "park": {
     "text": "Park AFK: W7 Spelunking cave 2 (Decaying Crevasse)",
     "why": "main goal is Spelunking. Why this cave: level 55: moved down to cover cave 2 so Chapter 2 pages keep coming (every cave needs someone). Until: Chapter 2: % Spelunking EXP gain 8.91/66; cave 2 best depth 105",
-    "src": "afk.py:law"
+    "src": "afk.py:need"
    }
   },
   {
@@ -1772,7 +1783,7 @@
    "park": {
     "text": "Park AFK: W7 Spelunking cave 2 (Decaying Crevasse)",
     "why": "main goal is Spelunking. Why this cave: level 83: cave 2 has the bigger open page need, Chapter 2 79% short (weakest % Spelunking EXP gain 8.91/66). Close call vs cave 4: your call in the moment. Until: Chapter 2: % Spelunking EXP gain 8.91/66; cave 2 best depth 105",
-    "src": "afk.py:law"
+    "src": "afk.py:need"
    }
   },
   {
@@ -1986,7 +1997,7 @@
    "park": {
     "text": "Park AFK: W7 Spelunking cave 4 (One Way Opening)",
     "why": "main goal is Spelunking. Why this cave: Royal Guardian, level 101: RG talents suit the deepest cave. Until: Chapter 4: % chance to not use up Elixir 0/6.6; cave 4 best depth 51",
-    "src": "afk.py:law"
+    "src": "afk.py:need"
    }
   },
   {
@@ -2198,7 +2209,7 @@
    "park": {
     "text": "Park AFK: W7 Spelunking cave 3 (Buried Church)",
     "why": "main goal is Spelunking. Why this cave: level 72: cave 3 has the bigger open page need, Chapter 3 95% short (weakest % extra Overstim Fill Rate 0/550). Close call vs cave 4: your call in the moment. Until: Chapter 3: % extra Overstim Fill Rate 0/550; cave 3 best depth 110",
-    "src": "afk.py:law"
+    "src": "afk.py:need"
    }
   },
   {
@@ -2679,7 +2690,7 @@
    "park": {
     "text": "Park AFK: W7 Spelunking cave 3 (Buried Church)",
     "why": "main goal is Spelunking. Why this cave: level 102: cave 3 has the bigger open page need, Chapter 3 95% short (weakest % extra Overstim Fill Rate 0/550). Close call vs cave 4: your call in the moment. CHECK IN GAME: open . Until: Chapter 3: % extra Overstim Fill Rate 0/550; cave 3 best depth 110",
-    "src": "afk.py:law"
+    "src": "afk.py:need"
    }
   },
   {
@@ -2876,7 +2887,7 @@
    "park": {
     "text": "Park AFK: W7 Spelunking cave 4 (One Way Opening)",
     "why": "main goal is Spelunking. Why this cave: Royal Guardian, level 98: RG talents suit the deepest cave. Until: Chapter 4: % chance to not use up Elixir 0/6.6; cave 4 best depth 51",
-    "src": "afk.py:law"
+    "src": "afk.py:need"
    }
   },
   {
@@ -3027,28 +3038,18 @@
     {
      "sec": "Other checks",
      "rank": 12,
-     "text": "Merits: zack 2026-11-27: lowest load takes merits",
-     "why": "Left: W5 Tab 4 Talent Pts 19/20, W6 Tab 5 Talent Pts 8/20, W6 Emperor Recipes 4/9",
-     "subs": [],
-     "src": "plan.py:daily",
-     "live": true,
-     "id": "Naut.12"
-    },
-    {
-     "sec": "Other checks",
-     "rank": 12,
      "text": "Obols: Each character: check own obol slots for upgrades/rerolls",
      "why": "",
      "subs": [],
      "src": "goals:Obols (my_read)",
      "live": true,
-     "id": "Naut.13"
+     "id": "Naut.12"
     }
    ],
    "park": {
     "text": "Park AFK: W7 Spelunking cave 2 (Decaying Crevasse)",
     "why": "main goal is Spelunking. Why this cave: level 43: cave 2 has the bigger open page need, Chapter 2 79% short (weakest % Spelunking EXP gain 8.91/66). Close call vs cave 3: your call in the moment. Until: Chapter 2: % Spelunking EXP gain 8.91/66; cave 2 best depth 105",
-    "src": "afk.py:law"
+    "src": "afk.py:need"
    }
   },
   {
@@ -3147,7 +3148,7 @@
     {
      "sec": "Masterclass",
      "rank": 10,
-     "text": "Death Note: lowest mob per world (Law 3: Zemo bursts small kills, Topher grinds the big ones)",
+     "text": "Death Note: lowest mob per world (Zemo bursts small kills, Topher grinds the big ones)",
      "why": "only this class can push it",
      "subs": [
       "World 1: lowest Red Mushroom 1.1B kills",
@@ -3244,8 +3245,8 @@
    ],
    "park": {
     "text": "Park AFK: Death Note Super CHOW maps",
-    "why": "Law 2, only he does this: Super CHOWs only count on him (cooking speed 1.1x each). Until: Eggroll at Sushi Perimeter: 37M kills left (40 of 53 Super CHOWs)",
-    "src": "afk.py:law"
+    "why": "only he does this: Super CHOWs only count on him (cooking speed 1.1x each). Until: Eggroll at Sushi Perimeter: 37M kills left (40 of 53 Super CHOWs)",
+    "src": "afk.py:need"
    }
   },
   {
@@ -3461,7 +3462,7 @@
    "park": {
     "text": "Park AFK: W7 Spelunking cave 1 (Fearful Tunnel)",
     "why": "main goal is Spelunking. Why this cave: level 1: cave 1 is the deepest he runs well (my read). Until: Chapter 1: % Faster Spelunking Speed 1.42/66; cave 1 best depth 50",
-    "src": "afk.py:law"
+    "src": "afk.py:need"
    }
   }
  ]

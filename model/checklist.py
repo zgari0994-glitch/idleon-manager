@@ -154,7 +154,7 @@ def park(name):
     r = rows[0]
     loc = r.get('where') or ' / '.join(x for x in (r.get('world'), r.get('map'), r.get('mob')) if x)
     fin = r.get('fin', ('',))[0]
-    why = re.sub(r'^Law 1 goal (\w+) \(.*?\)\)\. Unlocks: [^.]*\.?\s*', r'main goal is \1. ', clean(r.get('why', '')))
+    why = re.sub(r'^main goal (\w+) \(.*?\)\)\. Unlocks: [^.]*\.?\s*', r'main goal is \1. ', clean(r.get('why', '')))
     why = re.sub(r'\d{1,3}(?:,\d{3}){3,}', lambda m: S_short(m.group(0)), why)[:220]
     return {'text': f"Park AFK: {clean(loc)}", 'why': why + (f". Until: {clean(fin)}" if fin and 'GAP' not in fin else ''),
             'src': f"afk.py:{r.get('tier')}"}

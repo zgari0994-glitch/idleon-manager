@@ -187,7 +187,7 @@ def c_death_note():
         if not mobs: continue
         lo = min(mobs, key=lambda m: m.get('kills') or 0)
         subs.append(f"{'World ' + str(int(w) + 1) if w.isdigit() else nm(w)}: lowest {nm(lo['displayName'])} {short(lo.get('kills'))} kills")
-    return ("Death Note: lowest mob per world (Law 3: Zemo bursts small kills, Topher grinds the big ones)", subs)
+    return ("Death Note: lowest mob per world (Zemo bursts small kills, Topher grinds the big ones)", subs)
 
 
 def c_ballot():
