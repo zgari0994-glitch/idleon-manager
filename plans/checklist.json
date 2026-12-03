@@ -332,6 +332,17 @@
     {
      "sec": "W3",
      "rank": 5,
+     "text": "Ballot: Increases STR AGI WIS and LUK for all characters by +% (x1.84); Meritocracy: Multiplies how many Shiny Critters you get from Trapping by (x1.20). Vote on reset day",
+     "why": "keeps W3 production moving",
+     "subs": [],
+     "src": "syscheck:ballot",
+     "live": true,
+     "id": "G.21",
+     "from": "Totle"
+    },
+    {
+     "sec": "W3",
+     "rank": 5,
      "text": "Equinox: spend the Equinox bar",
      "why": "It refills in about 553 minutes, so spend it every time you're on",
      "subs": [
@@ -342,7 +353,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.21",
+     "id": "G.22",
      "from": "Topher"
     },
     {
@@ -356,7 +367,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.22",
+     "id": "G.23",
      "from": "Topher"
     },
     {
@@ -371,7 +382,7 @@
      ],
      "src": "syscheck:saltlick",
      "live": true,
-     "id": "G.23",
+     "id": "G.24",
      "from": "Topher"
     },
     {
@@ -388,7 +399,7 @@
      ],
      "src": "syscheck:equinox",
      "live": true,
-     "id": "G.24",
+     "id": "G.25",
      "from": "Topher"
     },
     {
@@ -405,7 +416,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.25",
+     "id": "G.26",
      "from": "Zemo"
     },
     {
@@ -418,7 +429,7 @@
      ],
      "src": "syscheck:meals",
      "live": true,
-     "id": "G.26",
+     "id": "G.27",
      "from": "Zemo"
     },
     {
@@ -435,7 +446,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.27",
+     "id": "G.28",
      "from": "Tacular"
     },
     {
@@ -448,7 +459,7 @@
      ],
      "src": "syscheck:breeding",
      "live": true,
-     "id": "G.28",
+     "id": "G.29",
      "from": "Tacular"
     },
     {
@@ -459,7 +470,7 @@
      "subs": [],
      "src": "goals:Rift (AutoReview)",
      "live": false,
-     "id": "G.29",
+     "id": "G.30",
      "from": "Topher"
     },
     {
@@ -476,7 +487,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.30",
+     "id": "G.31",
      "from": "Ticles"
     },
     {
@@ -490,7 +501,7 @@
      ],
      "src": "syscheck:sailing",
      "live": true,
-     "id": "G.31",
+     "id": "G.32",
      "from": "Ticles"
     },
     {
@@ -507,7 +518,7 @@
      ],
      "src": "syscheck:sailing400",
      "live": true,
-     "id": "G.32",
+     "id": "G.33",
      "from": "Ticles"
     },
     {
@@ -522,7 +533,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.33",
+     "id": "G.34",
      "from": "Tastic"
     },
     {
@@ -537,7 +548,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.34",
+     "id": "G.35",
      "from": "Tastic"
     },
     {
@@ -550,7 +561,7 @@
      ],
      "src": "syscheck:islands",
      "live": true,
-     "id": "G.35",
+     "id": "G.36",
      "from": "Tastic"
     },
     {
@@ -563,7 +574,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.36",
+     "id": "G.37",
      "from": "Bish"
     },
     {
@@ -595,7 +606,7 @@
      ],
      "src": "syscheck:caverns",
      "live": true,
-     "id": "G.37",
+     "id": "G.38",
      "from": "Bish"
     },
     {
@@ -612,7 +623,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.38",
+     "id": "G.39",
      "from": "Zemo"
     },
     {
@@ -623,7 +634,7 @@
      "subs": [],
      "src": "syscheck:beanstalk",
      "live": true,
-     "id": "G.39",
+     "id": "G.40",
      "from": "Zemo"
     },
     {
@@ -634,7 +645,7 @@
      "subs": [],
      "src": "syscheck:world_bosses",
      "live": true,
-     "id": "G.40",
+     "id": "G.41",
      "from": "Tastic"
     },
     {
@@ -650,7 +661,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.41",
+     "id": "G.42",
      "from": "Tacular"
     },
     {
@@ -668,7 +679,7 @@
      ],
      "src": "syscheck:sneaking",
      "live": true,
-     "id": "G.42",
+     "id": "G.43",
      "from": "Tacular"
     },
     {
@@ -679,8 +690,28 @@
      "subs": [],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.43",
+     "id": "G.44",
      "from": "Ticles"
+    },
+    {
+     "sec": "W7",
+     "rank": 9,
+     "text": "This week's rotation (Ballot + Meritocracy): hard-focus / opportunistic / hold (mapping is my read)",
+     "why": "W7 progress",
+     "subs": [
+      "HARD-FOCUS (Ballot boost up now): Boosts all Mining EXP gain and Mining Efficiency by +% -> Mining, skilling AFK",
+      "HARD-FOCUS (Ballot boost up now): Boosts all Catching EXP gain and Catching Efficiency by +% -> Catching, skilling AFK",
+      "HARD-FOCUS (Ballot boost up now): Boosts liquid generation rate for all Alchemy liquids by +% -> Alchemy",
+      "HARD-FOCUS (Meritocracy boost up now): Multiplies all Gaming Bits gained by -> Gaming",
+      "HARD-FOCUS (Meritocracy boost up now): Multiplies your chance to get Double Snail Mail each day by -> needs mapping",
+      "HARD-FOCUS (Meritocracy boost up now): All material costs for upgrading Stamp Max LV are lower -> needs mapping",
+      "HOLD slow, non-urgent tasks in: Breeding, Breeding shinies, Choppin, Construction, Cooking, meals, Divinity, Farming, Fishing, Lab, Refinery, salts, Sailing, Sailing artifacts, Sneaking, Sneaking/Jade, Spelunking, Summoning, Trapping, Worship, drop-rate farming, bag sweep, Cat frogs, everything a bit, fighting pushes, kill goals, Death Note, money (their boost is on the ballot list but not up this week; quick tasks still go now)",
+      "OPPORTUNISTIC: any quick task in a boosted system jumps the queue this week"
+     ],
+     "src": "syscheck:rotation",
+     "live": true,
+     "id": "G.45",
+     "from": "Totle"
     },
     {
      "sec": "W7",
@@ -700,18 +731,7 @@
      ],
      "src": "syscheck:event_points_shop",
      "live": true,
-     "id": "G.44",
-     "from": "Totle"
-    },
-    {
-     "sec": "W7",
-     "rank": 9,
-     "text": "Ballot: Get Poppy (companion): doubles Ballot + Meritocracy; Cuttlefish + Mashed Potato already owned (Zack 2026-11... (check in game: progress isn't in the save)",
-     "why": "W7 progress",
-     "subs": [],
-     "src": "goals:Ballot (Griffy 2026-09-21 KHuU392EW-4 00:04:47)",
-     "live": false,
-     "id": "G.45",
+     "id": "G.46",
      "from": "Totle"
     },
     {
@@ -724,7 +744,7 @@
      ],
      "src": "syscheck:spelunk",
      "live": true,
-     "id": "G.46",
+     "id": "G.47",
      "from": "Matic"
     },
     {
@@ -738,7 +758,7 @@
      ],
      "src": "syscheck:spelunk",
      "live": true,
-     "id": "G.47",
+     "id": "G.48",
      "from": "Matic"
     },
     {
@@ -755,7 +775,7 @@
      ],
      "src": "syscheck:minehead",
      "live": true,
-     "id": "G.48",
+     "id": "G.49",
      "from": "Tachio"
     },
     {
@@ -768,7 +788,7 @@
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "G.49",
+     "id": "G.50",
      "from": "Totle"
     },
     {
@@ -779,7 +799,7 @@
      "subs": [],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.50",
+     "id": "G.51",
      "from": "Topher"
     },
     {
@@ -796,7 +816,7 @@
      ],
      "src": "syscheck:minigames",
      "live": true,
-     "id": "G.51",
+     "id": "G.52",
      "from": "Tachio"
     },
     {
@@ -813,7 +833,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.52",
+     "id": "G.53",
      "from": "Ticles"
     },
     {
@@ -828,7 +848,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.53",
+     "id": "G.54",
      "from": "Ticles"
     },
     {
@@ -839,7 +859,7 @@
      "subs": [],
      "src": "plan.py:house",
      "live": true,
-     "id": "G.54",
+     "id": "G.55",
      "from": "Ticles"
     },
     {
@@ -857,7 +877,7 @@
      ],
      "src": "syscheck:menagerie",
      "live": true,
-     "id": "G.55",
+     "id": "G.56",
      "from": "Ticles"
     },
     {
@@ -868,7 +888,7 @@
      "subs": [],
      "src": "goals:Clam Work (parser cost, my read)",
      "live": true,
-     "id": "G.56",
+     "id": "G.57",
      "from": "Ticles"
     },
     {
@@ -879,7 +899,7 @@
      "subs": [],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.57",
+     "id": "G.58",
      "from": "Tastic"
     },
     {
@@ -890,7 +910,7 @@
      "subs": [],
      "src": "goals:Palette (Pulse)",
      "live": true,
-     "id": "G.58",
+     "id": "G.59",
      "from": "Tastic"
     },
     {
@@ -901,7 +921,7 @@
      "subs": [],
      "src": "goals:Snail Mail (Pulse)",
      "live": true,
-     "id": "G.59",
+     "id": "G.60",
      "from": "Tastic"
     },
     {
@@ -912,7 +932,7 @@
      "subs": [],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.60",
+     "id": "G.61",
      "from": "Bish"
     },
     {
@@ -923,7 +943,7 @@
      "subs": [],
      "src": "syscheck:slab",
      "live": true,
-     "id": "G.61",
+     "id": "G.62",
      "from": "Bish"
     },
     {
@@ -934,7 +954,7 @@
      "subs": [],
      "src": "goals:Caverns (Pulse 2026-11-03)",
      "live": true,
-     "id": "G.62",
+     "id": "G.63",
      "from": "Bish"
     },
     {
@@ -947,7 +967,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.63",
+     "id": "G.64",
      "from": "Totle"
     },
     {
@@ -963,7 +983,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.64",
+     "id": "G.65",
      "from": "Totle"
     },
     {
@@ -972,7 +992,7 @@
      "text": "Gem / Event shops + votes: push Conjuror Pts (Caverns) to 1 (now 0)",
      "why": "",
      "subs": [
-      "This week's Ballot + Meritocracy: not in a phone save, check in game",
+      "This week's Ballot bonus: Increases STR AGI WIS and LUK for all characters by +15% (x1.8399999999999999)",
       "Push Opal (Caverns) to 8 (now 0)",
       "Push Daily Teleports (Dailies N' Resets) to 10 (now 0)",
       "Push Golden Tome: Adds a new DMG Multi bonus type to the Tome in World 4 to 35 (now 8)",
@@ -980,7 +1000,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.65",
+     "id": "G.66",
      "from": "Totle"
     },
     {
@@ -1000,7 +1020,7 @@
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "G.66",
+     "id": "G.67",
      "from": "Totle"
     },
     {
@@ -1015,7 +1035,7 @@
      ],
      "src": "syscheck:research",
      "live": true,
-     "id": "G.67",
+     "id": "G.68",
      "from": "Totle"
     },
     {
@@ -1026,7 +1046,7 @@
      "subs": [],
      "src": "plan.py:house",
      "live": true,
-     "id": "G.68",
+     "id": "G.69",
      "from": "Matic"
     },
     {
@@ -1037,7 +1057,7 @@
      "subs": [],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.69",
+     "id": "G.70",
      "from": "Naut"
     },
     {
@@ -1054,7 +1074,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.70",
+     "id": "G.71",
      "from": "Topher"
     },
     {
@@ -1065,7 +1085,7 @@
      "subs": [],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.71",
+     "id": "G.72",
      "from": "Topher"
     },
     {
@@ -1083,7 +1103,7 @@
      ],
      "src": "syscheck:achievements",
      "live": true,
-     "id": "G.72",
+     "id": "G.73",
      "from": "Topher"
     },
     {
@@ -1094,7 +1114,7 @@
      "subs": [],
      "src": "goals:Bubba (my_read (parser costs) + Pulse 2026-09-11 cap)",
      "live": true,
-     "id": "G.73",
+     "id": "G.74",
      "from": "Topher"
     },
     {
@@ -1105,7 +1125,7 @@
      "subs": [],
      "src": "goals:Vault (Griffy 2026-03-27 0qlwJ8Qm-4w 00:07:44)",
      "live": true,
-     "id": "G.74",
+     "id": "G.75",
      "from": "Topher"
     },
     {
@@ -1122,7 +1142,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.75",
+     "id": "G.76",
      "from": "Tachio"
     },
     {
@@ -1142,7 +1162,7 @@
      ],
      "src": "syscheck:cape_vine",
      "live": true,
-     "id": "G.76",
+     "id": "G.77",
      "from": "Tachio"
     },
     {
@@ -1156,7 +1176,7 @@
      ],
      "src": "syscheck:gallery",
      "live": true,
-     "id": "G.77",
+     "id": "G.78",
      "from": "Tachio"
     }
    ],
@@ -2560,26 +2580,6 @@
      "id": "Totle.10"
     },
     {
-     "sec": "W7",
-     "rank": 9,
-     "text": "This week's Ballot + Meritocracy: not in a phone save, check in game. Vote on reset day",
-     "why": "W7 progress",
-     "subs": [],
-     "src": "syscheck:ballot",
-     "live": true,
-     "id": "Totle.11"
-    },
-    {
-     "sec": "W7",
-     "rank": 9,
-     "text": "This week's Ballot + Meritocracy: not in a phone save, check in game",
-     "why": "W7 progress",
-     "subs": [],
-     "src": "syscheck:rotation",
-     "live": true,
-     "id": "Totle.12"
-    },
-    {
      "sec": "Points to spend",
      "rank": 11,
      "text": "Talents: switch to talent preset 2 (skilling) for where he is parked",
@@ -2587,7 +2587,7 @@
      "subs": [],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Totle.13"
+     "id": "Totle.11"
     },
     {
      "sec": "Points to spend",
@@ -2603,7 +2603,7 @@
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "Totle.14"
+     "id": "Totle.12"
     },
     {
      "sec": "Points to spend",
@@ -2619,7 +2619,7 @@
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "Totle.15"
+     "id": "Totle.13"
     },
     {
      "sec": "Points to spend",
@@ -2632,7 +2632,7 @@
      ],
      "src": "syscheck:talent_books",
      "live": true,
-     "id": "Totle.16"
+     "id": "Totle.14"
     },
     {
      "sec": "Other checks",
@@ -2642,7 +2642,7 @@
      "subs": [],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Totle.17"
+     "id": "Totle.15"
     },
     {
      "sec": "Other checks",
@@ -2658,7 +2658,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Totle.18"
+     "id": "Totle.16"
     },
     {
      "sec": "Other checks",
@@ -2674,7 +2674,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Totle.19"
+     "id": "Totle.17"
     },
     {
      "sec": "Other checks",
@@ -2684,7 +2684,7 @@
      "subs": [],
      "src": "goals:Obols (my_read)",
      "live": true,
-     "id": "Totle.20"
+     "id": "Totle.18"
     }
    ],
    "park": {
