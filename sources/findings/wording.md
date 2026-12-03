@@ -143,10 +143,10 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Next goal: Adds another (1x): Next goal: Adds another shape to your Research Grid! 0 -> 1
 - Your call on the (1x): Your call on the free exalt: Pulse says the vendor shop stamp, AutoReview says Summoner Stone.
 - Greenstacks: Next goal: Collect (1x): Greenstacks: Next goal: Collect 250 Greenstacks 206 -> 250
-- Endangered Greenstacks: Next goal: (1x): Endangered Greenstacks: Next goal: Employment Statistics- TP Pete: The Rats are to Blame! 0% -> 100%
+- Endangered Greenstacks: Next goal: (1x): Endangered Greenstacks: Next goal: Time Thingy- Funguy: Partycrastination 0% -> 100%
 - Event Shop: Next goal: (1x): Event Shop: Next goal: Golden Tome: Adds a new DMG Multi bonus type to the Tome in World 4 8 -> 35
 - Bonus Ballot: Next goal: (1x): Bonus Ballot: Next goal: Equinox: Voter Rights: +0/44% Ballot Bonus 0 -> 44
-- Meritocracy: Next goal: Multiplies (1x): Meritocracy: Next goal: Multiplies all Gaming Bits gained by 8x  -> 73%
+- Meritocracy: Next goal: Multiplies (1x): Meritocracy: Next goal: Multiplies all Gaming Bits gained by 8x  -> 72%
 - Amber buys in sourced (1x): Amber buys in sourced order (you have 7.42QQ amber): Overpow Technique 1 -> 2: 103B amber (can buy). Griffy (Apr 2026): POW upgrades first | Depthing the POW 21
 - Next goal: Lunarheim:+30 Max (1x): Next goal: Lunarheim:+30 Max LV for Cooking Meals! +1 Super Talent PTS! +2 Gallery Slots! 0 -> 1
 - Next goal: Level 103 (1x): Next goal: Level 103 9.3% -> 100%

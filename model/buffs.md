@@ -1,4 +1,4 @@
-# Buff sources · save 20261203T0314 vs 20261203T0153
+# Buff sources · save 20261203T0340 vs 20261203T0314
 25 stats, 209 sources owned, 204 missing
 
 ## Active: Sources of Crystal Spawn Chance  (12 owned / 3 missing)
@@ -269,7 +269,7 @@
 - [ ] Autistopher: Prayer not needed. You may remove if desired. 👍 97.1% -> 90% · Autiszemo
 - [ ] Autistachio: Prayer not needed, not worn. 👍 97.1% -> 90% · Autiszemo
 
-## Sampling: Sources of Printer Output. Grand Total: 15.489 - 92.933x  (8 owned / 6 missing)
+## Sampling: Sources of Printer Output. Grand Total: 15.489 - 92.934x  (8 owned / 6 missing)
 - [x] Blue Dot before your sample = Only 2x from Lab is active
 - [x] Yellow Star = Only 3x from Harriep is active
 - [x] Purple Swirl = 6x total from Lab and Harriep
