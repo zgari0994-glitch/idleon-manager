@@ -208,6 +208,16 @@ if __name__ == '__main__':
 
 # ---- phone page (step C, 2026-11-29): one page, all 11 cards, published by zack-pull to idleon-brother.pages.dev/cards.html ----
 COGJS = '<div id="cogs" class="park" data-save="SAVEID" data-bar="BARPCT"><b>Cog plan: checking...</b></div><script>(async()=>{const el=document.getElementById(\'cogs\'),mk=(t,x,c)=>{const n=document.createElement(t);if(x!=null)n.textContent=x;if(c)c.appendChild(n);return n};\ntry{const j=await (await fetch(\'https://raw.githubusercontent.com/zgari0994-glitch/idleon-manager/main/results/corgan/cogs.json?t=\'+Date.now(),{cache:\'no-store\'})).json();\nif(j.snapshot!==el.dataset.save)throw 0;el.textContent=\'\';mk(\'b\',\'Cog board (corgan \'+j.corgan_commit.slice(0,7)+(j.corgan_fallback?\', fallback\':\'\')+\', worth-it bar \'+el.dataset.bar+\'% per goal)\',el);const B=+el.dataset.bar;\nfor(const[g,r]of Object.entries(j.goals)){const c=r.change_pct,G=g===\'weighted\'?(r.score-1)*100:(c[g]||0);if(G<B){mk(\'div\',g+\': fine, no changes (best plan +\'+G.toFixed(2)+\'% is under the bar)\',el);continue}const d=mk(\'details\',null,el);mk(\'summary\',g+\': +\'+G.toFixed(2)+\'% | build \'+c.build+\'%, con exp \'+c.conexp+\'%, flaggy \'+c.flaggy+\'%, \'+r.moves.length+\' moves\',d);const u=mk(\'ul\',null,d);[...r.moves,...(r.tiny_moves||[])].forEach(m=>mk(\'li\',m,u))}}\ncatch(e){el.innerHTML=\'<b>Cog plan: pending</b><i>corgan runner has not finished for this save yet. Reload in a few minutes.</i>\'}})()</script>'
+# Jelly block (Thread 8): corgan jelly.json raw, objectives as he ships them (plan clear, layout dps); only the layout worth-it guard
+JELLYJS = r"""<div id="jelly" class="park" data-save="SAVEID" data-bar="BARPCT"><b>Jelly plan: checking...</b></div><script>(async()=>{const el=document.getElementById('jelly'),mk=(t,x,c)=>{const n=document.createElement(t);if(x!=null)n.textContent=x;if(c)c.appendChild(n);return n},N=x=>{for(const[d,s]of[[1e12,'T'],[1e9,'B'],[1e6,'M'],[1e3,'K']])if(Math.abs(x)>=d)return(x/d).toFixed(2)+s;return x.toFixed(0)};
+try{const j=await (await fetch('https://raw.githubusercontent.com/zgari0994-glitch/idleon-manager/main/results/corgan/jelly.json?t='+Date.now(),{cache:'no-store'})).json();
+if(j.snapshot!==el.dataset.save)throw 0;el.textContent='';if(j.unlocked===false){mk('b','Jelly: not unlocked',el);return}
+const p=j.plan,L=j.layout_plan,B=+el.dataset.bar,g=L.gain_pct;
+mk('b','Jelly Operator (corgan '+j.corgan_commit.slice(0,7)+(j.corgan_fallback?', fallback':'')+')',el);
+mk('div','Boss '+j.boss+': corgan projected clear '+(p.projectedClearDays==null?'n/a':p.projectedClearDays.toFixed(1)+' days')+(p.locked?' (locked since save '+p.made_for_snapshot+')':''),el);
+if(g==null||g<B)mk('div','Jelly layout: fine, no changes',el);else{const d=mk('details',null,el);mk('summary','Jelly layout: +'+g+'% dps, '+L.moves.length+' moves',d);const u=mk('ul',null,d);L.moves.forEach(m=>mk('li',typeof m==='string'?m:JSON.stringify(m),u))}
+mk('div',"Today's next steps (corgan's order; bloodcells now "+N(j.progress.bloodcells)+'):',el);const u=mk('ul',null,el);(j.next_steps||[]).forEach(s=>mk('li',s.step+'. '+s.name+': '+N(s.cost),u))}
+catch(e){el.innerHTML='<b>Jelly plan: pending</b><i>corgan runner has not finished for this save yet. Reload in a few minutes.</i>'}})()</script>"""
 
 def html(cards):
     import html as H, datetime as dt
@@ -232,7 +242,7 @@ def html(cards):
         body.append(f'<details id="{e(cd["nick"])}"><summary>{e(cd["nick"])} <span class="cnt" data-n="{len(cd["lines"])}">'
                     f'{len(cd["lines"])}</span></summary>{goal}{"".join(rows)}</details>')
     from cogbar import WORTH_IT_PCT as _cogbar
-    cogdiv = COGJS.replace('SAVEID', e(SAVE)).replace('BARPCT', str(_cogbar))   # corgan cog board, every goal raw (no pick), filled client-side only when it matches this save
+    cogdiv = COGJS.replace('SAVEID', e(SAVE)).replace('BARPCT', str(_cogbar)) + JELLYJS.replace('SAVEID', e(SAVE)).replace('BARPCT', str(_cogbar))   # corgan cog board, every goal raw (no pick), filled client-side only when it matches this save
     nav = ''.join(f'<a href="#{e(c["nick"])}">{e(c["nick"])}</a>' for c in cards)
     return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>IdleOn cards</title><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icon-180.png">
