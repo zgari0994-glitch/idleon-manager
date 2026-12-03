@@ -1,0 +1,612 @@
+# system -> where its numbers live in Toolbox's parsed save (snapshots/<save>/tb_parsed.json.gz).
+# path: account section (dot path) or @characters.<field>. null = not in the parser yet (AutoReview / raw save; check_data flags it).
+# tags: creator tag 'system' values that cover it (default = system_index slug). kw: statement keywords for systems with no tag category.
+achievements:
+  owners:
+  - Autistopher
+  path: achievements
+advice_fish:
+  owners:
+  - Autisticles
+  path: adviceFish
+alchemy_bubbles:
+  owners:
+  - Autistocat
+  path: alchemy
+  tags:
+  - bubbles
+alchemy_cauldrons:
+  owners:
+  - unassigned in jobs.yaml
+  path: alchemy
+  tags:
+  - cauldrons_liquids
+alchemy_p2w:
+  owners:
+  - Autistocat
+  path: alchemy
+  tags:
+  - cauldrons_liquids
+alchemy_vials:
+  owners:
+  - Autistocat
+  path: alchemy
+  tags:
+  - vials
+arcade:
+  owners:
+  - Autisticles
+  path: arcade
+armor_sets:
+  owners:
+  - Autistastic
+  path: armorSmithy
+  tags:
+  - armor_smithy
+atom_collider:
+  owners:
+  - Autistastic
+  path: atoms
+autoloot:
+  kw:
+  - autoloot
+  - auto loot
+  owners:
+  - unassigned in jobs.yaml
+  path: serverVars.AutoLoot
+ballot:
+  owners:
+  - Autistotle
+  path: voteBallot
+basketball:
+  kw:
+  - basketball
+  owners:
+  - unassigned in jobs.yaml
+  path: highscores.minigameHighscores[name=hoops]
+beanstalk:
+  owners:
+  - Autiszemo
+  path: sneaking.beanstalkData
+breeding:
+  owners:
+  - Autistacular
+  path: breeding
+bribes:
+  owners:
+  - Autistopher
+  path: bribes
+cape_vine:
+  owners:
+  - Autistachio
+  path: capeVine
+cards:
+  owners:
+  - Autistronaut
+  path: cards
+caverns:
+  owners:
+  - Autistabish
+  path: hole
+  tags:
+  - hole
+clam_work:
+  owners:
+  - Autisticles
+  path: clamWork
+class_kill_talents:
+  merged_into: talents
+  kw:
+  - kill talent
+  owners:
+  - unassigned in jobs.yaml
+  path: '@characters.talents'
+  tags:
+  - talent_points
+talents:
+  kw:
+  - talent
+  owners:
+  - every character
+  path: '@characters.talents'
+  tags:
+  - talent_points
+cog_board:
+  owners:
+  - unassigned in jobs.yaml
+  path: construction
+  tags:
+  - construction
+colo_scores:
+  kw:
+  - colosseum
+  owners:
+  - unassigned in jobs.yaml
+  path: highscores
+  live:   # Batch 1 gap work 2026-11-28, save 20261128T0256
+    tickets: 'currencies.ColosseumTickets.totalAmount'
+companions:
+  owners:
+  - unassigned in jobs.yaml
+  path: companions
+  tags:
+  - pets
+compass:
+  owners:
+  - Autistacular
+  path: compass
+construction_buildings:
+  owners:
+  - Autistastic
+  path: construction
+  tags:
+  - buildings
+  - construction
+cooking:
+  owners:
+  - Autiszemo
+  path: cooking
+divinity_coral_kid:
+  kw:
+  - coral kid
+  - ballthezar
+  owners:
+  - Autistabish
+  path: coralReef.coralKidUpgrades
+  tags:
+  - divinity
+  - coral_reef
+coral_reef:
+  owners:
+  - Autistachio
+  path: coralReef
+crystal_spawn_chance:
+  kw:
+  - crystal spawn
+  - crystal mob
+  owners:
+  - unassigned in jobs.yaml
+  path: '@characters.crystalSpawnChance'
+  tags:
+  - drop_rate
+dancing_coral:
+  owners:
+  - Autistachio
+  path: coralReef
+  tags:
+  - coral_reef
+darts:
+  kw:
+  - dart
+  owners:
+  - unassigned in jobs.yaml
+  path: highscores.minigameHighscores
+data_source:
+  meta: true
+death_note:
+  owners:
+  - Autistopher
+  - Autiszemo
+  path: deathNote
+divinity:
+  owners:
+  - Autistabish
+  path: divinity
+drop_rate:
+  owners:
+  - unassigned in jobs.yaml
+  path: '@characters.stats'
+dungeons:
+  owners:
+  - unassigned in jobs.yaml
+  path: dungeons
+emperor:
+  owners:
+  - Autistastic
+  path: emperor
+equinox:
+  owners:
+  - Autistopher
+  path: equinox
+event_points_shop:
+  owners:
+  - Autistotle
+  path: _zack.web.eventShop
+  tags:
+  - event_shop
+family_bonuses:
+  kw:
+  - family bonus
+  owners:
+  - unassigned in jobs.yaml
+  path: '@characters.familyBonuses'
+  live:   # Batch 1 gap work 2026-11-28, save 20261128T0256
+    per_class: '@<char>.familyBonuses.<Class>'
+  tags:
+  - class_exp
+farming:
+  owners:
+  - Autiszemo
+  path: farming
+forge_upgrades:
+  owners:
+  - unassigned in jobs.yaml
+  path: forge
+  tags:
+  - forge
+  - anvil
+friend_bonuses:
+  owners:
+  - unassigned in jobs.yaml
+  path: friendBonusStats
+  tags:
+  - friends
+gallery:
+  owners:
+  - Autistachio
+  path: gallery
+gaming:
+  owners:
+  - Autistastic
+  path: gaming
+gemshop:
+  owners:
+  - Autistotle
+  path: gemShopPurchases
+  tags:
+  - gem_shop
+glimbo:
+  owners:
+  - unassigned in jobs.yaml
+  path: minehead.glimbo
+greenstacks:
+  owners:
+  - Autistotle
+  path: storage
+grimoire:
+  owners:
+  - Autiszemo
+  path: grimoire
+guild_bonuses:
+  owners:
+  - unassigned in jobs.yaml
+  path: guild
+  tags:
+  - guild
+hat_rack:
+  owners:
+  - unassigned in jobs.yaml
+  path: hatRack
+highest_dmg:
+  owners:
+  - unassigned in jobs.yaml
+  path: highscores
+  tags:
+  - damage
+inventory:
+  owners:
+  - unassigned in jobs.yaml
+  path: '@characters.inventory'
+  live:   # Batch 1 gap work 2026-11-28, save 20261128T0256
+    slots: '@<char>.inventorySlots'
+    bags: '@<char>.carryCapBags[*].displayName'
+    caps: '@<char>.maxCarryCap'
+  tags:
+  - storage
+islands:
+  owners:
+  - Autistastic
+  path: islands
+item_filter:
+  meta: true
+jelly_operator:
+  owners:
+  - Autisticles
+  path: jellyOperator
+killroy:
+  owners:
+  - Autistacular
+  - Autistastic
+  - Autistocat
+  path: killroy
+lab_bonuses:
+  owners:
+  - unassigned in jobs.yaml
+  path: lab
+  tags:
+  - lab
+lab_chips:
+  owners:
+  - unassigned in jobs.yaml
+  path: lab
+  tags:
+  - lab
+lab_jewels:
+  owners:
+  - unassigned in jobs.yaml
+  path: lab
+  tags:
+  - lab
+lab_mainframe:
+  owners:
+  - unassigned in jobs.yaml
+  path: lab
+  tags:
+  - lab
+legend_talents:
+  owners:
+  - Autisticles
+  path: legendTalents
+library:
+  owners:
+  - Autistopher
+  path: libraryTimes
+library_group_characters:
+  owners:
+  - unassigned in jobs.yaml
+  path: libraryTimes
+  tags:
+  - library
+manual_tome_score:
+  owners:
+  - unassigned in jobs.yaml
+  path: tome
+  tags:
+  - tome
+max_subgroups:
+  meta: true
+meals:
+  owners:
+  - Autiszemo
+  path: cooking
+menagerie:
+  owners:
+  - Autisticles
+  path: menagerie
+meritocracy:
+  owners:
+  - Autistotle
+  path: voteBallot.meritocracyBonuses
+merits:
+  owners:
+  - unassigned in jobs.yaml
+  path: meritsDescriptions
+minehead:
+  owners:
+  - unassigned in jobs.yaml
+  path: minehead
+npc_tokens:
+  owners:
+  - unassigned in jobs.yaml
+  path: quests
+  live:   # Batch 1 gap work 2026-11-28, save 20261128T0256
+    quest: '@<char>.questComplete.<Quest>  # 1 done, 0 open, -1 not started'
+  tags:
+  - quests
+obols:
+  kw:
+  - obol
+  owners:
+  - unassigned in jobs.yaml
+  path: obols
+  live:   # Batch 1 gap work 2026-11-28, save 20261128T0256
+    filled: '@<char>.obols.list|len'   # fixed 2026-11-28: filter matched nothing
+owl:
+  owners:
+  - Autistopher
+  path: owl
+post_office:
+  kw:
+  - post office
+  - po box
+  - box points
+  owners:
+  - Autiszemo
+  path: postOfficeShipments
+prayers:
+  owners:
+  - unassigned in jobs.yaml
+  path: prayers
+printer:
+  owners:
+  - Autisticles
+  - Autistomatic
+  - Autistronaut
+  - Autiszemo
+  path: printer
+quests:
+  owners:
+  - unassigned in jobs.yaml
+  path: quests
+refinery:
+  owners:
+  - Autistastic
+  path: refinery
+research:
+  owners:
+  - Autistotle
+  path: research
+reset_counters:
+  kw:
+  - reset counter
+  - times reset
+  owners:
+  - unassigned in jobs.yaml
+  path: accountOptions
+rift:
+  owners:
+  - Autistopher
+  path: rift
+royal_armory:
+  owners:
+  - Autistastic
+  path: royalGuardian
+  live:   # Batch 1 gap work 2026-11-28, save 20261128T0256
+    total: 'royalGuardian.armory.totalLevels'
+    next: 'royalGuardian.armory.nextShelfAt'
+sailing:
+  owners:
+  - Autisticles
+  path: sailing
+saltlick:
+  owners:
+  - Autistopher
+  path: saltLick
+  tags:
+  - salt_lick
+shrines:
+  kw:
+  - shrine
+  owners:
+  - unassigned in jobs.yaml
+  path: shrines
+  live:   # Batch 1 gap work 2026-11-28, save 20261128T0256
+    levels: 'shrines[*].shrineLevel|sum'
+    progress: 'shrines[*].progress'
+slab:
+  owners:
+  - Autistabish
+  path: looty
+sneaking:
+  owners:
+  - Autistacular
+  path: sneaking
+spelunk:
+  owners:
+  - Autistomatic
+  path: spelunking
+  tags:
+  - spelunking
+stamps:
+  owners:
+  - Autistopher
+  path: stamps
+star_signs:
+  owners:
+  - Autistopher
+  path: starSigns
+  tags:
+  - constellations
+statues:
+  owners:
+  - Autistabish
+  - Autistastic
+  - Autisticles
+  - Autistomatic
+  path: statues
+storage:
+  owners:
+  - unassigned in jobs.yaml
+  path: storage
+summoning:
+  owners:
+  - Autistocat
+  path: summoning
+sushi_station:
+  owners:
+  - Autisticles
+  path: sushiStation
+  tags:
+  - sushi
+tabbed_advice_groups:
+  meta: true
+tesseract:
+  owners:
+  - Autistocat
+  path: tesseract
+the_button:
+  owners:
+  - Autisticles
+  path: button
+tome:
+  owners:
+  - unassigned in jobs.yaml
+  path: tome
+trapping:
+  owners:
+  - Autistacular
+  path: traps
+  tags:
+  - traps
+vault:
+  owners:
+  - Autistopher
+  path: upgradeVault
+  tags:
+  - upgrade_vault
+version:
+  meta: true
+world_progress:
+  owners:
+  - unassigned in jobs.yaml
+  path: finishedWorlds
+worship:
+  owners:
+  - unassigned in jobs.yaml
+  path: totems
+zenith_market:
+  owners:
+  - Autisticles
+  path: zenith
+  tags:
+  - zenith_market
+
+# Phase C step C (2026-11-28): lookup systems added
+anvil:
+  owners:
+  - every character (Do 1)
+  path: '@characters.anvil'
+  live:   # Batch 1 gap work 2026-11-28, save 20261128T0256
+    points: '@<char>.anvil.anvilStats.availablePoints'
+    names: 'tb_static.anvil_products'
+  kw:
+  - anvil
+bubba:
+  owners:
+  - unassigned in jobs.yaml
+  path: bubba
+  live:   # Batch 1 gap work 2026-11-28, save 20261128T0256
+    megaflesh: 'bubba.megafleshOwned'
+    upg_levels: 'bubba.upgrades[*].realLV|sum'
+poppy:
+  owners:
+  - unassigned in jobs.yaml
+  path: kangaroo
+  kw:
+  - poppy
+  - kangaroo
+palette:
+  owners:
+  - Autistastic
+  path: gaming.palette
+  live:   # Batch 1 gap work 2026-11-28, save 20261128T0256
+    active: 'gaming.palette[active=True]|len'
+    leveled: 'gaming.palette[level>0]|len'
+    black_stars: 'gaming.palette[*].blackStars|sum'
+    final_bonus: 'gaming.paletteFinalBonus'
+snail_mail:
+  owners:
+  - Autistastic
+  path: gaming.snail
+  live:   # Batch 1 gap work 2026-11-28, save 20261128T0256
+    snail_level: 'gaming.snailLevel'
+  kw:
+  - snail
+super_talents:
+  owners:
+  - every character
+  path: '@characters.superTalentsInfo'
+weekly_boss:
+  owners:
+  - Autistastic
+  path: weeklyBossesRaw
+world_bosses:
+  owners:
+  - Autistastic
+  path: null
+trophies:
+  owners:
+  - Autistachio
+  path: gallery
+  kw:
+  - trophy

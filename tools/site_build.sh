@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# Shared Cloudflare Pages deploy for idleon-brother.pages.dev (step C, 2026-11-29).
+# Both Actions call this, so a deploy from one never wipes the other's pages:
+#   index.html = brother's dashboard, upload.html / zack.html = upload pages, cards.html = Zack's checklist cards.
+# Needs env CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID, UPLOAD_PASSCODE, UPLOAD_GH_TOKEN.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+OUT=$(mktemp -d)
+cp accounts/brother/dashboard/index.html accounts/brother/site/upload.html accounts/brother/site/zack.html \
+   accounts/brother/site/manifest.webmanifest accounts/brother/site/icon-*.png "$OUT/"
+[ -f plans/checklist.html ] && cp plans/checklist.html "$OUT/cards.html" || echo "::warning::no plans/checklist.html yet"
+cd accounts/brother/site   # wrangler picks up ./functions (the upload endpoints) from here
+npx -y wrangler@4 pages project create idleon-brother --production-branch main 2>/dev/null || true
+echo "$UPLOAD_PASSCODE" | npx -y wrangler@4 pages secret put UPLOAD_PASSCODE --project-name idleon-brother >/dev/null
+echo "$UPLOAD_GH_TOKEN" | npx -y wrangler@4 pages secret put UPLOAD_GH_TOKEN --project-name idleon-brother >/dev/null
+npx -y wrangler@4 pages deploy "$OUT" --project-name idleon-brother --branch main --commit-dirty=true

@@ -1,0 +1,51 @@
+# Brother (IdleOnLech) dashboard: rebuilds when his upload page commits a new raw save.
+# Runs on GitHub's free runners: no Claude usage. Zack's own account is not touched (accounts/brother/ only).
+name: brother-dashboard
+on:
+  push:
+    paths: ['accounts/brother/inbox/**', 'accounts/brother/site/**']
+  workflow_dispatch:
+    inputs:
+      force: {description: 'Rebuild even if this save was already stored', type: boolean, default: false}
+permissions:
+  contents: write
+concurrency:
+  group: brother
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13', cache: pip, cache-dependency-path: accounts/brother/requirements.txt}
+      - name: Install
+        run: pip install -q -r accounts/brother/requirements.txt
+      - name: Build dashboard
+        run: |
+          gunzip -c accounts/brother/inbox/raw.json.gz > /tmp/raw.json
+          INSTALL=1 FORCE=${{ inputs.force && '1' || '0' }} WORK=/tmp/bro_work accounts/brother/run.sh /tmp/raw.json
+      - name: Save results to the repo
+        run: |
+          git config user.name "brother-dashboard[bot]"
+          git config user.email "brother-dashboard@users.noreply.github.com"
+          git add accounts/brother
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -q -m "brother: refresh $(cat accounts/brother/snapshots/LATEST)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done; exit 1
+      - name: Check upload token (prints status only)
+        env: {T: "${{ secrets.UPLOAD_GH_TOKEN }}"}
+        run: |
+          [ -n "$T" ] || { echo "UPLOAD_GH_TOKEN is EMPTY or missing"; exit 1; }
+          code=$(curl -s -o /dev/null -w '%{http_code}' -H "Authorization: Bearer $T" -H "User-Agent: check" https://api.github.com/repos/${{ github.repository }}/contents/accounts/brother/inbox/raw.json.gz)
+          echo "UPLOAD_GH_TOKEN length ${#T}, GitHub answered $code (200 = good)"
+          [ "$code" = 200 ] || exit 1
+      - name: Deploy to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          UPLOAD_PASSCODE: ${{ secrets.UPLOAD_PASSCODE }}
+          UPLOAD_GH_TOKEN: ${{ secrets.UPLOAD_GH_TOKEN }}
+        run: tools/site_build.sh   # shared with zack-pull: keeps cards.html alive on every brother deploy

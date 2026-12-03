@@ -1,0 +1,6189 @@
+{
+ "v": 2,
+ "save": "20261202T1548",
+ "day": "2026-12-02",
+ "systems": {
+  "achievements": {
+   "slug": "achievements",
+   "title": "Achievements",
+   "role": "independent",
+   "goal": "Clear the open AutoReview achievements for respawn, divinity and shop bonuses",
+   "section": "Achievements",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: 0)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": 2,
+   "src": "Toolbox",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "AutoReview achievement list",
+   "who": "Autistopher",
+   "owner_kind": "one",
+   "owners": [
+    "Autistopher"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Gaming Superbits unlocked",
+     "then": "achievements become major priority (Griffy 2026-10-16)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Do W1 Two-Time Savior and W2 Two Desserts",
+     "stat": "respawn",
+     "gain_pct": 5,
+     "unblocks": [],
+     "source": "Toolbox",
+     "active_min": null,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Achievements [independent] rung 1/3: now not in save (last written: 0) -> 2. Next: Do W1 Two-Time Savior and W2 Two Desserts [Toolbox]"
+  },
+  "advice_fish": {
+   "slug": "advice_fish",
+   "title": "Advice Fish",
+   "role": "independent",
+   "goal": "Spelunking lines first while Spelunking is the goal: Being Tired (stamina) then Sleeping (AFK gains)",
+   "section": "Advice Fish",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: Being Tired 4, next 1.80e29)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "Advice on Being Tired 4 -> up (Spelunking max stamina, +0.08%/level per fan source)",
+   "src": "my read",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "currency vs next cost",
+   "who": "Autisticles",
+   "owner_kind": "one",
+   "owners": [
+    "Autisticles"
+   ],
+   "minigame": false,
+   "triggers": [],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Buy Advice on Being Tired when affordable",
+     "stat": "spelunk stamina",
+     "gain_pct": null,
+     "unblocks": [
+      "spelunk"
+     ],
+     "source": "Griffy 2026-08-29 IbKDBxBJRzQ 00:20:09 (my read on order)",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": "1.80e29",
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Advice Fish [independent] rung 1/3: now not in save (last written: Being Tired 4, next 1.80e29) -> Advice on Being Tired 4 -> up (Spelunking max stamina, +0.08%/level per fan source). Next: Buy Advice on Being Tired when affordable [Griffy 2026-08-29 IbKDBxBJRzQ 00:20:09 (my read on order)]"
+  },
+  "alchemy_bubbles": {
+   "slug": "alchemy_bubbles",
+   "title": "Alchemy Bubbles",
+   "role": "feeder",
+   "goal": "All bubbles unlocked, then big multi-resource bubbles toward caps",
+   "section": "Bubbles",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: 155)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": 160,
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "cauldron seats: everyone with hard bubbles left sits in a cauldron",
+   "who": "Autistocat",
+   "owner_kind": "one",
+   "owners": [
+    "Autistocat"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "160 bubbles unlocked",
+     "then": "move cauldron seats to liquids (checklist question, confirm with Zack)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Level Warriors Rule toward 950",
+     "stat": "print output",
+     "gain_pct": null,
+     "unblocks": [
+      "printer"
+     ],
+     "source": "Griffy 2026-09-21; Nocturne 2023-08-28 (older)",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Alchemy Bubbles [feeder] rung 1/3: now not in save (last written: 155) -> 160. Next: Level Warriors Rule toward 950 [Griffy 2026-09-21; Nocturne 2023-08-28 (older)]"
+  },
+  "alchemy_cauldrons": {
+   "slug": "alchemy_cauldrons",
+   "title": "Alchemy Cauldrons",
+   "role": "feeder",
+   "goal": "Every cauldron brewing and liquids never capped; liquid is the current bottleneck (Griffy 2026-11-07)",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: 0)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "Quicc cauldron brew speed 0 -> brewing (697M/716M, 0 attempts)",
+   "src": "Toolbox",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "brew speed per cauldron, liquids spent",
+   "who": "Autistocat",
+   "owner_kind": "one",
+   "owners": [
+    "Autistocat"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "a cauldron shows brew speed 0",
+     "then": "assign a brewer",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Put a character on the Quicc cauldron",
+     "stat": "bubble unlock",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "my_read",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": true
+    },
+    {
+     "kind": "routine",
+     "do": "Spend most liquid daily",
+     "stat": "liquids",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Alchemy Cauldrons [feeder] rung 1/3: now not in save (last written: 0) -> Quicc cauldron brew speed 0 -> brewing (697M/716M, 0 attempts). Next: Put a character on the Quicc cauldron [my_read] (+1 more scored)"
+  },
+  "alchemy_p2w": {
+   "slug": "alchemy_p2w",
+   "title": "Alchemy P2W",
+   "role": "independent",
+   "goal": "All P2W maxed (Zack 2026-11-27); only the small buy when the highest alchemy level rises",
+   "section": "Pay2Win",
+   "rung": 2,
+   "rungs": 2,
+   "now": "not in save (last written: maxed)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "next alchemy-level unlock",
+   "src": "Zack",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "highest alchemy level vs last P2W unlock",
+   "who": "Autistocat",
+   "owner_kind": "one",
+   "owners": [
+    "Autistocat"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "highest alchemy level rises",
+     "then": "buy the new P2W level (minor, low score)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Buy a 90% Bargain Tag + Dense Water daily, spend most liquid each day",
+     "stat": "alchemy",
+     "gain_pct": null,
+     "unblocks": [
+      "alchemy_bubbles"
+     ],
+     "source": "Griffy 2026-11-07 __0_dvPFI_E 24:41",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Alchemy P2W [independent] rung 2/2: now not in save (last written: maxed) -> next alchemy-level unlock. Next: Buy a 90% Bargain Tag + Dense Water daily, spend most liquid each day [Griffy 2026-11-07 __0_dvPFI_E 24:41]"
+  },
+  "alchemy_vials": {
+   "slug": "alchemy_vials",
+   "title": "Alchemy Vials",
+   "role": "feeder",
+   "goal": "Unlock and level every vial, all to level 4+ first",
+   "section": "Vials",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: 77)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": 83,
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "vial attempts used (Griffy forgets them, 2026-10-28)",
+   "who": "Autistocat",
+   "owner_kind": "one",
+   "owners": [
+    "Autistocat"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "vial hits level 4",
+     "then": "next lowest vial",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Use all vial attempts",
+     "stat": "vial levels",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": true
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Alchemy Vials [feeder] rung 1/3: now not in save (last written: 77) -> 83. Next: Use all vial attempts [Griffy]"
+  },
+  "anvil": {
+   "slug": "anvil",
+   "title": "Anvil",
+   "role": "feeder",
+   "goal": "No character's anvil idle or capped, all anvil points spent, production aimed at the next craft",
+   "section": "Anvil",
+   "rung": 1,
+   "rungs": 3,
+   "now": 57.0,
+   "now_src": "live",
+   "now_path": "anvil[*].anvilStats.availablePoints|max",
+   "op": ">=",
+   "target": "0 unspent on all 11, no cap 0",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "characters[].anvil: producing, cap, availablePoints",
+   "who": "every character (own anvil)",
+   "owner_kind": "every",
+   "owners": [
+    "Autiszemo",
+    "Autistocat",
+    "Autisticles",
+    "Autistastic",
+    "Autistabish",
+    "Autistacular",
+    "Autistotle",
+    "Autistomatic",
+    "Autistronaut",
+    "Autistopher",
+    "Autistachio"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "availablePoints > 0 on a character",
+     "then": "that card: spend anvil points (speed vs capacity = my read: capacity while anything caps)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "Tab 4 unlocked",
+     "then": "switch production to Purple Screws / Lustre mats (Griffy 2026-11-07)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Spend 29 anvil points on Ticles, 11 on Totle (then the 2-4 on the rest)",
+     "stat": "anvil speed/cap",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "my_read (data)",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "routine",
+     "do": "In game: Topher shows -435 available points and Bish cap 0; check both anvils",
+     "stat": "data check",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "my_read (data)",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "routine",
+     "do": "Confirm anvil tab level in game (Tab 4 gates Lustre + next tools per Griffy)",
+     "stat": "unlock",
+     "gain_pct": null,
+     "unblocks": [
+      "armor_sets"
+     ],
+     "source": "Griffy 2026-10-28 C2oiRVIpmq8 01:11:34",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Point spare anvil production at Gas Shard + Historium bars as soon as they are craftable; stockpile now, months of grinding before they gate progress",
+     "stat": "bars stockpile",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Zack 2026-11-28",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Anvil [feeder] rung 1/3: now 57 (live) -> 0 unspent on all 11, no cap 0. Next: Spend 29 anvil points on Ticles, 11 on Totle (then the 2-4 on the rest) [my_read (data)] (+3 more scored)"
+  },
+  "arcade": {
+   "slug": "arcade",
+   "title": "Arcade",
+   "role": "feeder",
+   "goal": "Spend balls on S/A tier shop bonuses only, skip F tier",
+   "section": "Arcade",
+   "rung": 1,
+   "rungs": 3,
+   "now": 156,
+   "now_src": "live",
+   "now_path": "arcade.balls",
+   "op": "<=",
+   "target": "Spend 292 balls on S tier (Tab 1 talent points first)",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "balls 292, gold 47, cosmic 53",
+   "who": "Autisticles",
+   "owner_kind": "one",
+   "owners": [
+    "Autisticles"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Pulse posts updated arcade tier list",
+     "then": "replace Griffy 2025 ladder",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Dump balls into Tab 1 talent points bonus",
+     "stat": "talent pts",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Arcade [feeder] rung 1/3: now 156 (live) -> Spend 292 balls on S tier (Tab 1 talent points first). Next: Dump balls into Tab 1 talent points bonus [Griffy]"
+  },
+  "armor_sets": {
+   "slug": "armor_sets",
+   "title": "Armor Sets",
+   "role": "feeder",
+   "goal": "Every armor set completed for its bonus even when not worn (Griffy 2026-10-28)",
+   "section": "Armor Sets",
+   "rung": 1,
+   "rungs": 4,
+   "now": 18,
+   "now_src": "live",
+   "now_path": "armorSmithy.unlockedSets|len",
+   "op": ">=",
+   "target": 19,
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "missing parts per set (model/armor.py)",
+   "who": "Autistastic",
+   "owner_kind": "one",
+   "owners": [
+    "Autistastic"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "a set completes",
+     "then": "next set by bonus vs main goal (Prehistoric first if W7 skills on POW chain)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Craft/farm the cheapest missing part of the lowest open rung",
+     "stat": "set bonus",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy",
+     "active_min": 10,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Armor Sets [feeder] rung 1/4: now 18 (live) -> 19. Next: Craft/farm the cheapest missing part of the lowest open rung [Griffy]"
+  },
+  "atom_collider": {
+   "slug": "atom_collider",
+   "title": "Atom Collider",
+   "role": "independent",
+   "goal": "Spend particles every day; Boron first (Griffy 2026-04-23), then cheapest useful atoms",
+   "section": "Atom Collider",
+   "rung": 1,
+   "rungs": 3,
+   "now": 40,
+   "now_src": "live",
+   "now_path": "atoms.atoms[name~Boron].level|first",
+   "op": ">=",
+   "target": "Boron 50",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [
+    "STALL: live now unchanged 3 pulls"
+   ],
+   "cadence": "daily",
+   "look_at": "particles vs cheapest atom; Boron cost",
+   "who": "Autistastic",
+   "owner_kind": "one",
+   "owners": [
+    "Autistastic"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "particles > cheapest open atom",
+     "then": "spend",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Boron is 410M, out of reach. Spend 51.5M of the 61.9M now: one level each of Aluminium, Lithium, Nitrogen, Hydrogen, Beryllium, Carbon, Oxygen, Sodium, Magnesium (all AutoReview targets), then save for Boron",
+     "stat": "particles",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2026-04-23 kD7KZ5zX6Ss 00:19:52",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": "61.9M particles",
+     "urgent": true
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Atom Collider [independent] rung 1/3: now 40 (live) -> Boron 50. Next: Boron is 410M, out of reach. Spend 51.5M of the 61.9M now: one level each of Aluminium, Lithium, Nitrogen, ... [Griffy 2026-04-23 kD7KZ5zX6Ss 00:19:52] | STALL: live now unchanged 3 pulls"
+  },
+  "autoloot": {
+   "slug": "autoloot",
+   "title": "Autoloot",
+   "role": "independent",
+   "goal": "Autoloot owned (Griffy: the one pack to buy, S tier)",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 1,
+   "rungs": 1,
+   "now": "not in save (last written: owned)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "owned",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "nothing (done)",
+   "who": "none",
+   "owner_kind": "unowned",
+   "owners": [],
+   "minigame": false,
+   "triggers": [],
+   "tasks": [],
+   "helpers": [],
+   "split": null,
+   "summary": "Autoloot [independent] rung 1/1: now not in save (last written: owned) -> owned"
+  },
+  "ballot": {
+   "slug": "ballot",
+   "title": "Ballot",
+   "role": "feeder",
+   "goal": "Weekly vote decided with pros/cons for him and the server; vote multi (now x1.84) raised over time",
+   "section": "Bonus Ballot",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: this week Sailing Artifact Find (x1.84), votes ...)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "weekly read every reset",
+   "src": "Griffy + Zack rule",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "voteBallot.selectedBonus + voteMulti; phone saves carry votes (flag)",
+   "who": "Autistotle",
+   "owner_kind": "one",
+   "owners": [
+    "Autistotle"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "weekly reset",
+     "do": "pros/cons on Totle's card, then week plan on the owner of the voted system (e.g. sailing week -> Ticles long trips)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Get Poppy (companion): doubles Ballot + Meritocracy; Cuttlefish + Mashed Potato already owned (Zack 2026-11-28)",
+     "stat": "vote multi x2",
+     "gain_pct": 100,
+     "unblocks": [
+      "meritocracy"
+     ],
+     "source": "Griffy 2026-09-21 KHuU392EW-4 00:04:47",
+     "active_min": null,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Ballot [feeder] rung 1/3: now not in save (last written: this week Sailing Artifact Find (x1.84), votes ...) -> weekly read every reset. Next: Get Poppy (companion): doubles Ballot + Meritocracy; Cuttlefish + Mashed Potato already owned (Zack 2026-11... [Griffy 2026-09-21 KHuU392EW-4 00:04:47]"
+  },
+  "basketball": {
+   "slug": "basketball",
+   "title": "Basketball",
+   "role": "independent",
+   "goal": "Hoops shop upgrades bought as points come in (Damage, Coins, Class EXP, Skill Efficiency, no caps)",
+   "section": "Basketball",
+   "rung": 2,
+   "rungs": 2,
+   "now": "not in save (last written: high score 26, 317 total points)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "my read: cheapest-gain first: Class EXP (cost 3), Damage (8), then Coins (403), Skill Eff (2,345)",
+   "src": "my_read",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "highscores.minigameHighscores hoops upgrades",
+   "who": "UNASSIGNED",
+   "owner_kind": "unowned",
+   "owners": [],
+   "minigame": true,
+   "triggers": [],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "In game: check spendable hoops points; spend on Class EXP (3) and Damage (8)",
+     "stat": "class exp / dmg",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "my_read",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Basketball [independent] rung 2/2: now not in save (last written: high score 26, 317 total points) -> my read: cheapest-gain first: Class EXP (cost 3), Damage (8), then Coins (403), Skill E.... Next: In game: check spendable hoops points; spend on Class EXP (3) and Damage (8) [my_read]"
+  },
+  "beanstalk": {
+   "slug": "beanstalk",
+   "title": "Beanstalk",
+   "role": "feeder",
+   "goal": "Every golden food deposited to the next tier, Griffy's 5 first (Ham, Cheese, Grilled Cheese, Hamsters, Dumplings)",
+   "section": "Beanstalk",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: 35 slots: 2 at 1M tier, 10 at 100K, 2 at 10K, 2...)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "the 21 at 0 reach 10K",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "beanstalkData tiers + AutoReview Beanstalk rows",
+   "who": "Autiszemo",
+   "owner_kind": "one",
+   "owners": [
+    "Autiszemo"
+   ],
+   "minigame": false,
+   "triggers": [],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Stack golden food on one character (the active farmer) and deposit at 10K",
+     "stat": "golden food tier",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2026-11-07 __0_dvPFI_E 00:20:30",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Golden Cake 1.90K -> 10K (Smithing)",
+     "stat": "tier 1",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "AutoReview",
+     "active_min": null,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Golden Peanut 10.9K -> 100K and Golden Bread 15.2K -> 100K (Smithing; Bread W3 Colo efficient / W5 Colo fast)",
+     "stat": "tier 2",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "AutoReview + Nocturne 2024-03-02 2sZ62Yvmod4",
+     "active_min": null,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Beanstalk [feeder] rung 1/3: now not in save (last written: 35 slots: 2 at 1M tier, 10 at 100K, 2 at 10K, 2...) -> the 21 at 0 reach 10K. Next: Stack golden food on one character (the active farmer) and deposit at 10K [Griffy 2026-11-07 __0_dvPFI_E 00:20:30] (+2 more scored)"
+  },
+  "breeding": {
+   "slug": "breeding",
+   "title": "Breeding",
+   "role": "feeder",
+   "goal": "Faster-shiny pets to Lv 24-25 first, then meal-bonus shinies, then Crucible to round 250 once Luminous Menagerie opens it",
+   "section": "Breeding",
+   "rung": 1,
+   "rungs": 5,
+   "now": 20,
+   "now_src": "live",
+   "now_path": "breeding.maxShinyLevel",
+   "op": ">=",
+   "target": 24,
+   "src": "Zack 2026-11-21 + Pulse",
+   "finished": false,
+   "flags": [
+    "STALL: live now unchanged 3 pulls"
+   ],
+   "cadence": "daily",
+   "look_at": "eggs not capped, shiny levels on faster-shiny pets, spices claimed, meals",
+   "who": "Autistacular",
+   "owner_kind": "one",
+   "owners": [
+    "Autistacular"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "faster-shiny pets all at Lv 24+",
+     "then": "move shiny time to meal-bonus pets",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "Crucible unlocked",
+     "then": "run the cheese team to round 250 once",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Wind Walker active on W4 breeding for shiny over levels",
+     "stat": "shiny levels",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-11-09",
+     "active_min": 30,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Fence the faster-shiny pets below Lv 24",
+     "stat": "Faster Shiny Lv Up",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-10-31 + my read",
+     "active_min": 3,
+     "wait_hr": 24,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "routine",
+     "do": "Use eggs + claim spices before cap",
+     "stat": "eggs",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2025-12-27",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Breeding [feeder] rung 1/5: now 20 (live) -> 24. Next: Wind Walker active on W4 breeding for shiny over levels [Pulse 2026-11-09] (+2 more scored) | STALL: live now unchanged 3 pulls"
+  },
+  "bribes": {
+   "slug": "bribes",
+   "title": "Bribes",
+   "role": "independent",
+   "goal": "All 41 bribes bought (all are permanent account boosts)",
+   "section": "Bribes",
+   "rung": 2,
+   "rungs": 2,
+   "now": 40,
+   "now_src": "live",
+   "now_path": "bribes[state=bought]|len",
+   "op": ">=",
+   "target": 41,
+   "src": "Griffy",
+   "finished": false,
+   "flags": [
+    "STALL: live now unchanged 3 pulls"
+   ],
+   "cadence": "weekly",
+   "look_at": "bribes[].done (Maintenance job)",
+   "who": "Autistopher",
+   "owner_kind": "one",
+   "owners": [
+    "Autistopher"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "The Art of the Flail becomes buyable",
+     "then": "Topher buys it",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "unlock",
+     "do": "Buy The Art of the Flail now: available, 99,999,999 coins (2.75e33 owned)",
+     "stat": "+41 effect",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "save 20261128T0256",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Bribes [independent] rung 2/2: now 40 (live) -> 41. Next: Buy The Art of the Flail now: available, 99,999,999 coins (2.75e33 owned) [save 20261128T0256] | STALL: live now unchanged 3 pulls"
+  },
+  "bubba": {
+   "slug": "bubba",
+   "title": "Bubba",
+   "role": "feeder",
+   "goal": "Keep Bubba's slices spent and climb Megaflesh tiers (each tier multiplies all Bubba bonuses)",
+   "section": "Bubba",
+   "rung": 2,
+   "rungs": 4,
+   "now": 1972.0,
+   "now_src": "live",
+   "now_path": "bubba.upgrades[*].realLV|sum",
+   "op": ">=",
+   "target": "459T",
+   "src": "Pulse + Toolbox (parser)",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "bubba.meatSlices vs upgrades[].cost; in game: Gem Shop Santa's Little Helper + Pot of Gold + Best Friend Bubba packs, coins unlocked?",
+   "who": "Autistopher",
+   "owner_kind": "one",
+   "owners": [
+    "Autistopher"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "meatSlices >= 459T",
+     "then": "buy Megaflesh 6 (Salmon), then emulsify Hustle",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Buy the 12 affordable upgrades now (Dice Roll 1.4B, Buyer Grin 2.6B, Bargain 9.1B, Charisma 10B, Great Meat 20B, 2nd Slice 67B, 1st Slice 104B, Happi Boi 117B, Good Meat 444B, Super Chart 661B, More Sides unlock 956B, Smoker/Open Gift 2.9T). Guard: before coins unlock, cap First Slice + Good Meat at ~10 points (Pulse 00:05:46)",
+     "stat": "slices/min + bonuses",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "my_read (parser costs) + Pulse 2026-09-11 cap",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": "3.24T slices",
+     "urgent": false
+    },
+    {
+     "kind": "routine",
+     "do": "Levels first, don't rush Megaflesh (459T, ~23 days): Mindful max, Hustle/Savvy even, Joy 5-15, RZ to 120",
+     "stat": "",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-09-11 rLwW3ZGz5bE 00:06:15, 00:09:23",
+     "active_min": null,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Bubba [feeder] rung 2/4: now 1,972 (live) -> 459T. Next: Buy the 12 affordable upgrades now (Dice Roll 1.4B, Buyer Grin 2.6B, Bargain 9.1B, Charisma 10B, Great Meat... [my_read (parser costs) + Pulse 2026-09-11 cap] (+1 more scored)"
+  },
+  "cape_vine": {
+   "slug": "cape_vine",
+   "title": "Cape Vine",
+   "role": "multiplier",
+   "goal": "Deposit every owned cape and put golden vines on the strongest capes",
+   "section": "Cape Vine",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: 15/23 capes, 1 golden vine (on Radiant Amarok B...)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "every non-pack cape (8 undeposited look pack/event)",
+   "src": "Pulse 2026-11-01 7EkdEAkWYng 00:00:55 + UcgdzLvBLMc 00:00:47; count AutoReview 2026-11-28",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "capeVine capesUsed + golden vine placement",
+   "who": "Autistachio",
+   "owner_kind": "one",
+   "owners": [
+    "Autistachio"
+   ],
+   "minigame": false,
+   "triggers": [],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Check Ask Cathy (top left) for free golden vines",
+     "stat": "golden vines",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-11-01 7EkdEAkWYng 00:01:04",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Move the golden vine off the Defence cape to the best damage or drop rate cape owned",
+     "stat": "damage/drop",
+     "gain_pct": null,
+     "unblocks": [
+      "emperor"
+     ],
+     "source": "Pulse 2026-11-01 UcgdzLvBLMc 00:02:10 (damage first); which owned cape = my read",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Cape Vine [multiplier] rung 1/3: now not in save (last written: 15/23 capes, 1 golden vine (on Radiant Amarok B...) -> every non-pack cape (8 undeposited look pack/event). Next: Check Ask Cathy (top left) for free golden vines [Pulse 2026-11-01 7EkdEAkWYng 00:01:04] (+1 more scored)"
+  },
+  "cards": {
+   "slug": "cards",
+   "title": "Cards",
+   "role": "feeder",
+   "goal": "Get one Drop Rate Multi card started and doubled (Coralcave Guardian first), then the other multi cards; card sets via faster collection",
+   "section": "Cards",
+   "rung": 1,
+   "rungs": 5,
+   "now": 1073,
+   "now_src": "live",
+   "now_path": "cards.Coralcave_Guardian.amount",
+   "op": ">=",
+   "target": 400001,
+   "src": "Pulse",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "DR multi card progress, doubled slots, preset per role",
+   "who": "Autistronaut",
+   "owner_kind": "one",
+   "owners": [
+    "Autistronaut"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Coralcave Guardian hits 1 star",
+     "then": "put it in a doubled slot",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Farm Coralcave Guardian cards with the DR preset",
+     "stat": "drop rate multi",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-09-07",
+     "active_min": null,
+     "wait_hr": 24,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Card farming on Elemental Sorcerer (Bish) when a slot is free",
+     "stat": "card drops",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2026-08-03",
+     "active_min": null,
+     "wait_hr": 8,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Cards [feeder] rung 1/5: now 1,073 (live) -> 400001. Next: Farm Coralcave Guardian cards with the DR preset [Pulse 2026-09-07] (+1 more scored)"
+  },
+  "caverns": {
+   "slug": "caverns",
+   "title": "Caverns",
+   "role": "independent",
+   "goal": "Explorer finishes cavern unlocks (16-20), then opals move to Studies; every cavern run on its cadence",
+   "section": "Villagers",
+   "rung": 1,
+   "rungs": 4,
+   "now": 16,
+   "now_src": "live",
+   "now_path": "hole.villagers[0].level",
+   "op": ">=",
+   "target": 20,
+   "src": "Toolbox + Griffy (opals to Explorer first)",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "12 lanterns dropped, Bravery run, Bell coins + Lamp push, Gambit points vs 710K",
+   "who": "Autistabish",
+   "owner_kind": "one",
+   "owners": [
+    "Autistabish"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Gambit points 710K",
+     "then": "claim +2 bones on Deathbringer (Death Note / bones push)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "Explorer 20 (all caverns found)",
+     "then": "move most opals to Studies",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "Bravery 750 AFK hrs",
+     "then": "+1 sword; run it",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Drop 12 blinding lanterns",
+     "stat": "daily lantern reward",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-11-03",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": true
+    },
+    {
+     "kind": "multiplier",
+     "do": "Push Gambit 535K -> 710K",
+     "stat": "Gambit points",
+     "gain_pct": null,
+     "unblocks": [
+      "death_note"
+     ],
+     "source": "Toolbox 2026-11-28",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "routine",
+     "do": "Run Bravery, take mining eff + reward multi",
+     "stat": "mining efficiency",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2026-01-29",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "routine",
+     "do": "Bell: coins + Lamp push",
+     "stat": "Divinity pts via W5 wishes",
+     "gain_pct": null,
+     "unblocks": [
+      "divinity"
+     ],
+     "source": "Pulse 2026-11-12",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Buy Harp strings before rupies, keep C notes going",
+     "stat": "schematic resources",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2026-10-28",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Caverns [independent] rung 1/4: now 16 (live) -> 20. Next: Drop 12 blinding lanterns [Pulse 2026-11-03] (+4 more scored)"
+  },
+  "clam_work": {
+   "slug": "clam_work",
+   "title": "Clam Work",
+   "role": "feeder",
+   "goal": "Totle (Voidwalker) AFKs clams and rerolls into Pure Pearls; Tastic runs active clams when needed; Scurge: Reckoning + Even Better together, Pollen Faction long term",
+   "section": "Clam Work",
+   "rung": 1,
+   "rungs": 3,
+   "now": 12873954.68927044,
+   "now_src": "live",
+   "now_path": "clamWork.ownedPearls",
+   "op": ">=",
+   "target": "Multi-Scalping Lv23",
+   "src": "my read (costs from parser; no creator first-page order)",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "clamWork pearls vs next upgrade costs",
+   "who": "Autisticles",
+   "owner_kind": "one",
+   "owners": [
+    "Autisticles"
+   ],
+   "minigame": false,
+   "triggers": [],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Buy Multi-Scalping Lv23 (331K pearls) now",
+     "stat": "multikill",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "parser cost, my read",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": "331K pearls",
+     "urgent": false
+    },
+    {
+     "kind": "routine",
+     "do": "Totle: after each AFK session on clams, reroll the loot into Pure Pearls (bug: no Pure Pearl benefit unless rerolled into)",
+     "stat": "pearls",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-10-16 R2Tm1pY_1Ls 00:16:16-00:16:42; Griffy 2026-08-03 ypb7kpQov30 00:12:24",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "routine",
+     "do": "Tastic: active Clam Work on the Royal Guardian when needed (Orb of Remembrance stacking)",
+     "stat": "pearls",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-10-19 DiimMepKdIs 00:14:52-00:15:39",
+     "active_min": 30,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Print the Clam Work resource on an early worker class before running (bigger print)",
+     "stat": "greenstack",
+     "gain_pct": null,
+     "unblocks": [
+      "greenstacks"
+     ],
+     "source": "Pulse 2026-10-31 6JgdYbiEKus 00:05:07",
+     "active_min": null,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": {
+    "afk": "Autistotle",
+    "active": "Autistastic"
+   },
+   "summary": "Clam Work [feeder] rung 1/3: now 1.29e+07 (live) -> Multi-Scalping Lv23. Next: Buy Multi-Scalping Lv23 (331K pearls) now [parser cost, my read] (+3 more scored)"
+  },
+  "cog_board": {
+   "slug": "cog_board",
+   "title": "Cog Board",
+   "role": "independent",
+   "goal": "Every cog slot EXP-positive, build rate up for buildings, flaggy for W3 flags; clean cog inventory",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 2,
+   "rungs": 3,
+   "now": "not in save",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "optimizer best plan under +1%",
+   "src": "Toolbox",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "card: Toolbox optimizer drags (model/cogs.py), spare cogs",
+   "who": "Autistastic",
+   "owner_kind": "one",
+   "owners": [
+    "Autistastic"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "a new cog maker roll finishes",
+     "then": "re-run the optimizer at the next pull: it decides slot or scrap",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Do the Toolbox optimizer drags listed on the card",
+     "stat": "build + con exp",
+     "gain_pct": 2.8,
+     "unblocks": [],
+     "source": "Toolbox",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "qol",
+     "do": "Scrap spare cogs the optimizer plan doesn't use",
+     "stat": "inventory",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Cog Board [independent] rung 2/3: now not in save -> optimizer best plan under +1%. Next: Do the Toolbox optimizer drags listed on the card [Toolbox] (+1 more scored)"
+  },
+  "colo_scores": {
+   "slug": "colo_scores",
+   "title": "Colo Scores",
+   "role": "independent",
+   "goal": "Run W5 + W6 Colosseums for golden food drops, stockpile tickets for expensive late entries",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 2,
+   "rungs": 2,
+   "now": 199,
+   "now_src": "live",
+   "now_path": "currencies.ColosseumTickets.totalAmount",
+   "op": ">=",
+   "target": "Farm W5 + W6 colos for golden foods",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "coloHighscores (W1 462K, W2 1.30M, W3 9.67M, W4 90.7M, W5 23.8M, W6 256M)",
+   "who": "unassigned",
+   "owner_kind": "unowned",
+   "owners": [],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "tickets >= 30",
+     "then": "spend on W6 colo for golden food",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Spend tickets on W6 (and W5, lagging at 23.8M) for golden food",
+     "stat": "golden food",
+     "gain_pct": null,
+     "unblocks": [
+      "golden_food"
+     ],
+     "source": "Griffy",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Colo Scores [independent] rung 2/2: now 199 (live) -> Farm W5 + W6 colos for golden foods. Next: Spend tickets on W6 (and W5, lagging at 23.8M) for golden food [Griffy]"
+  },
+  "companions": {
+   "slug": "companions",
+   "title": "Companions",
+   "role": "independent",
+   "goal": "Own the top creator pets: Doot (S), Rift Slug (A), Ancient Golem (A)",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "Every base pet owned (Zack 2026-11-28; Toolbox raw copy carries no companion data, tournament block has no team)",
+   "src": "my_read",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "companions.list[].acquired",
+   "who": "unassigned",
+   "owner_kind": "unowned",
+   "owners": [],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "new companion token",
+     "then": "spend on highest-tier unowned pet",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "qol",
+     "do": "Find a data source for owned pets (Toolbox companions page / separate companion doc)",
+     "stat": "data",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "my_read",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Companions [independent] rung 1/3: now not in save -> Every base pet owned (Zack 2026-11-28; Toolbox raw copy carries no companion data, tour.... Next: Find a data source for owned pets (Toolbox companions page / separate companion doc) [my_read]"
+  },
+  "compass": {
+   "slug": "compass",
+   "title": "Compass",
+   "role": "blocker",
+   "goal": "Dust gains first, then damage + accuracy to reach Walking Sticks (Griffy 2026-11-07)",
+   "section": "Compass",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: Elemental 15/24, Medallion Drops 67, Ring Drops...)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "Elemental 20",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "dust balances vs cheapest dust upgrade, medallions found",
+   "who": "Autistacular",
+   "owner_kind": "one",
+   "owners": [
+    "Autistacular"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Compass needed",
+     "then": "Tacular AFKs for Aethermoons (Zack 2026-11-27)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Short daytime Tempest session: spend dust on dust-gain first, then Tempest damage/accuracy",
+     "stat": "dust",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2026-11-07 __0_dvPFI_E 37:01",
+     "active_min": 15,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Compass [blocker] rung 1/3: now not in save (last written: Elemental 15/24, Medallion Drops 67, Ring Drops...) -> Elemental 20. Next: Short daytime Tempest session: spend dust on dust-gain first, then Tempest damage/accuracy [Griffy 2026-11-07 __0_dvPFI_E 37:01]"
+  },
+  "construction_buildings": {
+   "slug": "construction_buildings",
+   "title": "Construction Buildings",
+   "role": "independent",
+   "goal": "Talent Library + Death Note + Trapper Drone first, shrines to 200 next (Griffy 2026-10/11)",
+   "section": "Buildings",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: Talent Book Library 132)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "201",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "build queue, build rate 6.62T",
+   "who": "Autistastic",
+   "owner_kind": "one",
+   "owners": [
+    "Autistastic"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "a building finishes",
+     "then": "queue the next from the ladder",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Keep Talent Book Library + Death Note + Trapper Drone in the build slots",
+     "stat": "library speed, multikill",
+     "gain_pct": null,
+     "unblocks": [
+      "library",
+      "death_note"
+     ],
+     "source": "Griffy 2026-10-28 C2oiRVIpmq8 01:02:26",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Construction Buildings [independent] rung 1/3: now not in save (last written: Talent Book Library 132) -> 201. Next: Keep Talent Book Library + Death Note + Trapper Drone in the build slots [Griffy 2026-10-28 C2oiRVIpmq8 01:02:26]"
+  },
+  "cooking": {
+   "slug": "cooking",
+   "title": "Cooking",
+   "role": "independent",
+   "goal": "All 74 meals to max level (180), because total meal levels drive Blood Marrow and every meal bonus",
+   "section": "Cooking",
+   "rung": 1,
+   "rungs": 4,
+   "now": "not in save (last written: 60)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": 74,
+   "src": "Toolbox",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "play daily (NMLB), kitchens on the 10 cheapest next levels, every spice into Speed, ladles held for Equinox",
+   "who": "Autiszemo",
+   "owner_kind": "one",
+   "owners": [
+    "Autiszemo"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Equinox dream bought",
+     "then": "ladle reserve lifts: ladles go to the cheapest meal levels / mastery",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "all 74 meals at 111",
+     "then": "kitchens have nothing cheap left: NMLB carries meals, kitchens on meal-speed meals",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "Blue Jellyfish map reached",
+     "then": "re-plan ladles (Pulse: daily jelly ladles, split vs stack unconfirmed)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "lowest meal at 150",
+     "then": "NMLB done: cooking speed is the only lever",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Point all 10 kitchens at the cheapest meal levels shown on the card (never a meal at 111: the cost wall)",
+     "stat": "meal levels",
+     "gain_pct": null,
+     "unblocks": [
+      "meals"
+     ],
+     "source": "Toolbox",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": true
+    },
+    {
+     "kind": "routine",
+     "do": "Play every day: No Meal Left Behind levels the lowest meal +1 only on days you play",
+     "stat": "meal levels",
+     "gain_pct": null,
+     "unblocks": [
+      "meals"
+     ],
+     "source": "wiki",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": true
+    },
+    {
+     "kind": "multiplier",
+     "do": "Spend every spice on kitchen Speed (each kitchen uses its own spice); no Fire or Luck, all recipes are unlocked",
+     "stat": "meal cooking speed",
+     "gain_pct": null,
+     "unblocks": [
+      "meals"
+     ],
+     "source": "wiki",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Next ribbons: Ratatouey and Durian Fruit (cheaper kitchen upgrades), then Burned Mello and Egg (meal speed)",
+     "stat": "kitchen costs",
+     "gain_pct": null,
+     "unblocks": [
+      "meals"
+     ],
+     "source": "my_read",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Cooking [independent] rung 1/4: now not in save (last written: 60) -> 74. Next: Point all 10 kitchens at the cheapest meal levels shown on the card (never a meal at 111: the cost wall) [Toolbox] (+3 more scored)"
+  },
+  "coral_reef": {
+   "slug": "coral_reef",
+   "title": "Coral Reef",
+   "role": "feeder",
+   "goal": "Grow daily coral, rescue every Lil' Fishy, stack Divinity PTS before Divinity ballot weeks",
+   "section": "Coral Reef",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: 336 coral owned, 3 corals unlocked)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "Coral Restoration Legend Talent owned",
+   "src": "Pulse 2026-09-25 C tier (older: Griffy 2025-11-10 GIs09k2bhkY 00:12:52 'must'); Legend Talent + 30%/lv = gameslikefinder (fan)",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "coralReef owned + corals unlocked",
+   "who": "Autistachio",
+   "owner_kind": "one",
+   "owners": [
+    "Autistachio"
+   ],
+   "minigame": false,
+   "triggers": [],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Check Coral Restoration (Red 10) Legend Talent; put a point in when Legend points allow (mid priority)",
+     "stat": "daily coral",
+     "gain_pct": 60,
+     "unblocks": [],
+     "source": "Pulse 2026-09-25 C tier; older: Griffy 2025-11-10 GIs09k2bhkY 00:12:52",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "routine",
+     "do": "Find and rescue the new Lil' Fishy in World 7 (check in game which fish are missing)",
+     "stat": "reef upgrades",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-10-16 NEQ-qRLEfC4 00:01:32",
+     "active_min": 10,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Coral Reef [feeder] rung 1/3: now not in save (last written: 336 coral owned, 3 corals unlocked) -> Coral Restoration Legend Talent owned. Next: Check Coral Restoration (Red 10) Legend Talent; put a point in when Legend points allow (mid priority) [Pulse 2026-09-25 C tier; older: Griffy 2025-11-10 GIs09k2bhkY 00:12:52] (+1 more scored)"
+  },
+  "crystal_spawn_chance": {
+   "slug": "crystal_spawn_chance",
+   "title": "Crystal Spawn Chance",
+   "role": "feeder",
+   "goal": "Substantial crystal spawn chance + ~30x drop rate before farming the Monolith requirement",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 1,
+   "rungs": 2,
+   "now": "not in save (last written: 3)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "Ticles, Naut, Tachio: check Non Predatory Loot Box points, Poop + Demon Genie equipped (doubled), picnic star talent; lift 0.674% to 1.46%",
+   "src": "Griffy (sources) + my_read (which is missing)",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "characters[].crystalSpawnChance",
+   "who": "unassigned",
+   "owner_kind": "unowned",
+   "owners": [],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "all 10 non-Totle chars at 1.46%+",
+     "then": "rung 2",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Ticles/Naut/Tachio in game: Non Predatory Loot Box, Poop + Demon Genie cards (doubled), picnic star talent",
+     "stat": "crystal %",
+     "gain_pct": 117,
+     "unblocks": [],
+     "source": "Griffy 2025-06-07 yCkTzQzeLn8 00:03:35 (sources) + my_read",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Exalt the Crystalline stamp (2x: 64.2% -> 128%), run Choco Chip (75% crystal respawn) on the crystal farmer",
+     "stat": "crystal %",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2026-10-28 C2oiRVIpmq8 00:28:02; Griffy 2025-05-14 gLMTu-KUyX8 00:09:38",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Crystal Spawn Chance [feeder] rung 1/2: now not in save (last written: 3) -> Ticles, Naut, Tachio: check Non Predatory Loot Box points, Poop + Demon Genie equipped .... Next: Ticles/Naut/Tachio in game: Non Predatory Loot Box, Poop + Demon Genie cards (doubled), picnic star talent [Griffy 2025-06-07 yCkTzQzeLn8 00:03:35 (sources) + my_read] (+1 more scored)"
+  },
+  "dancing_coral": {
+   "slug": "dancing_coral",
+   "title": "Dancing Coral",
+   "role": "feeder",
+   "goal": "Every Dancing Coral bonus unlocked in order; shrine levels above 200 feed them",
+   "section": "Dancing Coral",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: 159 Char Coral)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "991",
+   "src": "AutoReview",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "coralReef.dancingCoral + Char Coral",
+   "who": "Autistachio",
+   "owner_kind": "one",
+   "owners": [
+    "Autistachio"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Char Coral >= 991",
+     "do": "unlock Class EXP bonus, next target = Research EXP cost",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "unlock",
+     "do": "Farm Char Coral to 991 for the Class EXP unlock",
+     "stat": "Class EXP",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "AutoReview",
+     "active_min": null,
+     "wait_hr": null,
+     "cost": 991,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Shrine levels above 200 (Isaccian POW, Crystal amber): route to Autistastic's shrine work",
+     "stat": "Spelunking POW",
+     "gain_pct": null,
+     "unblocks": [
+      "spelunk"
+     ],
+     "source": "my_read",
+     "active_min": null,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "routine",
+     "do": "Speed up the 991: Coral Restoration legend talent (+30% daily coral), Arcade 5% daily coral (fan sources, verify in game)",
+     "stat": "daily coral",
+     "gain_pct": 30,
+     "unblocks": [],
+     "source": "fan: DigitalTQ legend talents, gameslikefinder arcade (C tier); my_read that daily coral = Char Coral",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Dancing Coral [feeder] rung 1/3: now not in save (last written: 159 Char Coral) -> 991. Next: Farm Char Coral to 991 for the Class EXP unlock [AutoReview] (+2 more scored)"
+  },
+  "darts": {
+   "slug": "darts",
+   "title": "Darts",
+   "role": "independent",
+   "goal": "Darter Trophy, then level the dart shop (damage, talent pts, vault discount, move speed)",
+   "section": "Darts",
+   "rung": 1,
+   "rungs": 2,
+   "now": "not in save (last written: 199)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "Darter Trophy",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "AutoReview Darts upgrades",
+   "who": "unassigned",
+   "owner_kind": "unowned",
+   "owners": [],
+   "minigame": true,
+   "triggers": [
+    {
+     "when": "Darter Trophy owned",
+     "then": "rung 2, spend points",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Check Darter Trophy status + spendable dart points in game",
+     "stat": "trophy",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2025-11-11",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Darts [independent] rung 1/2: now not in save (last written: 199) -> Darter Trophy. Next: Check Darter Trophy status + spendable dart points in game [Griffy 2025-11-11]"
+  },
+  "death_note": {
+   "slug": "death_note",
+   "title": "Death Note",
+   "role": "feeder",
+   "goal": "Push every mob to the next skull, closest first; kills feed damage, portals and Voidwalker",
+   "section": "Death Note",
+   "rung": 1,
+   "rungs": 4,
+   "now": "not in save (last written: 90%)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "100%",
+   "src": "Toolbox",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "AFK maps of multikill chars vs closest mob",
+   "who": "Autiszemo + Autistopher",
+   "owner_kind": "multi",
+   "owners": [
+    "Autiszemo",
+    "Autistopher"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "mob hits 100%",
+     "then": "move that AFK char to next closest",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Park a multikill AFK char on Gelatinous Cuboid",
+     "stat": "skull",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "my_read",
+     "active_min": 1,
+     "wait_hr": 24,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": "Zemo ZOWs + CHOWs W1-W6, Topher Super CHOWs + big kills",
+   "summary": "Death Note [feeder] rung 1/4: now not in save (last written: 90%) -> 100%. Next: Park a multikill AFK char on Gelatinous Cuboid [my_read]"
+  },
+  "divinity": {
+   "slug": "divinity",
+   "title": "Divinity",
+   "role": "independent",
+   "goal": "All deities blessed to 134, high offering only at 100% chance",
+   "section": "Divinity",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: Bagur 63 / Flutterbis 75 / Kattlekruk 88)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": 100,
+   "src": "Toolbox",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "offering: high only if 100% (Hearty Meal 61.76% now), else low + pray",
+   "who": "Autistabish",
+   "owner_kind": "one",
+   "owners": [
+    "Autistabish"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "a blessing hits 100",
+     "then": "move points to the next lowest rung deity",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Low offering + pray until high offering is 100%",
+     "stat": "divinity points",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Toolbox",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Divinity [independent] rung 1/3: now not in save (last written: Bagur 63 / Flutterbis 75 / Kattlekruk 88) -> 100. Next: Low offering + pray until high offering is 100% [Toolbox]"
+  },
+  "divinity_coral_kid": {
+   "slug": "divinity_coral_kid",
+   "title": "Divinity Coral Kid",
+   "role": "feeder",
+   "goal": "Coral Kid shop (Divinity tree, paid in Divinity PTS) bought out in a sourced order; 3.21B banked",
+   "section": "Divinity Coral Kid",
+   "rung": 2,
+   "rungs": 4,
+   "now": "not in save (last written: volcano 13, blessing +2 levels, class EXP 1, re...)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "blessing + volcano + class EXP bought",
+   "src": "my_read",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "coralReef.coralKidUpgrades vs divinity points",
+   "who": "Autistabish",
+   "owner_kind": "one",
+   "owners": [
+    "Autistabish"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Total Divinity LV hits a gated upgrade's requirement",
+     "do": "add it to the buy list",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Buy the cheapest Coral Kid levels (Transmute 1, Transmute base 9, Divinity EXP 121, Time Elapsed any AFK 2.2K)",
+     "stat": "Divinity PTS / EXP",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "parser costs, my read (moved from coral_reef 2026-11-28)",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": "1 / 9 / 121 / 2.2K",
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Buy Blessing max +4 (93.8M Div PTS) and volcano link (34.5M), then God Rank Class EXP (396M) (my read order)",
+     "stat": "divinity",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "my_read + Pulse 2026-10-13 PnEVVlBrUdQ",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "routine",
+     "do": "Transmute after a big active-kill session (whoever farmed that day, my read), spend ~90% of the claim",
+     "stat": "Singularity spirals",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-11-07 pj3l9w3oOp8 00:32:57",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Divinity Coral Kid [feeder] rung 2/4: now not in save (last written: volcano 13, blessing +2 levels, class EXP 1, re...) -> blessing + volcano + class EXP bought. Next: Buy the cheapest Coral Kid levels (Transmute 1, Transmute base 9, Divinity EXP 121, Time Elapsed any AFK 2.2K) [parser costs, my read (moved from coral_reef 2026-11-28)] (+2 more scored)"
+  },
+  "drop_rate": {
+   "slug": "drop_rate",
+   "title": "Drop Rate",
+   "role": "feeder",
+   "goal": "Total DR to 30x for Marble statues (Griffy 2026-09-27), via cards first (Pulse S tier)",
+   "section": "Drop Rate",
+   "rung": 1,
+   "rungs": 4,
+   "now": "not in save",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "DR cards: Crystal Glunko 0 -> 7? stars, Ancient Golem 3 -> 7, Domeo Magmus 3 -> 7",
+   "src": "Toolbox",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "DR total vs 30x; plunderous kills stop ~1,000",
+   "who": "UNASSIGNED",
+   "owner_kind": "unowned",
+   "owners": [],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "DR >= 30x",
+     "then": "start Marble statue progression (statues owner)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Farm Crystal Glunko card (shared with cards rung 3)",
+     "stat": "drop rate",
+     "gain_pct": null,
+     "unblocks": [
+      "cards",
+      "statues"
+     ],
+     "source": "Pulse",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Drop Rate [feeder] rung 1/4: now not in save -> DR cards: Crystal Glunko 0 -> 7? stars, Ancient Golem 3 -> 7, Domeo Magmus 3 -> 7. Next: Farm Crystal Glunko card (shared with cards rung 3) [Pulse]"
+  },
+  "dungeons": {
+   "slug": "dungeons",
+   "title": "Dungeons",
+   "role": "independent",
+   "goal": "Rank 44 -> 45, flurbos into weapon power + class XP/accuracy, roll a 10-12% keychain, daily world boss in a full party",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 2,
+   "rungs": 5,
+   "now": 543541,
+   "now_src": "live",
+   "now_path": "dungeons.progress",
+   "op": ">=",
+   "target": "flurbos (14.9K) into weapon power and class XP / accuracy, not Mega Crit gambling",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [
+    "TARGET HIT (live 543,541 >= 490,000): rung 1 done, now rung 2 -> flurbos (14.9K) into weapon power and class XP / accuracy..."
+   ],
+   "cadence": "weekly",
+   "look_at": "Happy Hour, flurbo balance, daily world boss party",
+   "who": "UNASSIGNED (DK runs it: Autistomatic is DK)",
+   "owner_kind": "unowned",
+   "owners": [],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "rank 45 reached",
+     "then": "next rank target from Toolbox rankReq",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "Happy Hour live",
+     "then": "join carried runs, spend credits on upgrades",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Spend flurbos on weapon power then class XP / accuracy",
+     "stat": "dungeon dmg",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2026-10-04",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "routine",
+     "do": "Daily world boss in a full party (Tastic's world boss job)",
+     "stat": "keychain rolls",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-09-08",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Happy Hour: Serrated Rex Rings",
+     "stat": "rings",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2026-09-27",
+     "active_min": 20,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Dungeons [independent] rung 2/5: now 543,541 (live) -> flurbos (14.9K) into weapon power and class XP / accuracy, not Mega Crit gambling. Next: Spend flurbos on weapon power then class XP / accuracy [Griffy 2026-10-04] (+2 more scored) | TARGET HIT (live 543,541 >= 490,000): rung 1 done, now rung 2 -> flurbos (14.9K) into weapon power and class XP / accuracy..."
+  },
+  "emperor": {
+   "slug": "emperor",
+   "title": "Emperor",
+   "role": "multiplier",
+   "goal": "Never waste Emperor attempts; push showdowns with an Arcane Cultist, big pushes in statue week",
+   "section": "Emperor",
+   "rung": 3,
+   "rungs": 3,
+   "now": 82,
+   "now_src": "live",
+   "now_path": "emperor.highestEmperorShowdown",
+   "op": ">=",
+   "target": "Big pushes in statue week with boost foods (Feasty + dragon statue multiply foods)",
+   "src": "Pulse",
+   "finished": false,
+   "flags": [
+    "TARGET HIT (live 82 >= 78): rung 2 done, now rung 3 -> Big pushes in statue week with boost foods (Feasty + drag..."
+   ],
+   "cadence": "daily",
+   "look_at": "emperor attempts + highestEmperorShowdown",
+   "who": "Autistocat",
+   "owner_kind": "one",
+   "owners": [
+    "Autistocat"
+   ],
+   "minigame": false,
+   "triggers": [],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Emperor fights on Cat: stand on the small platform next to the boss and auto (skulls bounce)",
+     "stat": "showdown",
+     "gain_pct": null,
+     "unblocks": [
+      "compass",
+      "grimoire",
+      "tesseract"
+     ],
+     "source": "Griffy 2026-08-03 ypb7kpQov30 00:05:36 + Pulse 2026-10-31 6JgdYbiEKus 00:14:18",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": "1 attempt",
+     "urgent": false
+    },
+    {
+     "kind": "routine",
+     "do": "Eat boost foods for the push (Cold Seekers, Midnight Cookies, Kebabs)",
+     "stat": "damage",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-10-31 6JgdYbiEKus 00:15:49",
+     "active_min": null,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Emperor [multiplier] rung 3/3: now 82 (live) -> Big pushes in statue week with boost foods (Feasty + dragon statue multiply foods). Next: Emperor fights on Cat: stand on the small platform next to the boss and auto (skulls bounce) [Griffy 2026-08-03 ypb7kpQov30 00:05:36 + Pulse 2026-10-31 6JgdYbiEKus 00:14:18] (+1 more scored) | TARGET HIT (live 82 >= 78): rung 2 done, now rung 3 -> Big pushes in statue week with boost foods (Feasty + drag..."
+  },
+  "equinox": {
+   "slug": "equinox",
+   "title": "Equinox",
+   "role": "feeder",
+   "goal": "Dreams 21 -> 76 and Equinox upgrades to their caps; ladles held for Equinox needs",
+   "section": "Equinox",
+   "rung": 1,
+   "rungs": 3,
+   "now": 25,
+   "now_src": "live",
+   "now_path": "equinox.completedClouds",
+   "op": ">=",
+   "target": "Recommended upgrades: Equinox Symbols, Voter Rights, Nonstop Studies",
+   "src": "AutoReview",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "bar full? which dream is next",
+   "who": "Autistopher",
+   "owner_kind": "one",
+   "owners": [
+    "Autistopher"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "bar full",
+     "then": "spend on the next recommended upgrade",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "Bob Joe Pickle count hits 100",
+     "then": "do the Equinox unlock (Zack 2026-11-21)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Work the next dream (29 / 32 per AutoReview) and buy Laboratory Fuse when the bar fills",
+     "stat": "equinox",
+     "gain_pct": null,
+     "unblocks": [
+      "lab_bonuses"
+     ],
+     "source": "AutoReview",
+     "active_min": 5,
+     "wait_hr": 2,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Equinox [feeder] rung 1/3: now 25 (live) -> Recommended upgrades: Equinox Symbols, Voter Rights, Nonstop Studies. Next: Work the next dream (29 / 32 per AutoReview) and buy Laboratory Fuse when the bar fills [AutoReview]"
+  },
+  "event_points_shop": {
+   "slug": "event_points_shop",
+   "title": "Event Points Shop",
+   "role": "independent",
+   "goal": "Buy the permanent account boosts from the event shop each event, Glimmerwick Candles whenever offered",
+   "section": "Event Shop",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": 1260,
+   "src": "Toolbox (parser)",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "_zack.web.eventShop (stars, owned)",
+   "who": "Autistotle",
+   "owner_kind": "one",
+   "owners": [
+    "Autistotle"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "event points cover the next off-rotation item",
+     "then": "Totle buys by rank",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "Glimmerwick Candles in shop",
+     "then": "buy first",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Rank the 42 unowned off-rotation items (Smiley Statue 1.30x statues, Golden Tome, Stamp Stack, Bubble Broth first, my read)",
+     "stat": "account boosts",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "my_read",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Event Points Shop [independent] rung 1/3: now not in save -> 1260. Next: Rank the 42 unowned off-rotation items (Smiley Statue 1.30x statues, Golden Tome, Stamp Stack, Bubble Broth... [my_read]"
+  },
+  "family_bonuses": {
+   "slug": "family_bonuses",
+   "title": "Family Bonuses",
+   "role": "feeder",
+   "goal": "Family bonuses rise as a side effect of leveling; no direct spend",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 1,
+   "rungs": 2,
+   "now": "not in save (last written: passive)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "Keep every character leveling (talent points + family bonus)",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "characters[].familyBonuses",
+   "who": "UNASSIGNED",
+   "owner_kind": "unowned",
+   "owners": [],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "a class swap or new class is planned",
+     "then": "check which family bonus it raises or drops",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [],
+   "helpers": [],
+   "split": null,
+   "summary": "Family Bonuses [feeder] rung 1/2: now not in save (last written: passive) -> Keep every character leveling (talent points + family bonus)"
+  },
+  "farming": {
+   "slug": "farming",
+   "title": "Farming",
+   "role": "independent",
+   "goal": "Discover crops to unlock OG first, then land rank + shop upgrades (Griffy 2026-11-07)",
+   "section": "Farming",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: 208 crops found)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "crop discoveries for OG unlock",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "collect, land rank points (465 available), exotic market 2/6",
+   "who": "Autiszemo",
+   "owner_kind": "one",
+   "owners": [
+    "Autiszemo"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "OG unlocked",
+     "then": "switch spend to Rank Boost + exotic market",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Spend 465 land rank points",
+     "stat": "rank XP",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Toolbox",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Farming [independent] rung 1/3: now not in save (last written: 208 crops found) -> crop discoveries for OG unlock. Next: Spend 465 land rank points [Toolbox]"
+  },
+  "forge_upgrades": {
+   "slug": "forge_upgrades",
+   "title": "Forge Upgrades",
+   "role": "feeder",
+   "goal": "Forge capacity up (Griffy S tier); all 6 forge upgrades already maxed, 16/16 slots",
+   "section": "Smithing",
+   "rung": 1,
+   "rungs": 4,
+   "now": "not in save (last written: 100)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": 240,
+   "src": "AutoReview",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "python3 tools/lookup.py forge_upgrades",
+   "who": "UNASSIGNED",
+   "owner_kind": "unowned",
+   "owners": [],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "a new bar tier is needed (anvil tab 4, Lustre set)",
+     "then": "raise its forge slot count",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Level Forge Stamp toward 240",
+     "stat": "forge cap",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "AutoReview",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "routine",
+     "do": "Check every character's thread/bar production in forge",
+     "stat": "bars",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Forge Upgrades [feeder] rung 1/4: now not in save (last written: 100) -> 240. Next: Level Forge Stamp toward 240 [AutoReview] (+1 more scored)"
+  },
+  "friend_bonuses": {
+   "slug": "friend_bonuses",
+   "title": "Friend Bonuses",
+   "role": "independent",
+   "goal": "Fill the empty friend bonuses: Total Damage + Skill Efficiency are 0 (Griffy: get them for damage and efficiency)",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 1,
+   "rungs": 3,
+   "now": 3,
+   "now_src": "live",
+   "now_path": "friendBonusStats.slots",
+   "op": ">=",
+   "target": "3 slots in use, all IdleOnLech: Class EXP 13.5%, Drop Rate 11.2%, Coins 23.3%. Damage, Skill Eff, Skill EXP, Extra Kills = 0",
+   "src": "Toolbox",
+   "finished": false,
+   "flags": [],
+   "cadence": "monthly",
+   "look_at": "friendBonusStats",
+   "who": "Zack",
+   "owner_kind": "zack",
+   "owners": [],
+   "minigame": false,
+   "triggers": [],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Decide slot picks (keep Drop Rate/Class EXP/Coins vs swap one to Total Damage or Skill Eff)",
+     "stat": "dmg / eff",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Friend Bonuses [independent] rung 1/3: now 3 (live) -> 3 slots in use, all IdleOnLech: Class EXP 13.5%, Drop Rate 11.2%, Coins 23.3%. Damage, .... Next: Decide slot picks (keep Drop Rate/Class EXP/Coins vs swap one to Total Damage or Skill Eff) [Griffy]"
+  },
+  "gallery": {
+   "slug": "gallery",
+   "title": "Gallery",
+   "role": "multiplier",
+   "goal": "Fill gallery podiums with the strongest trophies and nametags; get Nine Dart Finish and relic nametags",
+   "section": "Gallery",
+   "rung": 2,
+   "rungs": 4,
+   "now": "not in save (last written: 15 podiums (11 Lv2, 2 Lv3, 0 Lv4), bonus multi ...)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "Nine Dart Finish",
+   "src": "Pulse",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "gallery podiums + AutoReview Gallery missing trophies",
+   "who": "Autistachio",
+   "owner_kind": "one",
+   "owners": [
+    "Autistachio"
+   ],
+   "minigame": false,
+   "triggers": [],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Grind Nine Dart Finish (gets easier after a day or two; easier than Baller)",
+     "stat": "drop rate multi",
+     "gain_pct": 9,
+     "unblocks": [],
+     "source": "Pulse 2026-09-15 r43UqKC2axI 00:18:08; play darts on web, less laggy (Pulse 2026-09-12 3VlaPX_gLkA 00:18:10)",
+     "active_min": null,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Relic nametags: buy relic aquarium tags in W7 store, Cat hands them to Coral Cave Crab",
+     "stat": "nametag",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-09-04 ofuB4YV8gkM 00:08:48",
+     "active_min": null,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "routine",
+     "do": "King of Food trophy (Picnic Stowaway daily quest, already working)",
+     "stat": "20% food effect",
+     "gain_pct": 20,
+     "unblocks": [],
+     "source": "AutoReview + Zack",
+     "active_min": null,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Gallery [multiplier] rung 2/4: now not in save (last written: 15 podiums (11 Lv2, 2 Lv3, 0 Lv4), bonus multi ...) -> Nine Dart Finish. Next: Grind Nine Dart Finish (gets easier after a day or two; easier than Baller) [Pulse 2026-09-15 r43UqKC2axI 00:18:08; play darts on web, less laggy (Pulse 2026-09-12 3VlaPX_gLkA 00:18:10)] (+2 more scored)"
+  },
+  "gaming": {
+   "slug": "gaming",
+   "title": "Gaming",
+   "role": "independent",
+   "goal": "Bits up toward the next Superbits (27 of 72 owned), then Duper/Zuper; Snail and imports kept rolling",
+   "section": "Gaming",
+   "rung": 2,
+   "rungs": 4,
+   "now": "not in save (last written: 27)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": 28,
+   "src": "Griffy 2026-02-14; Toolbox",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "log book, sprinkler, snail, mutation after each harvest, cheapest import",
+   "who": "Autistastic",
+   "owner_kind": "one",
+   "owners": [
+    "Autistastic"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "a Superbits upgrade is affordable",
+     "then": "buy it before imports (my read)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "Nugget event week",
+     "then": "push nuggets",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Daily: log book, sprinkler, snail, mutate after harvest",
+     "stat": "bits",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2023-11-20 + 2026-02-06",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Alternate Sprout Speed / Sprout Value buys",
+     "stat": "bits/hr",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-11-07; Griffy 2026-10-16",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Buy the cheapest of Autumn Squirrel / Elegant Seashell / Snail",
+     "stat": "bits",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2026-11-07",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Gaming [independent] rung 2/4: now not in save (last written: 27) -> 28. Next: Daily: log book, sprinkler, snail, mutate after harvest [Griffy 2023-11-20 + 2026-02-06] (+2 more scored)"
+  },
+  "gemshop": {
+   "slug": "gemshop",
+   "title": "Gemshop",
+   "role": "feeder",
+   "goal": "Gems only on permanent multipliers: sample slots, Caverns conjuror/opal, card slots",
+   "section": "Gem Shop",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "Extra sample slot",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "gem balance vs next ladder item price",
+   "who": "Autistotle",
+   "owner_kind": "one",
+   "owners": [
+    "Autistotle"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "gems >= next rung price",
+     "then": "buy it, next rung",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Buy the next sample slot",
+     "stat": "print samples",
+     "gain_pct": null,
+     "unblocks": [
+      "printer"
+     ],
+     "source": "Griffy",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Gemshop [feeder] rung 1/3: now not in save -> Extra sample slot. Next: Buy the next sample slot [Griffy]"
+  },
+  "glimbo": {
+   "slug": "glimbo",
+   "title": "Glimbo",
+   "role": "feeder",
+   "goal": "Trade spare resources to Glimbo (not reserved ones); push trades toward Pulse's 1000+",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: 167 trades by parser sum (verify; Pulse's count...)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": 1000,
+   "src": "data + Pulse spend rule",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "minehead.glimbo cost vs owned",
+   "who": "Autisticles",
+   "owner_kind": "one",
+   "owners": [
+    "Autisticles"
+   ],
+   "minigame": false,
+   "triggers": [],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Do every cheap Glimbo trade you can afford, except items reserved (Dreadnought+, candy)",
+     "stat": "trades / vault max",
+     "gain_pct": null,
+     "unblocks": [
+      "vault"
+     ],
+     "source": "Pulse 2026-11-16 glvAam8Mol8 00:04:53",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "qol",
+     "do": "Don't craft 24 HR candies for Glimbo",
+     "stat": null,
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2026-07-29 _maMoJLg6YE 01:51:21",
+     "active_min": null,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Glimbo [feeder] rung 1/3: now not in save (last written: 167 trades by parser sum (verify; Pulse's count...) -> 1000. Next: Do every cheap Glimbo trade you can afford, except items reserved (Dreadnought+, candy) [Pulse 2026-11-16 glvAam8Mol8 00:04:53] (+1 more scored)"
+  },
+  "greenstacks": {
+   "slug": "greenstacks",
+   "title": "Greenstacks",
+   "role": "feeder",
+   "goal": "Push greenstack count on the closest items: 200, then 250, then Pulse's 400",
+   "section": "Greenstacks",
+   "rung": 2,
+   "rungs": 3,
+   "now": 201,
+   "now_src": "live",
+   "now_path": "storage.greenStacks|len",
+   "op": ">=",
+   "target": "250 greenstacks (Griffy bingo square 230+)",
+   "src": "AutoReview + Griffy",
+   "finished": false,
+   "flags": [
+    "TARGET HIT (live 201 >= 200): rung 1 done, now rung 2 -> 250 greenstacks (Griffy bingo square 230+)"
+   ],
+   "cadence": "daily",
+   "look_at": "storage.greenStacks count + closest items (model/greenstacks.py)",
+   "who": "Autistotle",
+   "owner_kind": "one",
+   "owners": [
+    "Autistotle"
+   ],
+   "minigame": false,
+   "triggers": [],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Greenstack runs on the closest items (candy + skips)",
+     "stat": "greenstacks",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Zack plan + Griffy Lt1hV8p84Oc 18:36",
+     "active_min": 30,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Sample annoying craft resources (Clam Work resource, frisbees) for easy stacks",
+     "stat": "greenstacks",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-10-31 6JgdYbiEKus 00:05:37",
+     "active_min": null,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Turn in Equinox Dream 29 (greenstack dream)",
+     "stat": "equinox",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "AutoReview",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Greenstacks [feeder] rung 2/3: now 201 (live) -> 250 greenstacks (Griffy bingo square 230+). Next: Greenstack runs on the closest items (candy + skips) [Zack plan + Griffy Lt1hV8p84Oc 18:36] (+2 more scored) | TARGET HIT (live 201 >= 200): rung 1 done, now rung 2 -> 250 greenstacks (Griffy bingo square 230+)"
+  },
+  "grimoire": {
+   "slug": "grimoire",
+   "title": "Grimoire",
+   "role": "blocker",
+   "goal": "Total Grimoire upgrades 3,043 -> 3,150 to unlock Talents for Me, not for Thee; damage + accuracy first (Griffy)",
+   "section": "The Grimoire",
+   "rung": 2,
+   "rungs": 3,
+   "now": 5457,
+   "now_src": "live",
+   "now_path": "grimoire.totalUpgradeLevels",
+   "op": ">=",
+   "target": "Damage + accuracy so AFK Info hits the target map",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [
+    "TARGET HIT (live 5,457 >= 3,150): rung 1 done, now rung 2 -> Damage + accuracy so AFK Info hits the target map",
+    "STALL: live now unchanged 3 pulls"
+   ],
+   "cadence": "daily",
+   "look_at": "total upgrades, bones 309M/290M/291M/1.58B",
+   "who": "Autiszemo",
+   "owner_kind": "one",
+   "owners": [
+    "Autiszemo"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Grimoire not a top-10 need",
+     "then": "Death Bringers move to Spelunking (CLAUDE.md masterclass rule)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Buy every affordable level now (about 11 first levels: 6 on bone type 0, 3 on type 1, 2 on type 2), then farm bones toward 3,150 (107 levels)",
+     "stat": "total upgrades",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "AutoReview + Griffy 2026-10-16 yxgmoZQ59mY 00:46:35",
+     "active_min": 10,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": true
+    },
+    {
+     "kind": "routine",
+     "do": "Charred Bones at peak gravestone count, just before expiry",
+     "stat": "bones",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2026-10-16 yxgmoZQ59mY 00:52:00",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [
+    "Autistopher"
+   ],
+   "split": null,
+   "summary": "Grimoire [blocker] rung 2/3: now 5,457 (live) -> Damage + accuracy so AFK Info hits the target map. Next: Buy every affordable level now (about 11 first levels: 6 on bone type 0, 3 on type 1, 2 on type 2), then fa... [AutoReview + Griffy 2026-10-16 yxgmoZQ59mY 00:46:35] (+1 more scored) | TARGET HIT (live 5,457 >= 3,150): rung 1 done, now rung 2 -> Damage + accuracy so AFK Info hits the target map | STALL: live now unchanged 3 pulls"
+  },
+  "hat_rack": {
+   "slug": "hat_rack",
+   "title": "Hat Rack",
+   "role": "independent",
+   "goal": "Grow the Hat Rack multi (now 1.51x) as hats and multi sources come in",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 2,
+   "rungs": 4,
+   "now": "not in save (last written: 1.51x)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "1.66x (Wild Boar)",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "hatRack.bonusMultiBreakdown + any new hat to deposit",
+   "who": "UNASSIGNED",
+   "owner_kind": "unowned",
+   "owners": [],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "new premium or sneaking hat found",
+     "then": "deposit it (Pulse 2026-10-16: deposited vanity ninja hats leave the drop table)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Ticles: push Minehead + Sushi hat-rack bonuses on his W7 minis lines (Zack 2026-11-28 approved)",
+     "stat": "hat multi",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Zack + parser breakdown",
+     "active_min": null,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Hat Rack [independent] rung 2/4: now not in save (last written: 1.51x) -> 1.66x (Wild Boar). Next: Ticles: push Minehead + Sushi hat-rack bonuses on his W7 minis lines (Zack 2026-11-28 approved) [Zack + parser breakdown]"
+  },
+  "inventory": {
+   "slug": "inventory",
+   "title": "Inventory",
+   "role": "feeder",
+   "goal": "Carry capacity at least Void, preferably Marble, on every character; no useful gear sitting unused",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 1,
+   "rungs": 2,
+   "now": 92,
+   "now_src": "live",
+   "now_path": "@Autistachio.inventorySlots",
+   "op": ">=",
+   "target": "Marble",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [
+    "STALL: live now unchanged 3 pulls"
+   ],
+   "cadence": "weekly",
+   "look_at": "characters[].carryCapBags, inventorySlots (92-96 now)",
+   "who": "Autistotle",
+   "owner_kind": "one",
+   "owners": [
+    "Autistotle"
+   ],
+   "minigame": false,
+   "triggers": [],
+   "tasks": [
+    {
+     "kind": "qol",
+     "do": "Upgrade carry bags below Marble",
+     "stat": "carry cap",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy",
+     "active_min": 10,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Inventory [feeder] rung 1/2: now 92 (live) -> Marble. Next: Upgrade carry bags below Marble [Griffy] | STALL: live now unchanged 3 pulls"
+  },
+  "islands": {
+   "slug": "islands",
+   "title": "Islands",
+   "role": "independent",
+   "goal": "Hold bottles for Fractal (570), never spend on Rando; collect trash for island stamps",
+   "section": "Islands",
+   "rung": 2,
+   "rungs": 3,
+   "now": 548.125,
+   "now_src": "live",
+   "now_path": "islands.bottles",
+   "op": ">=",
+   "target": "570",
+   "src": "data",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "bottles, trash, Shimmer points",
+   "who": "Autistastic",
+   "owner_kind": "one",
+   "owners": [
+    "Autistastic"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "bottles >= 570",
+     "then": "unlock Fractal (my read, Zack 2026-11-28: he saves candy, so Griffy's candy reason to skip does not apply)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Collect trash; buy any missing island stamp",
+     "stat": "stamps",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2026-09-21 KHuU392EW-4 00:58:30",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "routine",
+     "do": "Spend weekly Shimmer points on skill efficiency",
+     "stat": "skill eff",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2026-04-23 kD7KZ5zX6Ss 00:15:16",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Islands [independent] rung 2/3: now 548.12 (live) -> 570. Next: Collect trash; buy any missing island stamp [Griffy 2026-09-21 KHuU392EW-4 00:58:30] (+1 more scored)"
+  },
+  "jelly_operator": {
+   "slug": "jelly_operator",
+   "title": "Jelly Operator",
+   "role": "feeder",
+   "goal": "Unlock all 8 cells (3/8 now); each lock is a Research level gate (Research Lv 41)",
+   "section": "Jelly Operator",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: 3/8 cells)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "4/8",
+   "src": "Toolbox",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "3 daily operations, bloodcells vs cheapest OK upgrade",
+   "who": "Autisticles",
+   "owner_kind": "one",
+   "owners": [
+    "Autisticles"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Research level rises (Totle)",
+     "then": "re-check which jelly locks opened",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Buy Organelle Cell Cultivation now, then cheapest OK upgrades (Cell Biology 840K, Bloodletting I 1.07M, Daily Transfusion 7/20 1.53M)",
+     "stat": "bloodcells",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Toolbox",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": "314K",
+     "urgent": true
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Jelly Operator [feeder] rung 1/3: now not in save (last written: 3/8 cells) -> 4/8. Next: Buy Organelle Cell Cultivation now, then cheapest OK upgrades (Cell Biology 840K, Bloodletting I 1.07M, Dai... [Toolbox]"
+  },
+  "killroy": {
+   "slug": "killroy",
+   "title": "Killroy",
+   "role": "feeder",
+   "goal": "Killroy skull ratio 21.7% -> 66.7% and permanent upgrades bought in the sourced order",
+   "section": "Killroy",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: 5)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": 16,
+   "src": "AutoReview",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "skulls balance, permanent upgrade next costs",
+   "who": "class of the week: Autistastic (warrior), Autistacular (archer), Autistocat (mage)",
+   "owner_kind": "multi",
+   "owners": [
+    "Autistastic",
+    "Autistacular",
+    "Autistocat"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "3rd weekly fight unlocked (1%/lvl perm)",
+     "then": "add a 3rd fight to the weekly",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Weekly Killroy fights on Cat first; spend skulls on Skulls upgrade toward 16",
+     "stat": "skull ratio",
+     "gain_pct": null,
+     "unblocks": [
+      "sailing"
+     ],
+     "source": "AutoReview + Griffy",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": "class of the week, locked by Zack 2026-11-28",
+   "summary": "Killroy [feeder] rung 1/3: now not in save (last written: 5) -> 16. Next: Weekly Killroy fights on Cat first; spend skulls on Skulls upgrade toward 16 [AutoReview + Griffy]"
+  },
+  "lab_bonuses": {
+   "slug": "lab_bonuses",
+   "title": "Lab Bonuses",
+   "role": "feeder",
+   "goal": "Every lab bonus that matters connected (7 that matter)",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: 9/18 on)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "Rush Viral Connection first: it gates the other bonuses",
+   "src": "Griffy yxgmoZQ59mY @01:01:31",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "lab layout: which bonuses are lit",
+   "who": "Autistocat",
+   "owner_kind": "one",
+   "owners": [
+    "Autistocat"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "a lab-wide jewel or more line width lands",
+     "then": "re-layout and re-check which bonuses light",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Confirm in game why each of the 9 is off (out of range vs not unlocked)",
+     "stat": "lab",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "my_read",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Lab Bonuses [feeder] rung 1/3: now not in save (last written: 9/18 on) -> Rush Viral Connection first: it gates the other bonuses. Next: Confirm in game why each of the 9 is off (out of range vs not unlocked) [my_read]"
+  },
+  "lab_chips": {
+   "slug": "lab_chips",
+   "title": "Lab Chips",
+   "role": "feeder",
+   "goal": "Own every chip worth slotting so each lab player runs its best chip (Griffy: farm a chip's mats before its rotation comes)",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 2,
+   "rungs": 3,
+   "now": "not in save (last written: 4 chip types at 0)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "1+ each",
+   "src": "Toolbox",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "chip repo rotation (now idx 5,3,2), mats for the next missing chip",
+   "who": "Autistocat",
+   "owner_kind": "one",
+   "owners": [
+    "Autistocat"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "a missing chip enters rotation",
+     "then": "buy it that week; it takes a long time to come back (Griffy)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Check which missing chip is in rotation and stock its mats",
+     "stat": "lab",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Lab Chips [feeder] rung 2/3: now not in save (last written: 4 chip types at 0) -> 1+ each. Next: Check which missing chip is in rotation and stock its mats [Griffy]"
+  },
+  "lab_jewels": {
+   "slug": "lab_jewels",
+   "title": "Lab Jewels",
+   "role": "feeder",
+   "goal": "All 24 jewels (21/24 now); North Winds + Eternal Energy boost the whole lab",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 1,
+   "rungs": 2,
+   "now": "not in save (last written: 21/24)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "23/24",
+   "src": "Toolbox",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "Dark Lantern, Sticky Bun and Bamboo Forest counts vs cost",
+   "who": "Autistocat",
+   "owner_kind": "one",
+   "owners": [
+    "Autistocat"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "North Winds or Eternal Energy bought",
+     "then": "re-check which lab bonuses turn on (9 of 18 off now)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "Pure Opal Rhombol bought",
+     "then": "Depot Studies PhD bonus becomes worth wiring",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Stock Sticky Bun (meal) + Bamboo Forest spice + Dark Lantern for the 2 lab-wide jewels",
+     "stat": "lab range",
+     "gain_pct": null,
+     "unblocks": [
+      "lab_bonuses"
+     ],
+     "source": "Toolbox",
+     "active_min": null,
+     "wait_hr": null,
+     "cost": "2x (1000 / 10M / 10K)",
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Lab Jewels [feeder] rung 1/2: now not in save (last written: 21/24) -> 23/24. Next: Stock Sticky Bun (meal) + Bamboo Forest spice + Dark Lantern for the 2 lab-wide jewels [Toolbox]"
+  },
+  "lab_mainframe": {
+   "slug": "lab_mainframe",
+   "title": "Lab Mainframe",
+   "role": "feeder",
+   "goal": "Max players connected and wired to the right bonuses (8 of 11 connected)",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 1,
+   "rungs": 2,
+   "now": "not in save (last written: 8)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": 11,
+   "src": "my_read (Toolbox counts)",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "who sits in lab vs who is AFK elsewhere",
+   "who": "Autistocat",
+   "owner_kind": "one",
+   "owners": [
+    "Autistocat"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "a character's AFK job frees up",
+     "then": "park them in lab if they connect",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Name which 3 characters aren't connected and whether moving them costs a higher-score job",
+     "stat": "lab",
+     "gain_pct": null,
+     "unblocks": [
+      "lab_bonuses"
+     ],
+     "source": "my_read",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Lab Mainframe [feeder] rung 1/2: now not in save (last written: 8) -> 11. Next: Name which 3 characters aren't connected and whether moving them costs a higher-score job [my_read]"
+  },
+  "legend_talents": {
+   "slug": "legend_talents",
+   "title": "Legend Talents",
+   "role": "feeder",
+   "goal": "Spend legend points down the Pulse tier list (S/A first), skip D tier",
+   "section": "Legend Talents",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: 2)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": 3,
+   "src": "Pulse",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "legend points left to spend",
+   "who": "Autisticles",
+   "owner_kind": "one",
+   "owners": [
+    "Autisticles"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "points left > 0",
+     "then": "next rung",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "Zack finishes transcript review",
+     "then": "re-decide hold",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "legend points come up or are spendable",
+     "then": "full pick list from everything (tiers, goal chain, blockers), Zack 2026-11-27",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Next point: Inevitable Builder 3/3 (Construction slot, 2.5x faster)",
+     "stat": "construction",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Legend Talents [feeder] rung 1/3: now not in save (last written: 2) -> 3. Next: Next point: Inevitable Builder 3/3 (Construction slot, 2.5x faster) [Pulse]"
+  },
+  "library": {
+   "slug": "library",
+   "title": "Library",
+   "role": "feeder",
+   "goal": "Max book level up (328 now) and every priority talent at max; work single-digit ranks first (Zack 2026-11-21)",
+   "section": "Library",
+   "rung": 1,
+   "rungs": 3,
+   "now": 114,
+   "now_src": "live",
+   "now_path": "libraryTimes.bookCount",
+   "op": ">=",
+   "target": "Book the card's #1-9 ranked talents to 328 (e.g. Archlord Of The Pirates 223, Dank Ranks 213)",
+   "src": "AutoReview",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "book count, card's rank list",
+   "who": "Autistopher",
+   "owner_kind": "one",
+   "owners": [
+    "Autistopher"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "a ranked talent hits 328",
+     "then": "it drops off; next rank moves up",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Spend books on the top ranked talent (always show #1-55 rank)",
+     "stat": "talent Lv",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "AutoReview + Griffy 2026-10-04",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Library [feeder] rung 1/3: now 114 (live) -> Book the card's #1-9 ranked talents to 328 (e.g. Archlord Of The Pirates 223, Dank Rank.... Next: Spend books on the top ranked talent (always show #1-55 rank) [AutoReview + Griffy 2026-10-04]"
+  },
+  "meals": {
+   "slug": "meals",
+   "title": "Meals",
+   "role": "independent",
+   "goal": "Ribbons on the meals that matter, all meals 150 then 180",
+   "section": "Cooking",
+   "rung": 1,
+   "rungs": 5,
+   "now": "not in save (last written: 25/74 meals ribboned, lowest rank 4, highest 19)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "Yumi Peachring ribbon to T20 first",
+   "src": "Griffy 2026-08-03 ypb7kpQov30 @08:21; Griffy 2026-04-23 kD7KZ5zX6Ss @40:27; Pulse 2026-09-07 Cultyk6dIVA @03:42",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "ribbon shelf (18 queued), combine two ribbons into a higher one (Griffy 2026-10-28)",
+   "who": "Autiszemo",
+   "owner_kind": "one",
+   "owners": [
+    "Autiszemo"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "shelf has 2 of the same ribbon",
+     "then": "combine and place on Yumi Peachring until T20, then cauliflower",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Combine shelf ribbons and place on Yumi Peachring (T20), then cauliflower T8-9",
+     "stat": "meal cooking speed",
+     "gain_pct": null,
+     "unblocks": [
+      "cooking"
+     ],
+     "source": "Griffy",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Meals [independent] rung 1/5: now not in save (last written: 25/74 meals ribboned, lowest rank 4, highest 19) -> Yumi Peachring ribbon to T20 first. Next: Combine shelf ribbons and place on Yumi Peachring (T20), then cauliflower T8-9 [Griffy]"
+  },
+  "menagerie": {
+   "slug": "menagerie",
+   "title": "Menagerie",
+   "role": "feeder",
+   "goal": "Rank up the Menagerie (rank 6) to open its gates: plate cap +10, Breeding Crucible, Shiny OverLVs, Night Marina odds, Cooking T13",
+   "section": "Luminous Menagerie",
+   "rung": 1,
+   "rungs": 3,
+   "now": 1,
+   "now_src": "live",
+   "now_path": "menagerie.shells",
+   "op": ">=",
+   "target": 3,
+   "src": "Toolbox",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "lumi (6.49K, +241), shells, missions",
+   "who": "Autisticles",
+   "owner_kind": "one",
+   "owners": [
+    "Autisticles"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "shell gained",
+     "then": "check rank-up",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "Black Star affordable",
+     "then": "buy it (Pulse: strongest, scales hard, 1-2 more)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Buy cheapest boost (#4, Lv 6, 1.25K lumi) with the 6.49K on hand",
+     "stat": "boost",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "my_read",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": 1250,
+     "urgent": false
+    },
+    {
+     "kind": "unlock",
+     "do": "Push Worship waves 961 -> 1100 for Mission 6",
+     "stat": "mission",
+     "gain_pct": null,
+     "unblocks": [
+      "shells"
+     ],
+     "source": "Toolbox",
+     "active_min": 20,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Menagerie [feeder] rung 1/3: now 1 (live) -> 3. Next: Buy cheapest boost (#4, Lv 6, 1.25K lumi) with the 6.49K on hand [my_read] (+1 more scored)"
+  },
+  "meritocracy": {
+   "slug": "meritocracy",
+   "title": "Meritocracy",
+   "role": "independent",
+   "goal": "Each week: pros/cons for him and for the server, never what to vote (Zack 2026-11-21)",
+   "section": "Meritocracy",
+   "rung": 1,
+   "rungs": 2,
+   "now": "not in save (last written: 28 options, active shows 1.00x (no vote read))",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "weekly vote read and weighed into that week's plan",
+   "src": "Zack",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "this week's options + which systems they hit",
+   "who": "Autistotle",
+   "owner_kind": "one",
+   "owners": [
+    "Autistotle"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "a winning option boosts a goal system",
+     "then": "flag it on that system's owner card for the week",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Read the week's options, write pros/cons",
+     "stat": "weekly",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Zack",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Meritocracy [independent] rung 1/2: now not in save (last written: 28 options, active shows 1.00x (no vote read)) -> weekly vote read and weighed into that week's plan. Next: Read the week's options, write pros/cons [Zack]"
+  },
+  "merits": {
+   "slug": "merits",
+   "title": "Merits",
+   "role": "independent",
+   "goal": "Max the last 3 merits (61/64 maxed)",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: 19/20)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "20/20",
+   "src": "Toolbox",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "merit points available",
+   "who": "Autistronaut",
+   "owner_kind": "one",
+   "owners": [
+    "Autistronaut"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "all 64 maxed",
+     "then": "drop to a one-line check",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Spend merit points: W5 Tab 4 last level, then W6 Tab 5",
+     "stat": "talent pts",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "my_read",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Merits [independent] rung 1/3: now not in save (last written: 19/20) -> 20/20. Next: Spend merit points: W5 Tab 4 last level, then W6 Tab 5 [my_read]"
+  },
+  "minehead": {
+   "slug": "minehead",
+   "title": "Minehead",
+   "role": "feeder",
+   "goal": "Beat more Minehead opponents (9/32, next Threadhead) for its bonuses, 3 tries daily",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 2,
+   "rungs": 3,
+   "now": "not in save (last written: 9 beaten, best hit 2.85K, 1.18K currency at 103/hr)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "Threadhead",
+   "src": "Pulse",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "tries left, currency vs cheapest damage upgrade",
+   "who": "Autisticles",
+   "owner_kind": "one",
+   "owners": [
+    "Autisticles"
+   ],
+   "minigame": true,
+   "triggers": [
+    {
+     "when": "an opponent falls",
+     "then": "note its bonus; re-check next opponent's HP",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Use 3 tries; spend currency on Base Damage I/Mega Damage I (cheapest damage)",
+     "stat": "minehead dmg",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-09-02 oRTdKQdYJv0 26:01",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": "137-172",
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Minehead [feeder] rung 2/3: now not in save (last written: 9 beaten, best hit 2.85K, 1.18K currency at 103/hr) -> Threadhead. Next: Use 3 tries; spend currency on Base Damage I/Mega Damage I (cheapest damage) [Pulse 2026-09-02 oRTdKQdYJv0 26:01]"
+  },
+  "money": {
+   "slug": "money",
+   "title": "Money",
+   "role": "feeder",
+   "goal": "Enough coins for Upgrade Vault, Luminous Menagerie and Pink Jellyfish; BiS money gear on the money farmer",
+   "section": "Money",
+   "rung": 1,
+   "rungs": 5,
+   "now": "not in save",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": 4,
+   "src": "Pulse",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "coin balance vs next Vault / Menagerie cost, money gear on",
+   "who": "Autistomatic",
+   "owner_kind": "one",
+   "owners": [
+    "Autistomatic"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Luminous Menagerie patch cost known",
+     "then": "set coin target to it",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "In-game: check Bling Pendant / Corsair / Rumble chip / Golden Bread / Jawbreaker on Matic",
+     "stat": "monster cash",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-08-02..11-11",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "routine",
+     "do": "AFK Matic on final map Pufferfins with the money setup",
+     "stat": "coins",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-10-31",
+     "active_min": 2,
+     "wait_hr": 24,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Money [feeder] rung 1/5: now not in save -> 4. Next: In-game: check Bling Pendant / Corsair / Rumble chip / Golden Bread / Jawbreaker on Matic [Pulse 2026-08-02..11-11] (+1 more scored)"
+  },
+  "npc_tokens": {
+   "slug": "npc_tokens",
+   "title": "Npc Tokens",
+   "role": "feeder",
+   "goal": "Daily boss keys from quests: 10 daily Chizoar keys (Bellows quest 3) and Djonnut quest 2 key line",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 1,
+   "rungs": 3,
+   "now": -1,
+   "now_src": "live",
+   "now_path": "@Autistopher.questComplete.Djonnut2",
+   "op": ">=",
+   "target": 10,
+   "src": "Griffy",
+   "finished": false,
+   "flags": [
+    "STALL: live now unchanged 3 pulls"
+   ],
+   "cadence": "weekly",
+   "look_at": "python3 tools/lookup.py npc_tokens",
+   "who": "UNASSIGNED",
+   "owner_kind": "unowned",
+   "owners": [],
+   "minigame": false,
+   "triggers": [],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Run Bellows quest 3 on characters that lack it",
+     "stat": "Chizoar keys",
+     "gain_pct": null,
+     "unblocks": [
+      "weekly_boss"
+     ],
+     "source": "Griffy",
+     "active_min": 15,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Npc Tokens [feeder] rung 1/3: now -1 (live) -> 10. Next: Run Bellows quest 3 on characters that lack it [Griffy] | STALL: live now unchanged 3 pulls"
+  },
+  "obols": {
+   "slug": "obols",
+   "title": "Obols",
+   "role": "feeder",
+   "goal": "Obols toward best-in-slot drop rate; spend 6,009 fragments on rerolls; sort 116 loose obols",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 1,
+   "rungs": 3,
+   "now": 21,
+   "now_src": "live",
+   "now_path": "@Autiszemo.obols.list[rawName~Obol]|len",
+   "op": ">=",
+   "target": "Glacial Guard random event every time it shows (1/60 BiS drop-rate obol)",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "characters[].obols + account.obols (family, inventory 116), currencies.ObolFragments 6009",
+   "who": "EVERY CHARACTER (own obol slots, Zack 2026-11-28); system unowned",
+   "owner_kind": "every",
+   "owners": [
+    "Autiszemo",
+    "Autistocat",
+    "Autisticles",
+    "Autistastic",
+    "Autistabish",
+    "Autistacular",
+    "Autistotle",
+    "Autistomatic",
+    "Autistronaut",
+    "Autistopher",
+    "Autistachio"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Glacial Guard event appears",
+     "then": "do it now",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Each character: check own obol slots for upgrades/rerolls",
+     "stat": "drop rate",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "my_read",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "qol",
+     "do": "Sort the 116 loose obols: slot upgrades, trash junk",
+     "stat": "drop rate",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "my_read",
+     "active_min": 10,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Obols [feeder] rung 1/3: now 21 (live) -> Glacial Guard random event every time it shows (1/60 BiS drop-rate obol). Next: Each character: check own obol slots for upgrades/rerolls [my_read] (+1 more scored)"
+  },
+  "owl": {
+   "slug": "owl",
+   "title": "Owl",
+   "role": "independent",
+   "goal": "Feather reset to 28 restarts (MF21), upgrade Shiny Feathers after each reset (Griffy 2026-09-21)",
+   "section": "Owl",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: Feather Restart 24)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "28",
+   "src": "AutoReview",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "restart count, feathers 1.01e32",
+   "who": "Autistopher",
+   "owner_kind": "one",
+   "owners": [
+    "Autistopher"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "ballot has feather + fish production",
+     "then": "push Owl hard that week",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Feather reset, then buy Shiny Feathers + the 5 cheap upgrades (all under 7e27, have 1.01e32)",
+     "stat": "all stat",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2026-09-21 KHuU392EW-4 00:49:43",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Owl [independent] rung 1/3: now not in save (last written: Feather Restart 24) -> 28. Next: Feather reset, then buy Shiny Feathers + the 5 cheap upgrades (all under 7e27, have 1.01e32) [Griffy 2026-09-21 KHuU392EW-4 00:49:43]"
+  },
+  "palette": {
+   "slug": "palette",
+   "title": "Palette",
+   "role": "feeder",
+   "goal": "Black stars on the best colors, then level owned colors in palette weeks",
+   "section": "Palette",
+   "rung": 1,
+   "rungs": 3,
+   "now": 11,
+   "now_src": "live",
+   "now_path": "gaming.palette[level>0]|len",
+   "op": ">=",
+   "target": "Pick up a black star or two (first 8 doubler placements are solved)",
+   "src": "Pulse",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "account.gaming.palette + paletteLuck",
+   "who": "Autistastic\"   # Gaming owner (data_map gaming)",
+   "owner_kind": "one",
+   "owners": [
+    "Autistastic"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "palette week in ballot",
+     "then": "rung 2, spend on owned colors",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "a new black star is available",
+     "then": "place it (rung 1)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Check black star count + where Pulse's doubler placements go; move/add stars",
+     "stat": "palette",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Palette [feeder] rung 1/3: now 11 (live) -> Pick up a black star or two (first 8 doubler placements are solved). Next: Check black star count + where Pulse's doubler placements go; move/add stars [Pulse]"
+  },
+  "poppy": {
+   "slug": "poppy",
+   "title": "Poppy",
+   "role": "feeder",
+   "goal": "Get pet Poppy for the ballot multi; friend Poppy upgrades are low priority",
+   "section": "Poppy",
+   "rung": 1,
+   "rungs": 2,
+   "now": "not in save (last written: pet Poppy not owned)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "owned",
+   "src": "Pulse",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "ballot + account.kangaroo",
+   "who": "Autistopher\"   # clickers job (Owl, Bubba, Poppy), Zack 2026-11-28",
+   "owner_kind": "one",
+   "owners": [
+    "Autistopher"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Poppy pet drops",
+     "then": "use the pet token on it, not Coral Cave Guardian",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "Fairy Friends Forever owned",
+     "then": "re-rate friend Poppy (11x per Pulse 2026-09-25)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [],
+   "helpers": [],
+   "split": null,
+   "summary": "Poppy [feeder] rung 1/2: now not in save (last written: pet Poppy not owned) -> owned"
+  },
+  "post_office": {
+   "slug": "post_office",
+   "title": "Post Office",
+   "role": "independent",
+   "goal": "Flag only: every character's card says when they have PO points; Zack spends them (Zack 2026-11-28)",
+   "section": "Post Office",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: Tacular 183, Matic/Naut/Topher/Tachio 0)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "400 each",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "PO points available -> flag on that card, no spend advice",
+   "who": "every character (own boxes)",
+   "owner_kind": "every",
+   "owners": [
+    "Autiszemo",
+    "Autistocat",
+    "Autisticles",
+    "Autistastic",
+    "Autistabish",
+    "Autistacular",
+    "Autistotle",
+    "Autistomatic",
+    "Autistronaut",
+    "Autistopher",
+    "Autistachio"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "a character has PO points",
+     "do": "spend on the lowest rung box on their card",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Potion Package to 400 on Tacular, Matic, Naut, Topher, Tachio",
+     "stat": "Cranium duration",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2025-06-07 yCkTzQzeLn8",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Allocate fishing boxes before taking fishing print samples",
+     "stat": "prints",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2026-03-27 0qlwJ8Qm-4w",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Post Office [independent] rung 1/3: now not in save (last written: Tacular 183, Matic/Naut/Topher/Tachio 0) -> 400 each. Next: Potion Package to 400 on Tacular, Matic, Naut, Topher, Tachio [Griffy 2025-06-07 yCkTzQzeLn8] (+1 more scored)"
+  },
+  "prayers": {
+   "slug": "prayers",
+   "title": "Prayers",
+   "role": "feeder",
+   "goal": "Clear on/off per character, then level the prayers that matter",
+   "section": "Prayers",
+   "rung": 2,
+   "rungs": 3,
+   "now": "not in save (last written: Midas 35, Unending 40)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": 50,
+   "src": "Toolbox",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "equipped prayers vs card on/off list",
+   "who": "every_character",
+   "owner_kind": "every",
+   "owners": [
+    "Autiszemo",
+    "Autistocat",
+    "Autisticles",
+    "Autistastic",
+    "Autistabish",
+    "Autistacular",
+    "Autistotle",
+    "Autistomatic",
+    "Autistronaut",
+    "Autistopher",
+    "Autistachio"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "worship unlocks a prayer",
+     "then": "add it to the on/off list",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Verify Unending Energy curse text at the Prayer Rock; if max AFK 10h, take it off anyone parked AFK past 10h",
+     "stat": "AFK",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "fan (gameslikefinder/DigitalTQ), verify",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Level Unending Energy to 50",
+     "stat": "AFK",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Toolbox",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Prayers [feeder] rung 2/3: now not in save (last written: Midas 35, Unending 40) -> 50. Next: Verify Unending Energy curse text at the Prayer Rock; if max AFK 10h, take it off anyone parked AFK past 10h [fan (gameslikefinder/DigitalTQ), verify] (+1 more scored)"
+  },
+  "printer": {
+   "slug": "printer",
+   "title": "Printer",
+   "role": "feeder",
+   "goal": "Samples near 90% size on the right items, refinery mats first (Griffy 2026-10-28)",
+   "section": "Sampling",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "90%",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "per-char slots; take new samples early, don't wait for pending bonuses",
+   "who": "every character (own prints)",
+   "owner_kind": "every",
+   "owners": [
+    "Autiszemo",
+    "Autistocat",
+    "Autisticles",
+    "Autistastic",
+    "Autistabish",
+    "Autistacular",
+    "Autistotle",
+    "Autistomatic",
+    "Autistronaut",
+    "Autistopher",
+    "Autistachio"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "sample size buff gained",
+     "then": "resample top refinery mats",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Resample refinery monster drops on Wind Walker",
+     "stat": "refinery mats",
+     "gain_pct": null,
+     "unblocks": [
+      "refinery"
+     ],
+     "source": "Griffy",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Printer [feeder] rung 1/3: now not in save -> 90%. Next: Resample refinery monster drops on Wind Walker [Griffy]"
+  },
+  "quests": {
+   "slug": "quests",
+   "title": "Quests",
+   "role": "independent",
+   "goal": "Finish quests that unlock permanent things (Chizoar keys, Death Wish)",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 1,
+   "rungs": 2,
+   "now": "not in save",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": 1,
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "open quest steps; claim ghosts to inventory, not storage",
+   "who": "UNASSIGNED",
+   "owner_kind": "unowned",
+   "owners": [],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Chizoar keys unlocked",
+     "then": "add daily key to the owner card",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Kill a giant Neyeptune for Bellows quest 3",
+     "stat": "Chizoar keys",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy",
+     "active_min": 10,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Quests [independent] rung 1/2: now not in save -> 1. Next: Kill a giant Neyeptune for Bellows quest 3 [Griffy]"
+  },
+  "refinery": {
+   "slug": "refinery",
+   "title": "Refinery",
+   "role": "feeder",
+   "goal": "Rank salts toward the next locked salt (7/9 unlocked) without starving gear crafts (Griffy 2026-10-04)",
+   "section": "Refinery",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: 4 salts in deficit, 7/9 unlocked)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "0 deficits",
+   "src": "AutoReview",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "auto-refine toggles, salt balance vs next rank cost",
+   "who": "Autistastic",
+   "owner_kind": "one",
+   "owners": [
+    "Autistastic"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "a salt goes to excess",
+     "then": "rank it up or let it feed the next tier",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "gear craft needs salts",
+     "then": "hold refining that salt until crafted",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Set auto-refine: Red off, Green off, Purple off; cover the Orange deficit first (largest)",
+     "stat": "salts",
+     "gain_pct": null,
+     "unblocks": [
+      "armor_sets"
+     ],
+     "source": "Griffy 2026-10-04 N5yJ4-tZLbY 19:26",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Refinery [feeder] rung 1/3: now not in save (last written: 4 salts in deficit, 7/9 unlocked) -> 0 deficits. Next: Set auto-refine: Red off, Green off, Purple off; cover the Orange deficit first (largest) [Griffy 2026-10-04 N5yJ4-tZLbY 19:26]"
+  },
+  "research": {
+   "slug": "research",
+   "title": "Research",
+   "role": "feeder",
+   "goal": "Level Research and fill the grid by Pulse tiers (S first), find the other 21 observations",
+   "section": "Research",
+   "rung": 1,
+   "rungs": 4,
+   "now": "not in save (last written: 0)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": 1,
+   "src": "Pulse",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "daily rolls (9 left), grid points, research level 41",
+   "who": "Autistotle",
+   "owner_kind": "one",
+   "owners": [
+    "Autistotle"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "research level up (grid point)",
+     "then": "spend on next ladder rung",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Use the 9 daily rolls",
+     "stat": "observations",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Toolbox",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Next grid point -> Optical Monocle",
+     "stat": "kaleidoscope",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Research [feeder] rung 1/4: now not in save (last written: 0) -> 1. Next: Use the 9 daily rolls [Toolbox] (+1 more scored)"
+  },
+  "rift": {
+   "slug": "rift",
+   "title": "Rift",
+   "role": "independent",
+   "goal": "Rift is complete (65, 'cannot progress further'); only Topher's Super CHOW on the Rift is left",
+   "section": "Rift",
+   "rung": 2,
+   "rungs": 2,
+   "now": "not in save (last written: no Super CHOW)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "Super CHOW done",
+   "src": "AutoReview",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "Rift Super CHOW kill count",
+   "who": "Autistopher",
+   "owner_kind": "one",
+   "owners": [
+    "Autistopher"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "a game update adds rifts",
+     "then": "re-open the ladder",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "Super CHOW done",
+     "then": "drop to a one-line check",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Fit the Rift Super CHOW into Topher's Super CHOW rotation",
+     "stat": "CHOW",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "AutoReview",
+     "active_min": null,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Rift [independent] rung 2/2: now not in save (last written: no Super CHOW) -> Super CHOW done. Next: Fit the Rift Super CHOW into Topher's Super CHOW rotation [AutoReview]"
+  },
+  "royal_armory": {
+   "slug": "royal_armory",
+   "title": "Royal Armory",
+   "role": "feeder",
+   "goal": "Next armory shelf (260 levels), then unlock Resource Grades (270) and the next outpost (300)",
+   "section": "Royal Armory",
+   "rung": 2,
+   "rungs": 3,
+   "now": 271,
+   "now_src": "live",
+   "now_path": "royalGuardian.armory.totalLevels",
+   "op": ">=",
+   "target": "270 levels unlocks Resource Grades (+1 Grade per refill: +50% max resources, +25% collection), then buy it (61.8K RGres10)",
+   "src": "Toolbox",
+   "finished": false,
+   "flags": [
+    "TARGET HIT (live 271 >= 260): rung 1 done, now rung 2 -> 270 levels unlocks Resource Grades (+1 Grade per refill: ...",
+    "TRIGGER fired (Resource Grades cost covered (61.8K RGres10)): buy Resource Grades once 270 armory levels unlock it"
+   ],
+   "cadence": "daily",
+   "look_at": "Royal Guardian orbs, outposts, marble, idle deployments",
+   "who": "Autistastic",
+   "owner_kind": "one",
+   "owners": [
+    "Autistastic"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Resource Grades cost covered (61.8K RGres10)",
+     "when_path": "royalGuardian.resourceStorage[10]",
+     "op": ">=",
+     "value": 61824,
+     "then": "buy Resource Grades once 270 armory levels unlock it",
+     "source": "Toolbox",
+     "state": "fired",
+     "cur": 146940.2650113414,
+     "val": 61824
+    },
+    {
+     "when": "marble found",
+     "then": "spend on statue unlocks (Griffy 2026-10-16)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Buy the affordable armory levels each day (cheapest first, card lists them live), Royal Talent Points I 66 -> 200 when covered",
+     "stat": "armory levels",
+     "gain_pct": null,
+     "unblocks": [
+      "shelf 260"
+     ],
+     "source": "Toolbox",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [
+    "Autistomatic"
+   ],
+   "split": null,
+   "summary": "Royal Armory [feeder] rung 2/3: now 271 (live) -> 270 levels unlocks Resource Grades (+1 Grade per refill: +50% max resources, +25% colle.... Next: Buy the affordable armory levels each day (cheapest first, card lists them live), Royal Talent Points I 66 ... [Toolbox] | TARGET HIT (live 271 >= 260): rung 1 done, now rung 2 -> 270 levels unlocks Resource Grades (+1 Grade per refill: ... | TRIGGER fired (Resource Grades cost covered (61.8K RGres10)): buy Resource Grades once 270 armory levels unlock it"
+  },
+  "sailing": {
+   "slug": "sailing",
+   "title": "Sailing",
+   "role": "feeder",
+   "goal": "Artifact find until the missing artifacts and tiers are reachable (Zack 2026-11-26)",
+   "section": "Sailing",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: 37/41 found)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "41/41",
+   "src": "AutoReview",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "captain shop vs Griffy advice, trades, boat upgrades, boat->island sends",
+   "who": "Autisticles",
+   "owner_kind": "one",
+   "owners": [
+    "Autisticles"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Teal summoning artifact-find battles won",
+     "then": "re-run odds; recheck which missing artifact is reachable",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Daily captain shop/trades/boat upgrades per the card",
+     "stat": "artifact find",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy + Toolbox",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Sailing [feeder] rung 1/3: now not in save (last written: 37/41 found) -> 41/41. Next: Daily captain shop/trades/boat upgrades per the card [Griffy + Toolbox]"
+  },
+  "saltlick": {
+   "slug": "saltlick",
+   "title": "Saltlick",
+   "role": "feeder",
+   "goal": "Max the 3 open Salt Lick lines, Refinery Speed first because Refinery is A-above-cooking (Griffy 2026-01-29)",
+   "section": "Salt Lick",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: 76)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": 100,
+   "src": "Toolbox",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "Salt Lick buy-now line vs Refinery salt reserve",
+   "who": "Autistopher",
+   "owner_kind": "one",
+   "owners": [
+    "Autistopher"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Explosive Salts hits 100",
+     "then": "switch buys to Nullo Salt, tell cooking owner",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Level Explosive Salts when salts aren't reserved for Refinery",
+     "stat": "refinery speed",
+     "gain_pct": null,
+     "unblocks": [
+      "refinery"
+     ],
+     "source": "Toolbox",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Saltlick [feeder] rung 1/3: now not in save (last written: 76) -> 100. Next: Level Explosive Salts when salts aren't reserved for Refinery [Toolbox]"
+  },
+  "shrines": {
+   "slug": "shrines",
+   "title": "Shrines",
+   "role": "feeder",
+   "goal": "Shrines sit in the town that gives them the most shrine XP for what everyone is doing (Zack 2026-11-28); never move before a big claim",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 1,
+   "rungs": 4,
+   "now": 213.0,
+   "now_src": "live",
+   "now_path": "shrines[*].shrineLevel|sum",
+   "op": ">=",
+   "target": "All shrines on the farming map for damage + drop rate",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "account.shrines",
+   "who": "anyone\"   # Zack 2026-11-28: anyone moves them",
+   "owner_kind": "unowned",
+   "owners": [],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "where the roster AFKs changes",
+     "then": "re-pick the town with the most shrine XP, move (check Collective Agreement first)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "Shrine XP ballot week",
+     "then": "note it, no action needed",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Check which town gives the most shrine XP for where everyone is AFK now; move shrines there if map 150 is not it",
+     "stat": "shrine",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Shrines [feeder] rung 1/4: now 213 (live) -> All shrines on the farming map for damage + drop rate. Next: Check which town gives the most shrine XP for where everyone is AFK now; move shrines there if map 150 is n... [Griffy]"
+  },
+  "slab": {
+   "slug": "slab",
+   "title": "Slab",
+   "role": "independent",
+   "goal": "Easy missing Slab items to the next 100 (1,600): Slabo bonuses + Jade Coin Magnetism scale per item",
+   "section": "Slab",
+   "rung": 1,
+   "rungs": 3,
+   "now": 1584,
+   "now_src": "live",
+   "now_path": "looty.lootedItems",
+   "op": ">=",
+   "target": "1,600",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "looted count",
+   "who": "Autistabish",
+   "owner_kind": "one",
+   "owners": [
+    "Autistabish"
+   ],
+   "minigame": false,
+   "triggers": [],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Grab 40 easy Slab items (fish, catching tool, marbles, Bone Meal, Icebreaker)",
+     "stat": "slab items",
+     "gain_pct": null,
+     "unblocks": [
+      "sailing",
+      "sneaking"
+     ],
+     "source": "Griffy 2026-04-23 kD7KZ5zX6Ss 00:47:59",
+     "active_min": 20,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Slab [independent] rung 1/3: now 1,584 (live) -> 1,600. Next: Grab 40 easy Slab items (fish, catching tool, marbles, Bone Meal, Icebreaker) [Griffy 2026-04-23 kD7KZ5zX6Ss 00:47:59]"
+  },
+  "snail_mail": {
+   "slug": "snail_mail",
+   "title": "Snail Mail",
+   "role": "feeder",
+   "goal": "Keep leveling the Snail on Snail Mail from Meadow runs (no cap per Zack)",
+   "section": "Snail Mail",
+   "rung": 1,
+   "rungs": 3,
+   "now": 15,
+   "now_src": "live",
+   "now_path": "gaming.snailLevel",
+   "op": ">=",
+   "target": "Snail Mail comes from Meadow runs: normal run (no shortcut), go as deep as possible, 3-4 characters",
+   "src": "Pulse",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "account.gaming.snailLevel / snail",
+   "who": "Autistastic\"   # Gaming owner",
+   "owner_kind": "one",
+   "owners": [
+    "Autistastic"
+   ],
+   "minigame": false,
+   "triggers": [],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Meadow run (normal, deepest) with 3-4 characters for Snail Mail + Blinding Lanterns",
+     "stat": "snail",
+     "gain_pct": null,
+     "unblocks": [
+      "hole lanterns"
+     ],
+     "source": "Pulse",
+     "active_min": 10,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Snail Mail [feeder] rung 1/3: now 15 (live) -> Snail Mail comes from Meadow runs: normal run (no shortcut), go as deep as possible, 3-.... Next: Meadow run (normal, deepest) with 3-4 characters for Snail Mail + Blinding Lanterns [Pulse]"
+  },
+  "sneaking": {
+   "slug": "sneaking",
+   "title": "Sneaking",
+   "role": "independent",
+   "goal": "Break the floor-5 door with the flower stack + one breaker, fix charms, then climb masteries (now Mastery 2)",
+   "section": "Sneaking",
+   "rung": 1,
+   "rungs": 5,
+   "now": "not in save (last written: 8.92e20)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "4.0e23",
+   "src": "Pulse",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "flower stack, door HP, daily charm rolls (49 pristine left), sneaking window open while AFK",
+   "who": "Autistacular",
+   "owner_kind": "one",
+   "owners": [
+    "Autistacular"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "flower stack hits the door break point",
+     "then": "swap breaker to lotus and break the door",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "new mastery bottom floor",
+     "then": "black belts on everyone, sit for XP",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Keep the sneaking window open while AFK, stack flowers",
+     "stat": "door damage",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-11-03",
+     "active_min": 1,
+     "wait_hr": 24,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "routine",
+     "do": "Use daily charm rolls on the lowest charms",
+     "stat": "charm levels",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-11-10",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Buy Sneak EXP / actions-per-hr upgrades with discount on",
+     "stat": "sneak EXP",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2026-11-07",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Sneaking [independent] rung 1/5: now not in save (last written: 8.92e20) -> 4.0e23. Next: Keep the sneaking window open while AFK, stack flowers [Pulse 2026-11-03] (+2 more scored)"
+  },
+  "spelunk": {
+   "slug": "spelunk",
+   "title": "Spelunk",
+   "role": "blocker",
+   "goal": "Spelunking caves: Chucklemire (DONE) -> Lunarheim -> Bizarrio; each cave boss unlocks an account bonus",
+   "section": "Spelunking",
+   "rung": 3,
+   "rungs": 4,
+   "now": 5,
+   "now_src": "live",
+   "now_path": "spelunking.cavesUnlocked",
+   "op": ">=",
+   "target": "Lunarheim boss",
+   "src": "Toolbox",
+   "finished": false,
+   "flags": [
+    "STALL: live now unchanged 3 pulls"
+   ],
+   "cadence": "daily",
+   "look_at": "deepest cave Lv, stamina, amber shop next buy (57.8T amber)",
+   "who": "Autistomatic",
+   "owner_kind": "one",
+   "owners": [
+    "Autistomatic"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Lunarheim boss down",
+     "then": "meals +30 max Lv -> cooking; +1 super talent pt; +2 gallery slots -> Tachio",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "Bizarrio boss down",
+     "then": "Ethereal sigils -> alchemy owner",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "do": "Push Lunarheim: amber shop buys ranked by POW per amber",
+     "stat": "POW",
+     "gain_pct": null,
+     "unblocks": [
+      "cooking",
+      "super_talents",
+      "gallery"
+     ],
+     "source": "my_read",
+     "active_min": null,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Spelunk [blocker] rung 3/4: now 5 (live) -> Lunarheim boss. Next: Push Lunarheim: amber shop buys ranked by POW per amber [my_read] | STALL: live now unchanged 3 pulls"
+  },
+  "stamps": {
+   "slug": "stamps",
+   "title": "Stamps",
+   "role": "feeder",
+   "goal": "Total stamp levels 9,919 -> 11,000 -> 13,000 without spending reserved materials",
+   "section": "Stamps",
+   "rung": 2,
+   "rungs": 4,
+   "now": 10167.0,
+   "now_src": "live",
+   "now_path": "stamps.*[*].level|sum",
+   "op": ">=",
+   "target": 11000,
+   "src": "Toolbox",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "next stamp buy vs reserves.yaml (souls got bricked once)",
+   "who": "Autistopher",
+   "owner_kind": "one",
+   "owners": [
+    "Autistopher"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Ladle hits 180",
+     "then": "tell cooking owner, re-rank new-recipe speed",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Level Ladle stamp toward 180 if materials not reserved",
+     "stat": "cooking",
+     "gain_pct": null,
+     "unblocks": [
+      "cooking"
+     ],
+     "source": "Toolbox",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Stamps [feeder] rung 2/4: now 10,167 (live) -> 11000. Next: Level Ladle stamp toward 180 if materials not reserved [Toolbox]"
+  },
+  "star_signs": {
+   "slug": "star_signs",
+   "title": "Star Signs",
+   "role": "independent",
+   "goal": "Every star sign infinite (passive, no equipping); DONE 80/81, the last one is 'unreachable for now'",
+   "section": "Star Signs",
+   "rung": 1,
+   "rungs": 1,
+   "now": "not in save (last written: 80/81 infinite)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "81 (Glimmer of Beyond unreachable)",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "starSigns infinite count; only matters when a patch adds signs",
+   "who": "Autistopher",
+   "owner_kind": "one",
+   "owners": [
+    "Autistopher"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "a new star sign becomes reachable (count of unlocked rises)",
+     "do": "add it as a shiny-pet target on Tacular's breeding card",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [],
+   "helpers": [],
+   "split": null,
+   "summary": "Star Signs [independent] rung 1/1: now not in save (last written: 80/81 infinite) -> 81 (Glimmer of Beyond unreachable)"
+  },
+  "statues": {
+   "slug": "statues",
+   "title": "Statues",
+   "role": "feeder",
+   "goal": "Pull Kachow (Lv 27) up to the pack (240+) and keep every statue climbing; statues multiply damage, drop, skill power account-wide",
+   "section": "Statues",
+   "rung": 1,
+   "rungs": 4,
+   "now": "not in save (last written: 27)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": 240,
+   "src": "Griffy a027FWpMQbc @00:06:53-00:07:50",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "statue turn-ins (farmed by AFK chars)",
+   "who": "Autisticles",
+   "owner_kind": "one",
+   "owners": [
+    "Autisticles"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Meritocracy statue bonus on the ballot",
+     "then": "vote it (Pulse WlOf805X5uI @00:07:29, 2026-11-03)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "drop rate >= 30x",
+     "then": "start Marble statue progression (Griffy 2026-11-07)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Finish Monolith 3 (loot 100K statues, 10,000 Kachow each): Ticles, Totle, Matic, Naut, Topher; Tachio Monolith not started",
+     "stat": "Kachow",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "save 20261128T0256 + Griffy 2023-08-24",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Deposit 20K Kachow to Onyx it, hold the rest until deposit multipliers are up",
+     "stat": "Kachow Lv",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2023-08-24",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Level Startue Exp bubble 171 -> 240",
+     "stat": "statue exp",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Toolbox",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [
+    "Autistabish",
+    "Autistastic",
+    "Autistomatic"
+   ],
+   "split": null,
+   "summary": "Statues [feeder] rung 1/4: now not in save (last written: 27) -> 240. Next: Finish Monolith 3 (loot 100K statues, 10,000 Kachow each): Ticles, Totle, Matic, Naut, Topher; Tachio Monol... [save 20261128T0256 + Griffy 2023-08-24] (+2 more scored)"
+  },
+  "storage": {
+   "slug": "storage",
+   "title": "Storage",
+   "role": "feeder",
+   "goal": "Every storage chest and bag owned (46/50 chests); never lose loot to full storage",
+   "section": "Storage",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: 46/50 chests, 539 slots)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "Inventory Bag D on every character missing it (Baba Yaga quest, Zack rule)",
+   "src": "AutoReview",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "free slots, missing bags per character",
+   "who": "Autistotle",
+   "owner_kind": "one",
+   "owners": [
+    "Autistotle"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Baba Yaga up",
+     "then": "kill her on the next character in card order missing Bag D",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "storage tight",
+     "then": "dump cereal/butterflies first, easy to re-farm (Griffy 2026-10-28)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "qol",
+     "do": "Buy missing Loot Luggage from the vendor on each character that lacks it",
+     "stat": "slots",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "AutoReview",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Storage [feeder] rung 1/3: now not in save (last written: 46/50 chests, 539 slots) -> Inventory Bag D on every character missing it (Baba Yaga quest, Zack rule). Next: Buy missing Loot Luggage from the vendor on each character that lacks it [AutoReview]"
+  },
+  "summoning": {
+   "slug": "summoning",
+   "title": "Summoning",
+   "role": "feeder",
+   "goal": "Teal Summoning (unlocked by Chucklemire): win the Teal battles, artifact find + damage first",
+   "section": "Summoning",
+   "rung": 1,
+   "rungs": 3,
+   "now": 9,
+   "now_src": "live",
+   "now_path": "summoning.careerWins.7",
+   "op": ">=",
+   "target": "18 of 18 Teal wins",
+   "src": "AutoReview",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "essence spend, Teal battle attempt, endless",
+   "who": "Autistocat",
+   "owner_kind": "one",
+   "owners": [
+    "Autistocat"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Monty/Jojo/Mr. K won",
+     "then": "tell sailing (Autisticles): artifact odds change",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "unlock",
+     "do": "Win the next Teal battle (read live: summoning.allBattles[7]); buy essence upgrades that raise army DMG/HP",
+     "stat": "army power",
+     "gain_pct": null,
+     "unblocks": [
+      "sailing"
+     ],
+     "source": "AutoReview",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Summoning [feeder] rung 1/3: now 9 (live) -> 18 of 18 Teal wins. Next: Win the next Teal battle (read live: summoning.allBattles[7]); buy essence upgrades that raise army DMG/HP [AutoReview]"
+  },
+  "super_talents": {
+   "slug": "super_talents",
+   "title": "Super Talents",
+   "role": "feeder",
+   "goal": "Every open super point spent on the creator pick for that preset; wrong supers reset (about 70 resets, only for a wrong super)",
+   "section": "Super Talents",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: Topher + Totle have wrong supers)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "0 wrong supers",
+   "src": "Zack rule 2026-11-21",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "cards4 Spend: Super talents lines (model/supertalents.py)",
+   "who": "every character (own presets)",
+   "owner_kind": "every",
+   "owners": [
+    "Autiszemo",
+    "Autistocat",
+    "Autisticles",
+    "Autistastic",
+    "Autistabish",
+    "Autistacular",
+    "Autistotle",
+    "Autistomatic",
+    "Autistronaut",
+    "Autistopher",
+    "Autistachio"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Royal Armory total levels +290",
+     "do": "RG supers unlock: Pit of Pages, Marble, Orb, Regal Intervention, Warbound Politics",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "Lunarheim lore boss down",
+     "do": "+1 point on every character, spend per planner",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Topher: reset the Siege Breaker supers, re-super per DB list",
+     "stat": "DB kills",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "model/supertalents.py",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Totle: reset Extra Bags (fight) and Happy Dude (skill), then spend",
+     "stat": "Maestro",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "model/supertalents.py",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Tastic: super Brute Efficiency (skilling preset)",
+     "stat": "efficiency",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy+Pulse",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Super Talents [feeder] rung 1/3: now not in save (last written: Topher + Totle have wrong supers) -> 0 wrong supers. Next: Topher: reset the Siege Breaker supers, re-super per DB list [model/supertalents.py] (+2 more scored)"
+  },
+  "sushi_station": {
+   "slug": "sushi_station",
+   "title": "Sushi Station",
+   "role": "independent",
+   "goal": "Stop wasting capped fuel, then push tiers for the Bubba meat and Spelunking POW bonuses (Griffy 2026-04-01)",
+   "section": "Sushi Station",
+   "rung": 1,
+   "rungs": 3,
+   "now": 403763817569706.9,
+   "now_src": "live",
+   "now_path": "sushiStation.currency.bucks",
+   "op": ">=",
+   "target": "Fuel Capacity III 1",
+   "src": "data + AutoReview",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "fuel vs cap, bucks vs cheapest upgrade",
+   "who": "Autisticles",
+   "owner_kind": "one",
+   "owners": [
+    "Autisticles"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "fuel at cap",
+     "then": "buy fuel capacity/fastburn",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "research level 52",
+     "then": "start Griffy's high-tier sushi strategy",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Buy Fuel Capacity III (319M), Sushi Tier Vision (1.07B), Shake N' Bake (1.31B), then Fuel Capacity II/I + Fastburn I/II: 4.22T covers all",
+     "stat": "fuel cap, bucks",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "AutoReview + data",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": "~300B",
+     "urgent": true
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Sushi Station [independent] rung 1/3: now 4.04e+14 (live) -> Fuel Capacity III 1. Next: Buy Fuel Capacity III (319M), Sushi Tier Vision (1.07B), Shake N' Bake (1.31B), then Fuel Capacity II/I + F... [AutoReview + data]"
+  },
+  "talents": {
+   "slug": "talents",
+   "title": "Talents",
+   "role": "feeder",
+   "goal": "Each character runs their own talents: one skilling + one fighting preset (break the standard only for a reason: masterclass or a niche focus that helps), every talent at cap, super points spent, multikill on the AFK bar",
+   "section": "Talents",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: super points unspent: Totle 1, Tachio 4)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "0 unspent",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "characters[].talents + superTalentLeftToSpend",
+   "who": "every character (own talents, Zack 2026-11-28)",
+   "owner_kind": "every",
+   "owners": [
+    "Autiszemo",
+    "Autistocat",
+    "Autisticles",
+    "Autistastic",
+    "Autistabish",
+    "Autistacular",
+    "Autistotle",
+    "Autistomatic",
+    "Autistronaut",
+    "Autistopher",
+    "Autistachio"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "superTalentLeftToSpend > 0",
+     "then": "spend it; shown on the card until spent (cant_miss super_left)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "a character has no skilling/fighting preset pair",
+     "then": "flag it unless a masterclass/niche reason is on file",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "Library checkout done",
+     "then": "re-rank next max talent",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Spend Totle's 1 + Tachio's 4 super talent points",
+     "stat": "talent",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Toolbox",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "routine",
+     "do": "Check multikill talent is on every AFK character's bar",
+     "stat": "multikill",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Talents [feeder] rung 1/3: now not in save (last written: super points unspent: Totle 1, Tachio 4) -> 0 unspent. Next: Spend Totle's 1 + Tachio's 4 super talent points [Toolbox] (+1 more scored)"
+  },
+  "tesseract": {
+   "slug": "tesseract",
+   "title": "Tesseract",
+   "role": "masterclass",
+   "goal": "Raise total Tesseract levels to the next unlocks (2000 Jewel of the North Winds, 2050 Arcanist Damage IV)",
+   "section": "The Tesseract",
+   "rung": 2,
+   "rungs": 4,
+   "now": 2384,
+   "now_src": "live",
+   "now_path": "tesseract.totalUpgradeLevels",
+   "op": ">=",
+   "target": "Inviting a Plus One above 200 (extra mob spawn)",
+   "src": "Pulse",
+   "finished": false,
+   "flags": [
+    "TARGET HIT (live 2,384 >= 2,000): rung 1 done, now rung 2 -> Inviting a Plus One above 200 (extra mob spawn)",
+    "STALL: live now unchanged 3 pulls"
+   ],
+   "cadence": "daily",
+   "look_at": "tesseract total levels + cheapest open upgrades",
+   "who": "Autistocat",
+   "owner_kind": "one",
+   "owners": [
+    "Autistocat"
+   ],
+   "minigame": false,
+   "triggers": [],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Buy the cheapest open levels until 2000 total (68 to go): Ring Drops 1.02M, Arcanist Defence III 1.21M, Ethereal Opals 1.22M, Villager Indoctrination 1.38M, Fastcasting 1.76M...",
+     "stat": "total levels",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "parser costs",
+     "active_min": 5,
+     "wait_hr": null,
+     "cost": "~1M+ tachyons each",
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Push Inviting a Plus One 48 -> 200+",
+     "stat": "extra mob chance",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-09-13 hM-HC11gshI 00:14:26",
+     "active_min": null,
+     "wait_hr": null,
+     "cost": "8.15M next",
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Tesseract [masterclass] rung 2/4: now 2,384 (live) -> Inviting a Plus One above 200 (extra mob spawn). Next: Buy the cheapest open levels until 2000 total (68 to go): Ring Drops 1.02M, Arcanist Defence III 1.21M, Eth... [parser costs] (+1 more scored) | TARGET HIT (live 2,384 >= 2,000): rung 1 done, now rung 2 -> Inviting a Plus One above 200 (extra mob spawn) | STALL: live now unchanged 3 pulls"
+  },
+  "the_button": {
+   "slug": "the_button",
+   "title": "The Button",
+   "role": "feeder",
+   "goal": "Unlock The Button, then press every task as it comes and use both weekly insta skips on walls",
+   "section": "The Button",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save (last written: locked (totalPresses 0, 0 insta skips/week))",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "unlocked",
+   "src": "Toolbox/cards4",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "button.totalPresses + currentTask; until unlocked, the gate on Totle's card",
+   "who": "Autisticles",
+   "owner_kind": "one",
+   "owners": [
+    "Autisticles"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "totalPresses > 0",
+     "do": "switch check to the current task requirement + weekly 2 insta skips",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "unlock",
+     "do": "Totle: W7 map push + Research level to unlock Jelly Operator / The Button",
+     "stat": "unlock",
+     "gain_pct": null,
+     "unblocks": [
+      "the_button",
+      "jelly_operator"
+     ],
+     "source": "cards4 2026-11-28",
+     "active_min": null,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    },
+    {
+     "kind": "routine",
+     "do": "After unlock: spend both weekly insta skips on the hardest wall (Pulse S tier)",
+     "stat": "presses",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-09-02 oRTdKQdYJv0 00:22:26",
+     "active_min": 2,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "The Button [feeder] rung 1/3: now not in save (last written: locked (totalPresses 0, 0 insta skips/week)) -> unlocked. Next: Totle: W7 map push + Research level to unlock Jelly Operator / The Button [cards4 2026-11-28] (+1 more scored)"
+  },
+  "tome": {
+   "slug": "tome",
+   "title": "Tome",
+   "role": "independent",
+   "goal": "Tome is a byproduct: close the biggest point gaps only when the owning system is already being worked (Griffy 2026-04-23: don't chase Tome rank)",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 1,
+   "rungs": 3,
+   "now": 38040,
+   "now_src": "live",
+   "now_path": "tome.totalPoints",
+   "op": ">=",
+   "target": "No Tome-only pushes; rank follows account progress",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "total points + top 5 gaps",
+   "who": "Zack (weekly review, no owner, Zack 2026-11-28)",
+   "owner_kind": "zack",
+   "owners": [],
+   "minigame": false,
+   "triggers": [],
+   "tasks": [
+    {
+     "kind": "qol",
+     "do": "None standalone. When working Bubbles/Menagerie/Arcade, note the Tome gain",
+     "stat": "tome points",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2026-04-23 kD7KZ5zX6Ss 00:42:49",
+     "active_min": null,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Tome [independent] rung 1/3: now 38,040 (live) -> No Tome-only pushes; rank follows account progress. Next: None standalone. When working Bubbles/Menagerie/Arcade, note the Tome gain [Griffy 2026-04-23 kD7KZ5zX6Ss 00:42:49]"
+  },
+  "trapping": {
+   "slug": "trapping",
+   "title": "Trapping",
+   "role": "feeder",
+   "goal": "Nature traps on every character, critters routed to vials and anvil, a 24h set-and-forget loop",
+   "section": "Trapping",
+   "rung": 1,
+   "rungs": 3,
+   "now": "not in save",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": 11,
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "traps ready, reset long traps (Royal 40h / Wooden 5d)",
+   "who": "Autistacular",
+   "owner_kind": "one",
+   "owners": [
+    "Autistacular"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "vial critter cost covered",
+     "then": "Cat levels the vial (feed alchemy_vials)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Put Nature traps on every character missing one",
+     "stat": "critter gain",
+     "gain_pct": null,
+     "unblocks": [
+      "alchemy_vials",
+      "anvil"
+     ],
+     "source": "Griffy",
+     "active_min": 10,
+     "wait_hr": 24,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Trapping [feeder] rung 1/3: now not in save -> 11. Next: Put Nature traps on every character missing one [Griffy]"
+  },
+  "vault": {
+   "slug": "vault",
+   "title": "Vault",
+   "role": "independent",
+   "goal": "Coins into the cheapest open vault rows that feed live goals (Kitchen Dream-mare, Bubba, Wicked Smart)",
+   "section": "Upgrade Vault",
+   "rung": 1,
+   "rungs": 3,
+   "now": 10550,
+   "now_src": "live",
+   "now_path": "upgradeVault.totalUpgradeLevels",
+   "op": ">=",
+   "target": "Kitchen Dream-mare 327",
+   "src": "Griffy + AutoReview",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "bank 1.62e33 coins vs cheapest open row (Topheavy Charms 3.47e30)",
+   "who": "Autistopher",
+   "owner_kind": "one",
+   "owners": [
+    "Autistopher"
+   ],
+   "minigame": false,
+   "triggers": [],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Buy Kitchen Dream-mare, then cheapest open row the coins allow",
+     "stat": "meal speed",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Griffy 2026-03-27 0qlwJ8Qm-4w 00:07:44",
+     "active_min": 3,
+     "wait_hr": null,
+     "cost": "1.22e32 coins",
+     "urgent": true
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Vault [independent] rung 1/3: now 10,550 (live) -> Kitchen Dream-mare 327. Next: Buy Kitchen Dream-mare, then cheapest open row the coins allow [Griffy 2026-03-27 0qlwJ8Qm-4w 00:07:44]"
+  },
+  "weekly_boss": {
+   "slug": "weekly_boss",
+   "title": "Weekly Boss",
+   "role": "independent",
+   "goal": "Never skip: 5 Skulls run on the first kill of the week, trophy run every other day, both from the sheet's 11-character rotation",
+   "section": "Weekly Boss",
+   "rung": 1,
+   "rungs": 2,
+   "now": "not in save (last written: Unit T-31 (2026-11-26 to 2026-12-03))",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "5 skulls + daily trophy",
+   "src": "Weekly Boss Rotations sheet (fan)",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "brain/weekly_boss.yaml via tools/weekly_boss.py --today",
+   "who": "Autistastic",
+   "owner_kind": "one",
+   "owners": [
+    "Autistastic"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "Thursday 00:00 GMT reset",
+     "then": "new boss; stored next week becomes current, refresh the sheet so the following week is stored too",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "weekly_boss.yaml has no week covering today",
+     "then": "card says stale, refresh before the run",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Weekly boss: daily run from the card line (sheet rotation)",
+     "stat": "trophies",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Weekly Boss Rotations sheet",
+     "active_min": 5,
+     "wait_hr": 24,
+     "cost": null,
+     "urgent": true
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Weekly Boss [independent] rung 1/2: now not in save (last written: Unit T-31 (2026-11-26 to 2026-12-03)) -> 5 skulls + daily trophy. Next: Weekly boss: daily run from the card line (sheet rotation) [Weekly Boss Rotations sheet]"
+  },
+  "world_bosses": {
+   "slug": "world_bosses",
+   "title": "World Bosses",
+   "role": "feeder",
+   "goal": "Daily world boss in a max party",
+   "section": "World Bosses",
+   "rung": 1,
+   "rungs": 2,
+   "now": "not in save",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "daily",
+   "src": "Pulse",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "in game (kills not in save); difficulty from raw BossInfo on the card",
+   "who": "Autistastic",
+   "owner_kind": "one",
+   "owners": [
+    "Autistastic"
+   ],
+   "minigame": false,
+   "triggers": [],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Daily world boss in a max party",
+     "stat": "loot",
+     "gain_pct": null,
+     "unblocks": [
+      "tome"
+     ],
+     "source": "Pulse",
+     "active_min": 5,
+     "wait_hr": 24,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "World Bosses [feeder] rung 1/2: now not in save -> daily. Next: Daily world boss in a max party [Pulse]"
+  },
+  "world_progress": {
+   "slug": "world_progress",
+   "title": "World Progress",
+   "role": "feeder",
+   "goal": "Push W7 maps to the next useful unlock, then pause (Griffy)",
+   "section": "Pinchy high",
+   "rung": 3,
+   "rungs": 4,
+   "now": "not in save (last written: W7 not finished; current map not in parser)",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": "Litterfish",
+   "src": "Griffy",
+   "finished": false,
+   "flags": [],
+   "cadence": "weekly",
+   "look_at": "finishedWorlds + W7 map kills (not in parser yet)",
+   "who": "UNASSIGNED",
+   "owner_kind": "unowned",
+   "owners": [],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "kills per kill wins the ballot",
+     "then": "push week: best fighter on the next W7 portal",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "a W7 map gate blocks spelunking",
+     "then": "Law 1: map push becomes the blocker",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "routine",
+     "do": "Confirm current W7 map in game and whether Litterfish is reached",
+     "stat": "unlock",
+     "gain_pct": null,
+     "unblocks": [
+      "spelunk",
+      "glimbo",
+      "research"
+     ],
+     "source": "Griffy 2026-04-23 kD7KZ5zX6Ss 00:26:02",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "World Progress [feeder] rung 3/4: now not in save (last written: W7 not finished; current map not in parser) -> Litterfish. Next: Confirm current W7 map in game and whether Litterfish is reached [Griffy 2026-04-23 kD7KZ5zX6Ss 00:26:02]"
+  },
+  "worship": {
+   "slug": "worship",
+   "title": "Worship",
+   "role": "feeder",
+   "goal": "Totem waves high enough to unlock every TD prayer and reach Worship 500+ for Equinox and Menagerie",
+   "section": "none (AutoReview does not rate it)",
+   "rung": 1,
+   "rungs": 4,
+   "now": "not in save",
+   "now_src": "written",
+   "now_path": null,
+   "op": ">=",
+   "target": 14,
+   "src": "Griffy 2026-10-28 (wave 14 souls); Nocturne n4FfhencDKc (2025-09-08) setup",
+   "finished": false,
+   "flags": [],
+   "cadence": "daily",
+   "look_at": "Worship level + charge on each card; owner does the totem push",
+   "who": "every_character",
+   "owner_kind": "every",
+   "owners": [
+    "Autiszemo",
+    "Autistocat",
+    "Autisticles",
+    "Autistastic",
+    "Autistabish",
+    "Autistacular",
+    "Autistotle",
+    "Autistomatic",
+    "Autistronaut",
+    "Autistopher",
+    "Autistachio"
+   ],
+   "minigame": false,
+   "triggers": [
+    {
+     "when": "a totem rung wave reached",
+     "then": "route new prayer unlock to prayers owner (model/worship.py -> Autistacular)",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    },
+    {
+     "when": "wave 14 reached on a totem",
+     "then": "souls obtainable there (Griffy 2026-10-28): add to soul cover on Bish",
+     "state": "manual",
+     "cur": null,
+     "val": null
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "One proper push on Breezy Battle to wave 14 (Nocturne setup)",
+     "stat": "souls",
+     "gain_pct": null,
+     "unblocks": [
+      "prayers",
+      "equinox",
+      "menagerie"
+     ],
+     "source": "Griffy 2026-10-28 + Nocturne 2025-09-08",
+     "active_min": 15,
+     "wait_hr": null,
+     "cost": null,
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Worship [feeder] rung 1/4: now not in save -> 14. Next: One proper push on Breezy Battle to wave 14 (Nocturne setup) [Griffy 2026-10-28 + Nocturne 2025-09-08]"
+  },
+  "zenith_market": {
+   "slug": "zenith_market",
+   "title": "Zenith Market",
+   "role": "feeder",
+   "goal": "Spend Zenith Clusters cheapest-high-value first; True Zen is the long push",
+   "section": "Zenith Market",
+   "rung": 1,
+   "rungs": 3,
+   "now": 11,
+   "now_src": "live",
+   "now_path": "zenith.clusters",
+   "op": ">=",
+   "target": "tier 1 buys",
+   "src": "Pulse (cheap upgrades worthwhile)",
+   "finished": false,
+   "flags": [
+    "STALL: live now unchanged 3 pulls"
+   ],
+   "cadence": "daily",
+   "look_at": "zenith.market costs vs clusters",
+   "who": "Autisticles",
+   "owner_kind": "one",
+   "owners": [
+    "Autisticles"
+   ],
+   "minigame": false,
+   "triggers": [],
+   "tasks": [
+    {
+     "kind": "multiplier",
+     "do": "Buy Lamp Boost (6 clusters) now",
+     "stat": "Lamp bonus",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-11-15 hSzyEAfqjMM 00:14:16 (cheap upgrades)",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": "6 clusters",
+     "urgent": false
+    },
+    {
+     "kind": "multiplier",
+     "do": "Then True Zen Lv9 (10) and Double Cluster Lv4 (15) as clusters come in",
+     "stat": "Zenith statues / cluster drops",
+     "gain_pct": null,
+     "unblocks": [],
+     "source": "Pulse 2026-11-15",
+     "active_min": 1,
+     "wait_hr": null,
+     "cost": "10 / 15 clusters",
+     "urgent": false
+    }
+   ],
+   "helpers": [],
+   "split": null,
+   "summary": "Zenith Market [feeder] rung 1/3: now 11 (live) -> tier 1 buys. Next: Buy Lamp Boost (6 clusters) now [Pulse 2026-11-15 hSzyEAfqjMM 00:14:16 (cheap upgrades)] (+1 more scored) | STALL: live now unchanged 3 pulls"
+  }
+ },
+ "problems": [],
+ "owner_mismatch": [],
+ "multi_owner": []
+}

@@ -1,0 +1,110 @@
+# Zack's pull without the PC: phone upload page (idleon-brother.pages.dev/zack.html) commits the raw save to
+# inbox/zack/raw.json.gz -> this runs the same pipeline as the PC pull thread -> commits snapshot + cards.
+# Runs on GitHub's free runners: no Claude usage. Manual rerun: Actions -> zack-pull -> Run workflow.
+# Skipped vs the PC pull: dashboard timers (browser only) and the artifact republish.
+# Publishes the checklist cards with tools/site_build.sh (shared with brother-dashboard, so neither wipes the other).
+# (The Toolbox public-profile API refuses non-browser requests (403), so the save comes from the upload page.)
+name: zack-pull
+on:
+  push:
+    paths: ['inbox/zack/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: zack-pull
+  cancel-in-progress: false
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13', cache: pip, cache-dependency-path: accounts/brother/requirements.txt}
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - name: Install
+        run: |
+          pip install -q -r accounts/brother/requirements.txt
+          # the pipeline scripts expect /home/claude/work
+          sudo mkdir -p /home/claude && sudo chown "$USER" /home/claude
+
+      - name: Read the uploaded save
+        run: |
+          python3 - <<'EOF'
+          import json, gzip, base64
+          j = json.load(gzip.open('inbox/zack/raw.json.gz'))
+          if 'data' not in j:  # Toolbox "Copy raw data" = bare save: add the stored roster order
+            assert 'CogO' in j, 'not a Toolbox raw save'
+            cog = j['CogO']; cog = json.loads(cog) if isinstance(cog, str) else cog
+            names = {k[7:] for k in cog if k.startswith('Player_')}
+            prev = open('snapshots/LATEST').read().strip()
+            order = json.load(gzip.open(f'snapshots/{prev}/raw.json.gz'))['charNames']
+            assert names == set(order), f'roster changed: save has {sorted(names)}, stored {order}'
+            j = {'data': j, 'charNames': order}
+          if 'serverVars' not in j:  # bare save lacks this week's votes: carry the newest real ones (Zack 2026-11-27)
+            import glob
+            for d in sorted(glob.glob('snapshots/2*'), reverse=True):
+              try: o = json.load(gzip.open(d + '/raw.json.gz'))
+              except Exception: continue
+              if o.get('serverVars') and '_carried' not in o:
+                j['serverVars'] = o['serverVars']; j['_carried'] = {'serverVars': d.split('/')[-1]}
+                print('carried serverVars from', d); break
+          assert len(j.get('charNames', [])) == 11, 'expected 11 characters'
+          j.pop('parsedData', None)
+          raw = json.dumps(j).encode()
+          b64 = base64.b64encode(gzip.compress(raw)).decode()
+          json.dump([{'text': f'GZB64|{len(b64)}|{b64}|END|'}], open('/tmp/pull.json', 'w'))
+          ta = j['data']['TimeAway']; ta = json.loads(ta) if isinstance(ta, str) else ta
+          print('save ok:', len(raw), 'bytes, GlobalTime', ta['GlobalTime'])
+          EOF
+
+      - name: Snapshot (decode, AutoReview, Toolbox parser, data check)
+        run: tools/snapshot.sh /tmp/pull.json
+
+      - name: Pipeline + cards
+        run: |
+          AR=/home/claude/work/ar/mysite; REPO="$PWD"
+          pip install -q rapidfuzz
+          for s in model/ledger.py model/growth.py model/coins.py model/buffs.py model/mechanics.py rinse/rinse.py model/plan.py model/acquire.py; do
+            python3 "$s" > /tmp/step.log 2>&1 && tail -1 /tmp/step.log | sed "s|^|[$s] |" || { echo "::warning::$s failed"; tail -5 /tmp/step.log; }
+          done
+          # state for "2 pulls in a row" rules: goal switch, AFK keep?/pins (Zack 2026-11-27)
+          (cd "$AR" && PYTHONPATH=".:$REPO/model" python3 -c "import goalpick as G, afk as A; G.record(G.D.stamp); A.record(); import goals as GG; GG.record()") || echo "::warning::state record failed"
+          (cd "$AR" && PYTHONPATH=".:$REPO/model" python3 "$REPO/model/cards2.py") || { echo "::error::cards2 failed"; exit 1; }
+          # checklist cards (step C 2026-11-29): the cards Zack reads, published to idleon-brother.pages.dev/cards.html
+          python3 model/checklist.py || { echo "::error::checklist cards failed"; exit 1; }
+          test -f plans/checklist.html || { echo "::error::checklist.html missing"; exit 1; }
+
+      - name: Publish cards page (idleon-brother.pages.dev/cards.html)
+        id: publish
+        continue-on-error: true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          UPLOAD_PASSCODE: ${{ secrets.UPLOAD_PASSCODE }}
+          UPLOAD_GH_TOKEN: ${{ secrets.UPLOAD_GH_TOKEN }}
+        run: |
+          tools/site_build.sh
+          echo "Cards: https://idleon-brother.pages.dev/cards.html" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Save to the repo (prune old data first)
+        run: |
+          S=$(cat snapshots/LATEST)
+          python3 tools/prune.py
+          git config user.name "zack-pull[bot]"
+          git config user.email "zack-pull@users.noreply.github.com"
+          git add -A  # everything the pipeline wrote, same as a PC pull
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -q -m "pull: save $S (Action, phone upload)"
+          ok=0; for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && { ok=1; break; }; sleep 5; done
+          [ $ok = 1 ] || { echo "::error::push failed"; exit 1; }
+          python3 -c "import json,datetime as d;m=json.load(open('snapshots/$S/meta.json'));print('Save', m['game_save_utc'], 'UTC')" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Fail loudly if the cards page did not publish
+        if: steps.publish.outcome != 'success'
+        run: |
+          echo "::error::Cards page NOT updated: idleon-brother.pages.dev/cards.html still shows the previous save" | tee -a "$GITHUB_STEP_SUMMARY"
+          exit 1
