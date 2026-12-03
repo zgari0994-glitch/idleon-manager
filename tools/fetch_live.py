@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Live pull (Phase 2): read Zack's cloud save straight from the game's Firebase. Read-only, same reads as Idleon Toolbox.
 refresh token -> ID token (securetoken) -> Firestore _data/{uid} + _vars/_vars, RTDB _uid/{uid}.
-Writes gzip JSON {data, charNames, serverVars} to argv[1]: the shape zack-pull's "Read the uploaded save" step expects.
+Thread 11 (tourney shop flag): also RTDB _comp/{uid} (Pet Crystals) + _tournament/{uid}, Firestore _TOURNAMENT/_TOURNAMENT
+(today's Pet Mart stock) + _T_RES_UID/{uid}, same reads as Toolbox's login. Optional: a failed read warns, the pull goes on.
+Writes gzip JSON {data, charNames, serverVars, companion, tournament} to argv[1]: the shape zack-pull's "Read the uploaded save" step expects.
 Env: IDLEON_REFRESH_TOKEN, IDLEON_UID (repo secrets from idleon-login).
 The repo is public: prints sizes and times only, never save data or tokens.
 """
@@ -51,8 +53,20 @@ def main(out):
     n = json.loads(b)
     names = [n[k] for k in sorted(n, key=int)] if isinstance(n, dict) else [x for x in n if x]
 
-    json.dump({'data': data, 'charNames': names, 'serverVars': server_vars}, gzip.open(out, 'wt'))
-    print(f'live: _data {len(data)} fields, cloud save written {upd} (Firestore updateTime), _vars {len(server_vars)} fields, {len(names)} names')
+    def opt(url, tok=None, fs=False):
+        try:
+            st, bb = get(url, tok) if tok else get(url)
+        except Exception as e:
+            print(f'::warning::optional read failed ({type(e).__name__})'); return None
+        if st != 200:
+            print(f'::warning::optional read HTTP {st}'); return None
+        return doc(bb)[0] if fs else json.loads(bb)
+    companion = opt(f'{RTDB}/_comp/{uid}.json?auth={idt}')
+    tournament = {'user': opt(f'{RTDB}/_tournament/{uid}.json?auth={idt}'), 'match': opt(f'{FS}/_T_RES_UID/{uid}', idt, fs=True),
+                  'global': opt(f'{FS}/_TOURNAMENT/_TOURNAMENT', idt, fs=True)}
+
+    json.dump({'data': data, 'charNames': names, 'serverVars': server_vars, 'companion': companion, 'tournament': tournament}, gzip.open(out, 'wt'))
+    print(f'live: _data {len(data)} fields, cloud save written {upd} (Firestore updateTime), _vars {len(server_vars)} fields, {len(names)} names, companion {"yes" if companion else "no"}, tourney shop {"yes" if tournament["global"] else "no"}')
     with open(os.environ.get('GITHUB_STEP_SUMMARY', '/dev/null'), 'a') as f:
         f.write(f'Live read: cloud save written {upd}\n\n')
 
