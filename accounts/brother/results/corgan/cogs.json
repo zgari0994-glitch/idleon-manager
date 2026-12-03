@@ -2,9 +2,9 @@
  "account": "brother",
  "snapshot": "20261120T1759",
  "save_utc": "2026-11-20T17:59:59.567000+00:00",
- "corgan_commit": "c4f0420abd3ea4421abbe48df1e12c6288e45f99",
+ "corgan_commit": "17adcff64e3e2422cb865a38a61555d13921651f",
  "corgan_fallback": false,
- "ran_utc": "2026-12-03T20:28:42.218Z",
+ "ran_utc": "2026-12-03T21:33:48.399Z",
  "iterations": 500000,
  "runs": 3,
  "buffer_pct": 2,
@@ -18,19 +18,19 @@
  "goals": {
   "build": {
    "error": "corgan optimizer crashed: Cannot read properties of null (reading 'h')",
-   "seconds": 5.1
+   "seconds": 2.9
   },
   "conexp": {
    "error": "corgan optimizer crashed: Cannot read properties of null (reading 'h')",
-   "seconds": 5.2
+   "seconds": 5.3
   },
   "flaggy": {
    "error": "corgan optimizer crashed: Cannot read properties of null (reading 'h')",
-   "seconds": 2.7
+   "seconds": 4.9
   },
   "weighted": {
    "error": "corgan optimizer crashed: Cannot read properties of null (reading 'h')",
-   "seconds": 10.4
+   "seconds": 10.1
   }
  }
 }

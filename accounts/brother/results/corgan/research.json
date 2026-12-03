@@ -1,0 +1,21 @@
+{
+ "account": "brother",
+ "snapshot": "20261120T1759",
+ "save_utc": "2026-11-20T17:59:59.567000+00:00",
+ "corgan_commit": "17adcff64e3e2422cb865a38a61555d13921651f",
+ "corgan_fallback": false,
+ "ran_utc": "2026-12-03T21:33:48.996Z",
+ "config": {
+  "target_hours": 24,
+  "extendInsightLA": true,
+  "assumeObs": false,
+  "includeTournament": false
+ },
+ "unlocked": true,
+ "error": "corgan optimizer crashed: Cannot read properties of undefined (reading 'join')",
+ "where": [
+  "js/workers/worker-pool.js:132:21)",
+  "at Worker.<anonymous> (file:///home/runner/work/idleon-runner/idleon-runner/run-research.mjs:9:52)"
+ ],
+ "seconds": 0.351
+}
