@@ -85,7 +85,7 @@ Full dated history of Zack's IdleOn decisions, copied verbatim from Claude's mem
 - (2026-11-21) Construction needs a facelift (Tiny Cogs, Polymer cogs, Flaggy rate, cog board vs meta, daily cog cash-in). Gaming feels stalled and needs a plan
 - (2026-11-21) Breeding: push every faster-shiny-rate shiny pet to 20-25 first, then by importance. Spend plans (e.g. Jade) from creator thresholds checked against what he owns
 - Cards show cross-character prereqs on both cards; guide one character at a time, finish every job before moving on, never dump all 11
-- (2026-11-27) Approved the per-system goal standard (role, goal, ladder, objective, check, buffs, triggers, stall, tasks, plus coverage grade; stall = 3 pulls no progress or ETA over 30 days; uncovered ladders get "my read" rungs plus a logged gap) and Task Score 0-100, never overriding the Laws. In repo: docs/planners.md, docs/scoring.md
+- (2026-11-27) Approved the per-system goal standard (role, goal, ladder, objective, check, buffs, triggers, stall, tasks, plus coverage grade; stall = 3 pulls no progress or ETA over 30 days; uncovered ladders get "my read" rungs plus a logged gap) and Task Score 0-100. In repo: docs/planners.md, docs/scoring.md
 - (2026-11-27) Plan every system in one pass, then list what's missing with a plan for each gap, then scoring. Raise anything noticed for him to decide
 - (2026-11-27) Golden food: cover what each does, who holds which, swap advice when the activity changes
 - (2026-11-27) Main goal = whatever the biggest-need review says; Spelunking stays only while it is that. Finished targets must never linger on cards
