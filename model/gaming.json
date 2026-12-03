@@ -1,57 +1,57 @@
 {
  "sprouts": [
-  16,
+  3,
   20
  ],
- "bits": 2.48657372708595e+58,
+ "bits": 1.66061180641978e+61,
  "since": [
   [
    "Dirty Shovel",
-   "2h"
+   "1h"
   ],
   [
    "Autumn Squirrel",
-   "16h"
+   "1h"
   ]
  ],
- "acorns": 35,
+ "acorns": 4,
  "shop": [],
  "snail": [
-  15,
+  16,
   30,
-  28,
-  0.7395792311518703,
-  0.12932521321965101
+  0,
+  0.4202903160212807,
+  0.21935854060774163
  ],
- "superbits_owned": 30,
+ "superbits_owned": 34,
  "superbits_next": [
   [
-   "MSA Spelunking",
-   6e+58,
-   "MSA now gives +2.5% Spelunking POW per 10 Waves over 300"
+   "Squirrel Triad",
+   7e+61,
+   "The Squirrel now has a new 3rd upgrade to spend acorns on"
   ],
   [
-   "Any tool Any time",
-   6e+58,
-   "Can use Spelunking tools you don't have enough stamina for"
+   "Peripheral Vision",
+   6.000000000000001e+63,
+   "Bolaia studies ALSO adjacent caverns, not just the selected one!"
   ],
   [
-   "Jewel Cogs",
-   2e+59,
-   "Collect Ultimate Cogs while there are 5+ left to get a Jewel Cog (1/day)"
+   "Colourful Luck",
+   6e+64,
+   "+1% Palette Luck per Total Colour LVs.        Total Bonus: +{% Luck"
   ],
   [
-   "Bigger Palette",
-   3e+60,
-   "+1 Palette Colour Slot, and 2x total Palette Luck!"
+   "Lucky Snail",
+   6e+65,
+   "+20% Palette Luck per Snail LV over 25.        Total Bonus: +{% Luck"
   ]
  ],
  "ar": [
   {
    "group": "Snail Ranks",
    "tab": "General",
-   "label": "Current Snail Rank: 15",
-   "cur": "15",
+   "label": "Current Snail Rank: 16",
+   "cur": "16",
    "goal": "49"
   },
   {
@@ -71,8 +71,8 @@
   },
   {
    "group": "Snail Ranks",
-   "tab": "Current Rank 15 Info",
-   "label": "Step 1: Encourage the snail 0 times.Game will display 46.78% success, 21.42% reset chance at 0 encourages.",
+   "tab": "Current Rank 16 Info",
+   "label": "Step 1: Encourage the snail 0 times.Game will display 42.03% success, 21.94% reset chance at 0 encourages.",
    "cur": "",
    "goal": "\u2714",
    "completed": true,
@@ -80,15 +80,29 @@
   },
   {
    "group": "Snail Ranks",
-   "tab": "Current Rank 15 Info",
-   "label": "Step 2: Choose a safety level. 99.0% safety = 3 unspent mail",
+   "tab": "Current Rank 16 Info",
+   "label": "Step 2: Choose a safety level. 90.0% safety = 6 unspent mail",
    "cur": "0",
-   "goal": "3"
+   "goal": "6"
+  },
+  {
+   "group": "Snail Ranks",
+   "tab": "Current Rank 16 Info",
+   "label": "Step 2: Choose a safety level. 95.0% safety = 9 unspent mail",
+   "cur": "0",
+   "goal": "9"
+  },
+  {
+   "group": "Snail Ranks",
+   "tab": "Current Rank 16 Info",
+   "label": "Step 2: Choose a safety level. 99.0% safety = 18 unspent mail",
+   "cur": "0",
+   "goal": "18"
   },
   {
    "group": "Snail Ranks",
    "tab": "Relevant Encouragement Info (for resets or advancement)",
-   "label": "Current Rank 15: Encourage the snail 0 times.Game will display 46.78% success, 21.42% reset chance at 0 encourages.",
+   "label": "Previous Rank 15: Encourage the snail 0 times.Game will display 46.78% success, 21.42% reset chance at 0 encourages.",
    "cur": "",
    "goal": "\u2714",
    "completed": true,
@@ -97,7 +111,7 @@
   {
    "group": "Snail Ranks",
    "tab": "Relevant Encouragement Info (for resets or advancement)",
-   "label": "Future Rank 16: Encourage the snail 0 times.Game will display 42.03% success, 21.94% reset chance at 0 encourages.",
+   "label": "Current Rank 16: Encourage the snail 0 times.Game will display 42.03% success, 21.94% reset chance at 0 encourages.",
    "cur": "",
    "goal": "\u2714",
    "completed": true,
@@ -215,5 +229,5 @@
    "res": "snail-envelope"
   }
  ],
- "snapshot": "20261203T0340"
+ "snapshot": "20261203T2214"
 }

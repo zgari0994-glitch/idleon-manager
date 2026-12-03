@@ -1,5 +1,5 @@
 {
- "snapshot": "20261203T0340",
+ "snapshot": "20261203T2214",
  "per_char": {
   "Autiszemo": {
    "samples": [
@@ -348,10 +348,16 @@
    "frac": 0.7
   },
   {
-   "label": "Compass: Nomadic-3: Moon of Print: 1.41x (20/100 days)",
-   "cur": "20",
+   "label": "Compass: Nomadic-3: Moon of Print: 1.43x (21/100 days)",
+   "cur": "21",
    "goal": "100",
-   "frac": 0.2
+   "frac": 0.21
+  },
+  {
+   "label": "Sailing: Level 6 Gold Relic:1.07x (1/140 days)",
+   "cur": "1",
+   "goal": "140",
+   "frac": 0.01
   },
   {
    "label": "Arcade Bonus 5: +0/8.04% Sample Size",
@@ -360,21 +366,9 @@
    "frac": 0.0
   },
   {
-   "label": "Sailing: Level 6 Gold Relic:1.00x (0/140 days)",
-   "cur": "0",
-   "goal": "140",
-   "frac": 0.0
-  },
-  {
    "label": "Event Shop: Supreme Wiring:1.00x (0/50 days)",
    "cur": "0",
    "goal": "50",
-   "frac": 0.0
-  },
-  {
-   "label": "Companions - Biggole Mole:3d Printer samples grow +1%/day for 100 days",
-   "cur": "0",
-   "goal": "1",
    "frac": 0.0
   },
   {
@@ -390,16 +384,16 @@
   "Copper Bar": "Barium Mixture 12 -> 13 needs 1B Copper Bars (Toolbox map finding)",
   "Icing Ironbite": "Potion Stamp next max raise needs 2.92e+05 (have 2.91e+05)",
   "Jungle Logs": "Lil' Mining Baggy Stamp next max raise needs 1.93e+09 (have 1.05e+09)",
+  "Carrot Cube": "Choppin' Bag Stamp next max raise needs 1.93e+09 (have 2.48e+08)",
   "Glass Shard": "Mason Jar Stamp next max raise needs 1.16e+05 (have 1.37e+04)",
-  "Carrot Cube": "Choppin' Bag Stamp next max raise needs 1.93e+09 (have 2.03e+08)",
   "Dust Mote": "Multitool Stamp next max raise needs 2.57e+10 (have 8.18e+08)",
   "Cramped Material Pouch": "Matty Bag Stamp next max raise needs 203 (have 0)"
  },
  "swaps": [],
  "gold_relic": [
-  0,
+  1,
   140,
-  1.0
+  1.07
  ],
  "x1": {
   "Supreme Wiring (event shop)": [
@@ -411,7 +405,7 @@
    20
   ],
   "Moon of Print (compass)": [
-   20,
+   21,
    100
   ]
  },
