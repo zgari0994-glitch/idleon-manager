@@ -207,7 +207,7 @@ if __name__ == '__main__':
 
 
 # ---- phone page (step C, 2026-11-29): one page, all 11 cards, published by zack-pull to idleon-brother.pages.dev/cards.html ----
-COGJS = '<div id="cogs" class="park" data-save="SAVEID"><b>Cog plan: checking...</b></div><script>(async()=>{const el=document.getElementById(\'cogs\'),mk=(t,x,c)=>{const n=document.createElement(t);if(x!=null)n.textContent=x;if(c)c.appendChild(n);return n};\ntry{const j=await (await fetch(\'https://raw.githubusercontent.com/zgari0994-glitch/idleon-manager/main/results/corgan/cogs.json?t=\'+Date.now(),{cache:\'no-store\'})).json();\nif(j.snapshot!==el.dataset.save)throw 0;el.textContent=\'\';mk(\'b\',\'Cog plan (corgan \'+j.corgan_commit.slice(0,7)+(j.corgan_fallback?\', fallback\':\'\')+\')\',el);\nfor(const[g,r]of Object.entries(j.goals)){const c=r.change_pct,d=mk(\'details\',null,el);mk(\'summary\',g+\': build \'+c.build+\'%, con exp \'+c.conexp+\'%, flaggy \'+c.flaggy+\'%, \'+r.moves.length+\' moves\',d);const u=mk(\'ul\',null,d);[...r.moves,...(r.tiny_moves||[])].forEach(m=>mk(\'li\',m,u))}}\ncatch(e){el.innerHTML=\'<b>Cog plan: pending</b><i>corgan runner has not finished for this save yet. Reload in a few minutes.</i>\'}})()</script>'
+COGJS = '<div id="cogs" class="park" data-save="SAVEID" data-pick="PICKID" data-why="PICKWHY"><b>Cog plan: checking...</b></div><script>(async()=>{const el=document.getElementById(\'cogs\'),mk=(t,x,c)=>{const n=document.createElement(t);if(x!=null)n.textContent=x;if(c)c.appendChild(n);return n};\ntry{const j=await (await fetch(\'https://raw.githubusercontent.com/zgari0994-glitch/idleon-manager/main/results/corgan/cogs.json?t=\'+Date.now(),{cache:\'no-store\'})).json();\nif(j.snapshot!==el.dataset.save)throw 0;el.textContent=\'\';mk(\'b\',\'Cog plan (corgan \'+j.corgan_commit.slice(0,7)+(j.corgan_fallback?\', fallback\':\'\')+\')\',el);\nconst P=el.dataset.pick,E=Object.entries(j.goals).sort((a,b)=>(b[0]===P)-(a[0]===P));for(const[g,r]of E){const c=r.change_pct,d=mk(\'details\',null,el);if(g===P)d.open=true;mk(\'summary\',(g===P?\'PICK (my read: \'+el.dataset.why+\') \':\'\')+g+\': build \'+c.build+\'%, con exp \'+c.conexp+\'%, flaggy \'+c.flaggy+\'%, \'+r.moves.length+\' moves\',d);const u=mk(\'ul\',null,d);[...r.moves,...(r.tiny_moves||[])].forEach(m=>mk(\'li\',m,u))}}\ncatch(e){el.innerHTML=\'<b>Cog plan: pending</b><i>corgan runner has not finished for this save yet. Reload in a few minutes.</i>\'}})()</script>'
 
 def html(cards):
     import html as H, datetime as dt
@@ -231,7 +231,8 @@ def html(cards):
         goal = ''.join(f'<p class="goal">Goal: {e(g)}</p>' for g in cd['goal'])
         body.append(f'<details id="{e(cd["nick"])}"><summary>{e(cd["nick"])} <span class="cnt" data-n="{len(cd["lines"])}">'
                     f'{len(cd["lines"])}</span></summary>{goal}{"".join(rows)}</details>')
-    cogdiv = COGJS.replace('SAVEID', e(SAVE))   # corgan cog plan, filled client-side only when it matches this save
+    from cogpick import pick as _cogpick; _cp = _cogpick()
+    cogdiv = COGJS.replace('SAVEID', e(SAVE)).replace('PICKID', e(_cp[0])).replace('PICKWHY', e(_cp[1]))   # corgan cog plan, filled client-side only when it matches this save
     nav = ''.join(f'<a href="#{e(c["nick"])}">{e(c["nick"])}</a>' for c in cards)
     return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>IdleOn cards</title><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icon-180.png">
