@@ -1,10 +1,10 @@
 {
  "account": "zack",
- "snapshot": "20261203T0340",
- "save_utc": "2026-12-03T03:40:16.067000+00:00",
+ "snapshot": "20261203T2214",
+ "save_utc": "2026-12-03T22:14:36.490100+00:00",
  "corgan_commit": "17adcff64e3e2422cb865a38a61555d13921651f",
  "corgan_fallback": false,
- "ran_utc": "2026-12-03T21:40:35.176Z",
+ "ran_utc": "2026-12-03T22:22:23.119Z",
  "config": {
   "target_hours": 24,
   "extendInsightLA": true,
@@ -12,13 +12,13 @@
   "includeTournament": false
  },
  "unlocked": true,
- "seconds": 1.12,
+ "seconds": 1.183,
  "research_level": 45,
- "exp_hr_now": 88442.2,
- "exp_hr_opt": 92420,
+ "exp_hr_now": 96640.6,
+ "exp_hr_opt": 100987,
  "gain_pct": 4.5,
- "final_level_24h": 45,
- "final_exp_24h": 2925850,
+ "final_level_24h": 46,
+ "final_exp_24h": 552912,
  "insight_la_extension": 0,
  "included_tournament": false,
  "free_points": 0,
@@ -68,10 +68,16 @@
  ],
  "later_events": [
   {
+   "hour": 19.2221,
+   "event": "level-up",
+   "level": 46,
+   "exp_hr": 115722
+  },
+  {
    "hour": 24,
    "event": "end",
-   "level": 45,
-   "exp_hr": 92420
+   "level": 46,
+   "exp_hr": 115722
   }
  ]
 }
