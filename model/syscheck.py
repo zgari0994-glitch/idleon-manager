@@ -17,6 +17,7 @@ OVERRIDE = {
     'worship': ['Autistacular'],          # Zack 2026-11-16: worship totems = Beast Master line (Tacular)
     'alchemy_cauldrons': ['Autistocat'],
     'worship_skulls': ['Autistacular'],   # every-character sweep (pending L265), worship owner
+    'tournament': ['Autiszemo'],          # Zack 2026-12-03: tourney shop flag, any character (Global)
     'breeding': None,                     # falls through to system_index owners  # pending L23: liquids + sigils are Cat's daily alchemy check
 }
 G = lambda s: D.system(s, allow_empty=True)
@@ -267,12 +268,24 @@ def c_stamps():
     return ("Stamps by group (Combat / Skills / Misc)", subs)
 
 
+def c_tournament():
+    """Tourney shop flag (Zack 2026-12-03, Thread 12). Facts only, no pick: a Pet Mart / Pet Mart+ pet you don't own
+    and can afford today. Nothing shown otherwise. Data: Live pull tournament + companion docs -> Toolbox petMart."""
+    pm = D.get('account.tournament.petMart'); have = pm.get('petCrystals') or 0
+    own = {x['name'] for x in D.get('account.companions.list') if x.get('acquired')}
+    hits = [(o, tag) for tag, k in (('', 'offers'), ('Pet Mart+ ', 'plusOffers')) for o in pm.get(k) or []
+            if o['name'] not in own and o['price'] <= have]
+    if not hits: return None
+    pets = ', '.join(f"{tag}{nm(o['name'])} (costs {o['price']:,})" for o, tag in hits)
+    return (f"Tourney shop: {pets} available, not owned, you have {have:,} Pet Crystals (your call, no optimizer ranks pets)", [])
+
+
 CHECKS = {'caverns': c_caverns, 'slab': c_slab, 'achievements': c_achievements, 'lab_mainframe': c_lab,
           'cape_vine': c_cape, 'gallery': c_gallery, 'menagerie': c_menagerie, 'alchemy_cauldrons': c_alchemy,
           'research': c_research, 'worship': c_worship, 'killroy': c_killroy, 'refinery': c_refinery,
           'saltlick': c_saltlick, 'death_note': c_death_note, 'ballot': c_ballot,
           'gemshop': c_gemshop, 'beanstalk': c_beanstalk, 'equinox': c_equinox, 'dungeons': c_dungeons,
-          'meals': c_meals, 'sailing': c_artifacts, 'breeding': c_breeding, 'worship_skulls': c_skulls, 'stamps': c_stamps}
+          'meals': c_meals, 'sailing': c_artifacts, 'breeding': c_breeding, 'worship_skulls': c_skulls, 'stamps': c_stamps, 'tournament': c_tournament}
 ALIAS = {'meritocracy': 'ballot', 'lab_chips': 'lab_mainframe', 'lab_jewels': 'lab_mainframe', 'lab_bonuses': 'lab_mainframe'}
 
 

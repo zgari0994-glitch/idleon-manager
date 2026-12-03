@@ -28,7 +28,7 @@ GLOBAL = {
     # account
     'Caverns', 'Bubba', 'Clam Work', 'Palette', 'Snail Mail', 'Vault', 'Upgrade Vault', 'Achievements', 'Gallery',
     'Gallery + capes', 'Cape Vine', 'Gem / Event shops + votes', 'Voting', 'Menagerie', 'Luminous Menagerie', 'Research',
-    'Slab', 'Storage', 'Sushi', 'Minigames', 'Library', 'Merits',
+    'Slab', 'Storage', 'Sushi', 'Minigames', 'Library', 'Merits', 'Tourney shop',
 }
 # Zack 2026-12-03: Merits = anyone. Prayers: leveling = anyone, selections = per character. Summoning, Worship, Emperor showdowns,
 # Kilroy = character jobs, stay on their owner.
