@@ -35,6 +35,11 @@ jobs:
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
           git commit -q -m "brother: refresh $(cat accounts/brother/snapshots/LATEST)"
           for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done; exit 1
+      - name: Ping private cog runner
+        continue-on-error: true
+        env: {T: "${{ secrets.RUNNER_DISPATCH_TOKEN }}"}
+        run: |
+          curl -fsS -X POST -H "Authorization: Bearer $T" -H "Accept: application/vnd.github+json" https://api.github.com/repos/zgari0994-glitch/idleon-runner/dispatches -d "{\"event_type\":\"cogs\",\"client_payload\":{\"account\":\"brother\",\"sha\":\"$(git rev-parse HEAD)\"}}" && echo "Cog runner pinged (brother)" >> "$GITHUB_STEP_SUMMARY"
       - name: Check upload token (prints status only)
         env: {T: "${{ secrets.UPLOAD_GH_TOKEN }}"}
         run: |
