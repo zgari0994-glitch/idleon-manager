@@ -7,7 +7,7 @@
    "target": 224,
    "coins": 23134882054612,
    "material": "Butterfly",
-   "owned": 1050000000,
+   "owned": 1049997500,
    "next_raise": 33368015.826520592,
    "total_mat": 1771693458572.299
   },
@@ -21,6 +21,17 @@
    "owned": 1050000000,
    "next_raise": 83056768.05710939,
    "total_mat": 1771660090556.4727
+  },
+  {
+   "stamp": "Golden Apple Stamp",
+   "level": 80,
+   "max": 80,
+   "target": 100,
+   "coins": 5881240195196,
+   "material": "Golden Nomwich",
+   "owned": 2282121,
+   "next_raise": 445773.00044028956,
+   "total_mat": 10506509.91819525
   },
   {
    "stamp": "Ladle Stamp",
@@ -56,6 +67,17 @@
    "total_mat": 1538973883254.5625
   },
   {
+   "stamp": "Mason Jar Stamp",
+   "level": 100,
+   "max": 100,
+   "target": 160,
+   "coins": 24890533096012,
+   "material": "Glass Shard",
+   "owned": 13728,
+   "next_raise": 116021.50556690195,
+   "total_mat": 164018349.92870176
+  },
+  {
    "stamp": "Choppin' Bag Stamp",
    "level": 220,
    "max": 220,
@@ -65,28 +87,6 @@
    "owned": 203369909,
    "next_raise": 1934927543.784634,
    "total_mat": 6642120785839.358
-  },
-  {
-   "stamp": "Mason Jar Stamp",
-   "level": 100,
-   "max": 100,
-   "target": 160,
-   "coins": 24890533096012,
-   "material": "Glass Shard",
-   "owned": 6076,
-   "next_raise": 116021.50556690195,
-   "total_mat": 164018349.92870176
-  },
-  {
-   "stamp": "Golden Apple Stamp",
-   "level": 80,
-   "max": 80,
-   "target": 100,
-   "coins": 5881240195196,
-   "material": "Golden Nomwich",
-   "owned": 14809,
-   "next_raise": 445773.00044028956,
-   "total_mat": 10506509.91819525
   },
   {
    "stamp": "Multitool Stamp",
@@ -111,188 +111,85 @@
    "total_mat": 183679.3107411254
   }
  ],
- "stamp": "20261202T1548",
- "vs": "20261201T1300",
- "hours": 26.79615416659249,
+ "stamp": "20261203T0153",
+ "vs": "20261202T1548",
+ "hours": 10.085931977828343,
  "watch": [
   {
    "item": "Tangled Cords",
    "owned": 13246102,
-   "rate_hr": 6359.867872848236,
+   "rate_hr": 0.0,
    "owner": "Autistocat",
    "why": "Dream of Ironfish 68 -> 70 (exact cost: check bubble cost)"
   },
   {
    "item": "Void Bar",
-   "owned": 43700692,
-   "rate_hr": -27162.479939282883,
+   "owned": 43486612,
+   "rate_hr": -21225.60418517662,
    "owner": "Autistastic",
    "why": "ran out before (Zack); construction/printer use",
-   "runout_days": 67.03593231313545
+   "runout_days": 85.36586995870192
   },
   {
    "item": "Copper Bar",
    "owned": 57422452,
-   "rate_hr": -1.1195636438531105,
+   "rate_hr": 0.0,
    "owner": "Autistocat",
    "why": "Barium Mixture 12 -> 13 needs 1B Copper Bars (Toolbox map finding)",
    "target": 1000000000,
    "shortage": 942577548,
    "eta_days": null,
-   "flag": "no net income: change producer",
-   "runout_days": 2137084.5505774408
+   "flag": "no net income: change producer"
   }
  ],
  "runout": [
   {
-   "item": "Dragon Warrior Statue",
-   "owned": 0,
-   "rate_hr": -4581.254430646928,
-   "runout_days": 0
+   "item": "Dreadlo Ore",
+   "owned": 1115921,
+   "rate_hr": -51131165.6804411,
+   "runout_days": 0.0009093613985632141
   },
   {
-   "item": "Essence Statue",
-   "owned": 0,
-   "rate_hr": -31518.328889634053,
-   "runout_days": 0
+   "item": "Dementia Ore",
+   "owned": 337607280,
+   "rate_hr": -70632314.55120215,
+   "runout_days": 0.1991577097449171
   },
   {
-   "item": "Stealth Statue",
-   "owned": 0,
-   "rate_hr": -43188.66031315888,
-   "runout_days": 0
-  },
-  {
-   "item": "Mutton Statue",
-   "owned": 0,
-   "rate_hr": -1102.3970013140295,
-   "runout_days": 0
-  },
-  {
-   "item": "Magma Barrel",
-   "owned": 0,
-   "rate_hr": -9936.127339196357,
-   "runout_days": 0
-  },
-  {
-   "item": "Pecunia Statue",
-   "owned": 0,
-   "rate_hr": -24.257212283484062,
-   "runout_days": 0
-  },
-  {
-   "item": "Oceanman Statue",
-   "owned": 1600,
-   "rate_hr": -572674.3436612864,
-   "runout_days": 0.000116412874794505
-  },
-  {
-   "item": "Ol Reliable Statue",
-   "owned": 1600,
-   "rate_hr": -571401.7729861067,
-   "runout_days": 0.00011667213827193992
-  },
-  {
-   "item": "Exp Book Statue",
-   "owned": 230,
-   "rate_hr": -77532.02146411562,
-   "runout_days": 0.0001236048429069893
-  },
-  {
-   "item": "Thicc Skin Statue",
-   "owned": 1700,
-   "rate_hr": -572681.4342310309,
-   "runout_days": 0.0001236871480362288
-  },
-  {
-   "item": "Anvil Statue",
-   "owned": 660,
-   "rate_hr": -161174.6212963815,
-   "runout_days": 0.00017062239562784935
-  },
-  {
-   "item": "Compost Statue",
-   "owned": 520,
-   "rate_hr": -82341.29369022729,
-   "runout_days": 0.0002631324539079738
-  },
-  {
-   "item": "Cauldron Statue",
-   "owned": 2270,
-   "rate_hr": -106937.36056991757,
-   "runout_days": 0.0008844741709469541
-  },
-  {
-   "item": "Health Statue",
-   "owned": 660,
-   "rate_hr": -944.1653396494565,
-   "runout_days": 0.029126254528904882
-  },
-  {
-   "item": "Power Statue",
-   "owned": 780,
-   "rate_hr": -1083.5136945210404,
-   "runout_days": 0.029995006213895985
-  },
-  {
-   "item": "Breezy Soul",
-   "owned": 872974,
-   "rate_hr": -834965.1170425831,
-   "runout_days": 0.04356339675063528
-  },
-  {
-   "item": "Dense Water",
-   "owned": 3,
-   "rate_hr": -0.48514424566968123,
-   "runout_days": 0.25765532852492784
-  },
-  {
-   "item": "Feasty Statue",
-   "owned": 11022490,
-   "rate_hr": -980357.4735642961,
-   "runout_days": 0.4684723981313595
-  },
-  {
-   "item": "Beholder Statue",
-   "owned": 10111660,
-   "rate_hr": -879292.5974942694,
-   "runout_days": 0.4791569585224588
-  },
-  {
-   "item": "Lumberbob Statue",
-   "owned": 10111750,
-   "rate_hr": -879300.061251895,
-   "runout_days": 0.4791571560529772
-  },
-  {
-   "item": "Mining Statue",
-   "owned": 10111780,
-   "rate_hr": -879296.3293730823,
-   "runout_days": 0.4791606112663531
-  },
-  {
-   "item": "Bullseye Statue",
-   "owned": 4044980,
-   "rate_hr": -351641.13258265454,
-   "runout_days": 0.47929783440143253
-  },
-  {
-   "item": "Speed Statue",
-   "owned": 15438380,
-   "rate_hr": -1334024.269966562,
-   "runout_days": 0.48219949802671663
-  },
-  {
-   "item": "EhExPee Statue",
-   "owned": 3383720,
-   "rate_hr": -292160.20893626387,
-   "runout_days": 0.48257198968559956
+   "item": "Willow Logs",
+   "owned": 2020268,
+   "rate_hr": -297444.00483711634,
+   "runout_days": 0.2830039670136571
   },
   {
    "item": "Frigid Soul",
-   "owned": 471240,
-   "rate_hr": -27108.36769649665,
-   "runout_days": 0.7243150978263264
+   "owned": 257160,
+   "rate_hr": -21225.60418517662,
+   "runout_days": 0.5048148409119521
+  },
+  {
+   "item": "Litterbug",
+   "owned": 30198107,
+   "rate_hr": -1982841.946977522,
+   "runout_days": 0.6345712325943633
+  },
+  {
+   "item": "Godshard Ore",
+   "owned": 511306424,
+   "rate_hr": -17658078.637800537,
+   "runout_days": 1.2064978738811971
+  },
+  {
+   "item": "Oak Logs",
+   "owned": 1050000000,
+   "rate_hr": -21625615.707053717,
+   "runout_days": 2.0230637866060794
+  },
+  {
+   "item": "Caulifish",
+   "owned": 588172593,
+   "rate_hr": -9791356.933309743,
+   "runout_days": 2.5029412717687443
   }
  ]
 }

@@ -2,9 +2,8 @@
 
 kind: in-game = obtainable by playing; paid = gem shop/bundle; event = limited-time; trophies/nametags count only in a Gallery showcase slot.
 
-## Trophies missing (10)
+## Trophies missing (9)
 - **Baller** [in-game] 3% All Stats, 3% All AFK Gain · Swishy Hoops minigame (40+ points)
-- **Dice Dynamo** [in-game] 2% LUK, +5 LUK · Special Talents: Roll Da Dice book (W1 monster drop)
 - **Heroic Spirit** [in-game] 10% AFK Gains Multi, 20% Damage Multi · Potti: Spirit of the Hero quest
 - **Idle Skiller** [in-game] 15% Skill Efficiency, +20 all stats · Idle Skilling crossover (Steam)
 - **Luckiest Lad** [in-game] 777% Drop Rate · Rare drop: Crystal Cuttlefish, Equinox Broadbass, Doodlefish, Eamsy Earl, Shellslug, Balloonfish and more

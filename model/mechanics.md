@@ -1,4 +1,4 @@
-# Mechanics layer · game save 2026-12-02 10:48 AM ET
+# Mechanics layer · game save 2026-12-02 08:53 PM ET
 
 Rule-changers and account-wide buffs you own. Facts from the save; sources for missing items added separately.
 
@@ -41,7 +41,7 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Extended Database 3/3: +{ Max LV for 5th column of Farming Land Rank Database
 - Familiar Firesale 2/2: Whenever you buy a Summoning Familiar, there's a {% chance for the cost to not go up at all... almost like it's free!)
 - Super Duper Talents 5/5: Super Talent PTS give +{ more LVs to talents than they normally do
-- Buy One Get One Free 1/2: Get }x more LVs when buying Exotic Market upgrades
+- Buy One Get One Free 2/2: Get }x more LVs when buying Exotic Market upgrades
 - Superb Gallerium 3/3: The first { normal showcase slots in your Gallery are 1 grade higher (i.e. they become Featured, and give 150% bonuses)
 - Picasso Gaming 5/5: All the bonuses from your Gaming Palette colours are }x higher
 - Davey Jones Returns 4/4: }x bonus to all the same stats that 'Davey Jones Training' gives, check it in W5 Gemshop. Also, -{% Minimum Travel Time
@@ -104,11 +104,11 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 
 ## Kill-count talents
 - Archlord of the Pirates (Drop Rate and Class EXP): 6209 kills, value 16.89. Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day
-- King of the Remembered (Printer Output): 3396254 kills, value 23.75. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
+- King of the Remembered (Printer Output): 3478067 kills, value 23.79. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
 - Wormhole Emperor (Damage): 571654 kills, value 6.07. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
 
 ## Family bonuses (top level of each class, account-wide)
-- Journeyman 904; Maestro 904; Voidwalker 904; Warrior 987; Barbarian 987; Squire 982; Blood Berserker 987; Death Bringer 987; Divine Knight 982; Royal Guardian 982; Archer 1003; Bowman 929; Hunter 1003; Siege Breaker 929; Wind Walker 1003; Beast Master 1003; Mage 994; Wizard 994; Shaman 974; Elemental Sorcerer 994; Bubonic Conjuror 974; Arcane Cultist 974
+- Journeyman 904; Maestro 904; Voidwalker 904; Warrior 994; Barbarian 987; Squire 994; Blood Berserker 987; Death Bringer 987; Divine Knight 994; Royal Guardian 994; Archer 1011; Bowman 929; Hunter 1011; Siege Breaker 929; Wind Walker 1011; Beast Master 1011; Mage 1002; Wizard 1002; Shaman 976; Elemental Sorcerer 1002; Bubonic Conjuror 976; Arcane Cultist 976
 
 ## Divinity blessings
 - Snehebatu None; Arctis None; Nobisect None; Harriep None; Goharut None; Omniphau None; Purrmep None; Flutterbis None; Kattlekruk None; Bagur None
@@ -120,6 +120,6 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Hats on rack: 42
 - Capes on vine: 15; missing: Easter Egg Backpack, Giant Rose, Giant Violet, Giant Starflower, Dragonroll Mantlepiece, Beeg Egg, Bladed Rucksack, Lovely Balloon
 - Gallery multi 1.26x
-- Trophies missing: Dice Dynamo, Ultra Unboxer, Megalodon, Idle Skiller, Master of Nothing, Nebula Royal, Baller, Heroic Spirit, Nine Dart Finish, Luckiest Lad
+- Trophies missing: Ultra Unboxer, Megalodon, Idle Skiller, Master of Nothing, Nebula Royal, Baller, Heroic Spirit, Nine Dart Finish, Luckiest Lad
 - Nametags missing: Spring Flowers Nametag, Trash Tuna Nametag, Summer Shovel Nametag, 3rd Anniversary IdleOn Nametag, Lovely Day Nametag, Spectacular 4th Year Nametag, 4th Anniversary IdleOn Nametag, Deadbones Nametag, Treasure Nametag, Tome Expert Nametag, Tome Elite Nametag, Tome Pro Nametag, Tome Master Nametag, Reliquarium Nametag, Sweet Chocolate Nametag, Pot of Gold Nametag, Emerald Nametag, 5th Anniversary IdleOn Nametag, Wonderful 5th Year Nametag, Grand Egg Nametag, All That Glitters Nametag, Singed Nametag, Spooky Scary Nametag
 - How to get each missing one (pack vs in-game): source pass pending (wiki).

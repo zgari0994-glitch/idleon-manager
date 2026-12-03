@@ -140,7 +140,7 @@
  },
  "Autistabish": {
   "class": "Elemental Sorcerer",
-  "points": 5,
+  "points": 6,
   "presets": [
    {
     "preset": 1,
@@ -153,8 +153,11 @@
      "Memorial Skulls",
      "Radiant Chainbolt"
     ],
-    "open": 0,
-    "picks": []
+    "open": 1,
+    "picks": [],
+    "skipped": [
+     "Shared Beliefs"
+    ]
    },
    {
     "preset": 2,
@@ -167,8 +170,9 @@
      "Skill Wiz",
      "Unt'wis'ted Robes"
     ],
-    "open": 0,
-    "picks": []
+    "open": 1,
+    "picks": [],
+    "skipped": []
    }
   ]
  },
