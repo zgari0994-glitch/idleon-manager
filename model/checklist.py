@@ -215,8 +215,8 @@ if(j.snapshot!==el.dataset.save)throw 0;el.textContent='';if(j.unlocked===false)
 const p=j.plan,L=j.layout_plan,B=+el.dataset.bar,g=L.gain_pct;
 mk('b','Jelly Operator (corgan '+j.corgan_commit.slice(0,7)+(j.corgan_fallback?', fallback':'')+')',el);
 mk('div','Boss '+j.boss+': corgan projected clear '+(p.projectedClearDays==null?'n/a':p.projectedClearDays.toFixed(1)+' days')+(p.locked?' (locked since save '+p.made_for_snapshot+')':''),el);
-if(g==null||g<B)mk('div','Jelly layout: fine, no changes',el);else{const d=mk('details',null,el);mk('summary','Jelly layout: +'+g+'% dps, '+L.moves.length+' moves',d);const u=mk('ul',null,d);L.moves.forEach(m=>mk('li',typeof m==='string'?m:JSON.stringify(m),u))}
-mk('div',"Today's next steps (corgan's order; bloodcells now "+N(j.progress.bloodcells)+'):',el);const u=mk('ul',null,el);(j.next_steps||[]).forEach(s=>mk('li',s.step+'. '+s.name+': '+N(s.cost),u))}
+if(g==null)mk('div','Jelly layout: no layout result from corgan',el);else if(g<B)mk('div','Jelly layout: fine, no changes',el);else{const d=mk('details',null,el);mk('summary','Jelly layout: +'+g+'% dps, '+L.moves.length+' moves',d);const u=mk('ul',null,d);L.moves.forEach(m=>mk('li',typeof m==='string'?m:JSON.stringify(m),u))}
+mk('div',"Today's next steps (corgan's order; bloodcells now "+N(j.progress.bloodcells)+'):',el);const u=mk('ul',null,el);const st=j.next_steps||[];if(!st.length)mk('li','(none from corgan; stopReason '+p.stopReason+')',u);st.forEach(s=>mk('li',s.step+'. '+s.name+': '+N(s.cost),u))}
 catch(e){el.innerHTML='<b>Jelly plan: pending</b><i>corgan runner has not finished for this save yet. Reload in a few minutes.</i>'}})()</script>"""
 
 def html(cards):

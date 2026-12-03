@@ -31,13 +31,15 @@ def text(root=R):
     out = [f"Jelly Operator (corgan {j['corgan_commit'][:7]}{', FALLBACK commit' if j.get('corgan_fallback') else ''}, save {save}):",
            f"- Boss {j['boss']}: corgan projected clear {'n/a' if cd is None else f'{cd:.1f} days'}{lock}"]
     g = L.get('gain_pct')
-    if g is None or g < WORTH_IT_PCT:
-        out.append(f"- Jelly layout: fine, no changes (best {g if g is None else f'{g:+}%'} dps, under the {WORTH_IT_PCT}% bar)")
+    if g is None:
+        out.append('- Jelly layout: no layout result from corgan')
+    elif g < WORTH_IT_PCT:
+        out.append(f"- Jelly layout: fine, no changes (best {g:+}% dps, under the {WORTH_IT_PCT}% bar)")
     else:
         out.append(f"- Jelly layout: {g:+}% dps, {len(L.get('moves') or [])} moves:")
         out += [f'    {mv(m)}' for m in L.get('moves') or []]
     out.append(f"- Today's next steps (corgan's order; bloodcells now {num(j['progress']['bloodcells'])}):")
-    out += [f"    {s['step']}. {s['name']}: {num(s['cost'])}" for s in j.get('next_steps') or []]
+    out += [f"    {s['step']}. {s['name']}: {num(s['cost'])}" for s in j.get('next_steps') or []] or [f"    (none from corgan; stopReason {p.get('stopReason')})"]
     return '\n'.join(out)
 
 
