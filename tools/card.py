@@ -15,6 +15,7 @@ name = NICK.get(q) or next((v for v in NICK.values() if v.lower() == q), None)
 print(f'save {save}')
 import cogplan; print(cogplan.text())
 import jellyplan; print(jellyplan.text())
+import researchplan; print(researchplan.text())
 b = R/'plans'/'brief.md'
 if b.exists(): print('\n'.join(l for l in b.read_text().splitlines()[:4] if l.startswith('Main goal') or l.startswith('Next needs')))
 if q in ('global', 'g'): print(sec('Global').strip()); sys.exit()
