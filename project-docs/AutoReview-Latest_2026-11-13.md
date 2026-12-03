@@ -1,0 +1,8895 @@
+# AutoReview: Latest Snapshot
+**Account:** Autiszemo (11 characters) · **Source:** live signed-in Idleon Toolbox data · **Game save (per AutoReview):** Nov 16, 2026, 2:40:13 AM UTC · **Review run:** 2026-11-16 08:42 ET
+
+Made by reading Zack's signed-in Idleon Toolbox raw data in the browser panel and running the open-source AutoReview (github.com/TwoSpookyBoos/IdleOnAutoReviewBot) locally with Autoloot, Doot, Rift Slug and Sheepie on. Refreshed hourly while the PC and Claude desktop app are on; only as fresh as the game's last cloud save.
+
+Format: `label: current → goal`. Tiers are `T x → T y`. ✔ = done.
+
+## Expected Progression, based on highest enemy map: Early W7
+
+## Minimum Progression, based on weakest ranked review: Late W4
+
+## Sections maxed: 11/37
+**Alerts:**
+- _General_
+  - Your Maestro isn't best in 4 Skills
+- _World 2_
+  - P2W Player upgrades can be leveled
+- _World 3_
+  - 2 perfect checkouts available
+- _World 4_
+  - No Voidwalkers with Blood Marrow talent max booked!: 291 → 294
+  - No Voidwalkers with Blood Marrow talent maxed in any presets!: 198 → 294
+- _World 6_
+  - 3 available Summoning Upgrade doublers
+
+**Late W4 rated section:**
+  - Upgrade Vault: T 0 → T 1
+
+**Early W6 rated sections:**
+  - The Grimoire: T 1 → T 2
+  - The Tesseract: T 1 → T 2
+
+**Mid W6 rated sections:**
+  - Compass: T 3 → T 4
+  - Stamps: T 13 → T 14
+  - Prayers: T 5 → T 6
+
+**Late W6 rated sections:**
+  - Bubbles: T 5 → T 7
+  - Sigils: T 1 → T 2
+  - Post Office: T 0 → T 1
+  - Equinox: T 5 → T 6
+  - Beanstalk: T 0 → T 1
+
+**Early W7 rated sections:**
+  - Achievements: T 1 → T 2
+  - Greenstacks: T 2 → T 3
+  - Death Note: T 15 → T 17
+  - Farming: T 2 → T 3
+
+**Mid W7 rated sections:**
+  - Statues: T 5 → T 7
+  - Vials: T 22 → T 25
+  - Armor Sets: T 4 → T 5
+  - Sampling: T 7 → T 8
+  - Salt Lick: T 7 → T 8
+  - Breeding: T 8 → T 9
+  - Divinity: T 11 → T 12
+
+**Late W7 rated sections:**
+  - Islands: T 3 → T 4
+  - Atom Collider: T 11 → T 13
+  - Cooking: T 10 → T 12
+  - Sailing: T 16 → T 18
+
+**Practical Max rated sections:**
+  - Secret Class Path: T 3 → T 4
+  - Endangered Greenstacks: T 0 → T 1
+  - Owl: T 3 → T 4
+
+**True Max rated sections:**
+  - Combat Levels
+  - Bribes
+  - Smithing
+  - Star Signs
+  - Pay2Win
+  - Refinery
+  - Trapping
+  - Rift
+
+**Unrated Sections:**
+  - Active
+  - Drop Rate
+  - Regular Candy
+  - Variable Candy:  → ✔
+  - Storage
+  - Gem Shop
+  - Cards
+  - Event Shop
+  - Royal Armory
+  - Basketball
+  - Darts
+  - Killroy
+  - Arcade
+  - Bonus Ballot
+  - Buildings
+  - Library
+  - Cape Vine
+  - Slab
+  - Gaming
+  - Villagers
+  - Shallow Caverns
+  - Glowshroom Tunnels
+  - Underground Overgrowth
+  - Summoning
+  - Sneaking
+  - Emperor
+  - Spelunking
+  - Meritocracy
+  - Gallery
+  - Legend Talents
+  - Coral Reef
+  - Research
+  - Sushi Station
+  - The Button
+  - Advice Fish
+  - Zenith Market
+  - Dancing Coral
+  - Coral Kid
+  - Clam Work
+  - Jelly Operator
+  - Luminous Menagerie
+
+
+## Best Family class level tier met: 37/37 . You best ❤️ Your Family class level is 8923 True Max
+
+## Best Secret Class tier met: 3/3 You best ❤️ Practical Max
+**Tier 3 - Autistotle is not best in 4 Right Hand Skills:**
+  - Autistotle not best in Mining: 135 → 138
+  - Autistotle not best in Chopping: 101 → 125
+  - Autistotle not best in Catching: 100 → 137
+  - Autistotle not best in Worship: 94 → 96
+
+**Info - Your Maestro is the highest level in 2/6 Right Hand skills. Be careful not to let others overtake:**
+- _Mining_
+  - 🛑 Autistomatic is currently best at Mining: 137 → 
+  - ✔️Autistotle should level Mining: 135 → 138
+  - Autistastic can level Mining: 89 → 
+  - Autiszemo can level Mining: 50 → 
+  - Autistopher can level Mining: 29 → 
+- _Chopping_
+  - 🛑 Autistronaut is currently best at Chopping: 124 → 
+  - ✔️Autistotle should level Chopping: 101 → 125
+  - Autistabish can level Chopping: 88 → 
+  - Autistocat can level Chopping: 64 → 
+- _Fishing_
+  - Autistotle is currently best at Fishing: 139 → 
+  - Autiszemo can level Fishing: 64 → 138
+  - Autistopher can level Fishing: 1 → 138
+- _Catching_
+  - 🛑 Autisticles is currently best at Catching: 136 → 
+  - ✔️Autistotle should level Catching: 100 → 137
+- _Trapping_
+  - Autistotle is currently best at Trapping: 69 → 
+  - Autistacular can level Trapping: 61 → 68
+- _Worship_
+  - 🛑 Autistabish is currently best at Worship: 95 → 
+  - ✔️Autistotle should level Worship: 94 → 96
+  - Autistronaut can level Worship: 84 → 
+
+
+## Active Farming Information
+**Info - Sources of Crystal Spawn Chance:**
+- _Account Wide_
+  - Chocolatey Chip for more Crystal Mobs:  → ✔
+  - Hyperion Nebula- Demon Genie card: +90/105% Crystal Mob Spawn Chance: 6 → 7
+  - Blunder Hills- Poop card: +60/70% Crystal Mob Spawn Chance: 6 → 7
+  - Omega Nanochip: Top Left card doubler:  → ✔
+  - Omega Motherboard: Bottom Right card doubler:  → ✔
+  - Stamps - Crystallin: +184.86% Spawn Chance: 179 → 270
+  - Level 24 Crescent Shrine: +300% Shrines have no Max level. Goal of 32 is arbitrary: 24 → 32
+  - Chaotic Chizoar card to increase Shrine (1.35x multi already included):  → ✔
+  - Sailing : Moai Head artifact to apply Shrines everywhere:  → ✔
+- _Character Specific_
+  - Level 127/299 booked Cmon Out Crystals talent (Jman only): 127 → 299
+  - Crystals 4 Dayys star talent: 2.16x at level 100
+  - Non Predatory Loot Box: +39% at 400 crates
+- _Total_
+  - Note: Crescent Shrine and PO Box are additive: 4.394x The cards also add together. Everything else is a unique multiplier.
+  - Best Crystal Spawn Chance on Non-Jman: 5.4070% (1 in 18.49)
+  - Best Crystal Spawn Chance on Jman: 18.0785% (1 in 5.53)
+
+**Info - Active Farming goals, not 100% ordered yet. Pick which sounds interesting ¯\_(ツ)_/¯:**
+- _Short Term_
+  - Farm Dice Obols for Sparkle slots with DK at Sandy Pots: 2 → 5
+  - Autistocat- Kill 1M Choccies for W2 Weekly Boss: 123.29K → 1000K
+  - Autistocat- Kill 1M Stiltmoles for W2 Weekly Boss: 75.00K → 1000K
+  - Autistabish- Kill 1M Crabcakes for W2 Weekly Boss: 316.05K → 1000K
+  - Autistabish- Kill 1M Dedotated Rams for W2 Weekly Boss: 0.00K → 1000K
+  - Autistabish- Kill 1M Choccies for W2 Weekly Boss: 120.47K → 1000K
+  - Autistacular- Kill 1M Choccies for W2 Weekly Boss: 125.12K → 1000K
+  - Autistomatic- Kill 1M Crabcakes for W2 Weekly Boss: 7.05K → 1000K
+  - Autistomatic- Kill 1M Dedotated Rams for W2 Weekly Boss: 0.00K → 1000K
+  - Autistomatic- Kill 1M Choccies for W2 Weekly Boss: 133.57K → 1000K
+  - Autistomatic- Kill 1M Stiltmoles for W2 Weekly Boss: 77.08K → 1000K
+  - Autistronaut- Kill 1M Crabcakes for W2 Weekly Boss: 0.72K → 1000K
+  - Autistronaut- Kill 1M Choccies for W2 Weekly Boss: 127.60K → 1000K
+  - Autistopher- Kill 1M Crabcakes for W2 Weekly Boss: 0.19K → 1000K
+  - Autistopher- Kill 1M Choccies for W2 Weekly Boss: 130.87K → 1000K
+  - Autistachio- Kill 1M Green Mushrooms for W2 Weekly Boss: 139.64K → 1000K
+  - Autistachio- Kill 1M Crabcakes for W2 Weekly Boss: 26.04K → 1000K
+  - Autistachio- Kill 1M Dedotated Rams for W2 Weekly Boss: 261.58K → 1000K
+  - Autistachio- Kill 1M Choccies for W2 Weekly Boss: 192.22K → 1000K
+  - Autistachio- Kill 1M Stiltmoles for W2 Weekly Boss: 78.60K → 1000K
+- _Cards_
+  - Frostbite Tundra- Sir Stache card: +54/63% Card Drop Chance: 6 → 7
+  - Yum-Yum Desert- Snelbie card: +48/56% Card Drop Chance: 6 → 7
+  - Hyperion Nebula- Demon Genie card: +90/105% Crystal Mob Spawn Chance: 6 → 7
+  - Blunder Hills- Poop card: +60/70% Crystal Mob Spawn Chance: 6 → 7
+  - Smolderin' Plateau- Mister Brightside card: +36/42% Total Drop Rate: 6 → 7
+  - Frostbite Tundra- Bop Box card: +21/24.5% Total Drop Rate: 6 → 7
+  - Bosses n Nightmares- Chaotic Troll card: +60/70% All Skill Efficiency: 6 → 7
+  - Bosses n Nightmares- Amarok card: +12.5/17.5% Skill AFK gain rate: 5 → 7
+  - Spirited Valley- Mama Troll card: +4/14% Skill AFK gain rate: 2 → 7
+  - Hard Resources- Bunny card: +4/7% Skill AFK gain rate: 4 → 7
+- _Long Term_
+  - Lab jail until 2100 total Lab levels for W6 jewels 🙁 Note: You probably want to link to Goat and level Divinity at the same time: 1396 → 2100
+  - Kill more Gmush for Money multi AFK or Candy kills with highest KPH character: 14.09B → 100B
+  - Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day: 6.00K → 10.0K
+  - Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns: 0.48M → 1.0M
+  - Increase Water Droplet Rate via Active Bubo. W5 Wurms or W6 Minichiefs recommended. Whoa, get maxed Liquidvestment from Equinox first!: 121 → 200
+- _Daily_
+  - Spend Alternative Particle Clicks for Bubbles: 31 → 
+  - Spend remaining daily Minigame plays: 5 → 
+  - Daily World Boss retries for Gems: 1 → 100
+- _Spend Consumables_
+  - Spend Black Pearls on Skills under level 30: Mining, Chopping, Fishing, Catching, Trapping, Worship, Cooking
+  - Spend Divinity Pearls on Skills under level 50: Mining, Chopping, Fishing, Catching, Trapping, Worship, Cooking
+  - Spend Experience Balloons on Skills under 750 Skill Mastery for Printer Output: Mining, Chopping, Fishing, Catching, Trapping, Cooking
+  - Candy World 3 kills for Death Note
+  - Candy World 4 kills for Death Note
+  - Candy World 5 kills for Death Note
+  - Candy World 6 kills for Death Note
+  - Candy Super CHOW stacks with Autistopher
+  - Candy materials to Beanstack Golden Cakes in The Beanstalk: 1.31K → 10K
+  - Candy Glass Shards for Mason Jar Stamp: 84 → 160
+  - 2 minute Archer AFK claims (or candy) to smelt Metal bars Smithing has Forge Ore Capacity sources Ideally, you want 150k+ capacity before going too hard
+
+**Info - Active Bubo setup for big Cranium Cooking numbers:**
+- _Best Bubo_
+  - Autistocat is your highest leveled Bubo at 822. The below information is for them.
+  - Autistocat's Alchemy level: 126
+- _Post Office boxes_
+  - Upgrade Vault - Daily Mailbox: Get 15.00 Post Office boxes every day you open up IdleOn and play it! (1.50 per level after Vault Mastery 2):  → ✔
+  - PO : Magician Starterpack:  → ✔
+  - PO : Potion Package:  → ✔
+  - PO : Non Predatory Loot Box:  → ✔
+- _Alchemy and Talent Bar_
+  - Level 487 Cookin Roadkill big bubble equipped (Thanks Sheepie!) See Bubbles for recommended levels:  → ✔
+  - Set Cranium Cooking first on your Attack Bar:  → ✔
+  - Set Raise Dead second on your Attack Bar:  → ✔
+  - Set Auspicious Aura third on your Attack Bar:  → ✔
+  - Set Flatulent Spirit fourth on your Attack Bar:  → ✔
+- _Optional Talents for Killroy and first CC_
+  - Consider setting Chemical Warfare fifth on your Attack Bar:  → ✔
+  - Consider setting Sizzling Skull sixth on your Attack Bar:  → ✔
+- _Talent Books- Checkouts and Max Level_
+  - Able to reach 200+ max talent level?:  → ✔
+  - Tenteyecle leveled to 200+ increases cooldown reduction from 2 to 3 seconds:  → ✔
+  - Able to reach 400+ max talent level? Refer to the Library section for sources of Book levels and Bonus levels: 372 → 400
+  - Tenteyecle leveled to 400+ increases cooldown reduction from 3 to 4 seconds: 372 → 400
+  - Max book your Cranium Cooking! Level it too, duh.:  → ✔
+  - Aura increases Width every 35 levels. Yours is 9 wide, next increase at level 350: 347 → 350
+- _Misc Info and Notes_
+  - Equinox : Liquidvestment: 45/99% of excess liquid invested into Decant levels: 5 → 11
+  - Chocolately Chip equipped in Lab? Crystal Monsters provide extra CC time!:  → ✔
+  - Boxing Gloves (or The Stingers if hurting for damage) are the recommended Weapon for Bubo. Their short range gets you close to enemies for Aura to cast more often!: 0 → 1
+  - Lab: Consider disconnecting Viaduct of the Gods during long Active Bubo sessions for increased Liquid generation:  → ✔
+  - Note: Sigil progress is entirely STOPPED while Cranium Cooking is active. I recommend to move your 1 characters to Liquid Cauldrons during long Active Bubo sessions:  → ✔
+
+
+## Drop Rate Information
+**Info - Account wide sources of Drop Rate (+3403.0%):**
+- _General - +321.5% Total Drop Rate_
+  - Bosses n Nightmares- Domeo Magmus card: +3/10.5% Total Drop Rate (Passive): 2 → 7
+  - Smolderin' Plateau- Ancient Golem card: +8/28% Total Drop Rate (Passive): 2 → 7
+  - Smolderin' Plateau- Crystal Glunko card: +0/42% Total Drop Rate (Passive): 0 → 7
+  - Events- IdleOn 4th Anniversary card: +0/14% Drop Rate (Passive): 0 → 7
+  - Events- Luckulyte card: +0/21% Drop Rate (Passive): 0 → 7
+  - Guild Bonus - Gold Charm: +12.97% Total Drop Rate: 24 → 50
+  - Codex - Drop Rate Friend Bonus: +22.49/75% Drop Rate From IdleOnLech (1844): 22.49 → 75
+  - Upgrade Vault - Drops for Days: +75.00% Drop Rate, also known by the IdleOn community as DR (1.50 per level after Vault Mastery 1):  → ✔
+  - Gem Shop - Deathbringer Pack: +200/200% Drop Rate:  → ✔
+- _Master Classes - +0.0% Total Drop Rate, x1 Drop Rate Multi_
+  - Skull of Major Droprate: +0.0% Drop Rate bonus for all characters, always! (1.00 per level after Writhing Grimoire) Requires 5051 more Upgrades to unlock: 0 → 999999
+  - Plutus the Prosperous: Not built (1/50) 1.00x Drop Rate: 0 → 1
+- _World 1 - +191.5% Total Drop Rate_
+  - Owl - Drop Rate: +165% Drop Rate: 10 → ∞
+  - Stamps - Golden Sixes Stamp: +26.47% Drop Rate Note: Can be increased by Exalting the stamp: 90 → 210
+- _World 2 - +200.0% Total Drop Rate_
+  - Arcade Bonus 27: +26.29/60.3% Drop Rate: 78 → 101
+  - Obols - Family Obols: +104/228% Drop Rate Note: Includes Rare and Hyper Obols, each rerolled with +1% DR: 104 → 228
+  - Alchemy Bubbles - Droppin Loads: +29.71/39.6% Drop Rate Next breakpoint: 80% value at level 280: 202 → 6930
+  - Artifacts - Chilled Yarn: 4/8x Sigil Bonuses Note: Improves the sigil below: 3 → 7
+  - Sigils - Trove Sigil: +40/1200% Drop Rate: 1 → 5
+  - Weekly Ballot - Drop Rate: +0.0/76.76% (Buff is Inactive):  → ✔
+- _World 3 - +25.0% Total Drop Rate_
+  - Equinox : Faux Jewels: +0/160% Drop Rate: 0 → 32
+  - Armor Set - Efaunt Set: +25.0% Drop Rate:  → ✔
+- _World 3 - Hat Rack_
+  - Hat Rack - Drop Rate: +176.67% 41 hats, 1.51x multi
+  - Hat Rack - Drop Rate Multi: +1.51% 41 hats, 1.51x multi
+- _World 4 - +132.5% Total Drop Rate_
+  - Breeding - Shiny Slime: +5/20% Drop Rate: 5 → 20
+  - Breeding - Shiny Xylobone: +10/20% Drop Rate: 10 → 20
+  - Breeding - Shiny Choccie: +5/20% Drop Rate: 5 → 20
+  - Grey Tome Book: 1.00x higher bonuses from the Tome (1.00 per level: Not scaled by Writhing Grimoire): 0 → 150
+  - Tome- Red Pages: +112.5% Drop Rate 31,055 Total Tome Points Increases every 100 points over 8000:  → ✔
+- _World 4 - Cape Vine_
+  - Cape Vine - Chains of the Gilded Vaultguard +11.3% Drop Rate Multi Plain Vine: 0.28x
+  - Cape Vine - Lovely Balloon +250% Drop Rate Not deposited: 0 → 1
+  - Cape Vine - Molten Cloak +8.47% Drop Rate Plain Vine: 0.28x
+  - Cape Vine - Gilded Emperor Wings +2.82% Drop Rate Plain Vine: 0.28x
+- _World 5 - +0.0% Total Drop Rate_
+  - Caverns - Measurement #16: +0.00% Drop Rate (scales with Golem Kills): 0 → ∞
+  - Schematic #45 - Gloomie Lootie: +5% Drop Rate for each Colony of Gloomie Mushrooms defeated! Drop rate here as in like, the one for stuff outside of the Caverns. Total Bonus: +0%: 0 → ∞
+  - Schematic #82 - Sanctum of LOOT: +20% Drop Rate for each Sanctum of Ancient Golems you've cleared! Total Bonus: +0%: 0 → ∞
+  - Cavern 13 - Wisdom Monument: +0.0% Player Drop Rate: 0 → ∞
+- _World 6 - +367.6% Total Drop Rate_
+  - Achievements - Big Big Hampter: +4/4% Drop Rate:  → ✔
+  - Achievements - Summoning GM: +6/6% Drop Rate:  → ✔
+  - Farming Crop Depot - Highlighter: +39.51/363.51% DR: 125 → 330
+  - Land Ranks - Seed of Loot: Increases the Drop Rate of all characters by +87.08%:  → ✔
+  - Exotic Market - POMMELION SEED: +0/25% Drop Rate: 0 → ∞
+  - Armor Set - Secret Set: 1.00x Gold Food effect Note: Increases Golden Food bonus. See character-specific sections: 0 → 1
+  - Summoning Bonus : +210% Drop Rate: 210 → 262.5
+  - Emperor Showdown : +21% Drop Rate: 2 → ∞
+- _World 7 - +2000.0% Total Drop Rate_
+  - Legend Talent - Greatest Drop Party Ever: +2000% Drop Rate for all players! This bonus is additive, not a multiplier.:  → ✔
+  - Spelunking - Golden Hardhat: +0/500% Drop Rate. For all characters, all the time, except for the past. Only works starting now!: 0 → 500
+  - Research - Divine Design (N4): Arctis nods in approval... all Research Grid bonuses are 1.05x higher. Also, +0/25% Drop Rate.: 0 → 1
+- _World 7 - Gallery_
+  - Gallery - Deadbones Nametag 25% Drop Rate Multi 35% Drop Rate: 0 → 5
+  - Gallery - Nine Dart Finish 9% Drop Rate Multi
+  - Gallery - One of the Divine 148.06% Drop Rate Podium Multi: 2.5x
+  - Gallery - Luckiest Lad 777% Drop Rate
+  - Gallery - Luckier Lad 141.01% Drop Rate Podium Multi: 2x
+  - Gallery - Lucky Lad 14.81% Drop Rate Podium Multi: 1.5x
+  - Gallery - Ultra Unboxer 3% Drop Rate
+  - Gallery - Balling Nametag 141.01% Drop Rate Level Multi: 2.5x:  → ✔
+  - Gallery - Treasure Nametag 25% Drop Rate: 0 → 5
+  - Gallery - Aethermoon Nametag 14.1% Drop Rate Level Multi: 1x: 1 → 5
+  - Gallery - 3rd Anniversary IdleOn Nametag 3% Drop Rate: 0 → 5
+- _Companions - +165.0% Drop Rate, x1.31 Drop Rate Multi_
+  - Companions - Crystal Custard: +100% Drop Rate and Class Exp:  → ✔
+  - Companions - Quenchie: +15% Drop Rate:  → ✔
+  - Companions - Santa Snake+: +50% Class EXP, +50% Drop Rate, 1.01x Class EXP, and 1.01x Drop Rate Upgraded with Pet Mart+:  → ✔
+  - Companions - Clammie: +100% Class EXP and Drop Rate: 0 → 1
+  - Companions - Lucky Slug: +15% Drop Rate: 0 → 1
+  - Companions - Mama Troll: +100% Drop Rate and 1.50x Drop Rate Multi: 0 → 1
+  - Companions - Glunko The Massive: 3x Total Damage, 5x Class EXP gain, 1.5x Drop Rate: 0 → 1
+  - Companions - Crystal Glunko: 1.50x Damage, 1.40x Class EXP, 1.30x Drop Rate, and 1.20x extra Kills: 0 → 1
+  - Companions - Mallay: 1.30x Drop Rate:  → ✔
+- _Special bonuses_
+  - These bonuses are applied after the flat account-wide and character-specific bonuses in the shown order.
+  - Siege Breaker Talent - Archlord of the Pirates: 1.15044/1.1894x Drop Rate MULTI Level 296/762 with your current kills: 0.01M → 1.00M
+  - Rift - Sneaking Mastery: +30/30% Drop Rate:  → ✔
+  - Gem Shop - Island Explorer Pack: 1.2/1.2x Drop Rate MULTI:  → ✔
+  - Map-specific: Drop Rate MULTI from Arcane Cultist's 'Overwhelming Energy' talent. See character-specific sections
+  - Pristine Charms - Cotton Candy: 1.15x Drop Rate:  → ✔
+  - Unique Sushi #49: 1.1x Drop Rate: 0 → 1
+  - Obstruction 15 - Gold Bangle: 1.05x Drop Rate: 0 → 1
+  - Research - Glimbo Insider Trading Secrets (I4): +0/1% Drop Rate TRUE Multi per 100 Glimbo Trades! Total Bonus:1x DR: 0 → 1
+  - Tome - Drop Rate Multi: 1x Drop Rate MULTI Requires Singed Tome from the Event Shop: 0 → 1
+  - Research - Minehead Opponent 1: 1.1x Total Damage and 1.1x Drop Rate!:  → ✔
+  - Equinox - Nightmare 34: 1/1.05x Drop Rate MULTI: 0 → 1
+  - Vial - Shipinabottle: 1x Drop Rate MULTI: 0 → 13
+  - Character-specific: Drop Rate MULTI from Equipment. See character-specific sections
+
+**Info - Character-specific sources of Drop Rate for Autiszemo the Death Bringer Character-specific Drop Rate: +1067.34% Total Drop Rate, including account-wide bonuses and multis: x118.9:**
+- _Luck - +104.42% Drop Rate_
+  - Stats - LUK: +104.42% Drop Rate
+- _Cards - +0.0% Drop Rate_
+  - Bosses n Nightmares- Emperor card: +84/84% Total Drop Rate Note: Place in TOP LEFT card slot and equip Omega Nanochip Lab Chip:  → ✔
+  - Spirited Valley- Minichief Spirit card: +56/56% Total Drop Rate Note: Place in BOT RIGHT card slot and equip Omega Motherboard Lab Chip:  → ✔
+  - Bosses n Nightmares- King Doot card: +42/42% Total Drop Rate:  → ✔
+  - Smolderin' Plateau- Mister Brightside card: +36/42% Total Drop Rate: 6 → 7
+  - Blunder Hills- Crystal Carrot card: +35/35% Total Drop Rate:  → ✔
+  - Frostbite Tundra- Bop Box card: +21/24.5% Total Drop Rate: 6 → 7
+  - Events- Giftmas Blobulyte card: +18/21% Total Drop Rate: 6 → 7
+  - Yum-Yum Desert- Mimic card: +12/14% Total Drop Rate: 6 → 7
+  - Events- Mr Blueberry card: +0/21% Total Drop Rate: 0 → 7
+  - Legend Talent - Flopping a Full House: Actively equipped cards give 1.75x higher bonuses, and this stacks with Lab chips!:  → ✔
+- _Card Set - +24% Drop Rate_
+  - (EQUIPPED ✔️) Card Sets - Bosses n Nightmares: +24/42% Drop Rate Cards until next set level 142/145: 4 → 6
+  - Card Sets - Events: +7/49% Drop Rate Cards until next set level 44/52: 1 → 6
+- _Drop Rate Multi Cards - x1 Drop Rate_
+  - Shimmerfin Deep- Coralcave Guardian card: +0/7% Drop Rate Multi: 0 → 7
+  - Shimmerfin Deep- Mantaray card: +0/7% Drop Rate Multi: 0 → 7
+  - Shimmerfin Deep- Ancientfish card: +0/7% Drop Rate Multi: 0 → 7
+- _Family Bonus - x1 Drop Rate_
+  - Royal Guardian Family Bonus: 0.00/4.56% at Class Level 0: 0 → 800
+- _Hat Rack - +176.7% Drop Rate, +1.5% Drop Rate Multi_
+- _Cape Vine - +11.3% Drop Rate, +11.3% Drop Rate Multi_
+- _Gallery - +473.1% Drop Rate, +0% Drop Rate Multi_
+  - Lab Chips - Silkrode Motherboard +10% Gallery Bonus Multi:  → ✔
+- _Equipment - +0% Drop Rate, +0% Drop Rate Multi_
+- _Spear_
+  - Massive Godbreaker: +20% Drop Rate: 0 → 1
+- _Pickaxe_
+  - Destroyer of the Mollo Gomme: +10% Drop Rate: 0 → 1
+- _Hatchet_
+  - Annihilator of the Yggdrasil: +10% Drop Rate: 0 → 1
+- _Rod_
+  - Angler of the Iliunne: +10% Drop Rate: 0 → 1
+- _Net_
+  - Wrangler of the Qoxzul: +10% Drop Rate: 0 → 1
+- _Trap_
+  - Containment of the Zrgyios: +10% Drop Rate: 0 → 1
+- _Skull_
+  - Crystal Skull of Esquire Vnoze: +10% Drop Rate: 0 → 1
+- _Helmet_
+  - Emperor Kabuto: +25% Drop Rate: 0 → 1
+  - Crown of the Gods: +15% Drop Rate: 0 → 1
+  - Skulled Helmet of the Divine: +10% Drop Rate: 0 → 1
+  - Efaunt Helmet: +5% Drop Rate: 0 → 1
+  - 3rd Anniversary Ice Cream Topper (Limited availability): +3% Drop Rate: 0 → 1
+- _Pendant_
+  - Lab Chips - Silkrode Processor Doubles Misc. Bonuses of equipped Pendant: 0 → 1
+  - Chaotic Amarok Pendant: +5% Drop Rate: 0 → 1
+  - Strung Steamy (Limited availability): +3% Drop Rate: 0 → 1
+- _Chest_
+  - Emperor Sokutai Ho: +40% Drop Rate: 0 → 1
+  - Robe of the Gods: +30% Drop Rate: 0 → 1
+- _Legs_
+  - Emperor Zubon: +35% Drop Rate: 0 → 1
+  - Tatters of the Gods: +25% Drop Rate: 0 → 1
+- _Feet_
+  - Emperor Geta: +40% Drop Rate: 0 → 1
+  - Drip of the Gods: +30% Drop Rate: 0 → 1
+  - Devious Slippers of the Divine: +15% Drop Rate: 0 → 1
+- _Attire_
+  - Evergreen Robe (Limited availability): +75% Drop Rate: 0 → 1
+  - Cobalt Robe (Limited availability): +60% Drop Rate: 0 → 1
+- _Keychain_
+  - Lab Chips - Silkrode Software Doubles Misc. Bonuses of (upper) equipped Keychain:  → ✔
+  - Relic Chain: +0% Drop Rate Relic can roll up to +16% total Drop Rate (+32% if boosted) All other Tier 2 keychains can only roll up to +8% Drop Rate Boosted by Silkrode Software: 0 → 1
+  - Relic Chain: +0% Drop Rate Relic can roll up to +16% total Drop Rate (+32% if boosted) All other Tier 2 keychains can only roll up to +8% Drop Rate: 0 → 1
+- _Gown - x1 Drop Rate_
+- _Golden Food - +0% Drop Rate_
+  - Beanstalk - Golden Food Multi: 19.17x
+- _Star Signs - +33.1% Drop Rate_
+  - Lab Chips - Silkrode Nanochip: 2x Passive Star Sign Bonuses while equipped: 0 → 1
+  - Star Signs - Seraph Cosmos: 1.949/5x Passive Star Sign Bonuses 126/140 summoning levels toward next multi increase.:  → ✔
+  - Star Signs - Pirate Booty: +9.7% Drop Rate (PASSIVE):  → ✔
+  - Star Signs - Druipi Major: +23.4% Drop Rate (PASSIVE):  → ✔
+- _Post Office - +33.3% Drop Rate_
+  - Post Office - Non Predatory Loot Box: +33.3/33.3% Drop Rate:  → ✔
+- _Prayers - +0% Drop Rate_
+  - Prayers - Midas Minded: +88/118% Drop Rate | +312.5/350% Max HP for Monsters CURSE. Equip the prayer to gain its bonus!: 35 → 50
+- _Obols - +98% Drop Rate_
+  - Obols - Personal Obols: +98/172% Drop Rate Note: Includes Rare and Hyper Obols, each rerolled with +1% DR: 98 → 172
+- _Shrines - +113.4% Drop Rate_
+  - (ACTIVE ✔️) Shrines - Clover Shrine: +113.4% Drop Rate: 24 → ∞
+- _Talents - +0.0% Drop Rate_
+  - Special Talent - Boss Battle Spillover: +0.0/62.5% Drop Rate: 0 → 100
+
+**Info - Character-specific sources of Drop Rate for Autistocat the Arcane Cultist Character-specific Drop Rate: +1702.34% Total Drop Rate, including account-wide bonuses and multis: x135.32:**
+- _Luck - +104.47% Drop Rate_
+  - Stats - LUK: +104.47% Drop Rate
+- _Cards - +668.5% Drop Rate_
+  - (EQUIPPED ✔️) Bosses n Nightmares- Emperor card: +84/84% Total Drop Rate Note: Place in TOP LEFT card slot and equip Omega Nanochip Lab Chip:  → ✔
+  - (EQUIPPED ✔️) Spirited Valley- Minichief Spirit card: +56/56% Total Drop Rate Note: Place in BOT RIGHT card slot and equip Omega Motherboard Lab Chip:  → ✔
+  - (DOUBLED ✔️✔️) Bosses n Nightmares- King Doot card: +84/84% Total Drop Rate:  → ✔
+  - (DOUBLED ✔️✔️) Smolderin' Plateau- Mister Brightside card: +72/84% Total Drop Rate: 6 → 7
+  - (EQUIPPED ✔️) Blunder Hills- Crystal Carrot card: +35/35% Total Drop Rate:  → ✔
+  - (EQUIPPED ✔️) Frostbite Tundra- Bop Box card: +21/24.5% Total Drop Rate: 6 → 7
+  - (EQUIPPED ✔️) Events- Giftmas Blobulyte card: +18/21% Total Drop Rate: 6 → 7
+  - (EQUIPPED ✔️) Yum-Yum Desert- Mimic card: +12/14% Total Drop Rate: 6 → 7
+  - Events- Mr Blueberry card: +0/21% Total Drop Rate: 0 → 7
+  - Legend Talent - Flopping a Full House: Actively equipped cards give 1.75x higher bonuses, and this stacks with Lab chips!:  → ✔
+- _Card Set - +24% Drop Rate_
+  - (EQUIPPED ✔️) Card Sets - Bosses n Nightmares: +24/42% Drop Rate Cards until next set level 142/145: 4 → 6
+  - Card Sets - Events: +7/49% Drop Rate Cards until next set level 44/52: 1 → 6
+- _Drop Rate Multi Cards - x1 Drop Rate_
+  - Shimmerfin Deep- Coralcave Guardian card: +0/7% Drop Rate Multi: 0 → 7
+  - Shimmerfin Deep- Mantaray card: +0/7% Drop Rate Multi: 0 → 7
+  - Shimmerfin Deep- Ancientfish card: +0/7% Drop Rate Multi: 0 → 7
+- _Family Bonus - x1 Drop Rate_
+  - Royal Guardian Family Bonus: 0.00/4.56% at Class Level 0: 0 → 800
+- _Hat Rack - +176.7% Drop Rate, +1.5% Drop Rate Multi_
+- _Cape Vine - +11.3% Drop Rate, +11.3% Drop Rate Multi_
+- _Gallery - +439.5% Drop Rate, +0% Drop Rate Multi_
+  - Lab Chips - Silkrode Motherboard +10% Gallery Bonus Multi: 0 → 1
+- _Equipment - +0% Drop Rate, +0% Drop Rate Multi_
+- _Wand_
+  - Magnifique Godcaster: +20% Drop Rate: 0 → 1
+- _Pickaxe_
+  - Destroyer of the Mollo Gomme: +10% Drop Rate: 0 → 1
+- _Hatchet_
+  - Annihilator of the Yggdrasil: +10% Drop Rate: 0 → 1
+- _Rod_
+  - Angler of the Iliunne: +10% Drop Rate: 0 → 1
+- _Net_
+  - Wrangler of the Qoxzul: +10% Drop Rate: 0 → 1
+- _Trap_
+  - Containment of the Zrgyios: +10% Drop Rate: 0 → 1
+- _Skull_
+  - Crystal Skull of Esquire Vnoze: +10% Drop Rate: 0 → 1
+- _Helmet_
+  - Emperor Kabuto: +25% Drop Rate: 0 → 1
+  - Crown of the Gods: +15% Drop Rate: 0 → 1
+  - Skulled Helmet of the Divine: +10% Drop Rate: 0 → 1
+  - Efaunt Helmet: +5% Drop Rate: 0 → 1
+  - 3rd Anniversary Ice Cream Topper (Limited availability): +3% Drop Rate: 0 → 1
+- _Pendant_
+  - Lab Chips - Silkrode Processor Doubles Misc. Bonuses of equipped Pendant: 0 → 1
+  - Chaotic Amarok Pendant: +5% Drop Rate: 0 → 1
+  - Strung Steamy (Limited availability): +3% Drop Rate: 0 → 1
+- _Chest_
+  - Emperor Sokutai Ho: +40% Drop Rate: 0 → 1
+  - Robe of the Gods: +30% Drop Rate: 0 → 1
+- _Legs_
+  - Emperor Zubon: +35% Drop Rate: 0 → 1
+  - Tatters of the Gods: +25% Drop Rate: 0 → 1
+- _Feet_
+  - Emperor Geta: +40% Drop Rate: 0 → 1
+  - Drip of the Gods: +30% Drop Rate: 0 → 1
+  - Devious Slippers of the Divine: +15% Drop Rate: 0 → 1
+- _Attire_
+  - Evergreen Robe (Limited availability): +75% Drop Rate: 0 → 1
+  - Cobalt Robe (Limited availability): +60% Drop Rate: 0 → 1
+- _Keychain_
+  - Lab Chips - Silkrode Software Doubles Misc. Bonuses of (upper) equipped Keychain: 0 → 1
+  - Relic Chain: +0% Drop Rate Relic can roll up to +16% total Drop Rate (+32% if boosted) All other Tier 2 keychains can only roll up to +8% Drop Rate: 0 → 1
+  - Relic Chain: +0% Drop Rate Relic can roll up to +16% total Drop Rate (+32% if boosted) All other Tier 2 keychains can only roll up to +8% Drop Rate: 0 → 1
+- _Gown - x1 Drop Rate_
+- _Golden Food - +0% Drop Rate_
+  - Beanstalk - Golden Food Multi: 17.87x
+- _Star Signs - +33.1% Drop Rate_
+  - Lab Chips - Silkrode Nanochip: 2x Passive Star Sign Bonuses while equipped: 0 → 1
+  - Star Signs - Seraph Cosmos: 1.949/5x Passive Star Sign Bonuses 126/140 summoning levels toward next multi increase.:  → ✔
+  - Star Signs - Pirate Booty: +9.7% Drop Rate (PASSIVE):  → ✔
+  - Star Signs - Druipi Major: +23.4% Drop Rate (PASSIVE):  → ✔
+- _Post Office - +33.3% Drop Rate_
+  - Post Office - Non Predatory Loot Box: +33.3/33.3% Drop Rate:  → ✔
+- _Prayers - +0% Drop Rate_
+  - Prayers - Midas Minded: +88/118% Drop Rate | +312.5/350% Max HP for Monsters CURSE. Equip the prayer to gain its bonus!: 35 → 50
+- _Obols - +98% Drop Rate_
+  - Obols - Personal Obols: +98/172% Drop Rate Note: Includes Rare and Hyper Obols, each rerolled with +1% DR: 98 → 172
+- _Shrines - +113.4% Drop Rate_
+  - (ACTIVE ✔️) Shrines - Clover Shrine: +113.4% Drop Rate: 24 → ∞
+- _Talents - +0.0% Drop Rate_
+  - Special Talent - Boss Battle Spillover: +0.0/62.5% Drop Rate: 0 → 100
+
+**Info - Character-specific sources of Drop Rate for Autisticles the Siege Breaker Character-specific Drop Rate: +1660.4% Total Drop Rate, including account-wide bonuses and multis: x134.22:**
+- _Luck - +104.46% Drop Rate_
+  - Stats - LUK: +104.46% Drop Rate
+- _Cards - +595.0% Drop Rate_
+  - (EQUIPPED ✔️) Bosses n Nightmares- Emperor card: +84/84% Total Drop Rate Note: Place in TOP LEFT card slot and equip Omega Nanochip Lab Chip:  → ✔
+  - (EQUIPPED ✔️) Spirited Valley- Minichief Spirit card: +56/56% Total Drop Rate Note: Place in BOT RIGHT card slot and equip Omega Motherboard Lab Chip:  → ✔
+  - (EQUIPPED ✔️) Bosses n Nightmares- King Doot card: +42/42% Total Drop Rate:  → ✔
+  - (DOUBLED ✔️✔️) Smolderin' Plateau- Mister Brightside card: +72/84% Total Drop Rate: 6 → 7
+  - (EQUIPPED ✔️) Blunder Hills- Crystal Carrot card: +35/35% Total Drop Rate:  → ✔
+  - (EQUIPPED ✔️) Frostbite Tundra- Bop Box card: +21/24.5% Total Drop Rate: 6 → 7
+  - (EQUIPPED ✔️) Events- Giftmas Blobulyte card: +18/21% Total Drop Rate: 6 → 7
+  - (EQUIPPED ✔️) Yum-Yum Desert- Mimic card: +12/14% Total Drop Rate: 6 → 7
+  - Events- Mr Blueberry card: +0/21% Total Drop Rate: 0 → 7
+  - Legend Talent - Flopping a Full House: Actively equipped cards give 1.75x higher bonuses, and this stacks with Lab chips!:  → ✔
+- _Card Set - +24% Drop Rate_
+  - (EQUIPPED ✔️) Card Sets - Bosses n Nightmares: +24/42% Drop Rate Cards until next set level 142/145: 4 → 6
+  - Card Sets - Events: +7/49% Drop Rate Cards until next set level 44/52: 1 → 6
+- _Drop Rate Multi Cards - x1 Drop Rate_
+  - Shimmerfin Deep- Coralcave Guardian card: +0/7% Drop Rate Multi: 0 → 7
+  - Shimmerfin Deep- Mantaray card: +0/7% Drop Rate Multi: 0 → 7
+  - Shimmerfin Deep- Ancientfish card: +0/7% Drop Rate Multi: 0 → 7
+- _Family Bonus - x1 Drop Rate_
+  - Royal Guardian Family Bonus: 0.00/4.56% at Class Level 0: 0 → 800
+- _Hat Rack - +176.7% Drop Rate, +1.5% Drop Rate Multi_
+- _Cape Vine - +11.3% Drop Rate, +11.3% Drop Rate Multi_
+- _Gallery - +439.5% Drop Rate, +0% Drop Rate Multi_
+  - Lab Chips - Silkrode Motherboard +10% Gallery Bonus Multi: 0 → 1
+- _Equipment - +0% Drop Rate, +0% Drop Rate Multi_
+- _Bow_
+  - Doublestring Godshooter: +20% Drop Rate: 0 → 1
+- _Pickaxe_
+  - Destroyer of the Mollo Gomme: +10% Drop Rate: 0 → 1
+- _Hatchet_
+  - Annihilator of the Yggdrasil: +10% Drop Rate: 0 → 1
+- _Rod_
+  - Angler of the Iliunne: +10% Drop Rate: 0 → 1
+- _Net_
+  - Wrangler of the Qoxzul: +10% Drop Rate: 0 → 1
+- _Trap_
+  - Containment of the Zrgyios: +10% Drop Rate: 0 → 1
+- _Skull_
+  - Crystal Skull of Esquire Vnoze: +10% Drop Rate: 0 → 1
+- _Helmet_
+  - Emperor Kabuto: +25% Drop Rate: 0 → 1
+  - Crown of the Gods: +15% Drop Rate: 0 → 1
+  - Skulled Helmet of the Divine: +10% Drop Rate: 0 → 1
+  - Efaunt Helmet: +5% Drop Rate: 0 → 1
+  - 3rd Anniversary Ice Cream Topper (Limited availability): +3% Drop Rate: 0 → 1
+- _Pendant_
+  - Lab Chips - Silkrode Processor Doubles Misc. Bonuses of equipped Pendant: 0 → 1
+  - Chaotic Amarok Pendant: +5% Drop Rate: 0 → 1
+  - Strung Steamy (Limited availability): +3% Drop Rate: 0 → 1
+- _Chest_
+  - Emperor Sokutai Ho: +40% Drop Rate: 0 → 1
+  - Robe of the Gods: +30% Drop Rate: 0 → 1
+- _Legs_
+  - Emperor Zubon: +35% Drop Rate: 0 → 1
+  - Tatters of the Gods: +25% Drop Rate: 0 → 1
+- _Feet_
+  - Emperor Geta: +40% Drop Rate: 0 → 1
+  - Drip of the Gods: +30% Drop Rate: 0 → 1
+  - Devious Slippers of the Divine: +15% Drop Rate: 0 → 1
+- _Attire_
+  - Evergreen Robe (Limited availability): +75% Drop Rate: 0 → 1
+  - Cobalt Robe (Limited availability): +60% Drop Rate: 0 → 1
+- _Keychain_
+  - Lab Chips - Silkrode Software Doubles Misc. Bonuses of (upper) equipped Keychain: 0 → 1
+  - Relic Chain: +0% Drop Rate Relic can roll up to +16% total Drop Rate (+32% if boosted) All other Tier 2 keychains can only roll up to +8% Drop Rate: 0 → 1
+  - Relic Chain: +0% Drop Rate Relic can roll up to +16% total Drop Rate (+32% if boosted) All other Tier 2 keychains can only roll up to +8% Drop Rate: 0 → 1
+- _Gown - x1 Drop Rate_
+- _Golden Food - +0% Drop Rate_
+  - Beanstalk - Golden Food Multi: 17.87x
+- _Star Signs - +33.1% Drop Rate_
+  - Lab Chips - Silkrode Nanochip: 2x Passive Star Sign Bonuses while equipped: 0 → 1
+  - Star Signs - Seraph Cosmos: 1.949/5x Passive Star Sign Bonuses 126/140 summoning levels toward next multi increase.:  → ✔
+  - Star Signs - Pirate Booty: +9.7% Drop Rate (PASSIVE):  → ✔
+  - Star Signs - Druipi Major: +23.4% Drop Rate (PASSIVE):  → ✔
+- _Post Office - +33.3% Drop Rate_
+  - Post Office - Non Predatory Loot Box: +33.3/33.3% Drop Rate:  → ✔
+- _Prayers - +0% Drop Rate_
+  - Prayers - Midas Minded: +88/118% Drop Rate | +312.5/350% Max HP for Monsters CURSE. Equip the prayer to gain its bonus!: 35 → 50
+- _Obols - +98% Drop Rate_
+  - Obols - Personal Obols: +98/172% Drop Rate Note: Includes Rare and Hyper Obols, each rerolled with +1% DR: 98 → 172
+- _Shrines - +113.4% Drop Rate_
+  - (ACTIVE ✔️) Shrines - Clover Shrine: +113.4% Drop Rate: 24 → ∞
+- _Talents - +31.6% Drop Rate_
+  - Special Talent - Boss Battle Spillover: +0.0/62.5% Drop Rate: 0 → 100
+  - Archer Talent - Robbinghood: +31.6/34.0% Drop Rate: 246 → 371
+
+**Info - Character-specific sources of Drop Rate for Autistastic the Divine Knight Character-specific Drop Rate: +1663.23% Total Drop Rate, including account-wide bonuses and multis: x201.47:**
+- _Luck - +102.9% Drop Rate_
+  - Stats - LUK: +102.9% Drop Rate
+- _Cards - +448.0% Drop Rate_
+  - (EQUIPPED ✔️) Bosses n Nightmares- Emperor card: +84/84% Total Drop Rate Note: Place in TOP LEFT card slot and equip Omega Nanochip Lab Chip:  → ✔
+  - (EQUIPPED ✔️) Spirited Valley- Minichief Spirit card: +56/56% Total Drop Rate Note: Place in BOT RIGHT card slot and equip Omega Motherboard Lab Chip:  → ✔
+  - (EQUIPPED ✔️) Bosses n Nightmares- King Doot card: +42/42% Total Drop Rate:  → ✔
+  - Smolderin' Plateau- Mister Brightside card: +36/42% Total Drop Rate: 6 → 7
+  - (EQUIPPED ✔️) Blunder Hills- Crystal Carrot card: +35/35% Total Drop Rate:  → ✔
+  - (EQUIPPED ✔️) Frostbite Tundra- Bop Box card: +21/24.5% Total Drop Rate: 6 → 7
+  - (EQUIPPED ✔️) Events- Giftmas Blobulyte card: +18/21% Total Drop Rate: 6 → 7
+  - Yum-Yum Desert- Mimic card: +12/14% Total Drop Rate: 6 → 7
+  - Events- Mr Blueberry card: +0/21% Total Drop Rate: 0 → 7
+  - Legend Talent - Flopping a Full House: Actively equipped cards give 1.75x higher bonuses, and this stacks with Lab chips!:  → ✔
+- _Card Set - +24% Drop Rate_
+  - (EQUIPPED ✔️) Card Sets - Bosses n Nightmares: +24/42% Drop Rate Cards until next set level 142/145: 4 → 6
+  - Card Sets - Events: +7/49% Drop Rate Cards until next set level 44/52: 1 → 6
+- _Drop Rate Multi Cards - x1 Drop Rate_
+  - Shimmerfin Deep- Coralcave Guardian card: +0/7% Drop Rate Multi: 0 → 7
+  - Shimmerfin Deep- Mantaray card: +0/7% Drop Rate Multi: 0 → 7
+  - Shimmerfin Deep- Ancientfish card: +0/7% Drop Rate Multi: 0 → 7
+- _Family Bonus - x1 Drop Rate_
+  - Royal Guardian Family Bonus: 0.00/4.56% at Class Level 0: 0 → 800
+- _Hat Rack - +176.7% Drop Rate, +1.5% Drop Rate Multi_
+- _Cape Vine - +11.3% Drop Rate, +11.3% Drop Rate Multi_
+- _Gallery - +439.5% Drop Rate, +0% Drop Rate Multi_
+  - Lab Chips - Silkrode Motherboard +10% Gallery Bonus Multi: 0 → 1
+- _Equipment - +110% Drop Rate, +0% Drop Rate Multi_
+- _Spear_
+  - Massive Godbreaker: +20% Drop Rate:  → ✔
+- _Pickaxe_
+  - Destroyer of the Mollo Gomme: +10% Drop Rate: 0 → 1
+- _Hatchet_
+  - Annihilator of the Yggdrasil: +10% Drop Rate: 0 → 1
+- _Rod_
+  - Angler of the Iliunne: +10% Drop Rate: 0 → 1
+- _Net_
+  - Wrangler of the Qoxzul: +10% Drop Rate: 0 → 1
+- _Trap_
+  - Containment of the Zrgyios: +10% Drop Rate: 0 → 1
+- _Skull_
+  - Crystal Skull of Esquire Vnoze: +10% Drop Rate: 0 → 1
+- _Helmet_
+  - Emperor Kabuto: +25% Drop Rate: 0 → 1
+  - Crown of the Gods: +15% Drop Rate:  → ✔
+- _Pendant_
+  - Lab Chips - Silkrode Processor Doubles Misc. Bonuses of equipped Pendant:  → ✔
+  - Chaotic Amarok Pendant: +10% Drop Rate Boosted by Silkrode Processor: 0 → 1
+  - Strung Steamy (Limited availability): +6% Drop Rate Boosted by Silkrode Processor: 0 → 1
+- _Chest_
+  - Emperor Sokutai Ho: +40% Drop Rate: 0 → 1
+  - Robe of the Gods: +30% Drop Rate:  → ✔
+- _Legs_
+  - Emperor Zubon: +35% Drop Rate: 0 → 1
+  - Tatters of the Gods: +25% Drop Rate: 0 → 1
+- _Feet_
+  - Emperor Geta: +40% Drop Rate: 0 → 1
+  - Drip of the Gods: +30% Drop Rate:  → ✔
+- _Attire_
+  - Evergreen Robe (Limited availability): +75% Drop Rate: 0 → 1
+  - Cobalt Robe (Limited availability): +60% Drop Rate: 0 → 1
+- _Keychain_
+  - Lab Chips - Silkrode Software Doubles Misc. Bonuses of (upper) equipped Keychain: 0 → 1
+  - Relic Chain: +10% Drop Rate Relic can roll up to +16% total Drop Rate (+32% if boosted) All other Tier 2 keychains can only roll up to +8% Drop Rate: 0 → 1
+  - Relic Chain: +5% Drop Rate Relic can roll up to +16% total Drop Rate (+32% if boosted) All other Tier 2 keychains can only roll up to +8% Drop Rate: 0 → 1
+- _Gown - x1.5 Drop Rate_
+- _Golden Food - +58.0% Drop Rate_
+  - Golden Food (worn) - Golden Cake: Increases Drop Rate by 57.96%.: 1228.0 → ∞
+  - Beanstalk - Golden Food Multi: 19.19x
+- _Star Signs - +33.1% Drop Rate_
+  - Lab Chips - Silkrode Nanochip: 2x Passive Star Sign Bonuses while equipped: 0 → 1
+  - Star Signs - Seraph Cosmos: 1.949/5x Passive Star Sign Bonuses 126/140 summoning levels toward next multi increase.:  → ✔
+  - Star Signs - Pirate Booty: +9.7% Drop Rate (PASSIVE):  → ✔
+  - Star Signs - Druipi Major: +23.4% Drop Rate (PASSIVE):  → ✔
+- _Post Office - +33.3% Drop Rate_
+  - Post Office - Non Predatory Loot Box: +33.3/33.3% Drop Rate:  → ✔
+- _Prayers - +0% Drop Rate_
+  - Prayers - Midas Minded: +88/118% Drop Rate | +312.5/350% Max HP for Monsters CURSE. Equip the prayer to gain its bonus!: 35 → 50
+- _Obols - +113% Drop Rate_
+  - Obols - Personal Obols: +113/172% Drop Rate Note: Includes Rare and Hyper Obols, each rerolled with +1% DR: 113 → 172
+- _Shrines - +113.4% Drop Rate_
+  - (ACTIVE ✔️) Shrines - Clover Shrine: +113.4% Drop Rate: 24 → ∞
+- _Talents - +0.0% Drop Rate_
+  - Special Talent - Boss Battle Spillover: +0.0/62.5% Drop Rate: 0 → 100
+
+**Info - Character-specific sources of Drop Rate for Autistabish the Elemental Sorcerer Character-specific Drop Rate: +1234.74% Total Drop Rate, including account-wide bonuses and multis: x123.17:**
+- _Luck - +104.32% Drop Rate_
+  - Stats - LUK: +104.32% Drop Rate
+- _Cards - +147.0% Drop Rate_
+  - (EQUIPPED ✔️) Bosses n Nightmares- Emperor card: +84/84% Total Drop Rate Note: Place in TOP LEFT card slot and equip Omega Nanochip Lab Chip:  → ✔
+  - Spirited Valley- Minichief Spirit card: +56/56% Total Drop Rate Note: Place in BOT RIGHT card slot and equip Omega Motherboard Lab Chip:  → ✔
+  - Bosses n Nightmares- King Doot card: +42/42% Total Drop Rate:  → ✔
+  - Smolderin' Plateau- Mister Brightside card: +36/42% Total Drop Rate: 6 → 7
+  - Blunder Hills- Crystal Carrot card: +35/35% Total Drop Rate:  → ✔
+  - Frostbite Tundra- Bop Box card: +21/24.5% Total Drop Rate: 6 → 7
+  - Events- Giftmas Blobulyte card: +18/21% Total Drop Rate: 6 → 7
+  - Yum-Yum Desert- Mimic card: +12/14% Total Drop Rate: 6 → 7
+  - Events- Mr Blueberry card: +0/21% Total Drop Rate: 0 → 7
+  - Legend Talent - Flopping a Full House: Actively equipped cards give 1.75x higher bonuses, and this stacks with Lab chips!:  → ✔
+- _Card Set - +24% Drop Rate_
+  - (EQUIPPED ✔️) Card Sets - Bosses n Nightmares: +24/42% Drop Rate Cards until next set level 142/145: 4 → 6
+  - Card Sets - Events: +7/49% Drop Rate Cards until next set level 44/52: 1 → 6
+- _Drop Rate Multi Cards - x1 Drop Rate_
+  - Shimmerfin Deep- Coralcave Guardian card: +0/7% Drop Rate Multi: 0 → 7
+  - Shimmerfin Deep- Mantaray card: +0/7% Drop Rate Multi: 0 → 7
+  - Shimmerfin Deep- Ancientfish card: +0/7% Drop Rate Multi: 0 → 7
+- _Family Bonus - x1 Drop Rate_
+  - Royal Guardian Family Bonus: 0.00/4.56% at Class Level 0: 0 → 800
+- _Hat Rack - +176.7% Drop Rate, +1.5% Drop Rate Multi_
+- _Cape Vine - +11.3% Drop Rate, +11.3% Drop Rate Multi_
+- _Gallery - +439.5% Drop Rate, +0% Drop Rate Multi_
+  - Lab Chips - Silkrode Motherboard +10% Gallery Bonus Multi: 0 → 1
+- _Equipment - +60% Drop Rate, +0% Drop Rate Multi_
+- _Wand_
+  - Magnifique Godcaster: +20% Drop Rate: 0 → 1
+- _Pickaxe_
+  - Destroyer of the Mollo Gomme: +10% Drop Rate: 0 → 1
+- _Hatchet_
+  - Annihilator of the Yggdrasil: +10% Drop Rate: 0 → 1
+- _Rod_
+  - Angler of the Iliunne: +10% Drop Rate: 0 → 1
+- _Net_
+  - Wrangler of the Qoxzul: +10% Drop Rate: 0 → 1
+- _Trap_
+  - Containment of the Zrgyios: +10% Drop Rate: 0 → 1
+- _Skull_
+  - Crystal Skull of Esquire Vnoze: +10% Drop Rate: 0 → 1
+- _Helmet_
+  - Emperor Kabuto: +25% Drop Rate: 0 → 1
+  - Crown of the Gods: +15% Drop Rate: 0 → 1
+  - Skulled Helmet of the Divine: +10% Drop Rate: 0 → 1
+  - Efaunt Helmet: +5% Drop Rate: 0 → 1
+  - 3rd Anniversary Ice Cream Topper (Limited availability): +3% Drop Rate: 0 → 1
+- _Pendant_
+  - Lab Chips - Silkrode Processor Doubles Misc. Bonuses of equipped Pendant: 0 → 1
+  - Chaotic Amarok Pendant: +5% Drop Rate: 0 → 1
+  - Strung Steamy (Limited availability): +3% Drop Rate: 0 → 1
+- _Chest_
+  - Emperor Sokutai Ho: +40% Drop Rate: 0 → 1
+  - Robe of the Gods: +30% Drop Rate: 0 → 1
+- _Legs_
+  - Emperor Zubon: +35% Drop Rate: 0 → 1
+  - Tatters of the Gods: +25% Drop Rate: 0 → 1
+- _Feet_
+  - Emperor Geta: +40% Drop Rate: 0 → 1
+  - Drip of the Gods: +30% Drop Rate: 0 → 1
+  - Devious Slippers of the Divine: +15% Drop Rate: 0 → 1
+- _Attire_
+  - Evergreen Robe (Limited availability): +75% Drop Rate: 0 → 1
+  - Cobalt Robe (Limited availability): +60% Drop Rate:  → ✔
+- _Keychain_
+  - Lab Chips - Silkrode Software Doubles Misc. Bonuses of (upper) equipped Keychain: 0 → 1
+  - Relic Chain: +0% Drop Rate Relic can roll up to +16% total Drop Rate (+32% if boosted) All other Tier 2 keychains can only roll up to +8% Drop Rate: 0 → 1
+  - Relic Chain: +0% Drop Rate Relic can roll up to +16% total Drop Rate (+32% if boosted) All other Tier 2 keychains can only roll up to +8% Drop Rate: 0 → 1
+- _Gown - x1 Drop Rate_
+- _Golden Food - +0% Drop Rate_
+  - Beanstalk - Golden Food Multi: 17.81x
+- _Star Signs - +27.4% Drop Rate_
+  - Lab Chips - Silkrode Nanochip: 2x Passive Star Sign Bonuses while equipped: 0 → 1
+  - Star Signs - Seraph Cosmos: 1.611/5x Passive Star Sign Bonuses 99/100 summoning levels toward next multi increase.:  → ✔
+  - Star Signs - Pirate Booty: +8.1% Drop Rate (PASSIVE):  → ✔
+  - Star Signs - Druipi Major: +19.3% Drop Rate (PASSIVE):  → ✔
+- _Post Office - +33.3% Drop Rate_
+  - Post Office - Non Predatory Loot Box: +33.3/33.3% Drop Rate:  → ✔
+- _Prayers - +0% Drop Rate_
+  - Prayers - Midas Minded: +88/118% Drop Rate | +312.5/350% Max HP for Monsters CURSE. Equip the prayer to gain its bonus!: 35 → 50
+- _Obols - +98% Drop Rate_
+  - Obols - Personal Obols: +98/172% Drop Rate Note: Includes Rare and Hyper Obols, each rerolled with +1% DR: 98 → 172
+- _Shrines - +113.4% Drop Rate_
+  - (ACTIVE ✔️) Shrines - Clover Shrine: +113.4% Drop Rate: 24 → ∞
+- _Talents - +0.0% Drop Rate_
+  - Special Talent - Boss Battle Spillover: +0.0/62.5% Drop Rate: 0 → 100
+
+**Info - Character-specific sources of Drop Rate for Autistacular the Wind Walker Character-specific Drop Rate: +1674.7% Total Drop Rate, including account-wide bonuses and multis: x134.61:**
+- _Luck - +104.73% Drop Rate_
+  - Stats - LUK: +104.73% Drop Rate
+- _Cards - +532.0% Drop Rate_
+  - (EQUIPPED ✔️) Bosses n Nightmares- Emperor card: +84/84% Total Drop Rate Note: Place in TOP LEFT card slot and equip Omega Nanochip Lab Chip:  → ✔
+  - (EQUIPPED ✔️) Spirited Valley- Minichief Spirit card: +56/56% Total Drop Rate Note: Place in BOT RIGHT card slot and equip Omega Motherboard Lab Chip:  → ✔
+  - (EQUIPPED ✔️) Bosses n Nightmares- King Doot card: +42/42% Total Drop Rate:  → ✔
+  - (EQUIPPED ✔️) Smolderin' Plateau- Mister Brightside card: +36/42% Total Drop Rate: 6 → 7
+  - (EQUIPPED ✔️) Blunder Hills- Crystal Carrot card: +35/35% Total Drop Rate:  → ✔
+  - (EQUIPPED ✔️) Frostbite Tundra- Bop Box card: +21/24.5% Total Drop Rate: 6 → 7
+  - (EQUIPPED ✔️) Events- Giftmas Blobulyte card: +18/21% Total Drop Rate: 6 → 7
+  - (EQUIPPED ✔️) Yum-Yum Desert- Mimic card: +12/14% Total Drop Rate: 6 → 7
+  - Events- Mr Blueberry card: +0/21% Total Drop Rate: 0 → 7
+  - Legend Talent - Flopping a Full House: Actively equipped cards give 1.75x higher bonuses, and this stacks with Lab chips!:  → ✔
+- _Card Set - +24% Drop Rate_
+  - (EQUIPPED ✔️) Card Sets - Bosses n Nightmares: +24/42% Drop Rate Cards until next set level 142/145: 4 → 6
+  - Card Sets - Events: +7/49% Drop Rate Cards until next set level 44/52: 1 → 6
+- _Drop Rate Multi Cards - x1 Drop Rate_
+  - Shimmerfin Deep- Coralcave Guardian card: +0/7% Drop Rate Multi: 0 → 7
+  - Shimmerfin Deep- Mantaray card: +0/7% Drop Rate Multi: 0 → 7
+  - Shimmerfin Deep- Ancientfish card: +0/7% Drop Rate Multi: 0 → 7
+- _Family Bonus - x1 Drop Rate_
+  - Royal Guardian Family Bonus: 0.00/4.56% at Class Level 0: 0 → 800
+- _Hat Rack - +176.7% Drop Rate, +1.5% Drop Rate Multi_
+- _Cape Vine - +11.3% Drop Rate, +11.3% Drop Rate Multi_
+- _Gallery - +439.5% Drop Rate, +0% Drop Rate Multi_
+  - Lab Chips - Silkrode Motherboard +10% Gallery Bonus Multi: 0 → 1
+- _Equipment - +75% Drop Rate, +0% Drop Rate Multi_
+- _Bow_
+  - Doublestring Godshooter: +20% Drop Rate: 0 → 1
+- _Pickaxe_
+  - Destroyer of the Mollo Gomme: +10% Drop Rate: 0 → 1
+- _Hatchet_
+  - Annihilator of the Yggdrasil: +10% Drop Rate: 0 → 1
+- _Rod_
+  - Angler of the Iliunne: +10% Drop Rate: 0 → 1
+- _Net_
+  - Wrangler of the Qoxzul: +10% Drop Rate: 0 → 1
+- _Trap_
+  - Containment of the Zrgyios: +10% Drop Rate: 0 → 1
+- _Skull_
+  - Crystal Skull of Esquire Vnoze: +10% Drop Rate: 0 → 1
+- _Helmet_
+  - Emperor Kabuto: +25% Drop Rate: 0 → 1
+  - Crown of the Gods: +15% Drop Rate: 0 → 1
+  - Skulled Helmet of the Divine: +10% Drop Rate: 0 → 1
+  - Efaunt Helmet: +5% Drop Rate: 0 → 1
+  - 3rd Anniversary Ice Cream Topper (Limited availability): +3% Drop Rate: 0 → 1
+- _Pendant_
+  - Lab Chips - Silkrode Processor Doubles Misc. Bonuses of equipped Pendant: 0 → 1
+  - Chaotic Amarok Pendant: +5% Drop Rate: 0 → 1
+  - Strung Steamy (Limited availability): +3% Drop Rate: 0 → 1
+- _Chest_
+  - Emperor Sokutai Ho: +40% Drop Rate: 0 → 1
+  - Robe of the Gods: +30% Drop Rate: 0 → 1
+- _Legs_
+  - Emperor Zubon: +35% Drop Rate: 0 → 1
+  - Tatters of the Gods: +25% Drop Rate: 0 → 1
+- _Feet_
+  - Emperor Geta: +40% Drop Rate: 0 → 1
+  - Drip of the Gods: +30% Drop Rate: 0 → 1
+  - Devious Slippers of the Divine: +15% Drop Rate: 0 → 1
+- _Attire_
+  - Evergreen Robe (Limited availability): +75% Drop Rate:  → ✔
+- _Keychain_
+  - Lab Chips - Silkrode Software Doubles Misc. Bonuses of (upper) equipped Keychain: 0 → 1
+  - Relic Chain: +0% Drop Rate Relic can roll up to +16% total Drop Rate (+32% if boosted) All other Tier 2 keychains can only roll up to +8% Drop Rate: 0 → 1
+  - Relic Chain: +0% Drop Rate Relic can roll up to +16% total Drop Rate (+32% if boosted) All other Tier 2 keychains can only roll up to +8% Drop Rate: 0 → 1
+- _Gown - x1 Drop Rate_
+- _Golden Food - +0% Drop Rate_
+  - Beanstalk - Golden Food Multi: 17.87x
+- _Star Signs - +33.1% Drop Rate_
+  - Lab Chips - Silkrode Nanochip: 2x Passive Star Sign Bonuses while equipped: 0 → 1
+  - Star Signs - Seraph Cosmos: 1.949/5x Passive Star Sign Bonuses 126/140 summoning levels toward next multi increase.:  → ✔
+  - Star Signs - Pirate Booty: +9.7% Drop Rate (PASSIVE):  → ✔
+  - Star Signs - Druipi Major: +23.4% Drop Rate (PASSIVE):  → ✔
+- _Post Office - +33.3% Drop Rate_
+  - Post Office - Non Predatory Loot Box: +33.3/33.3% Drop Rate:  → ✔
+- _Prayers - +0% Drop Rate_
+  - Prayers - Midas Minded: +88/118% Drop Rate | +312.5/350% Max HP for Monsters CURSE. Equip the prayer to gain its bonus!: 35 → 50
+- _Obols - +98% Drop Rate_
+  - Obols - Personal Obols: +98/172% Drop Rate Note: Includes Rare and Hyper Obols, each rerolled with +1% DR: 98 → 172
+- _Shrines - +113.4% Drop Rate_
+  - (ACTIVE ✔️) Shrines - Clover Shrine: +113.4% Drop Rate: 24 → ∞
+- _Talents - +33.6% Drop Rate_
+  - Special Talent - Boss Battle Spillover: +0.0/62.5% Drop Rate: 0 → 100
+  - Archer Talent - Robbinghood: +33.6/34.1% Drop Rate: 341 → 372
+
+**Info - Character-specific sources of Drop Rate for Autistotle the Voidwalker Character-specific Drop Rate: +1595.05% Total Drop Rate, including account-wide bonuses and multis: x132.24:**
+- _Luck - +106.91% Drop Rate_
+  - Stats - LUK: +106.91% Drop Rate
+- _Cards - +532.0% Drop Rate_
+  - (EQUIPPED ✔️) Bosses n Nightmares- Emperor card: +84/84% Total Drop Rate Note: Place in TOP LEFT card slot and equip Omega Nanochip Lab Chip:  → ✔
+  - (EQUIPPED ✔️) Spirited Valley- Minichief Spirit card: +56/56% Total Drop Rate Note: Place in BOT RIGHT card slot and equip Omega Motherboard Lab Chip:  → ✔
+  - (EQUIPPED ✔️) Bosses n Nightmares- King Doot card: +42/42% Total Drop Rate:  → ✔
+  - (EQUIPPED ✔️) Smolderin' Plateau- Mister Brightside card: +36/42% Total Drop Rate: 6 → 7
+  - (EQUIPPED ✔️) Blunder Hills- Crystal Carrot card: +35/35% Total Drop Rate:  → ✔
+  - (EQUIPPED ✔️) Frostbite Tundra- Bop Box card: +21/24.5% Total Drop Rate: 6 → 7
+  - (EQUIPPED ✔️) Events- Giftmas Blobulyte card: +18/21% Total Drop Rate: 6 → 7
+  - (EQUIPPED ✔️) Yum-Yum Desert- Mimic card: +12/14% Total Drop Rate: 6 → 7
+  - Events- Mr Blueberry card: +0/21% Total Drop Rate: 0 → 7
+  - Legend Talent - Flopping a Full House: Actively equipped cards give 1.75x higher bonuses, and this stacks with Lab chips!:  → ✔
+- _Card Set - +0% Drop Rate_
+  - Card Sets - Bosses n Nightmares: +24/42% Drop Rate Cards until next set level 142/145: 4 → 6
+  - Card Sets - Events: +7/49% Drop Rate Cards until next set level 44/52: 1 → 6
+- _Drop Rate Multi Cards - x1 Drop Rate_
+  - Shimmerfin Deep- Coralcave Guardian card: +0/7% Drop Rate Multi: 0 → 7
+  - Shimmerfin Deep- Mantaray card: +0/7% Drop Rate Multi: 0 → 7
+  - Shimmerfin Deep- Ancientfish card: +0/7% Drop Rate Multi: 0 → 7
+- _Family Bonus - x1 Drop Rate_
+  - Royal Guardian Family Bonus: 0.00/4.56% at Class Level 0: 0 → 800
+- _Hat Rack - +176.7% Drop Rate, +1.5% Drop Rate Multi_
+- _Cape Vine - +11.3% Drop Rate, +11.3% Drop Rate Multi_
+- _Gallery - +439.5% Drop Rate, +0% Drop Rate Multi_
+  - Lab Chips - Silkrode Motherboard +10% Gallery Bonus Multi: 0 → 1
+- _Equipment - +0% Drop Rate, +0% Drop Rate Multi_
+- _Fisticuffs_
+  - Mittens of the Gods: +40% Drop Rate: 0 → 1
+- _Pickaxe_
+  - Destroyer of the Mollo Gomme: +10% Drop Rate: 0 → 1
+- _Hatchet_
+  - Annihilator of the Yggdrasil: +10% Drop Rate: 0 → 1
+- _Rod_
+  - Angler of the Iliunne: +10% Drop Rate: 0 → 1
+- _Net_
+  - Wrangler of the Qoxzul: +10% Drop Rate: 0 → 1
+- _Trap_
+  - Containment of the Zrgyios: +10% Drop Rate: 0 → 1
+- _Skull_
+  - Crystal Skull of Esquire Vnoze: +10% Drop Rate: 0 → 1
+- _Helmet_
+  - Emperor Kabuto: +25% Drop Rate: 0 → 1
+  - Crown of the Gods: +15% Drop Rate: 0 → 1
+  - Skulled Helmet of the Divine: +10% Drop Rate: 0 → 1
+  - Efaunt Helmet: +5% Drop Rate: 0 → 1
+  - 3rd Anniversary Ice Cream Topper (Limited availability): +3% Drop Rate: 0 → 1
+- _Pendant_
+  - Lab Chips - Silkrode Processor Doubles Misc. Bonuses of equipped Pendant: 0 → 1
+  - Chaotic Amarok Pendant: +5% Drop Rate: 0 → 1
+  - Strung Steamy (Limited availability): +3% Drop Rate: 0 → 1
+- _Chest_
+  - Emperor Sokutai Ho: +40% Drop Rate: 0 → 1
+  - Robe of the Gods: +30% Drop Rate: 0 → 1
+- _Legs_
+  - Emperor Zubon: +35% Drop Rate: 0 → 1
+  - Tatters of the Gods: +25% Drop Rate: 0 → 1
+- _Feet_
+  - Emperor Geta: +40% Drop Rate: 0 → 1
+  - Drip of the Gods: +30% Drop Rate: 0 → 1
+  - Devious Slippers of the Divine: +15% Drop Rate: 0 → 1
+- _Attire_
+  - Evergreen Robe (Limited availability): +75% Drop Rate: 0 → 1
+  - Cobalt Robe (Limited availability): +60% Drop Rate: 0 → 1
+- _Keychain_
+  - Lab Chips - Silkrode Software Doubles Misc. Bonuses of (upper) equipped Keychain: 0 → 1
+  - Relic Chain: +0% Drop Rate Relic can roll up to +16% total Drop Rate (+32% if boosted) All other Tier 2 keychains can only roll up to +8% Drop Rate: 0 → 1
+  - Relic Chain: +0% Drop Rate Relic can roll up to +16% total Drop Rate (+32% if boosted) All other Tier 2 keychains can only roll up to +8% Drop Rate: 0 → 1
+- _Gown - x1 Drop Rate_
+- _Golden Food - +0% Drop Rate_
+  - Beanstalk - Golden Food Multi: 17.87x
+- _Star Signs - +33.1% Drop Rate_
+  - Lab Chips - Silkrode Nanochip: 2x Passive Star Sign Bonuses while equipped: 0 → 1
+  - Star Signs - Seraph Cosmos: 1.949/5x Passive Star Sign Bonuses 126/140 summoning levels toward next multi increase.:  → ✔
+  - Star Signs - Pirate Booty: +9.7% Drop Rate (PASSIVE):  → ✔
+  - Star Signs - Druipi Major: +23.4% Drop Rate (PASSIVE):  → ✔
+- _Post Office - +33.3% Drop Rate_
+  - Post Office - Non Predatory Loot Box: +33.3/33.3% Drop Rate:  → ✔
+- _Prayers - +0% Drop Rate_
+  - Prayers - Midas Minded: +88/118% Drop Rate | +312.5/350% Max HP for Monsters CURSE. Equip the prayer to gain its bonus!: 35 → 50
+- _Obols - +98% Drop Rate_
+  - Obols - Personal Obols: +98/172% Drop Rate Note: Includes Rare and Hyper Obols, each rerolled with +1% DR: 98 → 172
+- _Shrines - +113.4% Drop Rate_
+  - (ACTIVE ✔️) Shrines - Clover Shrine: +113.4% Drop Rate: 24 → ∞
+- _Talents - +51.8% Drop Rate_
+  - Special Talent - Boss Battle Spillover: +0.0/62.5% Drop Rate: 0 → 100
+  - Journeyman Talent - Curse Of Mr Looty Booty: +51.8/54.7% Drop Rate: 285 → 357
+
+**Info - Character-specific sources of Drop Rate for Autistomatic the Divine Knight Character-specific Drop Rate: +1541.8% Total Drop Rate, including account-wide bonuses and multis: x131.17:**
+- _Luck - +104.43% Drop Rate_
+  - Stats - LUK: +104.43% Drop Rate
+- _Cards - +532.0% Drop Rate_
+  - (EQUIPPED ✔️) Bosses n Nightmares- Emperor card: +84/84% Total Drop Rate Note: Place in TOP LEFT card slot and equip Omega Nanochip Lab Chip:  → ✔
+  - (EQUIPPED ✔️) Spirited Valley- Minichief Spirit card: +56/56% Total Drop Rate Note: Place in BOT RIGHT card slot and equip Omega Motherboard Lab Chip:  → ✔
+  - (EQUIPPED ✔️) Bosses n Nightmares- King Doot card: +42/42% Total Drop Rate:  → ✔
+  - (EQUIPPED ✔️) Smolderin' Plateau- Mister Brightside card: +36/42% Total Drop Rate: 6 → 7
+  - (EQUIPPED ✔️) Blunder Hills- Crystal Carrot card: +35/35% Total Drop Rate:  → ✔
+  - (EQUIPPED ✔️) Frostbite Tundra- Bop Box card: +21/24.5% Total Drop Rate: 6 → 7
+  - (EQUIPPED ✔️) Events- Giftmas Blobulyte card: +18/21% Total Drop Rate: 6 → 7
+  - (EQUIPPED ✔️) Yum-Yum Desert- Mimic card: +12/14% Total Drop Rate: 6 → 7
+  - Events- Mr Blueberry card: +0/21% Total Drop Rate: 0 → 7
+  - Legend Talent - Flopping a Full House: Actively equipped cards give 1.75x higher bonuses, and this stacks with Lab chips!:  → ✔
+- _Card Set - +0% Drop Rate_
+  - Card Sets - Bosses n Nightmares: +24/42% Drop Rate Cards until next set level 142/145: 4 → 6
+  - Card Sets - Events: +7/49% Drop Rate Cards until next set level 44/52: 1 → 6
+- _Drop Rate Multi Cards - x1 Drop Rate_
+  - Shimmerfin Deep- Coralcave Guardian card: +0/7% Drop Rate Multi: 0 → 7
+  - Shimmerfin Deep- Mantaray card: +0/7% Drop Rate Multi: 0 → 7
+  - Shimmerfin Deep- Ancientfish card: +0/7% Drop Rate Multi: 0 → 7
+- _Family Bonus - x1 Drop Rate_
+  - Royal Guardian Family Bonus: 0.00/4.56% at Class Level 0: 0 → 800
+- _Hat Rack - +176.7% Drop Rate, +1.5% Drop Rate Multi_
+- _Cape Vine - +11.3% Drop Rate, +11.3% Drop Rate Multi_
+- _Gallery - +439.5% Drop Rate, +0% Drop Rate Multi_
+  - Lab Chips - Silkrode Motherboard +10% Gallery Bonus Multi: 0 → 1
+- _Equipment - +0% Drop Rate, +0% Drop Rate Multi_
+- _Spear_
+  - Massive Godbreaker: +20% Drop Rate: 0 → 1
+- _Pickaxe_
+  - Destroyer of the Mollo Gomme: +10% Drop Rate: 0 → 1
+- _Hatchet_
+  - Annihilator of the Yggdrasil: +10% Drop Rate: 0 → 1
+- _Rod_
+  - Angler of the Iliunne: +10% Drop Rate: 0 → 1
+- _Net_
+  - Wrangler of the Qoxzul: +10% Drop Rate: 0 → 1
+- _Trap_
+  - Containment of the Zrgyios: +10% Drop Rate: 0 → 1
+- _Skull_
+  - Crystal Skull of Esquire Vnoze: +10% Drop Rate: 0 → 1
+- _Helmet_
+  - Emperor Kabuto: +25% Drop Rate: 0 → 1
+  - Crown of the Gods: +15% Drop Rate: 0 → 1
+  - Skulled Helmet of the Divine: +10% Drop Rate: 0 → 1
+  - Efaunt Helmet: +5% Drop Rate: 0 → 1
+  - 3rd Anniversary Ice Cream Topper (Limited availability): +3% Drop Rate: 0 → 1
+- _Pendant_
+  - Lab Chips - Silkrode Processor Doubles Misc. Bonuses of equipped Pendant: 0 → 1
+  - Chaotic Amarok Pendant: +5% Drop Rate: 0 → 1
+  - Strung Steamy (Limited availability): +3% Drop Rate: 0 → 1
+- _Chest_
+  - Emperor Sokutai Ho: +40% Drop Rate: 0 → 1
+  - Robe of the Gods: +30% Drop Rate: 0 → 1
+- _Legs_
+  - Emperor Zubon: +35% Drop Rate: 0 → 1
+  - Tatters of the Gods: +25% Drop Rate: 0 → 1
+- _Feet_
+  - Emperor Geta: +40% Drop Rate: 0 → 1
+  - Drip of the Gods: +30% Drop Rate: 0 → 1
+  - Devious Slippers of the Divine: +15% Drop Rate: 0 → 1
+- _Attire_
+  - Evergreen Robe (Limited availability): +75% Drop Rate: 0 → 1
+  - Cobalt Robe (Limited availability): +60% Drop Rate: 0 → 1
+- _Keychain_
+  - Lab Chips - Silkrode Software Doubles Misc. Bonuses of (upper) equipped Keychain: 0 → 1
+  - Relic Chain: +0% Drop Rate Relic can roll up to +16% total Drop Rate (+32% if boosted) All other Tier 2 keychains can only roll up to +8% Drop Rate: 0 → 1
+  - Relic Chain: +0% Drop Rate Relic can roll up to +16% total Drop Rate (+32% if boosted) All other Tier 2 keychains can only roll up to +8% Drop Rate: 0 → 1
+- _Gown - x1 Drop Rate_
+- _Golden Food - +0% Drop Rate_
+  - Beanstalk - Golden Food Multi: 19.18x
+- _Star Signs - +33.1% Drop Rate_
+  - Lab Chips - Silkrode Nanochip: 2x Passive Star Sign Bonuses while equipped: 0 → 1
+  - Star Signs - Seraph Cosmos: 1.949/5x Passive Star Sign Bonuses 126/140 summoning levels toward next multi increase.:  → ✔
+  - Star Signs - Pirate Booty: +9.7% Drop Rate (PASSIVE):  → ✔
+  - Star Signs - Druipi Major: +23.4% Drop Rate (PASSIVE):  → ✔
+- _Post Office - +33.3% Drop Rate_
+  - Post Office - Non Predatory Loot Box: +33.3/33.3% Drop Rate:  → ✔
+- _Prayers - +0% Drop Rate_
+  - Prayers - Midas Minded: +88/118% Drop Rate | +312.5/350% Max HP for Monsters CURSE. Equip the prayer to gain its bonus!: 35 → 50
+- _Obols - +98% Drop Rate_
+  - Obols - Personal Obols: +98/172% Drop Rate Note: Includes Rare and Hyper Obols, each rerolled with +1% DR: 98 → 172
+- _Shrines - +113.4% Drop Rate_
+  - (ACTIVE ✔️) Shrines - Clover Shrine: +113.4% Drop Rate: 24 → ∞
+- _Talents - +0.0% Drop Rate_
+  - Special Talent - Boss Battle Spillover: +0.0/62.5% Drop Rate: 0 → 100
+
+**Info - Character-specific sources of Drop Rate for Autistronaut the Elemental Sorcerer Character-specific Drop Rate: +1541.35% Total Drop Rate, including account-wide bonuses and multis: x131.1:**
+- _Luck - +104.18% Drop Rate_
+  - Stats - LUK: +104.18% Drop Rate
+- _Cards - +532.0% Drop Rate_
+  - (EQUIPPED ✔️) Bosses n Nightmares- Emperor card: +84/84% Total Drop Rate Note: Place in TOP LEFT card slot and equip Omega Nanochip Lab Chip:  → ✔
+  - (EQUIPPED ✔️) Spirited Valley- Minichief Spirit card: +56/56% Total Drop Rate Note: Place in BOT RIGHT card slot and equip Omega Motherboard Lab Chip:  → ✔
+  - (EQUIPPED ✔️) Bosses n Nightmares- King Doot card: +42/42% Total Drop Rate:  → ✔
+  - (EQUIPPED ✔️) Smolderin' Plateau- Mister Brightside card: +36/42% Total Drop Rate: 6 → 7
+  - (EQUIPPED ✔️) Blunder Hills- Crystal Carrot card: +35/35% Total Drop Rate:  → ✔
+  - (EQUIPPED ✔️) Frostbite Tundra- Bop Box card: +21/24.5% Total Drop Rate: 6 → 7
+  - (EQUIPPED ✔️) Events- Giftmas Blobulyte card: +18/21% Total Drop Rate: 6 → 7
+  - (EQUIPPED ✔️) Yum-Yum Desert- Mimic card: +12/14% Total Drop Rate: 6 → 7
+  - Events- Mr Blueberry card: +0/21% Total Drop Rate: 0 → 7
+  - Legend Talent - Flopping a Full House: Actively equipped cards give 1.75x higher bonuses, and this stacks with Lab chips!:  → ✔
+- _Card Set - +0% Drop Rate_
+  - Card Sets - Bosses n Nightmares: +24/42% Drop Rate Cards until next set level 142/145: 4 → 6
+  - Card Sets - Events: +7/49% Drop Rate Cards until next set level 44/52: 1 → 6
+- _Drop Rate Multi Cards - x1 Drop Rate_
+  - Shimmerfin Deep- Coralcave Guardian card: +0/7% Drop Rate Multi: 0 → 7
+  - Shimmerfin Deep- Mantaray card: +0/7% Drop Rate Multi: 0 → 7
+  - Shimmerfin Deep- Ancientfish card: +0/7% Drop Rate Multi: 0 → 7
+- _Family Bonus - x1 Drop Rate_
+  - Royal Guardian Family Bonus: 0.00/4.56% at Class Level 0: 0 → 800
+- _Hat Rack - +176.7% Drop Rate, +1.5% Drop Rate Multi_
+- _Cape Vine - +11.3% Drop Rate, +11.3% Drop Rate Multi_
+- _Gallery - +439.5% Drop Rate, +0% Drop Rate Multi_
+  - Lab Chips - Silkrode Motherboard +10% Gallery Bonus Multi: 0 → 1
+- _Equipment - +0% Drop Rate, +0% Drop Rate Multi_
+- _Wand_
+  - Magnifique Godcaster: +20% Drop Rate: 0 → 1
+- _Pickaxe_
+  - Destroyer of the Mollo Gomme: +10% Drop Rate: 0 → 1
+- _Hatchet_
+  - Annihilator of the Yggdrasil: +10% Drop Rate: 0 → 1
+- _Rod_
+  - Angler of the Iliunne: +10% Drop Rate: 0 → 1
+- _Net_
+  - Wrangler of the Qoxzul: +10% Drop Rate: 0 → 1
+- _Trap_
+  - Containment of the Zrgyios: +10% Drop Rate: 0 → 1
+- _Skull_
+  - Crystal Skull of Esquire Vnoze: +10% Drop Rate: 0 → 1
+- _Helmet_
+  - Emperor Kabuto: +25% Drop Rate: 0 → 1
+  - Crown of the Gods: +15% Drop Rate: 0 → 1
+  - Skulled Helmet of the Divine: +10% Drop Rate: 0 → 1
+  - Efaunt Helmet: +5% Drop Rate: 0 → 1
+  - 3rd Anniversary Ice Cream Topper (Limited availability): +3% Drop Rate: 0 → 1
+- _Pendant_
+  - Lab Chips - Silkrode Processor Doubles Misc. Bonuses of equipped Pendant: 0 → 1
+  - Chaotic Amarok Pendant: +5% Drop Rate: 0 → 1
+  - Strung Steamy (Limited availability): +3% Drop Rate: 0 → 1
+- _Chest_
+  - Emperor Sokutai Ho: +40% Drop Rate: 0 → 1
+  - Robe of the Gods: +30% Drop Rate: 0 → 1
+- _Legs_
+  - Emperor Zubon: +35% Drop Rate: 0 → 1
+  - Tatters of the Gods: +25% Drop Rate: 0 → 1
+- _Feet_
+  - Emperor Geta: +40% Drop Rate: 0 → 1
+  - Drip of the Gods: +30% Drop Rate: 0 → 1
+  - Devious Slippers of the Divine: +15% Drop Rate: 0 → 1
+- _Attire_
+  - Evergreen Robe (Limited availability): +75% Drop Rate: 0 → 1
+  - Cobalt Robe (Limited availability): +60% Drop Rate: 0 → 1
+- _Keychain_
+  - Lab Chips - Silkrode Software Doubles Misc. Bonuses of (upper) equipped Keychain: 0 → 1
+  - Relic Chain: +0% Drop Rate Relic can roll up to +16% total Drop Rate (+32% if boosted) All other Tier 2 keychains can only roll up to +8% Drop Rate: 0 → 1
+  - Relic Chain: +0% Drop Rate Relic can roll up to +16% total Drop Rate (+32% if boosted) All other Tier 2 keychains can only roll up to +8% Drop Rate: 0 → 1
+- _Gown - x1 Drop Rate_
+- _Golden Food - +0% Drop Rate_
+  - Beanstalk - Golden Food Multi: 17.87x
+- _Star Signs - +33.1% Drop Rate_
+  - Lab Chips - Silkrode Nanochip: 2x Passive Star Sign Bonuses while equipped: 0 → 1
+  - Star Signs - Seraph Cosmos: 1.949/5x Passive Star Sign Bonuses 126/140 summoning levels toward next multi increase.:  → ✔
+  - Star Signs - Pirate Booty: +9.7% Drop Rate (PASSIVE):  → ✔
+  - Star Signs - Druipi Major: +23.4% Drop Rate (PASSIVE):  → ✔
+- _Post Office - +33.3% Drop Rate_
+  - Post Office - Non Predatory Loot Box: +33.3/33.3% Drop Rate:  → ✔
+- _Prayers - +0% Drop Rate_
+  - Prayers - Midas Minded: +88/118% Drop Rate | +312.5/350% Max HP for Monsters CURSE. Equip the prayer to gain its bonus!: 35 → 50
+- _Obols - +98% Drop Rate_
+  - Obols - Personal Obols: +98/172% Drop Rate Note: Includes Rare and Hyper Obols, each rerolled with +1% DR: 98 → 172
+- _Shrines - +113.4% Drop Rate_
+  - (ACTIVE ✔️) Shrines - Clover Shrine: +113.4% Drop Rate: 24 → ∞
+- _Talents - +0.0% Drop Rate_
+  - Special Talent - Boss Battle Spillover: +0.0/62.5% Drop Rate: 0 → 100
+
+**Info - Character-specific sources of Drop Rate for Autistopher the Death Bringer Character-specific Drop Rate: +1559.17% Total Drop Rate, including account-wide bonuses and multis: x131.48:**
+- _Luck - +102.29% Drop Rate_
+  - Stats - LUK: +102.29% Drop Rate
+- _Cards - +532.0% Drop Rate_
+  - (EQUIPPED ✔️) Bosses n Nightmares- Emperor card: +84/84% Total Drop Rate Note: Place in TOP LEFT card slot and equip Omega Nanochip Lab Chip:  → ✔
+  - (EQUIPPED ✔️) Spirited Valley- Minichief Spirit card: +56/56% Total Drop Rate Note: Place in BOT RIGHT card slot and equip Omega Motherboard Lab Chip:  → ✔
+  - (EQUIPPED ✔️) Bosses n Nightmares- King Doot card: +42/42% Total Drop Rate:  → ✔
+  - (EQUIPPED ✔️) Smolderin' Plateau- Mister Brightside card: +36/42% Total Drop Rate: 6 → 7
+  - (EQUIPPED ✔️) Blunder Hills- Crystal Carrot card: +35/35% Total Drop Rate:  → ✔
+  - (EQUIPPED ✔️) Frostbite Tundra- Bop Box card: +21/24.5% Total Drop Rate: 6 → 7
+  - (EQUIPPED ✔️) Events- Giftmas Blobulyte card: +18/21% Total Drop Rate: 6 → 7
+  - (EQUIPPED ✔️) Yum-Yum Desert- Mimic card: +12/14% Total Drop Rate: 6 → 7
+  - Events- Mr Blueberry card: +0/21% Total Drop Rate: 0 → 7
+  - Legend Talent - Flopping a Full House: Actively equipped cards give 1.75x higher bonuses, and this stacks with Lab chips!:  → ✔
+- _Card Set - +0% Drop Rate_
+  - Card Sets - Bosses n Nightmares: +24/42% Drop Rate Cards until next set level 142/145: 4 → 6
+  - Card Sets - Events: +7/49% Drop Rate Cards until next set level 44/52: 1 → 6
+- _Drop Rate Multi Cards - x1 Drop Rate_
+  - Shimmerfin Deep- Coralcave Guardian card: +0/7% Drop Rate Multi: 0 → 7
+  - Shimmerfin Deep- Mantaray card: +0/7% Drop Rate Multi: 0 → 7
+  - Shimmerfin Deep- Ancientfish card: +0/7% Drop Rate Multi: 0 → 7
+- _Family Bonus - x1 Drop Rate_
+  - Royal Guardian Family Bonus: 0.00/4.56% at Class Level 0: 0 → 800
+- _Hat Rack - +176.7% Drop Rate, +1.5% Drop Rate Multi_
+- _Cape Vine - +11.3% Drop Rate, +11.3% Drop Rate Multi_
+- _Gallery - +439.5% Drop Rate, +0% Drop Rate Multi_
+  - Lab Chips - Silkrode Motherboard +10% Gallery Bonus Multi: 0 → 1
+- _Equipment - +20% Drop Rate, +0% Drop Rate Multi_
+- _Spear_
+  - Massive Godbreaker: +20% Drop Rate:  → ✔
+- _Pickaxe_
+  - Destroyer of the Mollo Gomme: +10% Drop Rate: 0 → 1
+- _Hatchet_
+  - Annihilator of the Yggdrasil: +10% Drop Rate: 0 → 1
+- _Rod_
+  - Angler of the Iliunne: +10% Drop Rate: 0 → 1
+- _Net_
+  - Wrangler of the Qoxzul: +10% Drop Rate: 0 → 1
+- _Trap_
+  - Containment of the Zrgyios: +10% Drop Rate: 0 → 1
+- _Skull_
+  - Crystal Skull of Esquire Vnoze: +10% Drop Rate: 0 → 1
+- _Helmet_
+  - Emperor Kabuto: +25% Drop Rate: 0 → 1
+  - Crown of the Gods: +15% Drop Rate: 0 → 1
+  - Skulled Helmet of the Divine: +10% Drop Rate: 0 → 1
+  - Efaunt Helmet: +5% Drop Rate: 0 → 1
+  - 3rd Anniversary Ice Cream Topper (Limited availability): +3% Drop Rate: 0 → 1
+- _Pendant_
+  - Lab Chips - Silkrode Processor Doubles Misc. Bonuses of equipped Pendant: 0 → 1
+  - Chaotic Amarok Pendant: +5% Drop Rate: 0 → 1
+  - Strung Steamy (Limited availability): +3% Drop Rate: 0 → 1
+- _Chest_
+  - Emperor Sokutai Ho: +40% Drop Rate: 0 → 1
+  - Robe of the Gods: +30% Drop Rate: 0 → 1
+- _Legs_
+  - Emperor Zubon: +35% Drop Rate: 0 → 1
+  - Tatters of the Gods: +25% Drop Rate: 0 → 1
+- _Feet_
+  - Emperor Geta: +40% Drop Rate: 0 → 1
+  - Drip of the Gods: +30% Drop Rate: 0 → 1
+  - Devious Slippers of the Divine: +15% Drop Rate: 0 → 1
+- _Attire_
+  - Evergreen Robe (Limited availability): +75% Drop Rate: 0 → 1
+  - Cobalt Robe (Limited availability): +60% Drop Rate: 0 → 1
+- _Keychain_
+  - Lab Chips - Silkrode Software Doubles Misc. Bonuses of (upper) equipped Keychain: 0 → 1
+  - Relic Chain: +0% Drop Rate Relic can roll up to +16% total Drop Rate (+32% if boosted) All other Tier 2 keychains can only roll up to +8% Drop Rate: 0 → 1
+  - Relic Chain: +0% Drop Rate Relic can roll up to +16% total Drop Rate (+32% if boosted) All other Tier 2 keychains can only roll up to +8% Drop Rate: 0 → 1
+- _Gown - x1 Drop Rate_
+- _Golden Food - +0% Drop Rate_
+  - Beanstalk - Golden Food Multi: 19.2x
+- _Star Signs - +33.1% Drop Rate_
+  - Lab Chips - Silkrode Nanochip: 2x Passive Star Sign Bonuses while equipped: 0 → 1
+  - Star Signs - Seraph Cosmos: 1.949/5x Passive Star Sign Bonuses 126/140 summoning levels toward next multi increase.:  → ✔
+  - Star Signs - Pirate Booty: +9.7% Drop Rate (PASSIVE):  → ✔
+  - Star Signs - Druipi Major: +23.4% Drop Rate (PASSIVE):  → ✔
+- _Post Office - +33.3% Drop Rate_
+  - Post Office - Non Predatory Loot Box: +33.3/33.3% Drop Rate:  → ✔
+- _Prayers - +0% Drop Rate_
+  - Prayers - Midas Minded: +88/118% Drop Rate | +312.5/350% Max HP for Monsters CURSE. Equip the prayer to gain its bonus!: 35 → 50
+- _Obols - +98% Drop Rate_
+  - Obols - Personal Obols: +98/172% Drop Rate Note: Includes Rare and Hyper Obols, each rerolled with +1% DR: 98 → 172
+- _Shrines - +113.4% Drop Rate_
+  - (ACTIVE ✔️) Shrines - Clover Shrine: +113.4% Drop Rate: 24 → ∞
+- _Talents - +0.0% Drop Rate_
+  - Special Talent - Boss Battle Spillover: +0.0/62.5% Drop Rate: 0 → 100
+
+**Info - Character-specific sources of Drop Rate for Autistachio the Beginner Character-specific Drop Rate: +1028.48% Total Drop Rate, including account-wide bonuses and multis: x117.35:**
+- _Luck - +100.2% Drop Rate_
+  - Stats - LUK: +100.2% Drop Rate
+- _Cards - +0.0% Drop Rate_
+  - Bosses n Nightmares- Emperor card: +84/84% Total Drop Rate Note: Place in TOP LEFT card slot and equip Omega Nanochip Lab Chip:  → ✔
+  - Spirited Valley- Minichief Spirit card: +56/56% Total Drop Rate Note: Place in BOT RIGHT card slot and equip Omega Motherboard Lab Chip:  → ✔
+  - Bosses n Nightmares- King Doot card: +42/42% Total Drop Rate:  → ✔
+  - Smolderin' Plateau- Mister Brightside card: +36/42% Total Drop Rate: 6 → 7
+  - Blunder Hills- Crystal Carrot card: +35/35% Total Drop Rate:  → ✔
+  - Frostbite Tundra- Bop Box card: +21/24.5% Total Drop Rate: 6 → 7
+  - Events- Giftmas Blobulyte card: +18/21% Total Drop Rate: 6 → 7
+  - Yum-Yum Desert- Mimic card: +12/14% Total Drop Rate: 6 → 7
+  - Events- Mr Blueberry card: +0/21% Total Drop Rate: 0 → 7
+  - Legend Talent - Flopping a Full House: Actively equipped cards give 1.75x higher bonuses, and this stacks with Lab chips!:  → ✔
+- _Card Set - +0% Drop Rate_
+  - Card Sets - Bosses n Nightmares: +24/42% Drop Rate Cards until next set level 142/145: 4 → 6
+  - Card Sets - Events: +7/49% Drop Rate Cards until next set level 44/52: 1 → 6
+- _Drop Rate Multi Cards - x1 Drop Rate_
+  - Shimmerfin Deep- Coralcave Guardian card: +0/7% Drop Rate Multi: 0 → 7
+  - Shimmerfin Deep- Mantaray card: +0/7% Drop Rate Multi: 0 → 7
+  - Shimmerfin Deep- Ancientfish card: +0/7% Drop Rate Multi: 0 → 7
+- _Family Bonus - x1 Drop Rate_
+  - Royal Guardian Family Bonus: 0.00/4.56% at Class Level 0: 0 → 800
+- _Hat Rack - +176.7% Drop Rate, +1.5% Drop Rate Multi_
+- _Cape Vine - +11.3% Drop Rate, +11.3% Drop Rate Multi_
+- _Gallery - +439.5% Drop Rate, +0% Drop Rate Multi_
+  - Lab Chips - Silkrode Motherboard +10% Gallery Bonus Multi: 0 → 1
+- _Equipment - +25% Drop Rate, +0% Drop Rate Multi_
+- _Fisticuffs_
+  - Mittens of the Gods: +40% Drop Rate: 0 → 1
+- _Pickaxe_
+  - Destroyer of the Mollo Gomme: +10% Drop Rate: 0 → 1
+- _Hatchet_
+  - Annihilator of the Yggdrasil: +10% Drop Rate: 0 → 1
+- _Rod_
+  - Angler of the Iliunne: +10% Drop Rate: 0 → 1
+- _Net_
+  - Wrangler of the Qoxzul: +10% Drop Rate: 0 → 1
+- _Trap_
+  - Containment of the Zrgyios: +10% Drop Rate: 0 → 1
+- _Skull_
+  - Crystal Skull of Esquire Vnoze: +10% Drop Rate: 0 → 1
+- _Helmet_
+  - Emperor Kabuto: +25% Drop Rate: 0 → 1
+  - Crown of the Gods: +15% Drop Rate: 0 → 1
+  - Skulled Helmet of the Divine: +10% Drop Rate:  → ✔
+- _Pendant_
+  - Lab Chips - Silkrode Processor Doubles Misc. Bonuses of equipped Pendant: 0 → 1
+  - Chaotic Amarok Pendant: +5% Drop Rate: 0 → 1
+  - Strung Steamy (Limited availability): +3% Drop Rate: 0 → 1
+- _Chest_
+  - Emperor Sokutai Ho: +40% Drop Rate: 0 → 1
+  - Robe of the Gods: +30% Drop Rate: 0 → 1
+- _Legs_
+  - Emperor Zubon: +35% Drop Rate: 0 → 1
+  - Tatters of the Gods: +25% Drop Rate: 0 → 1
+- _Feet_
+  - Emperor Geta: +40% Drop Rate: 0 → 1
+  - Drip of the Gods: +30% Drop Rate: 0 → 1
+  - Devious Slippers of the Divine: +15% Drop Rate:  → ✔
+- _Attire_
+  - Evergreen Robe (Limited availability): +75% Drop Rate: 0 → 1
+  - Cobalt Robe (Limited availability): +60% Drop Rate: 0 → 1
+- _Keychain_
+  - Lab Chips - Silkrode Software Doubles Misc. Bonuses of (upper) equipped Keychain: 0 → 1
+  - Relic Chain: +0% Drop Rate Relic can roll up to +16% total Drop Rate (+32% if boosted) All other Tier 2 keychains can only roll up to +8% Drop Rate: 0 → 1
+  - Relic Chain: +0% Drop Rate Relic can roll up to +16% total Drop Rate (+32% if boosted) All other Tier 2 keychains can only roll up to +8% Drop Rate: 0 → 1
+- _Gown - x1 Drop Rate_
+- _Golden Food - +0% Drop Rate_
+  - Beanstalk - Golden Food Multi: 17.87x
+- _Star Signs - +33.1% Drop Rate_
+  - Lab Chips - Silkrode Nanochip: 2x Passive Star Sign Bonuses while equipped: 0 → 1
+  - Star Signs - Seraph Cosmos: 1.949/5x Passive Star Sign Bonuses 126/140 summoning levels toward next multi increase.:  → ✔
+  - Star Signs - Pirate Booty: +9.7% Drop Rate (PASSIVE):  → ✔
+  - Star Signs - Druipi Major: +23.4% Drop Rate (PASSIVE):  → ✔
+- _Post Office - +33.3% Drop Rate_
+  - Post Office - Non Predatory Loot Box: +33.3/33.3% Drop Rate:  → ✔
+- _Prayers - +0% Drop Rate_
+  - Prayers - Midas Minded: +88/118% Drop Rate | +312.5/350% Max HP for Monsters CURSE. Equip the prayer to gain its bonus!: 35 → 50
+- _Obols - +98% Drop Rate_
+  - Obols - Personal Obols: +98/172% Drop Rate Note: Includes Rare and Hyper Obols, each rerolled with +1% DR: 98 → 172
+- _Shrines - +113.4% Drop Rate_
+  - (ACTIVE ✔️) Shrines - Clover Shrine: +113.4% Drop Rate: 24 → ∞
+- _Talents - +0.0% Drop Rate_
+  - Special Talent - Boss Battle Spillover: +0.0/62.5% Drop Rate: 0 → 100
+
+
+## Best Achievements tier met: 1/4 Early W7
+**Tier 3 - Complete achievements for EZ Access:**
+- _To reach Tier 4_
+  - W6 Doctor Repellant: W6 Shop: 0 → 10000
+
+**Tier 1 - Complete achievements for Monster Respawn:**
+- _To reach Tier 2_
+  - W1 Two-Time Savior: 5% Mob Respawn in W1: 1 → 2
+- _To reach Tier 4_
+  - W2 Two Desserts!: 5% Mob Respawn in W2: 1 → 2
+
+**Tier 2 - Complete achievements for Other Nice Rewards:**
+- _To reach Tier 3_
+  - W5 Legendary Wormhole: +10% Divinity Points: 0 → IDK
+  - W5 Maroon Warship: +1 Level to all talents: 256 → 300
+  - W5 Sneaky Stealing: 25% Shop Capacity: 0 → IDK
+- _To reach Tier 4_
+  - W5 Perfect Trade Deal: +1 Treasure per Chest: 0 → IDK
+
+
+## You have 424 hours (17.67 days) of guaranteed candy.
+
+## You have no variable candy .
+
+## Collect more space for your bank and inventories:
+**Info - Collect more inventory space:**
+- _Account Wide: 32/40 Inventory Slots for all characters_
+  - Base: 16/16 slots:  → ✔
+  - Autoloot Bundle: 5/5 slots:  → ✔
+  - Event Shop : Secret Pouch: 3/3 slots:  → ✔
+  - 4th Anniversary Bag (Limited Availability): 0/8 slots: 0 → 1
+  - Eternal Hunter Bundle: 8/8 slots:  → ✔
+- _Autiszemo the Death Bringer: 89/113 usable Inventory slots_
+  - Inventory Bag D: 2 slots (Quest): 0 → 1
+  - Inventory Bag H: 2 slots (Quest): 0 → 1
+  - Peeper Pouch: 3 slots (Crafted): 0 → 1
+  - Loot Luggage: 1 slots (Vendor): 0 → 1
+- _Autistocat the Arcane Cultist: 88/113 usable Inventory slots_
+  - Inventory Bag D: 2 slots (Quest): 0 → 1
+  - Inventory Bag H: 2 slots (Quest): 0 → 1
+  - Peeper Pouch: 3 slots (Crafted): 0 → 1
+  - Rucksack Of Riches: 1 slots (Vendor): 0 → 1
+  - Loot Luggage: 1 slots (Vendor): 0 → 1
+- _Autisticles the Siege Breaker: 95/113 usable Inventory slots_
+  - Rucksack Of Riches: 1 slots (Vendor): 0 → 1
+  - Loot Luggage: 1 slots (Vendor): 0 → 1
+- _Autistastic the Divine Knight: 92/113 usable Inventory slots_
+  - Inventory Bag D: 2 slots (Quest): 0 → 1
+  - Inventory Bag H: 2 slots (Quest): 0 → 1
+  - Loot Luggage: 1 slots (Vendor): 0 → 1
+- _Autistabish the Elemental Sorcerer: 88/113 usable Inventory slots_
+  - Inventory Bag D: 2 slots (Quest): 0 → 1
+  - Inventory Bag H: 2 slots (Quest): 0 → 1
+  - Peeper Pouch: 3 slots (Crafted): 0 → 1
+  - Rucksack Of Riches: 1 slots (Vendor): 0 → 1
+  - Loot Luggage: 1 slots (Vendor): 0 → 1
+- _Autistacular the Wind Walker: 88/113 usable Inventory slots_
+  - Inventory Bag D: 2 slots (Quest): 0 → 1
+  - Inventory Bag H: 2 slots (Quest): 0 → 1
+  - Peeper Pouch: 3 slots (Crafted): 0 → 1
+  - Rucksack Of Riches: 1 slots (Vendor): 0 → 1
+  - Loot Luggage: 1 slots (Vendor): 0 → 1
+- _Autistotle the Voidwalker: 87/113 usable Inventory slots_
+  - Inventory Bag D: 2 slots (Quest): 0 → 1
+  - Inventory Bag H: 2 slots (Quest): 0 → 1
+  - Peeper Pouch: 3 slots (Crafted): 0 → 1
+  - Treasure Totebag: 1 slots (Vendor): 0 → 1
+  - Rucksack Of Riches: 1 slots (Vendor): 0 → 1
+  - Loot Luggage: 1 slots (Vendor): 0 → 1
+- _Autistomatic the Divine Knight: 86/113 usable Inventory slots_
+  - Inventory Bag D: 2 slots (Quest): 0 → 1
+  - Inventory Bag H: 2 slots (Quest): 0 → 1
+  - Sack Of Success: 2 slots (Vendor): 0 → 1
+  - Peeper Pouch: 3 slots (Crafted): 0 → 1
+  - Rucksack Of Riches: 1 slots (Vendor): 0 → 1
+  - Loot Luggage: 1 slots (Vendor): 0 → 1
+- _Autistronaut the Elemental Sorcerer: 89/113 usable Inventory slots_
+  - Inventory Bag D: 2 slots (Quest): 0 → 1
+  - Inventory Bag G: 2 slots (Dropped): 0 → 1
+  - Inventory Bag H: 2 slots (Quest): 0 → 1
+  - Bummo Bag: 1 slots (Vendor): 0 → 1
+  - Loot Luggage: 1 slots (Vendor): 0 → 1
+- _Autistopher the Death Bringer: 85/113 usable Inventory slots_
+  - Inventory Bag D: 2 slots (Quest): 0 → 1
+  - Inventory Bag G: 2 slots (Dropped): 0 → 1
+  - Inventory Bag H: 2 slots (Quest): 0 → 1
+  - Bummo Bag: 1 slots (Vendor): 0 → 1
+  - Peeper Pouch: 3 slots (Crafted): 0 → 1
+  - Rucksack Of Riches: 1 slots (Vendor): 0 → 1
+  - Loot Luggage: 1 slots (Vendor): 0 → 1
+- _Autistachio the Beginner: 79/113 usable Inventory slots_
+  - Inventory Bag D: 2 slots (Quest): 0 → 1
+  - Inventory Bag G: 2 slots (Dropped): 0 → 1
+  - Inventory Bag H: 2 slots (Quest): 0 → 1
+  - Blunderbag: 4 slots (Crafted): 0 → 1
+  - Sandy Satchel: 4 slots (Crafted): 0 → 1
+  - Sack Of Success: 2 slots (Vendor): 0 → 1
+  - Treasure Totebag: 1 slots (Vendor): 0 → 1
+  - Loot Luggage: 1 slots (Vendor): 0 → 1
+
+**Info - Collect 87 more storage slots for your bank:**
+- _Other Bonuses: 270/298 slots_
+  - Event Shop - Storage Chest: 12 slots: 0 → 1
+  - Event Shop - Storage Vault: 16 slots: 0 → 1
+- _Store Chests: 288/347 slots_
+  - Storage Chest 29: 5 slots (Vendor): 0 → 1
+  - Storage Chest 30: 6 slots (Vendor): 0 → 1
+  - Holiday Chest: 16 slots (Limited Availability): 0 → 1
+  - Valenslime Chest: 16 slots (Limited Availability): 0 → 1
+  - Buried Treasure Chest: 16 slots (Limited Availability): 0 → 1
+
+
+## Bought 269/406 Recommended Permanent/Non-Gamba Gem Shop purchases
+**Info - A:**
+  - Conjuror Pts (Caverns): 0 → 1
+
+**Info - B:**
+  - Conjuror Pts (Caverns): 0 → 3
+  - More Coral (W7): 5 → 10
+
+**Info - C:**
+  - Conjuror Pts (Caverns): 0 → 6
+
+**Info - D:**
+  - Conjuror Pts (Caverns): 0 → 12
+  - Opal (Caverns): 0 → 8
+
+**Info - Practical Max:**
+  - Conjuror Pts (Caverns): 0 → 12
+  - Opal (Caverns): 0 → 20
+
+**Info - True Max:**
+  - Card Presets (Inventory and Storage): 3 → 5
+  - Daily Teleports (Dailies N' Resets): 0 → 10
+  - Daily Minigame Plays (Dailies N' Resets): 0 → 4
+  - Weekly Dungeon Boosters (Goods and Services): 0 → 11
+  - Obol Storage Space (W1&2): 2 → 12
+  - Prayer Slots (W3): 0 → 4
+  - Cog Inventory Space (W3): 10 → 20
+  - Mob Storage (W4): 3 → 12
+  - Conjuror Pts (Caverns): 0 → 12
+  - Opal (Caverns): 0 → 60
+
+**Info - Limited Shop purchases:**
+  - Dragonic Liquid Cauldron (Limited Specials): 1 → 4
+  - Equinox Pingy (Limited Specials): 0 → ∞
+  - Rupie Slug (Limited Specials): 0 → ∞
+  - Exalted Stamps (Limited Specials): 0 → ∞
+  - Lifetime Tickets (Limited Specials): 0 → ∞
+  - Dune Killer Ring (W2): 1 → 22
+  - Tundra Killer Ring (W3): 0 → 22
+  - Nebula Killer Ring (W4): 0 → 22
+  - Magma Killer Ring (W5): 0 → 22
+  - Spirit Killer Ring (W6): 1 → 22
+  - Deathbringer Hood of Death:  → ✔
+  - Windwalker Hood:  → ✔
+
+
+## You already missed 1, already obtained 3, and can still obtain 10 missable quest item Greenstacks. Be sure NOT to turn in their quests until GStacking them Practical Max
+**Tier 0 - Still obtainable:**
+  - Claiming Cashe- Goldric: Only Winners have Portraits: 0% → 100%
+  - Ketchup Bottle- Picnic Stowaway: Beating Up Frogs for some Sauce: 0% → 100%
+  - Monster Rating- XxX_Cattleprod_XxX: Ok, NOW it's Peak Gaming!: 6% → 100%
+  - Employment Statistics- TP Pete: The Rats are to Blame!: 0% → 100%
+  - Casual Confidante- Goldric: Only Winners have Portraits: 0% → 100%
+  - Mustard Bottle- Picnic Stowaway: Beating Up Frogs for some Sauce: 0% → 100%
+  - Loomi's Room Key- Loominadi: Rhyming is Key!: 0% → 100%
+  - Triumphant Treason- Goldric: Only Winners have Portraits: 0% → 100%
+  - Time Thingy- Funguy: Partycrastination: 0% → 100%
+  - Strange Rock- Stiltzcho: No Stone Unturned: 0% → 100%
+
+**Info - Already missed:**
+  - Dog Bone- Dog Bone: Why he Die???: 0% → 
+
+
+## You currently have 165 out of max (realistic) 452 GStacks. Equinox Dream 29 requires 200. Aim for items up through Difficulty Group 10! Groups 11-14 are optional without much extra benefit to collecting than +1 GStack. Early W7
+**Tier 2 - Collect Greenstacks to complete Equinox Dreams:**
+- _To reach Tier 3_
+  - Collect 200 Greenstacks: 165 → 200
+  - Turn in Equinox Dream 29: 0 → 1
+- _To reach Optional Tier 4_
+  - Collect 250 Greenstacks: 165 → 250
+- _To reach Optional Tier 5_
+  - Collect 300 Greenstacks: 165 → 300
+- _To reach Optional Tier 6_
+  - Collect 350 Greenstacks: 165 → 350
+- _To reach Optional Tier 7_
+  - Collect 400 Greenstacks: 165 → 400
+- _To reach Optional Tier 8_
+  - Collect 452 Greenstacks: 165 → 452
+
+**Info - Timegated Item recommendations:**
+- _Vendor Shops_
+  - Potent Strength Potion (W4 Town): 39% → 100%
+  - Potent Speed Potion (W4 Town): 36% → 100%
+  - Potent EXP Potion (W4 Town): 28% → 100%
+  - Yeti Ham (W3 Town): 23% → 100%
+  - Potent Life Potion (W4 Town): 17% → 100%
+  - Average Life Potion (W2 Town): 11% → 100%
+  - Saucy Weiner (W2 Town): 7% → 100%
+  - Golden Dubloon (W2 Town): 5% → 100%
+  - Decent Speed Potion (W3 Town): 5% → 100%
+  - Sheepie Dairy (W3 Town): 3% → 100%
+  - Cue Tape (W1 Town): 2% → 100%
+  - Magma Barrel (W5 Town): 0% → 100%
+  - Plasma Barrel (W6 Town): 0% → 100%
+  - Saltwater Taffy (W7 Town): 0% → 100%
+  - Sugar Cookie (W7 Town): 0% → 100%
+- _Other Skilling Resources_
+  - Spontaneity Salts: 24% → 100%
+  - Dioxide Synthesis: 9% → 100%
+  - Explosive Salts: 4% → 100%
+  - Purple Salt: 1% → 100%
+  - Nullo Salt: 0% → 100%
+
+**Info - Difficulty Group 3 Item recommendations:**
+- _Base Monster Materials_
+  - Glublin Ear: 77% → 100%
+- _Printable Skilling Resources_
+  - Dreadlo Ore: 0% → 100%
+
+**Info - Difficulty Group 4 Item recommendations:**
+- _Vendor Shops_
+  - Potent Strength Potion (W4 Town): 39% → 100%
+  - Potent Speed Potion (W4 Town): 36% → 100%
+  - Potent EXP Potion (W4 Town): 28% → 100%
+  - Potent Life Potion (W4 Town): 17% → 100%
+
+**Info - Difficulty Group 5 Item recommendations:**
+- _Other Skilling Resources_
+  - Dune Soul: 83% → 100%
+  - Chain Link: 0% → 100%
+  - Leather Hide: 0% → 100%
+  - Helmet Upgrade Stone I: 0% → 100%
+
+**Info - Difficulty Group 6 Item recommendations:**
+- _Base Monster Materials_
+  - Snow Ball: 56% → 100%
+- _Other Skilling Resources_
+  - Rooted Soul: 30% → 100%
+  - Lugi Bracket: 4% → 100%
+  - Pinion Spur: 0% → 100%
+  - Amarok Slab: 0% → 100%
+
+**Info - Difficulty Group 7 Item recommendations:**
+- _Crystal Enemy Drops_
+  - Average Strength Potion: 62% → 100%
+  - Small Mana Potion: 45% → 100%
+- _Other Skilling Resources_
+  - Frigid Soul: 58% → 100%
+  - Purple Screw: 0% → 100%
+  - Owlio: 0% → 100%
+
+**Info - Difficulty Group 8 Item recommendations:**
+- _Other Skilling Resources_
+  - Pingy: 24% → 100%
+  - Squishy Soul: 13% → 100%
+  - Bunny: 8% → 100%
+  - Thingymabob: 5% → 100%
+
+**Info - Difficulty Group 9 Item recommendations:**
+- _Crystal Enemy Drops_
+  - Mountain Bread: 99% → 100%
+  - Average EXP Potion: 16% → 100%
+- _Other Skilling Resources_
+  - Dung Beat: 14% → 100%
+  - Oozie Soul: 6% → 100%
+  - Tangled Cords: 0% → 100%
+  - PVC Pipe: 0% → 100%
+  - Honker: 0% → 100%
+  - Bolt Cutters: 0% → 100%
+  - Woodular Circle: 0% → 100%
+
+**Info - Difficulty Group 10 Item recommendations:**
+- _Crystal Enemy Drops_
+  - Arctic Leaf: 76% → 100%
+  - Potent Mana Potion: 74% → 100%
+- _Other Skilling Resources_
+  - Platinum Bar: 48% → 100%
+  - Dementia Bar: 5% → 100%
+  - Breezy Soul: 2% → 100%
+  - Buttered Toasted Butter: 2% → 100%
+  - Void Bar: 0% → 100%
+  - Icing Ironbite: 0% → 100%
+  - Slurpin Herm: 0% → 100%
+  - Bullet: 0% → 100%
+  - FMJ Bullet: 0% → 100%
+- _Vendor Shops_
+  - Magma Barrel (W5 Town): 0% → 100%
+  - Plasma Barrel (W6 Town): 0% → 100%
+
+**Info - Difficulty Group 11 Item recommendations:**
+- _Crystal Enemy Drops_
+  - Small Strength Potion: 41% → 100%
+- _Other Skilling Resources_
+  - Godshard Bar: 16% → 100%
+  - Starfire Bar: 7% → 100%
+  - Dreadlo Bar: 6% → 100%
+  - Lustre Bar: 1% → 100%
+  - Marble Bar: 1% → 100%
+  - Tuttle: 0% → 100%
+- _Rare Drops_
+  - Equinox Mirror: 31% → 100%
+  - Hot Dog: 22% → 100%
+  - Cheezy Pizza: 20% → 100%
+
+**Info - Difficulty Group 12 Item recommendations:**
+- _Base Monster Materials_
+  - Bonemeal: 40% → 100%
+  - Eye of Koi: 16% → 100%
+  - Fishfork: 6% → 100%
+  - Scaled Fragment: 5% → 100%
+  - Plastic Litter: 5% → 100%
+  - Earl Tail: 4% → 100%
+  - Cracked Shell: 2% → 100%
+  - Pufferflesh: 2% → 100%
+  - Equinox Flesh: 1% → 100%
+  - Bubble N Chains: 1% → 100%
+  - Doodlefins: 0% → 100%
+  - Demonflesh: 0% → 100%
+  - Crabclaw: 0% → 100%
+  - Guardian Mace: 0% → 100%
+  - Pirate Emblem I: 0% → 100%
+  - Caviar: 0% → 100%
+  - Jelly Cube: 0% → 100%
+  - Tuft of Kelp: 0% → 100%
+  - Mantacakes: 0% → 100%
+  - Glowfish Tail: 0% → 100%
+  - Ancient Scales: 0% → 100%
+  - Pirate Mark II: 0% → 100%
+  - Pirate Mark III: 0% → 100%
+- _Crystal Enemy Drops_
+  - Lumberbob Statue: 0% → 100%
+  - Mining Statue: 0% → 100%
+  - Speed Statue: 0% → 100%
+  - Beholder Statue: 0% → 100%
+- _Other Skilling Resources_
+  - Chapter One 'The Fear Within': 2% → 100%
+  - Peanut: 0% → 100%
+  - Bucket of Slush: 0% → 100%
+  - Coldseeker Bullet: 0% → 100%
+  - Saucy Logfries: 0% → 100%
+  - Empty Box: 0% → 100%
+  - Chapter Two 'Decay Surrounds': 0% → 100%
+- _Rare Drops_
+  - Small Life Potion: 42% → 100%
+  - Golden Nigiri: 34% → 100%
+  - Golden Ham: 4% → 100%
+  - Golden Meat Pie: 3% → 100%
+  - Golden Nomwich: 3% → 100%
+  - Golden Jam: 2% → 100%
+  - Golden Cheese: 2% → 100%
+  - Golden Kebabs: 1% → 100%
+  - Golden Ribs: 1% → 100%
+  - Clammy Chunk: 0% → 100%
+  - Golden Bread: 0% → 100%
+  - Golden Hampter Gummy Candy: 0% → 100%
+  - Golden Cake: 0% → 100%
+  - Golden Saltwater Taffy: 0% → 100%
+  - Golden Dumpling: 0% → 100%
+- _Boss Drop_
+  - Magic Meatloaf: 0% → 100%
+  - Chaotic Amarok Slab: 0% → 100%
+  - Job Application: 0% → 100%
+  - Flowies: 0% → 100%
+
+**Info - Difficulty Group 13 Item recommendations:**
+- _Base Monster Materials_
+  - Minuteglass: 1% → 100%
+  - Red Frisbee: 0% → 100%
+  - Zeus Gon Fishin: 0% → 100%
+- _Crystal Enemy Drops_
+  - Armor Upgrade Stone I: 12% → 100%
+  - Mystery Upgrade Stone I: 11% → 100%
+  - Tool Upgrade Stone I: 8% → 100%
+  - Distilled Water: 7% → 100%
+  - Bottled Town Teleport: 4% → 100%
+  - Anvil Statue: 2% → 100%
+  - Power Statue: 0% → 100%
+  - Health Statue: 0% → 100%
+  - Ol Reliable Statue: 0% → 100%
+  - Cauldron Statue: 0% → 100%
+  - Thicc Skin Statue: 0% → 100%
+  - Exp Book Statue: 0% → 100%
+  - EhExPee Statue: 0% → 100%
+  - Pecunia Statue: 0% → 100%
+  - Mutton Statue: 0% → 100%
+  - Egg Statue: 0% → 100%
+  - Weapon Upgrade Stone I: 0% → 100%
+  - Mystery Upgrade Stone II: 0% → 100%
+  - Tool Upgrade Stone II: 0% → 100%
+  - Golden Grilled Cheese Nomwich: 0% → 100%
+- _Other Skilling Resources_
+  - Litterbug: 44% → 100%
+  - Anvil Tab II: 0% → 100%
+  - Anvil Tab III: 0% → 100%
+  - Golden Peanut: 0% → 100%
+  - Chapter Three 'This is Gospel': 0% → 100%
+  - Deepsea Soul: 0% → 100%
+  - Seaweed Logs: 0% → 100%
+- _Rare Drops_
+  - Yeti Ham: 23% → 100%
+  - Dark Lantern: 14% → 100%
+  - Average Life Potion: 11% → 100%
+  - Decent Speed Potion: 5% → 100%
+  - Essence Statue: 5% → 100%
+  - Decent Mana Potion: 1% → 100%
+  - Butter Bar: 0% → 100%
+  - Oceanman Statue: 0% → 100%
+  - Toxic Sludge: 0% → 100%
+  - Villager Statue: 0% → 100%
+  - Compost Statue: 0% → 100%
+  - Stealth Statue: 0% → 100%
+  - Spelunky Statue: 0% → 100%
+  - Reef Coral Statue: 0% → 100%
+  - Ribbed Tunic: 0% → 100%
+  - Chizoar Spike: 0% → 100%
+  - Chizoar Stalagmite: 0% → 100%
+  - Troll Scales: 0% → 100%
+  - Kruk Cavity Tooth: 0% → 100%
+  - Midnight Cookie: 0% → 100%
+  - Pet Egg: 0% → 100%
+  - Stacked Rice Cake: 0% → 100%
+  - Birthday Candle: 0% → 100%
+
+**Info - Difficulty Group 14 Item recommendations:**
+- _Crystal Enemy Drops_
+  - Weapon Upgrade Stone II: 0% → 100%
+  - Talent Point Reset Fragment: 0% → 100%
+  - Silver Pen: 0% → 100%
+  - Battleaxe Statue: 0% → 100%
+  - Spiral Statue: 0% → 100%
+  - Boat Statue: 0% → 100%
+  - Armor Upgrade Stone B: 0% → 100%
+  - Mystery Upgrade Stone III: 0% → 100%
+  - Mystery Upgrade Stone IV: 0% → 100%
+- _Other Skilling Resources_
+  - Prehistrium Bar: 1% → 100%
+  - Critter Numnums: 0% → 100%
+  - Soulble Gum: 0% → 100%
+  - Cooking Ladle: 0% → 100%
+  - Star Talent Reset Potion: 0% → 100%
+- _Rare Drops_
+  - Seesaw Statue: 2% → 100%
+  - Box Statue: 1% → 100%
+  - Dragon Warrior Statue: 1% → 100%
+  - Golden Plop: 0% → 100%
+  - Ghost: 0% → 100%
+  - Nuget Cake: 0% → 100%
+  - Black Lense: 0% → 100%
+  - Ice Age 3: 0% → 100%
+  - Ripped Tunic: 0% → 100%
+  - Bullseye Statue: 0% → 100%
+  - Twosoul Statue: 0% → 100%
+  - Baba Yaga Baby Eggs: 0% → 100%
+  - Forest Villa Key: 0% → 100%
+  - Efaunt's Tomb Key: 0% → 100%
+  - Chizoar's Cavern Key: 0% → 100%
+  - Troll's Enclave Key: 0% → 100%
+
+**Info - Difficulty Group 15 Item recommendations:**
+- _Other Skilling Resources_
+  - Mutant Crabbo: 1% → 100%
+  - Poison Froge: 0% → 100%
+  - Crescent Scorpie: 0% → 100%
+  - Nakeo Moleo: 0% → 100%
+  - Minervowl: 0% → 100%
+  - Eternal Lord of The Undying Ember: 0% → 100%
+  - Purbunni: 0% → 100%
+  - Jade Scarab: 0% → 100%
+  - Diamond Duck: 0% → 100%
+  - Voodofish: 0% → 100%
+  - Tottoise: 0% → 100%
+  - Chapter Four 'No Escape': 0% → 100%
+  - Chapter Five 'Sunken Plunder': 0% → 100%
+  - Chapter Six 'Kelp Primeval': 0% → 100%
+  - Chapter Seven 'Burning Crusade': 0% → 100%
+  - Its a Girl Celebration: 0% → 100%
+  - Gold Food Coupon: 0% → 100%
+- _Rare Drops_
+  - Armor Upgrade Stone II: 0% → 100%
+  - Glass Shard: 0% → 100%
+  - Yellow Snowflake: 0% → 100%
+  - Pearler Shell: 0% → 100%
+  - Lost Batteries: 0% → 100%
+  - Gold Twine: 0% → 100%
+  - Wiener Links: 0% → 100%
+  - Its a Boy Celebration: 0% → 100%
+  - Basic Bobber: 0% → 100%
+  - Dualhook Prongs: 0% → 100%
+  - Massless Unit for Physics Questions: 0% → 100%
+  - Crash Box: 0% → 100%
+  - Royal Suggma Urn: 0% → 100%
+  - Hampter: 0% → 100%
+  - OJ Juice: 0% → 100%
+  - Kruk's Volcano Key: 0% → 100%
+  - Platinum Twine: 0% → 100%
+  - Valve Patented Circle Thingies: 0% → 100%
+  - Its Alright Celebration: 0% → 100%
+  - Vibrant Coral: 0% → 100%
+  - Glowing Coral: 0% → 100%
+  - Char Coral: 0% → 100%
+  - Neon Coral: 0% → 100%
+  - Immaculate Eye: 0% → 100%
+  - Aegean Coral: 0% → 100%
+  - Gilded Coral: 0% → 100%
+  - Pirate Anchor: 0% → 100%
+  - Pirate Ship Figurine: 0% → 100%
+  - Zenith Cluster: 0% → 100%
+- _Boss Drop_
+  - Kruk Tooth: 0% → 100%
+  - Armor Upgrade Stone SK: 0% → 100%
+  - Weapon Upgrade Stone SK: 0% → 100%
+  - Tool Upgrade Stone SK: 0% → 100%
+  - Helmet Upgrade Stone SK: 0% → 100%
+  - Small Experience Balloon: 0% → 100%
+  - Armor Upgrade Stone C: 0% → 100%
+- _Base Monster Materials_
+  - Magmaspike: 0% → 100%
+- _Colosseum_
+  - Armor Upgrade Stone III: 0% → 100%
+  - Weapon Upgrade Stone III: 0% → 100%
+
+**Info - Difficulty Group 16 Item recommendations:**
+- _Base Monster Materials_
+  - Summer Tool Upgrade Stone: 0% → 100%
+  - Summer Armor Stone: 0% → 100%
+  - Summer Weapon Stone: 0% → 100%
+  - Tempest Bow Stone 60 PCT: 0% → 100%
+  - Tempest Bow Stone 30 PCT: 0% → 100%
+  - Tempest Bow Stone 10 PCT: 0% → 100%
+  - Tempest Ring Stone 60 PCT: 0% → 100%
+  - Tempest Ring Stone 30 PCT: 0% → 100%
+  - Tempest Ring Stone 10 PCT: 0% → 100%
+  - Cherry Choco: 0% → 100%
+  - Lemony Choco: 0% → 100%
+  - Minto Choco: 0% → 100%
+  - Milk Choco: 0% → 100%
+  - Talent Point Reset Potion: 0% → 100%
+- _Boss Drop_
+  - Emperor Ribbon: 0% → 100%
+- _Colosseum_
+  - Armor Upgrade Stone IV: 0% → 100%
+  - Weapon Upgrade Stone IV: 0% → 100%
+
+
+## You have reached 47/78 cardset tiers. Keep going!
+**Info - Discover new cards:**
+- _Hard Resources_
+  - Ancient Seaweed: +0/35% Choppin Away Gains
+  - Ladybug: +0/35% Total Catching Efficiency
+  - Tuttle: +0/105% Shiny Critter Chance
+  - Deepsea Soul: +0/350 Starting Pts in Worship
+  - Buried Church: +0/14% Spelunking AFK Gain
+  - One Way Opening: +0/56% Spelunking EXP
+  - Plunder Cranny: +0/14% Spelunking AFK Gain
+  - Kelp Forest: +0/105% Spelunking EXP
+  - Burned Tunnel: +0/210% Spelunking EXP
+- _Smolderin' Plateau_
+  - Crystal Glunko: +0/42% Total Drop Rate (Passive)
+- _Shimmerfin Deep_
+  - Coralcave Guardian: +0/7% Drop Rate Multi
+  - Pirate Underling: +0/70% Flaggy Rate Multi (Passive)
+  - Eggroll: +0/14% Research EXP (Passive)
+  - Jellofish: +0/350% Farming EVO Multi (Passive)
+  - Kelpfish: +0/35% Class EXP Multi
+  - Mantaray: +0/7% Drop Rate Multi
+  - Glowfish: +0/21% Research EXP (Passive)
+  - Ancientfish: +0/7% Drop Rate Multi
+  - Magni Pufferfin: +0/35% Lumi Hourly Gains (Passive)
+  - Pirate Deckhand: +0/7% Research AFK gain (Passive)
+  - Dreadnaught Captain: +0/70% Spelunk Amber (Passive)
+- _Dungeons_
+  - Vengeful Grandfrogger: +0/49% Dungeon Move Speed
+  - Grumblo: +0/56% Dungeon Card Chance
+  - Beefie: +0/42% Dungeon Money
+  - Lazlo: +0/70% RNG item rarity
+  - Crescent Spud: +0/35% Dungeon MP regen
+  - Enraged Snakenhotep: +0/35% Total Dungeon Dmg
+  - Inevitable Snakenhotep: +0/35% Dungeon Flurbos
+  - Ice Guard: +0/56% Dungeon MP regen
+  - Glaciaxus: +0/105% Dungeon Card Chance
+  - Golden Glaciaxus: +0/56% Dungeon Credits
+  - Caustic Glaciaxus: +0/56% Total Dungeon Dmg
+- _Bosses n Nightmares_
+  - Verminous: +0/7% Masterclass Drops (Passive)
+- _Events_
+  - Giant Rose: +0/21% EXP from monsters
+  - Shell Snake: +0/21 Base LUK
+  - Egggulyte: +0/7% Card Drop Chance
+  - Egg Capsule: +0/7% Critical Damage
+  - Plasti Doug: +0/14 Base Defence
+  - Mr Blueberry: +0/21% Total Drop Rate
+  - Coastiolyte: +0/7% Fishing Away Gains
+  - Summer Spirit: +0/28% Catching EXP
+  - Bubbulyte: +0/14% Class EXP (Passive)
+  - Spring Splendor: +0/14% All Skill EXP (Passive)
+  - IdleOn 4th Anniversary: +0/14% Drop Rate (Passive)
+  - Luckulyte: +0/21% Drop Rate (Passive)
+  - Potluck: +0/28% Money from Monsters
+  - IdleOn 5th Anniversary: +0/35% Gold Food Effect (Passive)
+
+**Info - Sources of Card Drop Chance:**
+- _Total: 11.64x (12.25x if Jman)_
+  - Total Card Drop Chance bonus: 11.64x (12.25x if Jman)
+- _Base Chance: +20%_
+  - Passive +20% bonus. Not multiplied by other Multi Groups
+- _Multi Group A: 8.29x (8.73x if Jman)_
+- _Multi Group A - account-wide_
+  - Bribe : Five Aces in the Deck: 1.2/1.2x:  → ✔
+  - Vial - Anearful: +117.52%:  → ✔
+  - Stamps - Card Stamp: +250% Card Drop Rate: 250 → 330
+  - Alchemy Bubbles - Card Champ: +62.96/100%: 68 → 3960
+  - Guild Bonus - C2 Card Spotter: +15.88% Card Drop Rate: 18 → 50
+- _Multi Group A - character-specific_
+  - Blunder Hills- Gigafrog card: +35/35% Card Drop Chance:  → ✔
+  - Yum-Yum Desert- Snelbie card: +48/56% Card Drop Chance: 6 → 7
+  - Frostbite Tundra- Sir Stache card: +54/63% Card Drop Chance: 6 → 7
+  - Events- Egggulyte card: +0/7% Card Drop Chance: 0 → 7
+  - Star Signs - Pokaminni: +15% if equipped:  → ✔
+  - Full Card Drop Chance Obols: +191% Both personal and family, all rerolled for +1% Card Drop Chance
+  - 2x 8 Ball Keychains: 2x +10%
+- _Multi Group A - class-specific_
+  - Cards Galore Talent: +43.22% if maxed (Jman only)
+- _Multi Group B: 1.38x (character-specific)_
+  - Star Talent "Cardiovascular!": 1.38x if maxed
+
+**Info - Yum-Yum Desert: Collect 1 more cards for Ruby (83/84):**
+  - Bandit Bob: +5/7% Money from Monsters: 175 → Ruby
+
+**Info - Easy Resources: Collect 1 more cards for Ruby (77/78):**
+  - Fire Forge: +20/28% Smithing EXP (Passive): 3,792 → Ruby
+
+**Info - Medium Resources: Collect 13 more cards for Ruby (173/186):**
+  - Rooted Soul: +24/42 Starting Pts in Worship: 12 → Platinum
+  - Frigid Soul: +28/49% Max Charge: 15 → Platinum
+  - Owlio: +5/8.75% EXP from monsters: 37 → Platinum
+  - Crabbo: +25/35% Trapping Efficiency: 591 → Ruby
+  - Scorpie: +25/35% Trapping EXP: 608 → Ruby
+  - Froge: +15/21% Shiny Critter Chance: 1,082 → Ruby
+  - Forest Soul: +15/21% Defence from Equipment: 1,145 → Ruby
+  - Mousey: +25/35% Shiny Critter Chance: 1,185 → Ruby
+  - Dune Soul: +20/28 Starting Pts in Worship: 1,370 → Ruby
+  - Cinder Forge: +35/49% Smithing EXP (Passive): 4,220 → Ruby
+
+**Info - Frostbite Tundra: Collect 1 more cards for Ruby (95/96):**
+  - Xylobone: +5/7% Critical Chance: 663 → Ruby
+
+**Info - Hard Resources: Collect 36 more cards for Gold (108/144):**
+  - Squishy Soul: +10/35% Charge Rate: 6 → Silver
+  - Oozie Soul: +10/70% Max Charge: 6 → Bronze
+  - Bamboo Logs: +10/70% Total Choppin Efficiency: 15 → Bronze
+  - Dung Beat: +14/49% Trapping Efficiency: 15 → Silver
+  - Breezy Soul: +21/49% Charge Rate: 20 → Gold
+  - Firefly: +10/35% Catching Speed: 29 → Silver
+  - Effervescent Logs: +8/28% Choppin Away Gains: 45 → Silver
+  - Honker: +32/56% Trapping EXP: 82 → Platinum
+  - Bunny: +4/7% Skill AFK gain rate: 87 → Platinum
+  - Decaying Crevasse: +24/56% Spelunking Efficiency: 396 → Gold
+  - Prehistrium Ore: +5/35% Mining Away Gains: 409 → Bronze
+  - Litterbug: +8/56% Total Catching Efficiency: 880 → Bronze
+  - Pingy: +30/42% Shiny Critter Chance: 2,275 → Ruby
+  - Scarab: +50/70% Total Catching Efficiency: 3,772 → Ruby
+  - Blobfish: +40/56% Shiny Critter Chance: 5,316 → Ruby
+  - Caulifish: +35/49% Fishing Speed: 5,497 → Ruby
+  - Dandielogs: +40/56% Choppin Speed: 6,443 → Ruby
+  - Dust Mote: +15/21% Catching Away Gains: 6,845 → Ruby
+  - Fearful Tunnel: +20/28% Spelunking EXP: 20,793 → Ruby
+  - Godshard Ore: +150/210% Forge Cap and SPD (Passive): 183,599 → Ruby
+
+**Info - Hyperion Nebula: Collect 10 more cards for Ruby (74/84):**
+  - Donut: +20/28% Defence from Equipment: 415 → Ruby
+  - Choccie: +12.5/17.5 Weapon Power: 1,559 → Ruby
+  - Gelatinous Cuboid: +20/28% Lab EXP gain: 1,853 → Ruby
+  - Flying Worm: +60/84 Base WIS: 3,385 → Ruby
+  - Stilted Seeker: +2.5/3.5% All Stat: 4,005 → Ruby
+  - TV: +25/35% Breeding EXP (Passive): 6,533 → Ruby
+  - Soda Can: +25/35 Star Talent Pts (Passive): 7,491 → Ruby
+  - Flombeige: +7.5/10.5% Critical Chance (Passive): 9,656 → Ruby
+  - Biggole Wurm: +60/84 Base AGI: 10,583 → Ruby
+  - Octodar: +60/84 Base STR: 11,310 → Ruby
+
+**Info - Smolderin' Plateau: Collect 5 more cards for Platinum (80/85):**
+  - Stiltmole: +30/42% Divinity EXP (Passive): 11,251 → Ruby
+  - Maccie: +25/35% Defence from Equipment: 12,198 → Ruby
+  - Gloomie Mushroom: +12/28% Villager EXP (Passive): 13,708 → Gold
+  - Cheese Nub: +25/35% Skill EXP (Passive): 15,918 → Ruby
+  - Ancient Golem: +8/28% Total Drop Rate (Passive): 18,129 → Silver
+  - Molti: +35/49% Money from mobs (Passive): 21,303 → Ruby
+  - Purgatory Stalker: +5/7 Weapon Power (Passive): 22,299 → Ruby
+  - Biggole Mole: +30/42% Mining Speed: 25,300 → Ruby
+  - Lampar: +20/28% EXP from monsters: 28,472 → Ruby
+  - Fire Spirit: +75/105 Base LUK: 31,160 → Ruby
+  - Crawler: +20/28% Sailing Speed (Passive): 33,918 → Ruby
+
+**Info - Spirited Valley: Collect 1 more cards for Gold (59/60):**
+  - Mama Troll: +4/14% Skill AFK gain rate: 70 → Silver
+  - Ceramic Spirit: +10/35% Cooking Spd Multi (Passive): 85 → Silver
+  - Royal Egg: +1/7% Fighting AFK (Passive): 422 → Bronze
+  - River Spirit: +6/10.5% All Stat: 1,144 → Platinum
+  - Skydoggie Spirit: +40/140 Base LUK: 1,228 → Silver
+  - Woodlin Spirit: +12/21% Multikill per tier: 1,370 → Platinum
+  - Bamboo Spirit: +12/21% Summoning EXP (Passive): 1,920 → Platinum
+  - Leek Spirit: +16/28% Jade Coin gain (Passive): 3,875 → Platinum
+  - Samurai Guardian: +4.5/10.5% All AFK Gains(Passive): 11,478 → Gold
+  - Sprout Spirit: +25/35% Total Damage: 16,834 → Ruby
+  - Baby Troll: +15/21% Sneaking EXP (Passive): 36,690 → Ruby
+  - Crystal Candalight: +20/28% Sneaking Stealth (Passive): 737,637 → Ruby
+
+**Info - Shimmerfin Deep: Collect 10 more cards for Unlock (15/25):**
+  - Eamsy Earl: +3/21% Class EXP Multi: 3,422 → Bronze
+  - Equinox Broadbass: +7/49% Spelunking Efficiency: 3,424 → Bronze
+  - Doodlefish: +3/21% Total Damage Multi: 5,804 → Bronze
+  - Shellslug: +3/21% Spelunking AFK Gain: 6,765 → Bronze
+  - Balloonfish: +4/28% Spelunk POW (Passive): 9,650 → Bronze
+  - Noble Clam: +3/21% Spelunking EXP: 24,984 → Bronze
+  - Litterfish: +5/35% Spelunk Amber (Passive): 31,764 → Bronze
+  - Pufferblob: +3/21% Class EXP Multi: 63,687 → Bronze
+  - Demonblub: +2/14% Daily Coral (Passive): 99,994 → Bronze
+  - Spearfish: +2/14% Stamina Regen (Passive): 147,880 → Bronze
+  - Coralcave Crab: +1/7% Gallery Bonus (Passive): 249,676 → Bronze
+  - Trench Fish: +2/7% Research EXP (Passive): 277,368 → Silver
+  - Boomy Mine: +20/140% Gaming Bit Multi (Passive): 292,722 → Bronze
+  - Crystal Cuttlefish: +1.5/10.5% Damage Multi (Passive): 2,499,945 → Bronze
+
+**Info - Dungeons: Collect 15 more cards for Bronze (31/46):**
+  - Lava Slimer: +12/42% Dungeon Card Chance: 2 → Silver
+  - Target: +2/14 Base Dungeon HP: 2 → Bronze
+  - Cactopunk: +3/21% Dungeon Boss Dmg: 2 → Bronze
+  - Snakenhotep: +4/28% Dungeon Drop Rate: 2 → Bronze
+  - Rotting Grandfrogger: +12/28% Dungeon Flurbos: 5 → Gold
+  - Grandfrogger: 45/105%{ to start with RNG orb (Passive): 6 → Gold
+  - Chromatium Frog: +5/17.5% Dungeon Credits: 7 → Silver
+  - Forlorn Grandfrogger: +15/35% Dungeon Credits: 7 → Gold
+  - King Frog: +4.5/10.5 Base Dungeon Damage: 9 → Gold
+  - Eldritch Croaker: 60/140%{ to start with RNG orb (Passive): 19 → Gold
+  - Globohopper: +8/14% Block Chance: 27 → Platinum
+  - Poisonic Frog: +10/14 Base Dungeon MP: 689 → Ruby
+
+**Info - Bosses n Nightmares: Collect 6 more cards for Platinum (139/145):**
+  - Chaotic Emperor: +24/56% Total Damage Multi: 2 → Gold
+  - Domeo Magmus: +3/10.5% Total Drop Rate (Passive): 3 → Silver
+  - Demented Spiritlord: +7.5/17.5% Fighting AFK gain rate: 11 → Gold
+  - Chaotic Kattlekruk: +32/56% EXP from monsters: 25 → Platinum
+  - Kattlekruk: +24/42% Sailing Speed (Passive): 48 → Platinum
+  - Sovereign Emperor: +60/140% Multikill per tier: 53 → Gold
+  - Boop: +5/7% Fighting AFK gain rate: 116 → Ruby
+  - Dr Defecaus: +25/35% Total Damage: 263 → Ruby
+  - Amarok: +12.5/17.5% Skill AFK gain rate: 559 → Ruby
+  - Chaotic Efaunt: +18.8/26.2% Skill EXP: 674 → Ruby
+  - Chaotic Amarok: +12.5/17.5% Fighting AFK gain rate: 680 → Ruby
+  - Efaunt: +25/35% EXP from monsters: 685 → Ruby
+  - Chizoar: +40/56% Cog Build Spd (Passive): 689 → Ruby
+  - Massive Troll: +30/42% Kitchen Speed (Passive): 902 → Ruby
+  - Blitzkrieg Troll: +35/49% Total Damage: 1,634 → Ruby
+  - Sacrilegious Kattlekruk: +90/126% Money from Monsters: 2,286 → Ruby
+  - Radiant Amarok: +15/21 Weapon Power: 4,377 → Ruby
+  - Gilded Efaunt: +75/105 Star Talent Pts (Passive): 4,878 → Ruby
+
+**Info - Events: Collect 8 more cards for Bronze (44/52):**
+  - Chocco Box: +8/28% Boost Food Effect: 1 → Silver
+  - Valenslime: +6/21% Defence from Equipment: 5 → Silver
+  - Loveulyte: +15/35% Total HP: 5 → Gold
+  - Floofie: +6/21% MP regen rate: 5 → Silver
+  - Golden Giftmas Box: +12/21% Defence from Equipment: 13 → Platinum
+  - Halloween Grave: +2/7% Total Damage (Passive): 15 → Silver
+  - Halloween Pumpkin: +16/28 Star Talent Pts (Passive): 48 → Platinum
+  - Bort The Cornhusk: +16/28% Gold Food Effect (Passive): 91 → Platinum
+  - Big Ol Giftmas Box: +10/14% Catching Away Gains: 425 → Ruby
+  - Meaning of Giftmas: +15/21% Money from Monsters: 676 → Ruby
+  - Ghost (Event): +15/21% Monster EXP While Active: 911 → Ruby
+
+
+## Seasonal Event Points Shop
+**Info - Seasonal Event Shop bonuses:**
+  - Event Points owned: 8:  → ✔
+  - Golden Tome: Adds a new DMG Multi bonus type to the Tome in World 4: 8 → 35
+  - Stamp Stack: Get +3 Stamp LVs every day for a random Stamp: 8 → 30
+  - Bubble Broth: Get +5 LVs for a random Alchemy Bubble every day: 8 → 20
+  - Equinox Enhancement: Get 1.5x faster Bar Fill Rate in Equinox Valley in World 3:  → ✔
+  - Supreme Wiring: +2% Printer Output per day, taking new sample resets this: 8 → 45
+  - Sleepy Joe Armstrong: +20% AFK Gains for all things IdleOn related:  → ✔
+  - Village Encouragement: All Villagers in World 5 Camp get 1.25x EXP Gain: 8 → 40
+  - Gilded Vote Button: Get +17% higher Ballot Bonus Multi from Voting:  → ✔
+  - Extra Page: Get +1 more Filter Page. Find it on the left side of Cards: 8 → 20
+  - Coin Stacking: Get a 1.50x multiplier to ALL coin gain, and profit big time!:  → ✔
+  - Storage Chest: Get +12 storage slots for your storage chest: 8 → 20
+  - Storage Vault: Get +16 storage slots for your storage chest: 8 → 40
+  - Secret Pouch: Get +3 Inventory slots for your Items Backpack:  → ✔
+  - Ribbon Connoisseur: Get +3 more ribbons every day for your Ribbon Shelf: 8 → 60
+  - Golden Square: Get +1 Trimmed Construction slot, which has 3x speed!:  → ✔
+  - Summoning Star: Get +10 Summoning Doublers, used on Summoning Upgrades!:  → ✔
+  - Royal Vote Button: Get +30% higher Ballot Bonus Multi instead of +17%:  → ✔
+  - Another Page: Get +1 more Filter Page. Find it on the left side of Cards: 8 → 50
+  - Extra Exaltedness: Get +1 Exalted Stamp use, and +20% Exalt Bonus.: 8 → 35
+  - Smiley Statue: All statues give 1.30x higher bonuses, forever!: 8 → 90
+  - Government Subsidy: Get 1.60x more coins from defeating monsters!: 8 → 17
+  - Automated Mail: Get +5 Boxes at the Post Office every day you play!: 8 → 15
+  - Friendly Slot: Adds +1 more slot for your Friend Bonuses in Codex!:  → ✔
+  - Fossil Meritocracy: Get +20% higher Meritocracy Bonus in World 7: 8 → 45
+  - Bonus Points: You now earn 1.5x PTS for the Hoops and Darts shops!:  → ✔
+  - Coolral: Boosts daily gain for the Coral Reef in W7 by 1.30x: 8 → 30
+  - Plain Showcase: Get +1 more trophy slot for the Gallery in World 7:  → ✔
+  - Singed Tome: Adds a new Drop Rate Multi bonus to the Tome in World 4: 8 → 125
+  - Higgs Boson: All atoms have a +20 higher Max LV:  → ✔
+  - Worldclass Showcase: Turns a Gallery Slot in World 7 to Grade 4: 8 → 180
+  - King of the Rack: +10% Hat Rack Bonus Multi:  → ✔
+  - Omega Bubble: Kattlekruk divinity gives 1.50x more daily bubbles: 8 → 90
+  - Legend Scroll: Get +2 more Legend Talent PTS for World 7:  → ✔
+  - Kaleidoscope: Gives you 1 more Kaleidoscope for Research in World 7: 8 → 35
+  - Magnifying Glass: Gives you 1 more Magnifier for Research in World 7: 8 → 25
+  - Keen Observations: Get +3 more Daily Attempts at finding Observations!: 8 → 33
+  - Shape Obsession: Get +1 more Shape for your Research Grid in World 7: 8 → 200
+  - Rift Guy Sticker: Increases all Sticker Bonuses by +30%: 8 → 75
+  - Glimbo Coupon: Lowers the cost of all Glimbo Trades in World 7 by 25%: 8 → 60
+  - Tiny Cog Twins: Daily producion of Tiny Cogs is now double!: 8 → 175
+  - Glimbo VIP Pass: Each Glimbo Trade boosts Vault Max LV by +2 not +1: 8 → 210
+  - Golden Registrant: Registering for Grand Tournament gives 1000 Gold Balls: 8 → 15
+  - Glass Dice: +50% total Crystal Mob Spawn Chance: 8 → 35
+  - Magnate Exotica: +8 weekly Exotic Market purchases and +30% are free: 8 → 170
+  - Minehead Money: Earn 2x more currency for World 7's Depth Charge: 8 → 35
+  - Sushi Stackz: Earn 2x more currency for World 7's Sushi Station: 8 → 20
+  - Research Registrant: Registering for Tournament gives 12hrs Research gains: 8 → 150
+  - Monumental Reverence: +100 LVs for all Monument bonuses every day forever: 8 → 175
+  - Noble Sluggo: Roams your dock, giving 1.50x Artifact Find chance: 8 → 90
+  - Doggie Sticker: Boosts Sticker odds by 2x daily, resets when finding one: 8 → 250
+  - 6 Star Cardifiers: Gives you EIGHT usable 6star cardifiers!: 8 → 200
+  - Elegant Ribbons: New ribbons have 25% chance to be +1 Tier higher!: 8 → 190
+  - Fishmaxxing: 5x Fish and 75% cheaper upgrades for Poppy!: 8 → 275
+  - Dough Roller: 2x Cooking Speed: 8 → 50
+  - Bejeweled Ladle: +5 Purple and Yellow PTS for Cooking Mastery!: 8 → 250
+  - Boat Discount: All sailing boat upgrades are 30% cheaper: 8 → 100
+  - Big Clot: Earn 2x more currency from World 7's Jelly Operator:  → ✔
+  - Ivory Locket: +3 Slot Unlocks for Jelly Operator: 8 → 100
+  - Meatmaxxing: 3x Fish and 50% cheaper upgrades for Bubba!: 8 → 250
+  - Smol Pouch: Get +2 Inventory slots for your Items Backpack: 8 → 25
+  - A North Star: +1 Black Star to use in the Gaming Palette: 8 → 60
+  - Organic Label: +5 uses, doubles your choice of Exotic Market upgrade!: 8 → 90
+  - Extra Lumi: +50% Lumi Gains for the Menagerie in World 7:  → ✔
+  - Menagerie Shell: Instantly get +5 Shells for the Luminous Menagerie: 8 → 250
+  - Graduate Thesis: Get +1 Research PTS: 8 → 15
+  - Gilded Awnings: +25 Max LV for most of the Upgrade Vault: 8 → 120
+  - Full Kitchen Simmer: 10x Max Fuel Capacity for the Sushi Station: 8 → 190
+  - Slot of Friendship: Adds +1 more slot for your Friend Bonuses: 8 → 200
+
+
+## Best Grimoire tier met: 1/10 Early W6
+**Tier 2 - Purchase more Total Grimoire Upgrades:**
+- _To reach Tier 3_
+  - Total Grimoire Upgrades: 549 → 900
+- _To reach Tier 4_
+  - Total Grimoire Upgrades: 549 → 1900
+- _To reach Tier 5_
+  - Total Grimoire Upgrades: 549 → 3150
+
+**Tier 1 - Level up the following account-wide Grimoire Upgrades:**
+- _To reach Tier 2_
+  - Pure Opals: 0 → 5
+  - Sacrifice of Harvest: 10 → 20
+- _To reach Tier 3_
+  - Ribbon Winning: 15 → 20
+  - Pure Opals: 0 → 10
+  - Sacrifice of Harvest: 10 → 40
+  - Grey Tome Book: 0 → 5
+- _To reach Tier 4_
+  - Ribbon Winning: 15 → 30
+  - Pure Opals: 0 → 15
+  - Sacrifice of Harvest: 10 → 70
+  - Grey Tome Book: 0 → 30
+  - Supreme Head Chef Status: 0 → 10
+
+**Tier 2 - Build up the following Knockout/Elimination/Annihilation Stacks:**
+- _To reach Tier 3_
+  - Knockout Stacks: 8 → 16
+  - Elimination Stacks: 0 → 16
+- _To reach Tier 4_
+  - Knockout Stacks: 8 → 20
+  - Elimination Stacks: 0 → 20
+- _To reach Tier 5_
+  - Knockout Stacks: 8 → 25
+  - Elimination Stacks: 0 → 25
+  - Annihilation Stacks: 0 → 25
+
+**Info - Grimoire Currencies:**
+- _Currencies_
+  - Total Bones Collected: 23.996M
+  - Fight with Wraith Form enabled to collect 1,000 Charred Fragments, then use the stack. This enables AFK Fighting on Death Bringers to produce 1 Charred Bone per hour!: 249 → 1000
+  - Femurs: 1.547M
+  - Ribcages: 2.884K
+  - Craniums: 0.000
+  - Bovinae: 0.000
+  - Total Bone multi: 2.784x
+- _Bone Multi Group A: 1.00x_
+  - Pristine Charms - Glimmerchain: 1.3x Extra Deathbringer Bones: 0 → 1
+- _Bone Multi Group B: 1.375x_
+  - 100/299 booked Grimoire: Max Preset Level 173 on Autiszemo including bonus talent levels: 100 → 299
+- _Bone Multi Group C: 1.00x_
+  - Cavern 14- Gambit : 2x Extra Bones on Deathbringer 621,262 Gambit points remaining to Unlock this bonus: 0 → 1
+- _Bone Multi Group D: 1.38x_
+  - Deathbringer Hood of Death: +25%:  → ✔
+- _Bone Multi Group E: 1.00x_
+  - Bones o' Plenty: +0.0% Extra Bones (2.00 per level after Writhing Grimoire) Requires 701 more Upgrades to unlock: 0 → 999999
+  - Bovinae Hoarding: +0.0% Extra Bones per POW 10 Bovinae owned (1.00 per level after Writhing Grimoire) Requires 6251 more Upgrades to unlock: 0 → 999999
+  - Arcade Bonus 40: +0/404% Death Bringer Bones: 0 → 101
+  - Lab Jewel - Deadly Wrath Jewel: +0/75%: 0 → 1
+- _Bone Multi Group F: 1.00x_
+  - 219/299 booked Graveyard Shift: Max Preset Level 285 on Autistopher including bonus talent levels: 219 → 299
+  - Per stack: +1.568% 50 stacks: 1.784x 100 stacks: 2.568x 200 stacks: 4.136x 300 stacks: 5.704x 500 stacks: 8.840x:  → ✔
+- _Bone Multi Group G: 1.47x_
+  - Emperor Showdown : 1.47x Deathbringer Extra Bones: 9 → ∞
+
+**Info - Grimoire Upgrades:**
+- _Upgrades_
+  - Total Grimoire Upgrades: 549
+  - Wraith Damage: +75.0 Base Damage in Wraith Form (1.00 per level after Writhing Grimoire): 75 → 999999
+  - Wraith Accuracy: +100.0 Base Accuracy in Wraith Form (1.00 per level after Writhing Grimoire): 100 → 999999
+  - Wraith Defence: +50.0 Base Defence in Wraith Form (1.00 per level after Writhing Grimoire): 50 → 999999
+  - Wraith Health: +70.0 Base HP in Wraith Form (1.00 per level after Writhing Grimoire): 70 → 999999
+  - Ribbon Shelf: Unlocks Ribbons for Meals, found at Le Menu in W4 (1.00 per level after Writhing Grimoire):  → ✔
+  - Ribbon Winning: Get +1 Daily Ribbon, +15.0% chance for rare quality (1.00 per level after Writhing Grimoire): 15 → 50
+  - Wraith Damage II: +150.0 Base Damage in Wraith Form (3.00 per level after Writhing Grimoire): 50 → 999999
+  - Wraith of all Trades: +50.0% Accuracy, Defence, and HP in Wraith Form (1.00 per level after Writhing Grimoire): 50 → 999999
+  - Wraith Destruction: +40.0% Total Damage in Wraith Form (1.00 per level after Writhing Grimoire): 40 → 999999
+  - Land Rank Database Maxim: +3 Max LV for 5th column Land Rank upgrades (1.00 per level: Not scaled by Writhing Grimoire): 3 → 10
+  - Wraith Crits: +20.0% Crit Chance in Wraith Form (1.00 per level after Writhing Grimoire): 20 → 40
+  - Pure Opals: +0 Opals to give to your Villagers in World 5 (1.00 per level: Not scaled by Writhing Grimoire): 0 → 25
+  - Wraith Accuracy II: +150.0 Base Accuracy in Wraith Form (3.00 per level after Writhing Grimoire): 50 → 999999
+  - Knockout! (8): +9.0% Wraith DMG per KO! Target: Gigafrog (1.00 per level after Writhing Grimoire): 9 → 999999
+  - Sacrifice of Harvest: 1.50x higher Crop Evo chance (5.00 per level after Writhing Grimoire): 10 → 999999
+  - Wraith Defence II: +6.0 Base Defence in Wraith Form (1.00 per level after Writhing Grimoire): 6 → 999999
+  - Wraith Damage III: +0.0 Base Damage in Wraith Form (15.00 per level after Writhing Grimoire): 0 → 999999
+  - Grey Tome Book: 1.00x higher bonuses from the Tome (1.00 per level: Not scaled by Writhing Grimoire): 0 → 150
+  - Femur Hoarding: +0.0% Wraith DMG per POW 10 Femurs owned (2.00 per level after Writhing Grimoire) Requires 1 more Upgrades to unlock: 0 → 999999
+  - Wraith Health II: +0.0 Base HP in Wraith Form (2.00 per level after Writhing Grimoire) Requires 101 more Upgrades to unlock: 0 → 999999
+  - Wraith Strikeforce: +0.0% Crit DMG in Wraith Form (2.00 per level after Writhing Grimoire) Requires 221 more Upgrades to unlock: 0 → 999999
+  - Elimination! (0): +0.0% Wraith DMG per elim! Target: Green Mushroom (1.00 per level after Writhing Grimoire) Requires 351 more Upgrades to unlock: 0 → 999999
+  - Superior Crop Research: 1.00x higher bonuses from the Crop Scientist (1.00 per level after Writhing Grimoire) Requires 501 more Upgrades to unlock: 0 → 200
+  - Bones o' Plenty: +0.0% Extra Bones (2.00 per level after Writhing Grimoire) Requires 701 more Upgrades to unlock: 0 → 999999
+  - Skull of Major Experience: +0.0% Class EXP bonus for all characters, always! (8.00 per level after Writhing Grimoire) Requires 926 more Upgrades to unlock: 0 → 999999
+  - Wraith Accuracy III: +0.0 Base Accuracy in Wraith Form (5.00 per level after Writhing Grimoire) Requires 1151 more Upgrades to unlock: 0 → 999999
+  - Supreme Head Chef Status: +0 Max LV for all Meals. Go max them! (1.00 per level: Not scaled by Writhing Grimoire) Requires 1351 more Upgrades to unlock: 0 → 20
+  - Ribcage Hoarding: +0.0% Wraith DEF per POW 10 Ribcages owned (1.00 per level after Writhing Grimoire) Requires 1601 more Upgrades to unlock: 0 → 999999
+  - Wraith Destruction II: +0.0% Total Damage in Wraith Form (3.00 per level after Writhing Grimoire) Requires 1751 more Upgrades to unlock: 0 → 999999
+  - Villager Extraciricular: 1.00x Villager EXP gain in World 5 (1.00 per level after Writhing Grimoire) Requires 1951 more Upgrades to unlock: 0 → 999999
+  - Wraith Defence III: +0.0 Base Defence in Wraith Form (2.00 per level after Writhing Grimoire) Requires 2251 more Upgrades to unlock: 0 → 999999
+  - Annihilation! (0): +0.0% Wraith DMG per stack! Target: Green Mushroom (1.00 per level after Writhing Grimoire) Requires 2351 more Upgrades to unlock: 0 → 999999
+  - Talents for Me, not for Thee: +0 Talent PTS for the Death Bringer class only (1.00 per level: Not scaled by Writhing Grimoire) Requires 2601 more Upgrades to unlock: 0 → 200
+  - Wraith Damage IV: +0.0 Base Damage in Wraith Form (50.00 per level after Writhing Grimoire) Requires 2751 more Upgrades to unlock: 0 → 999999
+  - Wraith Health III: +0.0 Base HP in Wraith Form (3.00 per level after Writhing Grimoire) Requires 2951 more Upgrades to unlock: 0 → 999999
+  - Skull of Major Damage: +0.0% Total DMG bonus for all characters, always! (3.00 per level after Writhing Grimoire) Requires 3201 more Upgrades to unlock: 0 → 999999
+  - Writhing Grimoire: 1.00x higher bonuses from most Grimoire upgrades (1.00 per level: Not scaled by Writhing Grimoire) Requires 3551 more Upgrades to unlock: 0 → 50
+  - Wraith Accuracy IV: +0.0 Base Accuracy in Wraith Form (5.00 per level after Writhing Grimoire) Requires 3651 more Upgrades to unlock: 0 → 999999
+  - Wraith of all Trades II: +0.0% Accuracy, Defence, and HP in Wraith Form (1.00 per level after Writhing Grimoire) Requires 3951 more Upgrades to unlock: 0 → 999999
+  - Skull of Major Talent: +0 Talent LVs for all characters, always! (1.00 per level: Not scaled by Writhing Grimoire) Requires 4051 more Upgrades to unlock: 0 → 30
+  - Wraith Defence IV: +0.0 Base Defence in Wraith Form (3.00 per level after Writhing Grimoire) Requires 4251 more Upgrades to unlock: 0 → 999999
+  - Cranium Hoarding: +0.0% Wraith Accuracy per POW 10 Craniums owned (1.00 per level after Writhing Grimoire) Requires 4451 more Upgrades to unlock: 0 → 999999
+  - Wraith Health IV: +0.0 Base HP in Wraith Form (5.00 per level after Writhing Grimoire) Requires 4651 more Upgrades to unlock: 0 → 999999
+  - Wraith Destruction III: +0.0% Total Damage in Wraith form (5.00 per level after Writhing Grimoire) Requires 4851 more Upgrades to unlock: 0 → 999999
+  - Skull of Major Droprate: +0.0% Drop Rate bonus for all characters, always! (1.00 per level after Writhing Grimoire) Requires 5051 more Upgrades to unlock: 0 → 999999
+  - Ok fine, Talents for Thee too: +0 Talent PTS for all other Master Classes (1.00 per level: Not scaled by Writhing Grimoire) Requires 5301 more Upgrades to unlock: 0 → 999999
+  - Wraith Damage V: +0.0 Base Damage in Wraith Form (80.00 per level after Writhing Grimoire) Requires 5651 more Upgrades to unlock: 0 → 999999
+  - Wraith Accuracy V: +0.0 Base Accuracy in Wraith Form (8.00 per level after Writhing Grimoire) Requires 5951 more Upgrades to unlock: 0 → 999999
+  - Bovinae Hoarding: +0.0% Extra Bones per POW 10 Bovinae owned (1.00 per level after Writhing Grimoire) Requires 6251 more Upgrades to unlock: 0 → 999999
+  - Wraith Defence V: +0.0 Base Defence in Wraith Form (5.00 per level after Writhing Grimoire) Requires 6551 more Upgrades to unlock: 0 → 999999
+  - Wraith Destruction IV: +0.0% Total Damage in Wraith Form (8.00 per level after Writhing Grimoire) Requires 6651 more Upgrades to unlock: 0 → 999999
+  - Death of the Atom Price: All Atoms are +0.0% cheaper to upgrade (1.00 per level after Writhing Grimoire) Requires 6951 more Upgrades to unlock: 0 → 999999
+
+
+## Best Compass tier met: 3/10 Mid W6
+**Tier 3 - Level up the following Compass Upgrades:**
+- _To reach Tier 4_
+  - Elemental-0: Elemental Path: 12 → 15
+- _To reach Tier 5_
+  - Elemental-0: Elemental Path: 12 → 20
+  - Fighter-0: Fighter Path: 15 → 22
+  - Survival-0: Survival Path: 14 → 18
+  - Nomadic-0: Nomadic Path: 12 → 20
+  - Nomadic-4: Exalted Stamps: 3 → 6
+  - Elemental-8: Medallion Magnate: 3 → 4
+  - Nomadic-11: Moon of Damage: 0 → 120
+  - Nomadic-14: Opa Opa Opa!: 0 → 8
+- _To reach Tier 6_
+  - Elemental-0: Elemental Path: 12 → 24
+  - Fighter-0: Fighter Path: 15 → 31
+  - Survival-0: Survival Path: 14 → 26
+  - Nomadic-0: Nomadic Path: 12 → 38
+  - Nomadic-32: Aluminium Atom: 0 → 1
+  - Nomadic-4: Exalted Stamps: 3 → 8
+  - Elemental-8: Medallion Magnate: 3 → 6
+  - Nomadic-14: Opa Opa Opa!: 0 → 16
+  - Nomadic-11: Moon of Damage: 0 → 220
+  - Survival-18: Novadust Discovery: 0 → 25
+  - Nomadic-15: Atomic Cost Crash: 0 → 55
+  - Nomadic-17: Atomic Potential: 0 → 12
+
+**Tier 3 - Slay more Abominations:**
+- _To reach Tier 4_
+  - Abominations Slain: 15 → 19
+- _To reach Tier 5_
+  - Abominations Slain: 15 → 25
+- _To reach Tier 6_
+  - Abominations Slain: 15 → 28
+
+**Tier 3 - Collect more Medallions:**
+- _To reach Tier 4_
+  - Medallions Collected: 25 → 39
+- _To reach Tier 5_
+  - Medallions Collected: 25 → 50
+- _To reach Tier 6_
+  - Medallions Collected: 25 → 57
+
+**Info - Compass Currencies:**
+- _Currencies_
+  - Daily Top of the Mornin' kills: 23 Remaining: 0:  → ✔
+  - Total Dusts Collected: 154.908M:  → ✔
+  - Aethermoons Enabled! Collect 1 per two full AFK hour while fighting on a Wind Walker. Maximize your /hr display within AFK Info screen before consuming!:  → ✔
+  - Stardust: 31.591M:  → ✔
+  - Moondust: 27.703M:  → ✔
+  - Solardust: 9.047K:  → ✔
+  - Cooldust: 0.000:  → ✔
+  - Novadust: 0.000:  → ✔
+  - Total Dust multi: 9.492x
+- _Dust Multi Group A: 1.000x_
+  - Survival-13: Mountains of Dust: +0.00% Extra Dust (1.00 per level): 0 → 999999
+  - Survival-8: Solardust Hoarding: +0.00% Extra Dust per POW 10 Solardust owned @ Total Bonus: $% (1.00 per level) 3.956 stacks = 0.000% total: 0 → 999999
+- _Dust Multi Group B: 1.00x_
+  - Survival-16: Spire of Dust: 1.00x Extra Dust. @ Yea, this bonus is a whole new Multiplier, kinda baller... (1.00 per level): 0 → 999999
+- _Dust Multi Group C: 1.30x_
+  - Pristine Charms - Twinkle Taffy: 1.3x Extra Windwalker Dust:  → ✔
+- _Dust Multi Group D: 1.38x_
+  - Windwalker Hood: +25%:  → ✔
+  - Tempest Bow of Dust: Base Range: 15 - 50% Max + 5/5 10 PCT stones: 300%:  → ✔
+  - Tempest Ring of Gold: Base Range: 20 - 50% Max + 3/3 10 PCT stones: 125%: 0 → 2
+- _Dust Multi Group E: 1.00x_
+  - 256/299 booked Eternal Hunt: Max Preset Level 329 on Autistacular including bonus talent levels: 256 → 299
+  - Per stack: +1.866% 10 stacks: 1.187x 20 stacks: 1.373x 30 stacks: 1.560x 40 stacks: 1.746x 50 stacks: 1.933x:  → ✔
+- _Dust Multi Group F: 3.73x_
+  - 225/299 booked Compass: Max Preset Level 298 on Autistacular including bonus talent levels +74.749% boost to Dust found: 225 → 299
+  - Arcade Bonus 47: +10/404% Wind Walker Dust: 5 → 101
+  - Lab Jewel - North Winds Jewel: +0/75%: 0 → 1
+  - Survival-3: De Dust I: +74.00% Extra Dust (1.00 per level after Circle Multis): 74 → 999999
+  - Survival-7: De Dust II: +35.00% Extra Dust (1.00 per level after Circle Multis): 35 → 999999
+  - Survival-12: De Dust III: +20.00% Extra Dust (2.00 per level after Circle Multis): 10 → 999999
+  - Survival-21: De Dust IV: +0.00% Extra Dust (2.00 per level after Circle Multis): 0 → 999999
+  - Survival-23: De Dust V: +0.00% Extra Dust (3.00 per level after Circle Multis): 0 → 999999
+  - Abomination-9: Abomination Slayer IX: You have slain the sandcastle abomination! @ +70.00% Extra Dust (1.00 per level): 70 → 999999
+  - Abomination-30: Abomination Slayer XXX: You have slain the tremor wurm abomination! @ +0.00% Extra Dust (1.00 per level): 0 → 999999
+  - Abomination-34: Abomination Slayer XXXIV: You have slain the ceramic abomination! @ +0.00% Extra Dust (1.00 per level): 0 → 999999
+- _Dust Multi Group G: 1.42x_
+  - Emperor Showdown : 1.42x Windwalker Extra Dust: 8 → ∞
+
+**Info - Abominations:**
+  - Mushgloom defeated in W1 Weakness: Fire:  → ✔
+  - Bean of Eternal Boredom defeated in W1 Weakness: Fire:  → ✔
+  - Caroot the Sorrowful defeated in W1 Weakness: Fire:  → ✔
+  - Croakmaw defeated in W1 Weakness: Fire:  → ✔
+  - Oakguard the Large defeated in W1 Weakness: Fire:  → ✔
+  - Coilfur the Malformed defeated in W1 Weakness: Fire:  → ✔
+  - Puttputt the Ashen defeated in W2 Weakness: Ice:  → ✔
+  - The Baker defeated in W2 Weakness: Ice:  → ✔
+  - Dunecastle Duo defeated in W2 Weakness: Ice:  → ✔
+  - Dreadlord Pringle defeated in W2 Weakness: Ice:  → ✔
+  - Astralis the Forsaken defeated in W2 Weakness: Ice:  → ✔
+  - The Trapped Dozen defeated in W2 Weakness: Ice:  → ✔
+  - Grand Old Snelbie defeated in W2 Weakness: Ice:  → ✔
+  - Frostmire the Jagged defeated in W3 Weakness: Grass:  → ✔
+  - Baloqui the Melted defeated in W3 Weakness: Grass:  → ✔
+  - The... undefeated in W3 Weakness: Grass: 0 → 1
+  - Bob... undefeated in W3 Weakness: Grass: 0 → 1
+  - Ove... undefeated in W3 Weakness: Grass: 0 → 1
+  - Blo... undefeated in W3 Weakness: Grass: 0 → 1
+  - Bli... undefeated in W4 Weakness: Wind: 0 → 1
+  - Dou... undefeated in W4 Weakness: Wind: 0 → 1
+  - Pur... undefeated in W4 Weakness: Wind: 0 → 1
+  - Gor... undefeated in W4 Weakness: Wind: 0 → 1
+  - The... undefeated in W4 Weakness: Wind: 0 → 1
+  - The... undefeated in W4 Weakness: Wind: 0 → 1
+  - Che... undefeated in W5 Weakness: Grass: 0 → 1
+  - Big... undefeated in W5 Weakness: Fire: 0 → 1
+  - Mol... undefeated in W5 Weakness: Ice: 0 → 1
+  - Lyv... undefeated in W5 Weakness: Ice: 0 → 1
+  - Our... undefeated in W5 Weakness: Fire: 0 → 1
+  - Gig... undefeated in W6 Weakness: Wind: 0 → 1
+  - Spl... undefeated in W6 Weakness: Fire: 0 → 1
+  - Gla... undefeated in W6 Weakness: Wind: 0 → 1
+  - Wis... undefeated in W6 Weakness: Grass: 0 → 1
+  - Pyo... undefeated in W6 Weakness: Wind: 0 → 1
+
+**Info - Medallions:**
+  - Total Medallions Collected: 25/132: 25 → 132
+  - Green Mushroom:  → ✔
+  - Frog:  → ✔
+  - Bored Bean:  → ✔
+  - Slime:  → ✔
+  - Baby Boa:  → ✔
+  - Carrotman:  → ✔
+  - Glublin:  → ✔
+  - Wode Board:  → ✔
+  - Gigafrog:  → ✔
+  - Walking Stick:  → ✔
+  - Nutto:  → ✔
+  - Wood Mushroom:  → ✔
+  - Poop:  → ✔
+  - Rat:  → ✔
+  - Boop: 0 → 1
+  - Crystal Carrot (Glitterbug prayer): 0 → 1
+  - Sandy Pot:  → ✔
+  - Mimic:  → ✔
+  - Crabcake:  → ✔
+  - Mafioso:  → ✔
+  - Sand Castle:  → ✔
+  - Pincermin:  → ✔
+  - Mashed Potato:  → ✔
+  - Tyson:  → ✔
+  - Moonmoon:  → ✔
+  - Sand Giant:  → ✔
+  - Snelbie: 0 → 1
+  - Crystal Crabal (Glitterbug prayer): 0 → 1
+  - Sheepie: 0 → 1
+  - Frost Flake: 0 → 1
+  - Sir Stache: 0 → 1
+  - Bloque: 0 → 1
+  - Mamooth: 0 → 1
+  - Snowman: 0 → 1
+  - Penguin: 0 → 1
+  - Thermister: 0 → 1
+  - Quenchie: 0 → 1
+  - Cryosnake: 0 → 1
+  - Bop Box: 0 → 1
+  - Neyeptune: 0 → 1
+  - Dedotated Ram: 0 → 1
+  - Bloodbone: 0 → 1
+  - Xylobone: 0 → 1
+  - W3 Colo: Skull Rock: 0 → 1
+  - Crystal Cattle (Glitterbug prayer): 0 → 1
+  - Purp Mushroom: 0 → 1
+  - TV: 0 → 1
+  - Donut: 0 → 1
+  - Demon Genie: 0 → 1
+  - Soda Can: 0 → 1
+  - Flying Worm: 0 → 1
+  - Gelatinous Cuboid: 0 → 1
+  - Choccie: 0 → 1
+  - Biggole Wurm: 0 → 1
+  - Clammie: 0 → 1
+  - Octodar: 0 → 1
+  - Flombeige: 0 → 1
+  - Stilted Seeker: 0 → 1
+  - Crystal Custard (Glitterbug prayer): 0 → 1
+  - Suggma: 0 → 1
+  - Maccie: 0 → 1
+  - Mister Brightside: 0 → 1
+  - Cheese Nub: 0 → 1
+  - Stiltmole: 0 → 1
+  - Molti: 0 → 1
+  - Purgatory Stalker: 0 → 1
+  - Citringe: 0 → 1
+  - Lampar: 0 → 1
+  - Fire Spirit: 0 → 1
+  - Biggole Mole: 0 → 1
+  - Crawler: 0 → 1
+  - Tremor Wurm: 0 → 1
+  - Cavern 3: Dawg Den: 0 → 1
+  - Gloomie Mushroom: 0 → 1
+  - Ancient Golem: 0 → 1
+  - Crystal Capybara (Glitterbug prayer): 0 → 1
+  - Sprout Spirit: 0 → 1
+  - Ricecake: 0 → 1
+  - River Spirit: 0 → 1
+  - Baby Troll: 0 → 1
+  - Woodlin Spirit: 0 → 1
+  - Bamboo Spirit: 0 → 1
+  - Lantern Spirit: 0 → 1
+  - Mama Troll: 0 → 1
+  - Leek Spirit: 0 → 1
+  - Ceramic Spirit: 0 → 1
+  - Skydoggie Spirit: 0 → 1
+  - Royal Egg: 0 → 1
+  - Minichief Spirit: 0 → 1
+  - Samurai Guardian: 0 → 1
+  - Crystal Candalight (Glitterbug prayer): 0 → 1
+  - Spirit Reindeer:  → ✔
+  - Red Mushroom: 0 → 1
+  - Dig Doug: 0 → 1
+  - Glunko The Massive: 0 → 1
+  - Baba Yaga: 0 → 1
+  - Dr Defecaus: 0 → 1
+  - Biggie Hours: 0 → 1
+  - King Doot: 0 → 1
+  - Dilapidated Slush: 0 → 1
+  - Mutated Mush: 0 → 1
+  - Domeo Magmus: 0 → 1
+  - Demented Spiritlord: 0 → 1
+  - Ghost (Event): 0 → 1
+  - Valenslime: 0 → 1
+  - Floofie: 0 → 1
+  - Shell Snake: 0 → 1
+  - Mr Blueberry: 0 → 1
+  - Plasti Doug: 0 → 1
+  - Random Event Boss: Fallen Meteor: 0 → 1
+  - Random Event Boss: Angry Frogs: 0 → 1
+  - Random Event Boss: Mega Grumblo: 0 → 1
+  - Random Event Boss: Snake Swarm: 0 → 1
+  - Random Event Boss: Glacial Guild: 0 → 1
+  - W1 Colo: Bronze Chest: 0 → 1
+  - W1 Colo: Silver Chest: 0 → 1
+  - W1 Colo: Gold Chest: 0 → 1
+  - W2 Colo: Bronze Chest: 0 → 1
+  - W2 Colo: Silver Chest: 0 → 1
+  - W2 Colo: Gold Chest: 0 → 1
+  - W3 Colo: Bronze Chest: 0 → 1
+  - W3 Colo: Silver Chest: 0 → 1
+  - W3 Colo: Gold Chest: 0 → 1
+  - W4 Colo: Bronze Chest: 0 → 1
+  - W4 Colo: Silver Chest: 0 → 1
+  - W4 Colo: Gold Chest: 0 → 1
+  - W5 Colo: Bronze Chest: 0 → 1
+  - W5 Colo: Silver Chest: 0 → 1
+  - W5 Colo: Gold Chest: 0 → 1
+  - W6 Colo: Bronze Chest: 0 → 1
+  - W6 Colo: Silver Chest: 0 → 1
+  - W6 Colo: Gold Chest: 0 → 1
+
+**Info - Default Path Upgrades:**
+  - Total Compass Upgrades: 2,679
+  - Default-0: Pathfinder: You can open portals using dust dropped by mobs, simply hold down on a portal for 2 seconds! (1.00 per level):  → ✔
+  - Default-1: Worldfinder: You can open portals to the next world by defeating enough Abominations. The amount is shown above each town portal! (1.00 per level):  → ✔
+  - Default-2: Stop Drop and Roll: You can now toggle Tempest drops. Just click off the TOGGLE button found in the description of the 'tempest drop' upgrades! (1.00 per level):  → ✔
+  - Default-3: Grumblo's Guarantee: You can now GUARANTEE a Tempest stone to succeed by dragging a stack of 500 at once. This will use up 500 stones. (1.00 per level):  → ✔
+
+**Info - Elemental Path Upgrades:**
+  - Elemental-0: Elemental Path: Unlocks a new Elemental upgrade, right here in The Compass! (1.00 per level): 12 → 24
+  - Elemental-1: Weapon Drop: Certain mobs can now drop Tempest Weapons at a 1 in $ chance. Check AFK Info to see what Tempest Items can be found! (1.00 per level):  → ✔
+  - Elemental-2: Elemental Vision: You can now see the elemental weakness of abominations, as well as mobs in AFK Info. Your current element is $ (1.00 per level):  → ✔
+  - Elemental-3: Stone Drop: All mobs can now drop Tempest Upgrade Stones, at a 1 in $ chance (1.00 per level):  → ✔
+  - Elemental-4: Medallion Collection: All mobs can now drop their very own commemorative Medallion! They have a 1 in $ chance of dropping, and only while in Tempest Form! (1.00 per level):  → ✔
+  - Elemental-5: Weapon Drops: +55.00% drop chance for all Tempest Weapons (1.00 per level after Circle Multis): 55 → 999999
+  - Elemental-6: Elemental Destruction: All elemental damage is +20.00% higher. In other words, this is a damage multi, but it only works when using the right element! (2.00 per level): 10 → 50
+  - Elemental-7: Ring Drop: Certain mobs can now drop Tempest Rings at a 1 in $ chance. Check AFK Info to see what Tempest Items can be found! (1.00 per level):  → ✔
+  - Elemental-8: Medallion Magnate: Medallions now show up visually next to the monster's name in its Card Info. @ Also, +6.00% Tempest Damage AND Accuracy per Medallion collected. (2.00 per level): 3 → 999999
+  - Elemental-9: The Luck Factor: Boosts the drop chance of ALL Tempest items, including medallions, by 4.00% of your normal Drop Rate. @ Total Bonus: +$% Tempest Drop Rate (1.00 per level): 4 → 25
+  - Elemental-10: Medallion Drops: +48.00% drop chance for all monster Medallions (1.00 per level after Circle Multis): 48 → 999999
+  - Elemental-11: Ring Drops II: +70.00% drop chance for all Tempest Rings (1.00 per level after Circle Multis): 70 → 999999
+  - Elemental-12: Weapon Improvement: Tempest Weapons dropped by mobs now have higher weapon power the more HP the mob has! @ Also, +0.00% Tempest DMG! (2.00 per level): 0 → 999999
+  - Elemental-13: Stone Drops I: +0.00% drop chance for all Tempest Stones (2.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Elemental-14: Lucky Drops III: +0.00% drop chance for ALL Tempest items! (1.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Elemental-15: Top of the Mornin': The first 0.00 kills at the start of each day have a 200x chance to drop Tempest items! (10.00 per level) This upgrade is Locked!: 0 → 999999
+  - Elemental-16: Stone Drops II: +0.00% drop chance for Tempest Rings that give element damage (3.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Elemental-17: Stone Failsafe: All Tempest stones now have a 0.00% chance to not use up a slot when they fail! (2.00 per level) This upgrade is Locked!: 0 → 25
+  - Elemental-18: Wind Weapon Drops: +0.00% chance for Wind Tempest Weapons that drop to be more powerful (1.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Elemental-19: Fire Weapon Drops: +0.00% chance for Fire Tempest Weapons that drop to be more powerful (1.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Elemental-20: Grass Weapon Drops: +0.00% chance for Grass Tempest Weapon that drop to be more powerful (1.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Elemental-21: Ice Weapon Drops: +0.00% chance for Ice Tempest Weapons that drop to be more powerful (1.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Elemental-22: Lucky Drops II: +0.00% drop chance for ALL Tempest items! (1.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Elemental-23: Ring Drops I: +0.00% drop chance for Tempest Rings that give weird stats unrelated to element damage (1.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Elemental-24: Lucky Drops I: +0.00% drop chance for ALL Tempest items. Weapons, stones, rings, all of them! (1.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+
+**Info - Fighter Path Upgrades:**
+  - Fighter-0: Fighter Path: Unlocks a new Fighter upgrade, right here in The Compass! (1.00 per level): 15 → 31
+  - Fighter-1: Tempest Damage: Boosts your Base Damage in Tempest Form by +97.00 (1.00 per level): 97 → 999999
+  - Fighter-2: Tempest Accuracy: +134.00 Base Accuracy in Tempest Form (1.00 per level): 134 → 999999
+  - Fighter-3: Tempest Damage I: +218.00% damage in Tempest Form (1.00 per level after Circle Multis): 218 → 999999
+  - Fighter-4: Multishot: +160.00% chance to shoot multiple arrows while in Tempest Form (5.00 per level): 32 → 999999
+  - Fighter-5: Tempest Accuracy I: +182.00% accuracy in Tempest Form (1.00 per level after Circle Multis): 182 → 999999
+  - Fighter-6: Tempest Crits: +39.00% Critical Hit chance in Tempest Form (3.00 per level): 13 → 25
+  - Fighter-7: Tempest Mega Damage: Boosts your Base Damage in Tempest Form by +200.00 (4.00 per level): 50 → 999999
+  - Fighter-8: Tempest Rapidshot: +20.00% Basic Attack speed in Tempest Form (2.00 per level): 10 → 999999
+  - Fighter-9: Tempest Damage II: +64.00% damage in Tempest Form (1.00 per level after Circle Multis): 64 → 999999
+  - Fighter-10: Tempest Accuracy II: +82.00% accuracy in Tempest Form (2.00 per level after Circle Multis): 41 → 999999
+  - Fighter-11: Tempest Bullseye: +112.00 Base Accuracy in Tempest Form (4.00 per level): 28 → 999999
+  - Fighter-12: Tempest Damage III: +0.00% damage in Tempest Form @ +0.00% Critical DMG in Tempest Form (2.00 per level after Circle Multis): 0 → 999999
+  - Fighter-13: Tempest Maxhit: +5.00% Crit DMG in Tempest Form (1.00 per level): 5 → 999999
+  - Fighter-14: Tempest Damage IV: +20.00% damage in Tempest Form @ Also, Weapon Power from your Tempest Equipment is giving you $ DMG! (2.00 per level after Circle Multis): 10 → 999999
+  - Fighter-15: Stardust Hoarding: +0.00% Tempest Accuracy per POW 10 Stardust owned @ Total Bonus: $% (1.00 per level): 0 → 999999
+  - Fighter-16: Tempest Damage V: +0.00% damage in Tempest Form (3.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Fighter-17: Tempest Accuracy III: +0.00% accuracy in Tempest Form @ +0.00% Multishot chance in Tempest Form (1.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Fighter-18: Tempest Damage VI: +0.00% damage in Tempest Form (3.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Fighter-19: Tempest Accuracy IV: +0.00% accuracy in Tempest Form (3.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Fighter-20: Tempest Accuracy V: +0.00% accuracy in Tempest Form (4.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Fighter-21: Tempest Damage VII: +0.00% damage in Tempest Form (4.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Fighter-22: Tempest Accuracy VI: +0.00% accuracy in Tempest Form (5.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Fighter-23: Tempest Ultra Damage: Boosts your damage in Tempest Mode by +0.00 (10.00 per level) This upgrade is Locked!: 0 → 999999
+  - Fighter-24: Tempest One Huuuundred and Eighty: +0.00 Base Accuracy in Tempest Form (10.00 per level) This upgrade is Locked!: 0 → 999999
+  - Fighter-25: Tempest Damage VIII: +0.00% damage in Tempest Form (4.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Fighter-26: Tempest Accuracy VII: +0.00% accuracy in Tempest Form (6.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Fighter-27: Cooldust Hoarding: +0.00% Tempest DMG per POW 10 Cooldust owned (1.00 per level) This upgrade is Locked!: 0 → 999999
+  - Fighter-28: Tempest Damage IX: +0.00% damage in Tempest Form (5.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Fighter-29: Mastery Destruction: 1.00x Tempest DMG per Mastery completed in Sneaking @ Total Bonus: $ (2.00 per level) This upgrade is Locked!: 0 → 999999
+  - Fighter-30: Tempest Accuracy VIII: +0.00% accuracy in Tempest Form (7.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Fighter-31: Tempest Damage X: +0.00% damage in Tempest Form (6.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+
+**Info - Survival Path Upgrades:**
+  - Survival-0: Survival Path: Unlocks a new Survival upgrade, right here in The Compass! (1.00 per level): 14 → 26
+  - Survival-1: Tempest Heartbeat: +351.00 Base HP in Tempest Form (3.00 per level): 117 → 999999
+  - Survival-2: Tempest Defence: +252.00 Base Defence in Tempest Form (3.00 per level): 84 → 999999
+  - Survival-3: De Dust I: +74.00% Extra Dust (1.00 per level after Circle Multis): 74 → 999999
+  - Survival-4: 5 Minute Mile: +46.00% Movement Speed in Tempest Mode. @ Have you ever run a 5 minute mile? I haven't, but I'll edit this if I ever do! (1.00 per level): 46 → 999999
+  - Survival-5: Tempest Defence I: +103.00% defence in Tempest Form (1.00 per level after Circle Multis): 103 → 999999
+  - Survival-6: Moondust Hoarding: +20.00% Tempest Defence per POW 10 Moondust owned @ Total Bonus: $% (1.00 per level): 20 → 999999
+  - Survival-7: De Dust II: +35.00% Extra Dust (1.00 per level after Circle Multis): 35 → 999999
+  - Survival-8: Solardust Hoarding: +0.00% Extra Dust per POW 10 Solardust owned @ Total Bonus: $% (1.00 per level): 0 → 999999
+  - Survival-9: Tempest Health I: +0.00% total health in Tempest Form (1.00 per level after Circle Multis): 0 → 999999
+  - Survival-10: Tempest Defence II: +0.00% defence in Tempest Form @ +0.00% Movement Speed in Tempest Form (2.00 per level after Circle Multis): 0 → 999999
+  - Survival-11: Tempest Reach: +0.00 Pixels of Reach in Tempest Mode (3.00 per level): 0 → 100
+  - Survival-12: De Dust III: +20.00% Extra Dust (2.00 per level after Circle Multis): 10 → 999999
+  - Survival-13: Mountains of Dust: +0.00% Extra Dust (1.00 per level): 0 → 999999
+  - Survival-14: Can't Touch This: Increases invulnerability time in Tempest Form by +0.00 sec (0.10 per level): 0 → 30
+  - Survival-15: Tempest Defence III: +0.00% defence in Tempest Form (3.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Survival-16: Spire of Dust: 1.00x Extra Dust. @ Yea, this bonus is a whole new Multiplier, kinda baller... (1.00 per level) This upgrade is Locked!: 0 → 999999
+  - Survival-17: Tempest Health II: +0.00% total health in Tempest Form (2.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Survival-18: Novadust Discovery: You can now find Novadust from any monster, at a 1 in 10,000 chance. This upgrade boosts this chance by +0.00% (10.00 per level) This upgrade is Locked!: 0 → 999999
+  - Survival-19: Tempest Defence IV: +0.00% defence in Tempest Form (4.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Survival-20: Knockoff Compass: All compass upgrades are +$% Cheaper! (1.00 per level) This upgrade is Locked!: 0 → 999999
+  - Survival-21: De Dust IV: +0.00% Extra Dust (2.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Survival-22: Tempest Accuracy..?: +0.00% accur.. wait, accuracy? What are you doing in this section? (3.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Survival-23: De Dust V: +0.00% Extra Dust (3.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Survival-24: Tempest Defence V: +0.00% defence in Tempest Form (5.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Survival-25: Circle Supremacy: All Circle shaped Compass bonuses give 1.00x higher bonuses! (1.00 per level) This upgrade is Locked!: 0 → 999999
+  - Survival-26: Tempest Defence VI: +0.00% defence in Tempest Form (6.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+
+**Info - Nomadic Path Upgrades:**
+  - Nomadic-0: Nomadic Path: Unlocks a new Nomadic upgrade, right here in The Compass! (1.00 per level): 12 → 38
+  - Nomadic-1: Critter Culture: +20.00 base Critter per Trap, and +20.00% higher Trap-O-Vision collection rate! (1.00 per level): 20 → 999999
+  - Nomadic-2: Jade Coinage: 2.80x Jade Coin gain in Sneaking (3.00 per level): 60 → 999999
+  - Nomadic-3: Moon of Print: 3d Printer Samples grow by +1.60% every day for 100 days (0.02 per level): 80 → 200
+  - Nomadic-4: Exalted Stamps: +3.00 Exalted Stamp uses. Apply them to a stamp to PERMANENTLY double its bonus! Other sources can push Exalted Stamps beyond 2x! (1.00 per level): 3 → 999999
+  - Nomadic-5: Moon of Sneak: 2.30x higher Stealth for all ninja twins. You know what, I'll DOUBLE this bonus every 50 levels, trust me bro! (1.00 per level): 65 → 999999
+  - Nomadic-6: Printer Sale I: +0.00% reduction in cost for the Moon of Print upgrade (5.00 per level after Circle Multis): 0 → 999999
+  - Nomadic-7: Sneaky Sale I: +535.00% reduction in cost for the Moon of Sneak upgrade (5.00 per level after Circle Multis): 107 → 999999
+  - Nomadic-8: Magnesium Atom: Unlocks a new atom in the Atom Collider in World 3 (1.00 per level):  → ✔
+  - Nomadic-9: Sneaky Sale II: +180.00% reduction in cost for the Moon of Sneak upgrade (10.00 per level after Circle Multis): 18 → 999999
+  - Nomadic-10: All Knowing Eye: 1.00x higher Sneaking EXP Gain for all ninja twins (1.00 per level): 0 → 999999
+  - Nomadic-11: Moon of Damage: +0.00% higher damage for all characters. Not tempest damage, just good ol' classic IdleOn damage. (1.00 per level): 0 → 999999
+  - Nomadic-12: Damage Sale I: +60.00% reduction in cost for the Moon of Damage upgrade (5.00 per level after Circle Multis): 12 → 999999
+  - Nomadic-13: Talented Masters: +0.00 Talent PTS for all other Master Classes (1.00 per level) This upgrade is Locked!: 0 → 999999
+  - Nomadic-14: Opa Opa Opa!: +0.00 Opals to give to Villagers (1.00 per level) This upgrade is Locked!: 0 → 25
+  - Nomadic-15: Atomic Cost Crash: All Atoms are +0.00% cheaper to upgrade (1.00 per level) This upgrade is Locked!: 0 → 999999
+  - Nomadic-16: Damage Sale II: +0.00% reduction in cost for the Moon of Damage upgrade (10.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Nomadic-17: Atomic Potential: +0.00 Max LV for all atoms in the Atom Collider (1.00 per level) This upgrade is Locked!: 0 → 20
+  - Nomadic-18: Damage Sale III: +0.00% reduction in cost for the Moon of Damage upgrade (15.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Nomadic-19: Sneaky Sale III: +0.00% reduction in cost for the Moon of Sneak upgrade (20.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Nomadic-20: My Talent is Best Talent: +0.00 Talent PTS for the Wind Walker class only (1.00 per level) This upgrade is Locked!: 0 → 200
+  - Nomadic-21: Moon of Experience: +0.00% Class EXP for all characters (15.00 per level) This upgrade is Locked!: 0 → 999999
+  - Nomadic-22: Printer Sale II: +0.00% reduction in cost for the Moon of Print upgrade (10.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Nomadic-23: Experience Sale III: +0.00% reduction in cost for the Moon of Experience upgrade (15.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Nomadic-24: Monument Homage: +0.00% Monument AFK rate for all monuments in the Hole (1.00 per level) This upgrade is Locked!: 0 → 999999
+  - Nomadic-25: Experience Sale II: +0.00% reduction in cost for the Moon of Experience upgrade (10.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Nomadic-26: Moon of Sleep: +0.00% AFK Gains for all characters (0.20 per level) This upgrade is Locked!: 0 → 999999
+  - Nomadic-27: Experience Sale I: +0.00% reduction in cost for the Moon of Experience upgrade (5.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Nomadic-28: Snoozer Sale I: +0.00% reduction in cost for the Moon of Sleep upgrade (5.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Nomadic-29: Experience Sale V: +0.00% reduction in cost for the Moon of Experience upgrade (25.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Nomadic-30: Pristine Collector: +0.00% higher chance to find Pristine Charms in Sneaking (2.00 per level) This upgrade is Locked!: 0 → 999999
+  - Nomadic-31: Snoozer Sale III: +0.00% reduction in cost for the Moon of Sleep upgrade (15.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Nomadic-32: Aluminium Atom: Unlocks a new atom in the Atom Collider in World 3 (1.00 per level) This upgrade is Locked!: 0 → 1
+  - Nomadic-33: Experience Sale IV: +0.00% reduction in cost for the Moon of Experience upgrade (20.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Nomadic-34: Snoozer Sale II: +0.00% reduction in cost for the Moon of Sleep upgrade (10.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Nomadic-35: Pristine Sale I: +0.00% reduction in cost for the Pristine Collector upgrade (5.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Nomadic-36: Snoozer Sale IV: +0.00% reduction in cost for the Moon of Sleep upgrade (20.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Nomadic-37: Pristine Sale II: +0.00% reduction in cost for the Pristine Collector upgrade (10.00 per level after Circle Multis) This upgrade is Locked!: 0 → 999999
+  - Nomadic-38: Villagerz Learnz: 1.00x Villager EXP Gain, not that you need it though... (1.00 per level) This upgrade is Locked!: 0 → 999999
+
+**Info - Abomination Path Upgrades:**
+  - Total Abominations Slain: 15
+  - Abomination-1: Abomination Slayer I: You have slain the green mushroom abomination! @ +95.00 Base Tempest Damage (1.00 per level): 95 → 999999
+  - Abomination-2: Abomination Slayer II: You have slain the bored bean abomination! @ +88.00 Base Tempest Accuracy (1.00 per level): 88 → 999999
+  - Abomination-3: Abomination Slayer III: You have slain the carrot abomination! @ +41.00% Tempest Move Speed (1.00 per level): 41 → 999999
+  - Abomination-4: Abomination Slayer IV: You have slain the gigafrog abomination! @ +78.00 Base Tempest Defence (1.00 per level): 78 → 999999
+  - Abomination-5: Abomination Slayer V: You have slain the acorn abomination! @ +94.00% Tempest Damage (1.00 per level): 94 → 999999
+  - Abomination-6: Abomination Slayer VI: You have slain the rat abomination! @ +90.00 Pixels of Reach in Tempest Mode (1.00 per level): 90 → 999999
+  - Abomination-7: Abomination Slayer VII: You have slain the sandypot abomination! @ +9.00% Tempest Crit Chance (1.00 per level): 9 → 999999
+  - Abomination-8: Abomination Slayer VIII: You have slain the crabcake abomination! @ +11.00 Windwalker Talent PTS (1.00 per level): 11 → 999999
+  - Abomination-9: Abomination Slayer IX: You have slain the sandcastle abomination! @ +70.00% Extra Dust (1.00 per level): 70 → 999999
+  - Abomination-10: Abomination Slayer X: You have slain the mashed potato abomination! @ +15.00% Tempest Attack Speed (1.00 per level): 15 → 999999
+  - Abomination-11: Abomination Slayer XI: You have slain the moonmoon abomination! @ +4.00% Tempest Minimum DMG (1.00 per level): 4 → 999999
+  - Abomination-12: Abomination Slayer XII: You have slain the fishcrate abomination! @ +23.00 extra kills for Top of the Mornin' (1.00 per level): 23 → 999999
+  - Abomination-13: Abomination Slayer XIII: You have slain the snelbie abomination! @ +70.00% Medallion Drop Chance (1.00 per level): 70 → 999999
+  - Abomination-14: Abomination Slayer XIV: You have slain the flake abomination! @ +0.00% Multishot Chance in Tempest Mode (1.00 per level): 0 → 999999
+  - Abomination-15: Abomination Slayer XV: You have slain the bloque abomination! @ +0.00% Elemental Damage (1.00 per level): 0 → 999999
+  - Abomination-16: Abomination Slayer XVI: Defeat The... in W3 to reveal!: 0 → 999999
+  - Abomination-17: Abomination Slayer XVII: Defeat Bob... in W3 to reveal!: 0 → 999999
+  - Abomination-18: Abomination Slayer XVIII: Defeat Ove... in W3 to reveal!: 0 → 999999
+  - Abomination-19: Abomination Slayer XIX: Defeat Blo... in W3 to reveal!: 0 → 999999
+  - Abomination-20: Abomination Slayer XX: Defeat Bli... in W4 to reveal!: 0 → 999999
+  - Abomination-21: Abomination Slayer XXI: Defeat Dou... in W4 to reveal!: 0 → 999999
+  - Abomination-22: Abomination Slayer XXII: Defeat Pur... in W4 to reveal!: 0 → 999999
+  - Abomination-23: Abomination Slayer XXIII: Defeat Gor... in W4 to reveal!: 0 → 999999
+  - Abomination-24: Abomination Slayer XXIV: Defeat The... in W4 to reveal!: 0 → 999999
+  - Abomination-25: Abomination Slayer XXV: Defeat The... in W4 to reveal!: 0 → 999999
+  - Abomination-26: Abomination Slayer XXVI: Defeat Che... in W5 to reveal!: 0 → 999999
+  - Abomination-27: Abomination Slayer XXVII: Defeat Big... in W5 to reveal!: 0 → 999999
+  - Abomination-28: Abomination Slayer XXVIII: Defeat Mol... in W5 to reveal!: 0 → 999999
+  - Abomination-29: Abomination Slayer XXIX: Defeat Lyv... in W5 to reveal!: 0 → 999999
+  - Abomination-30: Abomination Slayer XXX: Defeat Our... in W5 to reveal!: 0 → 999999
+  - Abomination-31: Abomination Slayer XXXI: Defeat Gig... in W6 to reveal!: 0 → 999999
+  - Abomination-32: Abomination Slayer XXXII: Defeat Spl... in W6 to reveal!: 0 → 999999
+  - Abomination-33: Abomination Slayer XXXIII: Defeat Gla... in W6 to reveal!: 0 → 999999
+  - Abomination-34: Abomination Slayer XXXIV: Defeat Wis... in W6 to reveal!: 0 → 999999
+  - Abomination-35: Abomination Slayer XXXV: Defeat Pyo... in W6 to reveal!: 0 → 999999
+
+
+## Best Tesseract tier met: 1/10 Early W6
+**Tier 2 - Purchase more Total Tesseract Upgrades:**
+- _To reach Tier 3_
+  - Total Tesseract Upgrades: 543 → 1250
+- _To reach Tier 4_
+  - Total Tesseract Upgrades: 543 → 1650
+- _To reach Tier 5_
+  - Total Tesseract Upgrades: 543 → 2750
+
+**Tier 1 - Level up the following account-wide Tesseract Upgrades:**
+- _To reach Tier 2_
+  - Parallel Statues: 0 → 10
+- _To reach Tier 3_
+  - Parallel Statues: 0 → 20
+  - Ethereal Opals: 0 → 10
+  - Parallel Golden Food: 0 → 10
+- _To reach Tier 4_
+  - Parallel Statues: 0 → 25
+  - Ethereal Opals: 0 → 20
+  - Parallel Golden Food: 0 → 20
+  - My Talents, and Mine Alone: 0 → 30
+  - Villager Indoctrination: 0 → 20
+
+**Info - Tesseract Currencies:**
+- _Currencies_
+  - Total Tachyons Collected: 32.994M
+  - Fight with Arcane Form enabled to collect 1,000 Arcane Fragments, then use the stack. This enables AFK Fighting on Arcane Cultists to produce 1 Arcane Rock per hour!: 177 → 1000
+  - Singulon: 4.417M
+  - Doubulon: 2.218K
+  - Verdon: 0.000
+  - Bludon: 0.000
+  - Massivon: 4.982K
+  - Aurion: 0.000
+  - Total Tachyon multi: 8.288x
+- _Tachyon Multi Group A: 1.48x_
+  - Tesseract Upgrade 'Ripple in Spacetime': +0% Tachyons: 0 → 999999
+  - Tesseract Talent: +37.50% Tachyons
+  - Tesseract Upgrade 'Verdon Hoarding': +0% Tachyons: 0 → 999999
+  - Tesseract Upgrade 'Aurion Hoarding': +0% Tachyons: 0 → 999999
+  - Lab Jewel - Eternal Energy Jewel: +0/75%: 0 → 1
+  - Arcade Bonus 50: +10/404% Arcane Cultist Tachyons: 5 → 101
+- _Tachyon Multi Group B: 1.15x_
+  - Emperor Showdown : 1.15x Arcane Cultist Extra Tachyons: 3 → ∞
+  - Alchemy Bubbles - Tachyon Bubble: +0.5/250%: 1 → 10000
+- _Bone Multi Group C: 1.00x_
+  - Pristine Charms - Mystery Fizz: 1.3x Extra Arcane Cultist Tachyons: 0 → 1
+- _Tachyon Multi Group D: 1.01x_
+  - Backup Energy Talent: 1.01x Tachyons
+- _Tachyon Multi Group E: 1.20x_
+  - Gemshop - Arcane Cultist Pack: 1.2/1.2x Tachyons:  → ✔
+- _Tachyon Multi Group F: 1x_
+  - Vial - Paper Pint: +0%: 0 → 13
+- _Tachyon Multi Group G: 4x_
+  - Companions - Balloonfish: 4x Coins from monsters, and 4x Masterclass drops:  → ✔
+
+**Info - Tesseract Upgrades:**
+- _Upgrades_
+  - Total Tesseract Upgrades: 543
+  - Arcanist Damage: +100 Base Damage in Arcanist Form: 100 → 999999
+  - Arcanist Accuracy: +75 Base Accuracy in Arcanist Form: 75 → 999999
+  - Arcanist Defence: +66 Base Defence in Arcanist Form: 66 → 999999
+  - The Prisma Bubble is Real: While in Arcanist Form, 1 in $ mobs drop Prisma Bubbles:  → ✔
+  - Arcanist Cataclysm: +50% Total Damage in Arcanist Form: 50 → 999999
+  - Wand Drops: Mobs can drop Arcanist Weapons up to 165% Quality: 33 → 999999
+  - Arcanist Damage II: +210 Base Damage in Arcanist Form: 70 → 999999
+  - Tenteyecle Nostalgia: Tenteyecle now works again, but only has a $% chance: 25 → 50
+  - Arcanist Crits: +25% Critical Hit chance in Arcanist Form: 25 → 70
+  - Arcanist Accuracy II: +120 Base Accuracy in Arcanist Form: 60 → 999999
+  - World Ender: Defeating the World Boss now unlocks the next world:  → ✔
+  - Arcanist Defence II: +16 Base Defence in Arcanist Form: 8 → 999999
+  - Singulon Hoarding: +46% Arcanist Damage per POW 10 Purple Tachyon owned: 23 → 999999
+  - Arcane Charging: Arcane Crystals take $ kills to charge instead of 200: 6 → 100
+  - Arcanist Supercharge: +0% Critical Damage in Arcanist Form: 0 → 999999
+  - Arcanist Damage III: +0 Base Damage in Arcanist Form: 0 → 999999
+  - Spheres of Gold: +0% extra Gold Balls earned in the Arcade: 0 → 999999
+  - Ripple in Spacetime: +0% Extra Tachyons: 0 → 999999
+  - Parallel Statues: 0% chance for Statues to drop with 2x Quantity: 0 → 40
+  - Arcanist Accuracy III: +0 Base Accuracy in Arcanist Form: 0 → 999999
+  - Arcane Basics: Basic attacks now do Arcane damage: 0 → 1
+  - Fastcasting: +0% faster Attack Speed while in Arcanist Form Requires 17 more Upgrades to unlock: 0 → 999999
+  - Arcanist of All Trades: +0% Defence and Accuracy in Arcanist Form Requires 67 more Upgrades to unlock: 0 → 999999
+  - Ring Drops: Mobs can drop Arcanist Rings up to 0% Quality Requires 127 more Upgrades to unlock: 0 → 999999
+  - Arcanist Cataclysm II: +0% Total Damage in Arcanist Form Requires 192 more Upgrades to unlock: 0 → 999999
+  - Ethereal Opals: +0 Opals to give to villagers Requires 257 more Upgrades to unlock: 0 → 25
+  - Inviting a Plus One: +0% chance for crystals to spawn +1 more Arcane Mob Requires 347 more Upgrades to unlock: 0 → 300
+  - Doubulon Hoarding: +0% Arcanist Accuracy per POW 10 Brown Tachyons owned Requires 447 more Upgrades to unlock: 0 → 999999
+  - Jewel of Deadly Wrath: Permanently unlocks a new Jewel in the Lab Requires 507 more Upgrades to unlock: 0 → 1
+  - Arcanist Defence III: +0 Base Defence in Arcanist Form Requires 607 more Upgrades to unlock: 0 → 999999
+  - Parallel Golden Food: 0% chance for Golden Food to drop with 2x Quantity Requires 707 more Upgrades to unlock: 0 → 40
+  - Arcanist Cataclysm III: +0% Total Damage in Arcanist Form Requires 807 more Upgrades to unlock: 0 → 999999
+  - Villager Indoctrination: 1.00x Villager EXP gain in World 5 Requires 957 more Upgrades to unlock: 0 → 999999
+  - My Talents, and Mine Alone: +0 Talent PTS for the Arcane Cultist class only Requires 1107 more Upgrades to unlock: 0 → 200
+  - Verdon Hoarding: +0% Extra Tachyon per POW 10 Green Tachyons owned Requires 1257 more Upgrades to unlock: 0 → 999999
+  - Jewel of the North Winds: Permanently unlocks a new Jewel in the Lab Requires 1457 more Upgrades to unlock: 0 → 1
+  - Arcanist Damage IV: +0 Base Damage in Arcanist Form Requires 1507 more Upgrades to unlock: 0 → 999999
+  - Eternal Stream: 1.00x higher Equinox Bar Fill Rate Requires 1807 more Upgrades to unlock: 0 → 999999
+  - Arcanist Accuracy IV: +0 Base Accuracy in Arcanist Form Requires 2057 more Upgrades to unlock: 0 → 999999
+  - Fractal Tesseract: 1.00x higher bonuses from most Tesseract upgrades Requires 2207 more Upgrades to unlock: 0 → 50
+  - Astrology Cultism: Seraph Cosmos's multiplier is now $x instead of 1.10x Requires 2307 more Upgrades to unlock: 0 → 10
+  - Bludon Hoarding: +0% Arcanist DEF per POW 10 Red Tachyons owned Requires 2457 more Upgrades to unlock: 0 → 999999
+  - Arcanist Cataclysm IV: +0% Total Damage in Arcanist Form Requires 2807 more Upgrades to unlock: 0 → 999999
+  - Jewel of Eternal Energy: Permanently unlocks a new Jewel in the Lab Requires 3157 more Upgrades to unlock: 0 → 1
+  - Arcanist of All Trades II: +0% Defence and Accuracy in Arcanist Form Requires 3307 more Upgrades to unlock: 0 → 999999
+  - Pinnacle of Prisma: Prisma Bubbles give $x higher bonuses instead of 2.00x Requires 3457 more Upgrades to unlock: 0 → 20
+  - Arcanist Defence IV: +0 Base Defence in Arcanist Form Requires 3757 more Upgrades to unlock: 0 → 999999
+  - Gambit Grandmaster: 1.00x higher total PTS in the Gambit Cavern Requires 4057 more Upgrades to unlock: 0 → 200
+  - Vicar of the Emperor: All bonuses from defeating The Emperor are 1.00x higher Requires 4357 more Upgrades to unlock: 0 → 50
+  - Massivon Hoarding: +0% cheaper upgrades per POW 10 Silver Tachyons owned Requires 4557 more Upgrades to unlock: 0 → 999999
+  - Arcanist Damage V: +0 Base Damage in Arcanist Form Requires 4857 more Upgrades to unlock: 0 → 999999
+  - Drop Rate Crossfire: 0% of your Drop Rate affects Prisma Bubble drop chance Requires 5157 more Upgrades to unlock: 0 → 100
+  - Arcanist Accuracy V: +0 Base Accuracy in Arcanist Form Requires 5357 more Upgrades to unlock: 0 → 999999
+  - Arcanist Cataclysm V: +0% Total Damage in Arcanist Form Requires 5657 more Upgrades to unlock: 0 → 999999
+  - Endless Reductions: +0% cheaper Summoning upgrades per Endless Mode Victory Requires 5957 more Upgrades to unlock: 0 → 999999
+  - Arcanist of All Trades III: +0% Defence and Accuracy in Arcanist Form Requires 6207 more Upgrades to unlock: 0 → 999999
+  - Aurion Hoarding: +0% Extra Tachyons per POW 10 Gold Tachyons owned Requires 6457 more Upgrades to unlock: 0 → 999999
+  - Universe Talent: +0 Talent LVs for all characters, always! Requires 6757 more Upgrades to unlock: 0 → 5
+  - Beyond All Limits: The max Arcane Crystal bonus is +$x higher Requires 7057 more Upgrades to unlock: 0 → 10
+
+
+## Come back after unlocking a Royal Guardian (Divine Knight's master class)!
+
+## Best Upgrade Vault tier met: 0/7 Late W4
+**Tier 0 - Progression Tiers:**
+- _To reach Tier 1_
+  - Go Go Secret Owl: +750.00% Feathers/sec for Orion the Horned Owl (7.50 per level after Vault Mastery 1): 100 → 102
+- _To reach Tier 2_
+  - Major Discount: All upgrades in the Vault are % cheaper (4.00 per level: Not scaled by Vault Mastery 1): 80 → 81
+- _To reach Tier 3_
+  - Major Discount: All upgrades in the Vault are % cheaper (4.00 per level: Not scaled by Vault Mastery 1): 80 → 81
+  - Go Go Secret Owl: +750.00% Feathers/sec for Orion the Horned Owl (7.50 per level after Vault Mastery 1): 100 → 102
+
+**Info - Vault Upgrades:**
+- _Upgrades_
+  - Total Vault Upgrades: 9,272
+  - Bigger Damage: +750.00 Damage. Monsters hate this upgrade! (1.50 per level after Vault Mastery 1):  → ✔
+  - Natural Talent: +200.00 Talent Points. Go spend them! (1.00 per level: Not scaled by Vault Mastery 1):  → ✔
+  - Monster Tax: +1500.00% Coins dropped by Monsters. (3.00 per level after Vault Mastery 1):  → ✔
+  - Wicked Smart: +990.00% Class EXP Gain. Leveling up gives you Talent Pts! (3.00 per level after Vault Mastery 1): 330 → 514
+  - Bullseye: +660.00 Accuracy. Useful when you start missing! (1.50 per level after Vault Mastery 1): 440 → 500
+  - Steel Guard: +150.00 Defence. Useful when monsters start hurting! (1.50 per level after Vault Mastery 1):  → ✔
+  - Evolving Talent: +200.00 Talent Points for Warrior, Archer, and Mage! (1.00 per level: Not scaled by Vault Mastery 1):  → ✔
+  - Massive Whirl: Whirl is 2x as big and can hit +2.00 more monsters! (2.00 per level: Not scaled by Vault Mastery 1):  → ✔
+  - Rapid Arrows: Piercing Arrow fires double arrows! (1.00 per level: Not scaled by Vault Mastery 1):  → ✔
+  - Dual Fireballs: Fireball casts in both directions at the same time! (1.00 per level: Not scaled by Vault Mastery 1):  → ✔
+  - Weapon Craft: All crafted weapons give +75.00% more damage. Go craft a new weapon at the Anvil in Codex (15.00 per level after Vault Mastery 1):  → ✔
+  - Carry Capacity: Can carry +750.00 more resources per slot! Craft Bags at the anvil to boost this way more! (7.50 per level after Vault Mastery 1):  → ✔
+  - Baby on Board: +150.00% Class EXP Gain for your Lowest LV Player (3.00 per level after Vault Mastery 1):  → ✔
+  - Major Discount: All upgrades in the Vault are % cheaper (4.00 per level: Not scaled by Vault Mastery 1): 80 → 81
+  - Bored to Death: +75.00% Coins from Monsters per POW 10 Bean Kills. (7.50 per level after Vault Mastery 1):  → ✔
+  - Knockout! (11 stacks): +7.50% Total Damage per Knockout! Current Target: Sandy Pot (1.50 per level after Vault Mastery 1):  → ✔
+  - Stamp Bonanza: 4.00x higher bonuses from Sword, Heart, Target, and Shield Stamps (3.00 per level after Vault Mastery 1):  → ✔
+  - Mining Payday: Boosts Coins based on total ores mined Go do the mining on your 2nd player! (3.00 per level after Vault Mastery 1):  → ✔
+  - Drops for Days: +75.00% Drop Rate, also known by the IdleOn community as DR (1.50 per level after Vault Mastery 1):  → ✔
+  - Happy Doggy: +300.00% Dog Happiness (3.00 per level after Vault Mastery 1):  → ✔
+  - Slice N Dice: +300.00 Base Damage per POW 10 Carrot Kills. (3.00 per level after Vault Mastery 1):  → ✔
+  - Go Go Secret Owl: +750.00% Feathers/sec for Orion the Horned Owl (7.50 per level after Vault Mastery 1): 100 → 102
+  - Boss Decimation: +37.50% Boss Damage (1.50 per level after Vault Mastery 1):  → ✔
+  - Sleepy Time: +30.00% AFK Gains for Fighting and Skilling (1.50 per level after Vault Mastery 1):  → ✔
+  - Production Revolution: +750.00% faster Anvil Production (7.50 per level after Vault Mastery 1):  → ✔
+  - Statue Bonanza: 2.50x higher bonuses from Power, Speed, Mining, and Lumberbob Statues (3.00 per level after Vault Mastery 1):  → ✔
+  - Beeg Forge: +750.00% higher Forge Capacity (7.50 per level after Vault Mastery 1):  → ✔
+  - Stick Snapping: +75.00% Total Damage per POW 10 Branch Kills. (1.50 per level after Vault Mastery 1):  → ✔
+  - Liquid Knowledge: +150.00% Alchemy EXP Gain (1.50 per level after Vault Mastery 1):  → ✔
+  - Bug Knowledge: +150.00% Catching EXP Gain (1.50 per level after Vault Mastery 1):  → ✔
+  - Fish Knowledge: +150.00% Fishing EXP Gain (1.50 per level after Vault Mastery 1):  → ✔
+  - Dirty Money: +75.00% Coins from Monsters per POW 10 Poop Kills (3.00 per level after Vault Mastery 1):  → ✔
+  - Vault Mastery: 1.50x higher bonuses from all the Vault Upgrades above with the Blue Highlight!!! (1.00 per level: Not scaled by Vault Mastery 1):  → ✔
+  - Storage Slots: +24.00 more slots in your Storage Chest! Great for moving items between players! (1.00 per level: Not scaled by Vault Mastery 2):  → ✔
+  - Recipe for Profit: +75.00% Coins per recipe unlocked from Taskboard! (1.50 per level after Vault Mastery 2):  → ✔
+  - Schoolin' the Fish: +30.00% Class EXP per POW 10 fish caught. (1.50 per level after Vault Mastery 2):  → ✔
+  - Straight to Storage: You can now deposit resources from AFK straight to storage. Other items will still drop on the ground. (1.00 per level: Not scaled by Vault Mastery 2):  → ✔
+  - Bubble Money: +15.00% Coins from Mobs for each time you upgrade an Alchemy Bubble. (1.50 per level after Vault Mastery 2):  → ✔
+  - Drip Drip Drip: +150.00% faster Liquid Generation for Alchemy. This is one of the costs to upgrade bubbles! (7.50 per level after Vault Mastery 2):  → ✔
+  - Active Learning: 4.00x more Class EXP gained from defeating monsters while the game is open. (3.00 per level after Vault Mastery 2):  → ✔
+  - Stunning Talent: +100.00 Talent Points for your Subclass. Talk to Specius in World 2 Map 3 to get your subclass!!! (1.00 per level: Not scaled by Vault Mastery 2):  → ✔
+  - Bug Power En Masse: +30.00% Total Damage per POW 10 bugs caught. (1.50 per level after Vault Mastery 2):  → ✔
+  - Vial Overtune: All vials give 1.30x higher bonuses. (10.00 per level: Not scaled by Vault Mastery 2):  → ✔
+  - Active Murdering: Killing monsters open portals 2.00x faster while the game is open. (1.00 per level: Not scaled by Vault Mastery 2):  → ✔
+  - Card Retirement: Cards that give Card Drop Rate bonuses become PASSIVE, so you never need to equip them again! (1.00 per level: Not scaled by Vault Mastery 2):  → ✔
+  - Go Go Secret Kangaroo Mouse: +3750.00% Bluefish for Poppy the Kangaroo Mouse! (15.00 per level after Vault Mastery 2):  → ✔
+  - All Armoured Up: All equipment gives 2.50x more DEF stat. You'll need this to not die from monsters! (1.50 per level after Vault Mastery 2):  → ✔
+  - Daily Mailbox: Get 15.00 Post Office boxes every day you open up IdleOn and play it! (1.50 per level after Vault Mastery 2):  → ✔
+  - Buildie Sheepie: +60.00% Construction SPD per POW 10 Sheepie Kills. (3.00 per level after Vault Mastery 2):  → ✔
+  - Quest KAPOW!: Raises the max LV of the star talent to 200.00 You'll see this star talent on Page 1. (1.00 per level: Not scaled by Vault Mastery 2):  → ✔
+  - Critters 'n Souls: +450.00% more Critters and Souls from all sources! (1.50 per level after Vault Mastery 2):  → ✔
+  - Slight Do-Over: Hold down on a Talent to refund, doable 20.00 times every day. This will refund the points! (1.00 per level: Not scaled by Vault Mastery 2):  → ✔
+  - Duplicate Entries: Whenever you get new colosseum tickets, you get DOUBLE the amount! (1.00 per level: Not scaled by Vault Mastery 2):  → ✔
+  - Special Talent: +150.00 Star Talent Points (1.00 per level: Not scaled by Vault Mastery 2):  → ✔
+  - Kitchen Dream-mare: 23.59x meal cooking speed Go on lad, turn that kitchen around! (9.00 per level after Vault Mastery 2): 251 → 500
+  - Lab Knowledge: +150.00% Lab EXP Gain for all players (1.50 per level after Vault Mastery 2):  → ✔
+  - Foraging Forever: +375.00% Foraging Speed for all Mobs, so you can gather spices so much faster! (1.50 per level after Vault Mastery 2):  → ✔
+  - Teh TOM: +400.00 Tome Score. Maybe this will get you into the Top 1% Score of all IdleOn players? (2.00 per level: Not scaled by Vault Mastery 2): 200 → 501
+  - Pet Punchies: +750.00% Mob Damage for all Mobs, so you can win Mob battles easier and collect new spices! (3.00 per level after Vault Mastery 2):  → ✔
+  - Breeding Knowledge: +300.00% Breeding EXP Gain. Also, rare eggs now have a HUGE exp multi! (3.00 per level after Vault Mastery 2):  → ✔
+  - Cooking Knowledge: +930.00% Cooking EXP Gain. This bonus is weird, it actually goes up faster the more you level it! (3.00 per level after Vault Mastery 2): 310 → 500
+  - Vault Mastery II: 1.50x higher bonuses from all the Vault Upgrades above with the Green Highlight!!! (1.00 per level: Not scaled by Vault Mastery 2):  → ✔
+  - Speedy Sailing: +110.00% Faster Sailing speed for all boats! Faster trips mean more CHESTS! (1.10 per level after Vault Mastery 3):  → ✔
+  - Artifact Find Chance: +260.70% higher chance of finding Artifacts, which is the entire point of Sailing! (1.10 per level after Vault Mastery 3): 237 → 250
+  - Skulltrick: All monster kills count for +100.00% more for opening Portals to the next map! (1.00 per level: Not scaled by Vault Mastery 3):  → ✔
+  - Go Go Bubba the Seal: 20.80x Meat Slices for Bubba the Seal! (11.00 per level after Vault Mastery 3): 180 → 500
+  - Ocean Knowledge: +110.00% Sailing EXP Gain (1.10 per level after Vault Mastery 3):  → ✔
+  - Sailing Loot: Find +330.00% more treasure when opening Chests! This loot is spent upgrading Sailing Boats. (2.20 per level after Vault Mastery 3): 150 → 200
+  - Mega Bits: Gain 10.63x more Bits! This is the currency you use for all upgrades within Gaming. (5.50 per level after Vault Mastery 3): 175 → 300
+  - Gamer Knowledge: +110.00% Gaming EXP Gain (1.10 per level after Vault Mastery 3):  → ✔
+  - Collection Cashout: Monsters drop +20.00% more coins for every card You've found. (1.00 per level: Not scaled by Vault Mastery 3):  → ✔
+  - Divinity Points: Gain +220.00% more Points in Divinity, used to unlock new Divine gods to link to! (2.20 per level after Vault Mastery 3): 100 → 102
+  - Divine Knowledge: +110.00% Divinity EXP Gain (1.10 per level after Vault Mastery 3):  → ✔
+  - Smarter Villagers: +30.00% EXP gain for all Villagers! (1.00 per level: Not scaled by Vault Mastery 3): 30 → 50
+  - Super Slab: All Slab bonuses are 1.13x larger. You can see these at the top of your Slab in W5 town. (1.00 per level: Not scaled by Vault Mastery 3): 13 → 20
+  - Better Captains: You Sailing Captains gain +110.00% more EXP from each trip they make! (1.10 per level after Vault Mastery 3):  → ✔
+  - Big Blessings: All Divinity Blessings have a +29.00 higher Max LV! (1.00 per level: Not scaled by Vault Mastery 3): 29 → 30
+  - Farming Knowledge: +110.00% Farming EXP Gain (1.10 per level after Vault Mastery 3):  → ✔
+  - Croppius Evolvius: 14.20x higher Evo Chance for all Farming crops! (8.80 per level after Vault Mastery 3): 150 → 250
+  - Properly Funded Research: All Crop Depot bonuses are +9.00% higher! (1.00 per level: Not scaled by Vault Mastery 3): 9 → 10
+  - Raw Damage: +154.00% Damage for all players. This is indeed additive, don't get too excited. (2.20 per level after Vault Mastery 3): 70 → 500
+  - Finders Keepers: +132.00% more Jade gained from Sneaking! Use these to upgrade your Ninja Twins! (1.10 per level after Vault Mastery 3): 120 → 250
+  - Sneaking Knowledge: +88.00% Seanking EXP Gain (1.10 per level after Vault Mastery 3): 80 → 100
+  - White Essentials: Generate +137.50% more White Essence per hour to spend on Summoning upgrades! (1.10 per level after Vault Mastery 3): 125 → 200
+  - Summoning Knowledge: +93.50% Summoning EXP Gain (1.10 per level after Vault Mastery 3): 85 → 100
+  - Bigger Better Beans: Get +54.00% more Magic Beans to spend at the Night Market! (2.00 per level: Not scaled by Vault Mastery 3): 27 → 50
+  - 24 Karat Foods: Golden Food bonuses are +18.00% bigger. This is extra powerful thanks to the Beanstalk! (1.00 per level: Not scaled by Vault Mastery 3): 18 → 50
+  - Rest of the Essentials: Generate +99.00% more of the other Essence! (1.10 per level after Vault Mastery 3): 90 → 200
+  - Topheavy Charms: Boost the max possible LV by +50.00 for all Sneaking Charms you find! (1.00 per level: Not scaled by Vault Mastery 3): 50 → 100
+  - Vault Mastery III: 1.10x higher bonuses from all the Vault Upgrades above with the Red Highlight!!! (1.00 per level: Not scaled by Vault Mastery 3): 10 → 50
+
+
+## Best Stamp tier met: 13/20 Mid W6
+**Tier 17 - Improve your total stamp levels:**
+- _To reach Tier 18_
+  - Total Stamp Levels: 9222 → 11000
+- _To reach Tier 19_
+  - Total Stamp Levels: 9222 → 13000
+
+**Tier 13 - Improve high-priority Stamps:**
+- _To reach Tier 14_
+  - Skill: Drippy Drop Stamp: 75 → 85
+- _To reach Tier 15_
+  - Skill: Ladle Stamp: 80 → 100
+- _To reach Tier 16_
+  - Skill: Bag o Heads Stamp: 96 → 120
+  - Skill: Drippy Drop Stamp: 75 → 100
+  - Skill: Ladle Stamp: 80 → 180
+
+**Info - Sources of Carry Capacity:**
+- _Stamps_
+  - Jade Emporium - Level Exemption: Completely and utterly removes the UNDER-LEVELED bonus reduction of all stamps in your collection, now and forever. Amen.:  → ✔
+  - Lab Bonus - Certified Stamp Book: 2/2x:  → ✔
+  - Pristine Charms - Liqorice Rolle: 1.25x Bigger Bonuses of Non Misc Stamps:  → ✔
+  - Lil' Mining Baggy Stamp: +525 Mining Carry Cap: 210 → 310
+  - Choppin' Bag Stamp: +475 Choppin Carry Cap: 190 → 330
+  - Matty Bag Stamp: +500 Material Carry Cap: 200 → 410
+  - Bag o Heads Stamp: +240% Fish Carry Cap: 96 → 224
+  - Bugsack Stamp: +300% Bug Carry Cap: 120 → 224
+  - Mason Jar Stamp: +180.6% All Carry Cap: 84 → 160
+- _Account Wide_
+  - Bribe : Bottomless Bags: +5/5%:  → ✔
+  - Guild Bonus - Rucksack: +17.76% Total Carry Cap: 17 → 50
+  - Level 24 Pantheon Shrine: +76% Shrines have no Max level. Goal of 32 is arbitrary: 24 → 32
+  - Chaotic Chizoar card to increase Shrine (1.35x multi already included):  → ✔
+  - Gem Shop - Carry Capacity (Inventory and Storage): +250/250%:  → ✔
+  - Star Sign - Seraph Cosmos: Multis Passive signs by 1.949/5x. Increases every 20 Summoning levels. (Note: Some lower leveled characters have less): 126 → 140
+- _Character Specific_
+  - Silkrode Nanochip: None Owned. Would double other signs if equipped.: 0 → 1
+  - Starsign: Mr No Sleep: 30/30% base:  → ✔
+  - Starsign: Pack Mule: 10/10% base:  → ✔
+  - Starsign: The OG Skiller: 5/5% base:  → ✔
+  - Total Starsign Value: 87.69%
+  - Jman's Extra Bags talent (Materials only): 250 → 441
+  - 113 available Inventory Slots
+  - Highest Type-Specific Capacity Bag crafted
+  - Prayer : Ruck Sack: 0/177%: 0 → 50
+  - Prayer : REMOVE ZERG RUSHOGEN (-0% Carry Capacity): ❌ → 
+  - Star Talent: Telekinetic Storage:  → ✔
+
+**Info - Sources of Stamp Cost Reduction:**
+- _Vials_
+  - Vial - Blue Flav (Platinum Ore): 88.14%:  → ✔
+  - Vial - Venison Malt (Mongo Worm Slices): 117.52%:  → ✔
+  - Total Vial reduction (90% hardcap):  → ✔
+- _Uncapped_
+  - Sigil: Envelope Pile: 1 → 5
+  - Jade Emporium - Ionized Sigils: Sigils can now be upgraded a 3rd time. Push past lame ol' yellow, and further increasing those sigil boosts!:  → ✔
+  - Artifact : Chilled Yarn increases sigil by 4x: 3 → 7
+
+**Info - Exalted Stamps:**
+- _Sources of Exalt Bonus_
+  - Total Exalted Bonus: 2.15x
+  - Base Value: +100%
+  - Atom Collider : Aluminium: +0/40%: 0 → 40
+  - Pristine Charms - Jellypick: +20% Stamp Doubler Bonus: 0 → 1
+  - Armor Set - Emperor Set: Ribbons and Exalted Stamps give 1.00x more multi: 0 → 1
+  - Compass : Abomination-17: Abomination Slayer XVII: +0/999999%: 0 → 999999
+  - Event Shop : Extra Exaltedness: +0/20%
+  - Legend Talent - Wowa Woowa: The bonus from Prisma Bubbles and Exalted Stamps is +15% higher:  → ✔
+  - Gallery - Honey Yellow Palette: +0%
+  - Exotic Market - EXALTED ELDOU: +0/2% Exalted Stamp Bonus: 0 → ∞
+  - Spelunking - Exalts Found: +0%
+  - Unique Sushi #18: All your Exalted Stamps give a 0.01x higher bonus than before: 0 → 1
+  - Obstruction 51 - Fancy Facet: All your Exalted Stamps give a 0.01x higher bonus than before: 0 → 1
+- _Available Exalts_
+  - Total Exalted Stamps spent: 2/3: 2 → 3
+  - Exalted Stamps from Wind Walker Compass : 3: 3 → 999999
+  - Exalted Stamps from Gem Shop (Limited Specials): 0: 0 → ∞
+- _Remaining Recommended Exalts_
+  - Skill: Summoner Stone Stamp: 0 → 1
+  - Skill: Multitool Stamp: 0 → 1
+  - Skill: Matty Bag Stamp: 0 → 1
+  - Combat: Golden Sixes Stamp: 0 → 1
+  - Skill: Drippy Drop Stamp: 0 → 1
+  - Misc: Refinery Stamp: 0 → 1
+  - Skill: Bugsack Stamp: 0 → 1
+  - Skill: Bag o Heads Stamp: 0 → 1
+  - Skill: Lil' Mining Baggy Stamp: 0 → 1
+  - Skill: Choppin' Bag Stamp: 0 → 1
+  - Misc: Card Stamp: 0 → 1
+  - Skill: Divine Stamp: 0 → 1
+  - Misc: Golden Apple Stamp: 0 → 1
+  - Misc: Vendor Stamp: 0 → 1
+  - Misc: Cavern Resource Stamp: 0 → 1
+- _Current Exalts_
+  - Misc: Mason Jar Stamp:  → ✔
+  - Misc: Crystallin:  → ✔
+
+
+## Best Bribe tier met: 6/6 You best ❤️ True Max
+
+## Best Smithing tier met: 6/6 You best ❤️ True Max
+**Info - Sources of Forge Ore Capacity:**
+- _Static Sources_
+  - Achievements - Vitamin D-licious: +50/50%:  → ✔
+  - Bribe : Forge Cap Smuggling: 1.3/1.3x:  → ✔
+  - Rift #16: Skill Mastery unlocked:  → ✔
+  - Rift - Skill Mastery at 300 Smithing: +25/25%:  → ✔
+- _Scaling Sources_
+  - Forge Upgrade: Ore Capacity Boost: +13250/13250:  → ✔
+  - Hard Resources- Godshard Ore card: +150/210% Forge Cap and SPD (Passive): 5 → 7
+  - Stamps - Forge Stamp: +34.29% Forge Capacity: 100 → 240
+  - Arcade Bonus 26: +0/201% Forge Capacity: 0 → 101
+  - Villager Cosmos Majik - Beeg Beeg Forge: Increase the forge capacity by 3/243x: 1 → 5
+  - Upgrade Vault - Beeg Forge: +750.00% higher Forge Capacity (7.50 per level after Vault Mastery 1):  → ✔
+
+**Info - Total Capacity and Bar thresholds:**
+- _Total Capacity_
+  - Total Capacity: 2,058,177
+- _Bars per Forge Slot_
+  - 137 Godshard Bars. 11,823 cap to next bar: 3177 → 15000
+  - 514 Marble Bars. 1,823 cap to next bar: 2177 → 4000
+  - 2,058 Dreadlo Bars. 823 cap to next bar: 177 → 1000
+  - 4,116 Starfire Bars. 323 cap to next bar: 177 → 500
+  - 8,232 Lustre Bars. 73 cap to next bar: 177 → 250
+  - 20,581 Void Bars. 23 cap to next bar: 77 → 100
+  - 51,454 Dementia Bars. 23 cap to next bar: 17 → 40
+  - 128,636 Platinum Bars. 15 cap to next bar: 1 → 16
+  - 294,025 Gold Bars. 5 cap to next bar: 2 → 7
+  - 514,544 Iron Bars. 3 cap to next bar: 1 → 4
+  - 1,029,088 Copper Bars. 1 cap to next bar: 1 → 2
+
+
+## Best Statues tier met: 5/11 Mid W7
+**Tier 5 - Beef up those statues:**
+- _To reach Tier 6_
+  - Level up Box Statue: Candy or Active ES at Penguins: 25 → 40
+  - Level up Seesaw Statue: Candy or Active ES at Cryosnakes: 25 → 40
+  - Level up Essence Statue: Crystals with DK at Minichiefs: 2 → 40
+- _To reach Tier 10_
+  - Level up Essence Statue: Crystals with DK at Minichiefs: 2 → 80
+- _To reach Tier 11_
+  - Level up Dragon Statue: AFK Cavern 15: 4 → 150
+
+**Info - To-Do list before dedicated Onyx Statue farming:**
+- _Crystal Chance and Drop Rate_
+  - Chocolatey Chip for more Crystal Mobs:  → ✔
+  - Minimum 3 star Hyperion Nebula- Demon Genie card: +90/105% Crystal Mob Spawn Chance: 6 → 7
+  - Minimum 3 star Blunder Hills- Poop card: +60/70% Crystal Mob Spawn Chance: 6 → 7
+  - Stamps - Crystallin: +184.86% Spawn Chance (Minimum level 100):  → ✔
+  - Star Talent 'Crystals 4 Dayys' obtained by completing Picnic Stowaway's quest: "The Last Supper, at Least for Today":  → ✔
+  - Sailing : Moai Head artifact to apply Shrines everywhere:  → ✔
+  - Minimum 1% (1 in 100) Crystal Spawn Chance on Non-Jman: 5.4070% (1 in 18.49):  → ✔
+  - Level 299/299 booked Orb of Remembrance talent (Divine Knight only):  → ✔
+  - Minimum 10x Drop Rate (per Tome): 158.00x:  → ✔
+- _Statue Value_
+  - Startue Exp bubble: 18.506/20%+ minimum: 171 → 240
+  - Total Skinny 0 Cal (Snake Skin) Vial value (100% hardcap):  → ✔
+
+**Info - Statue Effect multis and Statue bonuses:**
+- _Effect bonuses_
+  - Voidwalker talent - Voodoo Statufication: 2.17x
+  - Onyx base bonus: 2/2x Total including The Onyx Lantern : 2.9/4.1x: 3 → 7
+  - TRUE ZEN: 1.0x higher bonuses from Zenith Statues: 0 → 250
+  - Meritocracy All of your Statues give 1.5x higher bonuses than normal Bonus not active
+  - Event Shop - Smiley Statue: 1/1.3x: 0 → 1
+  - Level 4 Dragon Statue: 1.05x
+  - Upgrade Vault - Statue Bonanza: 2.50x higher bonuses from Power, Speed, Mining, and Lumberbob Statues (3.00 per level after Vault Mastery 1):  → ✔
+  - Total Multi for all statues: 9.9x Vault statues: 24.75x
+- _Statue Effects_
+  - Level 251 Zenith Power Statue: +18,634.4 Base Damage: 251 → ∞
+  - Level 303 Zenith Speed Statue: +749.83% Move Speed: 303 → ∞
+  - Level 291 Zenith Mining Statue: +2,160.41 Mining Power: 291 → ∞
+  - Level 319 Zenith Feasty Statue: +3,157.71% Food Effect: 319 → ∞
+  - Level 247 Zenith Health Statue: +7,334.98 Base Health: 247 → ∞
+  - Level 18 Onyx Kachow Statue: +47.51% Crit Damage: 18 → ∞
+  - Level 291 Zenith Lumberbob Statue: +2,160.41 Choppin Power: 291 → ∞
+  - Level 301 Zenith Thicc Skin Statue: +2,979.53 Base Defence: 301 → ∞
+  - Level 301 Zenith Oceanman Statue: +893.86 Fishing Power: 301 → ∞
+  - Level 301 Zenith Ol Reliable Statue: +893.86 Catchin Power: 301 → ∞
+  - Level 230 Zenith Exp Statue: +227.67% Class Exp: 230 → ∞
+  - Level 261 Zenith Anvil Statue: +1,291.79% Product Spd: 261 → ∞
+  - Level 245 Zenith Cauldron Statue: +1,212.6% Alchemy Exp: 245 → ∞
+  - Level 292 Zenith Beholder Statue: +578.09% Crit Chance: 292 → ∞
+  - Level 261 Zenith Bullseye Statue: +2,066.86% Accuracy: 261 → ∞
+  - Level 25 Onyx Box Statue: +49.49 Trappin Power: 25 → ∞
+  - Level 153 Zenith Twosoul Statue: +454.35 Worship Power: 153 → ∞
+  - Level 226 Zenith Ehexpee Statue: +223.71% Skill Exp: 226 → ∞
+  - Level 25 Onyx Seesaw Statue: +82.49% Cons Exp: 25 → ∞
+  - Level 216 Zenith Pecunia Statue: +2,138.13% Coins: 216 → ∞
+  - Level 201 Zenith Mutton Statue: +596.9% Cooking Exp: 201 → ∞
+  - Level 178 Zenith Egg Statue: +704.79% Breeding Exp: 178 → ∞
+  - Level 228 Zenith Battleaxe Statue: +451.38% Damage: 228 → ∞
+  - Level 164 Zenith Spiral Statue: +1,623.4% Divinity Exp: 164 → ∞
+  - Level 198 Zenith Boat Statue: +979.98% Sailing Spd: 198 → ∞
+  - Level 211 Zenith Compost Statue: +835.46% Farming Exp: 211 → ∞
+  - Level 300 Zenith Stealth Statue: +890.89% Stealth: 300 → ∞
+  - Level 2 Onyx Essence Statue: +7.92% White Ess: 2 → ∞
+  - Level 210 Zenith Villager Statue: +623.62% Villager Exp: 210 → ∞
+  - Level 4 Onyx Dragon Statue: +5.03% Statues Bonus: 4 → ∞
+  - Level 0 Gold Spelunky Statue: +0% Spelunk Exp: 0 → ∞
+  - Level 0 Gold Coral Statue: +0% Daily Coral: 0 → ∞
+
+
+## Best Star Signs tier met: 6/6 You best ❤️ True Max
+
+## Best Owl tier met: 3/3 You best ❤️ Practical Max
+**Tier 3 - Collect Mega Feathers and Bonuses of Orion:**
+- _To reach Optional Tier 4_
+  - MF21: Restart 28 times first: 12 → 28
+  - MF22: Restart 29 times first: 0 → 29
+  - MF23: Restart 30 times first: 0 → 30
+  - MF24: Restart 31 times first: 0 → 31
+  - MF25: Restart 32 times first: 0 → 32
+
+
+## Basketball
+**Info - Upgrades:**
+  - The shop is located in the Valley of the Beans (Bored Beans)
+  - Upgrade 1: +80% Damage to Monsters: 80 → ∞
+  - Upgrade 2: +100% Coins dropped by monsters: 100 → ∞
+  - Upgrade 3: +20% Class EXP when killing monsters: 20 → ∞
+  - Upgrade 4: +117% Efficiency for all Skills, like Mining and Choppin!: 117 → ∞
+
+
+## Darts
+**Info - Upgrades:**
+  - The shop is located in Winding Willows (Baby Boa)
+  - Upgrade 1: +126% Extra Damage against Monsters!: 126 → ∞
+  - Upgrade 2: +15 Talent PTS for the first page!: 15 → ∞
+  - Upgrade 3: All Vault upgrades are 1.0x Cheaper!: 0 → ∞
+  - Upgrade 4: +0% Movement Speed, so you can run faster!: 0 → ∞
+
+
+## Best Bubbles tier met: 5/12 Late W6
+**Optional Tier 14 - Continue unlocking W7 bubbles and bringing worthwhile bubbles into No Bubble Left Behind range:**
+- _To reach Optional Tier 15_
+  - Unlock 160 total bubbles: 142 → 160
+  - W7 Yellow Bubbles Unlocked: 4 → 5
+- _No Bubble Left Behind_
+  - Power Tritwo: 1 → 2
+
+**Tier 5 - Level Orange sample-boosting bubbles:**
+- _To reach Tier 6 (70% max value)_
+  - Dream Of Ironfish: 68 → 70
+- _To reach Tier 7 (80% max value)_
+  - Stronk Tools (Printing!): 176 → 280
+  - Multorange: 91 → 120
+- _To reach Tier 8 (85% max value)_
+  - Hearty Diggy: 502 → 567
+  - Stronk Tools (Printing!): 176 → 397
+  - Multorange: 91 → 170
+  - Dream Of Ironfish: 68 → 170
+
+**Tier 8 - Level Green sample-boosting bubbles:**
+- _To reach Tier 9 (90% max value)_
+  - Archer Or Bust (Printing!): 373 → 450
+  - Premigreen: 73 → 270
+- _To reach Optional Tier 13 (90% catchup)_
+  - Sanic Tools: 142 → 630
+  - Slabo Critterbug: 90 → 540
+  - Slabo Agility: 71 → 540
+  - Tome Agility (Printing!): 70 → 540
+- _To reach Optional Tier 14 (95% catchup)_
+  - Sanic Tools: 142 → 1330
+  - Fly In Mind: 96 → 760
+  - Slabo Critterbug: 90 → 1140
+  - Slabo Agility: 71 → 1140
+  - Tome Agility (Printing!): 70 → 1140
+
+**Tier 6 - Level Purple sample-boosting bubbles:**
+- _To reach Tier 7 (80% max value)_
+  - Tree Sleeper: 72 → 160
+- _To reach Tier 8 (85% max value)_
+  - Mage Is Best (Printing!): 234 → 284
+  - Hocus Choppus: 408 → 567
+  - Le Brain Tools: 389 → 397
+  - Severapurple: 124 → 170
+  - Tree Sleeper: 72 → 227
+- _To reach Tier 9 (90% max value)_
+  - Mage Is Best (Printing!): 234 → 450
+  - Hocus Choppus: 408 → 900
+  - Le Brain Tools: 389 → 630
+  - Severapurple: 124 → 270
+  - Tree Sleeper: 72 → 360
+
+**Tier 8 - Level Utility bubbles:**
+- _To reach Tier 9_
+  - Cookin Roadkill: 487 → 630
+  - Startue Exp: 171 → 240
+  - Hammer Hammer: 182 → 300
+  - Droppin Loads (Printing!): 202 → 280
+- _To reach Tier 10_
+  - Big P: 63 → 540
+  - Call Me Bob: 120 → 1000
+  - Carpenter: 121 → 450
+  - Big Game Hunter: 123 → 270
+  - Mr Massacre: 70 → 450
+  - Power Trione: 73 → 450
+  - Power Tritwo: 1 → 450
+  - Power Trithree: 65 → 450
+- _To reach Tier 11_
+  - Buff Boi Talent: 119 → 200
+  - Fast Boi Talent: 135 → 200
+  - Smart Boi Talent: 123 → 200
+  - Call Me Bob: 120 → 3000
+  - Big Game Hunter: 123 → 570
+  - Mr Massacre: 70 → 950
+  - Lo Cost Mo Jade: 66 → 760
+  - Cookin Roadkill: 487 → 1330
+  - Big P: 63 → 940
+  - Essence Boost-Orange (Printing!): 70 → 400
+  - Essence Boost-Green: 83 → 400
+  - Carpenter: 121 → 950
+  - Diamond Chef: 66 → 890
+
+**Info - "Easy" to obtain materials in your 20 lowest leveled W1-W3 bubbles:**
+- _Basic - In Today's Range_
+  - Cheap Shot: 119 → 140
+  - Gospel Leader: 119 → 140
+  - Shaquracy: 120 → 140
+  - Ignore Overdues: 120 → 140
+- _Basic Skilling Resources_
+  - Prowesessary: 122 → 142
+  - Fast Boi Talent: 135 → 155
+- _Advanced - In Today's Range_
+  - Brittley Spears: 119 → 140
+  - Buff Boi Talent: 119 → 140
+  - Cogs For Hands: 119 → 140
+  - Call Me Bob: 120 → 140
+  - Cuz I Catch Em All: 120 → 140
+  - Green Bargain: 120 → 140
+  - Sample It: 120 → 140
+  - Yellow Bargain: 120 → 140
+- _Advanced Resources_
+  - Big Meaty Claws: 121 → 141
+  - Orange Bargain: 121 → 141
+  - Smart Boi Talent: 123 → 143
+  - Big Game Hunter: 123 → 143
+  - Purple Bargain: 124 → 144
+  - Call Me Pope: 128 → 148
+  - Molto Loggo: 130 → 150
+  - Bow Jack: 131 → 151
+
+**Info - Slower to obtain materials in your 10 lowest leveled W4-W5 bubbles:**
+- _Basic - In Today's Range_
+  - Matrix Evolved: 64 → 77
+  - Gifts Abound: 65 → 77
+  - Bit By Bit: 66 → 77
+- _Basic Skilling Resources_
+  - Hyperswift: 69 → 79
+  - Slabe Logsoul: 76 → 86
+  - Afk Expexp: 78 → 88
+  - Nickel Of Wisdom: 79 → 89
+  - Penny Of Strength: 84 → 94
+  - Slabo Critterbug: 90 → 100
+  - Fly In Mind: 96 → 106
+  - Severapurple: 124 → 134
+- _Advanced - In Today's Range_
+  - Big P: 63 → 77
+  - Petting The Rift: 65 → 77
+  - Gamer At Heart: 66 → 77
+  - Slabe Wisdom: 67 → 77
+- _Advanced Resources_
+  - Bite But Not Chew: 70 → 80
+  - Pious At Heart: 70 → 80
+  - Slabi Orefish: 71 → 81
+  - Slabo Agility: 71 → 81
+  - Tree Sleeper: 72 → 82
+  - Premigreen: 73 → 83
+  - Sailor At Heart: 81 → 91
+  - Atom Split: 83 → 93
+  - Multorange: 91 → 101
+
+
+## Best Vial tier met: 22/28 Mid W7
+**Tier 27 - Early Vial Goals:**
+- _To reach Tier 28_
+  - Unlock 9 more vials: 73 → 82
+- _To reach Optional Tier 29_
+  - Unlock 13 more vials: 73 → 86
+- _To reach Optional Tier 30_
+  - Unlock 13 more vials: 73 → 86
+- _Info- Shaman's Virile Vials_
+  - Total level 4+ Vials: 70 → 83
+
+**Tier 22 - Late Vial Goals:**
+- _To reach Tier 23_
+  - Max 52 total vials: 48 → 52
+- _To reach Tier 24_
+  - Max 56 total vials: 48 → 56
+- _To reach Tier 25_
+  - Max 60 total vials: 48 → 60
+- _Vials to max next (preserves Greenstacks)_
+  - Sippy Soul (Forest Soul) toward level 13: 1.2% → 100%
+  - Goosey Glug (Honker) toward level 9: 0.0% → 100%
+  - Chonker Chug (Dune Soul) toward level 10: 0.0% → 100%
+  - Bubonic Burp (Mousey) toward level 13: 18.1% → 100%
+  - Slowergy Drink (Frigid Soul) toward level 10: 0.0% → 100%
+  - Bunny Brew (Bunny) toward level 8: 0.0% → 100%
+  - Spook Pint (Squishy Soul) toward level 8: 0.0% → 100%
+  - Barium Mixture (Copper Bar) toward level 13: 12.7% → 100%
+  - Bloat Draft (Blobfish) toward level 11: 16.7% → 100%
+
+**Info - Sources of bonus Vial Effect:**
+- _Total: 4.52x_
+  - Total Vial Effect bonus: 4.52x: 4.52x → 5.96x
+- _Multi Group A: 2.26x_
+  - Upgrade Vault - Vial Overtune: All vials give 1.30x higher bonuses. (10.00 per level: Not scaled by Vault Mastery 2):  → ✔
+  - Rift #36: Vial Mastery unlocked: +96%:  → ✔
+  - You have 48/84 maxed Vials: 48 → 84
+- _Multi Group B: 2.00x_
+  - Lab Bonus - My 1st Chemistry Set: 2/2x:  → ✔
+
+
+## You've purchased 2530/2532 upgrades in Alchemy's Pay 2 Win tab. Try to purchase the basic upgrades before Mid W5, and Player upgrades after each Alchemy level up! True Max
+**Tier 1 - Remaining Pay2Win upgrades to purchase:**
+  - Player Upgrades: 250 → 252
+
+
+## Best Sigils tier met: 1/8 Late W6
+**Tier 1 - Unlock and level important Sigils:**
+- _To reach Tier 2_
+  - Level up Envelope Pile: 24.22 → 2500
+  - Level up Odd Litearture: 0.33 → 200
+  - Level up Big Muscle: 1.54 → 100
+  - Level up Pumped Kicks: 0.85 → 150
+- _To reach Tier 3_
+  - Unlock Garlic Glove (Being unlocked by 1 character): 2523.73 → 9000
+  - Unlock Lab Tesstube: 0.00 → 12000
+  - Unlock Peculiar Vial: 0.00 → 17000
+  - Level up Pea Pod: 15.24 → 15000
+  - Level up Good Fortune: 41.77 → 300
+  - Level up Plunging Sword: 4.03 → 700
+- _To reach Tier 4_
+  - Unlock Loot Pile: 0.00 → 23000
+  - Unlock Div Spiral: 0.00 → 26000
+  - Unlock Cool Coin: 0.00 → 30000
+  - Level up Peculiar Vial: 0 → 120000
+  - Level up Emoji Veggie: 340 → 33000
+  - Level up Trove: 3397 → 14000
+
+**Info - Sources of Sigil Charging Speed. Grand total: 63.491x:**
+- _Multi Group A: 6.754x_
+  - W2 Achievement: Vial Junkee: +20/20%:  → ✔
+  - Gem Shop - Sigil Supercharge (W1&2): +200/200%: 10 → 10
+  - Sigil: Level 1 Pea Pod: +100/4800%: 1 → 5
+  - Artifact : Chilled Yarn: 4/8x (Already applied to Pea Pod Sigil above): 3 → 7
+  - Vial - Willow Sippy (Willow Logs): +235.040:  → ✔
+  - Stamps - Sigil Stamp: +20.39% Sigil Charge rate: 156 → 324
+- _Summoning: 9.4x_
+  - Summoning Bonus : 9.4x Sigil SPD:  → ✔
+- _Multi Group C: 1.000x_
+  - Vial - Turtle Tisane (Tuttle): 1.000x: 0 → 13
+- _Multi Group D: 1.000x_
+  - Weekly Ballot - 1.000/2.616x (Buff is Inactive):  → ✔
+- _Multi Group E: 1.000x_
+  - Arcade Bonus 43: +0/404% Sigil Speed: 0 → 101
+- _Multi Group F: 1x_
+  - Legend Talent - Big Sig Fig: All your Sigils in Alchemy level up 1.0x faster than normal Next Lv: 2.5x Sigil level up speed: 0 → 3
+
+
+## Best Post Office tier met: 0/2 Late W6
+**Tier 0 - Progression Tiers:**
+- _To reach Tier 1_
+  - Autistocat: Box of Gosh: 0 → 800
+  - Autisticles: Blacksmith Box: 0 → 400
+  - Autistabish: Crate of the Creator: 0 → 400
+  - Autistacular: Blacksmith Box: 0 → 400
+  - Autistotle: Magician Starterpack: 0 → 400
+  - Autistopher: Chefs Essentials: 0 → 400
+  - Autistopher: Sealed Fishheads: 0 → 400
+  - Autistopher: Dwarven Supplies: 0 → 400
+- _To reach Tier 2_
+  - Autiszemo: Blacksmith Box: 0 → 400
+  - Autiszemo: Taped Up Timber: 0 → 400
+  - Autiszemo: Potion Package: 100 → 400
+  - Autiszemo: Bug Hunting Supplies: 196 → 400
+  - Autiszemo: Lazzzy Lootcrate: 300 → 400
+  - Autiszemo: Science Spare Parts: 0 → 400
+  - Autiszemo: Trapping Lockbox: 0 → 400
+  - Autiszemo: Construction Container: 0 → 400
+  - Autiszemo: Crate of the Creator: 0 → 400
+  - Autiszemo: Box of Gosh: 0 → 800
+  - Autistocat: Dwarven Supplies: 0 → 400
+  - Autistocat: Blacksmith Box: 0 → 400
+  - Autistocat: Sealed Fishheads: 0 → 400
+  - Autistocat: Bug Hunting Supplies: 0 → 400
+  - Autistocat: Lazzzy Lootcrate: 0 → 400
+  - Autistocat: Crate of the Creator: 200 → 400
+  - Autistocat: Chefs Essentials: 0 → 400
+  - Autistocat: Gaming Lootcrate: 502 → 800
+  - Autisticles: Dwarven Supplies: 0 → 400
+  - Autisticles: Taped Up Timber: 0 → 400
+  - Autisticles: Sealed Fishheads: 25 → 400
+  - Autisticles: Potion Package: 44 → 400
+  - Autisticles: Lazzzy Lootcrate: 0 → 400
+  - Autisticles: Science Spare Parts: 0 → 400
+  - Autisticles: Trapping Lockbox: 0 → 400
+  - Autisticles: Construction Container: 0 → 400
+  - Autisticles: Crate of the Creator: 0 → 400
+  - Autisticles: Chefs Essentials: 0 → 400
+  - Autisticles: Box of Gosh: 0 → 800
+  - Autistastic: Blacksmith Box: 0 → 400
+  - Autistastic: Taped Up Timber: 0 → 400
+  - Autistastic: Sealed Fishheads: 0 → 400
+  - Autistastic: Potion Package: 0 → 400
+  - Autistastic: Bug Hunting Supplies: 0 → 400
+  - Autistastic: Science Spare Parts: 0 → 400
+  - Autistastic: Crate of the Creator: 0 → 400
+  - Autistastic: Chefs Essentials: 0 → 400
+  - Autistastic: Box of Gosh: 0 → 800
+  - Autistabish: Dwarven Supplies: 0 → 400
+  - Autistabish: Blacksmith Box: 0 → 400
+  - Autistabish: Sealed Fishheads: 0 → 400
+  - Autistabish: Potion Package: 0 → 400
+  - Autistabish: Bug Hunting Supplies: 0 → 400
+  - Autistabish: Lazzzy Lootcrate: 300 → 400
+  - Autistabish: Science Spare Parts: 0 → 400
+  - Autistabish: Trapping Lockbox: 0 → 400
+  - Autistabish: Construction Container: 0 → 400
+  - Autistabish: Chefs Essentials: 0 → 400
+  - Autistacular: Dwarven Supplies: 0 → 400
+  - Autistacular: Taped Up Timber: 0 → 400
+  - Autistacular: Sealed Fishheads: 0 → 400
+  - Autistacular: Potion Package: 183 → 400
+  - Autistacular: Lazzzy Lootcrate: 0 → 400
+  - Autistacular: Science Spare Parts: 0 → 400
+  - Autistacular: Construction Container: 0 → 400
+  - Autistacular: Crate of the Creator: 0 → 400
+  - Autistacular: Chefs Essentials: 0 → 400
+  - Autistacular: Box of Gosh: 0 → 800
+  - Autistotle: Civil War Memory Box: 0 → 400
+  - Autistotle: Locally Sourced Organs: 0 → 400
+  - Autistotle: Deaths Storage Unit: 0 → 400
+  - Autistotle: Scurvy C'arr'ate: 400 → 800
+  - Autistotle: Box of Gosh: 400 → 800
+  - Autistotle: Gaming Lootcrate: 400 → 800
+  - Autistomatic: Taped Up Timber: 0 → 400
+  - Autistomatic: Sealed Fishheads: 0 → 400
+  - Autistomatic: Potion Package: 0 → 400
+  - Autistomatic: Bug Hunting Supplies: 0 → 400
+  - Autistomatic: Lazzzy Lootcrate: 0 → 400
+  - Autistomatic: Trapping Lockbox: 0 → 400
+  - Autistomatic: Crate of the Creator: 0 → 400
+  - Autistomatic: Chefs Essentials: 0 → 400
+  - Autistronaut: Dwarven Supplies: 0 → 400
+  - Autistronaut: Sealed Fishheads: 0 → 400
+  - Autistronaut: Potion Package: 0 → 400
+  - Autistronaut: Bug Hunting Supplies: 0 → 400
+  - Autistronaut: Lazzzy Lootcrate: 0 → 400
+  - Autistronaut: Trapping Lockbox: 0 → 400
+  - Autistronaut: Construction Container: 0 → 400
+  - Autistronaut: Chefs Essentials: 0 → 400
+  - Autistopher: Taped Up Timber: 0 → 400
+  - Autistopher: Potion Package: 0 → 400
+  - Autistopher: Lazzzy Lootcrate: 0 → 400
+  - Autistopher: Trapping Lockbox: 0 → 400
+  - Autistopher: Construction Container: 0 → 400
+  - Autistopher: Crate of the Creator: 0 → 400
+  - Autistachio: Dwarven Supplies: 0 → 400
+  - Autistachio: Taped Up Timber: 0 → 400
+  - Autistachio: Sealed Fishheads: 0 → 400
+  - Autistachio: Potion Package: 0 → 400
+  - Autistachio: Bug Hunting Supplies: 0 → 400
+  - Autistachio: Trapping Lockbox: 0 → 400
+  - Autistachio: Construction Container: 0 → 400
+  - Autistachio: Crate of the Creator: 0 → 400
+  - Autistachio: Chefs Essentials: 0 → 400
+- _To reach Optional Tier 3_
+  - Autiszemo: Myriad Crate: 1013 → 100000
+  - Autistocat: Myriad Crate: 600 → 100000
+  - Autisticles: Myriad Crate: 2035 → 100000
+  - Autistastic: Myriad Crate: 904 → 100000
+  - Autistabish: Myriad Crate: 1309 → 100000
+  - Autistacular: Myriad Crate: 1521 → 100000
+  - Autistotle: Myriad Crate: 0 → 100000
+  - Autistomatic: Myriad Crate: 409 → 100000
+  - Autistronaut: Myriad Crate: 409 → 100000
+  - Autistopher: Myriad Crate: 809 → 100000
+  - Autistachio: Myriad Crate: 750 → 100000
+
+**Info - Boxes for Autiszemo the Death Bringer:**
+- _Bob's Boxes_
+  - Civil War Memory Box:  → ✔
+  - Locally Sourced Organs:  → ✔
+  - Magician Starterpack:  → ✔
+  - Box of Unwanted Stats:  → ✔
+  - Dwarven Supplies:  → ✔
+  - Blacksmith Box: 0 → 400
+  - Taped Up Timber: 0 → 400
+  - Carepack From Mum:  → ✔
+  - Sealed Fishheads:  → ✔
+  - Potion Package: 100 → 400
+  - Bug Hunting Supplies: 196 → 400
+  - Non Predatory Loot Box:  → ✔
+- _Charlie's Crates_
+  - Deaths Storage Unit:  → ✔
+  - Utilitarian Capsule:  → ✔
+  - Lazzzy Lootcrate: 300 → 400
+  - Science Spare Parts: 0 → 400
+  - Trapping Lockbox: 0 → 400
+  - Construction Container: 0 → 400
+  - Crate of the Creator: 0 → 400
+  - Chefs Essentials:  → ✔
+  - Myriad Crate: 1013 → 100000
+  - Scurvy C'arr'ate:  → ✔
+  - Box of Gosh: 0 → 800
+  - Gaming Lootcrate:  → ✔
+
+**Info - Boxes for Autistocat the Arcane Cultist:**
+- _Bob's Boxes_
+  - Civil War Memory Box:  → ✔
+  - Locally Sourced Organs:  → ✔
+  - Magician Starterpack:  → ✔
+  - Box of Unwanted Stats:  → ✔
+  - Dwarven Supplies: 0 → 400
+  - Blacksmith Box: 0 → 400
+  - Taped Up Timber:  → ✔
+  - Carepack From Mum:  → ✔
+  - Sealed Fishheads: 0 → 400
+  - Potion Package:  → ✔
+  - Bug Hunting Supplies: 0 → 400
+  - Non Predatory Loot Box:  → ✔
+- _Charlie's Crates_
+  - Deaths Storage Unit:  → ✔
+  - Utilitarian Capsule:  → ✔
+  - Lazzzy Lootcrate: 0 → 400
+  - Science Spare Parts:  → ✔
+  - Trapping Lockbox:  → ✔
+  - Construction Container:  → ✔
+  - Crate of the Creator: 200 → 400
+  - Chefs Essentials: 0 → 400
+  - Myriad Crate: 600 → 100000
+  - Scurvy C'arr'ate:  → ✔
+  - Box of Gosh: 0 → 800
+  - Gaming Lootcrate: 502 → 800
+
+**Info - Boxes for Autisticles the Siege Breaker:**
+- _Bob's Boxes_
+  - Civil War Memory Box:  → ✔
+  - Locally Sourced Organs:  → ✔
+  - Magician Starterpack:  → ✔
+  - Box of Unwanted Stats:  → ✔
+  - Dwarven Supplies: 0 → 400
+  - Blacksmith Box: 0 → 400
+  - Taped Up Timber: 0 → 400
+  - Carepack From Mum:  → ✔
+  - Sealed Fishheads: 25 → 400
+  - Potion Package: 44 → 400
+  - Bug Hunting Supplies:  → ✔
+  - Non Predatory Loot Box:  → ✔
+- _Charlie's Crates_
+  - Deaths Storage Unit:  → ✔
+  - Utilitarian Capsule:  → ✔
+  - Lazzzy Lootcrate: 0 → 400
+  - Science Spare Parts: 0 → 400
+  - Trapping Lockbox: 0 → 400
+  - Construction Container: 0 → 400
+  - Crate of the Creator: 0 → 400
+  - Chefs Essentials: 0 → 400
+  - Myriad Crate: 2035 → 100000
+  - Scurvy C'arr'ate:  → ✔
+  - Box of Gosh: 0 → 800
+  - Gaming Lootcrate:  → ✔
+
+**Info - Boxes for Autistastic the Divine Knight:**
+- _Bob's Boxes_
+  - Civil War Memory Box:  → ✔
+  - Locally Sourced Organs:  → ✔
+  - Magician Starterpack:  → ✔
+  - Box of Unwanted Stats:  → ✔
+  - Dwarven Supplies:  → ✔
+  - Blacksmith Box: 0 → 400
+  - Taped Up Timber: 0 → 400
+  - Carepack From Mum:  → ✔
+  - Sealed Fishheads: 0 → 400
+  - Potion Package: 0 → 400
+  - Bug Hunting Supplies: 0 → 400
+  - Non Predatory Loot Box:  → ✔
+- _Charlie's Crates_
+  - Deaths Storage Unit:  → ✔
+  - Utilitarian Capsule:  → ✔
+  - Lazzzy Lootcrate:  → ✔
+  - Science Spare Parts: 0 → 400
+  - Trapping Lockbox:  → ✔
+  - Construction Container:  → ✔
+  - Crate of the Creator: 0 → 400
+  - Chefs Essentials: 0 → 400
+  - Myriad Crate: 904 → 100000
+  - Scurvy C'arr'ate:  → ✔
+  - Box of Gosh: 0 → 800
+  - Gaming Lootcrate:  → ✔
+
+**Info - Boxes for Autistabish the Elemental Sorcerer:**
+- _Bob's Boxes_
+  - Civil War Memory Box:  → ✔
+  - Locally Sourced Organs:  → ✔
+  - Magician Starterpack:  → ✔
+  - Box of Unwanted Stats:  → ✔
+  - Dwarven Supplies: 0 → 400
+  - Blacksmith Box: 0 → 400
+  - Taped Up Timber:  → ✔
+  - Carepack From Mum:  → ✔
+  - Sealed Fishheads: 0 → 400
+  - Potion Package: 0 → 400
+  - Bug Hunting Supplies: 0 → 400
+  - Non Predatory Loot Box:  → ✔
+- _Charlie's Crates_
+  - Deaths Storage Unit:  → ✔
+  - Utilitarian Capsule:  → ✔
+  - Lazzzy Lootcrate: 300 → 400
+  - Science Spare Parts: 0 → 400
+  - Trapping Lockbox: 0 → 400
+  - Construction Container: 0 → 400
+  - Crate of the Creator: 0 → 400
+  - Chefs Essentials: 0 → 400
+  - Myriad Crate: 1309 → 100000
+  - Scurvy C'arr'ate:  → ✔
+  - Box of Gosh:  → ✔
+  - Gaming Lootcrate:  → ✔
+
+**Info - Boxes for Autistacular the Wind Walker:**
+- _Bob's Boxes_
+  - Civil War Memory Box:  → ✔
+  - Locally Sourced Organs:  → ✔
+  - Magician Starterpack:  → ✔
+  - Box of Unwanted Stats:  → ✔
+  - Dwarven Supplies: 0 → 400
+  - Blacksmith Box: 0 → 400
+  - Taped Up Timber: 0 → 400
+  - Carepack From Mum:  → ✔
+  - Sealed Fishheads: 0 → 400
+  - Potion Package: 183 → 400
+  - Bug Hunting Supplies:  → ✔
+  - Non Predatory Loot Box:  → ✔
+- _Charlie's Crates_
+  - Deaths Storage Unit:  → ✔
+  - Utilitarian Capsule:  → ✔
+  - Lazzzy Lootcrate: 0 → 400
+  - Science Spare Parts: 0 → 400
+  - Trapping Lockbox:  → ✔
+  - Construction Container: 0 → 400
+  - Crate of the Creator: 0 → 400
+  - Chefs Essentials: 0 → 400
+  - Myriad Crate: 1521 → 100000
+  - Scurvy C'arr'ate:  → ✔
+  - Box of Gosh: 0 → 800
+  - Gaming Lootcrate:  → ✔
+
+**Info - Boxes for Autistotle the Voidwalker:**
+- _Bob's Boxes_
+  - Civil War Memory Box: 0 → 400
+  - Locally Sourced Organs: 0 → 400
+  - Magician Starterpack: 0 → 400
+  - Box of Unwanted Stats:  → ✔
+  - Dwarven Supplies:  → ✔
+  - Blacksmith Box:  → ✔
+  - Taped Up Timber:  → ✔
+  - Carepack From Mum:  → ✔
+  - Sealed Fishheads:  → ✔
+  - Potion Package:  → ✔
+  - Bug Hunting Supplies:  → ✔
+  - Non Predatory Loot Box:  → ✔
+- _Charlie's Crates_
+  - Deaths Storage Unit: 0 → 400
+  - Utilitarian Capsule:  → ✔
+  - Lazzzy Lootcrate:  → ✔
+  - Science Spare Parts:  → ✔
+  - Trapping Lockbox:  → ✔
+  - Construction Container:  → ✔
+  - Crate of the Creator:  → ✔
+  - Chefs Essentials:  → ✔
+  - Myriad Crate: 0 → 100000
+  - Scurvy C'arr'ate: 400 → 800
+  - Box of Gosh: 400 → 800
+  - Gaming Lootcrate: 400 → 800
+
+**Info - Boxes for Autistomatic the Divine Knight:**
+- _Bob's Boxes_
+  - Civil War Memory Box:  → ✔
+  - Locally Sourced Organs:  → ✔
+  - Magician Starterpack:  → ✔
+  - Box of Unwanted Stats:  → ✔
+  - Dwarven Supplies:  → ✔
+  - Blacksmith Box:  → ✔
+  - Taped Up Timber: 0 → 400
+  - Carepack From Mum:  → ✔
+  - Sealed Fishheads: 0 → 400
+  - Potion Package: 0 → 400
+  - Bug Hunting Supplies: 0 → 400
+  - Non Predatory Loot Box:  → ✔
+- _Charlie's Crates_
+  - Deaths Storage Unit:  → ✔
+  - Utilitarian Capsule:  → ✔
+  - Lazzzy Lootcrate: 0 → 400
+  - Science Spare Parts:  → ✔
+  - Trapping Lockbox: 0 → 400
+  - Construction Container:  → ✔
+  - Crate of the Creator: 0 → 400
+  - Chefs Essentials: 0 → 400
+  - Myriad Crate: 409 → 100000
+  - Scurvy C'arr'ate:  → ✔
+  - Box of Gosh:  → ✔
+  - Gaming Lootcrate:  → ✔
+
+**Info - Boxes for Autistronaut the Elemental Sorcerer:**
+- _Bob's Boxes_
+  - Civil War Memory Box:  → ✔
+  - Locally Sourced Organs:  → ✔
+  - Magician Starterpack:  → ✔
+  - Box of Unwanted Stats:  → ✔
+  - Dwarven Supplies: 0 → 400
+  - Blacksmith Box:  → ✔
+  - Taped Up Timber:  → ✔
+  - Carepack From Mum:  → ✔
+  - Sealed Fishheads: 0 → 400
+  - Potion Package: 0 → 400
+  - Bug Hunting Supplies: 0 → 400
+  - Non Predatory Loot Box:  → ✔
+- _Charlie's Crates_
+  - Deaths Storage Unit:  → ✔
+  - Utilitarian Capsule:  → ✔
+  - Lazzzy Lootcrate: 0 → 400
+  - Science Spare Parts:  → ✔
+  - Trapping Lockbox: 0 → 400
+  - Construction Container: 0 → 400
+  - Crate of the Creator:  → ✔
+  - Chefs Essentials: 0 → 400
+  - Myriad Crate: 409 → 100000
+  - Scurvy C'arr'ate:  → ✔
+  - Box of Gosh:  → ✔
+  - Gaming Lootcrate:  → ✔
+
+**Info - Boxes for Autistopher the Death Bringer:**
+- _Bob's Boxes_
+  - Civil War Memory Box:  → ✔
+  - Locally Sourced Organs:  → ✔
+  - Magician Starterpack:  → ✔
+  - Box of Unwanted Stats:  → ✔
+  - Dwarven Supplies: 0 → 400
+  - Blacksmith Box:  → ✔
+  - Taped Up Timber: 0 → 400
+  - Carepack From Mum:  → ✔
+  - Sealed Fishheads: 0 → 400
+  - Potion Package: 0 → 400
+  - Bug Hunting Supplies:  → ✔
+  - Non Predatory Loot Box:  → ✔
+- _Charlie's Crates_
+  - Deaths Storage Unit:  → ✔
+  - Utilitarian Capsule:  → ✔
+  - Lazzzy Lootcrate: 0 → 400
+  - Science Spare Parts:  → ✔
+  - Trapping Lockbox: 0 → 400
+  - Construction Container: 0 → 400
+  - Crate of the Creator: 0 → 400
+  - Chefs Essentials: 0 → 400
+  - Myriad Crate: 809 → 100000
+  - Scurvy C'arr'ate:  → ✔
+  - Box of Gosh:  → ✔
+  - Gaming Lootcrate:  → ✔
+
+**Info - Boxes for Autistachio the Beginner:**
+- _Bob's Boxes_
+  - Civil War Memory Box:  → ✔
+  - Locally Sourced Organs:  → ✔
+  - Magician Starterpack:  → ✔
+  - Box of Unwanted Stats:  → ✔
+  - Dwarven Supplies: 0 → 400
+  - Blacksmith Box:  → ✔
+  - Taped Up Timber: 0 → 400
+  - Carepack From Mum:  → ✔
+  - Sealed Fishheads: 0 → 400
+  - Potion Package: 0 → 400
+  - Bug Hunting Supplies: 0 → 400
+  - Non Predatory Loot Box:  → ✔
+- _Charlie's Crates_
+  - Deaths Storage Unit:  → ✔
+  - Utilitarian Capsule:  → ✔
+  - Lazzzy Lootcrate:  → ✔
+  - Science Spare Parts:  → ✔
+  - Trapping Lockbox: 0 → 400
+  - Construction Container: 0 → 400
+  - Crate of the Creator: 0 → 400
+  - Chefs Essentials: 0 → 400
+  - Myriad Crate: 750 → 100000
+  - Scurvy C'arr'ate:  → ✔
+  - Box of Gosh:  → ✔
+  - Gaming Lootcrate:  → ✔
+
+
+## Killroy Information
+**Info - Future upgrades:**
+- _2 Skulls to 3 Timer Ratio_
+  - Current Skull Ratio: 29.41% → 66.67%
+  - Level Skulls to 12 to meet desired ratio: 5 → 12
+  - Keep Timer as-is for now: 17 → 17
+  - Still trying to find a good ratio for Respawn. It is worth leveling but idk exacts yet.: 0 → TBD
+- _Only 1 level needed_
+  - 🛑 Do not level Talent Points any further!:  → ✔
+  - ⚠️ Grab ONLY 1 level in Dungeon Credits once available: 0 → 1
+  - ⚠️ Grab ONLY 1 level in Pearls once available: 0 → 1
+
+
+## Best Islands tier met: 3/4 Late W7
+**Tier 3 - Unlock all Islands:**
+- _To reach Tier 4_
+  - Unlock Fractal Island: 0 → 1
+
+**Info - Fractal Nothing hour rewards:**
+  - 1 in 100000 chance for Master of Nothing Trophy per hour of Nothing AFK: 0 → 24
+  - 1.25x Dungeon Credits and Flurbos gained: 0 → 200
+  - -30% Kitchen Upgrade Costs: 0 → 750
+  - 1.20x Chance to find Sailing Artifacts: 0 → 2500
+  - Dirty Shovel digs up +25% more Gold Nuggets: 0 → 10000
+  - +100 Star Talent Pts: 0 → 20000
+  - All Ninja twins get +2% Stealth per Sneaking level: 0 → 40000
+  - World 7 Bonus... I wonder what it will be...: 0 → 60000
+
+**Info - 1/7 Unique Random Event drops found:**
+  - Grumbie the Hatchet Hammer (Mega Grumblo): 0 → 1
+  - Skewered Snek (Snake Swarm): 0 → 1
+  - Ice Guard Helmet (Glacial Guild): 0 → 1
+  - Vigilant Obol of Ice Guard (Glacial Guild): 0 → 1
+  - Meteorhead (Fallen Meteorite):  → ✔
+  - Meteorite Ring (Fallen Meteorite): 0 → 1
+  - Grumpy Obol of the Grandfrogger (Angry Frogs): 0 → 1
+
+
+## Arcade
+**Info - Arcade Shop Currency and Bonuses:**
+- _Currency_
+  - Balls owned: 452:  → ✔
+  - Gold Balls owned: 152:  → ✔
+  - Cosmic Balls owned: 58:  → ✔
+- _Bonuses_
+  - Companions - Spirit Reindeer: 2.00x Gold Ball Shop Bonuses:  → ✔
+  - Bonus 0: +22/404 Base Damage: 11 → 101
+  - Bonus 1: +0/80.8 Base Defence: 0 → 101
+  - Bonus 2: +0/120.6% Total Accuracy: 0 → 101
+  - Bonus 3: +0/120.6% Mining EXP gain: 0 → 101
+  - Bonus 4: +0/120.6% Fishing EXP gain: 0 → 101
+  - Bonus 5: +0/8.04% Sample Size: 0 → 101
+  - Bonus 6: +1.65/8.04% AFK Gains Rate: 26 → 101
+  - Bonus 7: +9.02/50.25 Cap for all Liquids: 22 → 101
+  - Bonus 8: +4/20.1% Multikill per Tier: 25 → 101
+  - Bonus 9: +0/100.5% Catching EXP gain: 0 → 101
+  - Bonus 10: +0/40.2% Cash from Mobs: 0 → 101
+  - Bonus 11: +0/60.3% Cash from Mobs: 0 → 101
+  - Bonus 12: +0/40.2% Class EXP gain: 0 → 101
+  - Bonus 13: +0/201% Shiny Critter Chance: 0 → 101
+  - Bonus 14: +0/100.5% Trapping EXP: 0 → 101
+  - Bonus 15: +82/404 Starting TD Pts: 41 → 101
+  - Bonus 16: +2/44 Tab 1 Talent Pt: 0 → 101
+  - Bonus 17: +0/28.28 Weapon Power: 0 → 101
+  - Bonus 18: +0/40.2% Skill EXP gain: 0 → 101
+  - Bonus 19: +0/404 Base STR: 0 → 101
+  - Bonus 20: +0/404 Base AGI: 0 → 101
+  - Bonus 21: +0/404 Base WIS: 0 → 101
+  - Bonus 22: +0/404 Base LUK: 0 → 101
+  - Bonus 23: +0/60.3% Trapping Critters: 0 → 101
+  - Bonus 24: +0/60.3% Worship Souls: 0 → 101
+  - Bonus 25: +17.14/60.3% Refinery Speed: 40 → 101
+  - Bonus 26: +0/201% Forge Capacity: 0 → 101
+  - Bonus 27: +26.29/60.3% Drop Rate: 78 → 101
+  - Bonus 28: +32.94/80.4% Cooking Speed multi: 70 → 101
+  - Bonus 29: +0/60.3% Lab EXP gain: 0 → 101
+  - Bonus 30: +0/80.4% Breeding Mob DMG: 0 → 101
+  - Bonus 31: +8.72/60.3% Nugget Generation: 17 → 101
+  - Bonus 32: +43.82/100.5% Artifact Find Chance: 78 → 101
+  - Bonus 33: +17.14/60.3% Sailing Loot: 40 → 101
+  - Bonus 34: +16/80.4% White Essence gain: 25 → 101
+  - Bonus 35: +1.96/100.5% Jade gain: 2 → 101
+  - Bonus 36: +0/60.3% Farming EXP: 0 → 101
+  - Bonus 37: +3.81/80.4% Divinity EXP: 5 → 101
+  - Bonus 38: +10.43/80.4% Villager XP multi: 15 → 101
+  - Bonus 39: +404% Gold Ball gain:  → ✔
+  - Bonus 40: +0/404% Death Bringer Bones: 0 → 101
+  - Bonus 41: +0/303% Equinox Fill Rate: 0 → 101
+  - Bonus 42: +30/202% Monument AFK: 30 → 101
+  - Bonus 43: +0/404% Sigil Speed: 0 → 101
+  - Bonus 44: +0/808% Construction Build Rate: 0 → 101
+  - Bonus 45: +2/404% Burger (does nothing atm): 1 → 101
+  - Bonus 46: +8/808% Total Damage: 2 → 101
+  - Bonus 47: +10/404% Wind Walker Dust: 5 → 101
+  - Bonus 48: +0/202% Medallion Chance: 0 → 101
+  - Bonus 49: +40/201% Breedability Rate: 25 → 101
+  - Bonus 50: +10/404% Arcane Cultist Tachyons: 5 → 101
+  - Bonus 51: +6/80.8% Emperor Bonuses: 15 → 101
+  - Bonus 52: +59.15/201% Sneaking XP multi: 42 → 101
+  - Bonus 53: +0/201% Summoning XP multi: 0 → 101
+  - Bonus 54: +0.95/20.1% Prisma Bubble Bonus: 5 → 101
+  - Bonus 55: +8.26/100.5% Spelunking Amber: 9 → 101
+  - Bonus 56: +0/60.3% Spelunk XP multi: 0 → 101
+  - Bonus 57: +4.73/20.1% Daily Coral: 31 → 101
+  - Bonus 58: +0/100.5% Palette Luck: 0 → 101
+  - Bonus 59: +0/20.1% Meritocracy Bonus: 0 → 101
+  - Bonus 60: +0/100.5% Class XP multi: 0 → 101
+  - Bonus 61: +0/80.4% Kruk Bubble LVs: 0 → 101
+  - Bonus 62: +0/50.25% Minehead Currency: 0 → 101
+  - Bonus 63: +0/40.2% Research XP: 0 → 101
+  - Bonus 64: +0/100.5% Megacrop Chance: 0 → 101
+  - Bonus 65: +0/30.15% New Crown Chance: 0 → 101
+  - Bonus 66: +0/120.6% Artifact Find Chance: 0 → 101
+  - Bonus 67: +0/50.25% Sushi Bucks: 0 → 101
+  - Bonus 68: +0/60.3% Fountain Speed: 0 → 101
+  - Bonus 69: +0/201% Cook Mastery EXP: 0 → 101
+  - Bonus 70: +0/12.06% Kingdom Resources: 0 → 101
+  - Bonus 71: +0/6.03% Marble Drop Rate: 0 → 101
+  - Bonus 72: +0/10.05% Jelly Bloodcells: 0 → 101
+
+
+## Bonus Ballot information
+**Info - All Ballot bonuses:**
+- _All Bonuses_
+  - Bonus 0: All your characters deal 1.505x more damage to enemies
+  - Bonus 1: All your characters deal 1.505x more damage to enemies
+  - Bonus 2: Increases STR AGI WIS and LUK for all characters by +30.300%
+  - Bonus 3: Increases Defence and Accuracy by +60.600% for all characters
+  - Bonus 4: Logging in each day gives +60.600 more GP to your guild than you normally do
+  - Bonus 5: 1.404x Kill per Kill, making monster kills worth more for portals and Deathnote
+  - Bonus 6: +30.300% AFK gain for both fighting and skills for all characters
+  - Bonus 7: Boosts all Mining EXP gain and Mining Efficiency by +84.840%
+  - Bonus 8: Boosts all Fishing EXP gain and Fishing Efficiency by +101.000%
+  - Bonus 9: Boosts all Choppin' EXP gain and Choppin' Efficiency by +76.760%
+  - Bonus 10: Boosts all Catching EXP gain and Catching Efficiency by +92.920%
+  - Bonus 11: Increases the amount of resources produced by the 3D Printer by 1.404x
+  - Bonus 12: Boosts liquid generation rate for all Alchemy liquids by +50.500%
+  - Bonus 13: Boosts all Cooking EXP gain and Cooking Speed by +127.260%
+  - Bonus 14: Boosts Dungeon Credit and Dungeon Flurbo gain by 2.010x
+  - Bonus 15: All your characters gain +121.200% more Class EXP from monsters
+  - Bonus 16: Speeds up Egg Incubation time and Breeding EXP gain by +101.000%
+  - Bonus 17: Boosts Sigil EXP gain by 2.616x, still requires Sigils active in Lab
+  - Bonus 18: Boosts Construction Build Rate and Construction EXP gain by +80.800%
+  - Bonus 19: Boosts Shrine EXP gain by a staggering 2.071x
+  - Bonus 20: Boosts Artifact Find chance in Sailing by 1.626x
+  - Bonus 21: Boosts New Species chance when using DNA in Gaming by 2.616x
+  - Bonus 22: Find +151.500% more Gold Nuggets when digging with the Shovel in Gaming
+  - Bonus 23: Boosts Divinity PTS gain by 2.212x and Divinity EXP Gain by +121.200%
+  - Bonus 24: Boosts Sailing Captain EXP gain and Sailing Speed by 2.010x
+  - Bonus 25: Boosts Sneaking Stealth by 2.313x and EXP Gain by +131.300% for all your Ninja Twins
+  - Bonus 26: Boosts bonuses from all Golden Food by +60.600%
+  - Bonus 27: Increases Drop Rate for all your characters by +76.760%
+  - Bonus 28: Boosts Summoning EXP gain by +80.800% and all Essence gained by 1.808x
+  - Bonus 29: Boosts Crop Value, and Farming EXP gain, AND Next Crop Chance by +80.800%
+  - Bonus 30: Increases Trapping EXP gain and Worship EXP gain by +109.080%
+  - Bonus 31: Increases Lab EXP gain by +181.800%
+  - Bonus 32: Boosts Equinox Bar Fill rate by 1.808x
+  - Bonus 33: Boosts Refinery Cycle Speed by +101.000%
+  - Bonus 34: Increases cash earned from monsters by +105.040%
+
+**Info - Sources of Bonus Ballot Multi:**
+- _Total Multi: 2.02x_
+  - Equinox : Voter Rights: +0/41% Ballot Bonus: 0 → 41
+  - Villager Cosmos Majik - Voter Integrity: Get +6/30% Ballot Box bonus multiplier! This way you can be even MORE emotionally invested in the vote outcome!: 1 → 5
+  - Event Shop - Gilded Vote Button: Get +17% higher Ballot Bonus Multi from Voting:  → ✔
+  - Event Shop - Royal Vote Button: Get +30% higher Ballot Bonus Multi instead of +17%:  → ✔
+  - Endless Summoning Bonus : +21% Ballot Bonus: 88 → 94
+  - Companions - Mashed Potato: +5% Ballot Bonus Multi (World 2 feature):  → ✔
+  - Companions - Crystal Cuttlefish: +40% Ballot Bonus Multi (World 2 feature):  → ✔
+  - Legend Talent - Democracy FTW: The Bonus Ballot gives a +0% higher bonus for the winning bonus of the week Next Lv: +25% higher Ballot Bonus: 0 → 1
+
+
+## Best Armor Sets tier met: 4/6 Mid W7
+**Tier 4 - Progression Tiers:**
+- _To reach Tier 5_
+  - Complete the Godshard Set: 1.00x Higher Winners Bonuses from Summoning: 0 → 1
+- _To reach Tier 6_
+  - Complete the Emperor Set: Ribbons and Exalted Stamps give 1.00x more multi: 0 → 1
+  - Complete the Prehistoric Set: 1.00x EXP Gain in all World 7 Skills: 0 → 1
+- _To reach Optional Tier 7_
+  - Complete the Secret Set: 1.00x Gold Food effect: 0 → 1
+
+**Info - Godshard Set requirements:**
+- _Required Armor: 3/4_
+  - Crown of the Gods:  → ✔
+  - Robe of the Gods:  → ✔
+  - Tatters of the Gods: 0 → 1
+  - Drip of the Gods:  → ✔
+- _Required Tools: 0/6_
+  - Destroyer of the Mollo Gomme: 0 → 1
+  - Annihilator of the Yggdrasil: 0 → 1
+  - Angler of the Iliunne: 0 → 1
+  - Wrangler of the Qoxzul: 0 → 1
+  - Containment of the Zrgyios: 0 → 1
+  - Crystal Skull of Esquire Vnoze: 0 → 1
+- _Required Weapons: 1/1_
+  - Mittens of the Gods: 0 → 1
+  - Massive Godbreaker:  → ✔
+  - Doublestring Godshooter: 0 → 1
+  - Magnifique Godcaster: 0 → 1
+
+**Info - Emperor Set requirements:**
+- _Required Armor: 3/7_
+  - Emperor Kabuto: 0 → 1
+  - Emperor Sokutai Ho: 0 → 1
+  - Emperor Zubon: 0 → 1
+  - Emperor Geta: 0 → 1
+  - Demented Emperor Opal:  → ✔
+  - Bramble of the Emperor:  → ✔
+  - Gilded Emperor Wings:  → ✔
+
+**Info - Prehistoric Set requirements:**
+- _Required Armor: 0/4_
+  - Prehistoric Battlehair: 0 → 1
+  - Prehistoric Parka: 0 → 1
+  - Prehistoric Pantaloons: 0 → 1
+  - Prehistoric Bracers: 0 → 1
+- _Required Tools: 0/6_
+  - Prehistoric Pickaxe: 0 → 1
+  - Prehistoric Choppah: 0 → 1
+  - Prehistoric Rod: 0 → 1
+  - Prehistoric Net: 0 → 1
+  - Prehistoric Traps: 0 → 1
+  - Crystal Skull of Esquire Vnoze: 0 → 1
+- _Required Weapons: 0/1_
+  - Talon of the Hawk: 0 → 1
+  - Sabertoothed Gorehacker: 0 → 1
+  - Raptor Shardslinger: 0 → 1
+  - Beastly Orblauncher: 0 → 1
+
+**Info - Secret Set requirements:**
+- _Required Armor: 3/5_
+  - Mark of Member:  → ✔
+  - Mittens of the Gods: 0 → 1
+  - Member Hoodie:  → ✔
+  - Club Member:  → ✔
+  - Vman Nametag: 0 → 1
+
+**Info - Completed Set Bonuses:**
+  - Copper Set: +60.0% Mining and Chopping Efficiency:  → ✔
+  - Iron Set: +25.0% Class EXP Gain:  → ✔
+  - Amarok Set: +40.0% Accuracy and Defence:  → ✔
+  - Gold Set: 1.50x Coins Dropped by Monsters:  → ✔
+  - Platinum Set: +60.0% Fishing and Catching Efficiency:  → ✔
+  - Efaunt Set: +25.0% Drop Rate:  → ✔
+  - Dementia Set: +50.0% Critters and Souls gained:  → ✔
+  - Void Set: +10.0% AFK Gains:  → ✔
+  - Chizoar Set: +40.0% All Skill EXP Gain:  → ✔
+  - Lustre Set: +75.0% Total Damage:  → ✔
+  - Diabolical Set: +20.0% Faster Monster Respawning:  → ✔
+  - Troll Set: 1.25x Higher Bonuses from Tome:  → ✔
+  - Magma Set: +100.0% Lab and Divinity EXP Gain:  → ✔
+  - Kattlekruk Set: +5.0 LV for all Talents:  → ✔
+  - Marbiglass Set: +10.0% All Stat:  → ✔
+  - Godshard Set: 1.00x Higher Winners Bonuses from Summoning: 0 → 1
+  - Emperor Set: Ribbons and Exalted Stamps give 1.00x more multi: 0 → 1
+  - Prehistoric Set: 1.00x EXP Gain in all World 7 Skills: 0 → 1
+  - Secret Set: 1.00x Gold Food effect: 0 → 1
+
+
+## Best Refinery tier met: 1/1 Keep it up! You're on the right track! ❤️ True Max
+**Info - Salt Excess/Deficit per Synthesis Cycle:**
+  - Rank 29 Red Salt: excess:  → 196
+  - Rank 22 Orange Salt: excess:  → 52
+  - Rank 20 Blue Salt: excess:  → 350
+  - Rank 18 Green Salt: excess:  → 19
+  - Rank 15 Purple Salt: excess:  → 11
+  - Rank 13 Nullo Salt: excess:  → 56
+
+**Info - Max Tab1 Ranks without causing a Salt Deficit:**
+  - Red Salt: 29 → 8332
+  - Orange Salt: 22 → 28
+  - Blue Salt: 20 → 21
+
+**Info - Max Tab2 Ranks without causing a Salt Deficit:**
+  - Green Salt: 18 → 8332
+  - Purple Salt: 15 → 17
+  - Nullo Salt: 13 → 14
+
+
+## Priority Tiers for Trimmed Building Slots
+**Info - S Tier:**
+  - Kraken Cosplayer: 78 → 90
+  - Poisonic Elder: 65 → 90
+
+**Info - A Tier:**
+  - Stormcaller: 86 → 90
+  - Clover Shrine: 100 → 200
+  - Crescent Shrine: 102 → 200
+  - Undead Shrine: 71 → 200
+  - Boulder Roller: 36 → 70
+
+**Info - B Tier:**
+  - Woodular Shrine: 142 → 200
+  - Isaccian Shrine: 122 → 200
+  - Crystal Shrine: 100 → 200
+  - Pantheon Shrine: 100 → 200
+  - Summereading Shrine: 100 → 200
+
+**Info - C Tier:**
+  - Voidinator: 41 → 240
+  - Atom Collider: 15 → 200
+  - Talent Book Library: 132 → 201
+  - Trapper Drone: 26 → 50
+  - Fireball Lobber: 75 → 240
+  - Pulse Mage: 81 → 240
+  - Party Starter: 84 → 240
+  - Frozone Malone: 77 → 240
+  - Primordial Shrine: 70 → 200
+
+
+## Best Sampling tier met: 7/10 Mid W7
+**Tier 7 - Improve material samples:**
+- _Optional - Catchup other samples to current tier_
+  - Goldfish: 111.85M → 150.0M
+  - Spore Cap: 1.44M → 10.0M
+- _Complete at least 1 goal to reach Tier 8_
+  - Oak Logs: 4.42B → 10.0B
+  - Copper Ore: 1.34B → 8.0B
+  - Goldfish: 0.11B → 1.0B
+  - Fly: 131.29M → 454.0M
+  - Spore Cap: 1.44M → 20.0M
+- _Complete at least 1 goal to reach Tier 9_
+  - Oak Logs: 4.42B → 22.0B
+  - Copper Ore: 1.34B → 15.0B
+  - Goldfish: 0.11B → 2.0B
+  - Fly: 0.13B → 1.0B
+  - Spore Cap: 1.44M → 30.0M
+- _Complete at least 1 goal to reach Tier 10_
+  - Oak Logs: 4.42B → 100.0B
+  - Copper Ore: 1.34B → 250.0B
+  - Goldfish: 0.11B → 10.0B
+  - Fly: 0.13B → 8.0B
+  - Spore Cap: 1.44M → 40.0M
+
+**Info - Sources of Printer Sample Rate (90% Hardcap):**
+- _Account-Wide: +82.87%_
+  - Vial - Snow Slurry: +29.38/30%:  → ✔
+  - Sample It bubble: +9.00/10%: 120 → 200
+  - Salt Lick bonus: +10/10%:  → ✔
+  - W3 merit: +5/5%:  → ✔
+  - Maestro Family Bonus: 5.30/4.5% at Class Level 781:  → ✔
+  - Stamps - Amplestample Stamp: +6.45% Sample Size:  → ✔
+  - Stamps - Stample Stamp: +6.67% Sample Size:  → ✔
+  - Lab Bonus - Certified Stamp Book: 2/2x (Already applied to Stamps above):  → ✔
+  - Pristine Charms - Liqorice Rolle: 1.25x Bigger Bonuses of Non Misc Stamps:  → ✔
+  - Arcade Bonus 5: +0/8.04% Sample Size: 0 → 101
+  - W3 Achievement: Saharan Skull: 1/1%:  → ✔
+  - Star Talent: Printer Sampling: 10.075% at minimum level 1:  → ✔
+- _Character-Specific: Up to +10.758% or +17.95% for Squires_
+  - Star Talent: Printer Sampling: Additional 7.43% at max level 100:  → ✔
+  - Post Office: Utilitarian Capsule: +3.33% at max 400 crates
+  - Squire only: Super Samples: +7.20% at max book level 299
+- _Which Characters need Royal Sampler?_
+  - Prayer : Royal Sampler: +43.5% Printer Sample Rate: 20 → 20
+  - Character's Printer Sample Rate below is calculated WITHOUT the prayer's bonus.
+  - Autiszemo: Prayer not needed. You may remove if desired. 👍: 93.6% → 90%
+  - Autistocat: Prayer not needed. You may remove if desired. 👍: 93.6% → 90%
+  - Autisticles: Prayer not needed. You may remove if desired. 👍: 93.6% → 90%
+  - Autistastic: Prayer not needed. You may remove if desired. 👍: 100.8% → 90%
+  - Autistabish: Prayer not needed. You may remove if desired. 👍: 93.6% → 90%
+  - Autistacular: Prayer not needed. You may remove if desired. 👍: 93.6% → 90%
+  - Autistotle: Prayer not needed. You may remove if desired. 👍: 93.6% → 90%
+  - Autistomatic: Prayer not needed. You may remove if desired. 👍: 100.8% → 90%
+  - Autistronaut: Prayer not needed. You may remove if desired. 👍: 93.6% → 90%
+  - Autistopher: Prayer not needed. You may remove if desired. 👍: 93.6% → 90%
+  - Autistachio: Prayer not needed, not worn. 👍: 93.6% → 90%
+
+**Info - Sources of Printer Output. Grand Total: 50.050 - 300.300x:**
+- _Character Specific: Up to 6x_
+  - Blue Dot before your sample = Only 2x from Lab is active
+  - Yellow Star = Only 3x from Harriep is active
+  - Purple Swirl = 6x total from Lab and Harriep
+- _Account Wide: 50.050x_
+  - Lab Bonus: Wired In: 2x (Thanks Doot!):  → ✔
+  - Divinity : Harriep Major Link bonus: 3x (Thanks Doot!):  → ✔
+  - DK's King of the Remembered: 1.228x Not max booked! Not max leveled in any preset!: 1.228x → 
+  - Sailing : Level 4 Gold Relic: 2.25x (25/100 days): 25 → 100
+  - Event Shop : Supreme Wiring: 1.00x (0/50 days): 0 → 50
+  - Companions - Biggole Mole: 3d Printer samples grow +1%/day for 100 days:  → ✔
+  - Compass : Nomadic-3: Moon of Print: 1.05x (3/100 days): 3 → 100
+  - Legend Talent : Yet Another Printer Multi (Lv 0/2): 1.00x (0/20 days): 0 → 20
+  - Weekly Ballot - 1.000/1.404x (Buff is Inactive):  → ✔
+- _Account Wide - Additive Group: 1.44x_
+  - Rift : Skill Mastery: base 7% Additional 1% per Skill at 750: 12/18%: 19% → 25%
+  - Pristine Charms - Lolly Flower: +25% Printer Output:  → ✔
+
+
+## Best Library tier met: 0/8
+**Tier 1 - Account Wide Priorities:**
+  - Max Right Hand Of Action on any Maestro: 295 → 299
+  - Max Voodoo Statufication on any Voidwalker: 280 → 299
+  - Max Master Of The System on any Voidwalker: 287 → 299
+  - Max Blood Marrow on any Voidwalker: 291 → 299
+  - Max King Of The Remembered on any Divine Knight: 296 → 299
+  - Max Archlord Of The Pirates on any Siege Breaker: 223 → 299
+  - Max Eagle Eye on any Hunter: 290 → 299
+
+**Tier 2 - Skilling - High Priority:**
+- _Autiszemo the Death Bringer_
+  - Tab 5: Dank Ranks: 213 → 299
+  - Tab 4: Overflowing Ladle: 289 → 299
+  - Tab 3: Worming Undercover: 257 → 299
+  - Tab 1: Brute Efficiency: 274 → 299
+  - Tab 4: Skill Strengthen: 208 → 299
+  - Tab 2: Big Pick: 285 → 299
+  - Tab 2: Tool Proficiency: 271 → 299
+- _Autistocat the Arcane Cultist_
+  - Tab 5: Essential Essence: 271 → 299
+  - Tab 5: Passion of the Summon: 287 → 299
+  - Tab 2: Log on Logs: 189 → 299
+  - Tab 1: Smart Efficiency: 251 → 299
+  - Tab 2: Deforesting All Doubt: 185 → 299
+  - Tab 2: Leaf Thief: 280 → 299
+  - Tab 4: Skill Wiz: 298 → 299
+- _Autisticles the Siege Breaker_
+  - Tab 1: Elusive Efficiency: 254 → 299
+  - Tab 3: Teleki-net-ic Logs: 298 → 299
+  - Tab 3: Briar Patch Runner: 298 → 299
+  - Tab 4: Symbols of Beyond G: 269 → 280
+  - Tab 4: Skill Ambidexterity: 220 → 299
+- _Autistastic the Divine Knight_
+  - Tab 2: Big Pick: 231 → 299
+  - Tab 1: Brute Efficiency: 269 → 299
+  - Tab 2: Tool Proficiency: 226 → 299
+  - Tab 2: Copper Collector: 225 → 299
+  - Tab 4: Skill Strengthen: 157 → 299
+- _Autistabish the Elemental Sorcerer_
+  - Tab 2: Log on Logs: 212 → 299
+  - Tab 1: Smart Efficiency: 212 → 299
+  - Tab 2: Deforesting All Doubt: 228 → 299
+  - Tab 2: Leaf Thief: 225 → 299
+  - Tab 4: Symbols of Beyond P: 274 → 280
+  - Tab 4: Skill Wiz: 243 → 299
+  - Tab 3: Sooouls: 215 → 299
+- _Autistacular the Wind Walker_
+  - Tab 1: Elusive Efficiency: 293 → 299
+  - Tab 3: Invasive Species: 235 → 299
+  - Tab 3: Eagle Eye: 290 → 299
+  - Tab 4: Skill Ambidexterity: 268 → 299
+  - Tab 4: Curviture Of The Paw: 298 → 299
+  - Tab 5: Generational Gemstones: 295 → 299
+- _Autistotle the Voidwalker_
+  - Tab 3: Right Hand of Action: 295 → 299
+  - Tab 3: Printer Go Brrr: 217 → 262
+  - Tab 3: One Step Ahead: 213 → 299
+  - Tab 4: Blood Marrow: 291 → 299
+  - Tab 4: Enhancement Eclipse: 212 → 250
+  - Tab 4: Eternal WIS: 286 → 299
+  - Tab 4: Eternal STR: 289 → 299
+  - Tab 4: Eternal AGI: 295 → 299
+- _Autistomatic the Divine Knight_
+  - Tab 2: Big Pick: 225 → 299
+  - Tab 1: Brute Efficiency: 274 → 299
+  - Tab 2: Tool Proficiency: 273 → 299
+  - Tab 2: Copper Collector: 274 → 299
+  - Tab 4: Skill Strengthen: 297 → 299
+- _Autistronaut the Elemental Sorcerer_
+  - Tab 2: Log on Logs: 297 → 299
+  - Tab 1: Smart Efficiency: 266 → 299
+  - Tab 2: Deforesting All Doubt: 212 → 299
+  - Tab 2: Leaf Thief: 266 → 299
+  - Tab 4: Skill Wiz: 285 → 299
+  - Tab 3: Sooouls: 279 → 299
+- _Autistopher the Death Bringer_
+  - Tab 5: Dank Ranks: 272 → 299
+  - Tab 4: Overflowing Ladle: 181 → 299
+  - Tab 4: Symbols of Beyond R: 153 → 280
+  - Tab 3: Worming Undercover: 278 → 299
+  - Tab 1: Brute Efficiency: 164 → 299
+  - Tab 4: Skill Strengthen: 272 → 299
+  - Tab 2: Big Pick: 294 → 299
+  - Tab 2: Tool Proficiency: 161 → 299
+  - Tab 2: Copper Collector: 154 → 299
+
+**Tier 3 - Skilling - Medium Priority:**
+- _Autiszemo the Death Bringer_
+  - Tab 5: Mass Irrigation: 211 → 299
+  - Tab 4: Apocalypse Chow: 210 → 299
+  - Tab 2: Haungry for Gold: 185 → 299
+  - Tab 4: Overblown Testosterone: 259 → 299
+  - Tab 2: 'STR'ess Tested Garb: 156 → 299
+  - Tab 2: Firmly Grasp It: 220 → 299
+  - Tab 2: Absolute Unit: 234 → 299
+  - Tab 3: Str Summore: 256 → 299
+  - Tab 1: Idle Skilling: 100 → 299
+  - Tab 3: Catching Some Zzz's: 257 → 299
+  - Tab 5: Built Different: 180 → 299
+- _Autistocat the Arcane Cultist_
+  - Tab 5: Absolute Stardom: 154 → 299
+  - Tab 5: Individuality: 176 → 299
+  - Tab 4: Utmost Intellect: 130 → 299
+  - Tab 2: Unt'WIS'ted Robes: 244 → 299
+  - Tab 2: Individual Insight: 178 → 299
+  - Tab 3: Wis Wumbo: 174 → 299
+  - Tab 1: Active Afk'er: 199 → 299
+  - Tab 5: Tachyon Truth: 190 → 299
+  - Tab 3: Bubble Breakthrough: 189 → 299
+- _Autisticles the Siege Breaker_
+  - Tab 3: Sunset on the Hives: 210 → 299
+  - Tab 4: Adaptation Revelation: 238 → 299
+  - Tab 2: Garb of Un'AGI'ng Quality: 255 → 299
+  - Tab 2: Sanic Speed: 159 → 299
+  - Tab 3: Agi Again: 184 → 299
+- _Autistastic the Divine Knight_
+  - Tab 2: Haungry for Gold: 239 → 299
+  - Tab 4: Overblown Testosterone: 201 → 299
+  - Tab 2: 'STR'ess Tested Garb: 223 → 299
+  - Tab 2: Firmly Grasp It: 185 → 299
+  - Tab 2: Absolute Unit: 274 → 299
+  - Tab 3: Str Summore: 242 → 299
+  - Tab 1: Idle Skilling: 271 → 299
+  - Tab 3: Redox Rates: 242 → 299
+  - Tab 4: Bitty Litty: 187 → 299
+- _Autistabish the Elemental Sorcerer_
+  - Tab 4: Utmost Intellect: 225 → 299
+  - Tab 2: Unt'WIS'ted Robes: 234 → 299
+  - Tab 2: Individual Insight: 200 → 299
+  - Tab 3: Wis Wumbo: 239 → 299
+  - Tab 1: Active Afk'er: 249 → 299
+  - Tab 4: Polytheism: 221 → 299
+  - Tab 4: Shared Beliefs: 211 → 299
+- _Autistacular the Wind Walker_
+  - Tab 4: Adaptation Revelation: 202 → 299
+  - Tab 2: Garb of Un'AGI'ng Quality: 238 → 299
+  - Tab 5: Unreal Agility: 222 → 299
+  - Tab 2: Sanic Speed: 232 → 299
+  - Tab 3: Agi Again: 241 → 299
+- _Autistotle the Voidwalker_
+  - Tab 3: Crystal Countdown: 232 → 299
+  - Tab 2: Cards Galore: 235 → 299
+  - Tab 2: Rares Everywhere: 185 → 299
+  - Tab 2: Curse of Mr Looty Booty: 227 → 299
+  - Tab 4: Voodoo Statufication: 280 → 299
+  - Tab 1: Extra Bags: 250 → 299
+  - Tab 3: Colloquial Containers: 216 → 299
+- _Autistomatic the Divine Knight_
+  - Tab 2: Haungry for Gold: 198 → 299
+  - Tab 4: Overblown Testosterone: 286 → 299
+  - Tab 2: 'STR'ess Tested Garb: 160 → 299
+  - Tab 2: Firmly Grasp It: 269 → 299
+  - Tab 2: Absolute Unit: 181 → 299
+  - Tab 3: Str Summore: 270 → 299
+  - Tab 1: Idle Skilling: 278 → 299
+  - Tab 3: Redox Rates: 207 → 299
+  - Tab 4: Bitty Litty: 294 → 299
+- _Autistronaut the Elemental Sorcerer_
+  - Tab 4: Utmost Intellect: 160 → 299
+  - Tab 2: Unt'WIS'ted Robes: 239 → 299
+  - Tab 2: Individual Insight: 159 → 299
+  - Tab 3: Wis Wumbo: 100 → 299
+  - Tab 1: Active Afk'er: 177 → 299
+  - Tab 4: Polytheism: 269 → 299
+  - Tab 4: Shared Beliefs: 228 → 299
+- _Autistopher the Death Bringer_
+  - Tab 5: Mass Irrigation: 183 → 299
+  - Tab 4: Apocalypse Chow: 269 → 299
+  - Tab 2: Haungry for Gold: 290 → 299
+  - Tab 4: Overblown Testosterone: 218 → 299
+  - Tab 2: 'STR'ess Tested Garb: 207 → 299
+  - Tab 2: Firmly Grasp It: 165 → 299
+  - Tab 2: Absolute Unit: 188 → 299
+  - Tab 3: Str Summore: 202 → 299
+  - Tab 1: Idle Skilling: 241 → 299
+  - Tab 3: Catching Some Zzz's: 288 → 299
+  - Tab 5: Built Different: 288 → 299
+
+**Tier 4 - Skilling - Low Priority:**
+- _Autiszemo the Death Bringer_
+  - Tab 5: Agricultural 'Preciation: 259 → 299
+  - Tab 4: Waiting to Cool: 197 → 299
+  - Tab 3: Strongest Statues: 246 → 299
+  - Tab 3: Fistful of Obol: 254 → 299
+  - Tab 2: Health Overdrive: 216 → 299
+  - Tab 2: Strength in Numbers: 230 → 299
+  - Tab 1: Health Booster: 130 → 299
+  - Tab 4: The Family Guy: 180 → 299
+- _Autistocat the Arcane Cultist_
+  - Tab 2: Mana Overdrive: 223 → 299
+  - Tab 3: Stupendous Statues: 135 → 299
+  - Tab 1: Mana Booster: 233 → 299
+  - Tab 4: The Family Guy: 225 → 299
+  - Tab 3: Occult Obols: 100 → 299
+  - Tab 3: Sharing Some Smarts: 100 → 299
+  - Tab 4: Upload Squared: 148 → 299
+  - Tab 4: Essence Transferral: 172 → 299
+  - Tab 4: Green Tube: 131 → 299
+- _Autisticles the Siege Breaker_
+  - Tab 1: Broken Time: 209 → 299
+  - Tab 2: Acme Anvil: 295 → 299
+  - Tab 3: Shwifty Statues: 182 → 299
+  - Tab 4: The Family Guy: 173 → 299
+  - Tab 3: Shoeful of Obol: 201 → 299
+  - Tab 4: Expertly Sailed: 227 → 299
+  - Tab 4: Captain Peptalk: 232 → 299
+  - Tab 2: Robbinghood: 174 → 299
+- _Autistastic the Divine Knight_
+  - Tab 2: Health Overdrive: 280 → 299
+  - Tab 3: Shieldiest Statues: 246 → 299
+  - Tab 2: Strength in Numbers: 227 → 299
+  - Tab 1: Health Booster: 163 → 299
+  - Tab 4: The Family Guy: 166 → 299
+  - Tab 3: Fistful of Obol: 172 → 299
+  - Tab 3: Refinery Throttle: 244 → 295
+  - Tab 4: Undying Passion: 166 → 299
+- _Autistabish the Elemental Sorcerer_
+  - Tab 2: Mana Overdrive: 228 → 299
+  - Tab 3: Staring Statues: 247 → 299
+  - Tab 1: Mana Booster: 247 → 299
+  - Tab 4: The Family Guy: 249 → 299
+  - Tab 3: Occult Obols: 168 → 299
+  - Tab 3: Nearby Outlet: 234 → 299
+- _Autistacular the Wind Walker_
+  - Tab 1: Broken Time: 253 → 299
+  - Tab 2: Acme Anvil: 222 → 299
+  - Tab 4: The Family Guy: 126 → 299
+  - Tab 3: Shoeful of Obol: 192 → 299
+  - Tab 4: Shining Beacon of Egg: 202 → 299
+  - Tab 2: Robbinghood: 268 → 299
+- _Autistotle the Voidwalker_
+  - Tab 3: Skilliest Statue: 238 → 299
+  - Tab 2: Reroll Pls: 100 → 299
+- _Autistomatic the Divine Knight_
+  - Tab 2: Health Overdrive: 181 → 299
+  - Tab 3: Shieldiest Statues: 173 → 299
+  - Tab 2: Strength in Numbers: 203 → 299
+  - Tab 1: Health Booster: 250 → 299
+  - Tab 4: The Family Guy: 288 → 299
+  - Tab 3: Fistful of Obol: 175 → 299
+  - Tab 3: Refinery Throttle: 294 → 295
+  - Tab 4: Undying Passion: 278 → 299
+- _Autistronaut the Elemental Sorcerer_
+  - Tab 2: Mana Overdrive: 200 → 299
+  - Tab 3: Staring Statues: 100 → 299
+  - Tab 1: Mana Booster: 253 → 299
+  - Tab 4: The Family Guy: 100 → 299
+  - Tab 3: Occult Obols: 100 → 299
+  - Tab 3: Nearby Outlet: 288 → 299
+- _Autistopher the Death Bringer_
+  - Tab 5: Agricultural 'Preciation: 154 → 299
+  - Tab 4: Waiting to Cool: 236 → 299
+  - Tab 3: Strongest Statues: 169 → 299
+  - Tab 3: Bobbin' Bobbers: 192 → 200
+  - Tab 3: Fistful of Obol: 208 → 299
+  - Tab 2: Health Overdrive: 210 → 299
+  - Tab 2: Strength in Numbers: 218 → 299
+  - Tab 1: Health Booster: 266 → 299
+  - Tab 4: The Family Guy: 256 → 299
+
+**Tier 5 - Skilling - Lowest Priority:**
+- _Autiszemo the Death Bringer_
+  - Tab 3: All Fish Diet: 198 → 299
+  - Tab 2: Tempestuous Emotions: 238 → 299
+  - Tab 1: Star Player: 228 → 299
+- _Autistocat the Arcane Cultist_
+  - Tab 2: Inner Peace: 231 → 299
+  - Tab 1: Star Player: 230 → 299
+- _Autisticles the Siege Breaker_
+  - Tab 2: Yea I Already Know: 218 → 299
+  - Tab 2: Focused Soul: 179 → 299
+  - Tab 1: Star Player: 208 → 299
+  - Tab 3: Bug Enthusiast: 212 → 299
+- _Autistastic the Divine Knight_
+  - Tab 2: Tempestuous Emotions: 282 → 299
+  - Tab 1: Star Player: 197 → 299
+  - Tab 3: Sharper Saws: 181 → 299
+- _Autistabish the Elemental Sorcerer_
+  - Tab 2: Inner Peace: 248 → 299
+  - Tab 1: Star Player: 186 → 299
+  - Tab 3: Bless Up: 195 → 299
+- _Autistacular the Wind Walker_
+  - Tab 2: Yea I Already Know: 255 → 299
+  - Tab 2: Focused Soul: 201 → 299
+  - Tab 1: Star Player: 162 → 299
+- _Autistotle the Voidwalker_
+  - Tab 3: Left Hand of Learning: 220 → 299
+  - Tab 3: Maestro Transfusion: 144 → 299
+  - Tab 3: Bliss N Chips: 231 → 299
+  - Tab 2: Supernova Player: 241 → 299
+  - Tab 1: Star Player: 189 → 299
+- _Autistomatic the Divine Knight_
+  - Tab 2: Tempestuous Emotions: 164 → 299
+  - Tab 1: Star Player: 246 → 299
+  - Tab 3: Sharper Saws: 288 → 299
+- _Autistronaut the Elemental Sorcerer_
+  - Tab 2: Inner Peace: 216 → 299
+  - Tab 1: Star Player: 224 → 299
+  - Tab 3: Bless Up: 199 → 299
+- _Autistopher the Death Bringer_
+  - Tab 3: All Fish Diet: 261 → 299
+  - Tab 2: Tempestuous Emotions: 100 → 299
+  - Tab 1: Star Player: 185 → 299
+- _Autistachio the Beginner_
+  - Tab 1: Star Player: 0 → 299
+
+**Tier 6 - Combat - High Priority:**
+- _Autiszemo the Death Bringer_
+  - Tab 5: Graveyard Shift: 162 → 299
+  - Tab 5: Grimoire: 100 → 299
+  - Tab 5: Detonation: 201 → 299
+  - Tab 5: Marauder Style: 100 → 299
+  - Tab 5: Sentinel Axes: 262 → 299
+- _Autistocat the Arcane Cultist_
+  - Tab 5: Tesseract: 100 → 299
+  - Tab 5: Backup Energy: 155 → 299
+  - Tab 5: Arcane Crystals: 100 → 299
+- _Autisticles the Siege Breaker_
+  - Tab 4: Suppressing Fire: 237 → 291
+  - Tab 4: Firebomb: 244 → 278
+  - Tab 3: Homing Arrows: 175 → 288
+  - Tab 2: Piercing Arrow: 212 → 288
+- _Autistastic the Divine Knight_
+  - Tab 3: Shockwave Slash: 274 → 287
+  - Tab 4: Knightly Disciple: 143 → 299
+  - Tab 4: Imbued Shockwaves: 274 → 299
+  - Tab 3: Daggerang: 237 → 287
+  - Tab 4: Mega Mongorang: 274 → 299
+- _Autistabish the Elemental Sorcerer_
+  - Tab 3: Mana Is Life: 212 → 299
+  - Tab 4: Lightning Barrage: 234 → 299
+  - Tab 4: Radiant Chainbolt: 256 → 299
+  - Tab 3: Tornado: 244 → 299
+  - Tab 3: Floor Is Lava: 217 → 299
+  - Tab 4: Dimensional Wormhole: 238 → 299
+- _Autistacular the Wind Walker_
+  - Tab 5: Some Commandments: 100 → 299
+  - Tab 5: Spirit Ballista: 210 → 299
+  - Tab 5: Eternal Hunt: 256 → 299
+  - Tab 5: Compass: 225 → 299
+  - Tab 5: Windborne: 100 → 299
+  - Tab 5: Elemental Mayhem: 100 → 299
+  - Tab 4: Whale Wallop: 263 → 284
+  - Tab 3: Bear Trap: 212 → 287
+  - Tab 3: 360 Noscope: 241 → 299
+  - Tab 2: Piercing Arrow: 247 → 287
+  - Tab 4: Boar Rush: 254 → 287
+- _Autistotle the Voidwalker_
+  - Tab 2: Gimme Gimme: 179 → 299
+  - Tab 2: Cmon Out Crystals: 127 → 299
+  - Tab 4: Void Radius: 100 → 299
+  - Tab 4: Void Trial Rerun: 100 → 299
+  - Tab 4: Bossing Vain: 100 → 299
+  - Tab 4: Master of the System: 287 → 299
+- _Autistomatic the Divine Knight_
+  - Tab 4: Orb of Remembrance: 288 → 299
+  - Tab 3: Shockwave Slash: 280 → 287
+  - Tab 4: Knightly Disciple: 194 → 299
+  - Tab 4: Imbued Shockwaves: 296 → 299
+  - Tab 3: Daggerang: 277 → 287
+  - Tab 4: Mega Mongorang: 292 → 299
+- _Autistronaut the Elemental Sorcerer_
+  - Tab 3: Mana Is Life: 100 → 299
+  - Tab 4: Lightning Barrage: 100 → 299
+  - Tab 4: Radiant Chainbolt: 100 → 299
+  - Tab 3: Tornado: 100 → 299
+  - Tab 3: Floor Is Lava: 100 → 299
+  - Tab 4: Dimensional Wormhole: 277 → 299
+- _Autistopher the Death Bringer_
+  - Tab 5: Graveyard Shift: 219 → 299
+  - Tab 5: Grimoire: 224 → 299
+  - Tab 5: Detonation: 266 → 299
+  - Tab 5: Marauder Style: 264 → 299
+  - Tab 5: Sentinel Axes: 203 → 299
+
+**Tier 7 - Combat - Medium Priority:**
+- _Autiszemo the Death Bringer_
+  - Tab 5: Wraith Form: 100 → 299
+  - Tab 5: Famine O' Fish: 100 → 299
+  - Tab 2: Carry a Big Stick: 224 → 299
+- _Autistocat the Arcane Cultist_
+  - Tab 5: Arcanist Form: 100 → 299
+  - Tab 5: Ghastly Power: 205 → 299
+  - Tab 5: Ghoulish Power: 212 → 299
+  - Tab 5: Labotomizer: 213 → 299
+- _Autisticles the Siege Breaker_
+  - Tab 3: Woah, That Was Fast: 175 → 299
+  - Tab 3: Magic Shortbow: 179 → 288
+  - Tab 4: Archlord Of The Pirates: 223 → 299
+  - Tab 3: Speedna: 171 → 299
+  - Tab 2: Strafe: 214 → 299
+  - Tab 2: Veins of the Infernal: 248 → 299
+  - Tab 2: High Polymer Limbs: 161 → 299
+  - Tab 1: Gilded Sword: 275 → 299
+- _Autistastic the Divine Knight_
+  - Tab 4: King of the Remembered: 296 → 299
+  - Tab 3: Blocky Bottles: 163 → 299
+  - Tab 3: Precision Power: 199 → 299
+  - Tab 2: Carry a Big Stick: 267 → 299
+  - Tab 1: Gilded Sword: 274 → 299
+- _Autistabish the Elemental Sorcerer_
+  - Tab 4: Wormhole Emperor: 246 → 299
+  - Tab 3: Fuscia Flasks: 220 → 299
+  - Tab 3: Paperwork, Great: 202 → 299
+  - Tab 2: Knowledge Is Power: 244 → 299
+  - Tab 2: Power Overwhelming: 205 → 299
+  - Tab 1: Gilded Sword: 201 → 299
+- _Autistacular the Wind Walker_
+  - Tab 4: Nacho Party: 215 → 291
+  - Tab 3: Looty Mc Shooty: 221 → 299
+  - Tab 2: Strafe: 204 → 299
+  - Tab 2: Veins of the Infernal: 256 → 299
+  - Tab 2: High Polymer Limbs: 240 → 299
+  - Tab 1: Gilded Sword: 240 → 299
+- _Autistotle the Voidwalker_
+  - Tab 4: Power Orb: 100 → 299
+  - Tab 4: Quad Jab: 228 → 299
+  - Tab 3: Triple Jab: 178 → 299
+  - Tab 2: Two Punch Man: 205 → 299
+  - Tab 3: Skillage Damage: 242 → 299
+  - Tab 2: Lucky Hit: 145 → 299
+  - Tab 4: Eternal Luk: 100 → 299
+  - Tab 2: F'LUK'ey Fabrics: 190 → 299
+  - Tab 1: Gilded Sword: 170 → 299
+- _Autistomatic the Divine Knight_
+  - Tab 4: King of the Remembered: 291 → 299
+  - Tab 3: Blocky Bottles: 100 → 299
+  - Tab 3: Precision Power: 171 → 299
+  - Tab 2: Carry a Big Stick: 277 → 299
+  - Tab 1: Gilded Sword: 249 → 299
+- _Autistronaut the Elemental Sorcerer_
+  - Tab 4: Wormhole Emperor: 172 → 299
+  - Tab 3: Fuscia Flasks: 100 → 299
+  - Tab 3: Paperwork, Great: 100 → 299
+  - Tab 2: Knowledge Is Power: 229 → 299
+  - Tab 2: Power Overwhelming: 204 → 299
+  - Tab 1: Gilded Sword: 254 → 299
+- _Autistopher the Death Bringer_
+  - Tab 5: Wraith Form: 175 → 299
+  - Tab 5: Famine O' Fish: 233 → 299
+  - Tab 2: Carry a Big Stick: 240 → 299
+  - Tab 1: Gilded Sword: 160 → 299
+
+**Tier 8 - Combat - Low Priority:**
+- _Autiszemo the Death Bringer_
+  - Tab 1: Idle Brawling: 255 → 299
+  - Tab 3: Apocalypse Zow: 274 → 299
+  - Tab 4: Tough Steaks: 100 → 299
+- _Autistocat the Arcane Cultist_
+  - Tab 5: Overwhelming Energy: 100 → 299
+  - Tab 5: Primo Prisma: 218 → 299
+- _Autisticles the Siege Breaker_
+  - Tab 1: Idle Shooting: 218 → 299
+  - Tab 1: Sharpened Axe: 156 → 299
+  - Tab 4: Stacked Skulls: 195 → 299
+  - Tab 4: Crew Rowing Strength: 194 → 299
+- _Autistastic the Divine Knight_
+  - Tab 1: Idle Brawling: 182 → 299
+  - Tab 1: Sharpened Axe: 274 → 299
+  - Tab 4: Gamer Strength: 200 → 299
+- _Autistabish the Elemental Sorcerer_
+  - Tab 1: Idle Casting: 248 → 299
+  - Tab 1: Sharpened Axe: 233 → 299
+  - Tab 4: Memorial Skulls: 207 → 299
+  - Tab 2: Choppin It Up Ez: 216 → 299
+  - Tab 2: Mini Fireball: 256 → 299
+  - Tab 4: Believer Strength: 241 → 299
+- _Autistacular the Wind Walker_
+  - Tab 5: Dustwalker: 100 → 299
+  - Tab 5: Slayer Abominator: 100 → 299
+  - Tab 5: Pumpin' Power: 100 → 299
+  - Tab 5: Tempest Form: 217 → 299
+  - Tab 1: Idle Shooting: 220 → 299
+  - Tab 1: Sharpened Axe: 229 → 299
+  - Tab 4: Stacked Skulls: 214 → 299
+  - Tab 4: Animalistic Ferocity: 265 → 299
+- _Autistotle the Voidwalker_
+  - Tab 1: Sharpened Axe: 222 → 299
+  - Tab 3: Clever Clover Obols: 154 → 299
+- _Autistomatic the Divine Knight_
+  - Tab 1: Idle Brawling: 257 → 299
+  - Tab 1: Sharpened Axe: 268 → 299
+  - Tab 4: Charred Skulls: 284 → 299
+  - Tab 4: Gamer Strength: 276 → 299
+- _Autistronaut the Elemental Sorcerer_
+  - Tab 1: Idle Casting: 250 → 299
+  - Tab 1: Sharpened Axe: 183 → 299
+  - Tab 4: Memorial Skulls: 100 → 299
+  - Tab 2: Choppin It Up Ez: 136 → 299
+  - Tab 2: Mini Fireball: 215 → 299
+  - Tab 4: Believer Strength: 100 → 299
+- _Autistopher the Death Bringer_
+  - Tab 1: Idle Brawling: 212 → 299
+  - Tab 1: Sharpened Axe: 279 → 299
+  - Tab 3: Apocalypse Zow: 295 → 299
+  - Tab 4: Charred Skulls: 168 → 299
+  - Tab 4: Tough Steaks: 146 → 299
+
+**Tier 9 - ALL Unmaxed Talents:**
+- _Autiszemo the Death Bringer_
+  - Tab 1: Health Booster: 130 → 299
+  - Tab 1: Mana Booster: 127 → 299
+  - Tab 1: Star Player: 228 → 299
+  - Tab 1: Bucklered Up: 132 → 299
+  - Tab 1: Lucky Clover: 100 → 299
+  - Tab 1: Brute Efficiency: 274 → 299
+  - Tab 1: Idle Brawling: 255 → 299
+  - Tab 1: Idle Skilling: 100 → 299
+  - Tab 2: Power Strike: 221 → 299
+  - Tab 2: Whirl: 181 → 299
+  - Tab 2: Health Overdrive: 216 → 299
+  - Tab 2: Double Strike: 175 → 299
+  - Tab 2: Firmly Grasp It: 220 → 299
+  - Tab 2: Strength In Numbers: 230 → 299
+  - Tab 2: 'str'ess Tested Garb: 156 → 299
+  - Tab 2: Carry A Big Stick: 224 → 299
+  - Tab 2: Absolute Unit: 234 → 299
+  - Tab 2: Haungry For Gold: 185 → 299
+  - Tab 2: Big Pick: 285 → 299
+  - Tab 2: Motherlode Miner: 253 → 299
+  - Tab 2: Tool Proficiency: 271 → 299
+  - Tab 2: Tempestuous Emotions: 238 → 299
+  - Tab 3: Bear Swipe: 183 → 299
+  - Tab 3: Mocking Shout: 202 → 299
+  - Tab 3: No Pain No Gain: 165 → 299
+  - Tab 3: Monster Decimator: 282 → 299
+  - Tab 3: Apocalypse Zow: 274 → 299
+  - Tab 3: Fistful Of Obol: 254 → 299
+  - Tab 3: Strongest Statues: 246 → 299
+  - Tab 3: Str Summore: 256 → 299
+  - Tab 3: Beefy Bottles: 160 → 299
+  - Tab 3: Worming Undercover: 257 → 299
+  - Tab 3: Bobbin' Bobbers: 269 → 299
+  - Tab 3: All Fish Diet: 198 → 299
+  - Tab 3: Catching Some Zzz's: 257 → 299
+  - Tab 3: Back To Basics: 100 → 299
+  - Tab 4: Fired Up: 282 → 299
+  - Tab 4: Serrated Swipe: 232 → 299
+  - Tab 4: Ember Bear: 235 → 299
+  - Tab 4: Ferocity Strike: 252 → 299
+  - Tab 4: Tough Steaks: 100 → 299
+  - Tab 4: Skill Strengthen: 208 → 299
+  - Tab 4: Overblown Testosterone: 259 → 299
+  - Tab 4: The Family Guy: 180 → 299
+  - Tab 4: Taste Test: 192 → 299
+  - Tab 4: Apocalypse Chow: 210 → 299
+  - Tab 4: Waiting To Cool: 197 → 299
+  - Tab 4: Overflowing Ladle: 289 → 299
+  - Tab 4: Symbols Of Beyond ~r: 295 → 299
+  - Tab 5: Wraith Form: 100 → 299
+  - Tab 5: Grimoire: 100 → 299
+  - Tab 5: Sentinel Axes: 262 → 299
+  - Tab 5: Graveyard Shift: 162 → 299
+  - Tab 5: Detonation: 201 → 299
+  - Tab 5: Marauder Style: 100 → 299
+  - Tab 5: Bulwark Style: 100 → 299
+  - Tab 5: Famine O' Fish: 100 → 299
+  - Tab 5: Built Different: 180 → 299
+  - Tab 5: Ribbon Winning: 217 → 299
+  - Tab 5: Mass Irrigation: 211 → 299
+  - Tab 5: Agricultural 'preciation: 259 → 299
+  - Tab 5: Dank Ranks: 213 → 299
+  - Tab 5: Wraith Overlord: 100 → 299
+  - Tab 5: Apocalypse Wow: 232 → 299
+- _Autistocat the Arcane Cultist_
+  - Tab 1: Health Booster: 231 → 299
+  - Tab 1: Mana Booster: 233 → 299
+  - Tab 1: Star Player: 230 → 299
+  - Tab 1: Bucklered Up: 146 → 299
+  - Tab 1: Sharpened Axe: 162 → 299
+  - Tab 1: Lucky Clover: 231 → 299
+  - Tab 1: Gilded Sword: 237 → 299
+  - Tab 1: Smart Efficiency: 251 → 299
+  - Tab 1: Idle Casting: 179 → 299
+  - Tab 1: Active Afk'er: 199 → 299
+  - Tab 2: Energy Bolt: 229 → 299
+  - Tab 2: Mini Fireball: 202 → 299
+  - Tab 2: Mana Overdrive: 223 → 299
+  - Tab 2: Teleport: 223 → 299
+  - Tab 2: You're Next: 214 → 299
+  - Tab 2: Knowledge Is Power: 228 → 299
+  - Tab 2: Unt'wis'ted Robes: 244 → 299
+  - Tab 2: Power Overwhelming: 178 → 299
+  - Tab 2: Free Meal: 182 → 299
+  - Tab 2: Individual Insight: 178 → 299
+  - Tab 2: Log On Logs: 189 → 299
+  - Tab 2: Leaf Thief: 280 → 299
+  - Tab 2: Deforesting All Doubt: 185 → 299
+  - Tab 2: Inner Peace: 231 → 299
+  - Tab 2: Choppin It Up Ez: 100 → 299
+  - Tab 3: Crazy Concoctions: 125 → 299
+  - Tab 3: Auspicious Aura: 274 → 299
+  - Tab 3: Sizzling Skull: 151 → 299
+  - Tab 3: Instant Invincibility: 100 → 299
+  - Tab 3: Virile Vials: 126 → 299
+  - Tab 3: Occult Obols: 100 → 299
+  - Tab 3: Stupendous Statues: 135 → 299
+  - Tab 3: Wis Wumbo: 174 → 299
+  - Tab 3: Fantasia Flasks: 152 → 299
+  - Tab 3: Busy Brewin': 149 → 299
+  - Tab 3: Bubble Breakthrough: 189 → 299
+  - Tab 3: Sharing Some Smarts: 100 → 299
+  - Tab 3: Earlier Education: 100 → 299
+  - Tab 4: Chemical Warfare: 190 → 299
+  - Tab 4: Flatulent Spirit: 141 → 299
+  - Tab 4: Tampered Injection: 100 → 299
+  - Tab 4: Plague Stricken: 100 → 299
+  - Tab 4: Wired In Power: 175 → 299
+  - Tab 4: Skill Wiz: 298 → 299
+  - Tab 4: Utmost Intellect: 130 → 299
+  - Tab 4: The Family Guy: 225 → 299
+  - Tab 4: Purple Tube: 186 → 299
+  - Tab 4: Green Tube: 131 → 299
+  - Tab 4: Essence Transferral: 172 → 299
+  - Tab 4: Upload Squared: 148 → 299
+  - Tab 5: Arcanist Form: 100 → 299
+  - Tab 5: Tesseract: 100 → 299
+  - Tab 5: Arcane Crystals: 100 → 299
+  - Tab 5: Overwhelming Energy: 100 → 299
+  - Tab 5: Ghastly Power: 205 → 299
+  - Tab 5: Ghoulish Power: 212 → 299
+  - Tab 5: Labotomizer: 213 → 299
+  - Tab 5: Individuality: 176 → 299
+  - Tab 5: Primo Prisma: 218 → 299
+  - Tab 5: Essential Essence: 271 → 299
+  - Tab 5: Passion Of The Summon: 287 → 299
+  - Tab 5: Absolute Stardom: 154 → 299
+  - Tab 5: Tachyon Truth: 190 → 299
+  - Tab 5: Backup Energy: 155 → 299
+- _Autisticles the Siege Breaker_
+  - Tab 1: Health Booster: 239 → 299
+  - Tab 1: Mana Booster: 291 → 299
+  - Tab 1: Star Player: 208 → 299
+  - Tab 1: Bucklered Up: 156 → 299
+  - Tab 1: Sharpened Axe: 156 → 299
+  - Tab 1: Lucky Clover: 149 → 299
+  - Tab 1: Gilded Sword: 275 → 299
+  - Tab 1: Elusive Efficiency: 254 → 299
+  - Tab 1: Idle Shooting: 218 → 299
+  - Tab 1: Broken Time: 209 → 299
+  - Tab 2: Piercing Arrow: 212 → 299
+  - Tab 2: Kung Fu Kick: 202 → 299
+  - Tab 2: Hema Overdrive: 160 → 299
+  - Tab 2: Strafe: 214 → 299
+  - Tab 2: Have Another!: 165 → 299
+  - Tab 2: Veins Of The Infernal: 248 → 299
+  - Tab 2: Garb Of Un'agi'ng Quality: 255 → 299
+  - Tab 2: High Polymer Limbs: 161 → 299
+  - Tab 2: Sanic Speed: 159 → 299
+  - Tab 2: Robbinghood: 174 → 299
+  - Tab 2: Smeltin' Erryday: 287 → 299
+  - Tab 2: Acme Anvil: 295 → 299
+  - Tab 2: Yea I Already Know: 218 → 299
+  - Tab 2: Godly Creation: 190 → 299
+  - Tab 2: Focused Soul: 179 → 299
+  - Tab 3: Homing Arrows: 175 → 299
+  - Tab 3: Magic Shortbow: 179 → 299
+  - Tab 3: Flax Instastring: 180 → 299
+  - Tab 3: Extendo Rangeo: 177 → 299
+  - Tab 3: Woah, That Was Fast!: 175 → 299
+  - Tab 3: Speedna: 171 → 299
+  - Tab 3: Shoeful Of Obol: 201 → 299
+  - Tab 3: Shwifty Statues: 182 → 299
+  - Tab 3: Agi Again: 184 → 299
+  - Tab 3: Velocity Vessels: 174 → 299
+  - Tab 3: Teleki'net'ic Logs: 298 → 299
+  - Tab 3: Briar Patch Runner: 298 → 299
+  - Tab 3: Bug Enthusiast: 212 → 299
+  - Tab 3: Sunset On The Hives: 210 → 299
+  - Tab 3: Previous Points: 171 → 299
+  - Tab 4: Cannonball: 184 → 299
+  - Tab 4: Suppressing Fire: 237 → 299
+  - Tab 4: Firebomb: 244 → 299
+  - Tab 4: Plunder Ye Deceased: 294 → 299
+  - Tab 4: Crew Rowing Strength: 194 → 299
+  - Tab 4: Stacked Skulls: 195 → 299
+  - Tab 4: Skill Ambidexterity: 220 → 299
+  - Tab 4: Adaptation Revelation: 238 → 299
+  - Tab 4: The Family Guy: 173 → 299
+  - Tab 4: Unending Loot Search: 248 → 299
+  - Tab 4: Expertly Sailed: 227 → 299
+  - Tab 4: Captain Peptalk: 232 → 299
+  - Tab 4: Archlord Of The Pirates: 223 → 299
+  - Tab 4: Symbols Of Beyond ~g: 269 → 299
+- _Autistastic the Divine Knight_
+  - Tab 1: Health Booster: 163 → 299
+  - Tab 1: Mana Booster: 212 → 299
+  - Tab 1: Star Player: 197 → 299
+  - Tab 1: Bucklered Up: 183 → 299
+  - Tab 1: Sharpened Axe: 274 → 299
+  - Tab 1: Lucky Clover: 250 → 299
+  - Tab 1: Gilded Sword: 274 → 299
+  - Tab 1: Brute Efficiency: 269 → 299
+  - Tab 1: Idle Brawling: 182 → 299
+  - Tab 1: Idle Skilling: 271 → 299
+  - Tab 2: Power Strike: 239 → 299
+  - Tab 2: Whirl: 152 → 299
+  - Tab 2: Health Overdrive: 280 → 299
+  - Tab 2: Double Strike: 236 → 299
+  - Tab 2: Firmly Grasp It: 185 → 299
+  - Tab 2: Strength In Numbers: 227 → 299
+  - Tab 2: 'str'ess Tested Garb: 223 → 299
+  - Tab 2: Carry A Big Stick: 267 → 299
+  - Tab 2: Absolute Unit: 274 → 299
+  - Tab 2: Haungry For Gold: 239 → 299
+  - Tab 2: Big Pick: 231 → 299
+  - Tab 2: Copper Collector: 225 → 299
+  - Tab 2: Motherlode Miner: 229 → 299
+  - Tab 2: Tool Proficiency: 226 → 299
+  - Tab 2: Tempestuous Emotions: 282 → 299
+  - Tab 3: Shockwave Slash: 274 → 299
+  - Tab 3: Daggerang: 237 → 299
+  - Tab 3: Bricky Skin: 241 → 299
+  - Tab 3: Mastery Up: 288 → 299
+  - Tab 3: Balanced Spirit: 145 → 299
+  - Tab 3: Precision Power: 199 → 299
+  - Tab 3: Fistful Of Obol: 172 → 299
+  - Tab 3: Shieldiest Statues: 246 → 299
+  - Tab 3: Str Summore: 242 → 299
+  - Tab 3: Blocky Bottles: 163 → 299
+  - Tab 3: Refinery Throttle: 244 → 299
+  - Tab 3: Redox Rates: 242 → 299
+  - Tab 3: Sharper Saws: 181 → 299
+  - Tab 3: Super Samples: 167 → 299
+  - Tab 3: Back To Basics: 234 → 299
+  - Tab 4: Knightly Disciple: 143 → 299
+  - Tab 4: Mega Mongorang: 274 → 299
+  - Tab 4: Imbued Shockwaves: 274 → 299
+  - Tab 4: Gamer Strength: 200 → 299
+  - Tab 4: Skill Strengthen: 157 → 299
+  - Tab 4: Overblown Testosterone: 201 → 299
+  - Tab 4: The Family Guy: 166 → 299
+  - Tab 4: Undying Passion: 166 → 299
+  - Tab 4: 1000 Hours Played: 231 → 299
+  - Tab 4: Bitty Litty: 187 → 299
+  - Tab 4: King Of The Remembered: 296 → 299
+- _Autistabish the Elemental Sorcerer_
+  - Tab 1: Health Booster: 184 → 299
+  - Tab 1: Mana Booster: 247 → 299
+  - Tab 1: Star Player: 186 → 299
+  - Tab 1: Bucklered Up: 209 → 299
+  - Tab 1: Sharpened Axe: 233 → 299
+  - Tab 1: Lucky Clover: 172 → 299
+  - Tab 1: Gilded Sword: 201 → 299
+  - Tab 1: Smart Efficiency: 212 → 299
+  - Tab 1: Idle Casting: 248 → 299
+  - Tab 1: Active Afk'er: 249 → 299
+  - Tab 2: Energy Bolt: 224 → 299
+  - Tab 2: Mini Fireball: 256 → 299
+  - Tab 2: Mana Overdrive: 228 → 299
+  - Tab 2: Teleport: 170 → 299
+  - Tab 2: You're Next: 242 → 299
+  - Tab 2: Knowledge Is Power: 244 → 299
+  - Tab 2: Unt'wis'ted Robes: 234 → 299
+  - Tab 2: Power Overwhelming: 205 → 299
+  - Tab 2: Free Meal: 217 → 299
+  - Tab 2: Individual Insight: 200 → 299
+  - Tab 2: Log On Logs: 212 → 299
+  - Tab 2: Leaf Thief: 225 → 299
+  - Tab 2: Deforesting All Doubt: 228 → 299
+  - Tab 2: Inner Peace: 248 → 299
+  - Tab 2: Choppin It Up Ez: 216 → 299
+  - Tab 3: Ice Shards: 125 → 299
+  - Tab 3: Floor Is Lava: 217 → 299
+  - Tab 3: Tornado: 244 → 299
+  - Tab 3: Speedy Book: 197 → 299
+  - Tab 3: Mana Is Life: 212 → 299
+  - Tab 3: Paperwork, Great...: 202 → 299
+  - Tab 3: Occult Obols: 168 → 299
+  - Tab 3: Staring Statues: 247 → 299
+  - Tab 3: Wis Wumbo: 239 → 299
+  - Tab 3: Fuscia Flasks: 220 → 299
+  - Tab 3: Charge Syphon: 215 → 299
+  - Tab 3: Sooouls: 215 → 299
+  - Tab 3: Bless Up: 195 → 299
+  - Tab 3: Nearby Outlet: 234 → 299
+  - Tab 3: Earlier Education: 224 → 299
+  - Tab 4: Meteor Shower: 242 → 299
+  - Tab 4: Lightning Barrage: 234 → 299
+  - Tab 4: Radiant Chainbolt: 256 → 299
+  - Tab 4: Dimensional Wormhole: 238 → 299
+  - Tab 4: Chaotic Force: 256 → 299
+  - Tab 4: Believer Strength: 241 → 299
+  - Tab 4: Memorial Skulls: 207 → 299
+  - Tab 4: Skill Wiz: 243 → 299
+  - Tab 4: Utmost Intellect: 225 → 299
+  - Tab 4: The Family Guy: 249 → 299
+  - Tab 4: Polytheism: 221 → 299
+  - Tab 4: Shared Beliefs: 211 → 299
+  - Tab 4: Gods Chosen Children: 218 → 299
+  - Tab 4: Wormhole Emperor: 246 → 299
+  - Tab 4: Symbols Of Beyond ~p: 274 → 299
+- _Autistacular the Wind Walker_
+  - Tab 1: Health Booster: 240 → 299
+  - Tab 1: Mana Booster: 214 → 299
+  - Tab 1: Star Player: 162 → 299
+  - Tab 1: Bucklered Up: 207 → 299
+  - Tab 1: Sharpened Axe: 229 → 299
+  - Tab 1: Lucky Clover: 211 → 299
+  - Tab 1: Gilded Sword: 240 → 299
+  - Tab 1: Elusive Efficiency: 293 → 299
+  - Tab 1: Idle Shooting: 220 → 299
+  - Tab 1: Broken Time: 253 → 299
+  - Tab 2: Piercing Arrow: 247 → 299
+  - Tab 2: Kung Fu Kick: 229 → 299
+  - Tab 2: Hema Overdrive: 251 → 299
+  - Tab 2: Strafe: 204 → 299
+  - Tab 2: Have Another!: 249 → 299
+  - Tab 2: Veins Of The Infernal: 256 → 299
+  - Tab 2: Garb Of Un'agi'ng Quality: 238 → 299
+  - Tab 2: High Polymer Limbs: 240 → 299
+  - Tab 2: Sanic Speed: 232 → 299
+  - Tab 2: Robbinghood: 268 → 299
+  - Tab 2: Smeltin' Erryday: 221 → 299
+  - Tab 2: Acme Anvil: 222 → 299
+  - Tab 2: Yea I Already Know: 255 → 299
+  - Tab 2: Godly Creation: 228 → 299
+  - Tab 2: Focused Soul: 201 → 299
+  - Tab 3: 360 Noscope: 241 → 299
+  - Tab 3: Bear Trap: 212 → 299
+  - Tab 3: Uwu Rawrrr: 220 → 299
+  - Tab 3: Stop Right There: 254 → 299
+  - Tab 3: Have Another... Again!: 224 → 299
+  - Tab 3: Looty Mc Shooty: 221 → 299
+  - Tab 3: Shoeful Of Obol: 192 → 299
+  - Tab 3: Straightshot Statues: 229 → 299
+  - Tab 3: Agi Again: 241 → 299
+  - Tab 3: Visibility Vessels: 242 → 299
+  - Tab 3: Eagle Eye: 290 → 299
+  - Tab 3: Invasive Species: 235 → 299
+  - Tab 3: Shroom Bait: 251 → 299
+  - Tab 3: Reflective Eyesight: 264 → 299
+  - Tab 3: Previous Points: 247 → 299
+  - Tab 4: Ballista: 221 → 299
+  - Tab 4: Boar Rush: 254 → 299
+  - Tab 4: Whale Wallop: 263 → 299
+  - Tab 4: Nacho Party: 215 → 299
+  - Tab 4: Have Yet Anotha One: 220 → 299
+  - Tab 4: Animalistic Ferocity: 265 → 299
+  - Tab 4: Stacked Skulls: 214 → 299
+  - Tab 4: Skill Ambidexterity: 268 → 299
+  - Tab 4: Adaptation Revelation: 202 → 299
+  - Tab 4: The Family Guy: 126 → 299
+  - Tab 4: Arena Spirit: 153 → 299
+  - Tab 4: I Dream Of Peace And Egg: 140 → 299
+  - Tab 4: Shining Beacon Of Egg: 202 → 299
+  - Tab 4: Curviture Of The Paw: 298 → 299
+  - Tab 4: Symbols Of Beyond ~g: 296 → 299
+  - Tab 5: Tempest Form: 217 → 299
+  - Tab 5: Compass: 225 → 299
+  - Tab 5: Spirit Ballista: 210 → 299
+  - Tab 5: Eternal Hunt: 256 → 299
+  - Tab 5: Some Commandments: 100 → 299
+  - Tab 5: Windborne: 100 → 299
+  - Tab 5: Elemental Mayhem: 100 → 299
+  - Tab 5: Pumpin' Power: 100 → 299
+  - Tab 5: Unreal Agility: 222 → 299
+  - Tab 5: Shiny Medallions: 100 → 299
+  - Tab 5: Generational Gemstones: 295 → 299
+  - Tab 5: Dustwalker: 100 → 299
+  - Tab 5: Slayer Abominator: 100 → 299
+- _Autistotle the Voidwalker_
+  - Tab 1: Health Booster: 192 → 299
+  - Tab 1: Mana Booster: 148 → 299
+  - Tab 1: Star Player: 189 → 299
+  - Tab 1: Bucklered Up: 182 → 299
+  - Tab 1: Sharpened Axe: 222 → 299
+  - Tab 1: Lucky Clover: 231 → 299
+  - Tab 1: Gilded Sword: 170 → 299
+  - Tab 1: Knucklebuster: 146 → 299
+  - Tab 1: Feather Flight: 194 → 299
+  - Tab 1: Extra Bags: 250 → 299
+  - Tab 2: Indiana Attack: 212 → 299
+  - Tab 2: Breakin' The Bank: 146 → 299
+  - Tab 2: Supernova Player: 241 → 299
+  - Tab 2: Two Punch Man: 205 → 299
+  - Tab 2: Gimme Gimme: 179 → 299
+  - Tab 2: Lucky Hit: 145 → 299
+  - Tab 2: F'luk'ey Fabrics: 190 → 299
+  - Tab 2: Chaching!: 199 → 299
+  - Tab 2: Curse Of Mr Looty Booty: 227 → 299
+  - Tab 2: Its Your Birthday!: 100 → 299
+  - Tab 2: Cmon Out Crystals: 127 → 299
+  - Tab 2: Reroll Pls: 100 → 299
+  - Tab 2: Cards Galore: 235 → 299
+  - Tab 2: Rares Everywhere!: 185 → 299
+  - Tab 3: Coin Toss: 164 → 299
+  - Tab 3: Skillage Damage: 242 → 299
+  - Tab 3: Printer Go Brrr: 217 → 299
+  - Tab 3: Triple Jab: 178 → 299
+  - Tab 3: One Step Ahead: 213 → 299
+  - Tab 3: Lucky Charms: 143 → 299
+  - Tab 3: Clever Clover Obols: 154 → 299
+  - Tab 3: Skilliest Statue: 238 → 299
+  - Tab 3: Bliss N Chips: 231 → 299
+  - Tab 3: Colloquial Containers: 216 → 299
+  - Tab 3: Maestro Transfusion: 144 → 299
+  - Tab 3: Crystal Countdown: 232 → 299
+  - Tab 3: Left Hand Of Learning: 220 → 299
+  - Tab 3: Right Hand Of Action: 295 → 299
+  - Tab 3: Jman Was Better: 100 → 299
+  - Tab 4: Void Trial Rerun: 100 → 299
+  - Tab 4: Void Radius: 100 → 299
+  - Tab 4: Bossing Vain: 100 → 299
+  - Tab 4: Quad Jab: 228 → 299
+  - Tab 4: Enhancement Eclipse: 212 → 299
+  - Tab 4: Power Orb: 100 → 299
+  - Tab 4: Eternal Str: 289 → 299
+  - Tab 4: Eternal Agi: 295 → 299
+  - Tab 4: Eternal Wis: 286 → 299
+  - Tab 4: Eternal Luk: 100 → 299
+  - Tab 4: Exp Cultivation: 100 → 299
+  - Tab 4: Voodoo Statufication: 280 → 299
+  - Tab 4: Master Of The System: 287 → 299
+  - Tab 4: Blood Marrow: 291 → 299
+- _Autistomatic the Divine Knight_
+  - Tab 1: Health Booster: 250 → 299
+  - Tab 1: Mana Booster: 260 → 299
+  - Tab 1: Star Player: 246 → 299
+  - Tab 1: Bucklered Up: 216 → 299
+  - Tab 1: Sharpened Axe: 268 → 299
+  - Tab 1: Lucky Clover: 218 → 299
+  - Tab 1: Gilded Sword: 249 → 299
+  - Tab 1: Brute Efficiency: 274 → 299
+  - Tab 1: Idle Brawling: 257 → 299
+  - Tab 1: Idle Skilling: 278 → 299
+  - Tab 2: Power Strike: 186 → 299
+  - Tab 2: Whirl: 272 → 299
+  - Tab 2: Health Overdrive: 181 → 299
+  - Tab 2: Double Strike: 267 → 299
+  - Tab 2: Firmly Grasp It: 269 → 299
+  - Tab 2: Strength In Numbers: 203 → 299
+  - Tab 2: 'str'ess Tested Garb: 160 → 299
+  - Tab 2: Carry A Big Stick: 277 → 299
+  - Tab 2: Absolute Unit: 181 → 299
+  - Tab 2: Haungry For Gold: 198 → 299
+  - Tab 2: Big Pick: 225 → 299
+  - Tab 2: Copper Collector: 274 → 299
+  - Tab 2: Motherlode Miner: 274 → 299
+  - Tab 2: Tool Proficiency: 273 → 299
+  - Tab 2: Tempestuous Emotions: 164 → 299
+  - Tab 3: Shockwave Slash: 280 → 299
+  - Tab 3: Daggerang: 277 → 299
+  - Tab 3: Bricky Skin: 258 → 299
+  - Tab 3: Mastery Up: 272 → 299
+  - Tab 3: Balanced Spirit: 288 → 299
+  - Tab 3: Precision Power: 171 → 299
+  - Tab 3: Fistful Of Obol: 175 → 299
+  - Tab 3: Shieldiest Statues: 173 → 299
+  - Tab 3: Str Summore: 270 → 299
+  - Tab 3: Blocky Bottles: 100 → 299
+  - Tab 3: Refinery Throttle: 294 → 299
+  - Tab 3: Redox Rates: 207 → 299
+  - Tab 3: Sharper Saws: 288 → 299
+  - Tab 3: Super Samples: 265 → 299
+  - Tab 3: Back To Basics: 235 → 299
+  - Tab 4: Knightly Disciple: 194 → 299
+  - Tab 4: Mega Mongorang: 292 → 299
+  - Tab 4: Divine Intervention: 290 → 299
+  - Tab 4: Orb Of Remembrance: 288 → 299
+  - Tab 4: Imbued Shockwaves: 296 → 299
+  - Tab 4: Gamer Strength: 276 → 299
+  - Tab 4: Charred Skulls: 284 → 299
+  - Tab 4: Skill Strengthen: 297 → 299
+  - Tab 4: Overblown Testosterone: 286 → 299
+  - Tab 4: The Family Guy: 288 → 299
+  - Tab 4: Undying Passion: 278 → 299
+  - Tab 4: Bitty Litty: 294 → 299
+  - Tab 4: King Of The Remembered: 291 → 299
+  - Tab 4: Symbols Of Beyond ~r: 294 → 299
+- _Autistronaut the Elemental Sorcerer_
+  - Tab 1: Health Booster: 157 → 299
+  - Tab 1: Mana Booster: 253 → 299
+  - Tab 1: Star Player: 224 → 299
+  - Tab 1: Bucklered Up: 220 → 299
+  - Tab 1: Sharpened Axe: 183 → 299
+  - Tab 1: Lucky Clover: 226 → 299
+  - Tab 1: Gilded Sword: 254 → 299
+  - Tab 1: Smart Efficiency: 266 → 299
+  - Tab 1: Idle Casting: 250 → 299
+  - Tab 1: Active Afk'er: 177 → 299
+  - Tab 2: Energy Bolt: 224 → 299
+  - Tab 2: Mini Fireball: 215 → 299
+  - Tab 2: Mana Overdrive: 200 → 299
+  - Tab 2: Teleport: 236 → 299
+  - Tab 2: You're Next: 238 → 299
+  - Tab 2: Knowledge Is Power: 229 → 299
+  - Tab 2: Unt'wis'ted Robes: 239 → 299
+  - Tab 2: Power Overwhelming: 204 → 299
+  - Tab 2: Free Meal: 147 → 299
+  - Tab 2: Individual Insight: 159 → 299
+  - Tab 2: Log On Logs: 297 → 299
+  - Tab 2: Leaf Thief: 266 → 299
+  - Tab 2: Deforesting All Doubt: 212 → 299
+  - Tab 2: Inner Peace: 216 → 299
+  - Tab 2: Choppin It Up Ez: 136 → 299
+  - Tab 3: Ice Shards: 100 → 299
+  - Tab 3: Floor Is Lava: 100 → 299
+  - Tab 3: Tornado: 100 → 299
+  - Tab 3: Speedy Book: 100 → 299
+  - Tab 3: Mana Is Life: 100 → 299
+  - Tab 3: Paperwork, Great...: 100 → 299
+  - Tab 3: Occult Obols: 100 → 299
+  - Tab 3: Staring Statues: 100 → 299
+  - Tab 3: Wis Wumbo: 100 → 299
+  - Tab 3: Fuscia Flasks: 100 → 299
+  - Tab 3: Charge Syphon: 281 → 299
+  - Tab 3: Sooouls: 279 → 299
+  - Tab 3: Bless Up: 199 → 299
+  - Tab 3: Nearby Outlet: 288 → 299
+  - Tab 3: Earlier Education: 100 → 299
+  - Tab 4: Meteor Shower: 145 → 299
+  - Tab 4: Lightning Barrage: 100 → 299
+  - Tab 4: Radiant Chainbolt: 100 → 299
+  - Tab 4: Dimensional Wormhole: 277 → 299
+  - Tab 4: Chaotic Force: 100 → 299
+  - Tab 4: Believer Strength: 100 → 299
+  - Tab 4: Memorial Skulls: 100 → 299
+  - Tab 4: Skill Wiz: 285 → 299
+  - Tab 4: Utmost Intellect: 160 → 299
+  - Tab 4: The Family Guy: 100 → 299
+  - Tab 4: Polytheism: 269 → 299
+  - Tab 4: Shared Beliefs: 228 → 299
+  - Tab 4: Gods Chosen Children: 281 → 299
+  - Tab 4: Wormhole Emperor: 172 → 299
+  - Tab 4: Symbols Of Beyond ~p: 297 → 299
+- _Autistopher the Death Bringer_
+  - Tab 1: Health Booster: 266 → 299
+  - Tab 1: Mana Booster: 274 → 299
+  - Tab 1: Star Player: 185 → 299
+  - Tab 1: Bucklered Up: 241 → 299
+  - Tab 1: Sharpened Axe: 279 → 299
+  - Tab 1: Lucky Clover: 269 → 299
+  - Tab 1: Gilded Sword: 160 → 299
+  - Tab 1: Brute Efficiency: 164 → 299
+  - Tab 1: Idle Brawling: 212 → 299
+  - Tab 1: Idle Skilling: 241 → 299
+  - Tab 2: Power Strike: 208 → 299
+  - Tab 2: Whirl: 287 → 299
+  - Tab 2: Health Overdrive: 210 → 299
+  - Tab 2: Double Strike: 296 → 299
+  - Tab 2: Firmly Grasp It: 165 → 299
+  - Tab 2: Strength In Numbers: 218 → 299
+  - Tab 2: 'str'ess Tested Garb: 207 → 299
+  - Tab 2: Carry A Big Stick: 240 → 299
+  - Tab 2: Absolute Unit: 188 → 299
+  - Tab 2: Haungry For Gold: 290 → 299
+  - Tab 2: Big Pick: 294 → 299
+  - Tab 2: Copper Collector: 154 → 299
+  - Tab 2: Tool Proficiency: 161 → 299
+  - Tab 2: Tempestuous Emotions: 100 → 299
+  - Tab 3: Bear Swipe: 187 → 299
+  - Tab 3: Axe Hurl: 263 → 299
+  - Tab 3: Mocking Shout: 229 → 299
+  - Tab 3: No Pain No Gain: 211 → 299
+  - Tab 3: Monster Decimator: 158 → 299
+  - Tab 3: Apocalypse Zow: 295 → 299
+  - Tab 3: Fistful Of Obol: 208 → 299
+  - Tab 3: Strongest Statues: 169 → 299
+  - Tab 3: Str Summore: 202 → 299
+  - Tab 3: Beefy Bottles: 278 → 299
+  - Tab 3: Worming Undercover: 278 → 299
+  - Tab 3: Bobbin' Bobbers: 192 → 299
+  - Tab 3: All Fish Diet: 261 → 299
+  - Tab 3: Catching Some Zzz's: 288 → 299
+  - Tab 3: Back To Basics: 227 → 299
+  - Tab 4: Fired Up: 296 → 299
+  - Tab 4: Combustion: 291 → 299
+  - Tab 4: Serrated Swipe: 242 → 299
+  - Tab 4: Ember Bear: 266 → 299
+  - Tab 4: Ferocity Strike: 172 → 299
+  - Tab 4: Tough Steaks: 146 → 299
+  - Tab 4: Charred Skulls: 168 → 299
+  - Tab 4: Skill Strengthen: 272 → 299
+  - Tab 4: Overblown Testosterone: 218 → 299
+  - Tab 4: The Family Guy: 256 → 299
+  - Tab 4: Taste Test: 236 → 299
+  - Tab 4: Apocalypse Chow: 269 → 299
+  - Tab 4: Waiting To Cool: 236 → 299
+  - Tab 4: Overflowing Ladle: 181 → 299
+  - Tab 4: Symbols Of Beyond ~r: 153 → 299
+  - Tab 5: Wraith Form: 175 → 299
+  - Tab 5: Grimoire: 224 → 299
+  - Tab 5: Sentinel Axes: 203 → 299
+  - Tab 5: Graveyard Shift: 219 → 299
+  - Tab 5: Detonation: 266 → 299
+  - Tab 5: Marauder Style: 264 → 299
+  - Tab 5: Bulwark Style: 166 → 299
+  - Tab 5: Famine O' Fish: 233 → 299
+  - Tab 5: Built Different: 288 → 299
+  - Tab 5: Ribbon Winning: 270 → 299
+  - Tab 5: Mass Irrigation: 183 → 299
+  - Tab 5: Agricultural 'preciation: 154 → 299
+  - Tab 5: Dank Ranks: 272 → 299
+  - Tab 5: Wraith Overlord: 203 → 299
+  - Tab 5: Apocalypse Wow: 295 → 299
+- _Autistachio the Beginner_
+  - Tab 1: Health Booster: 100 → 299
+  - Tab 1: Mana Booster: 0 → 299
+  - Tab 1: Star Player: 0 → 299
+  - Tab 1: Bucklered Up: 0 → 299
+  - Tab 1: Sharpened Axe: 100 → 299
+  - Tab 1: Lucky Clover: 100 → 299
+  - Tab 1: Gilded Sword: 100 → 299
+
+**Tier 10 - VIP:**
+  - Special Talent 3: Tiptoe Quickness: 95 → 299
+  - Special Talent 3: Ubercharged Health: 77 → 299
+  - Special Talent 3: Coins For Charon: 68 → 299
+  - Special Talent 3: American Tipper: 93 → 299
+  - Special Talent 3: Overaccurate Crit: 223 → 299
+  - Special Talent 3: Ancient Multitool: 73 → 299
+  - Special Talent 3: Statue Metallurgy: 227 → 299
+
+**Sources of Max Book Levels (299/441):**
+- _Static Sources: +140/215_
+  - Construction: Talent Book Library built: +25/25:  → ✔
+  - W3 Achievement: Checkout Takeout: +5/5:  → ✔
+  - Atom Collider : Oxygen: +10/10:  → ✔
+  - Artifact - Fury Relic +25 Max Talent Book LV at the library. Sovereign Bonus: The artifact's main bonus is quadrupled!: 4 → 7
+- _Scaling Sources: +30/30_
+  - W3 Max Book level Merit: +10/10:  → ✔
+  - Salt Lick : +20/20:  → ✔
+- _Summoning: +29/96_
+  - Summoning Bonus : +29 Library Max: 29 → 96
+
+**Info - Sources of bonus talent levels beyond book levels:**
+- _Account Wide: +43_
+  - Set bonus : Kattlekruk Set: +5/5:  → ✔
+  - Companion: Rift Slug: +25/25:  → ✔
+  - ES Family Bonus: +13. Next increase at Class Level:: 835 → 885
+  - Equinox : Equinox Symbols: +0/20: 0 → 20
+  - W5 Achievement: Maroon Warship: +0/1: 0 → 1
+  - Rift : Sneaking Mastery: +0/5 (Mastery III): 1 → 3
+  - Grimoire : Skull of Major Talent: +0/30: 0 → 30
+  - Tesseract : Universe Talent: +0/5: 0 → 5
+- _Autiszemo the Death Bringer: +30_
+  - Divinity : Arctis Minor Link: +15/15
+  - Symbols of Beyond: +15/15
+  - Final talent level: 372
+- _Autistocat the Arcane Cultist: +30_
+  - Divinity : Arctis Minor Link: +15/15
+  - Symbols of Beyond: +15/15
+  - Final talent level: 372
+- _Autisticles the Siege Breaker: +29_
+  - Divinity : Arctis Minor Link: +15/15
+  - Symbols of Beyond: +14/15
+  - Final talent level: 371
+- _Autistastic the Divine Knight: +30_
+  - Divinity : Arctis Minor Link: +15/15
+  - Symbols of Beyond: +15/15
+  - Final talent level: 372
+- _Autistabish the Elemental Sorcerer: +32_
+  - Divinity : Arctis Minor Link: +13/13
+  - Symbols of Beyond: +14/15
+  - ES Family Guy: +5
+  - Final talent level: 374
+- _Autistacular the Wind Walker: +30_
+  - Divinity : Arctis Minor Link: +15/15
+  - Symbols of Beyond: +15/15
+  - Final talent level: 372
+- _Autistotle the Voidwalker: +15_
+  - Divinity : Arctis Minor Link: +15/15
+  - Final talent level: 357
+- _Autistomatic the Divine Knight: +30_
+  - Divinity : Arctis Minor Link: +15/15
+  - Symbols of Beyond: +15/15
+  - Final talent level: 372
+- _Autistronaut the Elemental Sorcerer: +32_
+  - Divinity : Arctis Minor Link: +12/12
+  - Symbols of Beyond: +15/15
+  - ES Family Guy: +5
+  - Final talent level: 374
+- _Autistopher the Death Bringer: +23_
+  - Divinity : Arctis Minor Link: +15/15
+  - Symbols of Beyond: +8/15
+  - Final talent level: 365
+- _Autistachio the Beginner: +1_
+  - Divinity : Arctis Minor Link: +1/1
+  - Final talent level: 343
+
+**Info - Sources of Checkout Speed:**
+  - Meal - Fortune Cookie: +1,046.808% Library Checkout Spd: 90 → 180
+  - Oxygen - Library Booker: 40/60%:  → ✔
+  - Talent Book Library building: 655/680%: 132 → 136
+  - Ignore Overdues bubble: 66.7/100%: 120 → 
+  - Vial - Chonker Chug: +40.68%: 9 → 13
+  - Stamps - Biblio Stamp: +42% Faster Books: 42 → 66
+  - Superbit: Library Checkouts: +1% per Gaming Level: 203 → 
+  - W3 Achievement: Checkout Takeout: +30%:  → ✔
+
+
+## Best Death Note tier met: 15/23 Early W7
+**Tier 17 - Complete a minimum of Eclipse Skull (1B) in W3:**
+  - Bloodbone in Hell Hath Frozen Over (611M remaining): 39% → 100%
+
+**Tier 18 - Complete a minimum of Eclipse Skull (1B) in W4:**
+  - Purp Mushroom in Spaceway Raceway (43M remaining): 96% → 100%
+  - Choccie in Cocoa Tunnel (62M remaining): 94% → 100%
+  - Gelatinous Cuboid in Jelly Cube Bridge (134M remaining): 87% → 100%
+  - Donut in Donut Drive-In (152M remaining): 85% → 100%
+  - Flying Worm in Wurm Highway (392M remaining): 61% → 100%
+  - TV in TV Outpost (500M remaining): 50% → 100%
+  - Soda Can in Mountainous Deugh (572M remaining): 43% → 100%
+  - Octodar in The Untraveled Octopath (688M remaining): 31% → 100%
+  - Biggole Wurm in Standstill Plains (864M remaining): 14% → 100%
+
+**Tier 19 - Complete a minimum of Eclipse Skull (1B) in W5:**
+  - Crawler in Crawly Catacombs (384M remaining): 62% → 100%
+  - Lampar in Lampar Lake (661M remaining): 34% → 100%
+  - Purgatory Stalker in Mount Doomish (746M remaining): 25% → 100%
+  - Maccie in Niagrilled Falls (787M remaining): 21% → 100%
+  - Molti in Erruption River (795M remaining): 20% → 100%
+  - Fire Spirit in Spitfire River (797M remaining): 20% → 100%
+  - Cheese Nub in Cracker Jack Lake (837M remaining): 16% → 100%
+
+**Tier 21 - Complete a minimum of Eclipse Skull (1B) in W6:**
+  - Baby Troll in Troll Playground (38M remaining): 96% → 100%
+  - Sprout Spirit in Gooble Goop Creek (479M remaining): 52% → 100%
+  - Bamboo Spirit in Bamboo Laboredge (511M remaining): 49% → 100%
+  - Mama Troll in Troll Broodnest (604M remaining): 40% → 100%
+  - Woodlin Spirit in Edge of the Valley (749M remaining): 25% → 100%
+  - River Spirit in Irrigation Station (811M remaining): 19% → 100%
+
+**Optional Tier 24 - Complete a minimum of Eclipse Skull (1B) in W7:**
+  - Coralcave Guardian in Coralcave Perimeter (1B remaining): 0% → 100%
+  - Pirate Underling in Pirate Upper Deck (1B remaining): 0% → 100%
+  - Eggroll in Sushi Perimeter (1B remaining): 0% → 100%
+  - Jellofish in Jellofish Fields (1B remaining): 0% → 100%
+  - Kelpfish in Where the Kelp Meets Trench (1B remaining): 0% → 100%
+  - Mantaray in Trench Precipice (1B remaining): 0% → 100%
+  - Glowfish in The Glowing Underbelly (1B remaining): 0% → 100%
+  - Ancientfish in Ancient Fissure (1B remaining): 0% → 100%
+  - Magni Pufferfin in Molten Edge (1B remaining): 0% → 100%
+  - Pirate Deckhand in Pirate Mess Hall (1B remaining): 0% → 100%
+  - Dreadnaught Captain in Dreadnaught Chamber (1B remaining): 0% → 100%
+  - Noble Clam in The Clamworks (1000M remaining): 0% → 100%
+  - Spearfish in Pinpoint Summit (999M remaining): 0% → 100%
+  - Boomy Mine in Minefield (950M remaining): 5% → 100%
+  - Equinox Broadbass in Refraction Bend (976M remaining): 2% → 100%
+  - Doodlefish in Doodle Reef (978M remaining): 2% → 100%
+  - Pufferblob in Puffpuff Overpass (414M remaining): 59% → 100%
+  - Trench Fish in Deep End of the Koipond (626M remaining): 37% → 100%
+  - Balloonfish in Balloon Bay (665M remaining): 33% → 100%
+  - Eamsy Earl in Seaweed Street (867M remaining): 13% → 100%
+  - Shellslug in Barnacle Curb (899M remaining): 10% → 100%
+
+**Optional Tier 24 - You could complete 14 more ZOWs with Autiszemo (94/108):**
+- _Basic W7 Enemies_
+  - Noble Clam in The Clamworks (100K remaining): 0% → 100%
+  - Spearfish in Pinpoint Summit (100K remaining): 0% → 100%
+  - Coralcave Guardian in Coralcave Perimeter (100K remaining): 0% → 100%
+  - Pirate Underling in Pirate Upper Deck (100K remaining): 0% → 100%
+  - Eggroll in Sushi Perimeter (100K remaining): 0% → 100%
+  - Jellofish in Jellofish Fields (100K remaining): 0% → 100%
+  - Kelpfish in Where the Kelp Meets Trench (100K remaining): 0% → 100%
+  - Mantaray in Trench Precipice (100K remaining): 0% → 100%
+  - Glowfish in The Glowing Underbelly (100K remaining): 0% → 100%
+  - Ancientfish in Ancient Fissure (100K remaining): 0% → 100%
+  - Magni Pufferfin in Molten Edge (100K remaining): 0% → 100%
+  - Pirate Deckhand in Pirate Mess Hall (100K remaining): 0% → 100%
+  - Dreadnaught Captain in Dreadnaught Chamber (100K remaining): 0% → 100%
+- _Easy Extras_
+  - Nutto in The Roots (100K remaining): 0% → 100%
+- _Difficult Extras_
+  - Green Mushroom in Mummy Memorial (100K remaining): 0% → 100%
+- _Insane_
+  - Dedotated Ram in Equinox Valley (100K remaining): 0% → 100%
+
+**Optional Tier 24 - You could complete 17 more CHOWs with Autiszemo (91/108):**
+- _Basic W7 Enemies_
+  - Noble Clam in The Clamworks (1M remaining): 0% → 100%
+  - Spearfish in Pinpoint Summit (1M remaining): 0% → 100%
+  - Coralcave Guardian in Coralcave Perimeter (1M remaining): 0% → 100%
+  - Pirate Underling in Pirate Upper Deck (1M remaining): 0% → 100%
+  - Eggroll in Sushi Perimeter (1M remaining): 0% → 100%
+  - Jellofish in Jellofish Fields (1M remaining): 0% → 100%
+  - Kelpfish in Where the Kelp Meets Trench (1M remaining): 0% → 100%
+  - Mantaray in Trench Precipice (1M remaining): 0% → 100%
+  - Glowfish in The Glowing Underbelly (1M remaining): 0% → 100%
+  - Ancientfish in Ancient Fissure (1M remaining): 0% → 100%
+  - Magni Pufferfin in Molten Edge (1M remaining): 0% → 100%
+  - Pirate Deckhand in Pirate Mess Hall (1M remaining): 0% → 100%
+  - Dreadnaught Captain in Dreadnaught Chamber (1M remaining): 0% → 100%
+  - Doodlefish in Doodle Reef (685K remaining): 31% → 100%
+- _Easy Extras_
+  - Nutto in The Roots (1M remaining): 0% → 100%
+  - Poops in The Office (658K remaining): 34% → 100%
+- _Difficult Extras_
+  - Green Mushroom in Mummy Memorial (1M remaining): 0% → 100%
+  - Boops in Meel's Crypt (881K remaining): 12% → 100%
+- _Insane_
+  - Dedotated Ram in Equinox Valley (1M remaining): 0% → 100%
+
+**Tier 15 - Complete 3 more Super CHOWs with Autistopher (12/15):**
+- _Basic W1 Enemies_
+  - Red Mushroom in Birch Enclave (100M remaining): 0% → 100%
+  - Poop in Poopy Sewers (100M remaining): 0% → 100%
+  - Rats in Rats Nest (100M remaining): 0% → 100%
+  - Baby Boa in Winding Willows (100M remaining): 0% → 100%
+  - Glublin in Forest Outskirts (100M remaining): 0% → 100%
+  - Wode Board in Encroaching Forest Villa (100M remaining): 0% → 100%
+  - Wood Mushroom in Where the Branches End (100M remaining): 0% → 100%
+  - Slime in Jungle Perimeter (100M remaining): 0% → 100%
+  - Stick in The Base of the Bark (100M remaining): 0% → 100%
+  - Nutto in Hollowed Trunk (100M remaining): 0% → 100%
+  - Frog in Froggy Fields (90M remaining): 10% → 100%
+  - Carrotman in Vegetable Patch (86M remaining): 14% → 100%
+  - Gigafrog in Tucked Away (69M remaining): 31% → 100%
+- _Basic W2 Enemies_
+  - Crabcake in Dessert Dunes (100M remaining): 0% → 100%
+  - Mafioso in The Grandioso Canyon (100M remaining): 0% → 100%
+  - Snelbie in Djonnuttown (100M remaining): 0% → 100%
+  - Sand Castle in Shifty Sandbox (100M remaining): 0% → 100%
+  - Mimic in The Mimic Hole (100M remaining): 0% → 100%
+  - Sand Giant in Sands of Time (100M remaining): 0% → 100%
+  - Mashed Potato in Slamabam Straightaway (100M remaining): 0% → 100%
+  - Pincermin in Pincer Plateau (100M remaining): 0% → 100%
+  - Tyson in The Ring (100M remaining): 0% → 100%
+  - Moonmoon in Up Up Down Down (100M remaining): 0% → 100%
+- _Basic W3 Enemies_
+  - Bloodbone in Hell Hath Frozen Over (100M remaining): 0% → 100%
+  - Bloque in Refrigeration Station (100M remaining): 0% → 100%
+  - Mamooth in Mamooooth Mountain (100M remaining): 0% → 100%
+  - Penguin in Signature Slopes (100M remaining): 0% → 100%
+  - Quenchie in Waterlogged Entrance (100M remaining): 0% → 100%
+  - Snowman in Rollin' Tundra (100M remaining): 0% → 100%
+  - Cryosnake in Cryo Catacombs (100M remaining): 0% → 100%
+  - Bop Box in Overpass of Sound (100M remaining): 0% → 100%
+  - Neyeptune in Crystal Basecamp (99M remaining): 1% → 100%
+  - Frost Flake in Snowfield Outskirts (89M remaining): 11% → 100%
+  - Thermister in Thermonuclear Climb (85M remaining): 15% → 100%
+  - Sheepie in Steep Sheep Ledge (47M remaining): 53% → 100%
+  - Sir Stache in The Stache Split (25M remaining): 75% → 100%
+  - Dedotated Ram in Wam Wonderland (7M remaining): 93% → 100%
+- _Basic W4 Enemies_
+  - Stilted Seeker in Enclave of Eyes (100M remaining): 0% → 100%
+  - Donut in Donut Drive-In (100M remaining): 0% → 100%
+  - Flying Worm in Wurm Highway (100M remaining): 0% → 100%
+  - Gelatinous Cuboid in Jelly Cube Bridge (100M remaining): 0% → 100%
+  - Choccie in Cocoa Tunnel (100M remaining): 0% → 100%
+  - Soda Can in Mountainous Deugh (100M remaining): 0% → 100%
+  - Demon Genie in Outskirts of Fallstar Isle (100M remaining): 0% → 100%
+  - Biggole Wurm in Standstill Plains (100M remaining): 0% → 100%
+  - Clammie in Shelled Shores (100M remaining): 0% → 100%
+  - Octodar in The Untraveled Octopath (100M remaining): 0% → 100%
+  - Flombeige in Flamboyant Bayou (100M remaining): 0% → 100%
+  - Purp Mushroom in Spaceway Raceway (100M remaining): 0% → 100%
+- _Basic W5 Enemies_
+  - Suggma in Naut Sake Perimeter (100M remaining): 0% → 100%
+  - Cheese Nub in Cracker Jack Lake (100M remaining): 0% → 100%
+  - Maccie in Niagrilled Falls (100M remaining): 0% → 100%
+  - Molti in Erruption River (100M remaining): 0% → 100%
+  - Mister Brightside in The Killer Roundabout (100M remaining): 0% → 100%
+  - Purgatory Stalker in Mount Doomish (100M remaining): 0% → 100%
+  - Citringe in OJ Bay (100M remaining): 0% → 100%
+  - Lampar in Lampar Lake (100M remaining): 0% → 100%
+  - Fire Spirit in Spitfire River (99M remaining): 1% → 100%
+  - Biggole Mole in Miner Mole Outskirts (98M remaining): 2% → 100%
+  - Stiltmole in The Great Molehill (58M remaining): 42% → 100%
+- _Basic W6 Enemies_
+  - Sprout Spirit in Gooble Goop Creek (100M remaining): 0% → 100%
+  - River Spirit in Irrigation Station (100M remaining): 0% → 100%
+  - Ricecake in Picnic Bridgeways (100M remaining): 0% → 100%
+  - Samurai Guardian in Emperor's Castle Doorstep (100M remaining): 0% → 100%
+  - Baby Troll in Troll Playground (99M remaining): 1% → 100%
+  - Woodlin Spirit in Edge of the Valley (97M remaining): 3% → 100%
+  - Mama Troll in Troll Broodnest (87M remaining): 13% → 100%
+  - Bamboo Spirit in Bamboo Laboredge (86M remaining): 14% → 100%
+  - Leek Spirit in Above the Clouds (84M remaining): 16% → 100%
+  - Ceramic Spirit in Sleepy Skyline (63M remaining): 37% → 100%
+  - Skydoggie Spirit in Dozey Dogpark (8M remaining): 92% → 100%
+- _Basic W7 Enemies_
+  - Noble Clam in The Clamworks (100M remaining): 0% → 100%
+  - Spearfish in Pinpoint Summit (100M remaining): 0% → 100%
+  - Coralcave Guardian in Coralcave Perimeter (100M remaining): 0% → 100%
+  - Pirate Underling in Pirate Upper Deck (100M remaining): 0% → 100%
+  - Eggroll in Sushi Perimeter (100M remaining): 0% → 100%
+  - Jellofish in Jellofish Fields (100M remaining): 0% → 100%
+  - Kelpfish in Where the Kelp Meets Trench (100M remaining): 0% → 100%
+  - Mantaray in Trench Precipice (100M remaining): 0% → 100%
+  - Glowfish in The Glowing Underbelly (100M remaining): 0% → 100%
+  - Ancientfish in Ancient Fissure (100M remaining): 0% → 100%
+  - Magni Pufferfin in Molten Edge (100M remaining): 0% → 100%
+  - Pirate Deckhand in Pirate Mess Hall (100M remaining): 0% → 100%
+  - Dreadnaught Captain in Dreadnaught Chamber (100M remaining): 0% → 100%
+  - Equinox Broadbass in Refraction Bend (99M remaining): 1% → 100%
+  - Doodlefish in Doodle Reef (96M remaining): 4% → 100%
+  - Boomy Mine in Minefield (93M remaining): 7% → 100%
+  - Shellslug in Barnacle Curb (91M remaining): 9% → 100%
+  - Eamsy Earl in Seaweed Street (80M remaining): 20% → 100%
+  - Balloonfish in Balloon Bay (75M remaining): 25% → 100%
+  - Trench Fish in Deep End of the Koipond (60M remaining): 40% → 100%
+  - Pufferblob in Puffpuff Overpass (44M remaining): 56% → 100%
+- _Easy Extras_
+  - Poops in The Office (100M remaining): 0% → 100%
+- _Medium Extras_
+  - Nutto in The Roots (100M remaining): 0% → 100%
+  - Rift Monsters in The Rift (77M remaining): 23% → 100%
+- _Difficult Extras_
+  - Green Mushroom in Mummy Memorial (100M remaining): 0% → 100%
+- _Insane_
+  - Boops in Meel's Crypt (100M remaining): 0% → 100%
+  - Dedotated Ram in Equinox Valley (100M remaining): 0% → 100%
+
+**Tier 21 - Complete 77 more WOWs with Autistopher (3/80):**
+- _Basic W1 Enemies_
+  - Red Mushroom in Birch Enclave (1B remaining): 0% → 100%
+  - Poop in Poopy Sewers (1B remaining): 0% → 100%
+  - Rats in Rats Nest (1B remaining): 0% → 100%
+  - Baby Boa in Winding Willows (1000M remaining): 0% → 100%
+  - Glublin in Forest Outskirts (1000M remaining): 0% → 100%
+  - Wode Board in Encroaching Forest Villa (1000M remaining): 0% → 100%
+  - Wood Mushroom in Where the Branches End (1000M remaining): 0% → 100%
+  - Slime in Jungle Perimeter (1000M remaining): 0% → 100%
+  - Stick in The Base of the Bark (1000M remaining): 0% → 100%
+  - Nutto in Hollowed Trunk (1000M remaining): 0% → 100%
+  - Frog in Froggy Fields (990M remaining): 1% → 100%
+  - Carrotman in Vegetable Patch (986M remaining): 1% → 100%
+  - Gigafrog in Tucked Away (969M remaining): 3% → 100%
+  - Bored Bean in Valley of the Beans (877M remaining): 12% → 100%
+  - Green Mushroom in Spore Meadows (426M remaining): 57% → 100%
+- _Basic W2 Enemies_
+  - Crabcake in Dessert Dunes (1000M remaining): 0% → 100%
+  - Mafioso in The Grandioso Canyon (1000M remaining): 0% → 100%
+  - Snelbie in Djonnuttown (1000M remaining): 0% → 100%
+  - Sand Castle in Shifty Sandbox (1000M remaining): 0% → 100%
+  - Mimic in The Mimic Hole (1000M remaining): 0% → 100%
+  - Sand Giant in Sands of Time (1000M remaining): 0% → 100%
+  - Mashed Potato in Slamabam Straightaway (1000M remaining): 0% → 100%
+  - Pincermin in Pincer Plateau (1000M remaining): 0% → 100%
+  - Tyson in The Ring (1000M remaining): 0% → 100%
+  - Moonmoon in Up Up Down Down (1000M remaining): 0% → 100%
+  - Sandy Pot in Jar Bridge (201M remaining): 80% → 100%
+- _Basic W3 Enemies_
+  - Bloodbone in Hell Hath Frozen Over (1B remaining): 0% → 100%
+  - Bloque in Refrigeration Station (1000M remaining): 0% → 100%
+  - Mamooth in Mamooooth Mountain (1000M remaining): 0% → 100%
+  - Penguin in Signature Slopes (1000M remaining): 0% → 100%
+  - Quenchie in Waterlogged Entrance (1000M remaining): 0% → 100%
+  - Snowman in Rollin' Tundra (1000M remaining): 0% → 100%
+  - Cryosnake in Cryo Catacombs (1000M remaining): 0% → 100%
+  - Bop Box in Overpass of Sound (1000M remaining): 0% → 100%
+  - Neyeptune in Crystal Basecamp (999M remaining): 0% → 100%
+  - Frost Flake in Snowfield Outskirts (989M remaining): 1% → 100%
+  - Thermister in Thermonuclear Climb (985M remaining): 1% → 100%
+  - Sheepie in Steep Sheep Ledge (947M remaining): 5% → 100%
+  - Sir Stache in The Stache Split (925M remaining): 7% → 100%
+  - Dedotated Ram in Wam Wonderland (907M remaining): 9% → 100%
+- _Basic W4 Enemies_
+  - Stilted Seeker in Enclave of Eyes (1000M remaining): 0% → 100%
+  - Donut in Donut Drive-In (1000M remaining): 0% → 100%
+  - Flying Worm in Wurm Highway (1000M remaining): 0% → 100%
+  - Gelatinous Cuboid in Jelly Cube Bridge (1000M remaining): 0% → 100%
+  - Choccie in Cocoa Tunnel (1000M remaining): 0% → 100%
+  - Soda Can in Mountainous Deugh (1000M remaining): 0% → 100%
+  - Demon Genie in Outskirts of Fallstar Isle (1000M remaining): 0% → 100%
+  - Biggole Wurm in Standstill Plains (1000M remaining): 0% → 100%
+  - Clammie in Shelled Shores (1000M remaining): 0% → 100%
+  - Octodar in The Untraveled Octopath (1000M remaining): 0% → 100%
+  - Flombeige in Flamboyant Bayou (1000M remaining): 0% → 100%
+  - Purp Mushroom in Spaceway Raceway (1000M remaining): 0% → 100%
+  - TV in TV Outpost (829M remaining): 17% → 100%
+- _Basic W5 Enemies_
+  - Suggma in Naut Sake Perimeter (1000M remaining): 0% → 100%
+  - Cheese Nub in Cracker Jack Lake (1000M remaining): 0% → 100%
+  - Maccie in Niagrilled Falls (1000M remaining): 0% → 100%
+  - Molti in Erruption River (1000M remaining): 0% → 100%
+  - Mister Brightside in The Killer Roundabout (1000M remaining): 0% → 100%
+  - Purgatory Stalker in Mount Doomish (1000M remaining): 0% → 100%
+  - Citringe in OJ Bay (1000M remaining): 0% → 100%
+  - Lampar in Lampar Lake (1000M remaining): 0% → 100%
+  - Fire Spirit in Spitfire River (999M remaining): 0% → 100%
+  - Biggole Mole in Miner Mole Outskirts (998M remaining): 0% → 100%
+  - Stiltmole in The Great Molehill (958M remaining): 4% → 100%
+  - Crawler in Crawly Catacombs (849M remaining): 15% → 100%
+- _Basic W6 Enemies_
+  - Sprout Spirit in Gooble Goop Creek (1000M remaining): 0% → 100%
+  - River Spirit in Irrigation Station (1000M remaining): 0% → 100%
+  - Ricecake in Picnic Bridgeways (1000M remaining): 0% → 100%
+  - Samurai Guardian in Emperor's Castle Doorstep (1000M remaining): 0% → 100%
+  - Baby Troll in Troll Playground (999M remaining): 0% → 100%
+  - Woodlin Spirit in Edge of the Valley (997M remaining): 0% → 100%
+  - Mama Troll in Troll Broodnest (987M remaining): 1% → 100%
+  - Bamboo Spirit in Bamboo Laboredge (986M remaining): 1% → 100%
+  - Leek Spirit in Above the Clouds (984M remaining): 2% → 100%
+  - Ceramic Spirit in Sleepy Skyline (963M remaining): 4% → 100%
+  - Skydoggie Spirit in Dozey Dogpark (908M remaining): 9% → 100%
+  - Royal Egg in Yolkrock Basin (892M remaining): 11% → 100%
+- _Basic W7 Enemies_
+  - Noble Clam in The Clamworks (1B remaining): 0% → 100%
+  - Spearfish in Pinpoint Summit (1B remaining): 0% → 100%
+  - Coralcave Guardian in Coralcave Perimeter (1B remaining): 0% → 100%
+  - Pirate Underling in Pirate Upper Deck (1B remaining): 0% → 100%
+  - Eggroll in Sushi Perimeter (1B remaining): 0% → 100%
+  - Jellofish in Jellofish Fields (1B remaining): 0% → 100%
+  - Kelpfish in Where the Kelp Meets Trench (1B remaining): 0% → 100%
+  - Mantaray in Trench Precipice (1B remaining): 0% → 100%
+  - Glowfish in The Glowing Underbelly (1B remaining): 0% → 100%
+  - Ancientfish in Ancient Fissure (1B remaining): 0% → 100%
+  - Magni Pufferfin in Molten Edge (1B remaining): 0% → 100%
+  - Pirate Deckhand in Pirate Mess Hall (1B remaining): 0% → 100%
+  - Dreadnaught Captain in Dreadnaught Chamber (1B remaining): 0% → 100%
+  - Equinox Broadbass in Refraction Bend (999M remaining): 0% → 100%
+  - Doodlefish in Doodle Reef (996M remaining): 0% → 100%
+  - Boomy Mine in Minefield (993M remaining): 1% → 100%
+  - Shellslug in Barnacle Curb (991M remaining): 1% → 100%
+  - Eamsy Earl in Seaweed Street (980M remaining): 2% → 100%
+  - Balloonfish in Balloon Bay (975M remaining): 3% → 100%
+  - Trench Fish in Deep End of the Koipond (960M remaining): 4% → 100%
+  - Pufferblob in Puffpuff Overpass (944M remaining): 6% → 100%
+  - Litterfish in Plastic Basin (741M remaining): 26% → 100%
+  - Demonblub in Middle of Nowhere (483M remaining): 52% → 100%
+  - Coralcave Crab in Coralcave Outskirts (100M remaining): 90% → 100%
+- _Easy Extras_
+  - Poops in The Office (1B remaining): 0% → 100%
+- _Medium Extras_
+  - Nutto in The Roots (1B remaining): 0% → 100%
+- _Difficult Extras_
+  - Green Mushroom in Mummy Memorial (1B remaining): 0% → 100%
+  - Rift Monsters in The Rift (977M remaining): 2% → 100%
+- _Insane_
+  - Dedotated Ram in Equinox Valley (1B remaining): 0% → 100%
+- _Impossible_
+  - Boops in Meel's Crypt (1B remaining): 0% → 100%
+
+**Info - All kills for Autiszemo without a filter. Have fun:**
+- _Scattered Extras_
+  - Rift Monsters in The Rift:  → 683,471,334
+  - Poops in The Office:  → 341,826
+  - Boops in Meel's Crypt:  → 119,110
+  - Nutto in The Roots:  → 0
+  - Green Mushroom in Mummy Memorial:  → 0
+  - Dedotated Ram in Equinox Valley:  → 0
+- _World 1_
+  - Frog in Froggy Fields:  → 1,941,211,553
+  - Stick in The Base of the Bark:  → 1,827,977,004
+  - Nutto in Hollowed Trunk:  → 1,780,154,866
+  - Glublin in Forest Outskirts:  → 1,542,191,382
+  - Green Mushroom in Spore Meadows:  → 1,208,379,129
+  - Carrotman in Vegetable Patch:  → 1,189,493,068
+  - Bored Bean in Valley of the Beans:  → 1,184,947,096
+  - Slime in Jungle Perimeter:  → 1,176,350,686
+  - Poop in Poopy Sewers:  → 1,165,392,548
+  - Rats in Rats Nest:  → 1,115,621,805
+  - Wood Mushroom in Where the Branches End:  → 1,069,768,809
+  - Red Mushroom in Birch Enclave:  → 1,037,230,565
+  - Wode Board in Encroaching Forest Villa:  → 1,013,053,634
+  - Gigafrog in Tucked Away:  → 1,005,463,365
+  - Baby Boa in Winding Willows:  → 1,003,793,054
+- _World 2_
+  - Sandy Pot in Jar Bridge:  → 2,260,406,381
+  - Sand Castle in Shifty Sandbox:  → 2,122,303,834
+  - Sand Giant in Sands of Time:  → 1,553,341,906
+  - Mashed Potato in Slamabam Straightaway:  → 1,520,418,370
+  - Mafioso in The Grandioso Canyon:  → 1,421,229,133
+  - Mimic in The Mimic Hole:  → 1,317,987,205
+  - Snelbie in Djonnuttown:  → 1,175,847,529
+  - Moonmoon in Up Up Down Down:  → 1,144,617,980
+  - Pincermin in Pincer Plateau:  → 1,064,706,792
+  - Tyson in The Ring:  → 1,043,185,147
+  - Crabcake in Dessert Dunes:  → 1,016,623,111
+- _World 3_
+  - Neyeptune in Crystal Basecamp:  → 1,133,053,470,821
+  - Quenchie in Waterlogged Entrance:  → 18,686,140,197
+  - Bop Box in Overpass of Sound:  → 11,486,871,104
+  - Snowman in Rollin' Tundra:  → 5,188,601,282
+  - Bloque in Refrigeration Station:  → 2,388,183,127
+  - Cryosnake in Cryo Catacombs:  → 2,258,417,161
+  - Sir Stache in The Stache Split:  → 2,143,421,085
+  - Penguin in Signature Slopes:  → 1,706,115,277
+  - Sheepie in Steep Sheep Ledge:  → 1,485,648,790
+  - Thermister in Thermonuclear Climb:  → 1,238,937,711
+  - Mamooth in Mamooooth Mountain:  → 1,094,183,030
+  - Frost Flake in Snowfield Outskirts:  → 1,000,102,801
+  - Dedotated Ram in Wam Wonderland:  → 331,716,316
+  - Bloodbone in Hell Hath Frozen Over:  → 104,510,871
+- _World 4_
+  - Soda Can in Mountainous Deugh:  → 229,413,904
+  - Flying Worm in Wurm Highway:  → 184,274,771
+  - Clammie in Shelled Shores:  → 178,245,840
+  - TV in TV Outpost:  → 170,682,513
+  - Gelatinous Cuboid in Jelly Cube Bridge:  → 162,152,433
+  - Purp Mushroom in Spaceway Raceway:  → 160,385,586
+  - Octodar in The Untraveled Octopath:  → 152,959,355
+  - Donut in Donut Drive-In:  → 150,171,376
+  - Choccie in Cocoa Tunnel:  → 146,144,118
+  - Flombeige in Flamboyant Bayou:  → 145,354,412
+  - Demon Genie in Outskirts of Fallstar Isle:  → 143,999,706
+  - Biggole Wurm in Standstill Plains:  → 128,053,276
+  - Stilted Seeker in Enclave of Eyes:  → 104,731,813
+- _World 5_
+  - Biggole Mole in Miner Mole Outskirts:  → 1,633,864,685
+  - Tremor Wurm in The Worm Nest:  → 628,977,523
+  - Crawler in Crawly Catacombs:  → 403,116,062
+  - Lampar in Lampar Lake:  → 263,938,763
+  - Citringe in OJ Bay:  → 220,695,444
+  - Stiltmole in The Great Molehill:  → 199,327,628
+  - Mister Brightside in The Killer Roundabout:  → 193,288,569
+  - Maccie in Niagrilled Falls:  → 180,723,398
+  - Purgatory Stalker in Mount Doomish:  → 178,374,709
+  - Fire Spirit in Spitfire River:  → 152,333,220
+  - Molti in Erruption River:  → 143,274,660
+  - Cheese Nub in Cracker Jack Lake:  → 132,933,422
+  - Suggma in Naut Sake Perimeter:  → 115,730,633
+- _World 6_
+  - Mama Troll in Troll Broodnest:  → 221,082,046
+  - Royal Egg in Yolkrock Basin:  → 217,991,326
+  - Minichief Spirit in Chieftain Stairway:  → 190,400,486
+  - Woodlin Spirit in Edge of the Valley:  → 187,129,437
+  - Baby Troll in Troll Playground:  → 184,653,253
+  - Lantern Spirit in Lightway Path:  → 183,718,179
+  - Skydoggie Spirit in Dozey Dogpark:  → 182,254,760
+  - Bamboo Spirit in Bamboo Laboredge:  → 174,259,595
+  - River Spirit in Irrigation Station:  → 164,289,819
+  - Samurai Guardian in Emperor's Castle Doorstep:  → 154,828,152
+  - Ricecake in Picnic Bridgeways:  → 151,806,148
+  - Sprout Spirit in Gooble Goop Creek:  → 130,750,257
+  - Leek Spirit in Above the Clouds:  → 127,452,724
+  - Ceramic Spirit in Sleepy Skyline:  → 121,920,084
+- _World 7_
+  - Coralcave Crab in Coralcave Outskirts:  → 951,414,415
+  - Demonblub in Middle of Nowhere:  → 534,679,011
+  - Litterfish in Plastic Basin:  → 251,188,130
+  - Balloonfish in Balloon Bay:  → 134,229,214
+  - Pufferblob in Puffpuff Overpass:  → 68,056,616
+  - Shellslug in Barnacle Curb:  → 14,745,986
+  - Eamsy Earl in Seaweed Street:  → 13,370,414
+  - Boomy Mine in Minefield:  → 6,883,061
+  - Equinox Broadbass in Refraction Bend:  → 5,102,333
+  - Trench Fish in Deep End of the Koipond:  → 3,373,247
+  - Doodlefish in Doodle Reef:  → 314,661
+  - Noble Clam in The Clamworks:  → 0
+  - Spearfish in Pinpoint Summit:  → 0
+  - Coralcave Guardian in Coralcave Perimeter:  → 0
+  - Pirate Underling in Pirate Upper Deck:  → 0
+  - Eggroll in Sushi Perimeter:  → 0
+  - Jellofish in Jellofish Fields:  → 0
+  - Kelpfish in Where the Kelp Meets Trench:  → 0
+  - Mantaray in Trench Precipice:  → 0
+  - Glowfish in The Glowing Underbelly:  → 0
+  - Ancientfish in Ancient Fissure:  → 0
+  - Magni Pufferfin in Molten Edge:  → 0
+  - Pirate Deckhand in Pirate Mess Hall:  → 0
+  - Dreadnaught Captain in Dreadnaught Chamber:  → 0
+
+**Info - All kills for Autistopher without a filter. Have fun:**
+- _Scattered Extras_
+  - Rift Monsters in The Rift:  → 23,070,588
+  - Nutto in The Roots:  → 0
+  - Poops in The Office:  → 0
+  - Boops in Meel's Crypt:  → 0
+  - Green Mushroom in Mummy Memorial:  → 0
+  - Dedotated Ram in Equinox Valley:  → 0
+- _World 1_
+  - Green Mushroom in Spore Meadows:  → 573,663,674
+  - Bored Bean in Valley of the Beans:  → 122,742,926
+  - Gigafrog in Tucked Away:  → 31,386,018
+  - Carrotman in Vegetable Patch:  → 13,814,080
+  - Frog in Froggy Fields:  → 9,587,603
+  - Nutto in Hollowed Trunk:  → 169,883
+  - Stick in The Base of the Bark:  → 53,034
+  - Slime in Jungle Perimeter:  → 20,263
+  - Wood Mushroom in Where the Branches End:  → 6,726
+  - Wode Board in Encroaching Forest Villa:  → 4,537
+  - Glublin in Forest Outskirts:  → 271
+  - Baby Boa in Winding Willows:  → 107
+  - Red Mushroom in Birch Enclave:  → 0
+  - Poop in Poopy Sewers:  → 0
+  - Rats in Rats Nest:  → 0
+- _World 2_
+  - Sandy Pot in Jar Bridge:  → 798,805,926
+  - Moonmoon in Up Up Down Down:  → 43,320
+  - Tyson in The Ring:  → 18,073
+  - Pincermin in Pincer Plateau:  → 16,510
+  - Mashed Potato in Slamabam Straightaway:  → 3,496
+  - Sand Giant in Sands of Time:  → 3,043
+  - Mimic in The Mimic Hole:  → 2,752
+  - Sand Castle in Shifty Sandbox:  → 627
+  - Snelbie in Djonnuttown:  → 307
+  - Mafioso in The Grandioso Canyon:  → 242
+  - Crabcake in Dessert Dunes:  → 192
+- _World 3_
+  - Dedotated Ram in Wam Wonderland:  → 92,933,820
+  - Sir Stache in The Stache Split:  → 74,592,899
+  - Sheepie in Steep Sheep Ledge:  → 53,277,244
+  - Thermister in Thermonuclear Climb:  → 14,641,878
+  - Frost Flake in Snowfield Outskirts:  → 10,881,945
+  - Neyeptune in Crystal Basecamp:  → 1,095,878
+  - Bop Box in Overpass of Sound:  → 58,061
+  - Cryosnake in Cryo Catacombs:  → 58,013
+  - Snowman in Rollin' Tundra:  → 34,129
+  - Quenchie in Waterlogged Entrance:  → 31,647
+  - Penguin in Signature Slopes:  → 26,540
+  - Mamooth in Mamooooth Mountain:  → 11,849
+  - Bloque in Refrigeration Station:  → 5,128
+  - Bloodbone in Hell Hath Frozen Over:  → 0
+- _World 4_
+  - TV in TV Outpost:  → 171,497,287
+  - Purp Mushroom in Spaceway Raceway:  → 355,951
+  - Flombeige in Flamboyant Bayou:  → 349,084
+  - Octodar in The Untraveled Octopath:  → 254,172
+  - Clammie in Shelled Shores:  → 233,430
+  - Biggole Wurm in Standstill Plains:  → 150,051
+  - Demon Genie in Outskirts of Fallstar Isle:  → 149,214
+  - Soda Can in Mountainous Deugh:  → 143,337
+  - Choccie in Cocoa Tunnel:  → 130,867
+  - Gelatinous Cuboid in Jelly Cube Bridge:  → 111,417
+  - Flying Worm in Wurm Highway:  → 60,161
+  - Donut in Donut Drive-In:  → 38,494
+  - Stilted Seeker in Enclave of Eyes:  → 253
+- _World 5_
+  - Tremor Wurm in The Worm Nest:  → 1,041,669,069
+  - Crawler in Crawly Catacombs:  → 150,837,075
+  - Stiltmole in The Great Molehill:  → 41,715,829
+  - Biggole Mole in Miner Mole Outskirts:  → 1,604,708
+  - Fire Spirit in Spitfire River:  → 620,423
+  - Lampar in Lampar Lake:  → 476,467
+  - Citringe in OJ Bay:  → 320,603
+  - Purgatory Stalker in Mount Doomish:  → 205,325
+  - Mister Brightside in The Killer Roundabout:  → 169,522
+  - Molti in Erruption River:  → 102,708
+  - Maccie in Niagrilled Falls:  → 82,421
+  - Cheese Nub in Cracker Jack Lake:  → 56,527
+  - Suggma in Naut Sake Perimeter:  → 15,109
+- _World 6_
+  - Lantern Spirit in Lightway Path:  → 241,927,443,505
+  - Minichief Spirit in Chieftain Stairway:  → 7,535,189,868
+  - Royal Egg in Yolkrock Basin:  → 107,665,621
+  - Skydoggie Spirit in Dozey Dogpark:  → 92,274,138
+  - Ceramic Spirit in Sleepy Skyline:  → 37,264,640
+  - Leek Spirit in Above the Clouds:  → 16,009,818
+  - Bamboo Spirit in Bamboo Laboredge:  → 13,682,261
+  - Mama Troll in Troll Broodnest:  → 12,593,768
+  - Woodlin Spirit in Edge of the Valley:  → 2,929,621
+  - Baby Troll in Troll Playground:  → 953,149
+  - Samurai Guardian in Emperor's Castle Doorstep:  → 497,445
+  - Ricecake in Picnic Bridgeways:  → 159,063
+  - River Spirit in Irrigation Station:  → 103,524
+  - Sprout Spirit in Gooble Goop Creek:  → 90,358
+- _World 7_
+  - Coralcave Crab in Coralcave Outskirts:  → 900,000,000
+  - Demonblub in Middle of Nowhere:  → 516,797,812
+  - Litterfish in Plastic Basin:  → 258,542,434
+  - Pufferblob in Puffpuff Overpass:  → 56,306,465
+  - Trench Fish in Deep End of the Koipond:  → 40,348,920
+  - Balloonfish in Balloon Bay:  → 25,414,631
+  - Eamsy Earl in Seaweed Street:  → 19,908,703
+  - Shellslug in Barnacle Curb:  → 9,443,642
+  - Boomy Mine in Minefield:  → 6,850,227
+  - Doodlefish in Doodle Reef:  → 4,282,740
+  - Equinox Broadbass in Refraction Bend:  → 843,750
+  - Noble Clam in The Clamworks:  → 0
+  - Spearfish in Pinpoint Summit:  → 0
+  - Coralcave Guardian in Coralcave Perimeter:  → 0
+  - Pirate Underling in Pirate Upper Deck:  → 0
+  - Eggroll in Sushi Perimeter:  → 0
+  - Jellofish in Jellofish Fields:  → 0
+  - Kelpfish in Where the Kelp Meets Trench:  → 0
+  - Mantaray in Trench Precipice:  → 0
+  - Glowfish in The Glowing Underbelly:  → 0
+  - Ancientfish in Ancient Fissure:  → 0
+  - Magni Pufferfin in Molten Edge:  → 0
+  - Pirate Deckhand in Pirate Mess Hall:  → 0
+  - Dreadnaught Captain in Dreadnaught Chamber:  → 0
+
+
+## Best Salt Lick tier met: 7/10 Mid W7
+**Tier 7 - Remaining Upgrades to max:**
+  - Damage: 152 → 250
+  - Refinery Speed: 71 → 100
+  - Cooking Mastery: 30 → 100
+
+
+## Best Collider tier met: 11/13 Late W7
+**Tier 11 - Level Priority Atoms:**
+- _To reach Tier 12_
+  - Helium - Talent Power Stacker: 8 → 9
+- _To reach Optional Tier 14_
+  - Aluminium - Stamp Supercharger: 0 → 50
+  - Neon - Damage N' Cheapener: 30 → 50
+  - Hydrogen - Stamp Decreaser: 40 → 45
+  - Helium - Talent Power Stacker: 8 → 13
+  - Lithium - Bubble Insta Expander: 40 → 50
+  - Boron - Particle Upgrader: 40 → 50
+  - Nitrogen - Construction Trimmer: 20 → 50
+  - Carbon - Wizard Maximizer: 20 → 50
+  - Oxygen - Library Booker: 20 → 50
+  - Fluoride - Void Plate Chef: 30 → 50
+  - Magnesium - Trap Compounder: 0 → 50
+
+**Info - Collider Alerts and General Information:**
+- _Information_
+  - Particles Owned: 70,037,856
+  - Hydrogen - Stamp Decreaser: Every day you log in, the resource cost to upgrade a stamp's max lv decreases by 40% up to a max of 90%. This reduction resets back to 0% when upgrading any stamp max lv. (1 per level):  → ✔
+  - Helium - Talent Power Stacker: All talents that give more bonus per 'Power of 10 resources you own' will count +8 more powers of 10 than you actually own when giving the bonus. (1 per level): 8 → 40
+  - Lithium - Bubble Insta Expander: No Bubble Left Behind bonus now has a 15% chance to level up the lowest bubble out of ALL bubbles, not just the first 15 of each colour. Also, +40% chance to give +1 additional Lv. (1 per level):  → ✔
+  - Beryllium - Post Office Penner: Every day, 1 silver pen from your Post Office will instantly convert into 1 PO Box for all characters. This conversion happens 280 times per day. (7 per level):  → ✔
+  - Boron - Particle Upgrader: When a bubble has a cost of 100M or more to upgrade, you can instead spend particles. However, you can only do this 80 times a day, after which the cost will return to resources. (2 per level):  → ✔
+  - Carbon - Wizard Maximizer: All wizard towers in construction get +40 max levels. Also, all wizards get a +2% damage bonus for each wizard tower level above 50 in construction. Total bonus: 1.400% wizard dmg. (2 per level): 20 → 40
+  - Nitrogen - Construction Trimmer: Gold trimmed construction slots give +300% more build rate than before. Also, you now have 1 additional trimmed slot. (15 per level): 20 → 40
+  - Oxygen - Library Booker: Increases the Checkout Refresh Speed of the Talent Library by +40%. Also, the Minimum Talent LV is increased by +<, and the Maximum Talent LV is increased by +10. (2 per level): 20 → 40
+  - Fluoride - Void Plate Chef: Multiplies your cooking speed by +30% for every meal at Lv 30+. In other words, every plate with a studded black void plate. Total bonus: >% cooking speed (1 per level): 30 → 40
+  - Neon - Damage N' Cheapener: Increases your total damage by +30%. Also, reduces the cost of all atom upgrades by 30% too. (1 per level): 30 → 40
+  - Sodium - Snail Kryptonite: When you fail a snail upgrade, it's LV gets reset to the nearest 5 (Up to Lv 40) instead of back to 0, like failing at Lv 7 will reset to Lv 5. (5 per level): 8 → 40
+  - Magnesium - Trap Compounder: Every day, critters gained from traps increases by +0%. This bonus is capped at 60 days, and resets back to +0% when a new trap is placed. 0/100 days since last retrap (1 per level): 0 → 40
+  - Aluminium - Stamp Supercharger: Stamp Doublers give an extra +0% MORE bonus than the normal +100% they give! (1 per level): 0 → 40
+  - Silicon - Minehead Currency Printer: Boosts your Minehead Currency gain by +0%! This is a new multiplier, so it's always relevant! (1 per level): 0 → 40
+  - Phosphorus - Sushi Bucks Generator: Boosts your Sushi Station Bucks gain by +0%! This is a new multiplier, so it's always relevant! (1 per level): 0 → 40
+  - Sulfur - Jelly Bloodcell Juicer: Boosts your Jelly Operator Bloodcell gain by +0%! Can you guess whether this is a new multiplier? I'll give you a hint, it's always relevant... (1 per level): 0 → 40
+  - Chlorine - Lumi Gainer: Boosts your hourly Lumi Gain over at the Luminous Menagerie by +0%! This is NOT a new multiplier, you'll have to live with an additive atom bonus, womp womp. (2 per level): 0 → 40
+
+**Info - Sources of Max Atom Levels:**
+  - Purchasing the final SuperBit in Gaming will increase the max level of all Atoms by 10: 0 → 1
+  - Nomadic-17: Atomic Potential: +0.00 Max LV for all atoms in the Atom Collider (1.00 per level): 0 → 20
+  - Event Shop - Higgs Boson: All atoms have a +20 higher Max LV:  → ✔
+  - Menagerie - Boost 18: +0 Max LVs for all Atoms Needs a higher Menagerie Rank: 0 → ∞
+
+**Info - Sources of Atom Collider Cost Reduction:**
+  - W5 Taskboard Merit: 28/28% The in-game display is incorrect. Don't @ me.:  → ✔
+  - Neon - Damage N' Cheapener: 30/40%: 30 → 40
+  - Superbit: Atom Redux: 10/10%:  → ✔
+  - Atom Collider building: 1.5/20.0%: 15 → 200
+  - Atom Split bubble: 9.45/14%: 83 → 
+  - Stamps - Atomic Stamp: +12.34% lower Atom upgrade costs: 129 → 144
+  - Death of the Atom Price: All Atoms are +0.0% cheaper to upgrade (1.00 per level after Writhing Grimoire) Requires 6951 more Upgrades to unlock: 0 → 999999
+  - Nomadic-15: Atomic Cost Crash: All Atoms are +0.00% cheaper to upgrade (1.00 per level): 0 → 999999
+  - Remaining cost: 52.28%
+  - Total discount: 47.72% off
+
+
+## Best Prayer tier met: 5/7 Mid W6
+**Tier 5 - Recommended Prayers:**
+- _To reach Tier 6_
+  - Midas Minded: 35 → 50
+- _To reach Tier 7_
+  - Zerg Rushogen: 0 → 20
+  - Jawbreaker: 0 → 50
+  - Ruck Sack: 0 → 50
+
+**Info - Situational Prayers you may consider leveling:**
+  - Unending Energy: 2 → 50
+  - Big Brain Time: 1 → 50
+  - Fibers of Absence: 1 → 50
+  - Beefy For Real: 0 → 40
+  - Glitterbug: 0 → 25
+
+
+## Best Trapping tier met: 12/12 Keep it up! You're on the right track! ❤️ True Max
+**Info - Place unused trap (may require better Trap Set!):**
+  - Autistachio: 0 → 2
+
+**Info - Place only Nature Traps on your Beginner:**
+  - Autistotle: 8 → 0
+
+**Info - Best Critter-Focused traps from your available Trap Sets:**
+- _Efficiency for Manually Claimed traps_
+  - Royal 20 Minutes: 6x/hr → 
+  - Royal 1 Hour: 4x/hr → 
+  - Royal 10 Hours: 2.1x/hr → 
+  - Royal 40 Hours: 1.75x/hr → 
+- _Efficiency for Rift's Daily traps_
+  - Wooden 5 Days: 1.67x/hr → 
+  - Royal 40 Hours: 1.46x/hr → 
+  - Meaty 8 Days: 1.15x/hr → 
+  - Royal 10 Hours: 0.88x/hr → 
+
+**Info - Best Shiny Chance-Focused traps from your available Trap Sets:**
+- _Shiny Chance Multi for Manually Claimed traps_
+  - Royal 20 Minutes: 12x/hr → 
+  - Royal 1 Hour: 8x/hr → 
+  - Silkskin 20 Minutes: 3x/hr → 
+  - Silkskin 1 Hour: 2.1x/hr → 
+  - Royal 10 Hours: 3.8x/hr → 
+- _Shiny Chance Multi for Rift's Daily traps_
+  - Silkskin 20 Hours: 1.25x/hr → 
+  - Royal 40 Hours: 2.6x/hr → 
+
+**Info - Best EXP-Focused traps from your available Trap Sets:**
+- _Best Experience for Manually Claimed traps_
+  - Natural 8 Hours: 5x/hr → 
+- _Best Experience for Rift's Daily traps_
+  - Natural 20 Hours: 3.12x/hr → 
+
+
+## Best Equinox tier met: 5/12 Late W6
+**Tier 5 - Unlock more Equinox Bonuses:**
+- _Complete Dreams_
+  - Dream 6
+  - Dream 8
+  - Dream 21
+  - Dream 24
+  - Dream 29
+  - Dream 32
+  - Nightmare 1 (unlock with Research : Equinox Nightmares)
+  - Complete all 76 possible Dreams: 16 → 76
+- _Unlock Equinox Bonuses_
+  - Laboratory Fuse (Optional)
+  - Metal Detector (Recommended)
+  - Faux Jewels (Recommended)
+  - Food Lust (Optional)
+  - Equinox Symbols (Recommended)
+  - Voter Rights (Recommended)
+  - Nonstop Studies (Recommended)
+
+**Info - Upgrade more Equinox Bonuses:**
+- _Recommended Upgrades: 18/284_
+  - Slow Roast Wiz (Increase max level by completing Dream 33): 1 → 22
+  - Liquidvestment: 5 → 11
+  - Matching Scims (Increase max level by completing Dream 19, Dream 35, Nightmare 4): 3 → 54
+- _Optional Upgrades: 3/38_
+  - No unlocked, unmaxed Optional upgrades to list
+
+
+## Best Breeding tier met: 8/11 Mid W7
+**Tier 8 - Level Shinies:**
+- _To reach Tier 9 - Bonuses from All Meals: 10/26_
+  - Bonuses from All Meals: Sheepie 88.77 base days to level: 5 → 13
+  - Bonuses from All Meals: Red Mushroom 89.02 base days to level: 5 → 13
+- _To reach Tier 9 - Base Efficiency for All Skills: 20/48_
+  - Base Efficiency for All Skills: Mashed Potato 56.13 base days to level: 5 → 12
+  - Base Efficiency for All Skills: Sand Giant 88.76 base days to level: 5 → 12
+  - Base Efficiency for All Skills: Carrotman 109.40 base days to level: 5 → 12
+  - Base Efficiency for All Skills: Gigafrog 109.79 base days to level: 5 → 12
+- _To reach Tier 10 - Drop Rate: 20/36_
+  - Drop Rate: Choccie 16.80 base days to level: 5 → 12
+  - Drop Rate: Slime 89.00 base days to level: 5 → 12
+  - Drop Rate: Xylobone 3,496.76 base days to level: 10 → 12
+- _To reach Tier 10 - Base Critters per Trap: 13/22_
+  - Base Critters per Trap: Walking Stick 15.76 base days to level: 5 → 11
+  - Base Critters per Trap: Octodar 984.03 base days to level: 8 → 11
+- _To reach Tier 11 - Summoning EXP gain: 18/22_
+  - Summoning EXP gain: Chippy 2,051.46 base days to level: 9 → 11
+  - Summoning EXP gain: Donut 2,051.66 base days to level: 9 → 11
+- _To reach Tier 11 - Faster Refinery Speed: 28/33_
+  - Faster Refinery Speed: Whale 56.13 base days to level: 5 → 11
+  - Faster Refinery Speed: Bored Bean 75.94 base days to level: 5 → 11
+  - Faster Refinery Speed: Demon Genie 388,986.28 base days to level: 18 → 18
+- _To reach Tier 11 - Multikill Per Tier: 36/44_
+  - Multikill Per Tier: Dedotated Ram 133.91 base days to level: 8 → 11
+  - Multikill Per Tier: Bloque 1,015.00 base days to level: 8 → 11
+  - Multikill Per Tier: Baby Boa 2,028.98 base days to level: 10 → 11
+  - Multikill Per Tier: Rat 2,643.05 base days to level: 10 → 11
+
+**Info - Sources of Shiny Pet Level Rate:**
+- _Multi Group A- Summoning Winner Bonus_
+  - Summoning Bonus : 10.97x Shiny EXP:  → ✔
+- _Multi Group B- Lamp Wish_
+  - Lamp Wish: World 4 Stuff: +130.0%: 130.0 → ∞
+- _Multi Group C- Everything Else_
+  - Farming Crop Depot - Crayon: +1382.94/3650.95% Mobs: 125 → 330
+  - Lab Jewel - Emerald Ulthurite: +45/45%:  → ✔
+  - Faster Shiny Mob Lv Up Rate Shiny Pets: +126% total
+  - Breeding Upgrade - Grand Martial of Shinytown: +60%: 12 → 300
+  - Star Sign: Breedabilli: +15/15%:  → ✔
+  - Star Sign - Seraph Cosmos: Multis Passive signs by 1.949/5x. Increases every 20 Summoning levels. (Note: Some lower leveled characters have less): 126 → 140
+  - Silkrode Nanochip: None Owned. Would double other signs if equipped.: 0 → 1
+- _Multi Group D- Shiny OverLV_
+  - Shiny OverLV (Shiny LVs above 20): 1.0x Needs Menagerie Unlock 12: 0 → 680
+
+**Info - Active Wind Walker setup earns around 12-18x Breeding progress (BM 4-6):**
+- _Prerequisites_
+  - Step 1: Have a Voidwalker in your family:  → ✔
+  - Step 2: Voidwalker: Enhancement Eclipse talent leveled to 150+:  → ✔
+  - Step 3: Have a Wind Walker in your family for 12-18x Breeding speed Beast Master will only be about 1/3rd that value: 4-6x:  → ✔
+  - All ACTIVE-ONLY kills with your BM/WW now have a 50% chance to speed up progress for the Fenceyard, Spice collection, and Egg production! Crystal Mobs count 😄:  → ✔
+- _Equipment_
+  - Respawn Keychains: +6% respawn per roll (Or +10% from FOMO shop)
+  - The Divine Scarf: +20% respawn
+  - Spine Tingler Sniper: +12% respawn
+  - Serrated Chest of the Divine: +8% respawn
+  - Spiked Leggings of the Divine: +4% respawn
+  - Star Sign: Breedabilli: +15% Shiny Pet Level Speed
+  - Star Sign: Grim Reaper Major: +4% respawn
+  - Star Sign: Grim Reaper: +2% respawn
+- _Cards_
+  - Hyperion Nebula- Demon Genie card: +90/105% Crystal Mob Spawn Chance: 6 → 7
+  - Blunder Hills- Poop card: +60/70% Crystal Mob Spawn Chance: 6 → 7
+  - Fill the rest with: Drop Rate, Active EXP, or Damage Cards if needed.
+- _Lab Chips_
+  - Chocolatey Chip for more Crystal Mobs:  → ✔
+  - Omega Nanochip: Top Left card doubler:  → ✔
+  - Omega Motherboard: Bottom Right card doubler:  → ✔
+  - Silkrode Software aka Keychain Doubler ONLY IF your top Keychain gives more than 10% total respawn:  → ✔
+  - Silkrode Processor aka Pendant Doubler ONLY IF your Pendant gives more than 10% total respawn:  → ✔
+  - Silkrode Nanochip: None Owned. Would double other signs if equipped.: 0 → 1
+  - Fill any remaining slots with Galvanic Nanochip: +10% respawn per chip
+- _Active Fight_
+  - Place UwU Rawrrr first on your attack talent bar. The order of the other attacks doesn't seem to matter.
+  - Finally, Auto against Samurai Guardians
+  - W6 Taskboard Merit: +10% W6 respawn if fighting Samurai Guardians:  → ✔
+  - If not ready for Sammys, Auto against Tremor Wurms instead
+  - W5 Taskboard Merit: +20% W5 respawn if fighting Tremor Wurms:  → ✔
+
+**Info - Breedability Multi and Heart Progress:**
+  - Total Heart VII+ pets: 0 → 68
+  - I LOVE These Mobs achievement: 0/15: 0 → 1
+  - W2 Dig Doug Breedability Multi: 6.703x Heart VII: 3K / 422K: 0.62% → 100%
+  - W3 Bop Box Breedability Multi: 6.669x Heart VII: 2K / 422K: 0.59% → 100%
+  - W3 Mechanical Mouse Breedability Multi: 6.529x Heart VII: 2K / 422K: 0.49% → 100%
+  - W4 Stilted Seeker Breedability Multi: 6.491x Heart VII: 2K / 422K: 0.46% → 100%
+  - W1 Nutto Breedability Multi: 6.354x Heart VII: 2K / 422K: 0.38% → 100%
+  - W4 Flombeige Breedability Multi: 6.319x Heart VII: 2K / 422K: 0.36% → 100%
+  - W3 Bunny Breedability Multi: 6.045x Heart VII: 1K / 422K: 0.25% → 100%
+  - W3 Thermister Breedability Multi: 5.885x Heart VII: 843 / 422K: 0.20% → 100%
+  - W2 Crescent Spud Breedability Multi: 5.857x Heart VII: 810 / 422K: 0.19% → 100%
+  - W4 TV Breedability Multi: 5.824x Heart VII: 775 / 422K: 0.18% → 100%
+  - W1 Poop Breedability Multi: 5.781x Heart VII: 730 / 422K: 0.17% → 100%
+  - W3 Panda Breedability Multi: 5.595x Heart VII: 564 / 422K: 0.13% → 100%
+  - W3 Dedotated Ram Breedability Multi: 5.229x Heart VII: 341 / 422K: 0.08% → 100%
+  - W3 Mamooth Breedability Multi: 5.117x Heart VII: 291 / 422K: 0.07% → 100%
+  - W3 Bloodbone Breedability Multi: 5.077x Heart VII: 276 / 422K: 0.07% → 100%
+  - W4 Donut Breedability Multi: 5.059x Heart VII: 269 / 422K: 0.06% → 100%
+  - W4 Octodar Breedability Multi: 5.033x Heart VII: 259 / 422K: 0.06% → 100%
+  - W3 Penguin Breedability Multi: 4.956x Heart VII: 233 / 422K: 0.06% → 100%
+  - W2 Mafioso Breedability Multi: 4.885x Heart VII: 211 / 422K: 0.05% → 100%
+  - W4 Soda Can Breedability Multi: 4.843x Heart VII: 199 / 422K: 0.05% → 100%
+  - W4 Choccie Breedability Multi: 4.790x Heart VII: 185 / 422K: 0.04% → 100%
+  - W1 Wode Board Breedability Multi: 4.767x Heart VII: 180 / 422K: 0.04% → 100%
+  - W3 Cryosnake Breedability Multi: 4.695x Heart VII: 162 / 422K: 0.04% → 100%
+  - W3 Quenchie Breedability Multi: 4.693x Heart VII: 162 / 422K: 0.04% → 100%
+  - W4 Demon Genie Breedability Multi: 4.675x Heart VII: 158 / 422K: 0.04% → 100%
+  - W1 Gigafrog Breedability Multi: 4.547x Heart VII: 132 / 422K: 0.03% → 100%
+  - W4 Dog Breedability Multi: 4.534x Heart VII: 130 / 422K: 0.03% → 100%
+  - W1 Wild Boar Breedability Multi: 4.427x Heart VII: 112 / 422K: 0.03% → 100%
+  - W2 Mallay Breedability Multi: 3.986x Heart VII: 60 / 422K: 0.01% → 100%
+  - W3 Snowman Breedability Multi: 3.923x Heart VII: 55 / 422K: 0.01% → 100%
+  - W2 Moonmoon Breedability Multi: 3.470x Heart VII: 29 / 422K: 0.01% → 100%
+  - W2 Crabcake Breedability Multi: 3.468x Heart VII: 29 / 422K: 0.01% → 100%
+  - W1 Glublin Breedability Multi: 3.277x Heart VII: 22 / 422K: 0.01% → 100%
+  - W2 Tyson Breedability Multi: 3.034x Heart VII: 16 / 422K: 0.00% → 100%
+  - W1 Walking Stick Breedability Multi: 2.813x Heart VII: 11 / 422K: 0.00% → 100%
+  - W2 Sand Giant Breedability Multi: 2.726x Heart VII: 10 / 422K: 0.00% → 100%
+  - W4 Clammie Breedability Multi: 1.866x Heart VII: 2 / 422K: 0.00% → 100%
+  - W4 Biggole Wurm Breedability Multi: 1.501x Heart VII: 1 / 422K: 0.00% → 100%
+  - W4 Flying Worm Breedability Multi: 1.455x Heart VII: 1 / 422K: 0.00% → 100%
+  - W4 Cool Bird Breedability Multi: 1.448x Heart VII: 1 / 422K: 0.00% → 100%
+  - W4 Gelatinous Cuboid Breedability Multi: 1.327x Heart VII: 1 / 422K: 0.00% → 100%
+  - W1 Green Mushroom Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W1 Squirrel Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W1 Frog Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W1 Bored Bean Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W1 Red Mushroom Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W1 Slime Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W1 Mr Pig Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W1 Baby Boa Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W1 Carrotman Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W1 Rat Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W2 Sandy Pot Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W2 Mimic Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W2 Sand Castle Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W2 Pincermin Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W2 Mashed Potato Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W2 Whale Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W2 Snelbie Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W2 Beefie Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W2 Chippy Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W3 Sheepie Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W3 Frost Flake Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W3 Sir Stache Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W3 Xylobone Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W3 Bloque Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W3 Neyeptune Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W4 Purp Mushroom Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+  - W4 Hedgehog Breedability Multi: 1.000x Heart VII: 0 / 422K: 0.00% → 100%
+
+**Info - Sources of Pet Damage:**
+- _Total: 20.16x_
+  - Total Pet Damage bonus: 20.16x
+- _Multi Group A: 1.12x_
+  - Breeding Upgrade - Blooming Axe: +12%: 2 → 10
+- _Multi Group B: 18.0x_
+  - Vial - Electrolyte: +117.52%:  → ✔
+  - Achievement - Barley Lost: +5%:  → ✔
+  - Meal - Croissant: +261.70%: 90 → 180
+  - Meal - Wedding Cake: +523.40%: 90 → 180
+  - Beast Master Talent passive- Arena Spirit: +12.66%: 73 → 372
+  - Star Sign - Power Bowower: +30% if equipped:  → ✔
+  - Arcade Bonus 30: +0/80.4% Breeding Mob DMG: 0 → 101
+  - Upgrade Vault - Pet Punchies: +750.00% Mob Damage for all Mobs, so you can win Mob battles easier and collect new spices! (3.00 per level after Vault Mastery 2):  → ✔
+
+
+## Best Cooking tier met: 10/13 Late W7
+**Tier 10 - Progress Cooking:**
+- _To reach Tier 11_
+  - Unlock max level 150 plates: 90 → 150
+  - Level up the remaining 74 meals to 150 4,687 remaining levels = 1,566 NMLB triggers. No Meal Left Behind helps you up to level 150: 0 → 74
+- _To reach Tier 12_
+  - Unlock max level 180 plates: 90 → 180
+- _To reach Tier 13_
+  - Finish all 74 meals to level 180 6,907 remaining levels. NMLB doesn't level meals past 150, from here it's cooking speed and Blue Jellyfish Ladles Note: The last 1,500 levels are the most expensive, so they are left for the optional final tier: 6413 → 11820
+  - Menagerie Unlock 6: Unlock the Blue Jellyfish within the Menagerie The Menagerie is located in the Molten Edge map, 15 maps away from town! Costs 2.31K Lumi, needs a higher Menagerie Rank: 0 → 1
+
+**Info - Meal priorities for your current tier:**
+  - Any! Voidwalker's Blood Marrow buff scales with EVERY meal level!
+  - Info - Total Meal Levels (6,907 levels to go!): 6413 → 13320
+
+**Info - Remaining sources of max plate levels:**
+  - Artifact : Omnipotent Causticolumn: 0 → 1
+  - Artifact : Transcendent Causticolumn: 0 → 1
+  - Artifact : Verisimilitude Causticolumn: 0 → 1
+  - Upgrade "Supreme Head Chef Status" within The Grimoire: 0 → 20
+  - Spelunking : Defeat the Boss of the Lunarheim Cave: 0 → 1
+  - Menagerie Unlock 21: Boost the Max Cooking LV by +10 Costs 29.75M Lumi, needs a higher Menagerie Rank: 0 → 1
+
+**Info - All Meal levels and ribbons:**
+  - Turkey of Thank: +1,229.999% Total Damage Tier 10 Ribbon = 2.350x multi: 90 → 180
+  - Egg: +3,428.296% Meal Cooking Speed Tier 12 Ribbon = 2.620x multi: 90 → 180
+  - Salad: +1,264.021% Cash from Monsters Tier 6 Ribbon = 1.610x multi: 90 → 180
+  - Pie: +2,106.701% Recipe Cooking Spd Tier 6 Ribbon = 1.610x multi: 90 → 180
+  - Frenk Fries: +2,381.488% New Mob Breed Odds Tier 8 Ribbon = 1.820x multi: 90 → 180
+  - Spaghetti: +1,685.361% Breeding EXP Tier 6 Ribbon = 1.610x multi: 90 → 180
+  - Corn: +842.680% Skill Efficiency Tier 6 Ribbon = 1.610x multi: 90 → 180
+  - Garlic Bread: +1,685.361% VIP Library PTS Tier 6 Ribbon = 1.610x multi: 90 → 180
+  - Garlicles Bread: +842.680% Lab EXP Tier 6 Ribbon = 1.610x multi: 90 → 180
+  - Pizza: +3,909.828% New Mob Breed Odds Tier 7 Ribbon = 1.660x multi: 90 → 180
+  - Apple: +1,910.425 Base DEF Tier 5 Ribbon = 1.460x multi: 90 → 180
+  - Pancakes: +764.170Px Line Width in Lab Tier 5 Ribbon = 1.460x multi: 90 → 180
+  - Corndog: +5,056.083% Meal Cooking Speed Tier 6 Ribbon = 1.610x multi: 90 → 180
+  - Cabbage: +2,106.701% Cooking Spd per Ten Tier 6 Ribbon = 1.610x multi: 90 → 180
+  - Potato P Pastry: +334.979% Lower Egg Creation Time Tier 4 Ribbon = 1.280x multi: 90 → 180
+  - Dango: +523.404% Lower Kitchen Costs Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Sourish Fish: +1,046.808% VIP Library PTS Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Octoplop: +523.404% Total Damage Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Croissant: +261.702% Mob Fighting Damage Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Canopy: +2,617.020% Recipe Cooking Spd Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Cannoli: +261.702% PTS in Tower Defence Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Cheese: +1,308.510% Cooking EXP Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Sawdust: +1,308.510% Lab EXP Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Eggplant: +1,308.510% Mob Breedability Rate Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Cheesy Bread: +261.702% Total Accuracy Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Wild Boar: +523.404Px Line Width in Lab Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Donut: +3,925.530% New Mob Breed Odds Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Riceball: +785.106% Skill Efficiency Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Cauliflower: +887.170% Basic Atk Speed Tier 15 Ribbon = 3.390x multi: 90 → 180
+  - Durian Fruit: +1,570.212% Lower Kitchen costs Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Orange: +785.106% VIP Library PTS Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Bunt Cake: +1,831.914% Cash from Monsters Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Chocala Truffle: +6,542.550% New Mob Breed Odds Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Leek: +523.404% skilling prowess Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Fortune Cookie: +1,046.808% Library Checkout Spd Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Pretzel: +1,831.914% Lab EXP Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Sea Urchin: +261.702% Critters from traps Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Mashed Potato: +1,570.212% Cooking EXP Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Mutton: +261.702% Crit Chance Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Wedding Cake: +523.404% Mob Fighting Damage Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Eel: +261.702% Line Width in Lab Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Whipped Cocoa: +1,046.808% Skill Efficiency Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Onion: +785.106% Total Damage Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Soda: +8,688.506% Meal Cooking Speed Tier 7 Ribbon = 1.660x multi: 90 → 180
+  - Sushi Roll: +1,831.914% VIP Library PTS Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Buncha Banana: +1,046.808 Max LVs for TPPST Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Pumpkin: +523.404% Liquid Cap Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Cotton Candy: +523.404% Divinity EXP Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Massive Fig: +785.106% Total Damage Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Chef Geustloaf: +1,046.808% Bits Gain in Gaming Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Kiwi Fruit: +523.404% Liquid Cap Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Popped Corn: +1,774.340% Sailing Speed Tier 15 Ribbon = 3.390x multi: 90 → 180
+  - Double Cherry: +20,962.330% Meal Cooking Spd Tier 13 Ribbon = 2.670x multi: 90 → 180
+  - Ratatouey: +2,093.616% Lower Kitchen costs Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Giant Tomato: +1,308.510% Gaming EXP Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Wrath Grapes: +1,046.808% Divinity EXP Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Sausy Sausage: +5,323.019% Bits Gain in Gaming Tier 15 Ribbon = 3.390x multi: 90 → 180
+  - Seasoned Marrow: +785.106% Farming EXP Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Sticky Bun: +1,308.510% Essence Gain Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Frazzleberry: +523.404% Sneaking EXP Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - MrLoin Steak: +4,192.466% Jade Gain Tier 13 Ribbon = 2.670x multi: 90 → 180
+  - Large Pohayoh: +523.404% Summoning EXP Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Bill Jack Pep: +1,308.510% Crop Evo Chance Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Burned Mello: +25,123.392% Meal Cooking Spd Tier 11 Ribbon = 2.400x multi: 90 → 180
+  - Yumi Peachring: +1,397.489% Gold Food bonus Tier 13 Ribbon = 2.670x multi: 90 → 180
+  - Plumpcakes: +1,570.212% Total Damage Tier 0 Ribbon = 1.000x multi: 90 → 180
+  - Nyanborgir: +9,315.283% Crop Evo Chance Tier 15 Ribbon = 3.390x multi: 90 → 180
+  - Tempura Shrimp: +13.841% Spelunking EXP Tier 0 Ribbon = 1.000x multi: 68 → 180
+  - Woahtermelon: +5.845% lower Spelunk costs Tier 0 Ribbon = 1.000x multi: 67 → 180
+  - Cookies: +56.702% Spelunking POW Tier 0 Ribbon = 1.000x multi: 65 → 180
+  - Singing Seed: +37.801% Amber from Spelunking Tier 0 Ribbon = 1.000x multi: 65 → 180
+  - Tasty Treat: +1.221% Polymer Refinery Spd Tier 0 Ribbon = 1.000x multi: 42 → 180
+  - Giga Chip: +1.105% Research EXP Tier 0 Ribbon = 1.000x multi: 38 → 180
+  - Divorce Cake: +2.210% Mine Currency gain Tier 0 Ribbon = 1.000x multi: 38 → 180
+
+
+## Best Rift tier met: 11/11 You best ❤️ True Max
+**Tier 11 - One last thing...:**
+  - Autistopher has not completed a Super CHOW on the Rift yet!
+
+
+## Cape Vine
+**Info - Missing capes:**
+  - Angel Wings +11% All Afk Gain Not deposited: 0 → 1
+  - Easter Egg Backpack +10% Total Damage Not deposited: 0 → 1
+  - Giant Rose +7% All Afk Gain Not deposited: 0 → 1
+  - Giant Violet +10% All Stats Not deposited: 0 → 1
+  - Giant Starflower +13% All Afk Gain Not deposited: 0 → 1
+  - Dragonroll Mantlepiece +100% More Kills +100% Bigger Damage Not deposited: 0 → 1
+  - Beeg Egg +300% Bigger Damage +10% Afk Gains Multi Not deposited: 0 → 1
+  - Crystal Crescent +200% Class Exp Multi Not deposited: 0 → 1
+  - Bladed Rucksack +500% Bigger Damage Not deposited: 0 → 1
+  - Lovely Balloon +250% Drop Rate Not deposited: 0 → 1
+
+**Info - Deposited capes: 13/23:**
+  - Radiant Amarok Backstabber +11.3% Defence Golden Vine: 1.13x
+  - Gilded Efaunt Dislodged Tusks +2.82% Skill Efficiency Plain Vine: 0.28x
+  - Blighted Chizoar Shard Cape +2.26% Total Damage Plain Vine: 0.28x
+  - Cascading Scaled Cape of Krieg +1.69% All Stats Plain Vine: 0.28x
+  - Molten Cloak +8.47% Drop Rate Plain Vine: 0.28x
+  - Riftwalker Wings +5.65% Total Damage +1.13% All Afk Gain Plain Vine: 0.28x
+  - Blooming Vine +14.12% Xp From Monsters +14.12% Skill Exp Plain Vine: 0.28x
+  - Eternal Flames of The Divine +11.3% Skill Exp +0.85% All Afk Gain Plain Vine: 0.28x
+  - Phoenix Wings +14.12% Damage Multi +16.95% Money Plain Vine: 0.28x
+  - Giant Nightshade +4.24% Xp From Monsters Plain Vine: 0.28x
+  - Timeless Watch +11.3% All Afk Gain Plain Vine: 0.28x
+  - Gilded Emperor Wings +7.06% Class Exp Multi +2.82% Drop Rate Plain Vine: 0.28x
+  - Chains of the Gilded Vaultguard +28.25% Class Exp Multi +11.3% Drop Rate Multi Plain Vine: 0.28x
+
+**Info - Cape Vine Multi:**
+- _Total: 1.13x on a Golden Vine, 0.28x on other vines_
+  - +1% Cape Vine Multi per deposited cape: +13%: 13 → 23
+  - Companions - Catherine: +10% Cape Vine Bonus Multi: 0 → 1
+
+**Info - Golden Vines:**
+  - Golden Vines: 1 Ask Cathie for the next one at class Lv 1000: 848 → 1000
+  - Gem Shop - Cathie's Big Day Pack: +3 Golden Vines: 0 → 1
+
+
+## You're missing some obtainable Slab stacks!
+**Info - Could be obtained by completing a quest:**
+  - King of Food (Picnic Stowaway: King of Food): 0 → 1
+  - Nebula Royal (Royal Worm: Royal Bidding): 0 → 1
+  - Goldegg Capsule (Walupiggy: Treasure Hunt 4): 0 → 1
+  - Steamy Time Candy (Walupiggy: Treasure Hunt 4): 0 → 1
+  - Mayonnaise Bottle (Walupiggy: Treasure Hunt 1): 0 → 1
+  - Broken Weapon (Walupiggy: Treasure Hunt 2): 0 → 1
+  - Dried Paint Blob (Walupiggy: Treasure Hunt 3): 0 → 1
+  - Engraved Bullet (Walupiggy: Treasure Hunt 4): 0 → 1
+  - The Bobber Challenge Scroll (Whattso: The Biggest Fish in the Sea...?): 0 → 1
+  - Fat Albert (Royal Worm: A Royal Gift): 0 → 1
+  - Electrical Wiring (Whattso: The Biggest Fish in the Sea...?): 0 → 1
+  - Dungeon Card Pack (Worldo: Odd Jobs for Cold Hard Cash): 0 → 1
+
+**Info - Could be purchased from a Vendor:**
+- _W7 Town_
+  - Sugar Cookie: 0 → 1
+  - Fishbowl: 0 → 1
+  - Unstable Reliquarium: 0 → 1
+  - Loot Luggage: 0 → 1
+  - Storage Chest 29: 0 → 1
+  - Storage Chest 30: 0 → 1
+
+**Info - Could be crafted at the Anvil:**
+- _Anvil Tab IV_
+  - Volumetric Mining Pouch: 0 → 1
+  - Volumetric Fish Pouch: 0 → 1
+  - Volumetric Soul Pouch: 0 → 1
+- _Anvil Tab V_
+  - Egalitarian Traps: 0 → 1
+  - Colossal Mining Pouch: 0 → 1
+  - Colossal Matty Pouch: 0 → 1
+  - Colossal Fish Pouch: 0 → 1
+  - Colossal Critta Pouch: 0 → 1
+  - Colossal Soul Pouch: 0 → 1
+- _Anvil Tab VI_
+  - Emperor Kabuto: 0 → 1
+  - Mittens of the Gods: 0 → 1
+  - Doublestring Godshooter: 0 → 1
+  - Magnifique Godcaster: 0 → 1
+  - Emperor Sokutai Ho: 0 → 1
+  - Tatters of the Gods: 0 → 1
+  - Emperor Zubon: 0 → 1
+  - Emperor Geta: 0 → 1
+  - Destroyer of the Mollo Gomme: 0 → 1
+  - Annihilator of the Yggdrasil: 0 → 1
+  - Angler of the Iliunne: 0 → 1
+  - Wrangler of the Qoxzul: 0 → 1
+  - Forbidden Traps: 0 → 1
+  - Containment of the Zrgyios: 0 → 1
+  - Cultist Skull: 0 → 1
+  - Crystal Skull of Esquire Vnoze: 0 → 1
+  - Gargantuan Mining Pouch: 0 → 1
+  - Herculean Mining Pouch: 0 → 1
+  - Herculean Matty Pouch: 0 → 1
+  - Gargantuan Fish Pouch: 0 → 1
+  - Herculean Fish Pouch: 0 → 1
+  - Gargantuan Critta Pouch: 0 → 1
+  - Herculean Critta Pouch: 0 → 1
+  - Gargantuan Soul Pouch: 0 → 1
+  - Herculean Soul Pouch: 0 → 1
+- _Anvil Tab VII_
+  - Prehistoric Battlehair: 0 → 1
+  - Talon of the Hawk: 0 → 1
+  - Sabertoothed Gorehacker: 0 → 1
+  - Raptor Shardslinger: 0 → 1
+  - Beastly Orblauncher: 0 → 1
+  - Prehistoric Parka: 0 → 1
+  - Prehistoric Pantaloons: 0 → 1
+  - Prehistoric Bracers: 0 → 1
+  - Prehistoric Pickaxe: 0 → 1
+  - Prehistoric Choppah: 0 → 1
+  - Prehistoric Rod: 0 → 1
+  - Prehistoric Net: 0 → 1
+  - Prehistoric Traps: 0 → 1
+  - Crystal Skull of Esquire Vnoze: 0 → 1
+  - Enormous Mining Pouch: 0 → 1
+  - Enormous Chopping Pouch: 0 → 1
+  - Enormous Food Pouch: 0 → 1
+  - Enormous Matty Pouch: 0 → 1
+  - Enormous Fish Pouch: 0 → 1
+  - Enormous Bug Pouch: 0 → 1
+  - Enormous Critta Pouch: 0 → 1
+  - Enormous Soul Pouch: 0 → 1
+
+**Info - Could be dropped in the Dungeon:**
+- _Drops_
+  - Palm Tree Log: 0 → 1
+  - Buried Treasure: 0 → 1
+  - Wispy Tree Log: 0 → 1
+  - Platinum Ore: 0 → 1
+  - Goldfish: 0 → 1
+  - Jellyfish: 0 → 1
+  - Ice Dollar: 0 → 1
+  - Basement Cube: 0 → 1
+
+
+## Best Divinity tier met: 11/12 Mid W7
+**Tier 11 - Complete objectives to reach the next Divinity tier:**
+- _To reach Tier 12_
+  - Raise Autistachio's Divinity level to 40 to unlock the TranQi Style.
+
+**Info - Doot-Specific Checks:**
+  - Doot owned. Congrats:  → ✔
+  - Autistachio needs to level their Divinity once to get Doot's bonus!
+
+**Info - Offerings:**
+- _Available Offerings_
+  - Divinity Points: 612.15K
+  - 1% Offering: Olive Branch: 7.89% → 100%
+  - 25% Offering: Tithe: 0.32% → 100%
+- _Strategy_
+  - Option 1: Choose the high offering if 100% Chance, otherwise choose low offering.
+  - Option 2: Always choose low offering and pray 🙏
+
+**Info - Unmaxed Blessings:**
+  - Nobisect Blessing: 74 → 100
+  - Goharut Blessing: 58 → 100
+  - Omniphau Blessing: 40 → 100
+  - Flutterbis Blessing: 35 → 100
+  - Kattlekruk Blessing: 45 → 100
+  - Bagur Blessing: 40 → 100
+
+**Info - Unlocked Styles:**
+- _Highest Points per hour_
+  - 15/hr: Mindful:  → ✔
+  - 8/hr: Zen:  → ✔
+  - 4/hr: Focus:  → ✔
+  - 2/hr: Vitalic:  → ✔
+  - 2/hr: Chakra:  → ✔
+  - 1/hr: Kinesis:  → ✔
+- _Highest EXP per hour_
+  - 10/hr: Mindful:  → ✔
+  - 8/hr: Zen:  → ✔
+  - 7/hr: Vitalic:  → ✔
+  - 3/hr: TranQi (Even when not Meditating):  → ✔
+  - 2/hr: Chakra:  → ✔
+  - 1/hr: Mantra (To all characters):  → ✔
+  - 1/hr: Focus:  → ✔
+  - 1/hr: Kinesis:  → ✔
+
+**Info - Upcoming Arctis minor link bonus breakpoints (+# Talent LV for all talents above Lv 1):**
+- _Current Values_
+  - Arctis minor link ranges: +1 - +15:  → ✔
+  - Divinity level ranges: 1 - 196:  → ✔
+  - Big P bubble level: 63:  → ✔
+- _Arctis +12_
+  - 60 Divinity and 841 Big P: 63 → 841
+  - 61 Divinity and 602 Big P: 63 → 602
+  - 62 Divinity and 467 Big P: 63 → 467
+  - 63 Divinity and 380 Big P: 63 → 380
+  - 64 Divinity and 319 Big P: 63 → 319
+  - 65 Divinity and 275 Big P: 63 → 275
+  - 66 Divinity and 241 Big P: 63 → 241
+- _Arctis +13_
+  - 72 Divinity and 841 Big P: 63 → 841
+  - 73 Divinity and 647 Big P: 63 → 647
+  - 74 Divinity and 525 Big P: 63 → 525
+  - 75 Divinity and 441 Big P: 63 → 441
+  - 76 Divinity and 379 Big P: 63 → 379
+  - 77 Divinity and 332 Big P: 63 → 332
+  - 78 Divinity and 295 Big P: 63 → 295
+- _Arctis +14_
+  - 85 Divinity and 1331 Big P: 63 → 1331
+  - 86 Divinity and 986 Big P: 63 → 986
+  - 87 Divinity and 782 Big P: 63 → 782
+  - 88 Divinity and 648 Big P: 63 → 648
+  - 89 Divinity and 522 Big P: 63 → 522
+  - 90 Divinity and 481 Big P: 63 → 481
+  - 91 Divinity and 425 Big P: 63 → 425
+  - 92 Divinity and 381 Big P: 63 → 381
+- _Arctis +15_
+  - 102 Divinity and 1641 Big P: 63 → 1641
+  - 103 Divinity and 1246 Big P: 63 → 1246
+  - 104 Divinity and 1004 Big P: 63 → 1004
+  - 105 Divinity and 841 Big P: 63 → 841
+  - 106 Divinity and 722 Big P: 63 → 722
+  - 107 Divinity and 633 Big P: 63 → 633
+  - 108 Divinity and 564 Big P: 63 → 564
+  - 109 Divinity and 508 Big P: 63 → 508
+  - 110 Divinity and 462 Big P: 63 → 462
+- _Arctis +16_
+  - 122 Divinity and 3601 Big P: 63 → 3601
+  - 123 Divinity and 2401 Big P: 63 → 2401
+  - 124 Divinity and 1801 Big P: 63 → 1801
+  - 125 Divinity and 1441 Big P: 63 → 1441
+  - 126 Divinity and 1201 Big P: 63 → 1201
+  - 127 Divinity and 1029 Big P: 63 → 1029
+  - 128 Divinity and 901 Big P: 63 → 901
+  - 129 Divinity and 801 Big P: 63 → 801
+  - 130 Divinity and 721 Big P: 63 → 721
+
+
+## Best Sailing tier met: 16/22 Late W7
+**Tier 16 - Amass booty! Collect all artifacts:**
+- _To reach Tier 17_
+  - The Winz Lantern: 3 → 4
+- _To reach Tier 18_
+  - Fun Hippoete: 3 → 4
+  - Chilled Yarn: 3 → 4
+  - Gummy Orb: 3 → 4
+  - Cloud Urn: 3 → 4
+  - Weatherbook: 3 → 4
+  - Crystal Steak: 3 → 4
+  - Trilobite Rock: 3 → 4
+  - Opera Mask: 3 → 4
+  - Socrates: 3 → 4
+  - The Onyx Lantern: 3 → 4
+  - The Shim Lantern: 3 → 4
+- _To reach Tier 19_
+  - Deathskull: 0 → 4
+  - Obsidian: 0 → 4
+  - Pointagon: 0 → 4
+  - Ender Pearl: 0 → 4
+  - Fang of the Gods: 0 → 4
+  - Nomenclature: 0 → 4
+  - Me First Dollar: 0 → 4
+  - Bloodclot: 0 → 4
+
+**Info - Sources of Sailing Speed:**
+- _Total: 6973.9x_
+  - Total Sailing Speed bonus: 6973.9x
+- _Multi Group A: 1.95x_
+  - Anyone Minor Linked to Purrmep: +0.00%: 0 → 1
+  - Smolderin' Plateau- Crawler card: +20/28% Sailing Speed (Passive): 5 → 7
+  - Bosses n Nightmares- Kattlekruk card: +24/42% Sailing Speed (Passive): 4 → 7
+  - Alchemy Bubbles - Boaty Bubble: +74.42/135%: 86 → 10000
+- _Multi Group B: 3.32x_
+  - Goharut Blessing: +232%: 58 → 100
+- _Multi Group C: 4.0x_
+  - Purrmep Blessing: +300%:  → ✔
+- _Multi Group D: 1.0x_
+  - Weekly Ballot: 1.0x/2.01x (Buff is Inactive): 0 → 1
+- _Multi Group E: 48.09x_
+  - Bagur Blessing: +200%: 40 → 100
+  - Sailing : Level 5 10 AD Tablet: +2500.0%: 5 → 7
+  - Stamps - Sailboat Stamp: +235% Sailing Speed: 94 → 160
+  - Level 198 Boat Statue: +979.98%
+  - Meal - Popped Corn: +1,774.340% Sailing Speed: 90 → 180
+  - Vial - Oj Jooce: +117.52%:  → ✔
+  - Rift - Sailing Skill Mastery > 200: +15%:  → ✔
+  - MSA Sailing: +44% (+1% per 10 waves in Worship): 440 → 2100
+  - Star Signs - C. Shanti Minor: +20% if equipped:  → ✔
+- _Multi Group F: 5.6x_
+  - Gem Shop - Davey Jones Training (W5):  → ✔
+  - Legend Talent - Davey Jones Returns: 1.6x bonus to all the same stats that 'Davey Jones Training' gives, check it in W5 Gemshop. Also, -60% Minimum Travel Time:  → ✔
+
+**Info - Artifact Bonuses:**
+- _Safari Island_
+  - Moai Head Get bonuses from all shrines from any map! You must be in same map/world to level them up though. Omnipotent Bonus: All shrines level up +400% faster!: 5 → 7
+  - Maneki Kat +2% coins from all monsters per class level of your highest leveled character. Omnipotent Bonus: The artifact's main bonus is quintupled!: 5 → 7
+  - Ruble Cuble +1% Total Dmg for every 10 items found after 500, as shown at The Slab. Omnipotent Bonus: The artifact's main bonus is quintupled!: 5 → 7
+  - Fauxory Tusk +1% artifact find chance per sailing LV. Omnipotent Bonus: The artifact's main bonus is quintupled!: 5 → 7
+- _Beachy Coast_
+  - Gold Relic All 3d printer samples grow by +2% per day for 40 days. Resets when taking a sample. Bonus shown in 3d Printer. Sovereign Bonus: Samples grow by 5% for 100 days instead!: 4 → 7
+  - Genie Lamp +2% loot value from sailing chests per Sailing Lv. Sovereign Bonus: The artifact's main bonus is quadrupled!: 4 → 7
+  - Silver Ankh Unlocks a new Post Office crate to spend P.O. boxes on! Omnipotent Bonus: 90% chance for +1 box when completing post office orders!: 5 → 7
+- _Isolated Woods_
+  - Emerald Relic Convert treasures into gold bars! Go see Blobby G, the goldbar blobulyte, on the docks for info. Sovereign Bonus: Get 1.90x more gold bars from converting!: 4 → 7
+  - Fun Hippoete +6% total dmg per power of 10 Construction Build Rate. Eldritch Bonus: The artifact's main bonus is tripled!: 3 → 7
+- _Rocky Peaks_
+  - Arrowhead Enables you to manage which chest rarities your captains deliver! Helps declutter your loot pile. Omnipotent Bonus: 1.90x higher chance to get rare chests!: 5 → 7
+  - 10 AD Tablet +4% Sailing Speed for every 10 items found after 500, as shown at The Slab. Omnipotent Bonus: The artifact's main bonus is quintupled!: 5 → 7
+  - Ashen Urn +1% Divinity gain per class level of your highest leveled character, up to Lv 200. Sovereign Bonus: Applies up to character level 800 instead!: 4 → 7
+- _Stormy North_
+  - Amberite The lab bonus 'No Bubble Left Behind' affects +1 more bubbles! Omnipotent Bonus: Affects +4 additional bubbles per day!: 5 → 7
+  - Triagulon +15% cooking speed per power of 10 Turkey owned. Sovereign Bonus: The artifact's main bonus is quadrupled!: 4 → 7
+  - Billcye Tri Unlocks a new Post Office crate to spend P.O. boxes on! Omnipotent Bonus: 90% chance for +1 box when completing post office orders!: 5 → 7
+- _Snowy South_
+  - Frost Relic +30% Efficiency for all skills in World 1, World 2, and World 3! Omnipotent Bonus: The artifact's main bonus is quintupled!: 5 → 7
+  - Chilled Yarn All the Sigils in alchemy give 2x their displayed bonus. Ancient will give 3x, not 4x, just FYI Eldritch Bonus: The artifact's main bonus is tripled!: 3 → 7
+- _Toxic Bay Inc_
+  - Causticolumn +10 Max Level for all cooking meals. Jade plates here we come! Sovereign Bonus: The artifact's main bonus is quadrupled!: 4 → 7
+  - Jade Rock +3% Divinity for every 10 items found after 500, as shown at The Slab. Sovereign Bonus: The artifact's main bonus is quadrupled!: 4 → 7
+- _Candied Island_
+  - Dreamcatcher Your loot pile can hold +2 more sailing chests at once! What a dream situation! Eldritch Bonus: The artifact's main bonus is tripled!: 3 → 7
+  - Gummy Orb +15% bits for every 10 items found after 500, as shown at The Slab. Eldritch Bonus: The artifact's main bonus is tripled!: 3 → 7
+- _Fungi Meadows_
+  - Fury Relic +25 Max Talent Book LV at the library. Sovereign Bonus: The artifact's main bonus is quadrupled!: 4 → 7
+- _Cloudy Quay_
+  - Cloud Urn Unlocks a new Post Office crate to spend P.O. boxes on! Eldritch Bonus: 50% chance for +1 box when completing post office orders!: 3 → 7
+  - Weatherbook +10% bits gained in the Gaming Garden per gaming lv. Eldritch Bonus: The artifact's main bonus is tripled!: 3 → 7
+- _Dungeon Cove_
+  - Giants Eye +25% Shiny Mob breed chance per day. Stacks until successfully breeding a shiny! Eldritch Bonus: The artifact's main bonus is tripled!: 3 → 7
+- _Crystal Enclave_
+  - Crystal Steak +2% total damage per 100 main stat, STR AGI WIS or LUK based on your class. Eldritch Bonus: The artifact's main bonus is tripled!: 3 → 7
+- _Petulent Garage_
+  - Trilobite Rock +25% multikill per damage tier. Eldritch Bonus: The artifact's main bonus is tripled!: 3 → 7
+- _Isle of Note_
+  - Opera Mask +1% total damage per power of 10 gold bars owned in sailing. Eldritch Bonus: The artifact's main bonus is tripled!: 3 → 7
+  - Socrates +10% all stats. STR, AGI, WIS and LUK. Eldritch Bonus: The artifact's main bonus is tripled!: 3 → 7
+- _The Edge_
+  - The True Lantern +15% total dmg per power of 10 Particles owned in atom collider. Sovereign Bonus: The artifact's main bonus is quadrupled!: 4 → 7
+  - The Onyx Lantern Onyx Statues now give 2.30x their bonus, instead of just 2.0x! Eldritch Bonus: The artifact's main bonus is tripled!: 3 → 7
+  - The Shim Lantern Shimmer bonuses from World 2 Islands give 2x their bonus! Further boosts to this are 3x, 4x, etc Eldritch Bonus: The artifact's main bonus is tripled!: 3 → 7
+  - The Winz Lantern All Winner Bonuses from Summoning are 1.25x Bigger! Eldritch Bonus: The artifact's main bonus is tripled!: 3 → 7
+- _World's End_
+  - Deathskull Gives +1 Gallery Slots for Trophies in World 7! Undiscovered Bonus:: 0 → 7
+  - Obsidian +1 Legend Talent PTS to spend at Whallamus in World 7! Undiscovered Bonus:: 0 → 7
+  - Pointagon All Chapter Lore bonuses in Spelunking are 1.30x Bigger! Undiscovered Bonus:: 0 → 7
+  - Ender Pearl +1% Research AFK gains rate! Undiscovered Bonus:: 0 → 7
+- _The Maw_
+  - Fang of the Gods +1 Research PTS to spend on buying Research Grid upgrades in World 7! Undiscovered Bonus:: 0 → 7
+  - Nomenclature All damage dealt in Mr. Minehead's Depth Charge is 1.50x bigger! Undiscovered Bonus:: 0 → 7
+  - Me First Dollar You earn 2.00x more Bucks from the Sushi Station! Undiscovered Bonus:: 0 → 7
+  - Bloodclot All damage dealt during Jelly Operations is 1.10x bigger Undiscovered Bonus:: 0 → 7
+
+
+## Gaming Information
+**Info - Snail Ranks:**
+- _General_
+  - Current Snail Rank: 12: 12 → 49
+  - Envelopes owned: 6
+  - 6 Trebel Note stacks for a bonus of 1.24x: 6 → ∞
+- _Current Rank 12 Info_
+  - Step 1: Encourage the snail 0 times. Game will display 51.62% success, 19.67% reset chance at 0 encourages.:  → ✔
+  - Step 2: Choose a safety level. 90.0% safety = 3 unspent mail:  → ✔
+  - Step 2: Choose a safety level. 95.0% safety = 12 unspent mail: 6 → 12
+  - Step 2: Choose a safety level. 99.0% safety = 21 unspent mail: 6 → 21
+- _Relevant Encouragement Info (for resets or advancement)_
+  - Previous Rank 10: Encourage the snail 0 times. Game will display 60.41% success, 18.28% reset chance at 0 encourages.:  → ✔
+  - Previous Rank 11: Encourage the snail 0 times. Game will display 55.95% success, 19.00% reset chance at 0 encourages.:  → ✔
+  - Current Rank 12: Encourage the snail 0 times. Game will display 51.62% success, 19.67% reset chance at 0 encourages.:  → ✔
+  - Future Rank 13: Encourage the snail 0 times. Game will display 47.38% success, 20.29% reset chance at 0 encourages.:  → ✔
+  - Future Rank 14: Encourage the snail 0 times. Game will display 43.24% success, 20.87% reset chance at 0 encourages.:  → ✔
+  - Future Rank 15: Encourage the snail 0 times. Game will display 39.19% success, 21.42% reset chance at 0 encourages.:  → ✔
+  - Future Rank 16: Encourage the snail 0 times. Game will display 35.21% success, 21.94% reset chance at 0 encourages.:  → ✔
+  - Future Rank 17: Encourage the snail 0 times. Game will display 31.31% success, 22.42% reset chance at 0 encourages.:  → ✔
+  - Future Rank 18: Encourage the snail 5 times. Game will display 32.51% success, 20.03% reset chance at 5 encourages.: 0 → 5
+  - Future Rank 19: Encourage the snail 12 times. Game will display 32.14% success, 17.66% reset chance at 12 encourages.: 0 → 12
+  - Future Rank 20: Encourage the snail 0 times. Game will display 19.97% success, 23.75% reset chance at 0 encourages.:  → ✔
+  - Future Rank 21: Encourage the snail 1 times. Game will display 16.99% success, 23.46% reset chance at 1 encourages.: 0 → 1
+  - Future Rank 22: Encourage the snail 16 times. Game will display 18.13% success, 17.36% reset chance at 16 encourages.: 0 → 16
+  - Future Rank 23: Encourage the snail 41 times. Game will display 15.35% success, 13.31% reset chance at 41 encourages.: 0 → 41
+  - Future Rank 24: Encourage the snail 86 times. Game will display 10.36% success, 10.59% reset chance at 86 encourages.: 0 → 86
+
+
+## Villager Information
+**Info - Level 15 Polonai, The Explorer:**
+- _Villager Stats_
+  - Polonai, The Explorer level for all implemented unlocks: 15 → 20
+  - Next level progress: 29.9% → 100%
+  - Opals Invested: 51 → 
+- _Cavern Unlock Status_
+  - Discover Cavern #16: Fountain: 15 → 16
+  - Discover Cavern #17: Trench: 15 → 17
+  - Discover Cavern #18: The Cove: 15 → 18
+  - Discover Cavern #19: Bruh: 15 → 19
+  - Discover Cavern #20: Bruh: 15 → 20
+
+**Info - Level 27 Kaipu, The Engineer:**
+- _Villager Stats_
+  - Kaipu, The Engineer level for all implemented unlocks: 27 → 32
+  - Next level progress: 2.1% → 100%
+  - Opals Invested: 10 → 
+  - Total Schematics unlocked by leveling Kaipu: 87 → 105
+  - Total Schematics purchased: 48 → 105
+- _Unpurchased Schematics_
+  - Schematic #27 - RNG Oxidizing Layer: When you Clean the Bell and FAIL to get a new Improvement Method, the success chance for next time goes up by 1.25x. This happens every fail, and resets when you finally succeed!: 0 → 1
+  - Schematic #30 - Domino Effect: Strings give +20% more per string plucked during a strum... let me explain. Imagine you have 5 strings, this would mean the final string you pluck would be worth DOUBLE!: 0 → 1
+  - Schematic #35 - Triple Tap Tinkle: Ringing the Bell now has another +30% chance of giving +2 LV to a bonus instead of just +1 LV. Also, there's a new +20% chance of giving +3 LV instead of +2 or +1!: 0 → 1
+  - Schematic #36 - First Try, I swear!: If you throw the LAST bravery sword first, and it kills the monster, you get a +10% Sword Max DMG bonus for the rest of the story. If it doesn't kill, this bonus resets back to 0%: 0 → 1
+  - Schematic #37 - Amplifier Stackin': You now get an additional +0.50x Multiplier at the Dawg Den for every 10 total charge across all amplifiers!: 0 → 1
+  - Schematic #38 - Geez String: Permanently unlocks a new String Type for the Harp! You can level it up just like any other string, getting +1 EXP per 100% Harp Power!: 0 → 1
+  - Schematic #40 - Fractalfly Trickledown: +15% All Skill Efficiency, and +10% All Skill EXP gain per Undying Hive Layer you've destroyed!: 0 → 1
+  - Schematic #42 - Reroll Keeper: Each unused reroll you have in a Bravery Story gives +10% Sword Max DMG. So don't be all loosey goosey with those rerolls!: 0 → 1
+  - Schematic #45 - Gloomie Lootie: +5% Drop Rate for each Colony of Gloomie Mushrooms defeated! Drop rate here as in like, the one for stuff outside of the Caverns.: 0 → 1
+  - Schematic #46 - Variety Effect: Strings give +30% more for each unique string type on your harp... I see you currently have $ different strings on your harp, so your strings are all worth #% more!: 0 → 1
+  - Schematic #47 - Gloomie Expie: +25% Class EXP gain for each Colony of Gloomie Mushrooms defeated!: 0 → 1
+  - Schematic #48 - Gloomie Opie: +10% Villager EXP gain for each Colony of Gloomie Mushrooms successfully romanced... or defeated, whichever is higher.: 0 → 1
+  - Schematic #49 - Noise Reduction Therapy: Gives you a multiplicative 1.20x Stealth bonus for all ninjas for every Power of 10 Quaver Notes you have.: 0 → 1
+  - Schematic #50 - Gloomie Mulch: Gloomie mushrooms respawn +10% faster! In fact, ALL monsters across all the worlds of IdleOn respawn +10% faster!: 0 → 1
+  - Schematic #52 - Multitudinal Harp: Adds +9999 more strings to the Harp! Haha nah just +1 string, figured I'd keep you on your toes! If I tricked you, you must go pluck the F string.: 0 → 1
+  - Schematic #53 - 7rth Barckot?!: Adds another bucket at the Well! You DO want more buckets, right?: 0 → 1
+  - Schematic #54 - White Amplifier: Adds a new Amplifier stone to interact with at the Dawg Den!: 0 → 1
+  - Schematic #55 - Aye String: Permanently unlocks a new String Type for the Harp! You can level it up just like any other string!: 0 → 1
+  - Schematic #56 - Last Bucket!: Adds another bucket at the Well! And it's the last one too, I hope your bucket lust is satiated!: 0 → 1
+  - Schematic #65 - Rock Smart: After much thought, this schematic has decided to give +20% Monument AFK gain, and +2 Starting Attempts for the Wisdom Story per POW 10 Wisdom Monument Hours.: 0 → 1
+  - Schematic #66 - Sumptuous Harp: Adds +1 more string to the Harp... all these strings really remind me of string cheese, I used to love it!: 0 → 1
+  - Schematic #69 - Bishop Gambit: Unlocks the Bishop challenge in the Gambit cavern.: 0 → 1
+  - Schematic #70 - Collect 'Em All: Gives a 1.02x chance to find a new collectible for every digit of all the rupies you own.: 0 → 1
+  - Schematic #71 - Max Monument Rewards: Monument Reward Multi now increases at the normal rate of +100% daily for 4 full days! Before this upgrade, it was only 2 days...: 0 → 1
+  - Schematic #72 - Cutting Edge Research: Bolaia now get a massive +10% Study Rate per LV, instead of the previous +7% per LV!: 0 → 1
+  - Schematic #74 - Big Jar Mach V: Upgrades the main jar, doubling the base value of every rupie you find AGAIN! If 2 red rupies gave you 4 before, now it's 8!!!: 0 → 1
+  - Schematic #75 - The Sicilian: +10% Total Gambit Score: 0 → 1
+  - Schematic #76 - Light Speed: Every POW 10 white rupies you own increases the production rate of jars by +10%: 0 → 1
+  - Schematic #77 - All This Ringing in my Ears: When Ringing the Bell, there is now a 25% chance to get 2x more LVs than you otherwise would have gotten!: 0 → 1
+  - Schematic #78 - Big Jar Mach VI: Upgrades the main jar, allowing you to produce 3 jar types at once!: 0 → 1
+  - Schematic #79 - Castle Gambit: Unlocks the Castle challenge in the Gambit cavern.: 0 → 1
+  - Schematic #80 - Dark Amplifier: Adds a new Amplifier stone to interact with at the Dawg Den!: 0 → 1
+  - Schematic #81 - Dark Luck: Every POW 10 dark rupies you own increases the chance of enchanting collectibles from the Enchanted Jar by 1.10x: 0 → 1
+  - Schematic #82 - Sanctum of LOOT: +20% Drop Rate for each Sanctum of Ancient Golems you've cleared!: 0 → 1
+  - Schematic #83 - Big Jar Mach VII: Upgrades the main jar, reducing the production amount required to make jars by 30% so you can make them faster!: 0 → 1
+  - Schematic #84 - 9th Bucket!: Adds another bucket at the Well! Yea apparently there were a few more of these left!: 0 → 1
+  - Schematic #85 - Advanced Collection: You can now find new collectible types from jars, found in the new 2nd page of your collection! Go collect 'em all!: 0 → 1
+  - Schematic #86 - Roaring Flame: +25% chance to get DOUBLE the Torches from Ancient Golems when picking them up!: 0 → 1
+  - Schematic #87 - Sanctum of EXP: +40% Class EXP for each Sanctum of Ancient Golems you've cleared!: 0 → 1
+  - Schematic #88 - Noob Gambit: Unlocks the Noob challenge in the Gambit cavern.: 0 → 1
+  - Schematic #89 - Bucket Finale!: Adds another bucket at the Well! And yea this one is actually the last one, I don't think an 11th would fit on screen!: 0 → 1
+  - Schematic #90 - Big Jar Mach VIII: Upgrades the main jar, doubling the base value of every rupie you find! This does not stack with the other ones... just kidding it totally does! ANOTHER 2x RUPIES!!!: 0 → 1
+  - Schematic #91 - Billion Dollar Grant: Bolaia now get a sumptuous +15% Study Rate per LV, instead of the previous +10% per LV!: 0 → 1
+  - Schematic #92 - Sanctum of DMG: +100% Total Damage for each Sanctum of Ancient Golems you've cleared!: 0 → 1
+  - Schematic #93 - Triple Decker Extender: All coinstacks at The Fountain can stack +3 coins higher than before!: 0 → 1
+  - Schematic #94 - Trench ~ Coin Synergy: Boosts the value of all coin types, also called Currencies, by 1.10x per Trench Depth you've cast!: 0 → 1
+  - Schematic #95 - Trench Trickledown: +15% All Skill Efficiency, and +10% All Skill EXP gain per Bottomless Trench Depth you've cast down to!: 0 → 1
+  - Schematic #96 - Size DOES Matter: When collecting a coinstack at The Fountain, you get +10% MULTI per stack height. Example:If a stack was 5 coins high, they'd all be worth 1.50x more!!!: 0 → 1
+  - Schematic #97 - Monument Mogmaxing: Monument Reward Multi now increases at the normal rate of +100% daily for 6 full days! Before this upgrade, it was only 4 days...: 0 → 1
+  - Schematic #98 - 2nd Billion Dollar Grant: Bolaia now get a brilliant +20% Study Rate per LV, instead of the previous +15% per LV!: 0 → 1
+  - Schematic #99 - Glunko Conglomeration: Crystal Glunko monsters in Cavern 18 now respawn 25% faster!: 0 → 1
+  - Schematic #100 - More Goo: Whenever you pick up shapes dropped by Crystal Glunko monsters, there's a 10% chance to get DOUBLE the amount!: 0 → 1
+  - Schematic #101 - Justin Opal: Its 'just an' Opal. A single opal.: 0 → 1
+  - Schematic #102 - Even More Goo: Boosts your Double Shape chance from 10% up to 20%: 0 → 1
+  - Schematic #103 - Anotha One: Gives you a 2nd Golden Bucket, which fills faster as described by the 'Golden Bucket Boost' upgrade at Cavern 16's Fountain: 0 → 1
+  - Schematic #104 - Increasingly More Goo: Boosts your Double Shape chance from 20% up to 30%: 0 → 1
+  - Schematic #105 - Rift Guy: Hey bet you weren't expecting to see me here, huh? Well, that's just how it goes with me, it's in my blood. It's how I roll. Go ahead, create me. Or don't, I'll keep being me.: 0 → 1
+
+**Info - Level 33 Cosmos, The Conjuror:**
+- _Villager Stats_
+  - Cosmos, The Conjuror level for all implemented unlocks: 33 → 66
+  - Next level progress: 99.5% → 100%
+  - Opals Invested: 10 → 
+  - Up to 12 Conjuror Pts can be purchased from the Gem Shop: 0 → 12
+  - You have 11 unspent Conjuror Pts!: 22 → 33
+- _Hole Majik Stats_
+  - Monumental Vibes: All of your Monument Bonuses are 1.25/2.0x higher! 9 out of 10 monument enjoyers recommend this bonus!: 1 → 4
+  - String is Strung: Adds 3/5 more string to your harp, cluck it with pride! Err, pluck it. I'm not a chicken that was just a typo!!: 3 → 5
+  - Wishy Washy: +30/90% chance to get an additional Wish every day at the Lamp!: 1 → 3
+  - Rupies Everywhere: Increases the chance for jars to have multiple rupies by +35/175%: 1 → 5
+- _Village Majik Stats_
+  - Opal Enthusiasm: Every 10th opal invested in a villager boosts their own exp gain by +150%:  → ✔
+  - Contented Creator: +1/4% villager exp gain per schematic created.: 1 → 4
+  - Cosmo, Enhance!: You can now enhance conjuror bonuses! Also, uh, +10/30% villager exp gain, why not?: 1 → 3
+  - Lengthmeister: All measurement bonuses are 1.25/2.0x higher! Inchredible! Meterrific! Footastic! Yards!!!!: 1 → 4
+  - Study All Nighter: +20/100% Study Rate for Bolaia!: 1 → 5
+  - Equal Spread: +2/8% villager exp per 5 opals invested in the villager with the LEAST opals!: 1 → 4
+- _IdleOn Majik Stats_
+  - Pocket Divinity: 30% All Stats:  → ✔
+  - Beeg Beeg Forge: Increase the forge capacity by 3/243x: 1 → 5
+  - Resource Bursting: Increase the max Multi-Ore by 100/300% but not just for ore... for ALL resources! Multi-fish, Multi-everything!: 1 → 3
+  - Voter Integrity: Get +6/30% Ballot Box bonus multiplier! This way you can be even MORE emotionally invested in the vote outcome!: 1 → 5
+  - Weapon Relevancy: The effect Weapon Power has on DMG is 75/300% higher.: 1 → 4
+  - Equinox Maxim: Increases the Equinox Bar Fill Rate by a multiplicative +0/60%: 0 → 5
+
+**Info - Level 16 Minau, The Measurer:**
+- _Villager Stats_
+  - Minau, The Measurer level for all implemented unlocks: 16 → 17
+  - Next level progress: 18.4% → 100%
+  - Opals Invested: 10 → 
+- _Measurement Stats_
+  - Level 27 Base: +11.96% Villager Exp Gain x3.830 (31,055 Tome Score) Total: +45.80%: 21.26% 25% at level 34 with bonus +14.06% → 100%
+  - Level 3 Base: +8% Bravery Sword Max Dmg x3.293 (25,797 All Skill Lv) Total: +24.70%: Linear → ∞
+  - Level 0 Base: +0% Bell Ring & Ping Rate x3.735 (1,507 Deathnote Pts) Total: +0.00%: Linear → ∞
+  - Level 1 Base: +8% Harp Note Gain x3.205 (1,503 Slab Items) Total: +24.04%: Linear → ∞
+  - Level 0 Base: +0% Daily Lamp Wishes x2.921 (125 Crops Found) Total: +0.00%: 0.00% 10% at level 12 with bonus +10% → 100%
+  - Level 0 Base: +0% Bucket Fill Rate x3.554 (5.314e+22 Highest Dmg) Total: +0.00%: Linear → ∞
+  - Level 0 Base: +0% Harp String Exp x5.240 (8,923 Account Lv) Total: +0.00%: Linear → ∞
+  - Level 0 Base: +0% Villager Exp Gain x3.205 (1,503 Slab Items) Total: +0.00%: 0.00% 10% at level 12 with bonus +7.5% → 100%
+  - Level 0 Base: +0% Harp Note Gain x3.830 (31,055 Tome Score) Total: +0.00%: Linear → ∞
+  - Level 0 Base: +0% Multikill Per Tier x2.895 (671.26M Gloomie Kills) Total: +0.00%: 0.00% 10% at level 12 with bonus +5% → 100%
+  - Level 0 Base: +0% Rupie Value x1.987 (32 Studies Done) Total: +0.00%: Linear → ∞
+  - Level 0 Base: +0% Monument Afk Rate x3.293 (25,797 All Skill Lv) Total: +0.00%: 0.00% 10% at level 12 with bonus +0.62% → 100%
+  - Level 0 Base: +0% Jar Produce Spd x5.240 (8,923 Account Lv) Total: +0.00%: 0.00% 10% at level 12 with bonus +3.75% → 100%
+  - Level 0 Base: +0% Gambit Points x3.735 (1,507 Deathnote Pts) Total: +0.00%: 0.00% 10% at level 12 with bonus +1.25% → 100%
+  - Level 0 Base: +0% Rupie Value x3.554 (5.314e+22 Highest Dmg) Total: +0.00%: Linear → ∞
+  - Level 0 Base: +0% Drop Rate x2.375 (671.51M Golem Kills) Total: +0.00%: 0.00% 10% at level 12 with bonus +6.25% → 100%
+  - Level 0 Base: +0% Fountain Coins Value x3.205 (1,503 Slab Items) Total: +0.00%: 0.00% 10% at level 12 with bonus +1.25% → 100%
+
+**Info - Level 69 Bolaia, The Librarian:**
+- _Villager Stats_
+  - Bolaia, The Librarian level for all implemented unlocks: 69 → 
+  - Next level progress: 38.2% → 100%
+  - Opals Invested: 10 → 
+- _Study Bonuses_
+  - Total Studies: 32
+  - The Well: You only lose 25% sediment when bar expanding instead of 50% Also, +20% Bucket Fill Rate per Bar Expansion No base, +10 per level: 2 → ∞
+  - Motherlode: Every layer destroyed lowers the resources needed to destroy other skilling caverns by 4% No base, +2 per level: 2 → ∞
+  - The Den: Defeating the Golden Hound gives a 1.1x score multi and spawns another Golden Hound! No base, +0.05 per level: 2 → ∞
+  - Bravery Monument: Minimum DMG is at least 18% of Max, and you now skip trivial fights! 12 base, +3 per level, capped at 32%: 2 → 7
+  - The Bell: Every 20th Bell Ring gives a random bonus +40 LVs. Biiig Ring baby! No base, +20 per level: 2 → ∞
+  - The Harp: All strings give 2x EXP, and have a 1% chance of getting a massive 2100x EXP multi No base, +100 per level: 21 → ∞
+  - The Lamp: Get 0 more lamp wishes every day. No, you can't wish to change this! No base, +1 per level: 0 → ∞
+  - The Hive: Every hive harvested lowers the resources needed to destroy other skilling caverns by 0% No base, +5 per level: 0 → ∞
+  - Grotto: Each Gloomie kill counts for 1.0x more toward challenging the Monarch No base, +0.01 per level: 0 → ∞
+  - Justice Monument: Justice Reward Multi goes up 100% every day for +14 more days! Also, 1.0x chance for opal reward! 50 base, +50 per level: 0 → ∞
+  - The Jar: Double click to choose a collectible to be most likely enchanted! Also, 1.0x Enchantment Chance! No base, +0.25 per level: 0 → ∞
+  - Evertree: Every trunk whittled lowers the resources needed to destroy other skilling caverns by 0% No base, +5 per level: 0 → ∞
+  - Wisdom Monument: If you end a round with no instamatches, you get one! Also, start with 0 more attempts! No base, +1 per level: 0 → ∞
+  - Gambit: +0% Total Gambit Points. Also, 50% chance to not use up your daily Gambit attempt when starting a Gambit! No base, +5 per level: 0 → ∞
+  - The Temple: There is an extra +30% chance to get double torches when picking them up! No base, +30 per level: 1 → ∞
+  - Fountain: You can Marbleize upgrades more than once! Also, 1.0x higher Marble production! No base, +0.05 per level: 0 → ∞
+  - Trench: Every depth cast lowers the resources needed to destroy other skilling caverns by 0% No base, +3 per level: 0 → ∞
+  - The Cove: The first 0 upgrades each day in The Cove are 15% cheaper No base, +1 per level: 0 → ∞
+- _Study Speed_
+  - Total Base: 107/hr per level: 7 → 15
+- _Base_
+  - Base study speed: 100 + 5/hr per level:  → ✔
+  - Schematic #63 - Peer Reviewed Books: Bolaia now get +7% Study Rate per LV, instead of the previous +5% per LV!:  → ✔
+  - Schematic #72 - Cutting Edge Research: Bolaia now get a massive +10% Study Rate per LV, instead of the previous +7% per LV!: 0 → 1
+  - Schematic #91 - Billion Dollar Grant: Bolaia now get a sumptuous +15% Study Rate per LV, instead of the previous +10% per LV!: 0 → 1
+- _Multi Group I_
+  - Cavern 11- The Jar - Rosemerald: 1x Faster study rate for villager Bolaia 0.1 per level: 0 → ∞
+  - Villager Cosmos Majik - Study All Nighter: +20/100% Study Rate for Bolaia!: 1 → 5
+  - Stamps - Unlock Study Hall Stamp: 0 → 1
+
+
+## The Shallow Caverns biome
+**Info - Cavern 1- The Well:**
+- _Cavern Stats_
+  - Objective- Use buckets to collect Sediment
+  - Total Opals Found: 5
+  - Next Opal trade: 41.98K Gravel: 100.0+% → 100%
+- _Bucket Stats_
+  - Bucket 1: Collecting Mythril
+  - Bucket 2: Collecting Gravel
+  - Bucket 3: Collecting Mythril
+  - Bucket 4: Collecting Gravel
+  - Bucket 5: Collecting Mythril
+  - Bucket 6: Collecting Gravel
+  - Unlock Bucket 7 by purchasing Schematic #53 - 7rth Barckot?!
+  - Unlock Bucket 8 by purchasing Schematic #56 - Last Bucket!
+  - Unlock Bucket 9 by purchasing Schematic #84 - 9th Bucket!
+  - Unlock Bucket 10 by purchasing Schematic #89 - Bucket Finale!
+- _Sediment Stats_
+  - Expand Full Bars: On
+  - Total expansions: 88 Total bonus: 1,760%
+  - Gravel: 31 expansions 21,184,070 owned 28,762,659 to expand: 73.7% → 100%
+  - Goldust: 11 expansions 3,536 owned 12,975 to expand: 27.3% → 100%
+  - Redstone: 23 expansions 1,807,340 owned 6,733,645 to expand: 26.8% → 100%
+  - Mythril: 23 expansions 60,149,070 owned 102,126,947 to expand: 58.9% → 100%
+  - Clear the rock layer to discover Cobaltine!: 0% → 100%
+  - Clear the rock layer to discover Brunite!: 0% → 100%
+  - Clear the rock layer to discover Freezium!: 0% → 100%
+  - Clear the rock layer to discover Sweetium!: 0% → 100%
+  - Clear the rock layer to discover Rad Coral!: 0% → 100%
+  - Clear the rock layer to discover Hyper Coral!: 0% → 100%
+
+**Info - Cavern 2- Motherlode:**
+- _Cavern Stats_
+  - Objective- Use your characters to collect Ore while Mining and break Layers to collect Opals
+  - Total Opals Found: 7
+- _Layer Stats_
+  - Layer 8 Mining Efficiency Required: 551.0K
+  - Resource Divisor from Amethyst Heartstone Collectible + Bolaia Studies: 1.280
+  - Ore remaining to break Layer 8: 84.9K: 0.9% → 100%
+
+**Info - Cavern 3- The Den:**
+- _Cavern Stats_
+  - Objective- Fight increasingly difficult Dawgs, using Amplifiers to increase score
+  - Total Opals Found: 6
+  - High Score: 37,739 Next Opal: 50,028: 75.4% → 100%
+- _Amplifier Stats_
+  - Bigger Bite: Hounds have higher base attack
+  - Elusive Instinct: Hounds require additional Accuracy
+  - Canine Recovery: Hounds regenerate HP
+  - Bigger Bow Wow: Chance to spawn BIG Hounds with additional HP and DMG
+  - Doggo EMP Effect: Player's attacks cost higher MP
+  - Cursed Howl: Hounds have a chance to cause more Fear
+  - Unlock Amplifier 7 by purchasing Schematic #54 - White Amplifier
+  - Unlock Amplifier 8 by purchasing Schematic #80 - Dark Amplifier
+
+**Info - Cavern 4- Bravery Monument:**
+- _Cavern Stats_
+  - Objective- AFK here to gain Monument Hours that empower your Attacks within the Story minigame
+  - Total Opals Found: 2
+  - Chance for next Opal: 25.00%
+- _Layer Stats_
+  - Monument Hours: 118
+  - 1 hour bonus: Story Minigame unlocked with 3 Swords:  → ✔
+  - 80 hour bonus: +2 additional Swords:  → ✔
+  - 300 hour bonus: You can Re-Throw 5 swords per story: 118 → 300
+  - 750 hour bonus: +1 additional Sword: 118 → 750
+  - 2,000 hour bonus: You get 1 Retelling per story: 118 → 2000
+  - 5,000 hour bonus: +1 additional Sword: 118 → 5000
+  - 10,000 hour bonus: +10 Re-Throws per story: 118 → 10000
+  - 24,000 hour bonus: +1 additional Sword: 118 → 24000
+- _Sword Stats_
+  - Total Swords: 5/8: 5 → 8
+  - Per Sword: 22 to 268 All Swords: 110 to 1,340 'Average' fight: 615
+  - 0/15 Sword Rethrows per Fight: 0 → 15
+  - 0/1 Retellings per Story attempt: 0 → 1
+- _Bonuses Stats_
+  - Villager Cosmos Majik - Monumental Vibes: All of your Monument Bonuses are 1.25/2.0x higher! 9 out of 10 monument enjoyers recommend this bonus!: 1 → 4
+  - Level 4: +10.00% Mining Efficiency +2% per level before multis: Linear → ∞
+  - Level 7: 1.350x Bucket Fill Rate +0.04x per level before multis: Linear → ∞
+  - Level 21: 3.625x Cooking Speed +0.10x per level before multis: Linear → ∞
+  - Level 0: +0.00% EXP Gain for Villagers +1% per level before multis: Linear → ∞
+  - Level 0: 1.000x Gaming Bits Gain +0.08x per level before multis: Linear → ∞
+  - Level 0: +0.00% Chance for Bravery Opals +2% per level before multis: Linear → ∞
+  - Level 0: +0.00% DMG for all Characters +1% per level before multis: Linear → ∞
+  - Level 0: 1.000x Bell Ring & Ping Rate +0.01x per level before multis: Linear → ∞
+  - Level 0: +0.00% All Monument AFK Gain 0.00/50 max from Levels: 0.00% → 100%
+  - Level 0: 1.000x Bravery Bonuses Multi 0.00/250 max from Levels: 0.00% → 100%
+
+**Info - Cavern 5- The Bell:**
+- _Cavern Stats_
+  - Objective- Passively build up Charge in 1 of 4 different categories at a time for various Bonuses
+  - Total Opals Found: 6
+  - Current Ping charge: 0.26K Next Opal: 4.54K: 5.77% → 100%
+- _Ring Stats_
+  - Total Rings: 155
+  - Total Bonus levels: 304 Avg per ring: 1.9613
+  - +520.00% Bucket Fill Rate: 52 → ∞
+  - +33.00% All Villager Exp: 66 → ∞
+  - +360.00% Harp Note Gains: 36 → ∞
+  - +21.00% Daily Lamp Wishes: 70 → ∞
+  - +12.50% Extra Rupie Chance: 25 → ∞
+  - +110.00% Double Torch Chance: 55 → ∞
+- _Improvement Stats_
+  - Total Improvements: 475 (19 stacks) Total Bonus: 6.1x Next stack progress: 0 → 25
+  - +11,620% Bell Ring/hr: 190 → ∞
+  - +6,483% Bell Clean/hr: 53 → ∞
+  - +12,917% Bell Ring/hr: 132 → ∞
+  - +3,975% Bell Ping/hr: 25 → ∞
+  - +11,009% Bell Ring/hr: 75 → ∞
+  - +0% Bell Ring/hr: 0 → ∞
+
+
+## The Glowshroom Tunnels biome
+**Info - Cavern 6- The Harp:**
+- _Cavern Stats_
+  - Objective- Spend passively generated Harp Power to collect Notes
+  - Total Opals Found: 5
+- _String Stats: 7/11 unlocked_
+  - Villager Cosmos Majik - String is Strung: Adds 3/5 more string to your harp, cluck it with pride! Err, pluck it. I'm not a chicken that was just a typo!!: 3 → 5
+  - Schematic #20 - Loaded Harp: Adds +1 more string to the Harp, ready to be strummed until the end of (the) time (signature)!:  → ✔
+  - Schematic #29 - Packed Harp: Adds +1 more string to the Harp, you'll find it right next to all your other strings!:  → ✔
+  - Schematic #41 - Hefty Harp: Adds +1 more string to the Harp, it even makes sound when strummed! The other ones do too, but like, this one does too! Just incase you were worried it wouldn't.:  → ✔
+  - Schematic #52 - Multitudinal Harp: Adds +9999 more strings to the Harp! Haha nah just +1 string, figured I'd keep you on your toes! If I tricked you, you must go pluck the F string.: 0 → 1
+  - Schematic #66 - Sumptuous Harp: Adds +1 more string to the Harp... all these strings really remind me of string cheese, I used to love it!: 0 → 1
+- _Chord Stats: 4/7 unlocked_
+  - Current Harp Power: 7.17K
+  - Level 73 C chord Strum Effect: Generate the tuned Note LV Bonus: Harp Note Gain: 73 → ∞
+  - Level 60 D chord Strum Effect: Chance for an Opal LV Bonus: Harp Note Gain: 60 → ∞
+  - Level 57 E chord Strum Effect: Nothing LV Bonus: Harp Power/hr: 57 → ∞
+  - Level 1 F chord Strum Effect: Generate the tuned Note and both nearby Notes LV Bonus: Harp Note Gain: 1 → ∞
+  - Unlock G chord by purchasing Schematic #38 - Geez String: 0 → ∞
+  - Unlock A chord by purchasing Schematic #55 - Aye String: 0 → ∞
+  - Unlock B chord by purchasing Schematic #106 - Bee String: 0 → ∞
+- _Note Stats_
+  - Crotchet Notes: 12.00:  → ∞
+  - Natural Notes: 25.52K:  → ∞
+  - Bass Notes: 331.72M:  → ∞
+  - Treble Notes: 3.53M:  → ∞
+  - Eighth Notes: 5.62M:  → ∞
+  - Quaver Notes: 0.00:  → ∞
+  - Unlock Sharp Notes by trading 4.07M of the previous Note: 0.00M → 4.07M
+  - Unlock (F)Clef Notes by trading 23.07M of the previous Note: 0.00M → 23.07M
+  - Unlock (G)Clef Notes by trading 126.83M of the previous Note: 0.00M → 126.83M
+  - Unlock Sixteenth Notes by trading 681.01M of the previous Note: 0.00M → 681.01M
+
+**Info - Cavern 7- The Lamp:**
+- _Cavern Stats_
+  - Objective- Collect Wishes upon Daily Reset to invest into Wish Types
+  - Total Opals Found: 0
+- _FAQs_
+  - Gold Pocketwatches DO NOT grant Wishes! Silver Pocketwatches do.
+- _Wish Type Stats_
+  - Wishes stored: 39
+  - Level 4 More Wishes: Unlock the next Wish Type: 39 → 25
+  - Level 1 Another Try: Reset investments for Opals, Conjuror PTS, Jar Collectible Enhancements, or Summoning Doublers: 39 → 6
+  - Level 0 1000000 Opals: +1 Opal: 39 → 1
+  - Level 0 Bring Them Back: +12 AFK Hours to any unlocked Monument: 39 → 2
+  - Level 13 World 4 Stuff: +325.0% Cooking Speed, +130.0% Shiny Pet LV Up & Breedability Rate, +104.0% Lab EXP gain: 39 → 3
+  - Level 0 A Moderate Discount: 15% discount on the next Engineer Schematic creation: 39 → 2
+  - Level 0 World 5 Things: +0.0% Sailing Loot Value, +0.0% Bits gain, +0.0% Divinity Pts gain: 39 → 1
+  - Level 0 Infinite Resources: Well, Harp, and Jar cavern resource gain: 39 → 1
+  - Level 0 World 6 Majigers: +0.0% Next Crop chance, +0.0% Stealth for Ninja twins, +0.0% All Essence gain: 39 → 1
+  - Level 0 Knowledge of Future: If I told you what the future was, it wouldn't really be the future anymore would it m'lord? No, you'll have to wait for the future to be the now.: 39 → 999
+  - Level 0 World 7 Watsinames: +0.0% total Spelunking Amber, and maybe a little bit for the future skills...? Granted!: 39 → 3
+  - Level 0 World 8 Stuff: Oh please, World 8? Is this 'World 8' in the room with us right now? M'lord, you waste both our time!: 39 → 999
+
+**Info - Cavern 8- The Hive:**
+- _Cavern Stats_
+  - Objective- Use your characters to collect Bugs while Catching and break Layers to collect Opals
+  - Total Opals Found: 14
+- _Layer Stats_
+  - Layer 15 Catching Efficiency Required: 33.7M
+  - Resource Divisor from Amethyst Heartstone Collectible + Bolaia Studies: 1.280
+  - Bugs remaining to break Layer 15: 10.7M: 50.1% → 100%
+
+**Info - Cavern 9- Grotto:**
+- _Cavern Stats_
+  - Opal Objective- Kill enough Gloomie Mushrooms to summon and defeat a Monarch.
+  - Bonus Objective- Collect Villager Statues from AFK kills.
+  - Total Opals Found: 10
+- _FAQs_
+  - Mushroom HP does NOT increase after defeating a Monarch. The number of kills required and the Monarch's HP will increase.
+  - Statues from Active kills don't have their quantity multiplied by Multikill. Farm them AFK instead. Statues cannot be sampled.
+- _Colony Stats_
+  - Kills before Monarch: 1.03B: 0.00B → 1.03B
+
+**Info - Cavern 10- Justice Monument:**
+- _Cavern Stats_
+  - Objective- AFK here to gain Monument Hours that empower your Rulings within the Story minigame
+  - Total Opals Found: 0
+  - Chance for next Opal: 50.00%
+- _Layer Stats_
+  - Monument Hours: 0
+  - 1 hour bonus: Story Minigame unlocked with Coins: 0 → 1
+  - 80 hour bonus: Start with +1 Mental Health: 0 → 80
+  - 300 hour bonus: You can dismiss 1 case per story: 0 → 300
+  - 750 hour bonus: Start with 1.5x more Coins: 0 → 750
+  - 2,000 hour bonus: +1 Mental Health and Dismissal: 0 → 2000
+  - 5,000 hour bonus: Start with +7 Popularity: 0 → 5000
+  - 10,000 hour bonus: Start with 3x more Coins: 0 → 10000
+  - 24,000 hour bonus: +2 Mental Health and Dismissals: 0 → 24000
+- _Currency Stats_
+  - 1/5 starting Mental Health: 1 → 5
+  - 5/∞ starting Coins: 5 → ∞
+  - 3/10 starting Popularity: 3 → 10
+  - 0/4 starting Dismissals: 0 → 4
+- _Bonuses Stats_
+  - Villager Cosmos Majik - Monumental Vibes: All of your Monument Bonuses are 1.25/2.0x higher! 9 out of 10 monument enjoyers recommend this bonus!: 1 → 4
+  - Level 0: +0.00% Catching Efficiency +2% per level before multis: Linear → ∞
+  - Level 0: 1.000x Harp Note Gain +0.04x per level before multis: Linear → ∞
+  - Level 0: 1.000x Artifact Find Chance 0.00/500 max from Levels: 0.00% → 100%
+  - Level 0: +0.00% EXP Gain for Villagers +1% per level before multis: Linear → ∞
+  - Level 0: 1.000x All Summoning Essence Gain +0.05x per level before multis: Linear → ∞
+  - Level 0: +0.00% Chance for Justice Opals +2% per level before multis: Linear → ∞
+  - Level 0: +0.00% Class EXP Gain +1% per level before multis: Linear → ∞
+  - Level 0: +0.00% more daily Lamp Wishes 0.00/300 max from Levels: 0.00% → 100%
+  - Level 0: +0.00% All Monument AFK Gain 0.00/50 max from Levels: 0.00% → 100%
+  - Level 0: 1.000x Justice Bonuses Multi 0.00/250 max from Levels: 0.00% → 100%
+
+
+## The Underground Overgrowth biome
+**Info - Cavern 11- The Jar:**
+- _Cavern Stats_
+  - Objective- Create Jars passively, then break to collect Rupies, Opals, and Collectibles
+  - Total Opals Found: 7
+- _Rupies Stats_
+  - Red Rupies: 8.48K Collected from Simple Jars, always:  → ✔
+  - Green Rupies: 653.21K Collected from Simple Jars while you have 100+ Red Rupies:  → ✔
+  - Blue Rupies: 33.48K Collected from Simple Jars while you have 1K+ Green Rupies:  → ✔
+  - Yellow Rupies: 7.14K Collected from Great Jars, always:  → ✔
+  - Magenta Rupies: 0.00 Collected from Great Jars once you have 10K+ Yellow Rupies: 0 → 1
+  - Turquoise Rupies: 0.00 Collected from Great Jars once you have 500K+ Magenta Rupies: 0 → 1
+  - Orange Rupies: 0.00 Collected from Epic Jars, always:  → ✔
+  - Ultramarine Rupies: 0.00 Collected from Epic Jars once you have 6M+ Orange Rupies: 0 → 1
+  - Purple Rupies: 0.00 Collected from Epic Jars once you have 50M+ Ultramarine Rupies: 0 → 1
+  - Master Rupies: 0.00 Collected from Heirloom Jars, always:  → ✔
+  - White Rupies: 0.00 Collected from Artisan Jars, always:  → ✔
+  - Dark Rupies: 0.00 Collected from Ceremony Jars, always:  → ✔
+- _Jar Stats_
+  - Schematic #64 - Jar Production Line: The requirement to make a jar is 5% lower per POW 10 jars made of the previous type. For example, making 100 Simple Jars would mean Tall jars are 10% quicker to make!:  → ✔
+  - Simple Jar: 1046 destroyed 3.02 pow10 stacks = 15.10%: 3.02 → ∞
+  - Tall Jar: 0 destroyed 0.00 pow10 stacks = 0.00%: 0.00 → ∞
+  - Ornate Jar: 0 destroyed 0.00 pow10 stacks = 0.00%: 0.00 → ∞
+  - Great Jar: 731 destroyed 2.86 pow10 stacks = 14.32%: 2.86 → ∞
+  - Enchanted Jar: 0 destroyed 0.00 pow10 stacks = 0.00%: 0.00 → ∞
+  - Artisan Jar: 0 destroyed 0.00 pow10 stacks = 0.00%: 0.00 → ∞
+  - Epic Jar: 0 destroyed 0.00 pow10 stacks = 0.00%: 0.00 → ∞
+  - Gilded Jar: 0 destroyed 0.00 pow10 stacks = 0.00%: 0.00 → ∞
+  - Ceremony Jar: 0 destroyed 0.00 pow10 stacks = 0.00%: 0.00 → ∞
+  - Heirloom Jar: 0 destroyed 0.00 pow10 stacks = 0.00%: 0.00 → ∞
+- _Collectibles: 7 total levels_
+  - Abnormal Rupie: Rupies found are worth +20% more. @ Current Rupie Value:$ +20% per level: 1 → ∞
+  - Sapphire Droplet: Jar production rate is +0% faster. +10% per level: 0 → ∞
+  - Effervescent Diamond: 1.2x higher chance to find Opals in Tall Jars. 0.2 per level: 1 → ∞
+  - Tortole Rock: All rupies found are worth a whopping 1x more! 0.25 per level: 0 → ∞
+  - Natural Pearl: All villagers gain +15% more EXP. +15% per level: 1 → ∞
+  - Amethyst Heartstone: All skilling caverns require 0% less Resources to get opals! +10% per level: 0 → ∞
+  - Amber Square: Rupies found are worth +0% more. +25% per level: 0 → ∞
+  - Verdant Thorns: 1.25x higher chance to find new Collectibles. 0.25 per level: 1 → ∞
+  - Violent Violets: All buckets get 1x Bucket Fill Rate! 0.2 per level: 0 → ∞
+  - Blue Faberge Egg: 1x higher chance to enchant a Collectible 0.15 per level: 0 → ∞
+  - Shadow Prism: All villagers gain +20% more EXP. +20% per level: 1 → ∞
+  - Big Beef Rock: 1.25x faster Bell Ring Rate! 0.25 per level: 1 → ∞
+  - Emerald Ore: All villagers gain +30% more EXP. +30% per level: 1 → ∞
+  - Dawn Prism: Rupies found are worth +0% more. +30% per level: 0 → ∞
+  - Swampstone: 1x higher chance to find Opals in Tall Jars. 0.25 per level: 0 → ∞
+  - Frost Spirestone: Jar production rate is +0% faster. +12% per level: 0 → ∞
+  - Rosemerald: 1x Faster study rate for villager Bolaia 0.1 per level: 0 → ∞
+  - Blood Glass: All rupies found are worth a whopping 1x more! 0.4 per level: 0 → ∞
+  - Sunrise Diamond: 1x higher chance to enchant a Collectible 0.25 per level: 0 → ∞
+  - Minceraft Gem: +0% Monument AFK Gain rate. +20% per level: 0 → ∞
+  - Crimson Spade: The harp produces 1x more Notes! 0.2 per level: 0 → ∞
+  - Stained Glassdrop: Rupies found are worth +0% more. +35% per level: 0 → ∞
+  - Tabula Rasastone: All villagers gain +0% more EXP. +32% per level: 0 → ∞
+  - Deep Blue Square: +0% Gambit PTS +1% per level: 0 → ∞
+  - Earthbound Geode: Jar production rate is +0% faster. +15% per level: 0 → ∞
+  - Inferno Droplet: 1x higher chance to find new Collectibles. 0.4 per level: 0 → ∞
+  - Octogonal Gem: 1x higher chance to enchant a Collectible 0.3 per level: 0 → ∞
+  - Solarfang: 1x higher chance to find Opals in Tall Jars. 0.32 per level: 0 → ∞
+  - Mystic Ore: All rupies found are worth a whopping 1x more! 0.5 per level: 0 → ∞
+  - Arcane Prism: All villagers gain +0% more EXP. +38% per level: 0 → ∞
+  - Murky Fabrege Egg: +0% Gambit PTS +1% per level: 0 → ∞
+  - Corpore Rock: Boosts a future cavern... futuuure..!: 0 → ∞
+  - Twilight Prism: Boosts a future cavern... futuuure..!: 0 → ∞
+  - Tewball Orbstone: Rupies found are worth +0% more. +40% per level: 0 → ∞
+  - Mad Muscle Rock: 1x higher chance to enchant a Collectible 0.4 per level: 0 → ∞
+  - Sunroot Splinters: All villagers gain +0% more EXP. +40% per level: 0 → ∞
+  - Twisted Rupie: 1x faster Bell Ring Rate! 0.75 per level: 0 → ∞
+  - Overloaded Relic: Boosts a future cavern... futuuure..!: 0 → ∞
+  - Sunburst Pearl: Boosts a future cavern... futuuure..!: 0 → ∞
+  - Bloodfang Spires: Boosts a future cavern... futuuure..!: 0 → ∞
+- _Collectibles bonus Multi_
+  - Legend Talent - Whats in your Jar?: 1.0x higher bonuses from all of your Jar Collectibles in Cavern 11 Next Lv: 1.2x collectible bonuses: 0 → 2
+
+**Info - Cavern 12- Evertree:**
+- _Cavern Stats_
+  - Objective- Use your characters to collect Logs while Chopping and break Layers to collect Opals
+  - Total Opals Found: 5
+- _Layer Stats_
+  - Layer 6 Chopping Efficiency Required: 170.1K
+  - Resource Divisor from Amethyst Heartstone Collectible + Bolaia Studies: 1.280
+  - Logs remaining to break Layer 6: -3.5M: 100.0% → 100%
+
+**Info - Cavern 13- Wisdom Monument:**
+- _Cavern Stats_
+  - Objective- AFK here to gain Monument Hours
+  - Total Opals Found: 0
+  - Chance for next Opal: 50.00%
+- _Layer Stats_
+  - Monument Hours: 0
+  - 1 hour bonus: Start with # Attempts: 0 → 1
+  - 80 hour bonus: Get +2 Attempts per Board Clear: 0 → 80
+  - 300 hour bonus: 1st attempt each Board reveals row: 0 → 300
+  - 750 hour bonus: Start with 4 Insta Matches per story: 0 → 750
+  - 2,000 hour bonus: +4 additional Starting Attempts: 0 → 2000
+  - 5,000 hour bonus: 4th attempt each Board reveals square: 0 → 5000
+  - 10,000 hour bonus: Get +1 Attempts per Board Clear: 0 → 10000
+  - 24,000 hour bonus: +5 additional Insta Matches: 0 → 24000
+- _Bonuses Stats_
+  - Villager Cosmos Majik - Monumental Vibes: All of your Monument Bonuses are 1.25/2.0x higher! 9 out of 10 monument enjoyers recommend this bonus!: 1 → 4
+  - Level 0: +0.00% Choppin Efficiency +2% per level before multis: Linear → ∞
+  - Level 2: 1.075x Jar Rupie Value +0.03x per level before multis: Linear → ∞
+  - Level 14: 1.350x Jade Coin Gain +0.02x per level before multis: Linear → ∞
+  - Level 10: +12.50% EXP Gain for Villagers +1% per level before multis: Linear → ∞
+  - Level 0: 1.000x Farming Crop Evo Chance +0.04x per level before multis: Linear → ∞
+  - Level 0: +0.00% Chance for Wisdom Opals +2% per level before multis: Linear → ∞
+  - Level 0: +0.00% Player Drop Rate 0.00/100 max from Levels: 0.00% → 100%
+  - Level 0: +0.00% Gambit Points 0.00/35 max from Levels: 0.00% → 100%
+  - Level 0: +0.00% All Monument AFK Gain 0.00/50 max from Levels: 0.00% → 100%
+  - Level 0: 1.000x Wisdom Bonuses Multi 0.00/250 max from Levels: 0.00% → 100%
+
+**Info - Cavern 14- Gambit:**
+- _Cavern Stats_
+  - Objective- Survive as long as possible against various Summoning challenges
+  - Total Opals Found: 4
+- _FAQs_
+  - Your opponent does not have a health bar, and there is no reward for your units reaching the right edge.
+- _Challenge Stats_
+  - Base Points: 88,470.00
+  - Points Multi: 1.00x
+  - Total Points: 88,470.00
+  - King's Gambit 10min 4.7sec = 88,470.00 base points
+  - Horsey's Gambit 0min 0.0sec = 0.00 base points
+  - Unlock Bishop's Gambit by purchasing Schematic #69 - Bishop Gambit
+  - Queen's Gambit 0min 0.0sec = 0.00 base points
+  - Unlock Rook's Gambit by purchasing Schematic #79 - Castle Gambit
+  - Unlock Noob's Gambit by purchasing Schematic #88 - Noob Gambit
+- _Bonuses_
+  - 13 Summoning Doublers: Press the star button in a summoning upgrade to DOUBLE it! Get more Gambit Points to get more doublers! You have $ left, and can reset them at The Lamp:  → ∞
+  - 1 Opal per POW 10 Points: You know how POW 10 works! You'll get an opal at 10 total score, then 100, then 1000, then 10000, etc...:  → ∞
+  - +20% Flurbos per party member: For example, having a party of 4 people would give 1.80x Flurbo Gain bonus:  → ✔
+  - +123.67% Resources from Caverns: This bonus INCREASES the more Gambit Points you have!:  → ∞
+  - +20% Upgrade Stone Success:  → ✔
+  - 2.237x Essence Gain: This bonus INCREASES the more Gambit Points you have!:  → ∞
+  - 35% chance for 2x ribbon combine: For example, if you combined two T8 ribbons, theres a 35% chance for a T10 instead of T9.:  → ✔
+  - 1.100x Coins from monsters: This bonus INCREASES the more Gambit Points you have! 10,335 points to Unlock:  → ∞
+  - 2.000x gains from clickers: This includes Owl Feathers and Roo Fish. Also, this bonus INCREASES the more Gambit Points you have! 62,186 points to Unlock:  → ∞
+  - +1 Trim Slot and +100 Wiz Max LV: Trim Slot means the gold Trimmed Construction slot, and Wiz means Wizard Towers in Construction. 137,657 points to Unlock: 0 → 1
+  - 2x extra Snail Mail every day 246,358 points to Unlock: 0 → 1
+  - 1.250x Ninja Stealth: This bonus INCREASES the more Gambit Points you have! 401,516 points to Unlock:  → ∞
+  - 2x Extra Bones on Deathbringer 621,262 points to Unlock: 0 → 1
+  - 2x daily particle bubble upg 930,359 points to Unlock: 0 → 1
+  - +250% Spelunking EXP Gain: Spelunking is a World 7 skill 1,362,511 points to Unlock: 0 → 1
+  - +3% Research AFK Gains rate: Research is a World 7 skill 1,963,456 points to Unlock: 0 → 1
+  - World 7 bonus... what will it be...? 2,795,086 points to Unlock: 0 → 1
+  - World 8 bonus... what will it be...? 3,940,928 points to Unlock: 0 → 1
+  - World 8 bonus... what will it be...? 5,513,443 points to Unlock: 0 → 1
+
+**Info - Cavern 15- The Temple:**
+- _Cavern Stats_
+  - Objective- Fight Ancient Golems, collect Temple Torches, and Search for Centurions to collect Opals
+  - Bonus Objective- Collect Dragon Warrior Statues from AFK kills.
+  - Bonus Objective - Collect Study Hall Stamp from AFK kills, then level with Villager Statue
+  - Total Opals Found: 8
+- _FAQs_
+  - Statues from Active kills don't have their quantity multiplied by Multikill. Farm them AFK instead. Statues cannot be sampled.
+  - Respawn% from Amplify only works while Active! Your AFK kills will not be increased.
+  - Searching costs 25% of your Torches (minimum of 5). Chance doesn't scale well, so search early and often!
+- _Torch Stats_
+  - Torches owned: 173.874K
+  - 92 Illuminations: 10.2x Search chance
+  - Sanctum 9 search odds 5 torches: 6.826581% 500 torches: 26.359841% 50K torches: 45.893100%
+  - 95 Amplifications: +475% Respawn while Active
+
+
+## Best Farming tier met: 2/9 Early W7
+**Tier 2 - Continue Farming:**
+- _To reach Tier 3_
+  - Stronger Vines: +78/112% chance for +1 crop when fully grown: 39 → 56
+  - Nutritious Soil: +35/54% growth speed for all land: 35 → 54
+  - Stacks for Evolution Gmo (200 crops): 0 → 116
+  - Stacks for Speed Gmo (1000 crops): 0 → 116
+  - Suggestion: 8 to 20x Speed: 13 → 20
+- _To reach Tier 4_
+  - Stronger Vines: +78/124% chance for +1 crop when fully grown: 39 → 62
+  - Nutritious Soil: +35/60% growth speed for all land: 35 → 60
+  - Product Doubler: +84/105% chance for crops to be worth 2x when collected: 28 → 35
+  - More Beenz: +68/74% magic beans gained when trading in crops: 34 → 37
+  - Rank Boost: Plots earn +63/72% more Rank XP when a crop is collected: 21 → 24
+  - Stacks for Evolution Gmo (200 crops): 0 → 123
+  - Stacks for Speed Gmo (1000 crops): 0 → 123
+  - Suggestion: 30 to 40x Speed: 13 → 40
+- _To reach Tier 5_
+  - Unlock 1 more crop type: 125 → 126
+  - Stacks for Evolution Gmo (200 crops): 0 → 126
+  - Stacks for Speed Gmo (1000 crops): 0 → 126
+  - Stacks for Value Gmo (10000 crops): 0 → 126
+  - Suggestion: 30 to 40x Speed: 13 → 40
+  - Suggestion: 1e+22 to 5e+22x Evo Chance: 0e+22 → 5e+22
+  - Unlock: Red Glassy Watermelon (Glassy #19): 18 → 19
+  - Do not complete a Bean trade! Start back at Apples and stack to 100k of each crop: ❌ → ❌
+
+**Info - Sources of Crop Evolution Chance:**
+- _Total Evo Chance: 8.74e+18x_
+  - Red Glassy Corn chance 6.99e+27 for 100% chance: 0.00% → 100%
+- _Alchemy: 55.907x_
+  - Cropius Mapper: 143/143 maps Total value: 341.493%: 64 → ∞
+  - Crop Chapter: 11.4% per 2k Tome Points above 5k 31,055 Tome Points = 13 stacks Total: +147.658%: 885 → ∞
+  - Vial - Flavorgil (Caulifish): 91.00% Total Value after multis: 411.32%:  → ✔
+- _Stamps: 5.375x_
+  - Lab Bonus - Certified Stamp Book: 2/2x:  → ✔
+  - Pristine Charms - Liqorice Rolle: 1.25x Bigger Bonuses of Non Misc Stamps:  → ✔
+  - Stamps - Crop Evo Stamp: +437.5% Crop Evolution Chance: 35 → 85
+- _Meals: 3950.286x_
+  - Meal - Bill Jack Pep: +1,308.510% Crop Evo Chance: 90 → 180
+  - Highest Summoning level: 126 Provides a 3x multi to Nyanborgir
+  - Meal - Nyanborgir: +9,315.283% Crop Evo Chance After 3 Summoning Level stacks: 27,945.848%: 90 → 180
+- _Markets: 10.2x_
+  - Biology Boost: +915/7500% chance of crop evolution, or 'next crop' chance: 61 → 500
+  - Super Gmo: +10/25% all 'GMO' bonuses per crop you have 100K 0 stacks = 1x: 20 → 50
+  - Evolution Gmo: 1.6/5x crop evolution chance per crop you have 200 of 0 stacks = 1x: 75 → 500
+- _Land Ranks: 443,288,648.931x_
+  - 80% of Max Land Rank: 60
+  - Highest Land Rank: 75
+  - Evolution Boost: Increases next crop chance by +720.17% per rank of the land plot Total on Lowest: +34,568.35% Total on Highest: +54,013.05%: 281 → 
+  - Evolution Megaboost: Increases next crop chance by +1,504.21% multiplicatively!: 168 → 
+  - Evolution Superboost: Increases next crop chance by +7,738.08% multiplicatively!: 184 → 
+  - Evolution Ultraboost: Increases next crop chance by +101,591.22% multiplicatively!: 175 → 
+  - Weekly Ballot: 1.000/1.808x (Buff is Inactive): 0 → 1
+- _Summoning: 6.25x_
+  - Summoning Bonus : 6.25x Crop EVO: 6.25 → 23.05
+- _Star Sign: 10.178x_
+  - Star Sign - Seraph Cosmos: Multis Passive signs by 1.949/5x. Increases every 20 Summoning levels. (Note: Some lower leveled characters have less): 126 → 140
+  - Silkrode Nanochip: None Owned. Would double other signs if equipped.: 0 → 1
+  - Highest Farming level: 157
+  - Starsign : Cropiovo Minor: 3/3% per farming level. Total Value if doubled: 917.846%:  → ✔
+- _Lamp Wish: 1.000x_
+  - Lamp Wish: World 6 Majigers: +0.0%: 0.0 → ∞
+- _Exotic Market: 1x_
+- _Talent: 1.000x_
+  - Talent: Mass Irrigation: 1.000x: 0 → 
+- _Grimoire + Vault: 21.300x_
+  - Sacrifice of Harvest: 1.50x higher Crop Evo chance (5.00 per level after Writhing Grimoire): 10 → 999999
+  - Upgrade Vault - Croppius Evolvius: 14.20x higher Evo Chance for all Farming crops! (8.80 per level after Vault Mastery 3): 150 → 250
+- _Monument: 1.000x_
+  - Level 0: 1.000x Farming Crop Evo Chance +0.04x per level before multis: Linear → ∞
+- _World 7: 1x_
+  - Unique Sushi #36: 2x higher farming Evo chance, to get new crop types with: 0 → 1
+  - Farming Crop Evo Chance: x1 (x.05 per use): 0 → ∞
+  - Crop Evolution Stickers: 1x: 0 → 
+  - Shimmerfin Deep- Jellofish card: +0/350% Farming EVO Multi (Passive): 0 → 7
+- _Misc: 1.208x_
+  - W6 Achievement: Lil' Overgrowth: 1.05/1.05x:  → ✔
+  - Killroy Skull Shop: 1.000x 1 purchase: +0.030x: 0 → 
+  - Rift #16: Skill Mastery unlocked:  → ✔
+  - Skill Mastery at 200 Farming: +1.15/1.15x:  → ✔
+
+**Info - Sources of Farming Speed:**
+- _Total: 13.428x_
+  - Farming Speed Multi: 13.428x
+- _Summoning: 5.51x_
+  - Summoning Bonus : 5.51x Farming SPD:  → ✔
+- _Vial + Day Market + Exotic: 2.435x_
+  - Vial - Ricecakorade (Rice Cake): 24.00% Total Value after multis: 108.48%: 12 → 13
+  - Nutritious Soil: +35/500% growth speed for all land: 35 → 500
+- _Night Market: 1.000x_
+  - Super Gmo: +10/25% all 'GMO' bonuses per crop you have 100K 0 stacks = 1x: 20 → 50
+  - Speed Gmo: +12.6/150% growth speed per crop you have 1000 of 0 stacks = 1x: 42 → 500
+
+**Info - Sources of Overgrowth:**
+- _Total: 140.713x_
+  - Overgrowth Chance: 140.713x
+- _Night Market: 1.600x_
+  - Og Fertilizer: 1.6/6x higher chance for Overgrowth to occur: 60 → 500
+- _Land Rank Total: 49.314x_
+  - Overgrowth Boost: Increases chance for Overgrowth by +246.72%: 100 → 
+  - Overgrowth Megaboost: Increases chance for Overgrowth by +728.48%: 110 → 
+  - Overgrowth Superboost: Increases chance for Overgrowth by +3,856.2%: 182 → 
+- _Star Sign: 1.29x_
+  - Star Sign - Seraph Cosmos: Multis Passive signs by 1.949/5x. Increases every 20 Summoning levels. (Note: Some lower leveled characters have less): 126 → 140
+  - Silkrode Nanochip: None Owned. Would double other signs if equipped.: 0 → 1
+  - Starsign : O.G. Signalais: 15/15%. Total Value if doubled: 29.231%:  → ✔
+- _Achievement: 1.15x_
+  - W6 Achievement: Big Time Land Owner: 1.15/1.15x:  → ✔
+- _Merit: 1.20x_
+  - W6 Taskboard Merit: +20/30%: 10 → 15
+- _Pristine Charm: 1.00x_
+  - Pristine Charms - Taffy Disc: 1.5x Higher Overgrowth Chance: 0 → 1
+- _Exotic Market: 1.00x_
+
+**Info - Sources of Crop Value:**
+- _Conclusion: You are NOT capped on Lowest plots_
+  - Total on Lowest ranked plot Note: 10,000x is a HARD cap, only raised by Stalk Value.: 123 → 10,000
+  - Total on Highest ranked plot: 182 → 10,000
+- _Multi Group A: 1.00x_
+  - Highest full 100 Product Doubler reached for guarantee: 0% Day Market: 84%: 84% → 400%
+- _Multi Group B: 17.77x_
+  - Production Megaboost: Increases the amount of crops harvested by +205.6%: 100 → 
+  - Production Superboost: Increases the amount of crops harvested by +1,470.96%: 157 → 
+- _Multi Group C: 6.93x to 10.27x_
+  - 80% of Max Land Rank: 60
+  - Highest Land Rank: 75
+  - Production Boost: Boosts value of crops harvested by +12.36% per rank of the land plot Total on Lowest: +593.36% Total on Highest: +927.13%: 161 → 
+  - Plus Weekly Ballot : 1.000/1.808x (Buff is Inactive): 0 → 1
+- _Multi Group D: 1.00x_
+  - Value Gmo: +0.02/10% crop value per per crop you have 10000 of 0 stacks = 1x: 1 → 500
+
+**Info - Sources of Magic Bean Bonus:**
+- _Total: 3.09x_
+  - Magic Beans Bonus: 3.091x
+- _Day Market: 1.68x_
+  - More Beenz: +68/1000% magic beans gained when trading in crops: 34 → 500
+- _Emporium + Achievement + Exotic + Vault: 1.84x_
+  - Jade Emporium - Deal Sweetening: Earn +25% more Magic Beans from the mysterious Legumulyte bean merchant found in the Troll Broodnest map.:  → ✔
+  - W6 Achievement: Crop Flooding: +5/5%:  → ✔
+  - Upgrade Vault - Bigger Better Beans: Get +54.00% more Magic Beans to spend at the Night Market! (2.00 per level: Not scaled by Vault Mastery 3): 27 → 50
+- _Exotic Market Largumes: 1.00x_
+
+**Info - Crop Depot Bonuses:**
+  - Total Crops Discovered: 125/330: 125 → 330
+  - Pencil: +3951.25/10431.3% DMG +20% DMG per crop discovered, additive: 125 → 330
+  - Pen: 18.79/1088.56x Gaming Evo 1.02x Gaming Evo per crop discovered, multiplicative Next crop would increase total by 0.376: 125 → 330
+  - Marker: +1580.5/4172.52% Jade +8% Jade per crop discovered, additive: 125 → 330
+  - Featherpen: 235982.69/72173971269862.28x Meal Spd 1.1x Meal Spd per crop discovered, multiplicative Next crop would increase total by 23598.269: 125 → 330
+  - Environmentally Sourced Pencil: +2963.44/7823.48% Cash +15% Cash per crop discovered, additive: 125 → 330
+  - Crayon: +1382.94/3650.95% Mobs +7% Mobs per crop discovered, additive: 125 → 330
+  - Paintbrush: +19.76/52.16 Critters +0.1 Critters per crop discovered, additive: 125 → 330
+  - Highlighter: +39.51/363.51% DR +1% DR per crop discovered, additive: 125 → 330
+  - Fancy Pen: +0/1027.33% Spelunky +5% Spelunky per crop discovered, additive Unlock via Jade Emporium: 125 → 330
+  - Chalk: +0/20.55% Research XP +1% Research XP per 10 crops discovered above 200, additive Unlock via Jade Emporium: 125 → 330
+
+**Info - Crop Depot Bonuses Multi:**
+- _Crop Depot Bonuses Multi: 1.58_
+- _Multi Group A: 1.45_
+  - Lab Jewel: Pure Opal Navette: Increases the value of Spelunker Obol by +0.0/0.1 (Yes, this jewel is bugged): 0 → 1
+  - Lab Bonus: Spelunker Obol: Multiplies the value of Pure Opal Rhombol by 1.5/1.5x:  → ✔
+  - Lab Jewel: Pure Opal Rhombol: Increases Depot Studies by +.0/.10: 0 → 1
+  - Lab Bonus: Depot Studies PhD: 1.30/1.30x:  → ✔
+  - Final Lab multi: 1.45/1.46x Note: Defaulted ON. Sorry 🙁: 1.45 → 1.46
+- _Multi Group B: 1.09_
+  - Superior Crop Research: 1.00x higher bonuses from the Crop Scientist (1.00 per level after Writhing Grimoire) Requires 501 more Upgrades to unlock: 0 → 200
+  - SCIENTERRIFIC: Level 0: +0/20% higher bonuses from Crop Scientist: 0.00% 10% at level 112 with bonus 2% → 100%
+  - Upgrade Vault - Properly Funded Research: All Crop Depot bonuses are +9.00% higher! (1.00 per level: Not scaled by Vault Mastery 3): 9 → 10
+
+**Info - Day Market:**
+  - Land Plots: You get 20 extra plots of land to plant crops in:  → ✔
+  - Stronger Vines: +78/1000% chance for +1 crop when fully grown: 39 → 500
+  - Nutritious Soil: +35/500% growth speed for all land: 35 → 500
+  - Smarter Seeds: +150/1500% farming EXP gain from all sources: 50 → 500
+  - Biology Boost: +915/7500% chance of crop evolution, or 'next crop' chance: 61 → 500
+  - Product Doubler: +84/1500% chance for crops to be worth 2x when collected: 28 → 500
+  - More Beenz: +68/1000% magic beans gained when trading in crops: 34 → 500
+  - Rank Boost: Plots earn +63/1500% more Rank XP when a crop is collected: 21 → 500
+
+**Info - Night Market:**
+  - Overgrowth: Unlocks Overgrowth (OG). Each OG doubles crop value ~ EXP:  → ✔
+  - Evolution Gmo: 1.6/5x crop evolution chance per crop you have 200 of 0 stacks = 1x: 75 → 500
+  - Speed Gmo: +12.6/150% growth speed per crop you have 1000 of 0 stacks = 1x: 42 → 500
+  - Og Fertilizer: 1.6/6x higher chance for Overgrowth to occur: 60 → 500
+  - Exp Gmo: +15/100% farming EXP gain crop you have 2500 of 0 stacks = 1x: 15 → 100
+  - Land Rank: Each plot now gets Rank XP when a crop is collected.:  → ✔
+  - Value Gmo: +0.02/10% crop value per per crop you have 10000 of 0 stacks = 1x: 1 → 500
+  - Super Gmo: +10/25% all 'GMO' bonuses per crop you have 100K 0 stacks = 1x: 20 → 50
+
+**Info - Sources of Cost Discount:**
+- _Day and Night Market Discount_
+  - Emperor Showdown : 62.83% cheaper Farming Upgrades: 8 → ∞
+
+**Info - Rank Database:**
+  - Evolution Boost: Increases next crop chance by +720.17% per rank of the land plot: 281 → 
+  - Production Boost: Boosts value of crops harvested by +12.36% per rank of the land plot: 161 → 
+  - Soil Exp Boost: Each land gains +63.15% extra Rank EXP per rank of the previous land: 172 → 
+  - Evolution Megaboost: Increases next crop chance by +1,504.21% multiplicatively!: 168 → 
+  - Seed of Stealth: Increases the Stealth of all Ninja Twins by +17.42% per Farming LV:  → ✔
+  - Farmtastic Boost: Increases Farming Skill EXP gained by +128.11%: 50 → 
+  - Soil Exp Megaboost: All plots of land gain +284.68% more Rank EXP: 50 → 
+  - Overgrowth Boost: Increases chance for Overgrowth by +246.72%: 100 → 
+  - Production Megaboost: Increases the amount of crops harvested by +205.6%: 100 → 
+  - Seed of Loot: Increases the Drop Rate of all characters by +87.08%:  → ✔
+  - Evolution Superboost: Increases next crop chance by +7,738.08% multiplicatively!: 184 → 
+  - Overgrowth Megaboost: Increases chance for Overgrowth by +728.48%: 110 → 
+  - Farmtastic Megaboost: Increases Farming Skill EXP gained by +156.57%: 50 → 
+  - Soil Exp Superboost: All plots of land gain +1,246.22% more Rank EXP: 147 → 
+  - Seed of Damage: Gives a +174.16% Total Damage bonus to all characters:  → ✔
+  - Evolution Ultraboost: Increases next crop chance by +101,591.22% multiplicatively!: 175 → 
+  - Farmtastic Superboost: Increases Farming Skill EXP gained by +490.13%: 121 → 
+  - Production Superboost: Increases the amount of crops harvested by +1,470.96%: 157 → 
+  - Overgrowth Superboost: Increases chance for Overgrowth by +3,856.2%: 182 → 
+  - Seed of Stats: Gives a +0/43.54% All Stat bonus to your characters Unlocked at 3500 total land ranks: 0 → 4
+
+
+## Summoning Information
+**Info - Regular Battles:**
+- _White_
+  - Pablo and his Plump Piggies Reward: 1.28x Total DMG:  → ✔
+  - Gam3rPr0digy and their Boar Stampede Reward: 1.52x Jade Gain:  → ✔
+  - Donald and his Quacky Ducks Reward: 1.1x Farming SPD:  → ✔
+  - Sandy and her Nutty Squirrels Reward: 1.25x All Essence:  → ✔
+  - Popo and their Largest of Mammalians Reward: 1.52x Artifact Find:  → ✔
+  - Little Susie and her Bunny Family Reward: 1.88x Jade Gain:  → ✔
+  - MovieFan84 and his Famous Nacho Batallion Reward: 1.42x Total DMG:  → ✔
+  - Ronaldo and his Cool Freakin' Birdz Reward: +1.05 Lab Con Range:  → ✔
+  - Master Oogman and his Speedy Hedgehogs Reward: 1.14x Farming SPD:  → ✔
+- _Green_
+  - Jonesy and his Lil Mushies Reward: 1.52x Total DMG:  → ✔
+  - Lex and her Hoppy Frogs Reward: 2.05x Jade Gain:  → ✔
+  - TP Pete Jr and his Battle Poops Reward: 1.52x All Essence:  → ✔
+  - Kyle and his Branch Brigade Reward: 1.14x Farming SPD:  → ✔
+  - Bongo and his Lazy Beans Reward: 1.56x Total DMG:  → ✔
+  - Michael and his Rodents Reward: 1.52x Artifact Find:  → ✔
+  - Sam and his Goopy Slimes Reward: +1.05 Lab Con Range:  → ✔
+  - Walter and his Lil Shrooms Reward: 1.35x Sneak EXP:  → ✔
+  - Aaron and his Aacorn Gang Reward: 1.7x All Essence:  → ✔
+  - Mika and his Itty Bitty Baby Boas Reward: 2.23x Jade Gain:  → ✔
+  - Guy Montag and his Walking Veggies Reward: 1.18x Farming SPD:  → ✔
+  - Gork and his Ugly Glublins Reward: 1.7x Artifact Find:  → ✔
+  - Ed and his Stolen Planks Reward: 1.35x Sigil SPD:  → ✔
+  - Gigachad and his Awesome Gigafrogs Reward: +1.05 Lab Con Range:  → ✔
+  - Kip and his Lil Fungi Reward: 1.67x Total DMG:  → ✔
+- _Yellow_
+  - Karen and her Pots Reward: 1.18x Farming EXP:  → ✔
+  - Jimmy and his Enthusiastic Mimics Reward: 1.52x Sneak EXP:  → ✔
+  - Eugene and his Frosted Crabs Reward: +7% Drop Rate:  → ✔
+  - Nobby and his Gang of Nuts Reward: 2.4x Jade Gain:  → ✔
+  - Tiny Tim and his Cool Castles Reward: 1.52x Sigil SPD:  → ✔
+  - Tira and her Shrewd Pincermen Reward: 1.88x Sneak EXP:  → ✔
+  - Misha and her Super Spuds Reward: 1.21x Farming SPD:  → ✔
+  - Wlad and his Rootin' Tootin' Tysons Reward: +1.05 Lab Con Range:  → ✔
+  - Mac and his Many Moonmoons Reward: 1.35x Crop EVO:  → ✔
+  - Sir Reginald and his Gentlemen Giants Reward: 1.7x Artifact Find:  → ✔
+  - Shelby and her Shelled Snelbies Reward: 1.88x Total DMG:  → ✔
+- _Blue_
+  - Paulie and his Sheepie Herd Reward: +3.5% AFK Gains:  → ✔
+  - Dirk and his Celsius Flakes Reward: 1.35x Farming EXP:  → ✔
+  - Mr Harrison and his Mighty Staches Reward: 2.05x All Essence:  → ✔
+  - Gibby and his Bloque Offensive Reward: 2.05x Total DMG:  → ✔
+  - Esther and her Trampler Mamooths Reward: 1.52x Sigil SPD:  → ✔
+  - Frosty and his Relatives Reward: +35% Skill EXP:  → ✔
+  - The Accountant and his Trusty Penguins Reward: 2.75x Jade Gain:  → ✔
+  - Fermi and his Thermies Reward: 1.7x Artifact Find:  → ✔
+  - Kristen and her Chill Quenchies Reward: +10.5% Drop Rate:  → ✔
+  - Rob and his Ice Cold Killer Snakes Reward: 2.05x Construct SPD:  → ✔
+  - Lil Plump and his Dope Bops Reward: 1.35x Skill Effncy.:  → ✔
+  - Nadia and her All Seeing Eyes Reward: 2.05x Sneak EXP:  → ✔
+  - Shepherd and his Flock of Rams Reward: +1.05 Lab Con Range:  → ✔
+  - Brody and his Infamous Bloodbones Reward: 1.52x Crop EVO:  → ✔
+- _Purple_
+  - ProXD and his Mushrooms of Mischief Reward: 2.75x Cooking SPD:  → ✔
+  - Tallie and her Rambunctious TVs Reward: 1.52x Farming EXP:  → ✔
+  - Homer and his Epic Donuts Reward: 2.23x Total DMG:  → ✔
+  - Nostalgo and his Genies of Olde Reward: 1.21x Farming SPD:  → ✔
+  - Dalia and her Hyperactive Drinks Reward: +7% AFK Gains:  → ✔
+  - Werm and his Worms Reward: 2.23x All Essence:  → ✔
+  - JelloL0ver87 and his Beloved Gel Cubes Reward: 1.7x Sigil SPD:  → ✔
+  - Megacorp Representative and his Product Reward: +52.5% Skill EXP:  → ✔
+  - Werm's Stepsister and her Worms Reward: 2.75x Total DMG:  → ✔
+  - DQ and their abandoned Clammies Reward: 3.62x Jade Gain:  → ✔
+  - Dee and her 'dars Reward: 1.88x Artifact Find:  → ✔
+  - Gordon and his Eloquent Flombeiges Reward: +17.5% Drop Rate:  → ✔
+  - Giuseppe and his Power Tools Reward: 3.1x Construct SPD:  → ✔
+- _Red_
+  - Jawz and his Hot Smokin Suggmas Reward: 2.05x Gaming Bits:  → ✔
+  - Macdonald and his Homemade Maccies Reward: 1.35x Skill Effncy.:  → ✔
+  - Brandon and his Iconic Brightsides Reward: 2.4x Total DMG:  → ✔
+  - Lola and her Crazy Crackers Reward: +1.05 Lab Con Range:  → ✔
+  - Mr M and his Holey Moleys Reward: 1.88x Crop EVO:  → ✔
+  - The Don's Molto Bene Moltis Reward: 4.15x Cooking SPD:  → ✔
+  - Smoggy Shaman and their Scary Bones Reward: 2.05x Sneak EXP:  → ✔
+  - Thomas and his Halftime Breakforce Reward: 1.88x Shiny EXP:  → ✔
+  - Larry and his Lava Lamps Reward: 1.88x Farming EXP:  → ✔
+  - OwO and their Spirit Army Reward: 1.25x Farming SPD:  → ✔
+  - Briggs and his Mole Workforce Reward: 1.88x All Essence:  → ✔
+  - Krepe and his Crawlies Reward: 1.52x Artifact Find:  → ✔
+  - Grinder23 and his Favorite Mobs Reward: +35% Drop Rate:  → ✔
+- _Cyan_
+  - Spiffy Jr and their Whelming Liquids Reward: +10.5% All Stat:  → ✔
+  - iFarm and their 0cal Units Reward: 2.75x Jade Gain:  → ✔
+  - Spiffy Sr and his Bigtime Liquids Reward: 1.7x Sigil SPD:  → ✔
+  - Bart and his Trollsquad Reward: +7% AFK Gains:  → ✔
+  - Grunkle and their Rooted Whimsy Reward: 3.8x Construct SPD:  → ✔
+  - Barb and her Overworked Blobs Reward: +70% Skill EXP:  → ✔
+  - Lumi and her Bright Lights Reward: 3.1x Total DMG:  → ✔
+  - Marge and her Troll Patrol Reward: 5.2x Cooking SPD:  → ✔
+  - Lief and his Overzealous Leeks Reward: +1.05 Lab Con Range:  → ✔
+  - Seru and their Ceramic Entities Reward: 1.7x Skill Effncy.:  → ✔
+  - Mr Walker and his Untiring Doggies Reward: 2.75x Gaming Bits:  → ✔
+  - Duke of Yolk and his Subjects Reward: 1.28x Farming SPD:  → ✔
+  - Sorel and her Esteemed Sludge Reward: 3.45x Shiny EXP:  → ✔
+  - Shinji and his Inevitable Army Reward: +10.5 Library Max:  → ✔
+- _Teal_
+  - Danny and his Shiny Fishies Reward: 9.75x Total DMG: 0 → 1
+  - Monty and his Dastardly Doodlefish Reward: 1.59x Artifact Find: 0 → 2
+  - Rhea and her Eccentric Eels Reward: +17.5% Drop Rate: 0 → 3
+  - Clarence and his Slug Entourage Reward: +10.5% AFK Gains: 0 → 4
+  - Nina and her Birthday Balloonfish Reward: 13.25x Total DMG: 0 → 5
+  - Karl and his Downtrodden Clamrades Reward: 9.75x Gaming Bits: 0 → 6
+  - Jojo and his Bizarre Recyclables Reward: 1.7x Artifact Find: 0 → 7
+  - Penny and her Lane of Puffers Reward: 11.5x Construct SPD: 0 → 8
+  - Bill and his Spiky Balls of Pain Reward: +3.5 Library Max: 0 → 9
+  - Maple and her Nostalgic Spearfish Reward: 18.5x Total DMG: 0 → 10
+  - Mr. K and his Crusty Crabs Reward: 1.81x Artifact Find: 0 → 11
+  - Frankton and his Crab Army of Doom Reward: 4.15x Crop EVO: 0 → 12
+  - Kai and his Bluesteel Koi Reward: 15x Total DMG: 0 → 13
+  - Minnie and her Merciless Mines Reward: 3.8x Farming EXP: 0 → 14
+  - Crusty and his Smol Crew Reward: 6.25x Cooking SPD: 0 → 15
+  - Ozeki and his Roll Tide Reward: 3.45x Crop EVO: 0 → 16
+  - Jeremiah and his Juiced Up Jellies Reward: 8x Gaming Bits: 0 → 17
+  - Lazlo and his Killer Kelpos Reward: 18.5x Total DMG: 0 → 18
+
+**Info - Upcoming Endless Rewards:**
+  - Offsides Rule Reward: +15% Class EXP: 88 → 89
+  - Triple Overtime (10x HP) Reward: 1.03x Amber Gain: 88 → 90
+  - Zerg Surprise Reward: +1 Equinox Max LV: 88 → 91
+  - Uno Draw 7 Reward: +4% Monument AFK: 88 → 92
+  - Glass Cannon (1 HP) Reward: +18% Class EXP: 88 → 93
+  - Truce (No Mods) Reward: +2% Ballot Bonus: 88 → 94
+  - Offsides Rule Reward: +4% Villager EXP: 88 → 95
+  - Fast Forward (170% speed) Reward: 1.03x Winner Bonuses: 88 → 96
+  - Invincibility Reward: +2% for World 7 #1: 88 → 97
+  - Fair Play (No lane stacking) Reward: +2% for World 7 #2: 88 → 98
+  - Glass Cannon (1 HP) Reward: +2 Equinox Max LV: 88 → 99
+  - Triple Overtime (10x HP) Reward: +20% Class EXP: 88 → 100
+  - Zerg Surprise Reward: +5% Monument AFK: 88 → 101
+  - Extra Time (2x HP) Reward: 1.04x Amber Gain: 88 → 102
+  - Uno Draw 7 Reward: +24% Class EXP: 88 → 103
+  - Invincibility Reward: +4% Villager EXP: 88 → 104
+  - Fast Forward (170% speed) Reward: +1 Stamp LV/day: 88 → 105
+  - Offsides Rule Reward: +2% Ballot Bonus: 88 → 106
+  - Glass Cannon (1 HP) Reward: +3% for World 7 #2: 88 → 107
+  - Slow Motion (60% speed) Reward: 1.05x Spelunk POW: 88 → 108
+
+**Info - Bonuses:**
+- _Regular Battles Bonuses_
+  - 33.55x Total DMG: 33.55 → 243.55
+  - 34.6x Jade Gain:  → ✔
+  - 5.51x Farming SPD:  → ✔
+  - 14.65x Artifact Find: 14.65 → 20.95
+  - +22.05 Lab Con Range:  → ✔
+  - 14.86x All Essence:  → ✔
+  - 12.55x Sneak EXP:  → ✔
+  - 9.4x Sigil SPD:  → ✔
+  - 6.78x Farming EXP: 6.78 → 15.18
+  - +210% Drop Rate: 210 → 262.5
+  - 6.25x Crop EVO: 6.25 → 23.05
+  - +52.5% AFK Gains: 52.5 → 84
+  - +472.5% Skill EXP:  → ✔
+  - 18.85x Construct SPD: 18.85 → 50.35
+  - 5.2x Skill Effncy.:  → ✔
+  - 28.3x Cooking SPD: 28.3 → 44.05
+  - 9.4x Gaming Bits: 9.4 → 56.65
+  - 10.97x Shiny EXP:  → ✔
+  - +31.5% All Stat:  → ✔
+  - +29 Library Max: 29 → 96
+- _Endless Battles Bonuses 88/∞_
+  - +5 Stamp LV/day: 88 → 105
+  - +141% Villager EXP: 88 → 95
+  - +21% Ballot Bonus: 88 → 94
+  - +906% Class EXP: 88 → 89
+  - +11 Equinox Max LV: 88 → 91
+  - +120% Monument AFK: 88 → 92
+  - 2.17x Meal Bonuses: 88 → 109
+  - 1.78x Spelunk POW: 88 → 108
+  - 1.72x Amber Gain: 88 → 90
+  - +30% for World 7 #1: 88 → 97
+  - +30% for World 7 #2: 88 → 98
+  - 1.12x Winner Bonuses: 88 → 96
+
+**Info - Sources of Bonuses Multi:**
+- _Summary_
+  - Regular Battles Bonuses Multi: 3x
+  - Library Max Bonus Multi: 2.81x
+- _Multi Group A: 1x_
+  - Pristine Charms - Crystal Comb: 1.3x Bigger Summoning Winner Bonuses: 0 → 1
+- _Multi Group B: 1.5x_
+  - Gem Shop - King Of All Winners (W6): 1.5/1.5x:  → ✔
+- _Multi Group C: 2x_
+  - Emperor Showdown : 1.01x Summoning Winner Bonuses: 1 → ∞
+  - 1.12x Winner Bonuses: 88 → 96
+  - Artifact - The Winz Lantern All Winner Bonuses from Summoning are 1.25x Bigger! Eldritch Bonus: The artifact's main bonus is tripled!: 3 → 7
+  - W6 Larger Winner bonuses merit: +10/10%:  → ✔
+  - W6 Achievement: Spectre Stars: +1/1%:  → ✔
+  - W6 Achievement: Regalis My Beloved: +1/1%:  → ✔
+  - Armor Set : Godshard Set: +0/15%: 0 → 1
+  - Gemshop - Daydreamer Pack: +0/50% Summoning Winner Bonuses: 0 → 1
+
+**Info - Summoning Stones:**
+  - Aether (Bamboo Laboredge) 3 wins: 4x multi to White upgrades DMG: 102.40T HP: 32.00Q
+  - Grover (Lightway Path) 3 wins: 4x multi to Green upgrades DMG: 256.00T HP: 128.00Q
+  - Shimmer (Yolkrock Basin) 2 wins: 3x multi to Yellow upgrades DMG: 12.80T HP: 4.80Q
+  - Freezer (Equinox Valley) 3 wins: 4x multi to Blue upgrades DMG: 3.84Q HP: 1.28e+18
+  - Hexer (Jelly Cube Bridge) 1 wins: 2x multi to Purple upgrades DMG: 64.00M HP: 32.00B
+  - Cinder (Crawly Catacombs) 2 wins: 3x multi to Red upgrades DMG: 3.84T HP: 1.28Q
+  - Zephyer (Emperor's Castle Doorstep) 2 wins: 3x multi to Cyan upgrades DMG: 64.00T HP: 16.00Q
+
+**Info - Doublers and Upgrades:**
+- _Total Doublers: 23_
+- _Available Doublers and their Sources_
+  - 13 Summoning Doublers earned from Cavern 14- Gambit Next Doubler at 123.118K Total Gambit PTS (34,648 to go!): 88.470K → 123.118K
+  - 10 earned from Event Shop : Summoning Star:  → ✔
+  - 20/23 total doublers spent: 20 → 23
+- _Recommended Upgrades to Double for Matches_
+  - Purple: Brutal Units Doubled:  → ✔
+  - Cyan: DMG Laundering Doubled:  → ✔
+  - Red: Seeing Red Doubled:  → ✔
+  - Yellow: Sharpened Spikes Doubled:  → ✔
+  - Purple: Final Card Doubled:  → ✔
+  - Blue: Jeweled Cards Doubled:  → ✔
+  - Cyan: Infinite Damage Doubled:  → ✔
+  - White: Mana Generation Doubled:  → ✔
+  - Blue: Manaranarr Doubled:  → ✔
+  - Purple: Mana Dividends Doubled:  → ✔
+  - Blue: Beefier Units Doubled:  → ✔
+  - Yellow: Stronger Units Doubled:  → ✔
+  - Green: Powerful Units Doubled:  → ✔
+  - White: Unit Damage Doubled:  → ✔
+  - Cyan: Units of Destruction Doubled:  → ✔
+  - Red: Merciless Units Doubled:  → ✔
+  - Yellow: Re-Draw Doubled:  → ✔
+  - Green: Starting Mana frfr Doubled:  → ✔
+  - Cyan: Infinite Essence Doubled:  → ✔
+  - You're on your own now. You may consider: Essence Generation (Cyan, White, Purple, Blue, yolo) Cyan: Cost Deflation and Red: Cost Crashing for Cost Reduction Yellow: Unit Constitution (HP is circumstantial at best)
+- _White Upgrades_
+  - White Essence Champ: 425 → 9999
+  - Unit Health: 149 → 9999
+  - Familiar: 21 → 25
+  - Unit Damage: 153 → 9999
+  - Green Summoning: 200 → 9999
+  - Mana Generation: 134 → 9999
+  - Familiar Merging:  → ✔
+  - Dodge Roll:  → ✔
+  - Multi-Number Cards:  → ✔
+  - White Knowledge: 277 → 9999
+- _Green Upgrades_
+  - Vrumbi:  → ✔
+  - Unit Wellness: 145 → 9999
+  - Green Essence Victor: 395 → 9999
+  - Powerful Units: 160 → 9999
+  - Yellow Summoning: 192 → 9999
+  - Mana Overflow:  → ✔
+  - Spiked Placement: 123 → 9999
+  - Starting Mana frfr: 78 → 9999
+  - Green Knowledge: 264 → 9999
+- _Yellow Upgrades_
+  - Bloomy:  → ✔
+  - Yellow Essence Winnin': 406 → 9999
+  - Luck of the Draw:  → ✔
+  - Unit Constitution: 144 → 9999
+  - Stronger Units: 153 → 9999
+  - Slime Cellsplit:  → ✔
+  - Blue Summoning: 201 → 9999
+  - Re-Draw:  → ✔
+  - Yellow Knowledge: 283 → 9999
+  - Sharpened Spikes:  → ✔
+- _Blue Upgrades_
+  - Another Slot:  → ✔
+  - Tonka:  → ✔
+  - Blue Essence Ballin': 375 → 9999
+  - Slime Mitosis:  → ✔
+  - Manaranarr: 96 → 9999
+  - Blue Knowledge: 310 → 9999
+  - Beefier Units: 151 → 9999
+  - Jeweled Cards:  → ✔
+  - Purple Summoning: 166 → 9999
+  - Unit Ache Pea: 133 → 9999
+- _Purple Upgrades_
+  - Regalis:  → ✔
+  - Unit Hitpoints: 163 → 9999
+  - Purp Essence Pumpin': 391 → 9999
+  - Familiar Skipping:  → ✔
+  - Purple Knowledge: 273 → 9999
+  - Final Card:  → ✔
+  - Mana Dividends: 87 → 9999
+  - Brutal Units: 194 → 9999
+  - Red Summoning: 160 → 9999
+- _Red Upgrades_
+  - Sparkie:  → ✔
+  - Red Essence Ragin': 306 → 9999
+  - Seeing Red:  → ✔
+  - Slime Duplication:  → ✔
+  - Cost Crashing: 163 → 9999
+  - Unit Blood: 97 → 9999
+  - Merciless Units: 123 → 9999
+  - Red Knowledge: 87 → 9999
+  - Cyan Summoning: 147 → 9999
+- _Cyan Upgrades_
+  - Cyan Essence King: 282 → 9999
+  - I Frames:  → ✔
+  - Units of Destruction: 115 → 9999
+  - Cost Deflation: 183 → 9999
+  - Cyan Knowledge: 81 → 9999
+  - Undying Units: 89 → 9999
+  - DMG Laundering: 72 → 9999
+  - HP Laundering: 54 → 9999
+  - Infinite Essence: 110 → 9999
+  - Infinite Health: 89 → 9999
+  - Infinite Damage: 108 → 9999
+  - Guardio:  → ✔
+  - Endless Summoning:  → ✔
+- _Teal Upgrades_
+  - Muddah: Unlocked after 1 level into Muddah: 0 → 1
+  - Sell Sell Sell: Unlocked after 1 level into Muddah: 0 → 9999
+  - Teal Tirade: Unlocked after 1 level into Sell Sell Sell: 0 → 9999
+  - Unit Obliteration: Unlocked after 1 level into Teal Tirade: 0 → 9999
+  - Cost Laundering: Unlocked after 1 level into Unit Obliteration: 0 → 9999
+  - Hundredaire: Unlocked after 1 level into Cost Laundering: 0 → 9999
+  - Serrated Spikes: Unlocked after 1 level into Hundredaire: 0 → 9999
+  - Allstar: Unlocked after 1 level into Serrated Spikes: 0 → 50
+  - Whims of the Tide: Unlocked after 1 level into Allstar: 0 → 250
+  - Teal Knowledge: Unlocked after 1 level into Whims of the Tide: 0 → 9999
+  - Glombolic Units: Unlocked after 1 level into Teal Knowledge: 0 → 9999
+
+
+## Sneaking Information
+**Info - Percentage of Gemstone values:**
+  - Wind Walker Tab 5: Generational Gemstones: 2.6527x Highest currently specced talent level shown to the right: 368 → 372
+  - Aquamarine: Stealth for all Ninjas Level 71: +702.93/10040% Total: +1864.66%: 7% 10% at level 107 with bonus +1004% → 100%
+  - Malachite: Jade Gain Level 470: +1613.64/5015% Total: +4280.49%: 32.18% 50% at level 995 with bonus +2507.5% → 100%
+  - Garnet: Damage to Doors Level 217: +457.77/2512% Total: +1214.32%: 18.22% 25% at level 327 with bonus +628% → 100%
+  - Starite: Gold Charm Bonus Level 172: +34.35/205% Total: +91.12%: 16.76% 25% at level 301 with bonus +51.25% → 100%
+  - Topaz: Sneak EXP Gain Level 0: +0/1010%: 0% 10% at level 101 with bonus +101% → 100%
+  - Moissanite: Bonuses from Gemstones Level 0: +0/303%: 0% 10% at level 101 with bonus +30.3% → 100%
+  - Emerald: Cheaper Upgrades Level 529: +865.94/2501% Total: +2297.09% = 0.0417x cost multiplier: 34.62% 50% at level 1,000 with bonus +1250.5% → 100%
+  - Firefrost: Higher Charm LVs Level 242: +6.85/31 Total: +18.16: 22.08% 25% at level 291 with bonus +7.75 → 100%
+
+**Info - Purchase all upgrades from the Jade Emporium:**
+  - Quick Ref Access: Adds the Sneaking skill to your QuickRef menu! Manage your Ninja Twins from anywhere!:  → ✔
+  - MSA Expander I: Adds a new bonus type to the Miniature Soul Apparatus in World 3, specifically Farming EXP!:  → ✔
+  - Level Exemption: Completely and utterly removes the UNDER-LEVELED bonus reduction of all stamps in your collection, now and forever. Amen.:  → ✔
+  - The Artifact Matrix: Extends the Laboratory Event Horizon, adding another bonus to connect to! In particular, a boost to Artifact Find Chance!:  → ✔
+  - Crop Depot Scientist: Employs a friendly scientist blobulyte to keep a Data Sheet of all the crops you've ever found!:  → ✔
+  - Reinforced Science Pencil: Adds a new bonus type to your crop scientist's Data Sheet! Specifically '+20% Total Damage' per Crop!:  → ✔
+  - Essence Confetti: Adds a new bonus of +3% All Essence Gain per 10 items found after 1000 items, as shown at The Slab in World 5.:  → ✔
+  - Gold Food Beanstalk: Grows a giant beanstalk behind the ninja castle! Drop a stack of 10,000 Gold Food to add it with the beanstalk and permanently gain its bonus!:  → ✔
+  - Jade Coin Magnetism: Adds a new bonus of +5% Jade Coin Gain per 10 items found after 1000 items, as shown at The Slab in World 5.:  → ✔
+  - Science Pen: Adds a new bonus type to your crop scientist's Data Sheet! Specifically '1.02x Plant Evolution Chance in Gaming (multiplicative)' per Crop!:  → ✔
+  - Shrine Collective Bargaining Agreement: Shrines no longer lose EXP when moved around, so you can finally bring those baddies out of retirement!:  → ✔
+  - Science Marker: Adds a new bonus type to your crop scientist's Data Sheet! Specifically '+8% Jade Coin Gain' per Crop!:  → ✔
+  - MSA Expander II: Adds a new bonus type to the Miniature Soul Apparatus in World 3, specifically Jade Coin Gain!:  → ✔
+  - No Meal Left Behind: Every 24 hours, your lowest level Meal gets +1 Lv. This only works on Meals Lv 2 or higher, and doesn't trigger on days you don't play.:  → ✔
+  - Science Featherpen: Adds a new bonus type to your crop scientist's Data Sheet! Specifically '1.10x Cooking Speed (multiplicative)' per Crop!:  → ✔
+  - Revenge of the Pickle: Adds a new boss page to the left of World 1 in Deathnote. Each BoneJoePickle in your inventory counts as +1 Boss Deathnote Kill!:  → ✔
+  - The Slab Matrix: Further extends the Laboratory Event Horizon, adding another bonus to connect to! In particular, a boost to all bonuses from the Slab!:  → ✔
+  - Science Environmentally Sourced Pencil: Adds a new bonus type to your crop scientist's Data Sheet! Specifically '+15% Cash from Mobs' per crop found!:  → ✔
+  - MSA Expander III: Adds a new bonus type to the Miniature Soul Apparatus in World 3, specifically All Essence Gain!:  → ✔
+  - Papa Blob's Quality Guarantee: Increases the Max Level of all cooking meals by +10. Better meals, better levels, Papa Blob's.:  → ✔
+  - Science Crayon: Adds a new bonus type to your crop scientist's Data Sheet! Specifically '+7% Shiny Mob Lv Up Rate and Mob Breeding Rate' per Crop!:  → ✔
+  - Supersized Gold Beanstacking: You can now drop a stack of 100,000 Gold Food to supersize it! This will obviously give a bigger bonus, and will even enlargen the food on the stalk!:  → ✔
+  - Charmed, I'm Sure: All your Ninja Twins can now equip two of the same charm at once!:  → ✔
+  - Deal Sweetening: Earn +25% more Magic Beans from the mysterious Legumulyte bean merchant found in the Troll Broodnest map.:  → ✔
+  - The Spirit Matrix: Even further extends the Laboratory Event Horizon, adding another bonus to connect to! In particular, a boost to W6 Skill exp gain!:  → ✔
+  - The Crop Matrix: Yet again even further extends the Laboratory Event Horizon, adding another bonus to connect to! In particular, a boost to Crop Depot!:  → ✔
+  - Gaming to the MAX: All plant types in Gaming have +1 Max Evolution, but this one is 50,000x rarer than normal and will make you wonder if evolution is even real (it is):  → ✔
+  - Chef Geustloaf's Cutting Edge Philosophy: Increases the Max Level of all cooking meals by +10 again! But oh hoho, you sir are no Chef Geustloaf! Good luck cooking to these LVs!:  → ✔
+  - Sovereign Artifacts: You can now find Sovereign Artifacts from sailing, but only if you've found the Eldritch form first.:  → ✔
+  - New Critter: Unlocks a new critter type to capture! These have their own very special vial in Alchemy.:  → ✔
+  - Brighter Lighthouse Bulb: You can now find 3 additional Artifacts from The Edge island.:  → ✔
+  - Laboratory Bling: Adds 3 new Jewels to unlock at the Jewel Spinner in W4 Town. Or, get one for free every 700 total Lab LV as shown in Rift Skill Mastery.:  → ✔
+  - Science Paintbrush: Adds a new bonus type to your crop scientist's Data Sheet! Specifically '+0.1 Base Critter caught in Trapping' per Crop!:  → ✔
+  - Ionized Sigils: Sigils can now be upgraded a 3rd time. Push past lame ol' yellow, and further increasing those sigil boosts!:  → ✔
+  - The Endercaptain: Adds the Endercaptain to Recruitment pool. They're very rare, and have a hidden account-wide +25% Loot Multi and Artifact Find.:  → ✔
+  - Mob Cosplay Craze: Certain monsters in World 6 will now have a rare chance to drop Ninja Hats, but only the ones you've found already from the Ninja Castle!:  → ✔
+  - New Bribes: Mr. Pigibank is up to no good once again, and he's looking to get some funding from his favorite patron... you. Well, your wallet specifically.:  → ✔
+  - True Godly Blessings: All Divinity Gods give 1.05x higher Blessing bonus per God Rank. Whats a Blessing bonus? Select a god, it's the one on the bottom, go look.:  → ✔
+  - Science Highlighter: Adds a new bonus type to your crop scientist! Specifically '+1% Drop Rate' per Crop after 100! So having 105 crops would only give +5%:  → ✔
+  - Emperor Season Pass: There is now a 50% chance to get +2 visits to the Emperor every day, and your maximum visits goes up from 6 to 11:  → ✔
+  - Science Fancy Pen: Adds the 'Spelunky' bonus to your scientist, which boosts both POW and Amber gain by 5% per Crop after 200! So having 210 crops only gives +50%: 0 → 1
+  - Palette Slot: Unlocks +1 Palette Slot in Gaming! This would be kinda pointless on it's own... so it comes with +100% Palette Luck!: 0 → 1
+  - Another Gallery Podium: Pardon my interruption sir, but I must urge you to buy this upgrade... another podium slot for your Gallery would be most becoming indeed!: 0 → 1
+  - Coral Conservationism: Boosts daily coral gain at the Coral Reef in World 7 in Shimmerfin Deep Town in the game IdleOn on the Left side of the map by +20%: 0 → 1
+  - Science Chalk: Adds a new bonus type to your crop scientist! Specifically '+1% Research EXP' per 10 Crops after 200! So 240 crops would only give +4%: 0 → 1
+  - Depth Charge Disposal: All Minehead opponents in Mr. Minehead's Depth Charge game have 1 less Depth Charge to deploy! Less mines means less booms!: 0 → 1
+  - Optimal Optometry: Your Optical Monocles give 1.35x more Insight EXP/hr, and your Kaleidoscopes have a 1.06x larger boost to adjacent magnifiers!: 0 → 1
+  - Menagerie Maxxing: You get +1 extra mission in the Luminous Menagerie, as well as a small but noble 1.10x hourly Lumi gains multiplier!: 0 → 1
+
+**Info - Pristine Charm Odds and Collection:**
+- _Pristine Charm Odds: 0.15%_
+  - Each regular Charm found today lowers this, from 0.15% down to 0% at 120 found (you're at 0/120, resets daily): 11 → 23
+  - Nomadic-30: Pristine Collector: x1 higher chance to find Pristine Charms in Sneaking (+2% per level): 0 → 999999
+- _Collect all Pristine Charms_
+  - Sparkle Log: 1.2x Total DMG:  → ✔
+  - Fruit Rolle: +20% AGI:  → ✔
+  - Glowing Veil: 1.4x Artifact Find Chance: 0 → 1
+  - Cotton Candy: 1.15x Drop Rate:  → ✔
+  - Sugar Bomb: +20% STR:  → ✔
+  - Gumm Eye: +20% LUK: 0 → 1
+  - Bubblegum Law: 1.25x Kill per Kill: 0 → 1
+  - Sour Wowzer: +50% Sneaking EXP gain:  → ✔
+  - Crystal Comb: 1.3x Bigger Summoning Winner Bonuses: 0 → 1
+  - Rock Candy: +50% Farming EXP gain: 0 → 1
+  - Lollipop Law: +20% WIS:  → ✔
+  - Taffy Disc: 1.5x Higher Overgrowth Chance: 0 → 1
+  - Stick of Chew: 1.3x All Essence Generation: 0 → 1
+  - Treat Sack: 1.4x Jade Coin gain:  → ✔
+  - Gumm Stick: +50% Golden Food bonus: 0 → 1
+  - Lolly Flower: +25% Printer Output:  → ✔
+  - Gumball Necklace: 1.4x Money from Monsters: 0 → 1
+  - Liqorice Rolle: 1.25x Bigger Bonuses of Non Misc Stamps:  → ✔
+  - Glimmerchain: 1.3x Extra Deathbringer Bones: 0 → 1
+  - Twinkle Taffy: 1.3x Extra Windwalker Dust:  → ✔
+  - Jellypick: +20% Stamp Doubler Bonus: 0 → 1
+  - Candy Cache: 1.4x Villager EXP:  → ✔
+  - Mystery Fizz: 1.3x Extra Arcane Cultist Tachyons: 0 → 1
+
+
+## Best Beanstalk tier met: 0/4 Late W6
+**Tier 0 - Deposit Golden Foods to the Beanstalk:**
+- _To reach Tier 1_
+  - Golden Peanut: Smithing: 6.36K → 10K
+- _To reach Tier 2_
+  - Golden Cake: Smithing: 1.31K → 10K
+- _To reach Optional Tier 5_
+  - Golden Bread: W3 Colo (efficient) or W5 Colo (fast): 15.17K → 100K
+
+**Info - Golden Food Bonus:**
+  - Golden Peanut: Increases Mining Efficiency by 0/657.35%.: 0 → 3
+  - Butter Bar: Increases your Base Accuracy by 961/1314.71. And tastes great! This is technically golden food!: 2 → 3
+  - Golden Jam: Increases your Max Health by 480.5/657.35%.: 2 → 3
+  - Golden Kebabs: Increases Total Damage to all monsters by 320.33/438.24%.: 2 → 3
+  - Golden Meat Pie: Increases your Total Defence by 480.5/657.35%: 2 → 3
+  - Golden Nomwich: Increases Base Damage Dealt to all monsters by 6406.64/8764.7.: 2 → 3
+  - Golden Ham: Increases Skill EXP earned from all skills by 288.3/394.41%.: 2 → 3
+  - Golden Bread: Boosts coins dropped by mobs by 330.57/657.35%.: 1 → 3
+  - Golden Ribs: Increases Fishing Efficiency by 640.66/876.47%.: 2 → 3
+  - Golden Cheese: Claiming AFK gains levels up shrines 320.33/438.24% faster.: 2 → 3
+  - Golden Grilled Cheese Nomwich: STR AGI WIS and LUK all increased by 219.12%.:  → ✔
+  - Golden Hampter Gummy Candy: Claiming AFK gives Sailing AFK time 368.38/503.97% chance.: 2 → 3
+  - Golden Nigiri: Increases Class EXP gain by 876.47%.:  → ✔
+  - Golden Dumpling: Increases all AFK Gains rate by 64.07/87.65%.: 2 → 3
+  - Golden Cake: Increases Drop Rate by 0/175.29%.: 0 → 3
+  - Golden Saltwater Taffy: Increases Spelunking EXP gain by 0/21.91%.: 0 → 3
+
+
+## Emperor Showdown
+**Info - Total Currencies and Bonuses:**
+- _Currencies_
+  - Daily Attempts: 1 Current Attempts: 7/10:  → ✔
+- _Bonuses_
+  - 4.49x Ninja Stealth +0.3x per level: 11 → ∞
+  - 1.47x Deathbringer Extra Bones +0.05x per level: 9 → ∞
+  - 62.83% cheaper Farming Upgrades: 8 → ∞
+  - +2 Opals +1 per level: 2 → ∞
+  - 1.42x Windwalker Extra Dust +0.05x per level: 8 → ∞
+  - +63% Equinox Bar Fill Rate +15% per level: 4 → ∞
+  - 1.15x Arcane Cultist Extra Tachyons +0.05x per level: 3 → ∞
+  - 3.12x Gaming Bit gain +0.5x per level: 4 → ∞
+  - 1.01x Summoning Winner Bonuses +0.01x per level: 1 → ∞
+  - +5% something World 7ish +5% per level: 1 → ∞
+  - +5% something World 7ish +5% per level: 1 → ∞
+  - +21% Drop Rate +10% per level: 2 → ∞
+
+**Info - Upcoming Showdowns:**
+  - Showdown 55 HP: 1.80e+24 Reward: +0.3x Ninja Stealth: 54 → 55
+  - Showdown 56 HP: 2.78e+24 Reward: 20% cheaper Farming Upgrades: 54 → 56
+  - Showdown 57 HP: 4.28e+24 Reward: +0.05x Windwalker Extra Dust: 54 → 57
+  - Showdown 58 HP: 6.59e+24 Reward: +1 Opals: 54 → 58
+  - Showdown 59 HP: 1.02e+25 Reward: +0.05x Deathbringer Extra Bones: 54 → 59
+  - Showdown 60 HP: 1.56e+25 Reward: +0.3x Ninja Stealth: 54 → 60
+  - Showdown 61 HP: 2.41e+25 Reward: 20% cheaper Farming Upgrades: 54 → 61
+  - Showdown 62 HP: 3.71e+25 Reward: +0.05x Windwalker Extra Dust: 54 → 62
+  - Showdown 63 HP: 5.71e+25 Reward: +15% Equinox Bar Fill Rate: 54 → 63
+  - Showdown 64 HP: 8.79e+25 Reward: +0.3x Ninja Stealth: 54 → 64
+  - Showdown 65 HP: 1.35e+26 Reward: +0.05x Deathbringer Extra Bones: 54 → 65
+  - Showdown 66 HP: 2.09e+26 Reward: 20% cheaper Farming Upgrades: 54 → 66
+  - Showdown 67 HP: 3.21e+26 Reward: +0.05x Windwalker Extra Dust: 54 → 67
+  - Showdown 68 HP: 4.95e+26 Reward: +0.3x Ninja Stealth: 54 → 68
+  - Showdown 69 HP: 7.62e+26 Reward: +0.05x Arcane Cultist Extra Tachyons: 54 → 69
+  - Showdown 70 HP: 1.17e+27 Reward: +15% Equinox Bar Fill Rate: 54 → 70
+  - Showdown 71 HP: 1.81e+27 Reward: +0.05x Windwalker Extra Dust: 54 → 71
+  - Showdown 72 HP: 2.78e+27 Reward: 20% cheaper Farming Upgrades: 54 → 72
+  - Showdown 73 HP: 4.28e+27 Reward: +0.5x Gaming Bit gain: 54 → 73
+  - Showdown 74 HP: 6.60e+27 Reward: +0.3x Ninja Stealth: 54 → 74
+
+
+## Spelunking Information WIP
+**Info - Cave Bonuses:**
+  - Pebble Cove: World's End island & Omnipotent Artifact tier unlocked in Sailing!:  → ✔
+  - Sedimeadow: Superbits in Gaming now has a 2nd page full of new upgrades!: 0 → 1
+  - Rustbelt 03: Cards can now be upgraded to 6-Star Majestic quality!: 0 → 1
+  - Blushpit: Unlocks the Exotic Market tab & Medal seed type in Farming!: 0 → 1
+  - Chucklemire: Teal Summoning is now available, with new upgrades and opponents!: 0 → 1
+  - Lunarheim: +30 Max LV for Cooking Meals! +1 Super Talent PTS! +2 Gallery Slots!: 0 → 1
+  - Bizarrio: Sigils can be upgraded a 4th time to Ethereal! Each one also gives +0.2% Prisma Bubble Multi!: 0 → 1
+  - Glitter End: Get a brand new Shape for your Research Grid!: 0 → 1
+  - Scoutpost: Palette Colours now give 1.50x bonuses, and Palette Luck is +4% higher per Gaming LV: 0 → 1
+  - Exiled Throne: 1.50x chance for Marble Drops on Royal Guardians, and +50 Royal Guardian Talent PTS!: 0 → 1
+
+**Info - The Fear Within:**
+  - Level 8: +40 Base Spelunking Efficiency Required pages: 100: Linear +5 per level → ∞
+  - Level 0: +0/1000% Total Spelunking Efficiency Required pages: 2000: 0.00% 10% at level 112 with bonus 100% → 100%
+  - Level 0: +0/30% Faster Spelunking Speed Required pages: 25000: 0.00% 10% at level 223 with bonus 3% → 100%
+
+**Info - Decay Surrounds:**
+  - Level 0: +0 Base Spelunking Efficiency Required pages: 100: Linear +10 per level → ∞
+  - Level 0: +0/30% Spelunking EXP gain Required pages: 2500: 0.00% 10% at level 56 with bonus 3% → 100%
+  - Level 0: 1/5x Total Spelunking POW Required pages: 10000: 0.00% Starts working after level 0, once above 1x → 100%
+  - Level 0: 1/5x Total Amber Found Required pages: 200000: 0.00% Starts working after level 0, once above 1x → 100%
+
+**Info - This is Gospel:**
+  - Level 0: +0/25 Max Stamina for All Players Required pages: 100: 0.00% 10% at level 56 with bonus 2.5 → 100%
+  - Level 0: +0/50% Faster Stamina Regeneration Required pages: 10000: 0.00% 10% at level 67 with bonus 5% → 100%
+  - Level 0: 0/250% extra Overstim Fill Rate Required pages: 200000: 0.00% 10% at level 112 with bonus 25% → 100%
+
+**Info - No Escape:**
+  - Level 0: +0/10% Max Stamina for All Players Required pages: 100: 0.00% 10% at level 45 with bonus 1% → 100%
+  - Level 0: +0/50% Spelunking EXP gain Required pages: 4000: 0.00% 10% at level 67 with bonus 5% → 100%
+  - Level 0: +0/3% chance to not use up Elixir Required pages: 100000: 0.00% 10% at level 112 with bonus 0.3% → 100%
+  - Level 0: 0/50% extra Chapter LVs from Pages Required pages: 500000: 0.00% 10% at level 223 with bonus 5% → 100%
+
+**Info - Sunken Plunder:**
+  - Level 0: +0/25% Grand Discovery Chance Required pages: 100: 0.00% 10% at level 112 with bonus 2.5% → 100%
+  - Level 0: 0/3x Total Amber Found Required pages: 80000: 0.00% Starts working after level 1,750, once above 1x → 100%
+  - Level 0: 0/3x Total Spelunking POW Required pages: 1000000: 0.00% Starts working after level 1,750, once above 1x → 100%
+
+**Info - Kelp Primeval:**
+  - Level 0: 0/10x Total Spelunking POW Required pages: 5000: 0.00% Starts working after level 388, once above 1x → 100%
+  - Level 0: 0/10x Total Amber Found Required pages: 80000: 0.00% Starts working after level 388, once above 1x → 100%
+  - Level 0: +0/60% Faster Stamina Regeneration Required pages: 1500000: 0.00% 10% at level 667 with bonus 6% → 100%
+
+**Info - Burning Crusade:**
+  - Level 0: +0/80% Spelunking EXP gain Required pages: 100: 0.00% 10% at level 112 with bonus 8% → 100%
+  - Level 0: 0/2x Grand Discovery Chance Required pages: 50000: 0.00% Starts working after level 3,000, once above 1x → 100%
+  - Level 0: 0/12x Total Spelunking POW Required pages: 2000000: 0.00% Starts working after level 318, once above 1x → 100%
+
+**Info - Lore Bonus Multi:**
+- _Total Bonus Multi: 1x_
+- _Multi Group A: 1x_
+  - Artifact - Pointagon All Chapter Lore bonuses in Spelunking are 1.30x Bigger! Undiscovered Bonus:: 0 → 7
+
+
+## Meritocracy WIP
+**Info - Meritocracy Bonuses:**
+- _Current Bonus_
+  - The Bonus Ballo... ugh, THAT guy... the Bonus Ballot's stuff is like 2x more or whatever...
+- _On Vote_
+  - Multiplies your chance to get Double Snail Mail each day by 2.5x:  → 16%
+  - Multiplies your Monument Reward Multi by 3x:  → 52%
+  - All masterclasses find 3x more Bones, Dust, and Tachyons:  → 32%
+- _All Bonuses_
+  - Multiplies all Gaming Bits gained by 8x
+  - Multiplies your chance to get Double Snail Mail each day by 2.5x
+  - Kattlekruk gives 3x more Bubble LVs than normal each day
+  - Multiplies how many Shiny Critters you get from Trapping by 5x
+  - Multiplies your Total Damage dealt to monsters by 3x
+  - Multiplies all the Jade your ninja twins find by 10x
+  - Multiplies your Monument Reward Multi by 3x
+  - Multiplies your total Palette Luck in Gaming by 3x
+  - The Bonus Ballo... ugh, THAT guy... the Bonus Ballot's stuff is like 2x more or whatever...
+  - Multiplies Skill EXP gain by 2.25x
+  - You get 2x more Ribbons added to your Ribbon Shelf every day
+  - Multiplies Feather and Fish production Rate by 100x for your friends Orion and Poppy
+  - Your Beryllium atom creates 3x more PO Boxes each day while still using up just 1 Silver Pen
+  - All material costs for upgrading Stamp Max LV are 2x lower
+  - You're guaranteed 2x more Crystal Mobs than normal to start each day
+  - Get 2x more Worship PTS while playing Tower Defence
+  - Stamina Regeneration Rate in Spelunking is 3x faster
+  - Multiplies the chance for Killroy Skulls to drop by 3x
+  - When you claim 48hrs or less of AFK gains on a Masterclass, you get 3x more AFK items
+  - All of your Vials give 1.5x higher bonuses than normal
+  - All of your Sigils give 1.4x higher bonuses than normal
+  - All of your Starsigns give 1.6x higher bonuses than normal
+  - All of your Slab give 1.3x higher bonuses than normal
+  - Your Brain Coral gives 3x more daily LVs for your Grind Time bubble
+  - All masterclasses find 3x more Bones, Dust, and Tachyons
+  - All of your Statues give 1.5x higher bonuses than normal
+  - Multiplies Class EXP gain by 2.5x
+
+
+## Gallery WIP
+**Info - Get and bring to Codfrey:**
+- _Trophy_
+  - King of Food 20% Food Effect: 0 → 1
+  - Dice Dynamo 2% Luk: 0 → 1
+  - Ultra Unboxer 3% Drop Rate: 0 → 1
+  - Megalodon 15% Crit Chance 10% Total Damage: 0 → 1
+  - Idle Skiller 15% Skill Efficiency: 0 → 1
+  - Master of Nothing 10% All Afk Gain 70% Skill Exp: 0 → 1
+  - Nebula Royal 50% Skill Exp: 0 → 1
+  - Baller 3% All Stats 3% All Afk Gain: 0 → 1
+  - Heroic Spirit 10% Afk Gains Multi 20% Damage Multi: 0 → 1
+  - Nine Dart Finish 9% Drop Rate Multi 9% Afk Gains Multi: 0 → 1
+  - Luckiest Lad 777% Drop Rate: 0 → 1
+- _Nametag_
+  - Spring Flowers Nametag 15% Skill Exp: 0 → 1
+  - Trash Tuna Nametag 200% Fishing Xp Gain: 0 → 1
+  - Summer Shovel Nametag 15% Xp From Monsters 4% All Stats: 0 → 1
+  - 3rd Anniversary IdleOn Nametag 3% All Afk Gain 3% Drop Rate: 0 → 1
+  - Lovely Day Nametag 60% Damage Bonus 200% Money: 0 → 1
+  - Spectacular 4th Year Nametag 144% Class Exp Multi 44% All Afk Gain: 0 → 1
+  - 4th Anniversary IdleOn Nametag 14% All Afk Gain 14% Damage Multi: 0 → 1
+  - Deadbones Nametag 25% Drop Rate Multi 35% Drop Rate: 0 → 1
+  - Treasure Nametag 25% Drop Rate 25% Money: 0 → 1
+  - Tome Journeyman Nametag 7% Fight Afk Gain 7% Skill Afk Gain: 0 → 1
+  - Tome Expert Nametag 10% Total Damage 10% Mob Respawn: 0 → 1
+  - Tome Elite Nametag 12% Damage Multi 12% Multikill Per Tier: 0 → 1
+  - Tome Pro Nametag 15% Class Exp Multi 15% Bonus Money: 0 → 1
+  - Tome Master Nametag 17% Bonus Kills 17% All Stats: 0 → 1
+  - Tome Legend Nametag 20% Drop Rate Multi 20% Afk Gains Multi: 0 → 1
+  - Reliquarium Nametag 20% Drop Rate Multi 20% Afk Gains Multi: 0 → 1
+  - Sweet Chocolate Nametag 25% Xp From Monsters 10% Drop Rate: 0 → 1
+  - Pot of Gold Nametag 30% Drop Rate Multi 100% Money: 0 → 1
+  - Emerald Nametag 25% Kills In World 6: 0 → 1
+  - 5th Anniversary IdleOn Nametag 5% Drop Rate Multi 5% Damage Multi: 0 → 1
+  - Wonderful 5th Year Nametag 25% Kills In World 7 55% Class Exp Multi: 0 → 1
+  - Grand Egg Nametag 25% Afk Gains Multi 25% Bigger Damage: 0 → 1
+  - All That Glitters Nametag 250% Xp From Monsters 50% Class Exp Multi: 0 → 1
+  - Singed Nametag 50% Damage Bonus 10% Kills In World 7: 0 → 1
+  - Spooky Scary Nametag 100% Research Exp: 0 → 1
+
+**Info - Gallery Showcase:**
+- _Trophy podium_
+  - One of the Divine 148.06% Drop Rate 123.38% Total Damage Podium Multi: 2.5x
+  - Gladiator 28.2% Damage Multi Podium Multi: 2x
+  - Luckier Lad 141.01% Drop Rate 14.1% Luk Podium Multi: 2x
+  - Beach Bro 105.76% Money Podium Multi: 1.5x
+  - Lucky Lad 14.81% Drop Rate Podium Multi: 1.5x
+  - Frost Prince 16.92% Total Damage Podium Multi: 1.5x
+  - Club Maestro 74.03% Skill Exp Podium Multi: 1.5x
+  - Critter Baron 10.58% Agi Podium Multi: 1.5x
+- _Trophy inventory_
+  - Blunder Hero 1.27% Skill Afk Gain Inventory Multi: 0.3x
+  - Original Gamer 0.85% Xp From Monsters Inventory Multi: 0.3x
+  - Club Member 1.27% Xp From Monsters Inventory Multi: 0.3x
+  - YumYum Sheriff 5.08% Boss Damage Inventory Multi: 0.3x
+  - Trailblazer 8.46% Xp From Monsters Inventory Multi: 0.3x
+- _Nametag_
+  - Riftwalker Nametag 70.5% Xp From Monsters Level Multi: 1x: 1 → 5
+  - Balling Nametag 141.01% Drop Rate Level Multi: 2.5x:  → ✔
+  - Vman Nametag 14.1% Multikill Per Tier Level Multi: 1x: 1 → 5
+  - Island Adventurer Nametag 14.1% Fight Afk Gain 7.05% Fishin Efficincy Level Multi: 1x: 1 → 5
+  - Falloween Nametag 70.5% Mining Xp Gain 8.46% Skill Afk Gain Level Multi: 2x: 3 → 5
+  - Nightshade Nametag 11.28% All Afk Gain Level Multi: 2x: 3 → 5
+  - Megafeather Nametag 45.12% Damage Multi Level Multi: 1.6x: 2 → 5
+  - Timeless Nametag 56.4% Damage Multi Level Multi: 1x: 1 → 5
+  - Snowflake Nametag 6.77% All Afk Gain 6.77% Damage Multi Level Multi: 1.6x: 2 → 5
+  - Frostyman Nametag 35.25% All Afk Gain 21.15% Damage Multi Level Multi: 1x: 1 → 5
+  - Aethermoon Nametag 112.81% All Afk Gain 14.1% Drop Rate Level Multi: 1x: 1 → 5
+  - Tome Apprentice Nametag 14.1% Drop Rate 14.1% Money Level Multi: 2x: 3 → 5
+  - Cropfall Nametag 56.4% Bonus Class Exp 180.49% Xp From Monsters Level Multi: 1.6x: 2 → 5
+  - Gingerbread Nametag 97.3% Damage Multi 162.16% Total Damage Level Multi: 2.3x: 4 → 5
+
+**Info - Gallery Bonuses:**
+  - 153.84 Weapon Power
+  - 292.45 STR
+  - 306.56 AGI
+  - 264.25 WIS
+  - 601.97 LUK
+  - 329.26 Defence
+  - 0% Food Effect
+  - 473.09% Drop Rate
+  - 261.57% Xp From Monsters
+  - 14.1% Luk
+  - 9.73% Skill Afk Gain
+  - 10.58% Agi
+  - 5.08% Boss Damage
+  - 0% Crit Chance
+  - 302.47% Total Damage
+  - 74.03% Skill Exp
+  - 119.86% Money
+  - 0% Skill Efficiency
+  - 166.11% All Afk Gain
+  - 0% All Stats
+  - 254.95% Damage Multi
+  - 0% Afk Gains Multi
+  - 0% Drop Rate Multi
+  - 14.1% Multikill Per Tier
+  - 0% Fishing Xp Gain
+  - 14.1% Fight Afk Gain
+  - 7.05% Fishin Efficincy
+  - 70.5% Mining Xp Gain
+  - 0% Damage Bonus
+  - 0% Class Exp Multi
+  - 0% Mob Respawn
+  - 0% Bonus Money
+  - 0% Bonus Kills
+  - 56.4% Bonus Class Exp
+  - 0% Kills In World 6
+  - 0% Kills In World 7
+  - 0% Bigger Damage
+  - 0% Research Exp
+
+
+## Legend Talents
+**Info - Legend Talents:**
+  - Super Talent Points: You get +1 Super Talent Point at Class LV 500, LV 600, LV 700 and so on. Spend these on Talents to give them +100 LV!:  → ✔
+  - Super Duper Talents: Super Talent PTS give +50 more LVs to talents than they normally do:  → ✔
+  - Shrine World Order Bill: Introduces a bill to congress that will make Shrines gain EXP from AFK gains no matter what world you're in!:  → ✔
+  - Recycled Particle Upgrades: 100% of Unspent 'Alternate Particle Upgrades' each day are spent equally across the 1st bubbles of each colour, for free!:  → ✔
+  - Obsolete No More: The Metal Detector bonus from Equinox Valley no longer resets when you find a new best nugget:  → ✔
+  - Double Aint Enough: ''2x Statue and Gold Food drops'' now drop in bundles of 5.0x instead!:  → ✔
+  - Blue Ribbon Certification: Get +0 more Ribbons every day for your Ribbon Shelf in Cooking Next Lv: +1 more daily Ribbons: 0 → 4
+  - Extended Database: +0 Max LV for 5th column of Farming Land Rank Database Next Lv: +10 Max LV for 5th column: 0 → 3
+  - Cog Lover: You can claim +4 more Jeweled Cogs every day, if you have them unlocked...:  → ✔
+  - Kruk be Bubblin': Kattlekruk gives +0 more Bubble LVs per day for each of his bubbles Next Lv: +10 LVs per day from Kattlekruk: 0 → 5
+  - Familiar Firesale: Whenever you buy a Summoning Familiar, there's a 80% chance for the cost to not go up at all... almost like it's free!):  → ✔
+  - Superb Gallerium: The first 4 normal showcase slots in your Gallery are 1 grade higher (i.e. they become Featured, and give 150% bonuses):  → ✔
+  - Daily Shopping Spree: The first 0 upgrades you buy each day for Masterclasses are 80% cheaper Next Lv: +8 daily cheap upgrades: 0 → 3
+  - Inevitable Builder: Gives 1 additional Trimmed Construction Slot, and makes them 2.5x faster!:  → ✔
+  - 6 O'Clock Crystals: 4.0x more Guaranteed Crystal Mobs every day. You currently get daily guaranteed.:  → ✔
+  - Greatest Drop Party Ever: +2000% Drop Rate for all players! This bonus is additive, not a multiplier.:  → ✔
+  - Thanatos's Teachings: +0% extra kills, for opening portals and Deathnote. This bonus is additive, not a multiplier. Next Lv: +200% extra kills: 0 → 2
+  - Midusian Appetite: +0% total Golden Food bonus. This bonus is additive, not a multiplier. Next Lv: +500% Golden Food bonus: 0 → 3
+  - Wowa Woowa: The bonus from Prisma Bubbles and Exalted Stamps is +15% higher:  → ✔
+  - Coral Restoration: +0% more Daily Coral gained each and every day! Next Lv: +30% Daily Coral gain: 0 → 2
+  - Skillium Fancyson: 1.0x higher EXP gain for all skills, except Research and W7 Skill 3! Next Lv: 1.75x Skill EXP gain: 0 → 4
+  - Big Sig Fig: All your Sigils in Alchemy level up 1.0x faster than normal Next Lv: 2.5x Sigil level up speed: 0 → 3
+  - More Soot More Salt: Refinery cycles are 1.0x faster Next Lv: 1.75x faster Refinery cycles: 0 → 2
+  - Yet Another Printer Multi: +0% printer output every day for 20 days, resets when taking a new sample! Next Lv: +5% daily printer output, maxed out at 20 days: 0 → 2
+  - Reduced Jail Sentence: 1.0x higher EXP gain for both Laboratory and Divinity Next Lv: 2.5x Lab and Divinity EXP gain: 0 → 2
+  - Purebred Eggs: The chance for eggs in Breeding to rank up, which remember gives higher Mob Power, is 1.0x higher than normal! Next Lv: 10.0x Breeding Egg luck: 0 → 1
+  - Davey Jones Returns: 1.6x bonus to all the same stats that 'Davey Jones Training' gives, check it in W5 Gemshop. Also, -60% Minimum Travel Time:  → ✔
+  - Opa Opal Style: Villagers at the Hole in World 5 gain 4.0x more EXP:  → ✔
+  - Best Story Ever Told: 1.0x higher Reward Multi for all Monument Stories in the W5 caverns. Also, reward multi's build up for an extra +0 hours! Next Lv: 1.5x higher Reward Multi: 0 → 3
+  - Buy One Get One Free: Get 1.0x more LVs when buying Exotic Market upgrades Next Lv: 2.0x more LVs: 0 → 2
+  - The Charms got Rizz: All of your Gold Charms in Sneaking give 1.0x higher bonuses Next Lv: 1.25x higher bonuses: 0 → 2
+  - Blessed Be Thy Luck: 1.0x better luck when using Blessings in your Sneaking inventory Next Lv: 2.0x better Blessing luck: 0 → 2
+  - Lightning Fast Naps: 1.5x faster Stamina regeneration for Spelunking:  → ✔
+  - Furry Friends Forever: The 'rest-of-the-game' bonuses from your friends Orion and Poppy are all 1.0x bigger Next Lv: 3.0x bigger 'rest-of-the-game' bonuses: 0 → 2
+  - Flopping a Full House: Actively equipped cards give 1.75x higher bonuses, and this stacks with Lab chips!:  → ✔
+  - Picasso Gaming: All the bonuses from your Gaming Palette colours are 1.0x higher Next Lv: 1.25x higher Palette bonuses: 0 → 5
+  - +1 Slab: The Slab in World 5 gives 1.0x bigger bonuses Next Lv: 1.15x bigger Slab bonuses: 0 → 2
+  - Whats in your Jar?: 1.0x higher bonuses from all of your Jar Collectibles in Cavern 11 Next Lv: 1.2x collectible bonuses: 0 → 2
+  - Democracy FTW: The Bonus Ballot gives a +0% higher bonus for the winning bonus of the week Next Lv: +25% higher Ballot Bonus: 0 → 1
+  - May the Best Man Win: The Multi Meritocracy gives a +0% higher multiplier for the winning bonus of the week Next Lv: +20% higher Meritocracy Multi: 0 → 1
+
+
+## Coral Reef
+**Info - Corals:**
+  - Town Corals: 5011
+  - Level up Brain Coral: Every day you play, your Grind Time bubble gets LVs: 15 → 15
+  - Unlock Carnation Coral: Instantly gives Shells for the Luminous Menagerie!: 0 → 13
+  - Unlock Anemone Coral: Adds a new bonus to your Tome's Epilogue in World 4, which goes up with your Tome Score!: 0 → 10
+  - Unlock Pillar Coral: Adds a new mini 'Ninja Knowledge' upgrade, level it up with your Jade!: 0 → 12
+  - Unlock Paragorgia Coral: The Gallery gives higher bonuses, and has more slots for Trophies: 0 → 10
+  - Unlock Staghorn Coral: Blue...: 0 → 1
+
+**Info - Sources of daily Corals:**
+- _Total daily corals: 37.36_
+- _Base: 10_
+  - Base daily corals: 10:  → ✔
+- _Multi Group A: x1.75_
+  - Companions - Shellslug: 1.75x Daily Reef Coral (World 7 feature):  → ✔
+- _Multi Group B: x1_
+  - Event Shop - Coolral: x1.0/x1.3 Daily Corals: 0 → 1
+- _Multi Group C: x2_
+  - Gem Shop - More Coral (W7): x2.0/x3.0 Daily Corals: 5 → 10
+- _Multi Group D: x1.07_
+  - You now generate 0% more Daily Coral for the Coral Reef back in W7 town!: 0 → ∞
+  - +2% Daily Reef Coral per Woodular Shrine level above 200 Total Bonus: +0% Daily Reef Coral: 142 → 
+  - Clam Work: +0% Daily Corals past level 5: 0 → 6
+  - Killroy: +0% Daily Corals: 0 → ∞
+  - Stamps - Unlock Corale Stamp: 0 → 1
+  - Vial - Scale On Ice: +0% Daily Corals: 0 → 13
+  - Legend Talent - Coral Restoration: +0% more Daily Coral gained each and every day! Next Lv: +30% Daily Coral gain: 0 → 2
+  - Arcade Bonus 57: +4.73/20.1% Daily Coral: 31 → 101
+  - Jade Emporium - Coral Conservationism: Boosts daily coral gain at the Coral Reef in World 7 in Shimmerfin Deep Town in the game IdleOn on the Left side of the map by +20%: 0 → 1
+  - Shimmerfin Deep- Demonblub card: +2/14% Daily Coral (Passive): 1 → 7
+  - Level 0 Coral Statue: +0.00%: 0 → ∞
+
+
+## Research
+**Info - Research Grid:**
+  - Cellular Warfare (F3): Multiplies all damage dealt by your cells during operations by 1/1.2x A true operator must consider the indirect bloodcell gain...: 0 → 4
+  - Daily Operating Procedure (G3): Gives you +0 more operations to start every day at the Jelly Operator game!: 0 → 4
+  - Jelly Operator Linguistics (H3): You can now speak to the Jelly found in the Jellofish map to play the Jelly Operator game! Also, 1/1.4x more Bloodcells gained from operations!: 0 → 4
+  - Shakin' It (I3): Every day, you get another +0 extra uses for ALL your shakers at the Sushi Station! And +0/2% chance for free use when using Shakers!: 0 → 2
+  - Sushi Station Linguistics (J3): You can now speak to the knife found in the map past Glimbo to play the Sushi Station game! Also, 1.25/2x more Bucks gained from your Sushi!: 1 → 4
+  - Masterius Cookerius (K3): Multiplies your EXP gain for Cooking Mastery, a feature unlocked at Rift 61, by a massive 1/4x Also gives +0 Yellow PTS to spend on Meals!: 0 → 4
+  - Royal Rewards (L3): Regal Mobs now have a 0/40% chance to give +3 kills for your Royal Guardian's Orb of Virisimilitude instead of simply +2 kills: 0 → 4
+  - Menagerie Missionary (E4): Unlocks +0 more Missions for the Luminous Menagerie, so you can claim more shells and rank up! Also, +0/32% hourly Lumi Gains: 0 → 4
+  - Lil' Baby Menagerie (F4): Adds a baby menagerie jellyfish here in town for quick access to the Luminous Menagerie! Also boosts hourly Lumi Gains by 1/1.2x: 0 → 4
+  - Minehead Copium (G4): If your 1st click is on a depth charge, 50% chance it wiggles and doesn't count! Happens up to 0 times per game. Also, +0/60% Minehead Currency gain!: 0 → 4
+  - Minehead Damagio (H4): Multiplies all damage you deal in Mr Minehead's Depth Charge by 1/1.45x: 0 → 3
+  - Glimbo Insider Trading Secrets (I4): +0/1% Drop Rate TRUE Multi per 100 Glimbo Trades! Total Bonus:1x DR: 0 → 1
+  - Glimbo BOGO Offer (J4): Some of Glimbo's trades give +1 additional LVs! This works retroactively. Also, 1.1/1.2x Coin gain: 1 → 2
+  - All Quick All Done (K4): Every day, the first 'All Quick' use at the MSA in World 3 gives 1/2.5x more Souls and EXP!: 0 → 3
+  - Day 'N' Nite (L4): Increases the Max LV of all Day and Night Market upgrades by +0/200: 0 → 4
+  - Well Dressed (M4): The first MISC Bonus on your Attire Equipment (i.e. Clothing) gives 1/1.5x more bonus!: 0 → 2
+  - Divine Design (N4): Arctis nods in approval... all Research Grid bonuses are 1.05x higher. Also, +0/25% Drop Rate.: 0 → 1
+  - Risky Strategy (G5): Your Minehead Damage is boosted by +0/20% for every tile revealed in a single turn. This resets at the start of every turn.: 0 → 2
+  - Depth Charge Rematch! (H5): Gives you +0 more tries every day at Mr Minehead's Depth Charge! Also, +0/100% Minehead Currency/hr: 0 → 4
+  - More of that Minehead Money Pls (I5): Multiplies Minehead Currency/hr by 1/2x: 0 → 4
+  - Glimbo Linguistics (J5): You can now speak to Glimbo, and make trades with him! Also boosts coins dropped by monsters by 1.15/1.15x!:  → ✔
+  - Masterclass Research (K5): Reduces the cost of all OG Masterclass upgrades (DB, WW, AC) by 0/20% every day, FOREVER! Total Reduction:-0%: 0 → 2
+  - Spelunking Research (L5): Boosts Spelunking POW by +0/50% every day, FOREVER! Total Boost:1x POW: 0 → 2
+  - Legendary Green Fever (M5): Raises the Max LV of certain Green Legend Talents by +0. Also, 1/1.15x Class EXP gain!: 0 → 3
+  - Better Button (F6): All button bonuses are +0/15% bigger, which is ballin' since all button upgrades sans Class EXP are multiplicative!: 0 → 3
+  - Insta Skips (G6): Every week, you get +0 Insta uses for The Button on the Mantaray map, which let you skip the current demand. Also, +0/6% chance for +1 use every day: 0 → 2
+  - Eclectoplasmaticism (H6): What kind of word is Eclectopl... whatever, this gives you +0/1% TRUE DMG Multi per Eclectic Sigil!: 0 → 1
+  - Eclectic Sigils (I6): Sigils can be upgraded a 5th time to Eclectic! NOTE:You must defeat Lore Boss 7 in Spelunking first!: 0 → 1
+  - Mr Minehead Linguistics (J6): You can now speak to Mr Minehead and play his Depth Charge game! Also, +10/40 base Minehead Currency/hr: 1 → 4
+  - Legendary Yellow Fever (K6): Raises the Max LV of certain Yellow Legend Talents by +0. Also, 1/1.15x Class EXP gain!: 0 → 3
+  - Legendary Red Fever (L6): Raises the Max LV of certain Red Legend Talents by +0. Also, 1/1.15x Class EXP gain!: 0 → 3
+  - Legendary Brown Fever (M6): Raises the Max LV of certain Brown Legend Talents by +0. Also, 1/1.15x Class EXP gain!: 0 → 3
+  - Revival of the Undead Battalion (F7): Your Sailing Boats turn into the Undead Battalion at LV 400+ These boats find 3x more Treasure, are 3x faster, and have 3x higher Artifact Find Chance!: 0 → 1
+  - The Maw (G7): Unlocks a new island in Sailing, THE MAW! Also, 1/2x Artifact Find Chance. You'll need it.: 0 → 4
+  - Palettable Crowns (H7): +0/3% Palette Luck for every King Rat Crown you reclaim. Total Bonus:0%: 0 → 1
+  - Rat King of Olde (I7): You can now buy the Rat King from the Import Shop in Gaming! Also, +0/50% King Tokens per hour!: 0 → 2
+  - Transcendent Artifacts (J7): Unlocks Transcendent Sailing Artifacts tier, and boosts Artifact Find Chance by a smol +25/25%:  → ✔
+  - All Night Studying (K7): Boosts Research EXP gain by +0/100% You'll be filling out this Grid in no time at all!: 0 → 2
+  - Research AFK Gains (L7): +0/10% Research AFK Gains. This affects OFFLINE gains for Research, Minehead, Insight... everything Research related!: 0 → 2
+  - See 'Em All (M7): +0/5% Research EXP gain per Observation found! Total Bonus:+0%: 0 → 1
+  - Equinox Nightmares (G8): Unlocks new dreams to complete at the Equinox Valley in World 3! Also boosts Equinox Bar Fill Rate by 1/1.6x: 0 → 3
+  - Gaming Zuperbits (H8): Unlocks the Zuperbits page of Superbits in Gaming! Yea, you ain't done with those just yet! Also gives 1/5x Gaming Bit Multi!: 0 → 2
+  - Sticker Depot (I8): Unlocks the Sticker mechanic for Farming! Also, boosts Megacrop growth chance by 1/2.5x: 0 → 3
+  - Tiny Cogs (J8): Unlocks the Tiny Cog board, and generates a single Tiny Cog per day! Also boosts Flaggy Rate by 3/9x: 1 → 4
+  - Observationalistic (K8): Gives you +1 more Daily Rolls for getting new Observations! Also, +1/4% Research EXP gain!: 1 → 4
+  - Optical Monocle (L8): Gives +0 Optical Monocles to use for Observations! Also +0/4% Insight EXP gain, to level up your Observations faster with!: 0 → 4
+  - Oracular Spectacular (M8): Taking only what you need from it, your Optical Monocles generate +0/50% more Insight!: 0 → 2
+  - Game Design 101 (N8): Psst... you forgot to give Observation LV a purpose while helping Lava research new content! How about you do... Observations give 1/1.12x more EXP per LV!: 0 → 3
+  - Game Design 102 (O8): Design problem, why would players level up old Observations? How about... +0/4% Research EXP per TOTAL Observation LV! Total Bonus:0%: 0 → 4
+  - Stickery Crowns (H9): For every King Rat Crown you reclaim, your Megacrop growth chance goes up by 0/75%. Total Bonus:1x: 0 → 3
+  - Boony Crowns (I9): For every King Rat Crown you reclaim, all your stickers gives 0/1% higher bonuses. Total Bonus:0%: 0 → 1
+  - Adequate Sized, Actually (J9): All Tiny Cogs you get have a 0/100% chance be 1 Tier higher than they otherwise would've been! Huge, honestly!: 0 → 2
+  - Takin' Notes (K9): Multiplies Research EXP gain by 1/1.48x, TRUE multiplier style! So this bonus will never be additive!: 0 → 4
+  - Powered Down Research (L9): Further increases your Research AFK Gains rate by +0/2%, in your unending quest for 100%: 0 → 2
+  - Kaleidoscope (M9): Gives +0 Kaleidoscopes to use for Observations! Also, +0/20% Kaleidoscope effect!: 0 → 4
+  - Sticker-it To Em! (H10): Unlocks a new TRUE Damage Multiplier as shown in the Sticker Depot, which goes up by +0/2% for every Sticker you find!: 0 → 2
+  - Materials Science (I10): Reduces the Cycle Time for the Polymerization tab in the Refinery by 0/100%: 0 → 4
+  - Polymer Refinery (J10): Unlocks a new tab in the Refinery, POLYMERIZATION! Also, +0/10% faster refinery cycles for ALL tabs!: 0 → 2
+  - Pts Every Ten (K10): Get +0 extra Research PTS every 10 Research LVs! Also, +0/5% Research EXP Gain!: 0 → 1
+  - Sharp Eye (L10): Increase the max possible Roll while searching for new observations by +0, and +0/20% Research EXP gain!: 0 → 4
+  - Holding Onto You (M10): Twists the Kaleidoscope behind both of your eyes, increasing their effect by +0/30%: 0 → 3
+  - Smart Eye (L11): Raises the minimum possible Roll by +1 for each failed Roll, up to +0. This resets back to 0 upon a successful Roll. Also +0/15% Research EXP Gain.: 0 → 3
+
+**Info - Observations:**
+  - Bored Tree Level 0: 0/2 XP:  → ✔
+  - Shopping Oyseter Level 0: 0/3 XP:  → ✔
+  - Bridge Plank Level 0: 0/4 XP:  → ✔
+  - Carrot Patch Level 0: 0/4 XP:  → ✔
+  - Salty Seawebs (Refraction Bend) Found in World 7, spun in a cave by a spider you'll never see: 0 → 1
+  - Dogbone Tombstone (Encroaching Forest Villas) Found in World 1, the final resting place of a poor villager: 0 → 1
+  - Ominous Signage (Winding Willows) Found in World 1, pointing you in the right direction to find Amarok: 0 → 1
+  - Canyon Pointerino (Pincer Plateau) Found in World 2, one of many arrows leading you to a secret platform: 0 → 1
+  - Corange Coral (Doodle Reef) Found in World 7, growing among the doodlefish: 0 → 1
+  - Oasis Erosion (The Oasis) Found in World 2, these waters are home of the much beloved Poppy: 0 → 1
+  - Barnacle Brothers (Barnacle Curb) Found in World 7, covered in a sludge of either snail or slug origin: 0 → 1
+  - Green Shallowrock (Seaweed Street) Found in World 7, growing among the seaweed and stubble of the shallow waters: 0 → 1
+  - Broken Spacerocks (Outskirts of Fallstar Isle) Found in World 4, the only broken platform among many walkable ones: 0 → 1
+  - Meenie Cactus (Mummy Memorial) Found in World 2, next to the tomb of the late great King: 0 → 1
+  - Coraltree Branch (Balloon Bay) Found in World 7, growing unbelieveably larger than any other coral: 0 → 1
+  - Useless Anchor (Deepwater Docks) Found in World 2, sitting atop the board while yearning to be below the waves: 0 → 1
+  - Oboe Coral Trio (Puffpuff Overpass) Found in World 7, half way up your climb to Pinpoint Summit: 0 → 1
+  - Spadespire (Heaty Hole) Found in World 2, at the enterance of Snakenhotep's Crypt: 0 → 1
+  - Seaswept Ruins (Plastic Basin) Found in World 7, sitting crumbled and defeated under the watchful gaze of Billroy: 0 → 1
+  - Tetrino Stones (Djonnuttown) Found in World 2, gaming scholars still debate these which sit atop the pyramid: 0 → 1
+  - Stalagtite (Inside the Igloo) Found in World 3, tucked away in an igloo where nobody goes no more: 0 → 1
+  - OG Secret Rock (Sands of Time) Found in World 2, it's the only rock that just feels out of place: 0 → 1
+  - Happy Piggy (Jelly Cube Bridge) Found in World 4, where the party never ends: 0 → 1
+  - Treeception (Hollowed Trunk) Found in World 1, you'll find this tree within, well, another tree: 0 → 1
+  - Keymaster (Slip Slidy Ledges) Found in World 1, they're the long forgotten character of a long forgotten game: 0 → 1
+  - Space Drip (Standstill Plains) Found in World 4, flowing from one region into another: 0 → 1
+  - Coralcave Coral (Coralcave Outskirts) Found in World 7, at the outskirts of a crustacean kingdom: 0 → 1
+  - Unblinking Eye (Enclave of Eyes) Found in World 4, with a gaze that's unbreakable and unmistakable: 0 → 1
+  - Monster Decoy (Deep End of the Koipond) Found in World 7, it looks like a monster but aint no monster of mine: 0 → 1
+  - Standard Stump (Jungle Perimeter) Found in World 1, surrounded by sludge and slime: 0 → 1
+  - Big Ol Reef (Pinpoint Summit) Found in World 7, sitting off to the left on your final steps to the Summit: 0 → 1
+  - Oasis Palm (Dessert Dunes) Found in World 2, the oasis sitting just beyond it's palmy leaves: 0 → 1
+  - Stalagmite (Waterlogged Entrance) Found in World 3, clear as glass and cold as ice: 0 → 1
+  - Rope Lamp (The Ring) Found in World 2, lighting the way and holding the path further into the desert: 0 → 1
+  - Unremarkable Rock (Coralcave Perimeter) Found in World 7, surrounded by what was once the most fearsome foe in the ocean: 0 → 1
+  - Standard Mine (Minefield) Found in World 7, just one floating disaster waiting to happen: 0 → 1
+  - Ancient Chainrope (Echoing Egress) Found in World 1, it leads down to a path that never existed: 0 → 1
+  - Birchtree Bitty (Birch Enclave) Found in World 1, where houses walk: 0 → 1
+  - Unreachable Grate (Rats Nest) Found in World 1, just a few dirty bars that'll never be broken: 0 → 1
+  - Genuine Deadwood (Forest Outskirts) Found in World 1, it twists and turns looking for even a slimmer of sunlight: 0 → 1
+  - Rifty Crystals (The Rift) Found in World 4, just waiting to change colour once again: 0 → 1
+  - Pirate Flag (Minefield) Found in World 7, a sign to many that their sailing days are about to end: 0 → 1
+  - Happy Tree (Spore Meadows) Found in World 1, where the adventure began all those years ago: 0 → 1
+
+**Info - Posty Notes:**
+  - Note: New Posty Notes are unlocked every 10 Research levels
+  - Adds a new Magnifier for you to use! Drag it around just like you do with your other magnifier!: 0 → 1
+  - Adds a new shape to your Research Grid, which boosts the bonuses of all squares it touches!: 0 → 1
+  - Adds another shape to your Research Grid! Keep in mind, each grid upgrade can only be boosted by one shape at a time. No point in overlapping shapes!: 0 → 1
+  - You can now place TWO magnifiers on the same Observation!: 0 → 1
+  - Adds another shape to your Research Grid!: 0 → 1
+  - You now get an additional Grid Point every 10 Research Levels!: 0 → 1
+  - You can now place THREE magnifiers on the same Observation!: 0 → 1
+  - Adds another shape to your Research Grid!: 0 → 1
+  - You can now rotate your shapes! You'll find the rotation buttons after selecting a shape.: 0 → 1
+  - Adds yet another Magnifier to your Clipboard! Those Observations wont observe themselves!: 0 → 1
+  - Adds another shape to your Research Grid!: 0 → 1
+  - You can now place TWENTY magnif.... wait, wait no, I meant four... FOUR magnifiers on the same Observation!: 0 → 1
+  - Adds an additional Magnifier to your Clipboard!: 0 → 1
+  - +1 Magnifier! Bro why you even clicking on this one, you absolutely knew what this did from the picture...: 0 → 1
+
+
+## Sushi Station
+**Info - Sushi Station Upgrades:**
+  - Hourly Wage Meter: Adds a display to the Top Right of the Sushi Station which shows total Hourly Bucks generated by all your sushi. Also, +0/9999% total Bucks generated by all sushi!: 0 → 9999
+  - Fastburn Fuel I: +0/149985% faster Fuel generation! Your current rate is $: 0 → 9999
+  - Sushi Service Bonuses: Creating a new sushi type gives a new IdleOn bonus for the REST of the game! Check them out in the BONUS tap, top right corner.: 0 → 1
+  - Fuel Capacity I: +0/499950 max Fuel Capacity!: 0 → 9999
+  - Customer Surcharge I: All your sushi generate Bucks based on their tier. Higher tier sushi generate way more! This upgrade boosts all Bucks generated by +0/19998%: 0 → 9999
+  - Fastburn Fuel II: +0/999900% faster Fuel generation, and a unique $x Fuel Generation multi bonus!: 0 → 9999
+  - Sushi Slot: Adds a new slot for your Sushi Station!: 0 → 50
+  - Superior Sushi Skillz: You can now click the Sushi on your fuel bar to change which sushi you cook, up to Tier $. This also increases fuel cost.: 0 → 45
+  - Fuel Capacity II: +0/1999800 max Fuel Capacity, and a unique $x Fuel Cap bonus!: 0 → 9999
+  - Sushi Tier Vision: Adds a toggle button to the Top Left of the Sushi Station. Click it to show Sushi Tiers numerically, can be turned off any time. Also, +0/19998% total Bucks generated by all sushi!: 0 → 9999
+  - Salt Shaker: Click to use once per day. When used, all sushi have a chance of getting a Tier Up! By default, you get +1 shaker use every day, just sayin'.: 0 → 1
+  - Customer Surcharge II: All your sushi generate +0/29997% more Bucks! Also, each unique sushi you create gives a 1.10x multiplicative bonus to Bucks generated, did you know that?: 0 → 9999
+  - Combo Meter: Combining sushi adds score to the Combo Meter equal to the Tier created, but cooking new sushi OR taking too long ends the combo. Get a perma Bucks Multi based on your best combo!: 0 → 1
+  - Hot Slot: Adds a new SPECIAL slot for your Sushi Station... the Hot Plate! Sushi on these slots generate $x more Bucks!: 0 → 20
+  - Movement Mittens: Adds the MOVE button. Enabling this option lets you drag the SLOTS themselves around your Sushi Station, instead of the sushi.: 0 → 1
+  - Seared Knowledge: Whenever a sushi is created in any way, that sushi type gains +1 EXP. Level up sushi for unique knowledge bonuses!: 0 → 1
+  - Charcoal Fireplace: Unlock a new Fireplace! This default red charcoal fire increases Fuel generation by +1% per Tier of Sushi in the column above it.: 0 → 15
+  - Quickpay Fee: When a sushi is created, it instantly generates 0/120 minutes worth of Bucks based on its tier!: 0 → 120
+  - Fastburn Fuel III: +0/7499250% faster Fuel generation, and a unique $x Fuel Generation multi bonus!: 0 → 9999
+  - Fuel Capacity III: +0/14998500 max Fuel Capacity, and a unique $x Fuel Cap bonus!: 0 → 9999
+  - Shake N' Bake: Whenever you use any Shaker, you instantly generate 1 hour's worth of Fuel! Also, 0/10% chance to get 10 hour's worth instead!: 0 → 10
+  - Customer Surcharge III: All your sushi generate +0/49995% more Bucks!: 0 → 9999
+  - Quality Freshness: 0/25% chance for freshly cooked Sushi to be +1 higher Tier! Cook T1, get T2!: 0 → 25
+  - Pepper Shaker: Click to use once per day. When used, all sushi have a chance to be Perfecto'd, which means its Knowledge Bonus is 2x bigger!: 0 → 1
+  - Milktoast Slot: Adds a new SPECIAL slot for your Sushi Station... the Milktoast Plate! Sushi on these slots generate +$ EXP/day: 0 → 12
+  - Barium Firelighter: Fireplaces can be changed to green. Sushi above green fires generate $x more Bucks.: 0 → 1
+  - Heat of the East Wind: When a sushi is combined, it tiers-up the sushi to its right, but only if that sushi is lower tiered. This only works on sushi Tier $ and lower.: 0 → 1
+  - Fastburn Fuel IV: +0/49995000% faster Fuel generation, and a unique $x Fuel Generation multi bonus!: 0 → 9999
+  - Wholesale Pricing: All upgrades are $% cheaper, now and forever!: 0 → 9999
+  - Bottomless Shakers: Whenever you use any Shaker, there's a 0/20% chance to get another usage! Free use, basically...: 0 → 20
+  - Fuel Capacity IV: +0/99990000 max Fuel Capacity, and a unique $x Fuel Cap bonus!: 0 → 9999
+  - 2nd Degree Searing: Newly created Sushi generate +$ exp, instead of just +1 EXP. This is of course multiplied by all knowledge EXP multi's: 0 → 9999
+  - Copper Firelighter: Fireplaces can be changed to blue. Sushi above blue fires have a 0/1% chance of getting +2 tiers instead of +1, so long as it's not your highest tier.: 0 → 1
+  - Saffron Shaker: Click to use once per day. When used, all sushi generate 1 hour's worth of Bucks!: 0 → 1
+  - Cold Slot: Adds a new SPECIAL slot for your Sushi Station... the Cold Plate! Sushi on these slots generate +$ EXP/day for ALL sushi lower tiered than this one!: 0 → 8
+  - Fastburn Fuel V: +0/249975000% faster Fuel generation, and a unique $x Fuel Generation multi bonus!: 0 → 9999
+  - Sasaphrax Saffron: Saffron Shaker now generates $ hour's worth of Bucks, not just 1 hour!: 0 → 23
+  - Customer Surcharge IV: All your sushi generate +0/99990% more Bucks!: 0 → 9999
+  - Overtuned Fuel: When you generate fuel while at max capacity, you get +1 识 $: 0 → 1
+  - Lithium Firelighter: Fireplaces can be changed to pink. Sushi above pink fires generate $x more Knowledge EXP by all methods and means of doing so! Think about it.: 0 → 1
+  - Fuel Capacity V: +0/499950000 max Fuel Capacity, and a unique $x Fuel Cap bonus!: 0 → 9999
+  - Potassium Firelighter: Fireplaces can be changed to purple, which each give +1蒲/sec $: 0 → 1
+  - No Tax on Tips: Multiplies all Bucks earned by 1/200.98x: 0 → 9999
+  - 3rd Degree Searing: Boosts all Sushi EXP gained from all sources by +0/9999%. That includes newly created Sushi and EXP from Cold and Milktoast plates.: 0 → 9999
+  - Customer Surcharge V: All your sushi generate +0/199980% more Bucks!: 0 → 9999
+  - Rift Guy's Upgrade: I've got my hands in everything! Minehead, farming, the rift... so yea, of course I'm in the Sushi biz too, don't be so shocked.:  → ✔
+
+**Info - Unique Sushi Bonuses:**
+  - Unique Sushi (consecutive tiers cooked): 0: 0 → 64
+  - Unique Sushi #1: 2x multiplier to Research EXP gain: 0 → 1
+  - Unique Sushi #2: All Minehead upgrades are 30% cheaper: 0 → 1
+  - Unique Sushi #3: +2 daily rolls for getting new Observations in Research: 0 → 1
+  - Unique Sushi #4: +2 Research Points to buy upgrades with: 0 → 1
+  - Unique Sushi #5: +2% Research AFK gains... if you're at 100%, I have good news and bad news...: 0 → 1
+  - Unique Sushi #6: Every new event, you get +1 play at the event game, FOREVER!: 0 → 1
+  - Unique Sushi #7: All Spelunk Shop upgrades are 30% cheaper: 0 → 1
+  - Unique Sushi #8: 1.3x artifact find chance: 0 → 1
+  - Unique Sushi #9: +1 new magnifier to study your observations with: 0 → 1
+  - Unique Sushi #10: All Summoning upgrades are 30% cheaper: 0 → 1
+  - Unique Sushi #11: All your breeding Mobs deal 2x damage when fighting: 0 → 1
+  - Unique Sushi #12: 1.25x Stamina Regen Multi so you can get back to delving asap: 0 → 1
+  - Unique Sushi #13: 1.5x multiplier to Minehead currency gain: 0 → 1
+  - Unique Sushi #14: +1 Research Point to buy upgrades: 0 → 1
+  - Unique Sushi #15: Whenever you get a new ribbon, theres a 20% chance it's 1 tier higher: 0 → 1
+  - Unique Sushi #16: 1.25x Class EXP gain: 0 → 1
+  - Unique Sushi #17: All Minehead upgrades are now 50% cheaper instead of just 25%: 0 → 1
+  - Unique Sushi #18: All your Exalted Stamps give a 0.01x higher bonus than before: 0 → 1
+  - Unique Sushi #19: 1.2x extra coins dropped by monsters: 0 → 1
+  - Unique Sushi #20: +1 Legend Talent Point. Sponsored by Whallamus.: 0 → 1
+  - Unique Sushi #21: 3x Spelunking POW: 0 → 1
+  - Unique Sushi #22: +3% grand discovery chance per Spelunking LV: 0 → 1
+  - Unique Sushi #23: Unlocks a new Atom, which boosts Bucks gained: 0 → 1
+  - Unique Sushi #24: All your Prisma Bubbles give a 0.01x higher bonus than before: 0 → 1
+  - Unique Sushi #25: +2% Research AFK gains: 0 → 1
+  - Unique Sushi #26: 1.3x Burger.: 0 → 1
+  - Unique Sushi #27: All Sushi Station upgrades are 25% cheaper: 0 → 1
+  - Unique Sushi #28: All Spelunk Shop upgrades are now 50% cheaper instead of just 25%: 0 → 1
+  - Unique Sushi #29: 2x more Amber gained from Spelunking, time for new Biggest Hauls!: 0 → 1
+  - Unique Sushi #30: 2x bits gained from Gaming: 0 → 1
+  - Unique Sushi #31: +1 maximum possible roll when rolling for new Observations: 0 → 1
+  - Unique Sushi #32: 1.5x higher odds of getting new crowns for the Rat King in Gaming: 0 → 1
+  - Unique Sushi #33: 2x more Stealth for all your Ninja Twins in Sneaking: 0 → 1
+  - Unique Sushi #34: Get +3 more Exotic Market purchases at the start of each week: 0 → 1
+  - Unique Sushi #35: All Summoning upgrades are now 50% cheaper instead of just 25%: 0 → 1
+  - Unique Sushi #36: 2x higher farming Evo chance, to get new crop types with: 0 → 1
+  - Unique Sushi #37: +1% Hat Rack multi: 0 → 1
+  - Unique Sushi #38: 1.4x extra coins dropped by monsters: 0 → 1
+  - Unique Sushi #39: All Upgrade Vault upgrades are 25% cheaper: 0 → 1
+  - Unique Sushi #40: Bubba now produces 2x more Meat Slices. Business is BOOMING!: 0 → 1
+  - Unique Sushi #41: Get +1 more Tiny Cogs every day. You do have them unlocked by now right?: 0 → 1
+  - Unique Sushi #42: 2x multiplier to all Sigil EXP gains: 0 → 1
+  - Unique Sushi #43: 1.2x higher Palette Luck in Gaming: 0 → 1
+  - Unique Sushi #44: 1.5x Lab EXP gain: 0 → 1
+  - Unique Sushi #45: All Sushi Station upgrades are now 50% cheaper instead of just 25%: 0 → 1
+  - Unique Sushi #46: All your Sailing Captains earn 1.25x more personal EXP than before: 0 → 1
+  - Unique Sushi #47: Generate 1.3x more Divinity PTS for Divinity: 0 → 1
+  - Unique Sushi #48: All Upgrade Vault upgrades are now 50% cheaper instead of just 25%: 0 → 1
+  - Unique Sushi #49: 1.1x Drop Rate: 0 → 1
+  - Unique Sushi #50: 1.1x Total DMG: 0 → 1
+  - Unique Sushi #51: +10% Bonus Ballot Multiplier: 0 → 1
+  - Unique Sushi #52: +10% Meritocracy Bonus Multi: 0 → 1
+  - Unique Sushi #53: 1.5x chance for 'Blue Chest' Monument Rewards: 0 → 1
+  - Unique Sushi #54: 1.01x bonuses from ALL Research upgrades: 0 → 1
+  - Unique Sushi #55: +1% Gallery Bonus Multi: 0 → 1
+  - Unique Sushi #56: 1.25x Megacrop Growth Chance for getting more Farming Stickers: 0 → 1
+  - Unique Sushi #57: +2 Opals for your Villagers: 0 → 1
+  - Unique Sushi #58: 1.3x extra Treasure found from opening Sailing Chests: 0 → 1
+  - Unique Sushi #59: +10 Max Build LVs for all Shrines in Construction: 0 → 1
+  - Unique Sushi #60: +10% chance for an additional Orblet stack to drop on Royal Guardians!: 0 → 1
+  - Unique Sushi #61: +30% Resource Collection Rate for all your Royal Guardian outposts!: 0 → 1
+  - Unique Sushi #62: Regal Intervention spawns +2 more Regal Mobs than normal when triggered: 0 → 1
+  - Unique Sushi #63: +10% drop chance for Marble for your Royal Guardian: 0 → 1
+  - Unique Sushi #64: Organelle cell in Jelly Operator boosts adjacent cell SPD by +0.10x more than before: 0 → 1
+
+
+## The Button
+**Info - Upcoming Button Bonuses:**
+- _Research EXP Multi: 5 presses away_
+  - Find at least 500 items, as shown by the Slab
+  - Reach Spelunking LV 27 or higher
+  - Have a 133x Class EXP multi or higher
+  - Have 2K of the 3rd type of Arcane Cultist Tachyon in your Tesseract
+  - Level up your Sausy Sausage meal to at least LV 27
+- _Minehead Currency Gain: 10 presses away_
+  - Reach Choppin LV 78 or higher
+  - Have a total of 507 LUK or more
+  - Level up your Swift Steppin Bubble to at least LV 255
+  - Save up 10M Bucks at your Sushi Station
+  - Level up your OCEANMAN Statue to at least LV 114
+- _Sushi Station Bucks Multi: 15 presses away_
+  - Level up your OCEANMAN Statue to at least LV 115
+  - Have a total of 539 Waves, according to your Miniature Soul Apparatus
+  - Have a total Artifact Find Chance multi of 2Kx or higher in Sailing
+  - Save up 5M bars of gold in Sailing
+  - Save up 292B Feathers for your pal Orion
+- _Sailing Boat/Artifact Multi: 20 presses away_
+  - Have a total of 2K AGI or more
+  - Have a total of 2K WIS or more
+  - Have a 3d Printer sample of Copper Ore of at least 1M/hr
+  - Have a 44x Drop Rate multi or higher
+  - Level up your TWOSOUL Statue to at least LV 129
+- _All Masterclass Drop Rate: 25 presses away_
+  - Level up your MINING Statue to at least LV 130
+  - Level up your MINING Statue to at least LV 132
+  - Have a Foraging Speed of at least 275K in the Desert Oasis Breeding grounds
+  - Reach Sneaking LV 299 or higher
+  - Have a total of 3K% Golden Food Bonus, as shown by The Beanstalk
+
+**Info - Total Bonuses Earned:**
+  - Research EXP Multi: x1 (x.02 per use): 0 → ∞
+  - Minehead Currency Gain: x1 (x.03 per use): 0 → ∞
+  - Sushi Station Bucks Multi: x1 (x.02 per use): 0 → ∞
+  - Sailing Boat/Artifact Multi: x1 (x.02 per use): 0 → ∞
+  - All Masterclass Drop Rate: x1 (x.04 per use): 0 → ∞
+  - Farming Crop Evo Chance: x1 (x.05 per use): 0 → ∞
+  - Spelunking POW: x1 (x.04 per use): 0 → ∞
+  - Cooking Speed: x1 (x.25 per use): 0 → ∞
+  - Class EXP: x1 (x.05 per use): 0 → ∞
+
+
+## Advice Fish
+**Info - Upgrades:**
+  - Advice on Life and Death: Level 0: +0/10% faster W7 mob respawn rate: 0.00% 10% at level 12 with bonus 1% → 100%
+  - Advice on Being Tired: Level 0: +0/8% Max Stamina in Spelunking: 0.00% 10% at level 12 with bonus 0.8% → 100%
+  - Advice on Sleeping: Level 0: +0/20% Spelunking AFK Gains: 0.00% 10% at level 12 with bonus 2% → 100%
+  - Advice on Murder One: Level 0: +0/10% Kill per Kill in W7: 0.00% 10% at level 12 with bonus 1% → 100%
+  - Advice on Being Smart: Level 0: 1/1.25x Class EXP Gain: 0.00% 10% at level 12 with bonus 1.02x → 100%
+  - Advice on Materialism: Level 0: +0/10% Double Gold Food drop chance: 0.00% 10% at level 12 with bonus 1% → 100%
+  - Advice on Settlement: Level 0: +0/15% extra mob clear for Royal Guardian: 0.00% 10% at level 12 with bonus 1.5% → 100%
+
+
+## Zenith Market
+**Info - Upgrades:**
+  - TRUE ZEN: 1.0x higher bonuses from Zenith Statues: 0 → 250
+  - KRUK BUBBLES: Adds a new bubble for Kattlekruk to boost!: 0 → 5
+  - LAMP BOOST: 1.0x higher bonuses from The Lamp in Caverns: 0 → 200
+  - DOUBLE CLUSTER: +0% chance for a Double Zenith Cluster drop: 0 → 100
+  - BUBBLE BOOST: +0 daily LVs for all Kattlekruk bubbles: 0 → 25
+  - SUPER DUPERS: Super Talents get +0 more LVs: 0 → 25
+  - MOST GRANDIOSE: 1.0x Grand Discovery Chance in Spelunking: 0 → 50
+  - GIGA SYMBOLS: 1.0x Sneaking Symbol success chance: 0 → 100
+  - WOOZLE WUZZLE: +0% EXP Gain for the Research skill!: 0 → 30
+  - CLASSY GOGO: 1.0x Class EXP gain: 0 → 100
+  - KINGDOMERCIAL: 1.0x Resource gains for Royal Guardian: 0 → 100
+  - LUMILICIOUS: +0% Lumi/hr gains for the Menagerie: 0 → 50
+
+
+## Dancing Coral
+**Info - Bonuses:**
+  - +2% Daily Reef Coral per Woodular Shrine level above 200 Total Bonus: +0% Daily Reef Coral: 142 → 
+  - +5% Spelunking POW per Isaccian Shrine level above 200 Total Bonus: +0% Spelunking POW: 122 → 
+  - +3% Spelunking Amber gain per Crystal Shrine level above 200 Unlock for 248 Glowing Coral (Dropped by Litterfish): 1,875 → 248
+  - 1.04x Class EXP gain per Pantheon Shrine level above 200 Unlock the previous bonus first: 0 → 1
+  - +3% Research EXP per Clover Shrine level above 200 Unlock the previous bonus first: 0 → 1
+  - +5% Minehead DMG&Money per Summereading Shrine level above 200 Unlock the previous bonus first: 0 → 1
+  - +1% Lumi Gains per Crescent Shrine level above 200 Unlock the previous bonus first: 0 → 1
+
+
+## Coral Kid
+**Info - Bonuses:**
+  - Lets you click the volcano, linking the divinity of your choice to ALL players! Also, 1x Divinity EXP gain for all!: 0 → ∞
+  - The Max Level of the ''Blessing'' upgrade for each Divinity is +0 levels higher!: 0 → ∞
+  - God Rank now also gives 1x Class EXP to all players! Total Bonus: 1x Class EXP: 0 → ∞
+  - Character's Divinity Skill Lv boosts Minor Link Bonuses.: 0 → ∞
+  - Boosts Divinity PTS gain by +0% per Coral Reef upgrade! Total Bonus: +0% Divinity PTS: 0 → ∞
+  - You now generate 0% more Daily Coral for the Coral Reef back in W7 town!: 0 → ∞
+
+**Info - Singularity Bonuses:**
+  - You can Transmute Divinity PTS into Singularity Spirals! Get Time Elapse by claiming Divinity AFK. Also, 1x Div PTS: 0 → ∞
+  - The base value of the Transmute, which is based on how many Divinity PTS you have, is now 1x higher! Requires Total Divinity LV of 3000 across all players: 0 → 1
+  - Your Divinity EXP gain for all characters is boosted by a staggering 1x Requires Total Divinity LV of 5000 across all players: 0 → 1
+  - You now get Time Elapsed when claiming any AFK Gains, not just from Divinity skill! However, you only get 0% as many hours. Requires Total Divinity LV of 8000 across all players: 0 → 1
+  - Boosts your Lumi hourly gain over at the Luminous Menagerie by a massive 1x Requires Total Divinity LV of 10000 across all players: 0 → 1
+  - Each God Rank above 25 now also gives 1x DMG to all players! Total Bonus: 1x DMG Multi Requires Total Divinity LV of 12000 across all players: 0 → 1
+
+
+## Clam Work WIP
+**Info - Clam Work Compensations:**
+  - +1 Grade for 2 Gallery Slots: 0 → 1
+  - +1 Legend Talent PTS: 0 → 1
+  - +10 LV/day for Kattlekruk bubbles: 0 → 1
+  - +5% Meritocracy Multi bonus: 0 → 1
+  - +1 Legend Talent PTS: 0 → 1
+  - +20% extra Daily Coral: 0 → 1
+  - +15 LV/day from Brain Coral: 0 → 1
+  - +3% Gallery Bonus Multi: 0 → 1
+  - +25% Lumi Gains Rate: 0 → 1
+  - 1.25x Research EXP gain: 0 → 1
+  - 10x Cooking Speed: 0 → 1
+  - 2x Spelunking POW: 0 → 1
+
+
+## Jelly Operator
+**Info - Cells:**
+  - Amoeba: Unlock the Amoeba Cell! Drag it from the Petri Dish onto any Jelly Slot, and it'll automatically attack during the Operation! Its passive effect of +10% Cell DMG affects all cells!: 0 → 1
+  - Plasmid: Unlock the Plasmid Cell! It's bigger than the Amoeba, but has better stats and a different Passive Effect, which boosts all Cell SPD by +15%: 0 → 1
+  - Ribosome: Unlock the Ribosome Cell! Tall, slender, with a massive +50% all Cell DMG passive effect!: 0 → 1
+  - Organelle: Unlock the Organelle Cell! This oddly shaped unit multiplies the attack SPD of all nearby cells it touches by 1.50x, not to mention its passive effect of +25% all Cell SPD!: 0 → 1
+  - Immunoid: Unlock the Immunoid Cell! It takes aggro during Critical Condition, while also inflicting a stun effect on the obstruction, delaying its next attack further!: 0 → 1
+  - Virus: Unlock the Virus Cell! These infect every slot of nearby cells, with each infected slot multiplying all unit damage by 1.10x: 0 → 1
+  - Mitochondria: Unlock the Mitochondria Cell! Their passive effect is a massive 1.50x all Cell SPD multiplier!: 0 → 1
+  - Gigacyst: Unlock the Gigacyst Cell! Their passive effect is a gigantic 3x all Cell DMG multiplier!: 0 → 1
+
+**Info - Jelly Operator Upgrades:**
+  - Bloodcell Coagulation: You now get +1.0 Bloodcells every 1 DMG dealt! This is currency, spend them on upgrades! This upgrade gives +0/49995% Bloodcell Gain.: 0 → 9999
+  - Operational Bonuses: Each successful operation gives a new IdleOn bonus for the REST of the game! Check them out in the BONUS tap, top right corner.: 0 → 1
+  - Cell Destruction I: Boost the damage of all Cells by +0/49995% during the Operation: 0 → 9999
+  - Slot Unlocking: You can now unlock more slots to place Cells in! You currently have 0 slot unlocks left, use them wisely!: 0 → 1
+  - Another Unlock: Gives you +1 more 'slot unlocks' to use!: 0 → 25
+  - Bloodletting I: Earn +0/99990% more Bloodcells during the Operation: 0 → 9999
+  - DPS Biometrics: Adds the DPS Biometer! Get a permanent multiplier to Bloodcell gain based on your best ever DPS!: 0 → 1
+  - Cell Destruction II: Boost the damage of all Cells by an extra +0/99990% during the Operation: 0 → 9999
+  - Daily Transfusion: Automatically get +0.00 Bloodcells each day you login! This amount is equal to 0/200% of the most Bloodcells you've ever earned in a single operation!: 0 → 20
+  - Cell Biology: Cells now gain +1.0 EXP every time they attack! Each LV boosts that cell's damage permanently by 1.01x Also this upgrade gives +0/199980% Cell EXP gain, why not right?: 0 → 9999
+  - Cell Dialysis: Boost Bloodcell gain by +0/25% for every LV of all Cells. Total bonus: +0% Bloodcell gain: 0 → 25
+  - Cell Mutilation: Cells now get a +1% DMG multi per Cell LV!: 0 → 20
+  - Immuno Weakening: Each individual hit from Amoeba Cell attacks weakens the obstruction, increasing all DMG by 1.01x for the rest of the operation! This is shown in the top-left.: 0 → 1
+  - Critical Status: When you run out of time during the Operation, instead of immediate failure, the Jelly goes into 'Critical Condition' wherein your cells die one by one until they're all gone.: 0 → 1
+  - Feverizer: Unlock the Fever Inducer tool, allowing you to freely select from 0/6 different effects which last for the whole Operation!: 0 → 6
+  - Bloodletting II: Earn an extra +0/249975% more Bloodcells during the Operation: 0 → 9999
+  - Cells of Three, Better They Be!: Every 3rd, 6th, 9th, 12th, etc, of a specific cell type placed in the Jelly gives 2x more passive effect than normal! For example, the 3rd Amoeba gives +20% not +10% DMG!: 0 → 1
+  - Cell Destruction III: Boost the damage of all Cells by a further +0/249975% during the Operation: 0 → 9999
+  - Stronkroid: Unlock the Steroid button! When pressed during the Operation, all cells attack 1.5x faster for 5 seconds: 0 → 150
+  - Cell Adaptation II: Boost the EXP gain of all cells by +0/49995% when dealing damage: 0 → 9999
+  - Viral Injection: Increases the total number of Virus Cells you can place in the Jelly, letting you place up to 1: 0 → 4
+  - Cell Metabolism: Boost the DMG of all cells by +0/10% for every 10 combined LVs of all Cells! Total bonus: +0% all Cell DMG: 0 → 10
+  - Cell Desolation I: Multiply the damage of all Cells by 1/300.97x during the Operation: 0 → 9999
+  - Blood Tribunal II: Multiply all Bloodcells gained during the Operation by 1/500.95x: 0 → 9999
+  - Proximity Stimulus: During the Operation, cells whose core are in any slot next to the obstruction deal 1/1.05x DMG and SPD. This is designated by the green symbol!: 0 → 5
+  - Cell Adaptation I: Boost the EXP gain of all cells by +0/29997% when dealing damage: 0 → 9999
+  - Lower Cholesterol: Reduce the cost of all upgrades by 0.0%: 0 → 9999
+  - Revival Shots: You can now click on dead cells during 'Critical Condition' of the Operation to revive them, up to 0/5 times!: 0 → 5
+  - Cell Desolation II: Multiply the damage of all Cells by 1/1500.85x during the Operation: 0 → 9999
+  - Blood Tribunal I: Multiply all Bloodcells gained during the Operation by 1/300.97x: 0 → 9999
+  - Cell Evolution: Multiply the EXP gain for all cells by 1/1000.9x when dealing damage!: 0 → 9999
+  - Rift Guy's Upgrade: Huh? What?? ME again??? Get real, OF COURSE I'm here!:  → ✔
+
+**Info - Obstruction Bonuses:**
+  - Obstruction 1 - Longbone: 1.5x multiplier to Research EXP gain Also, +2 Jelly Operator slots!: 0 → 1
+  - Obstruction 2 - Jawbone: All Rank EXP gain is 1.35x higher for all of your Royal Guardian's Outposts Also, +2 Jelly Operator slots!: 0 → 1
+  - Obstruction 3 - Spine: All forms of Clearing Mobs in order to build Outposts on your Royal Guardian is 1.25x higher: 0 → 1
+  - Obstruction 4 - Antler: All Royal Guardian Outposts in World 1 get +5 PTS: 0 → 1
+  - Obstruction 5 - Vertebrae: +1 Research Point: 0 → 1
+  - Obstruction 6 - Skull: +1 Yellow PTS for Cooking Mastery: 0 → 1
+  - Obstruction 7 - Mawbone: +15 Talent PTS specifically for the Royal Guardian Masterclass: 0 → 1
+  - Obstruction 8 - Reintler: All Optical Monocles generate 1.4x more Insight for your Research Observations!: 0 → 1
+  - Obstruction 9 - Fatbone: +25% Crystal Monster spawn chance Also, 1.25x Minehead Currency gain: 0 → 1
+  - Obstruction 10 - Invertedbrae: Boost your Damage dealt during Mr. Minehead's Depth Charge by 1.3x: 0 → 1
+  - Obstruction 11 - Spinine: +100% total Golden Food bonus: 0 → 1
+  - Obstruction 12 - Demonicle: The first 5 upgrades in the Royal Armory are 50% cheaper: 0 → 1
+  - Obstruction 13 - Ruby Ring: +1 maximum possible roll when rolling for new Observations: 0 → 1
+  - Obstruction 14 - Starry Bling: +1 Purple PTS for Cooking Mastery: 0 → 1
+  - Obstruction 15 - Gold Bangle: 1.05x Drop Rate: 0 → 1
+  - Obstruction 16 - Emerald Broach: All Royal Guardian Outposts in World 2 get +4 PTS: 0 → 1
+  - Obstruction 17 - Gildrose: 3x more Stealth for all your Ninja Twins in Sneaking: 0 → 1
+  - Obstruction 18 - Opal Pendant: Unlocks a new Atom, which boosts Bloodcell gain: 0 → 1
+  - Obstruction 19 - Crescent Bling: All Sushi upgrades are 25% cheaper: 0 → 1
+  - Obstruction 20 - Sapphire Ring: 1.2x artifact find chance: 0 → 1
+  - Obstruction 21 - Stud Pendant: 2.5x Bluefin Fish gains from Poppy: 0 → 1
+  - Obstruction 22 - Wiltrose: 1.3x Spelunking POW: 0 → 1
+  - Obstruction 23 - Morning Glory: All Spelunk Shop upgrades are permanently 10% off: 0 → 1
+  - Obstruction 24 - Tiger Eye: 1.4x multiplier to Research EXP gain: 0 → 1
+  - Obstruction 25 - Apol: Multiplies Bloodcell gain by 1.3x: 0 → 1
+  - Obstruction 26 - Blubbury: All your Kaleidoscopes multiply surrounding Magnifiers and Monocles by +1% more than before: 0 → 1
+  - Obstruction 27 - Pair: The first 10 upgrades in the Royal Armory are an extra 30% cheaper: 0 → 1
+  - Obstruction 28 - Mongo: All Summoning upgrades are 200% cheaper: 0 → 1
+  - Obstruction 29 - Strabbury: All earned Emperor Bonuses are 1.02x bigger than before!: 0 → 1
+  - Obstruction 30 - Cosmico: When getting a new Tiny Cog, there's a 20% chance it'll be +1 Tier higher, up to T10.: 0 → 1
+  - Obstruction 31 - Surrage: 1.2x Class EXP gain: 0 → 1
+  - Obstruction 32 - Big Nut: 1.25x Grand Discovery Chance in Spelunking: 0 → 1
+  - Obstruction 33 - Splega: All Royal Guardian Outposts in World 3 get +3 PTS: 0 → 1
+  - Obstruction 34 - Onyx Apple: +1% higher Multi Meritocracy bonus: 0 → 1
+  - Obstruction 35 - Rassbury: +1 more weekly Exotic Market purchases for Farming: 0 → 1
+  - Obstruction 36 - Diamapair: +1 Regal Mob spawned from your Royal Guardian's 'Regal Intervention' effect!: 0 → 1
+  - Obstruction 37 - Bowling Pin: All your Prisma Bubbles give a 0.01x higher bonus than before: 0 → 1
+  - Obstruction 38 - Broken Ball: 1.1x Total DMG: 0 → 1
+  - Obstruction 39 - Sody Can: 1.35x Spelunking POW: 0 → 1
+  - Obstruction 40 - Balloon: 1.75x Tartar Fish gains from Poppy: 0 → 1
+  - Obstruction 41 - Arcade Ticket: Verminous rats in the Royal Castle have a +15% higher chance to drop Parchments of Enchantment: 0 → 1
+  - Obstruction 42 - Proball: Your Royal Guardian's Support Camps provide +5% higher bonuses to connected Outposts: 0 → 1
+  - Obstruction 43 - Empty Can: 1.25x higher odds of getting new crowns for the Rat King in Gaming: 0 → 1
+  - Obstruction 44 - Ceramic Ball: All Royal Guardian Outposts in World 4 get +3 PTS: 0 → 1
+  - Obstruction 45 - Loveloon: +1 slot unlock to use right here in Jelly Operator: 0 → 1
+  - Obstruction 46 - Mangled Ball: +1 Golden Tile for Mr. Minehead's Depth Charge game: 0 → 1
+  - Obstruction 47 - Golden Ticket: 1.3x multiplier to Research EXP gain: 0 → 1
+  - Obstruction 48 - Angelpin: +6% Multi Page Drop Chance while Spelunking for all characters: 0 → 1
+  - Obstruction 49 - Cool Gem: All Royal Guardian Outposts in World 5 get +3 PTS: 0 → 1
+  - Obstruction 50 - Pointed Prism: +25 Max LV for all Divinity Blessings: 0 → 1
+  - Obstruction 51 - Fancy Facet: All your Exalted Stamps give a 0.01x higher bonus than before: 0 → 1
+  - Obstruction 52 - Smooth Stone: +200% total Golden Food bonus: 0 → 1
+  - Obstruction 53 - Funky Rock: All Royal Guardian Outposts in World 6 get +3 PTS: 0 → 1
+  - Obstruction 54 - Quirky Quartz: All Symbols in Sneaking have a 1.2x higher chance of being successful: 0 → 1
+  - Obstruction 55 - Janky Jewel: 1.6x multiplier to Research EXP gain: 0 → 1
+  - Obstruction 56 - Jaguar Shard: +5% Burger: 0 → 1
+  - Obstruction 57 - Slick Sphere: +0.1% Chance for Royal Guardian 'Royal Intervention' effect to trigger: 0 → 1
+  - Obstruction 58 - Barbed Ball: +1 Research Point: 0 → 1
+  - Obstruction 59 - Jagged Mineral: Bubba now produces 2.5x more Meat Slices: 0 → 1
+  - Obstruction 60 - Conical Crystal: +20 Talent PTS specifically for the Royal Guardian Masterclass: 0 → 1
+  - Obstruction 61 - Soldier Shiv: Ribbons that are Tier 20 or above now give a +5% higher multiplier to meal bonus!: 0 → 1
+  - Obstruction 62 - Knightly Rapier: All Royal Guardian Outposts in World 7 get +3 PTS: 0 → 1
+  - Obstruction 63 - Tribunal Helmet: 1.25x Class EXP gain: 0 → 1
+  - Obstruction 64 - Sharpened Axe: +25 Max LV for all Divinity Blessings: 0 → 1
+  - Obstruction 65 - Hotforge Mace: Nothing yet...: 0 → 1
+  - Obstruction 66 - Lord Shield: Nothing yet...: 0 → 1
+  - Obstruction 67 - Molten Shiv: Nothing yet...: 0 → 1
+  - Obstruction 68 - Damascus Axe: Nothing yet...: 0 → 1
+  - Obstruction 69 - Coldsteel Mace: Nothing yet...: 0 → 1
+  - Obstruction 70 - Radiant Shield: Nothing yet...: 0 → 1
+  - Obstruction 71 - Eloquent Rapier: Nothing yet...: 0 → 1
+  - Obstruction 72 - Centurion Helmet: Nothing yet...: 0 → 1
+
+
+## Luminous Menagerie
+**Info - Shells:**
+  - Shells needed for Menagerie Rank 4: 0 → 3
+  - Missions: +1 Shell per claim: 5 → ∞
+  - Unlock 4: Unlock the Pink Jellyfish within the Menagerie The Menagerie is located in the Molten Edge map, 15 maps away from town! Costs 258.57 Lumi, needs a higher Menagerie Rank: 0 → 1
+  - Unlock Carnation Coral: Instantly gives Shells for the Luminous Menagerie!: 0 → 13
+  - Alchemy Liquid Shop: Luminous Shell Its cost never resets: 0 → ∞
+  - Event Shop - Menagerie Shell: Instantly get +5 Shells for the Luminous Menagerie: 0 → 1
+
+**Info - Missions:**
+  - Mission 1: Reach a Total Account LV of 10,000: 8923 → 10000
+  - Mission 2: Reach Sneaking Mastery 2: 1 → 2
+  - Mission 3: Achieve 500 Total Spelunking Depths: 17 → 500
+  - Mission 4: Discover 200 different Farming Crop types: 125 → 200
+  - Mission 5: Achieve 100 Endless Summoning victories: 88 → 100
+  - Mission 6: Reach 500 total Best Waves in Worship: 440 → 500
+
+**Info - Unlocks:**
+  - Unlock 1: You can now find the Verisimilitude Artifacts This is a new Sailing Artifact Tier! It now goes Ancient, Eldritch, Sovereign, Omnipotent, Transcendent, then Verisimilitude!:  → ✔
+  - Unlock 2: Spelunking Caverns get a Shortcut every 50 Depths Shortcut are for normal mode only, not Manic mode!:  → ✔
+  - Unlock 3: Unlock Singularity Mode for the Coral Kid The Coral Kid can now turn Divinity PTS into Singularity Spirals for new upgrades! Remember to drop the Fishbowl on him if you haven't already!:  → ✔
+  - Unlock 4: Unlock the Pink Jellyfish within the Menagerie The Menagerie is located in the Molten Edge map, 15 maps away from town! Costs 258.57 Lumi, needs a higher Menagerie Rank: 0 → 1
+  - Unlock 5: New Musselini Upgrades at The Clamworks Costs 792.95 Lumi, needs a higher Menagerie Rank: 0 → 1
+  - Unlock 6: Unlock the Blue Jellyfish within the Menagerie The Menagerie is located in the Molten Edge map, 15 maps away from town! Costs 2.31K Lumi, needs a higher Menagerie Rank: 0 → 1
+  - Unlock 7: Mobs drop Omega Arcade Balls, 1 in $ chance Omega Balls SIXTUPLE the bonus of upgrades in the Gold Ball Arcade Shop! You must upgrade to 'Super' first with Cosmic Balls though! Costs 6.38K Lumi, needs a higher Menagerie Rank: 0 → 1
+  - Unlock 8: Unlock the Red Jellyfish within the Menagerie The Menagerie is located in the Molten Edge map, 15 maps away from town! Costs 16.57K Lumi, needs a higher Menagerie Rank: 0 → 1
+  - Unlock 9: Unlock the Crucible Mode in the Breeding Arena This is the Hardmode version of the Breeding Arena, with enemies having more HP, dealing more DMG, and giving a NEW set of bonuses! Costs 40.61K Lumi, needs a higher Menagerie Rank: 0 → 1
+  - Unlock 10: Increases Max LV of the 'Pillar' Coral Reef by +3 Costs 94.11K Lumi, needs a higher Menagerie Rank: 0 → 1
+  - Unlock 11: Unlock the Silver Jellyfish within the Menagerie The Menagerie is located in the Molten Edge map, 15 maps away from town! Costs 206.53K Lumi, needs a higher Menagerie Rank: 0 → 1
+  - Unlock 12: +10 Max Shiny LV in Breeding Each Shiny LV above 20 is +1 OverLV, which multiply Mob DMG and Shiny LV Up Rate Costs 429.70K Lumi, needs a higher Menagerie Rank: 0 → 1
+  - Unlock 13: Unlock the Yellow Jellyfish within the Menagerie The Menagerie is located in the Molten Edge map, 15 maps away from town! Costs 848.33K Lumi, needs a higher Menagerie Rank: 0 → 1
+  - Unlock 14: Lv.600+ Sailing Ships become Nightmariners Each LV of a Nightmariner above 600 boosts the Nightmariner Bonuses, shown in the Top-Left of the Sailing Crew Tab Costs 1.59M Lumi, needs a higher Menagerie Rank: 0 → 1
+  - Unlock 15: Adds 2 new White Legend Talents to Whallamus Costs 2.83M Lumi, needs a higher Menagerie Rank: 0 → 1
+  - Unlock 16: Never lose Stim from starting Spelunking Delves Costs 4.78M Lumi, needs a higher Menagerie Rank: 0 → 1
+  - Unlock 17: Adds a new Atom type to the Atom Collider Costs 7.67M Lumi, needs a higher Menagerie Rank: 0 → 1
+  - Unlock 18: Boosts max Flair LV of Statues to Elegant Costs 11.68M Lumi, needs a higher Menagerie Rank: 0 → 1
+  - Unlock 19: Doubles the 1st trait for Wizards During Worship, the first Trait you select for each Wizard counts for DOUBLE, and is shown in gold. Costs 16.85M Lumi, needs a higher Menagerie Rank: 0 → 1
+  - Unlock 20: Boost the Max LV of various Legend Talents Costs 23.02M Lumi, needs a higher Menagerie Rank: 0 → 1
+  - Unlock 21: Boost the Max Cooking LV by +10 Costs 29.75M Lumi, needs a higher Menagerie Rank: 0 → 1
+  - Unlock 22: Boost the Max Tiny Cog Tier to T11 Each Tier is 2x rarer than the last, making a T11 Tiny Cog about a 1 in 2000 chance! Costs 36.34M Lumi, needs a higher Menagerie Rank: 0 → 1
+  - Unlock 23: Maize and Muffin Sticker Bonuses are now Multi This means the Laissez Maize and Chocotastic Muffin now give multiplicative bonuses instead of additive! Costs 41.88M Lumi, needs a higher Menagerie Rank: 0 → 1
+  - Unlock 24: Unlock the Green Jellyfish within the Menagerie The Menagerie is located in the Molten Edge map, 15 maps away from town! Costs 45.47M Lumi, needs a higher Menagerie Rank: 0 → 1
+  - Unlock 25: Adds a new Magnifier to use on Research Observations Costs 46.43M Lumi, needs a higher Menagerie Rank: 0 → 1
+
+**Info - Boosts:**
+  - Boost 1: +5 more Menagerie Missions Next LV costs 230.39 Lumi: 5 → ∞
+  - Boost 2: Each Menagerie Rank boosts Lumi/hr by +100% Next LV costs 278.17 Lumi: 4 → ∞
+  - Boost 3: +1 Black Stars to use in your Gaming Palette Next LV costs 848.36 Lumi: 1 → ∞
+
+**Info - Menagerie Jellyfish:**
+  - Lumi: 2.96K
+  - Mission slots: 6 From Boost 1, Research Grid E4, the Jade Emporium and a Gem Shop pack: 6 → 33
+  - Unlock slots: 3 Next slot at Rank 4: 3 → 25
+  - Boost slots: 3 Next slot at Rank 4: 3 → 25
+
+**Info - Pink Jellyfish:**
+  - Unlock 4: Unlock the Pink Jellyfish within the Menagerie The Menagerie is located in the Molten Edge map, 15 maps away from town! Costs 258.57 Lumi, needs a higher Menagerie Rank: 0 → 1
+
+**Info - Blue Jellyfish:**
+  - Unlock 6: Unlock the Blue Jellyfish within the Menagerie The Menagerie is located in the Molten Edge map, 15 maps away from town! Costs 2.31K Lumi, needs a higher Menagerie Rank: 0 → 1
+
+**Info - Red Jellyfish:**
+  - Unlock 8: Unlock the Red Jellyfish within the Menagerie The Menagerie is located in the Molten Edge map, 15 maps away from town! Costs 16.57K Lumi, needs a higher Menagerie Rank: 0 → 1
+
+**Info - Silver Jellyfish:**
+  - Unlock 11: Unlock the Silver Jellyfish within the Menagerie The Menagerie is located in the Molten Edge map, 15 maps away from town! Costs 206.53K Lumi, needs a higher Menagerie Rank: 0 → 1
+
+**Info - Yellow Jellyfish:**
+  - Unlock 13: Unlock the Yellow Jellyfish within the Menagerie The Menagerie is located in the Molten Edge map, 15 maps away from town! Costs 848.33K Lumi, needs a higher Menagerie Rank: 0 → 1
+
+**Info - Green Jellyfish:**
+  - Unlock 24: Unlock the Green Jellyfish within the Menagerie The Menagerie is located in the Molten Edge map, 15 maps away from town! Costs 45.47M Lumi, needs a higher Menagerie Rank: 0 → 1
+
