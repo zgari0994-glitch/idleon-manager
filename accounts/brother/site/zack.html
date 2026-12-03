@@ -32,6 +32,9 @@ body{padding-bottom:70px}
 <textarea id="raw" placeholder="Paste here"></textarea>
 <p><button id="go">Update</button></p>
 <div id="msg"></div>
+<h2 style="font-size:18px;margin-top:24px">Or: Live pull (no paste)</h2>
+<p style="font-size:14px">Cloud save in game first, then tap. Reads the save straight from the game server (read-only). Uses the passcode above.</p>
+<p><button id="live">Live pull</button></p>
 <p><a href="https://github.com/zgari0994-glitch/idleon-manager/actions/workflows/zack-pull.yml">Watch the run</a></p>
 <script>
 const $ = id => document.getElementById(id);
@@ -53,6 +56,14 @@ $('go').onclick = async () => {
     try { localStorage.setItem('zup', new Date().toISOString()); } catch (e) {}
     location.href = '/cards.html'; }
   else msg.textContent = 'Upload failed: ' + t;
+};
+$('live').onclick = async () => {
+  const msg = $('msg'); msg.textContent = 'Starting live pull...';
+  const r = await fetch('/live-zack', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ passcode: $('pc').value }) });
+  const t = await r.text();
+  if (r.ok) { try { localStorage.setItem('zpc', $('pc').value); localStorage.setItem('zup', new Date().toISOString()); } catch (e) {}
+    msg.textContent = 'Live pull started. Cards update in about 5 min (Watch the run below).'; }
+  else msg.textContent = 'Live pull failed: ' + t;
 };
 </script>
 <nav class="tabs"><a href="/zack.html" class=on>Upload</a><a href="/cards.html">Cards</a></nav>

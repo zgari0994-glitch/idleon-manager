@@ -3,12 +3,16 @@
 # Runs on GitHub's free runners: no Claude usage. Manual rerun: Actions -> zack-pull -> Run workflow.
 # Skipped vs the PC pull: dashboard timers (browser only) and the artifact republish.
 # Publishes the checklist cards with tools/site_build.sh (shared with brother-dashboard, so neither wipes the other).
+# Live pull (Phase 2): zack.html "Live pull" commits inbox/zack/live-request.txt ("zack live request"), or run with source=live:
+# tools/fetch_live.py reads the cloud save + this week's votes straight from Firebase (read-only), no paste, no carried votes.
 # (The Toolbox public-profile API refuses non-browser requests (403), so the save comes from the upload page.)
 name: zack-pull
 on:
   push:
     paths: ['inbox/zack/**']
   workflow_dispatch:
+    inputs:
+      source: {description: 'paste = last phone upload, live = read the cloud save directly', type: choice, options: [paste, live], default: paste}
 permissions:
   contents: write
 concurrency:
@@ -31,11 +35,22 @@ jobs:
           # the pipeline scripts expect /home/claude/work
           sudo mkdir -p /home/claude && sudo chown "$USER" /home/claude
 
+      - name: Live read (cloud save, read-only)
+        env:
+          IDLEON_REFRESH_TOKEN: ${{ secrets.IDLEON_REFRESH_TOKEN }}
+          IDLEON_UID: ${{ secrets.IDLEON_UID }}
+          LIVE: ${{ inputs.source == 'live' || github.event.head_commit.message == 'zack live request' }}
+        run: |
+          if [ "$LIVE" = true ]; then
+            python3 tools/fetch_live.py /tmp/live.json.gz
+            echo "SRC=/tmp/live.json.gz" >> "$GITHUB_ENV"; echo "KIND=live" >> "$GITHUB_ENV"
+          else echo "KIND=phone upload" >> "$GITHUB_ENV"; fi
+
       - name: Read the uploaded save
         run: |
           python3 - <<'EOF'
-          import json, gzip, base64
-          j = json.load(gzip.open('inbox/zack/raw.json.gz'))
+          import json, gzip, base64, os
+          j = json.load(gzip.open(os.environ.get('SRC', 'inbox/zack/raw.json.gz')))
           if 'data' not in j:  # Toolbox "Copy raw data" = bare save: add the stored roster order
             assert 'CogO' in j, 'not a Toolbox raw save'
             cog = j['CogO']; cog = json.loads(cog) if isinstance(cog, str) else cog
@@ -77,6 +92,7 @@ jobs:
           # checklist cards (step C 2026-11-29): the cards Zack reads, published to idleon-brother.pages.dev/cards.html
           python3 model/checklist.py || { echo "::error::checklist cards failed"; exit 1; }
           test -f plans/checklist.html || { echo "::error::checklist.html missing"; exit 1; }
+          python3 model/bossrespawns.py || echo "::warning::boss timers failed"   # Defecaus + Baba (Toolbox port)
 
       - name: Publish cards page (idleon-brother.pages.dev/cards.html)
         id: publish
@@ -98,10 +114,10 @@ jobs:
           git config user.email "zack-pull@users.noreply.github.com"
           git add -A  # everything the pipeline wrote, same as a PC pull
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
-          git commit -q -m "pull: save $S (Action, phone upload)"
+          git commit -q -m "pull: save $S (Action, $KIND)"
           ok=0; for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && { ok=1; break; }; sleep 5; done
           [ $ok = 1 ] || { echo "::error::push failed"; exit 1; }
-          python3 -c "import json,datetime as d;m=json.load(open('snapshots/$S/meta.json'));print('Save', m['game_save_utc'], 'UTC')" >> "$GITHUB_STEP_SUMMARY"
+          python3 -c "import json,datetime as d;m=json.load(open('snapshots/$S/meta.json'));print('Save', m['game_save_utc'], 'UTC ($KIND)')" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Fail loudly if the cards page did not publish
         if: steps.publish.outcome != 'success'
