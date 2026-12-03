@@ -1,0 +1,26 @@
+# Phase 2 one-time Google login for the live pull. Run from the GitHub app: Actions -> idleon-login -> Run workflow.
+# Open the run, read the code in the "Login" step (or the run summary), enter it at google.com/device.
+# Test only unless the SECRETS_PAT secret exists (fine-grained PAT, this repo, Secrets: read+write);
+# with it, saves IDLEON_REFRESH_TOKEN + IDLEON_UID as repo secrets. Tokens are masked, never logged.
+name: idleon-login
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  login:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1}
+      - name: Login (enter the code shown here)
+        run: python3 tools/live_login.py
+      - name: Save secrets
+        env:
+          GH_TOKEN: ${{ secrets.SECRETS_PAT }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "::notice::Test only: no SECRETS_PAT, nothing saved."; rm -f /tmp/rt /tmp/uid; exit 0; fi
+          gh secret set IDLEON_REFRESH_TOKEN -R "$GITHUB_REPOSITORY" < /tmp/rt
+          gh secret set IDLEON_UID -R "$GITHUB_REPOSITORY" < /tmp/uid
+          rm -f /tmp/rt /tmp/uid
+          echo "::notice::Saved IDLEON_REFRESH_TOKEN and IDLEON_UID."
