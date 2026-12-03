@@ -1,4 +1,4 @@
-# Buff sources · save 20261203T0153 vs 20261202T1548
+# Buff sources · save 20261203T0314 vs 20261203T0153
 25 stats, 209 sources owned, 204 missing
 
 ## Active: Sources of Crystal Spawn Chance  (12 owned / 3 missing)
@@ -18,7 +18,7 @@
 - [x] Best Crystal Spawn Chance on Non-Jman: 6.9238% (1 in 14.44)
 - [x] Best Crystal Spawn Chance on Jman: 23.7310% (1 in 4.21)
 
-## Drop Rate: Account wide sources of Drop Rate (+5527.7%)  (30 owned / 50 missing)
+## Drop Rate: Account wide sources of Drop Rate (+5528.7%)  (30 owned / 50 missing)
 - [ ] Bosses n Nightmares- Domeo Magmus card:+4.5/10.5% Total Drop Rate (Passive) 3 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Ancient Golem card:+12/28% Total Drop Rate (Passive) 3 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Crystal Glunko card:+0/42% Total Drop Rate (Passive) 0 -> 7 · Autistronaut
@@ -46,7 +46,7 @@
 - [ ] Breeding - Shiny Xylobone: +10/20% Drop Rate 10 -> 20 · Autistacular
 - [ ] Breeding - Shiny Choccie: +5/20% Drop Rate 5 -> 20 · Autistacular
 - [ ] Grey Tome Book: 1.75x higher bonuses from the Tome(1.00 per level: Not scaled by Writhing Grimoire) 75 -> 150 · Autistopher
-- [x] Tome- Red Pages:+217.8% Drop Rate38,277 Total Tome PointsIncreases every 100 points over 8000
+- [x] Tome- Red Pages:+218.8% Drop Rate38,426 Total Tome PointsIncreases every 100 points over 8000
 - [x] Cape Vine - Chains of the Gilded Vaultguard+11.5% Drop Rate MultiPlain Vine: 0.29x
 - [ ] Cape Vine - Lovely Balloon+250% Drop RateNot deposited 0 -> 1 · Autistachio
 - [x] Cape Vine - Molten Cloak+8.62% Drop RatePlain Vine: 0.29x
@@ -269,14 +269,14 @@
 - [ ] Autistopher: Prayer not needed. You may remove if desired. 👍 97.1% -> 90% · Autiszemo
 - [ ] Autistachio: Prayer not needed, not worn. 👍 97.1% -> 90% · Autiszemo
 
-## Sampling: Sources of Printer Output. Grand Total: 16.571 - 99.427x  (8 owned / 6 missing)
+## Sampling: Sources of Printer Output. Grand Total: 15.489 - 92.933x  (8 owned / 6 missing)
 - [x] Blue Dot before your sample = Only 2x from Lab is active
 - [x] Yellow Star = Only 3x from Harriep is active
 - [x] Purple Swirl = 6x total from Lab and Harriep
 - [x] Lab Bonus: Wired In: 2x (Thanks Doot!)
 - [x] Divinity: Harriep Major Link bonus: 3x (Thanks Doot!)
 - [x] DK's King of the Remembered: 1.239xNot max booked!Not max leveled in any preset!
-- [ ] Sailing: Level 6 Gold Relic:1.07x (1/140 days) 1 -> 140 · Autisticles
+- [ ] Sailing: Level 6 Gold Relic:1.00x (0/140 days) 0 -> 140 · Autisticles
 - [ ] Event Shop: Supreme Wiring:1.00x (0/50 days) 0 -> 50 · Autistotle
 - [ ] Companions - Biggole Mole:3d Printer samples grow +1%/day for 100 days 0 -> 1 · Autiszemo
 - [ ] Compass: Nomadic-3: Moon of Print: 1.41x (20/100 days) 20 -> 100 · Autistacular

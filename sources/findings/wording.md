@@ -1,7 +1,7 @@
 # Wording: spots to check next card build
 One line per spot that keeps producing jargon/padding (count = lines this build, example). Raw labels were dropped from cards. Fix at the planner, then delete the line. Rewritten each build.
 
-- Account wide sources of Drop Rate (+5527.7%) (50x): Account wide sources of Drop Rate (+5527.7%) · Farming Crop Depot - Highlighter:+428.2/746.1% DR 232 -> 330
+- Account wide sources of Drop Rate (+5528.7%) (50x): Account wide sources of Drop Rate (+5528.7%) · Farming Crop Depot - Highlighter:+428.2/746.1% DR 232 -> 330
 - Statue Effect multis and Statue bonuses (35x): Statue Effect multis and Statue bonuses · Zenith Mutton Statue: +4,409% Cooking Exp 226 -> ∞
 - Sources of Printer Sample Rate (90% Hardcap) (13x): Sources of Printer Sample Rate (90% Hardcap) · Autiszemo: Prayer not needed. You may remove if desired. 👍 97.1% -> 90%
 - Sources of Sailing Speed (12x): Sources of Sailing Speed · Meal - Popped Corn: +3,043% Sailing Speed 111 -> 180
@@ -10,7 +10,7 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Sources of Carry Capacity (11x): Sources of Carry Capacity · Star Sign - Seraph Cosmos: Multis Passive signs by 1.9/5x. Increases every 20 Summoning  132 -> 140
 - Sources of daily Corals (10x): Sources of daily Corals · Vial - Scale On Ice: +3.9% Daily Corals 8 -> 13
 - Sources of Magic Bean Bonus (7x): Sources of Magic Bean Bonus · More Beenz:+184/1000% magic beans gained when trading in crops 92 -> 500
-- Sources of Printer Output. Grand Total: 16.6 (6x): Sources of Printer Output. Grand Total: 16.6 · Companions - Biggole Mole:3d Printer samples grow +1%/day for 100 days 0 -> 1
+- Sources of Printer Output. Grand Total: 15.5 (6x): Sources of Printer Output. Grand Total: 15.5 · Companions - Biggole Mole:3d Printer samples grow +1%/day for 100 days 0 -> 1
 - Sources of Shiny Pet Level Rate (6x): Sources of Shiny Pet Level Rate · Farming Crop Depot - Crayon:+5268.1/7,493% Mobs 232 -> 330
 - Sources of Pet Damage (6x): Sources of Pet Damage · Meal - Croissant: +430% Mob Fighting Damage 111 -> 180
 - Sources of Sigil Charging Speed. Grand total: (5x): Sources of Sigil Charging Speed. Grand total: · Level 3 Pea Pod: +600/4800% 3 -> 5
@@ -83,7 +83,7 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Next goal: Me First (1x): Next goal: Me First Dollar 0 -> 4
 - Next goal: Anyone Minor (1x): Next goal: Anyone Minor Linked to Purrmep 0 -> 1
 - Next goal: Moai HeadGet (1x): Next goal: Moai HeadGet bonuses from all shrines from any map! You must be in same map/worl 6 -> 7
-- Next goal: Sailing 1 (1x): Next goal: Sailing 1 -> 140
+- Next goal: Sailing 0 (1x): Next goal: Sailing 0 -> 140
 - Before farming Onyx: Level (1x): Before farming Onyx: Level 313/332 booked Orb of Remembrance talent (Divine Knight only) (313 -> 332); Startue Exp bubble.
 - Next goal: Level 313/332 (1x): Next goal: Level 313/332 booked Orb of Remembrance talent (Divine Knight only) 313 -> 332
 - Next goal: Artifact - (1x): Next goal: Artifact - The Onyx Lantern 4 -> 7
@@ -142,8 +142,8 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Next goal: Seaswept Ruins (1x): Next goal: Seaswept Ruins (Plastic Basin)Found in World 7, sitting crumbled and defeated un 0 -> 1
 - Next goal: Adds another (1x): Next goal: Adds another shape to your Research Grid! 0 -> 1
 - Your call on the (1x): Your call on the free exalt: Pulse says the vendor shop stamp, AutoReview says Summoner Stone.
-- Greenstacks: Next goal: Turn (1x): Greenstacks: Next goal: Turn in Equinox Dream 29 0 -> 1
-- Endangered Greenstacks: Next goal: (1x): Endangered Greenstacks: Next goal: Loomi's Room Key- Loominadi: Rhyming is Key! 0% -> 100%
+- Greenstacks: Next goal: Collect (1x): Greenstacks: Next goal: Collect 250 Greenstacks 206 -> 250
+- Endangered Greenstacks: Next goal: (1x): Endangered Greenstacks: Next goal: Employment Statistics- TP Pete: The Rats are to Blame! 0% -> 100%
 - Event Shop: Next goal: (1x): Event Shop: Next goal: Golden Tome: Adds a new DMG Multi bonus type to the Tome in World 4 8 -> 35
 - Bonus Ballot: Next goal: (1x): Bonus Ballot: Next goal: Equinox: Voter Rights: +0/44% Ballot Bonus 0 -> 44
 - Meritocracy: Next goal: Multiplies (1x): Meritocracy: Next goal: Multiplies all Gaming Bits gained by 8x  -> 73%
@@ -171,9 +171,9 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Then Mega Bits 250 (1x): Then Mega Bits 250 -> 300.
 - Next goal: Wicked Smart (1x): Next goal: Wicked Smart 416 -> 497
 - Next goal: Kitchen Dream-mare (1x): Next goal: Kitchen Dream-mare 327 -> 532
-- AutoReview wants: Metal Detector (1x): AutoReview wants: Metal Detector 0 -> 20, Slow Roast Wiz 11 -> 25, Faux Jewels 0 -> 35, Matching Scims 32 -> 57, Laboratory Fuse 0 -> 10, Food Lust 0 -> 28.
-- Next goal: Complete all (1x): Next goal: Complete all 76 possible Dreams 25 -> 76
-- Next goal: Metal Detector (1x): Next goal: Metal Detector 0 -> 20
+- AutoReview wants: Equinox Symbols (1x): AutoReview wants: Equinox Symbols 0 -> 23, Metal Detector 0 -> 20, Slow Roast Wiz 11 -> 25, Faux Jewels 0 -> 35, Matching Scims 33 -> 57, Voter Rights 0 -> 44, 
+- Next goal: Complete all (1x): Next goal: Complete all 76 possible Dreams 31 -> 76
+- Next goal: Equinox Symbols (1x): Next goal: Equinox Symbols 0 -> 23
 - Next goal: Damage 195 (1x): Next goal: Damage 195 -> 250
 - Next goal: Max Right (1x): Next goal: Max Right Hand Of Action on any Maestro 295 -> 332
 - Next goal: W1 Two-Time (1x): Next goal: W1 Two-Time Savior 1 -> 2

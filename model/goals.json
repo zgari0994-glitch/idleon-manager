@@ -1,6 +1,6 @@
 {
  "v": 2,
- "save": "20261203T0153",
+ "save": "20261203T0314",
  "day": "2026-12-03",
  "systems": {
   "achievements": {
@@ -433,7 +433,7 @@
    "section": "Arcade",
    "rung": 1,
    "rungs": 3,
-   "now": 191,
+   "now": 194,
    "now_src": "live",
    "now_path": "arcade.balls",
    "op": "<=",
@@ -474,7 +474,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Arcade [feeder] rung 1/3: now 191 (live) -> Spend 292 balls on S tier (Tab 1 talent points first). Next: Dump balls into Tab 1 talent points bonus [Griffy]"
+   "summary": "Arcade [feeder] rung 1/3: now 194 (live) -> Spend 292 balls on S tier (Tab 1 talent points first). Next: Dump balls into Tab 1 talent points bonus [Griffy]"
   },
   "armor_sets": {
    "slug": "armor_sets",
@@ -2301,7 +2301,7 @@
    "section": "Equinox",
    "rung": 1,
    "rungs": 3,
-   "now": 25,
+   "now": 31,
    "now_src": "live",
    "now_path": "equinox.completedClouds",
    "op": ">=",
@@ -2351,7 +2351,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Equinox [feeder] rung 1/3: now 25 (live) -> Recommended upgrades: Equinox Symbols, Voter Rights, Nonstop Studies. Next: Work the next dream (29 / 32 per AutoReview) and buy Laboratory Fuse when the bar fills [AutoReview]"
+   "summary": "Equinox [feeder] rung 1/3: now 31 (live) -> Recommended upgrades: Equinox Symbols, Voter Rights, Nonstop Studies. Next: Work the next dream (29 / 32 per AutoReview) and buy Laboratory Fuse when the bar fills [AutoReview]"
   },
   "event_points_shop": {
    "slug": "event_points_shop",
@@ -2869,7 +2869,7 @@
    "section": "Greenstacks",
    "rung": 2,
    "rungs": 3,
-   "now": 205,
+   "now": 206,
    "now_src": "live",
    "now_path": "storage.greenStacks|len",
    "op": ">=",
@@ -2877,7 +2877,7 @@
    "src": "AutoReview + Griffy",
    "finished": false,
    "flags": [
-    "TARGET HIT (live 205 >= 200): rung 1 done, now rung 2 -> 250 greenstacks (Griffy bingo square 230+)"
+    "TARGET HIT (live 206 >= 200): rung 1 done, now rung 2 -> 250 greenstacks (Griffy bingo square 230+)"
    ],
    "cadence": "daily",
    "look_at": "storage.greenStacks count + closest items (model/greenstacks.py)",
@@ -2928,7 +2928,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Greenstacks [feeder] rung 2/3: now 205 (live) -> 250 greenstacks (Griffy bingo square 230+). Next: Greenstack runs on the closest items (candy + skips) [Zack plan + Griffy Lt1hV8p84Oc 18:36] (+2 more scored) | TARGET HIT (live 205 >= 200): rung 1 done, now rung 2 -> 250 greenstacks (Griffy bingo square 230+)"
+   "summary": "Greenstacks [feeder] rung 2/3: now 206 (live) -> 250 greenstacks (Griffy bingo square 230+). Next: Greenstack runs on the closest items (candy + skips) [Zack plan + Griffy Lt1hV8p84Oc 18:36] (+2 more scored) | TARGET HIT (live 206 >= 200): rung 1 done, now rung 2 -> 250 greenstacks (Griffy bingo square 230+)"
   },
   "grimoire": {
    "slug": "grimoire",
@@ -3548,7 +3548,7 @@
    "section": "Library",
    "rung": 1,
    "rungs": 3,
-   "now": 128,
+   "now": 130,
    "now_src": "live",
    "now_path": "libraryTimes.bookCount",
    "op": ">=",
@@ -3589,7 +3589,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Library [feeder] rung 1/3: now 128 (live) -> Book the card's #1-9 ranked talents to 328 (e.g. Archlord Of The Pirates 223, Dank Rank.... Next: Spend books on the top ranked talent (always show #1-55 rank) [AutoReview + Griffy 2026-10-04]"
+   "summary": "Library [feeder] rung 1/3: now 130 (live) -> Book the card's #1-9 ranked talents to 328 (e.g. Archlord Of The Pirates 223, Dank Rank.... Next: Spend books on the top ranked talent (always show #1-55 rank) [AutoReview + Griffy 2026-10-04]"
   },
   "meals": {
    "slug": "meals",
@@ -4681,7 +4681,7 @@
      "then": "buy Resource Grades once 270 armory levels unlock it",
      "source": "Toolbox",
      "state": "fired",
-     "cur": 172370.355745374,
+     "cur": 173469.998570902,
      "val": 61824
     },
     {
@@ -5500,7 +5500,7 @@
    "section": "Sushi Station",
    "rung": 1,
    "rungs": 3,
-   "now": 530482634662570,
+   "now": 624977310675830,
    "now_src": "live",
    "now_path": "sushiStation.currency.bucks",
    "op": ">=",
@@ -5548,7 +5548,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Sushi Station [independent] rung 1/3: now 5.3e+14 (live) -> Fuel Capacity III 1. Next: Buy Fuel Capacity III (319M), Sushi Tier Vision (1.07B), Shake N' Bake (1.31B), then Fuel Capacity II/I + F... [AutoReview + data]"
+   "summary": "Sushi Station [independent] rung 1/3: now 6.25e+14 (live) -> Fuel Capacity III 1. Next: Buy Fuel Capacity III (319M), Sushi Tier Vision (1.07B), Shake N' Bake (1.31B), then Fuel Capacity II/I + F... [AutoReview + data]"
   },
   "talents": {
    "slug": "talents",
@@ -5653,8 +5653,7 @@
    "src": "Pulse",
    "finished": false,
    "flags": [
-    "TARGET HIT (live 2,532 >= 2,000): rung 1 done, now rung 2 -> Inviting a Plus One above 200 (extra mob spawn)",
-    "STALL: live now unchanged 3 pulls"
+    "TARGET HIT (live 2,532 >= 2,000): rung 1 done, now rung 2 -> Inviting a Plus One above 200 (extra mob spawn)"
    ],
    "cadence": "daily",
    "look_at": "tesseract total levels + cheapest open upgrades",
@@ -5693,7 +5692,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Tesseract [masterclass] rung 2/4: now 2,532 (live) -> Inviting a Plus One above 200 (extra mob spawn). Next: Buy the cheapest open levels until 2000 total (68 to go): Ring Drops 1.02M, Arcanist Defence III 1.21M, Eth... [parser costs] (+1 more scored) | TARGET HIT (live 2,532 >= 2,000): rung 1 done, now rung 2 -> Inviting a Plus One above 200 (extra mob spawn) | STALL: live now unchanged 3 pulls"
+   "summary": "Tesseract [masterclass] rung 2/4: now 2,532 (live) -> Inviting a Plus One above 200 (extra mob spawn). Next: Buy the cheapest open levels until 2000 total (68 to go): Ring Drops 1.02M, Arcanist Defence III 1.21M, Eth... [parser costs] (+1 more scored) | TARGET HIT (live 2,532 >= 2,000): rung 1 done, now rung 2 -> Inviting a Plus One above 200 (extra mob spawn)"
   },
   "the_button": {
    "slug": "the_button",
@@ -5769,7 +5768,7 @@
    "section": "none (AutoReview does not rate it)",
    "rung": 1,
    "rungs": 3,
-   "now": 38275,
+   "now": 38424,
    "now_src": "live",
    "now_path": "tome.totalPoints",
    "op": ">=",
@@ -5800,7 +5799,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Tome [independent] rung 1/3: now 38,275 (live) -> No Tome-only pushes; rank follows account progress. Next: None standalone. When working Bubbles/Menagerie/Arcade, note the Tome gain [Griffy 2026-04-23 kD7KZ5zX6Ss 00:42:49]"
+   "summary": "Tome [independent] rung 1/3: now 38,424 (live) -> No Tome-only pushes; rank follows account progress. Next: None standalone. When working Bubbles/Menagerie/Arcade, note the Tome gain [Griffy 2026-04-23 kD7KZ5zX6Ss 00:42:49]"
   },
   "trapping": {
    "slug": "trapping",
