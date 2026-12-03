@@ -16,7 +16,8 @@ Order: Zack's one-day intent (brain/plans.yaml, drops next pull) > Law 2 duties 
 - Never pull or re-run the pipeline unless Zack says "pull" or "after work". No scheduled tasks.
 
 ## Data
-- Pull = phone: Toolbox Copy raw data -> idleon-brother.pages.dev/zack.html -> zack-pull Action -> snapshot + cards page. Run goes red if the cards page didn't publish. PC pull thread is fallback only (docs/pipeline.md).
+- Pull = Live pull button on idleon-brother.pages.dev/zack.html (default): zack-pull reads the cloud save + real votes straight from Firebase (tools/fetch_live.py, read-only) -> snapshot + cards page. Fallback: paste Toolbox Copy raw data on the same page. Run goes red if the cards page didn't publish. PC pull thread is last resort (docs/pipeline.md).
+- Boss timers (Defecaus, Baba only): model/bossrespawns.py, Toolbox method, inferred from Death Note kills between pulls (state/boss_respawns.json).
 - Read game numbers only through model/data.py (Toolbox's parser on the save). Missing = DataMissing, never guessed.
 - Always say the save age. Never show data older than the save: no old timers, no carried votes (check in game instead). tools/prune.py keeps 8 days of snapshots and only the latest plans.
 - Old stuff lives on branch archive-2026-12-02, never on main.
