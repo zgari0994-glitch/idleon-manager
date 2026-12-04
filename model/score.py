@@ -175,6 +175,18 @@ def dynamic():
     sp = J('spelunking')
     if sp:
         T.append({'id': 'spelunk_goal', 'section': 'Spelunking', 'minutes': 60, 'task': f"Spelunking: {goal_target()}", 'src': 'save (goalpick.py)'})
+    try:   # Thread 16: Coral Kid from corgan coralkid.json, only when it matches this save (else no task, never old data)
+        sys.path.insert(0, str(ROOT / 'tools')); import coralkidplan as CK
+        ck = json.loads((ROOT / 'results' / 'corgan' / 'coralkid.json').read_text())
+        if ck.get('snapshot') == (ROOT / 'snapshots' / 'LATEST').read_text().strip() and ck.get('unlocked') and not ck.get('error'):
+            u, key = CK.best_task(ck)
+            if u:
+                pts, exp, cls = key(u); KI = W.get('kind_impact') or {}
+                imp = max(KI.get('multiplier_floor', 0.5), min(1.0, max(pts, exp, cls) / 100)) if max(pts, exp, cls) > 0 else KI.get('routine', 0.3)
+                T.append({'id': 'coral_kid', 'section': 'Coral Kid', 'minutes': 5, 'impact': imp, 'kind': 'multiplier' if imp > KI.get('routine', 0.3) else 'routine',
+                          'task': f"Coral Kid: buy {u['name']} lv {u['level']} -> {u['level'] + 1} ({CK.num(u['cost'])} pts, corgan SAFE){CK.gain(u)}",
+                          'src': 'save + corgan Coral Divinity advisor (impact = best if-parked gain %, my read)'})
+    except Exception as e: print('coral kid failed:', e, file=sys.stderr)
     try:
         import achievements as AC; T += AC.tasks()   # step B 2026-11-29: open count achievements, live
     except Exception as e: print('achievements failed:', e, file=sys.stderr)

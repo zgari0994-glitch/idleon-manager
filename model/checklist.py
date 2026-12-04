@@ -219,6 +219,20 @@ else{L.push('corgan '+N(j.exp_hr_opt)+'/hr ('+(g>=0?'+':'')+g+'%), lv '+j.final_
 lm.forEach(m=>L.push(m.lens+': obs '+m.from_obs+' -> obs '+m.to_obs));sm.forEach(m=>L.push('shape '+m.shape+': '+(m.from?'('+Math.round(m.from.x)+','+Math.round(m.from.y)+') -> ':'place at ')+'('+Math.round(m.to.x)+','+Math.round(m.to.y)+') rot '+(m.to.rot||0)))}}}
 catch(e){L.push('Research plan: pending (no results yet)')}el.textContent='';L.forEach((t,i)=>{const n=document.createElement(i?'div':'b');n.textContent=t;el.appendChild(n)})})()</script>"""
 
+# Coral Kid block (Thread 16): corgan coralkid.json raw (private runner), save-matched else pending. Same text as tools/coralkidplan.py
+CORALJS = r"""<div id="coral" class="park" data-save="SAVEID"><b>Coral Kid plan: checking...</b></div><script>(async()=>{const el=document.getElementById('coral'),N=x=>{if(x==null)return'n/a';for(const[d,s]of[[1e12,'T'],[1e9,'B'],[1e6,'M'],[1e3,'K']])if(Math.abs(x)>=d)return(x/d).toFixed(2)+s;return+x.toPrecision(4)+''},L=[];
+const G=u=>{const ip=u.if_parked||{},p=[];if(ip.error)return', gain n/a';const bp=ip.best_points||{},be=ip.best_exp||{};if(bp.points_gain_hr>0)p.push('+'+N(bp.points_gain_hr)+' pts/hr ('+bp.points_gain_pct+'%) on '+bp.name);if(be.exp_gain_hr>0)p.push('+'+N(be.exp_gain_hr)+' div EXP/hr ('+be.exp_gain_pct+'%) on '+be.name);if(u.class_factor_gain_pct)p.push('class EXP +'+u.class_factor_gain_pct+'% account');return p.length?', '+p.join('; '):', no rate gain measured'};
+try{const j=await (await fetch('https://raw.githubusercontent.com/zgari0994-glitch/idleon-manager/main/results/corgan/coralkid.json?t='+Date.now(),{cache:'no-store'})).json();
+if(j.snapshot!==el.dataset.save)L.push('Coral Kid plan: pending (corgan runner has not finished for save '+el.dataset.save+')');else if(j.error)L.push('Coral Kid plan: corgan error on this save ('+j.error+')');else if(j.unlocked===false)L.push('Coral Kid: not unlocked');
+else{const pr=j.parked_rates||[],tot=pr.reduce((a,c)=>a+(c.points_hr||0),0),b=pr.reduce((a,c)=>(c.points_hr||0)>(a?a.points_hr||0:-1)?c:a,null);
+L.push('Coral Kid (corgan '+j.corgan_commit.slice(0,7)+(j.corgan_fallback?', fallback':'')+'): '+N(j.points)+' div points banked, '+j.spirals_now+' spirals, God Rank '+j.rank);
+L.push('Divinity points now (claim-time): '+N(j.claim_point_rate_hr)+'/hr'+(b?'; if parked: '+N(tot)+'/hr total, best '+b.name+' '+N(b.points_hr)+'/hr':''));
+const ru=j.rank_up,re=(j.offering_plan||{}).rankEstimate||{};if(ru)L.push('Rank '+j.rank+' -> '+(j.rank+1)+': expected spend '+N(re.expectedSpend)+' (~'+(re.expectedAttempts||0).toFixed(1)+' tries)'+(ru.safe?', safe now':', not affordable now'));
+L.push('Upgrades (cost, effect now -> next; gain = if that char were parked at Divinity):');
+(j.upgrades||[]).forEach(u=>{if(!u.unlocked)return;const sp=u.currency==='spirals';if(sp&&!u.affordable)return;L.push('- '+u.name+' lv '+u.level+': '+N(u.cost)+(sp?' spirals':' pts')+', '+N(u.effect_before)+' -> '+N(u.effect_after)+G(u)+(u.safe?' SAFE':'')+(sp?' (needs a transmute: spends all banked points)':''))});
+if(j.if_parked_error)L.push('If-parked gains unavailable: '+j.if_parked_error)}}
+catch(e){L.push('Coral Kid plan: pending (no results yet)')}el.textContent='';L.forEach((t,i)=>{const n=document.createElement(i?'div':'b');n.textContent=t;el.appendChild(n)})})()</script>"""
+
 # Jelly block (Thread 8): corgan jelly.json raw, objectives as he ships them (plan clear, layout dps); only the layout worth-it guard
 JELLYJS = r"""<div id="jelly" class="park" data-save="SAVEID" data-bar="BARPCT"><b>Jelly plan: checking...</b></div><script>(async()=>{const el=document.getElementById('jelly'),mk=(t,x,c)=>{const n=document.createElement(t);if(x!=null)n.textContent=x;if(c)c.appendChild(n);return n},N=x=>{for(const[d,s]of[[1e12,'T'],[1e9,'B'],[1e6,'M'],[1e3,'K']])if(Math.abs(x)>=d)return(x/d).toFixed(2)+s;return x.toFixed(0)};
 try{const j=await (await fetch('https://raw.githubusercontent.com/zgari0994-glitch/idleon-manager/main/results/corgan/jelly.json?t='+Date.now(),{cache:'no-store'})).json();
@@ -253,7 +267,7 @@ def html(cards):
         body.append(f'<details id="{e(cd["nick"])}"><summary>{e(cd["nick"])} <span class="cnt" data-n="{len(cd["lines"])}">'
                     f'{len(cd["lines"])}</span></summary>{goal}{"".join(rows)}</details>')
     from cogbar import WORTH_IT_PCT as _cogbar
-    cogdiv = COGJS.replace('SAVEID', e(SAVE)).replace('BARPCT', str(_cogbar)) + JELLYJS.replace('SAVEID', e(SAVE)).replace('BARPCT', str(_cogbar)) + RESEARCHJS.replace('SAVEID', e(SAVE)).replace('BARPCT', str(_cogbar))   # corgan cog board, every goal raw (no pick), filled client-side only when it matches this save
+    cogdiv = COGJS.replace('SAVEID', e(SAVE)).replace('BARPCT', str(_cogbar)) + JELLYJS.replace('SAVEID', e(SAVE)).replace('BARPCT', str(_cogbar)) + RESEARCHJS.replace('SAVEID', e(SAVE)).replace('BARPCT', str(_cogbar)) + CORALJS.replace('SAVEID', e(SAVE))   # corgan cog board, every goal raw (no pick), filled client-side only when it matches this save
     nav = ''.join(f'<a href="#{e(c["nick"])}">{e(c["nick"])}</a>' for c in cards)
     return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>IdleOn cards</title><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icon-180.png">
