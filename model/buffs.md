@@ -1,14 +1,5 @@
-# Buff sources · save 20261203T2214 vs 20261203T0340
+# Buff sources · save 20261204T0135 vs 20261203T2214
 25 stats, 219 sources owned, 193 missing
-
-## Newly unlocked since last save
-- Account wide sources of Drop Rate (+6417.6%): Companions - Crystal Custard:+100% Drop Rate and Class Exp
-- Account wide sources of Drop Rate (+6417.6%): Companions - Mama Troll:+100% Drop Rate and 1.50x Drop Rate Multi
-- Account wide sources of Drop Rate (+6417.6%): Companions - Crystal Glunko:1.50x Damage, 1.40x Class EXP, 1.30x Drop Rate, and 
-- Account wide sources of Drop Rate (+6417.6%): Companions - Mallay:1.30x Drop Rate
-- Sources of Bonus Ballot Multi: Companions - Mashed Potato:+5% Ballot Bonus Multi (World 2 feature)
-- Sources of Bonus Ballot Multi: Companions - Crystal Cuttlefish:+40% Ballot Bonus Multi (World 2 feature)
-- Sources of daily Corals: Companions - Shellslug:1.75x Daily Reef Coral (World 7 feature)
 
 ## Active: Sources of Crystal Spawn Chance  (12 owned / 3 missing)
 - [x] Chocolatey Chip for more Crystal Mobs
@@ -27,7 +18,7 @@
 - [x] Best Crystal Spawn Chance on Non-Jman: 6.9238% (1 in 14.44)
 - [x] Best Crystal Spawn Chance on Jman: 23.7310% (1 in 4.21)
 
-## Drop Rate: Account wide sources of Drop Rate (+6417.6%)  (36 owned / 43 missing)
+## Drop Rate: Account wide sources of Drop Rate (+6418.1%)  (36 owned / 43 missing)
 - [ ] Bosses n Nightmares- Domeo Magmus card:+6/10.5% Total Drop Rate (Passive) 4 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Ancient Golem card:+12/28% Total Drop Rate (Passive) 3 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Crystal Glunko card:+0/42% Total Drop Rate (Passive) 0 -> 7 · Autistronaut
@@ -54,7 +45,7 @@
 - [ ] Breeding - Shiny Xylobone: +10/20% Drop Rate 10 -> 20 · Autistacular
 - [ ] Breeding - Shiny Choccie: +5/20% Drop Rate 5 -> 20 · Autistacular
 - [ ] Grey Tome Book: 1.75x higher bonuses from the Tome(1.00 per level: Not scaled by Writhing Grimoire) 75 -> 150 · Autistopher
-- [x] Tome- Red Pages:+218.8% Drop Rate38,466 Total Tome PointsIncreases every 100 points over 8000
+- [x] Tome- Red Pages:+219.3% Drop Rate38,527 Total Tome PointsIncreases every 100 points over 8000
 - [x] Cape Vine - Chains of the Gilded Vaultguard+11.5% Drop Rate MultiPlain Vine: 0.29x
 - [ ] Cape Vine - Lovely Balloon+250% Drop RateNot deposited 0 -> 1 · Autistachio
 - [x] Cape Vine - Molten Cloak+8.62% Drop RatePlain Vine: 0.29x
@@ -181,31 +172,31 @@
 - [x] Level 202 Dragon Statue: 5.65x
 - [x] Upgrade Vault - Statue Bonanza: 2.53x higher bonuses from Power, Speed, Mining, and Lumberbob Statues(3.06 per
 - [x] Total Multi for all statues: 65.03xVault statues: 164.51x
-- [ ] Zenith Power Statue: +216,170.72 Base Damage 438 -> ∞ · Autisticles
-- [ ] Zenith Speed Statue: +7,715.68% Move Speed 469 -> ∞ · Autisticles
-- [ ] Zenith Mining Statue: +19,790.97 Mining Power 401 -> ∞ · Autisticles
-- [ ] Zenith Feasty Statue: +26,140.09% Food Effect 402 -> ∞ · Autisticles
-- [ ] Zenith Health Statue: +73,153.23 Base Health 375 -> ∞ · Autisticles
+- [ ] Zenith Power Statue: +221,106.13 Base Damage 448 -> ∞ · Autisticles
+- [ ] Zenith Speed Statue: +7,863.74% Move Speed 478 -> ∞ · Autisticles
+- [ ] Zenith Mining Statue: +20,185.8 Mining Power 409 -> ∞ · Autisticles
+- [ ] Zenith Feasty Statue: +26,725.31% Food Effect 411 -> ∞ · Autisticles
+- [ ] Zenith Health Statue: +74,713.83 Base Health 383 -> ∞ · Autisticles
 - [ ] Onyx Kachow Statue: +564.07% Crit Damage 36 -> ∞ · Autisticles
-- [ ] Zenith Lumberbob Statue: +19,790.97 Choppin Power 401 -> ∞ · Autisticles
-- [ ] Zenith Thicc Skin Statue: +22,368.63 Base Defence 344 -> ∞ · Autisticles
-- [ ] Zenith Oceanman Statue: +6,730.1 Fishing Power 345 -> ∞ · Autisticles
-- [ ] Zenith Ol Reliable Statue: +6,710.59 Catchin Power 344 -> ∞ · Autisticles
-- [ ] Zenith Exp Statue: +1,846.71% Class Exp 284 -> ∞ · Autisticles
-- [ ] Zenith Anvil Statue: +10,013.86% Product Spd 308 -> ∞ · Autisticles
-- [ ] Zenith Cauldron Statue: +9,591.2% Alchemy Exp 295 -> ∞ · Autisticles
-- [ ] Zenith Beholder Statue: +5,215.01% Crit Chance 401 -> ∞ · Autisticles
-- [ ] Zenith Bullseye Statue: +19,455.51% Accuracy 374 -> ∞ · Autisticles
+- [ ] Zenith Lumberbob Statue: +20,185.8 Choppin Power 409 -> ∞ · Autisticles
+- [ ] Zenith Thicc Skin Statue: +24,319.39 Base Defence 374 -> ∞ · Autisticles
+- [ ] Zenith Oceanman Statue: +7,315.32 Fishing Power 375 -> ∞ · Autisticles
+- [ ] Zenith Ol Reliable Statue: +7,295.82 Catchin Power 374 -> ∞ · Autisticles
+- [ ] Zenith Exp Statue: +2,048.29% Class Exp 315 -> ∞ · Autisticles
+- [ ] Zenith Anvil Statue: +10,956.73% Product Spd 337 -> ∞ · Autisticles
+- [ ] Zenith Cauldron Statue: +10,566.58% Alchemy Exp 325 -> ∞ · Autisticles
+- [ ] Zenith Beholder Statue: +5,319.05% Crit Chance 409 -> ∞ · Autisticles
+- [ ] Zenith Bullseye Statue: +19,923.69% Accuracy 383 -> ∞ · Autisticles
 - [ ] Zenith Box Statue: +4,350.18 Trappin Power 223 -> ∞ · Autisticles
-- [ ] Zenith Twosoul Statue: +3,921.01 Worship Power 201 -> ∞ · Autisticles
-- [ ] Zenith Ehexpee Statue: +2,015.78% Skill Exp 310 -> ∞ · Autisticles
+- [ ] Zenith Twosoul Statue: +4,330.67 Worship Power 222 -> ∞ · Autisticles
+- [ ] Zenith Ehexpee Statue: +2,061.3% Skill Exp 317 -> ∞ · Autisticles
 - [ ] Zenith Seesaw Statue: +6,177.38% Cons Exp 190 -> ∞ · Autisticles
-- [ ] Zenith Pecunia Statue: +15,345.92% Coins 236 -> ∞ · Autisticles
-- [ ] Zenith Mutton Statue: +4,408.7% Cooking Exp 226 -> ∞ · Autiszemo
-- [ ] Zenith Egg Statue: +6,138.37% Breeding Exp 236 -> ∞ · Autistacular
-- [ ] Zenith Battleaxe Statue: +3,992.54% Damage 307 -> ∞ · Autisticles
-- [ ] Zenith Spiral Statue: +18,662.2% Divinity Exp 287 -> ∞ · Autistabish
-- [ ] Zenith Boat Statue: +9,526.18% Sailing Spd 293 -> ∞ · Autisticles
+- [ ] Zenith Pecunia Statue: +19,637.58% Coins 302 -> ∞ · Autisticles
+- [ ] Zenith Mutton Statue: +5,774.23% Cooking Exp 296 -> ∞ · Autiszemo
+- [ ] Zenith Egg Statue: +7,698.97% Breeding Exp 296 -> ∞ · Autistacular
+- [ ] Zenith Battleaxe Statue: +4,291.66% Damage 330 -> ∞ · Autisticles
+- [ ] Zenith Spiral Statue: +20,287.83% Divinity Exp 312 -> ∞ · Autistabish
+- [ ] Zenith Boat Statue: +10,338.99% Sailing Spd 318 -> ∞ · Autisticles
 - [ ] Zenith Compost Statue: +7,074.73% Farming Exp 272 -> ∞ · Autiszemo
 - [ ] Zenith Stealth Statue: +5,949.8% Stealth 305 -> ∞ · Autisticles
 - [ ] Zenith Essence Statue: +9,051.49% White Ess 232 -> ∞ · Autisticles
@@ -277,7 +268,7 @@
 - [ ] Autistopher: Prayer not needed. You may remove if desired. 👍 97.1% -> 90% · Autiszemo
 - [ ] Autistachio: Prayer not needed, not worn. 👍 97.1% -> 90% · Autiszemo
 
-## Sampling: Sources of Printer Output. Grand Total: 33.628 - 201.765x  (9 owned / 5 missing)
+## Sampling: Sources of Printer Output. Grand Total: 33.628 - 201.766x  (9 owned / 5 missing)
 - [x] Blue Dot before your sample = Only 2x from Lab is active
 - [x] Yellow Star = Only 3x from Harriep is active
 - [x] Purple Swirl = 6x total from Lab and Harriep
@@ -305,7 +296,7 @@
 ## Library: Sources of bonus talent levels beyond book levels  (37 owned / 4 missing)
 - [x] Set bonus: Kattlekruk Set: +5/5
 - [x] Companion: Rift Slug: +25/25
-- [ ] ES Family Bonus: +14.Next increase at Class Level: 1002 -> 1118 · account
+- [ ] ES Family Bonus: +14.Next increase at Class Level: 1008 -> 1118 · account
 - [ ] Equinox: Equinox Symbols: +0/23 0 -> 23 · Autistopher
 - [x] W5 Achievement: Maroon Warship: +1/1
 - [ ] Rift: Sneaking Mastery: +0/5 (Mastery III) 2 -> 3 · Autistacular
@@ -363,15 +354,15 @@
 
 ## Atom Collider: Sources of Atom Collider Cost Reduction  (5 owned / 5 missing)
 - [x] W5 Taskboard Merit: 28/28%The in-game display is incorrect. Don't @ me.
-- [ ] Neon - Damage N' Cheapener: 37/50% 37 -> 50 · Autistastic
+- [ ] Neon - Damage N' Cheapener: 47/50% 47 -> 50 · Autistastic
 - [x] Superbit: Atom Redux: 10/10%
-- [ ] Atom Collider building: 14.2/20.0% 142 -> 200 · Autistastic
+- [ ] Atom Collider building: 14.5/20.0% 145 -> 200 · Autistastic
 - [x] Atom Split bubble: 9.94/14%
 - [ ] Stamps - Atomic Stamp: +12.59% lower Atom upgrade costs 136 -> 144 · Autistopher
 - [ ] Death of the Atom Price: All Atoms are +0.0% cheaper to upgrade(1.50 per level after Writhing Grimoire)Require 0 -> 999999 · Autistastic
 - [ ] Nomadic-15: Atomic Cost Crash: All Atoms are +4.00% cheaper to upgrade(1.00 per level) 4 -> 999999 · Autistastic
-- [x] Remaining cost: 46.35%
-- [x] Total discount: 53.65% off
+- [x] Remaining cost: 44.24%
+- [x] Total discount: 55.76% off
 
 ## Breeding: Sources of Shiny Pet Level Rate  (4 owned / 6 missing)
 - [x] Summoning Bonus:16.82x Shiny EXP
@@ -406,18 +397,18 @@
 - [ ] Menagerie Unlock 21: Boost the Max Cooking LV by +10Costs 29.75M Lumi, needs a higher Menagerie Rank 0 -> 1 · Autiszemo
 
 ## Sailing: Sources of Sailing Speed  (10 owned / 12 missing)
-- [x] Total Sailing Speed bonus: 45130.66x
+- [x] Total Sailing Speed bonus: 57121.79x
 - [ ] Anyone Minor Linked to Purrmep: +0.00% 0 -> 1 · Autisticles
 - [ ] Smolderin' Plateau- Crawler card:+20/28% Sailing Speed (Passive) 5 -> 7 · Autistronaut
 - [ ] Bosses n Nightmares- Kattlekruk card:+24/42% Sailing Speed (Passive) 4 -> 7 · Autistronaut
-- [ ] Alchemy Bubbles - Boaty Bubble: +97.05/135% 179 -> 10000 · Autistocat
-- [x] Goharut Blessing: +436%
-- [x] Purrmep Blessing: +399%
+- [ ] Alchemy Bubbles - Boaty Bubble: +99.47/135% 196 -> 10000 · Autistocat
+- [x] Goharut Blessing: +536%
+- [x] Purrmep Blessing: +402%
 - [x] Weekly Ballot - 1.000/2.145x(Buff is Inactive)
-- [ ] Bagur Blessing: +315% 63 -> 100 · Autisticles
+- [ ] Bagur Blessing: +400% 80 -> 100 · Autisticles
 - [ ] Artifact - 10 AD Tablet: +4035.53/5649.74% 5 -> 7 · Autisticles
 - [ ] Stamps - Sailboat Stamp: +237.5% Sailing Speed 95 -> 160 · Autistopher
-- [ ] Statues - Zenith Boat Statue: +9,526.18% Sailing Spd 293 -> ∞ · Autisticles
+- [ ] Statues - Zenith Boat Statue: +10,338.99% Sailing Spd 318 -> ∞ · Autisticles
 - [ ] Meal - Popped Corn: +3,043.101% Sailing Speed 111 -> 180 · Autiszemo
 - [x] Vial - Oj Jooce: +125.84%
 - [x] Rift - Sailing Skill Mastery 200: +17%

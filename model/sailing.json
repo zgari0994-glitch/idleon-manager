@@ -1,9 +1,9 @@
 {
- "snapshot": "20261203T2214",
+ "snapshot": "20261204T0135",
  "k_calibration": 1.1557,
  "min_travel_min": 31.0,
- "base_odds": 8364257.56,
- "odds_multi_group": 459746.31,
+ "base_odds": 8367076.42,
+ "odds_multi_group": 459901.25,
  "additive_wo_captain": 1719.3,
  "pile_fill_min": 47,
  "alloc": {
@@ -26,9 +26,9 @@
    "to_boat": 1,
    "from_boat": 8,
    "other": "A",
-   "speed_now": 17392460805.642895,
-   "speed_new": 169402568246.9618,
-   "we_trip_h": 0.03,
+   "speed_now": 21673749265.98024,
+   "speed_new": 211102317850.64755,
+   "we_trip_h": 0.02,
    "ballot_trip_h": 0.01
   },
   {
@@ -36,43 +36,43 @@
    "to_boat": 6,
    "from_boat": 14,
    "other": "N",
-   "speed_now": 3607549708.8340974,
-   "speed_new": 31638210946.475033,
-   "we_trip_h": 0.16,
-   "ballot_trip_h": 0.08
+   "speed_now": 5076573212.733771,
+   "speed_new": 44521547075.67517,
+   "we_trip_h": 0.11,
+   "ballot_trip_h": 0.06
   },
   {
    "captain": "T",
    "to_boat": 20,
    "from_boat": 12,
    "other": "S",
-   "speed_now": 10822649126.502293,
-   "speed_new": 17893446555.817123,
-   "we_trip_h": 0.28,
-   "ballot_trip_h": 0.14
+   "speed_now": 13486727736.962132,
+   "speed_new": 22298056525.11072,
+   "we_trip_h": 0.22,
+   "ballot_trip_h": 0.11
   }
  ],
  "we_boats": {
   "1": {
    "captain": "H",
-   "speed": 169402568246.96,
+   "speed": 211102317850.65,
    "trip_h": 0.52,
    "ballot_trip_h": 0.52
   },
   "6": {
    "captain": "F",
-   "speed": 31638210946.48,
+   "speed": 44521547075.68,
    "trip_h": 0.52,
    "ballot_trip_h": 0.52
   },
   "20": {
    "captain": "T",
-   "speed": 17893446555.82,
+   "speed": 22298056525.11,
    "trip_h": 0.52,
    "ballot_trip_h": 0.52
   }
  },
- "speed_multi": 45130.660510409936,
+ "speed_multi": 57121.79155168607,
  "speed_groups": {
   "speed_multi_a": null,
   "speed_multi_b": null,
@@ -89,7 +89,7 @@
    "captain": "H",
    "from": "The Maw",
    "to": "World's End",
-   "pct_from": 2.855,
+   "pct_from": 2.856,
    "pct_to": 1.011,
    "trip_from_h": 0.5,
    "we": true
@@ -120,7 +120,7 @@
    "from": "Safari Island",
    "to": "Isle of Note",
    "pct_from": 0.0,
-   "pct_to": 1.756,
+   "pct_to": 1.757,
    "trip_from_h": 0.5,
    "we": false
   },
@@ -140,17 +140,7 @@
    "from": "Safari Island",
    "to": "Petulent Garage",
    "pct_from": 0.0,
-   "pct_to": 1.092,
-   "trip_from_h": 0.5,
-   "we": false
-  },
-  {
-   "boat": 10,
-   "captain": "J",
-   "from": "Safari Island",
-   "to": "Petulent Garage",
-   "pct_from": 0.0,
-   "pct_to": 1.047,
+   "pct_to": 1.093,
    "trip_from_h": 0.5,
    "we": false
   },
@@ -158,9 +148,19 @@
    "boat": 17,
    "captain": "I",
    "from": "Safari Island",
+   "to": "Petulent Garage",
+   "pct_from": 0.0,
+   "pct_to": 1.056,
+   "trip_from_h": 0.5,
+   "we": false
+  },
+  {
+   "boat": 10,
+   "captain": "J",
+   "from": "Safari Island",
    "to": "Crystal Enclave",
    "pct_from": 0.0,
-   "pct_to": 1.338,
+   "pct_to": 1.345,
    "trip_from_h": 0.5,
    "we": false
   },
@@ -180,7 +180,7 @@
    "from": "Safari Island",
    "to": "Dungeon Cove",
    "pct_from": 0.0,
-   "pct_to": 1.703,
+   "pct_to": 1.704,
    "trip_from_h": 0.5,
    "we": false
   },
@@ -190,7 +190,7 @@
    "from": "Safari Island",
    "to": "Cloudy Quay",
    "pct_from": 0.0,
-   "pct_to": 4.389,
+   "pct_to": 4.39,
    "trip_from_h": 0.5,
    "we": false
   },
@@ -200,7 +200,7 @@
    "from": "Safari Island",
    "to": "Fungi Meadows",
    "pct_from": 0.0,
-   "pct_to": 3.322,
+   "pct_to": 3.323,
    "trip_from_h": 0.5,
    "we": false
   },
@@ -210,7 +210,7 @@
    "from": "Safari Island",
    "to": "Candied Island",
    "pct_from": 0.0,
-   "pct_to": 10.73,
+   "pct_to": 10.734,
    "trip_from_h": 0.5,
    "we": false
   },
@@ -220,7 +220,7 @@
    "from": "Safari Island",
    "to": "Snowy South",
    "pct_from": 0.0,
-   "pct_to": 5.605,
+   "pct_to": 5.607,
    "trip_from_h": 0.5,
    "we": false
   },
@@ -230,7 +230,7 @@
    "from": "Safari Island",
    "to": "Stormy North",
    "pct_from": 0.0,
-   "pct_to": 6.785,
+   "pct_to": 6.788,
    "trip_from_h": 0.5,
    "we": false
   },
@@ -240,7 +240,7 @@
    "from": "Safari Island",
    "to": "Rocky Peaks",
    "pct_from": 0.0,
-   "pct_to": 12.611,
+   "pct_to": 12.615,
    "trip_from_h": 0.5,
    "we": false
   },
@@ -250,7 +250,7 @@
    "from": "Safari Island",
    "to": "Isolated Woods",
    "pct_from": 0.0,
-   "pct_to": 11.718,
+   "pct_to": 11.722,
    "trip_from_h": 0.5,
    "we": false
   }
@@ -259,38 +259,38 @@
   {
    "island": "Stormy North",
    "targets": [
-    "Amberite Transcendent->Verisimilitude (1 in 4,189,814,825 chests)"
+    "Amberite Transcendent->Verisimilitude (1 in 4,188,403,261 chests)"
    ]
   },
   {
    "island": "World's End",
    "targets": [
-    "Deathskull Omnipotent->Transcendent (1 in 19,051,760 chests)",
-    "Obsidian Omnipotent->Transcendent (1 in 19,051,760 chests)"
+    "Deathskull Omnipotent->Transcendent (1 in 19,045,341 chests)",
+    "Obsidian Omnipotent->Transcendent (1 in 19,045,341 chests)"
    ]
   },
   {
    "island": "Toxic Bay Inc",
    "targets": [
-    "Causticolumn Omnipotent->Transcendent (1 in 3,104 chests)",
-    "Jade Rock Omnipotent->Transcendent (1 in 3,104 chests)"
+    "Causticolumn Omnipotent->Transcendent (1 in 3,103 chests)",
+    "Jade Rock Omnipotent->Transcendent (1 in 3,103 chests)"
    ]
   },
   {
    "island": "Safari Island",
    "targets": [
-    "Moai Head Transcendent->Verisimilitude (1 in 51,726,109 chests)",
-    "Maneki Kat Transcendent->Verisimilitude (1 in 51,726,109 chests)",
-    "Ruble Cuble Transcendent->Verisimilitude (1 in 51,726,109 chests)",
-    "Fauxory Tusk Transcendent->Verisimilitude (1 in 51,726,109 chests)"
+    "Moai Head Transcendent->Verisimilitude (1 in 51,708,682 chests)",
+    "Maneki Kat Transcendent->Verisimilitude (1 in 51,708,682 chests)",
+    "Ruble Cuble Transcendent->Verisimilitude (1 in 51,708,682 chests)",
+    "Fauxory Tusk Transcendent->Verisimilitude (1 in 51,708,682 chests)"
    ]
   },
   {
    "island": "Beachy Coast",
    "targets": [
-    "Gold Relic Transcendent->Verisimilitude (1 in 155,178,327 chests)",
-    "Genie Lamp Transcendent->Verisimilitude (1 in 155,178,327 chests)",
-    "Silver Ankh Transcendent->Verisimilitude (1 in 155,178,327 chests)"
+    "Gold Relic Transcendent->Verisimilitude (1 in 155,126,047 chests)",
+    "Genie Lamp Transcendent->Verisimilitude (1 in 155,126,047 chests)",
+    "Silver Ankh Transcendent->Verisimilitude (1 in 155,126,047 chests)"
    ]
   }
  ],
@@ -300,7 +300,7 @@
    "island": "Rocky Peaks",
    "idx": 3,
    "distance": 1000.0,
-   "per_chest_pct": 12.611,
+   "per_chest_pct": 12.615,
    "targets": [
     "Arrowhead Omnipotent->Transcendent (1 in 23 chests)",
     "10 AD Tablet Omnipotent->Transcendent (1 in 23 chests)",
@@ -321,7 +321,7 @@
    "island": "Isolated Woods",
    "idx": 2,
    "distance": 250.0,
-   "per_chest_pct": 11.718,
+   "per_chest_pct": 11.722,
    "targets": [
     "Emerald Relic Omnipotent->Transcendent (1 in 17 chests)",
     "Fun Hippoete Omnipotent->Transcendent (1 in 17 chests)"
@@ -339,7 +339,7 @@
    "island": "Candied Island",
    "idx": 7,
    "distance": 100000.0,
-   "per_chest_pct": 10.73,
+   "per_chest_pct": 10.734,
    "targets": [
     "Dreamcatcher Sovereign->Omnipotent (1 in 18 chests)",
     "Gummy Orb Sovereign->Omnipotent (1 in 18 chests)"
@@ -357,16 +357,16 @@
    "island": "Stormy North",
    "idx": 4,
    "distance": 3000.0,
-   "per_chest_pct": 6.785,
+   "per_chest_pct": 6.788,
    "targets": [
     "Triagulon Omnipotent->Transcendent (1 in 29 chests)",
     "Billcye Tri Omnipotent->Transcendent (1 in 29 chests)",
-    "Amberite Transcendent->Verisimilitude (1 in 4,189,814,825 chests)"
+    "Amberite Transcendent->Verisimilitude (1 in 4,188,403,261 chests)"
    ],
    "n_chests": [
     29,
     29,
-    4189814825
+    4188403261
    ],
    "cheap": [
     29,
@@ -377,7 +377,7 @@
    "island": "Snowy South",
    "idx": 5,
    "distance": 10000.0,
-   "per_chest_pct": 5.605,
+   "per_chest_pct": 5.607,
    "targets": [
     "Frost Relic Omnipotent->Transcendent (1 in 35 chests)",
     "Chilled Yarn Omnipotent->Transcendent (1 in 35 chests)"
@@ -395,7 +395,7 @@
    "island": "Cloudy Quay",
    "idx": 9,
    "distance": 1000000.0,
-   "per_chest_pct": 4.389,
+   "per_chest_pct": 4.39,
    "targets": [
     "Cloud Urn Sovereign->Omnipotent (1 in 45 chests)",
     "Weatherbook Sovereign->Omnipotent (1 in 45 chests)"
@@ -413,7 +413,7 @@
    "island": "Fungi Meadows",
    "idx": 8,
    "distance": 300000.0,
-   "per_chest_pct": 3.322,
+   "per_chest_pct": 3.323,
    "targets": [
     "Fury Relic Sovereign->Omnipotent (1 in 30 chests)"
    ],
@@ -428,7 +428,7 @@
    "island": "The Maw",
    "idx": 16,
    "distance": 200000000000.0,
-   "per_chest_pct": 2.855,
+   "per_chest_pct": 2.856,
    "targets": [
     "Me First Dollar Undiscovered->Base (1 in 72 chests)",
     "Bloodclot Undiscovered->Base (1 in 155 chests)",
@@ -452,31 +452,31 @@
    "island": "The Edge",
    "idx": 14,
    "distance": 100000000.0,
-   "per_chest_pct": 2.409,
+   "per_chest_pct": 2.41,
    "targets": [
-    "The True Lantern Sovereign->Omnipotent (1 in 165 chests)",
-    "The Onyx Lantern Sovereign->Omnipotent (1 in 165 chests)",
-    "The Shim Lantern Sovereign->Omnipotent (1 in 165 chests)",
-    "The Winz Lantern Sovereign->Omnipotent (1 in 165 chests)"
+    "The True Lantern Sovereign->Omnipotent (1 in 164 chests)",
+    "The Onyx Lantern Sovereign->Omnipotent (1 in 164 chests)",
+    "The Shim Lantern Sovereign->Omnipotent (1 in 164 chests)",
+    "The Winz Lantern Sovereign->Omnipotent (1 in 164 chests)"
    ],
    "n_chests": [
-    165,
-    165,
-    165,
-    165
+    164,
+    164,
+    164,
+    164
    ],
    "cheap": [
-    165,
-    165,
-    165,
-    165
+    164,
+    164,
+    164,
+    164
    ]
   },
   {
    "island": "Dungeon Cove",
    "idx": 10,
    "distance": 2000000.0,
-   "per_chest_pct": 1.587,
+   "per_chest_pct": 1.588,
    "targets": [
     "Giants Eye Sovereign->Omnipotent (1 in 63 chests)"
    ],
@@ -491,7 +491,7 @@
    "island": "Isle of Note",
    "idx": 13,
    "distance": 40000000.0,
-   "per_chest_pct": 1.479,
+   "per_chest_pct": 1.48,
    "targets": [
     "Opera Mask Sovereign->Omnipotent (1 in 135 chests)",
     "Socrates Sovereign->Omnipotent (1 in 135 chests)"
@@ -528,14 +528,14 @@
    "targets": [
     "Pointagon Sovereign->Omnipotent (1 in 197 chests)",
     "Ender Pearl Sovereign->Omnipotent (1 in 197 chests)",
-    "Deathskull Omnipotent->Transcendent (1 in 19,051,760 chests)",
-    "Obsidian Omnipotent->Transcendent (1 in 19,051,760 chests)"
+    "Deathskull Omnipotent->Transcendent (1 in 19,045,341 chests)",
+    "Obsidian Omnipotent->Transcendent (1 in 19,045,341 chests)"
    ],
    "n_chests": [
     197,
     197,
-    19051760,
-    19051760
+    19045341,
+    19045341
    ],
    "cheap": [
     197,
@@ -546,7 +546,7 @@
    "island": "Petulent Garage",
    "idx": 12,
    "distance": 15000000.0,
-   "per_chest_pct": 0.927,
+   "per_chest_pct": 0.928,
    "targets": [
     "Trilobite Rock Sovereign->Omnipotent (1 in 108 chests)"
    ],
@@ -563,12 +563,12 @@
    "distance": 25000.0,
    "per_chest_pct": 0.064,
    "targets": [
-    "Causticolumn Omnipotent->Transcendent (1 in 3,104 chests)",
-    "Jade Rock Omnipotent->Transcendent (1 in 3,104 chests)"
+    "Causticolumn Omnipotent->Transcendent (1 in 3,103 chests)",
+    "Jade Rock Omnipotent->Transcendent (1 in 3,103 chests)"
    ],
    "n_chests": [
-    3104,
-    3104
+    3103,
+    3103
    ],
    "cheap": []
   },
@@ -578,16 +578,16 @@
    "distance": 25.0,
    "per_chest_pct": 0.0,
    "targets": [
-    "Moai Head Transcendent->Verisimilitude (1 in 51,726,109 chests)",
-    "Maneki Kat Transcendent->Verisimilitude (1 in 51,726,109 chests)",
-    "Ruble Cuble Transcendent->Verisimilitude (1 in 51,726,109 chests)",
-    "Fauxory Tusk Transcendent->Verisimilitude (1 in 51,726,109 chests)"
+    "Moai Head Transcendent->Verisimilitude (1 in 51,708,682 chests)",
+    "Maneki Kat Transcendent->Verisimilitude (1 in 51,708,682 chests)",
+    "Ruble Cuble Transcendent->Verisimilitude (1 in 51,708,682 chests)",
+    "Fauxory Tusk Transcendent->Verisimilitude (1 in 51,708,682 chests)"
    ],
    "n_chests": [
-    51726109,
-    51726109,
-    51726109,
-    51726109
+    51708682,
+    51708682,
+    51708682,
+    51708682
    ],
    "cheap": []
   },
@@ -597,14 +597,14 @@
    "distance": 100.0,
    "per_chest_pct": 0.0,
    "targets": [
-    "Gold Relic Transcendent->Verisimilitude (1 in 155,178,327 chests)",
-    "Genie Lamp Transcendent->Verisimilitude (1 in 155,178,327 chests)",
-    "Silver Ankh Transcendent->Verisimilitude (1 in 155,178,327 chests)"
+    "Gold Relic Transcendent->Verisimilitude (1 in 155,126,047 chests)",
+    "Genie Lamp Transcendent->Verisimilitude (1 in 155,126,047 chests)",
+    "Silver Ankh Transcendent->Verisimilitude (1 in 155,126,047 chests)"
    ],
    "n_chests": [
-    155178327,
-    155178327,
-    155178327
+    155126047,
+    155126047,
+    155126047
    ],
    "cheap": []
   }
@@ -614,47 +614,41 @@
    "boat": 2,
    "captain": "B",
    "now": "The Edge",
-   "now_pct": 2.409,
+   "now_pct": 2.41,
    "best": "Rocky Peaks",
-   "best_pct": 12.611,
+   "best_pct": 12.615,
    "move": true,
-   "speed_buy": [
-    166,
-    1
-   ],
+   "speed_buy": null,
    "loot_buy": null,
-   "speed_lv": 165,
+   "speed_lv": 168,
    "loot_lv": 216,
    "trip_h": 0.5166666666666667,
    "go": "The Edge",
-   "go_pct": 2.409
+   "go_pct": 2.41
   },
   {
    "boat": 3,
    "captain": "C",
    "now": "The Edge",
-   "now_pct": 2.633,
+   "now_pct": 2.634,
    "best": "Rocky Peaks",
-   "best_pct": 13.738,
+   "best_pct": 13.743,
    "move": true,
-   "speed_buy": [
-    151,
-    1
-   ],
+   "speed_buy": null,
    "loot_buy": null,
-   "speed_lv": 150,
+   "speed_lv": 153,
    "loot_lv": 187,
    "trip_h": 0.5166666666666667,
    "go": "The Edge",
-   "go_pct": 2.633
+   "go_pct": 2.634
   },
   {
    "boat": 4,
    "captain": "D",
    "now": "The Edge",
-   "now_pct": 2.409,
+   "now_pct": 2.41,
    "best": "Rocky Peaks",
-   "best_pct": 12.611,
+   "best_pct": 12.615,
    "move": true,
    "speed_buy": null,
    "loot_buy": [
@@ -665,7 +659,7 @@
    "loot_lv": 153,
    "trip_h": 0.5166666666666667,
    "go": "The Edge",
-   "go_pct": 2.409
+   "go_pct": 2.41
   },
   {
    "boat": 5,
@@ -673,18 +667,15 @@
    "now": "Safari Island",
    "now_pct": 0.0,
    "best": "Rocky Peaks",
-   "best_pct": 12.611,
+   "best_pct": 12.615,
    "move": true,
    "speed_buy": null,
-   "loot_buy": [
-    148,
-    1
-   ],
+   "loot_buy": null,
    "speed_lv": 133,
-   "loot_lv": 147,
+   "loot_lv": 148,
    "trip_h": 0.5166666666666667,
    "go": "Cloudy Quay",
-   "go_pct": 4.389
+   "go_pct": 4.39
   },
   {
    "boat": 7,
@@ -692,7 +683,7 @@
    "now": "Safari Island",
    "now_pct": 0.0,
    "best": "Rocky Peaks",
-   "best_pct": 12.611,
+   "best_pct": 12.615,
    "move": true,
    "speed_buy": [
     144,
@@ -703,7 +694,7 @@
    "loot_lv": 134,
    "trip_h": 0.5166666666666667,
    "go": "Fungi Meadows",
-   "go_pct": 3.322
+   "go_pct": 3.323
   },
   {
    "boat": 8,
@@ -711,7 +702,7 @@
    "now": "Safari Island",
    "now_pct": 0.0,
    "best": "Rocky Peaks",
-   "best_pct": 12.611,
+   "best_pct": 12.615,
    "move": true,
    "speed_buy": [
     145,
@@ -725,7 +716,7 @@
    "loot_lv": 118,
    "trip_h": 0.5166666666666667,
    "go": "Dungeon Cove",
-   "go_pct": 1.703
+   "go_pct": 1.704
   },
   {
    "boat": 9,
@@ -733,7 +724,7 @@
    "now": "Safari Island",
    "now_pct": 0.0,
    "best": "Rocky Peaks",
-   "best_pct": 12.611,
+   "best_pct": 12.615,
    "move": true,
    "speed_buy": [
     117,
@@ -744,7 +735,7 @@
    "loot_lv": 141,
    "trip_h": 0.5166666666666667,
    "go": "Candied Island",
-   "go_pct": 10.73
+   "go_pct": 10.734
   },
   {
    "boat": 10,
@@ -752,7 +743,7 @@
    "now": "Safari Island",
    "now_pct": 0.0,
    "best": "Rocky Peaks",
-   "best_pct": 14.151,
+   "best_pct": 14.156,
    "move": true,
    "speed_buy": [
     118,
@@ -762,8 +753,8 @@
    "speed_lv": 117,
    "loot_lv": 112,
    "trip_h": 0.5166666666666667,
-   "go": "Petulent Garage",
-   "go_pct": 1.047
+   "go": "Crystal Enclave",
+   "go_pct": 1.345
   },
   {
    "boat": 11,
@@ -771,7 +762,7 @@
    "now": "Safari Island",
    "now_pct": 0.0,
    "best": "Rocky Peaks",
-   "best_pct": 12.611,
+   "best_pct": 12.615,
    "move": true,
    "speed_buy": null,
    "loot_buy": [
@@ -782,7 +773,7 @@
    "loot_lv": 149,
    "trip_h": 0.5166666666666667,
    "go": "Snowy South",
-   "go_pct": 5.605
+   "go_pct": 5.607
   },
   {
    "boat": 12,
@@ -790,7 +781,7 @@
    "now": "Safari Island",
    "now_pct": 0.0,
    "best": "Rocky Peaks",
-   "best_pct": 15.278,
+   "best_pct": 15.283,
    "move": true,
    "speed_buy": [
     151,
@@ -804,7 +795,7 @@
    "loot_lv": 123,
    "trip_h": 0.5166666666666667,
    "go": "Stormy North",
-   "go_pct": 6.785
+   "go_pct": 6.788
   },
   {
    "boat": 13,
@@ -812,7 +803,7 @@
    "now": "Safari Island",
    "now_pct": 0.0,
    "best": "Rocky Peaks",
-   "best_pct": 12.611,
+   "best_pct": 12.615,
    "move": true,
    "speed_buy": null,
    "loot_buy": [
@@ -823,7 +814,7 @@
    "loot_lv": 150,
    "trip_h": 0.5166666666666667,
    "go": "Rocky Peaks",
-   "go_pct": 12.611
+   "go_pct": 12.615
   },
   {
    "boat": 14,
@@ -831,7 +822,7 @@
    "now": "Safari Island",
    "now_pct": 0.0,
    "best": "Rocky Peaks",
-   "best_pct": 12.611,
+   "best_pct": 12.615,
    "move": true,
    "speed_buy": null,
    "loot_buy": null,
@@ -847,7 +838,7 @@
    "now": "Safari Island",
    "now_pct": 0.0,
    "best": "Rocky Peaks",
-   "best_pct": 14.732,
+   "best_pct": 14.737,
    "move": true,
    "speed_buy": [
     146,
@@ -858,7 +849,7 @@
    "loot_lv": 132,
    "trip_h": 0.5166666666666667,
    "go": "Petulent Garage",
-   "go_pct": 1.092
+   "go_pct": 1.093
   },
   {
    "boat": 16,
@@ -866,7 +857,7 @@
    "now": "Safari Island",
    "now_pct": 0.0,
    "best": "Rocky Peaks",
-   "best_pct": 12.611,
+   "best_pct": 12.615,
    "move": true,
    "speed_buy": [
     130,
@@ -877,7 +868,7 @@
    "loot_lv": 122,
    "trip_h": 0.5166666666666667,
    "go": "Isolated Woods",
-   "go_pct": 11.718
+   "go_pct": 11.722
   },
   {
    "boat": 17,
@@ -885,7 +876,7 @@
    "now": "Safari Island",
    "now_pct": 0.0,
    "best": "Rocky Peaks",
-   "best_pct": 14.086,
+   "best_pct": 14.273,
    "move": true,
    "speed_buy": [
     114,
@@ -895,8 +886,8 @@
    "speed_lv": 113,
    "loot_lv": 124,
    "trip_h": 0.5166666666666667,
-   "go": "Crystal Enclave",
-   "go_pct": 1.338
+   "go": "Petulent Garage",
+   "go_pct": 1.056
   },
   {
    "boat": 18,
@@ -904,7 +895,7 @@
    "now": "Safari Island",
    "now_pct": 0.0,
    "best": "Rocky Peaks",
-   "best_pct": 14.856,
+   "best_pct": 14.861,
    "move": true,
    "speed_buy": [
     123,
@@ -918,7 +909,7 @@
    "loot_lv": 132,
    "trip_h": 0.5166666666666667,
    "go": "Isle of Note",
-   "go_pct": 1.756
+   "go_pct": 1.757
   },
   {
    "boat": 19,
@@ -926,7 +917,7 @@
    "now": "Safari Island",
    "now_pct": 0.0,
    "best": "Rocky Peaks",
-   "best_pct": 13.738,
+   "best_pct": 13.743,
    "move": true,
    "speed_buy": null,
    "loot_buy": [
@@ -982,6 +973,16 @@
    ]
   },
   {
+   "captain": "I",
+   "level": 9,
+   "boat": 17,
+   "afc": 252.0,
+   "buffs": [
+    "Loot Value +567%",
+    "Artifact Find Chance +252%"
+   ]
+  },
+  {
    "captain": "J",
    "level": 18,
    "boat": 10,
@@ -989,16 +990,6 @@
    "buffs": [
     "Rare Chest Chance +198%",
     "Artifact Find Chance +234%"
-   ]
-  },
-  {
-   "captain": "I",
-   "level": 8,
-   "boat": 17,
-   "afc": 224.0,
-   "buffs": [
-    "Loot Value +504%",
-    "Artifact Find Chance +224%"
    ]
   },
   {
@@ -1331,17 +1322,17 @@
   },
   "I": {
    "captain": "I",
-   "level": 8,
+   "level": 9,
    "boat": 17,
    "buffs": [
     [
      "Loot Value",
-     504.0,
+     567.0,
      63
     ],
     [
      "Artifact Find Chance",
-     224.0,
+     252.0,
      28
     ]
    ]
@@ -1587,283 +1578,283 @@
  "_trades": [
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "7,251,882,507",
-   "ratio": 11.673600000000002,
-   "item": "SailT7"
-  },
-  {
-   "when": "",
-   "give": "621,220,747",
-   "get": "121,666,399,225",
+   "give": "620,833,695",
+   "get": "121,590,595,032",
    "ratio": 195.85050869760008,
    "item": "SailT19"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "217,718,819,667",
+   "give": "620,833,695",
+   "get": "217,583,170,057",
    "ratio": 350.4693313536001,
    "item": "SailT18"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "1,426,842,056,566",
+   "give": "620,833,695",
+   "get": "1,425,953,063,288",
    "ratio": 2296.8358099589545,
    "item": "SailT26"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "136,074,262,292",
+   "give": "620,833,695",
+   "get": "135,989,481,286",
    "ratio": 219.0433320960001,
    "item": "SailT16"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "217,718,819,667",
+   "give": "620,833,695",
+   "get": "217,583,170,057",
    "ratio": 350.4693313536001,
    "item": "SailT18"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "217,718,819,667",
+   "give": "620,833,695",
+   "get": "217,583,170,057",
    "ratio": 350.4693313536001,
    "item": "SailT18"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "311,465,982,017",
-   "ratio": 501.3773022658564,
+   "give": "620,833,695",
+   "get": "311,271,923,282",
+   "ratio": 501.37730226585626,
    "item": "SailT23"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "11,603,012,011",
+   "give": "620,833,695",
+   "get": "11,595,782,760",
    "ratio": 18.67776,
    "item": "SailT9"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "797,352,913,964",
+   "give": "620,833,695",
+   "get": "796,856,123,602",
    "ratio": 1283.5258938005923,
    "item": "SailT27"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "8,110,658,067",
+   "give": "620,833,695",
+   "get": "8,105,604,725",
    "ratio": 13.056000000000003,
    "item": "SailT4"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "348,350,111,466",
+   "give": "620,833,695",
+   "get": "348,133,072,092",
    "ratio": 560.7509301657602,
    "item": "SailT20"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "85,046,413,932",
+   "give": "620,833,695",
+   "get": "84,993,425,804",
    "ratio": 136.90208256000003,
    "item": "SailT14"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "1,426,842,056,566",
+   "give": "620,833,695",
+   "get": "1,425,953,063,288",
    "ratio": 2296.8358099589545,
    "item": "SailT26"
   },
   {
    "when": "",
-   "give": "3,047,365,508",
-   "get": "8,684,991,699",
-   "ratio": 2.849999999999999,
+   "give": "620,833,695",
+   "get": "1,769,376,031",
+   "ratio": 2.8499999999999996,
    "item": "SailT1"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "53,154,008,708",
+   "give": "620,833,695",
+   "get": "53,120,891,127",
    "ratio": 85.56380160000002,
    "item": "SailT12"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "1,426,842,056,566",
+   "give": "620,833,695",
+   "get": "1,425,953,063,288",
    "ratio": 2296.8358099589545,
    "item": "SailT26"
   },
   {
    "when": "",
-   "give": "3,047,365,508",
-   "get": "8,684,991,699",
-   "ratio": 2.849999999999999,
+   "give": "620,833,695",
+   "get": "1,769,376,031",
+   "ratio": 2.8499999999999996,
    "item": "SailT1"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "194,666,238,761",
+   "give": "620,833,695",
+   "get": "194,544,952,051",
    "ratio": 313.36081391616017,
    "item": "SailT21"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "5,069,161,292",
+   "give": "620,833,695",
+   "get": "5,066,002,953",
    "ratio": 8.16,
    "item": "SailT2"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "498,345,571,227",
+   "give": "620,833,695",
+   "get": "498,035,077,251",
    "ratio": 802.20368362537,
    "item": "SailT25"
   },
   {
    "when": "",
-   "give": "3,047,365,508",
-   "get": "8,684,991,699",
-   "ratio": 2.849999999999999,
+   "give": "620,833,695",
+   "get": "1,769,376,031",
+   "ratio": 2.8499999999999996,
    "item": "SailT1"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "1,426,842,056,566",
+   "give": "620,833,695",
+   "get": "1,425,953,063,288",
    "ratio": 2296.8358099589545,
    "item": "SailT26"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "20,763,284,651",
+   "give": "620,833,695",
+   "get": "20,750,348,097",
    "ratio": 33.42336,
    "item": "SailT8"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "498,345,571,227",
+   "give": "620,833,695",
+   "get": "498,035,077,251",
    "ratio": 802.20368362537,
    "item": "SailT25"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "85,046,413,932",
+   "give": "620,833,695",
+   "get": "84,993,425,804",
    "ratio": 136.90208256000003,
    "item": "SailT14"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "121,666,399,225",
+   "give": "620,833,695",
+   "get": "121,590,595,032",
    "ratio": 195.85050869760008,
    "item": "SailT19"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "2,832,766,604",
+   "give": "620,833,695",
+   "get": "2,831,001,650",
    "ratio": 4.5600000000000005,
    "item": "SailT3"
   },
   {
    "when": "",
-   "give": "6,811,801,797",
-   "get": "13,988,998,384,028",
+   "give": "7,906,748,573",
+   "get": "16,237,626,446,831",
    "ratio": 2053.641430080948,
    "item": "SailT29"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "53,154,008,708",
+   "give": "620,833,695",
+   "get": "53,120,891,127",
    "ratio": 85.56380160000002,
    "item": "SailT12"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "797,352,913,964",
+   "give": "620,833,695",
+   "get": "796,856,123,602",
    "ratio": 1283.5258938005923,
    "item": "SailT27"
   },
   {
    "when": "",
-   "give": "3,047,365,508",
-   "get": "8,684,991,699",
-   "ratio": 2.849999999999999,
+   "give": "620,833,695",
+   "get": "1,769,376,031",
+   "ratio": 2.8499999999999996,
    "item": "SailT1"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "4,532,426,567",
-   "ratio": 7.296000000000001,
+   "give": "620,833,695",
+   "get": "4,529,602,641",
+   "ratio": 7.296,
    "item": "SailT5"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "311,465,982,017",
-   "ratio": 501.3773022658564,
+   "give": "620,833,695",
+   "get": "311,271,923,282",
+   "ratio": 501.37730226585626,
    "item": "SailT23"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "2,832,766,604",
+   "give": "620,833,695",
+   "get": "2,831,001,650",
    "ratio": 4.5600000000000005,
    "item": "SailT3"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "891,776,285,354",
+   "give": "620,833,695",
+   "get": "891,220,664,555",
    "ratio": 1435.5223812243464,
    "item": "SailT24"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "217,718,819,667",
+   "give": "620,833,695",
+   "get": "217,583,170,057",
    "ratio": 350.4693313536001,
    "item": "SailT18"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "5,069,161,292",
+   "give": "620,833,695",
+   "get": "5,066,002,953",
    "ratio": 8.16,
    "item": "SailT2"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "85,046,413,932",
+   "give": "620,833,695",
+   "get": "84,993,425,804",
    "ratio": 136.90208256000003,
    "item": "SailT14"
   },
   {
    "when": "",
-   "give": "621,220,747",
-   "get": "85,046,413,932",
+   "give": "620,833,695",
+   "get": "84,993,425,804",
    "ratio": 136.90208256000003,
    "item": "SailT14"
+  },
+  {
+   "when": "",
+   "give": "620,833,695",
+   "get": "4,529,602,641",
+   "ratio": 7.296,
+   "item": "SailT5"
   }
  ],
  "artifacts": [

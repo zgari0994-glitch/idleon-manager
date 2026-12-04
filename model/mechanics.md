@@ -1,4 +1,4 @@
-# Mechanics layer · game save 2026-12-03 05:14 PM ET
+# Mechanics layer · game save 2026-12-03 08:35 PM ET
 
 Rule-changers and account-wide buffs you own. Facts from the save; sources for missing items added separately.
 
@@ -157,11 +157,11 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 
 ## Kill-count talents
 - Archlord of the Pirates (Drop Rate and Class EXP): 6209 kills, value 16.89. Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day
-- King of the Remembered (Printer Output): 3517556 kills, value 23.8. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
+- King of the Remembered (Printer Output): 3518974 kills, value 23.81. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
 - Wormhole Emperor (Damage): 571654 kills, value 6.07. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
 
 ## Family bonuses (top level of each class, account-wide)
-- Journeyman 904; Maestro 904; Voidwalker 904; Warrior 994; Barbarian 987; Squire 994; Blood Berserker 987; Death Bringer 987; Divine Knight 994; Royal Guardian 994; Archer 1011; Bowman 929; Hunter 1011; Siege Breaker 929; Wind Walker 1011; Beast Master 1011; Mage 1002; Wizard 1002; Shaman 976; Elemental Sorcerer 1002; Bubonic Conjuror 976; Arcane Cultist 976
+- Journeyman 904; Maestro 904; Voidwalker 904; Warrior 994; Barbarian 987; Squire 994; Blood Berserker 987; Death Bringer 987; Divine Knight 994; Royal Guardian 994; Archer 1011; Bowman 929; Hunter 1011; Siege Breaker 929; Wind Walker 1011; Beast Master 1011; Mage 1008; Wizard 1008; Shaman 976; Elemental Sorcerer 1008; Bubonic Conjuror 976; Arcane Cultist 976
 
 ## Divinity blessings
 - Snehebatu None; Arctis None; Nobisect None; Harriep None; Goharut None; Omniphau None; Purrmep None; Flutterbis None; Kattlekruk None; Bagur None

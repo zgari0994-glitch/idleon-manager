@@ -1,11 +1,11 @@
 {
- "snapshot": "20261203T2214",
+ "snapshot": "20261204T0135",
  "cur": {
-  "at": "2026-12-03T22:14:36.490100Z",
+  "at": "2026-12-04T01:35:42.502000Z",
   "kills": {
    "Green Mushroom": [
     "World 1",
-    157867827379.5084
+    328485848577.63165
    ],
    "Red Mushroom": [
     "World 1",
@@ -49,7 +49,7 @@
    ],
    "Rat": [
     "World 1",
-    1773518280.1875782
+    1803254610.9138331
    ],
    "Walking Stick": [
     "World 1",
@@ -217,7 +217,7 @@
    ],
    "Suggma": [
     "World 5",
-    6284283490.902475
+    6284283490.902471
    ],
    "Maccie": [
     "World 5",
@@ -265,7 +265,7 @@
    ],
    "Tremor Wurm": [
     "World 5",
-    33783787975.855026
+    38495346743.166916
    ],
    "Sprout Spirit": [
     "World 6",
@@ -313,11 +313,11 @@
    ],
    "Royal Egg": [
     "World 6",
-    1324355578.1910594
+    1324439947.073268
    ],
    "Minichief Spirit": [
     "World 6",
-    121451090650.4771
+    121452475292.33391
    ],
    "Samurai Guardian": [
     "World 6",
@@ -325,7 +325,7 @@
    ],
    "Equinox Broadbass": [
     "World 7",
-    313320720.5987543
+    945276581.3794283
    ],
    "Doodlefish": [
     "World 7",
@@ -345,7 +345,7 @@
    ],
    "Noble Clam": [
     "World 7",
-    320967846.1768393
+    497183720.5791292
    ],
    "Litterfish": [
     "World 7",
@@ -401,7 +401,7 @@
    ],
    "Kelpfish": [
     "World 7",
-    2126617718.8674304
+    2325585782.8674307
    ],
    "Mantaray": [
     "World 7",
@@ -463,7 +463,7 @@
   "multi": {},
   "eclipse": null
  },
- "prev_at": "2026-12-03T03:40:16.067000Z",
+ "prev_at": "2026-12-03T22:14:36.490100Z",
  "groups": [
   {
    "name": "Complete a minimum of Eclipse Skull (1B) in W7",
@@ -533,6 +533,13 @@
      "res": "dementia-skull"
     },
     {
+     "label": "Equinox Broadbass in Refraction Bend (55M remaining)",
+     "cur": "95%",
+     "goal": "100%",
+     "optional": true,
+     "res": "lava-skull"
+    },
+    {
      "label": "Eggroll in Sushi Perimeter (122M remaining)",
      "cur": "88%",
      "goal": "100%",
@@ -554,6 +561,13 @@
      "res": "lava-skull"
     },
     {
+     "label": "Noble Clam in The Clamworks (503M remaining)",
+     "cur": "50%",
+     "goal": "100%",
+     "optional": true,
+     "res": "lava-skull"
+    },
+    {
      "label": "Balloonfish in Balloon Bay (582M remaining)",
      "cur": "42%",
      "goal": "100%",
@@ -563,20 +577,6 @@
     {
      "label": "Trench Fish in Deep End of the Koipond (624M remaining)",
      "cur": "38%",
-     "goal": "100%",
-     "optional": true,
-     "res": "lava-skull"
-    },
-    {
-     "label": "Noble Clam in The Clamworks (679M remaining)",
-     "cur": "32%",
-     "goal": "100%",
-     "optional": true,
-     "res": "lava-skull"
-    },
-    {
-     "label": "Equinox Broadbass in Refraction Bend (687M remaining)",
-     "cur": "31%",
      "goal": "100%",
      "optional": true,
      "res": "lava-skull"
@@ -1447,11 +1447,6 @@
      "goal": "100%"
     },
     {
-     "label": "Equinox Broadbass in Refraction Bend (839M remaining)",
-     "cur": "16%",
-     "goal": "100%"
-    },
-    {
      "label": "Pirate Underling in Pirate Upper Deck (804M remaining)",
      "cur": "20%",
      "goal": "100%"
@@ -1479,6 +1474,11 @@
     {
      "label": "Demonblub in Middle of Nowhere (483M remaining)",
      "cur": "52%",
+     "goal": "100%"
+    },
+    {
+     "label": "Equinox Broadbass in Refraction Bend (207M remaining)",
+     "cur": "79%",
      "goal": "100%"
     },
     {
@@ -1550,7 +1550,7 @@
     {
      "label": "Green Mushroom in Spore Meadows",
      "cur": "",
-     "goal": "53,041,077,229"
+     "goal": "146,688,631,751"
     },
     {
      "label": "Slime in Jungle Perimeter",
@@ -2509,6 +2509,11 @@
      "goal": "1,007,543,485"
     },
     {
+     "label": "Equinox Broadbass in Refraction Bend",
+     "cur": "",
+     "goal": "792,841,481"
+    },
+    {
      "label": "Demonblub in Middle of Nowhere",
      "cur": "",
      "goal": "516,797,812"
@@ -2537,11 +2542,6 @@
      "label": "Pirate Underling in Pirate Upper Deck",
      "cur": "",
      "goal": "195,731,603"
-    },
-    {
-     "label": "Equinox Broadbass in Refraction Bend",
-     "cur": "",
-     "goal": "160,885,621"
     },
     {
      "label": "Jellofish in Jellofish Fields",
@@ -2628,9 +2628,13 @@
  ],
  "ar_tier": "18/23",
  "rate": {
-  "Frog": 175741.60271732765,
-  "Flombeige": 1061790533.6627995,
-  "Baba Yaga": 0.9691832177472415,
-  "Domeo Magmus": 0.053843512097068974
+  "Green Mushroom": 50905376308.57498,
+  "Rat": 8872093.903248826,
+  "Tremor Wurm": 1405734695.3489084,
+  "Royal Egg": 25172.1926406279,
+  "Minichief Spirit": 413119.98743524234,
+  "Equinox Broadbass": 188549548.73784158,
+  "Noble Clam": 52575544.687490635,
+  "Kelpfish": 59363859.10575812
  }
 }

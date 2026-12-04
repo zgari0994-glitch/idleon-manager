@@ -33,8 +33,18 @@
  ],
  "buildings": [
   {
+   "name": "Trapper Drone",
+   "lv": 36,
+   "max": 15,
+   "slot": "building",
+   "ready": false,
+   "left": null,
+   "have": null,
+   "need": null
+  },
+  {
    "name": "Atom Collider",
-   "lv": 142,
+   "lv": 145,
    "max": 200,
    "slot": "building",
    "ready": false,
@@ -45,16 +55,6 @@
   {
    "name": "Party Starter",
    "lv": 128,
-   "max": 50,
-   "slot": "building",
-   "ready": false,
-   "left": null,
-   "have": null,
-   "need": null
-  },
-  {
-   "name": "Poisonic Elder",
-   "lv": 133,
    "max": 50,
    "slot": "building",
    "ready": false,
@@ -104,7 +104,7 @@
   },
   {
    "name": "Pantheon Shrine",
-   "lv": 103,
+   "lv": 186,
    "max": 100,
    "slot": "building",
    "ready": false,
@@ -180,7 +180,7 @@
    "group": "B Tier",
    "tab": "default",
    "label": "Pantheon Shrine",
-   "cur": "103",
+   "cur": "186",
    "goal": "200"
   },
   {
@@ -201,14 +201,14 @@
    "group": "C Tier",
    "tab": "default",
    "label": "Atom Collider",
-   "cur": "142",
+   "cur": "145",
    "goal": "200"
   },
   {
    "group": "C Tier",
    "tab": "default",
    "label": "Trapper Drone",
-   "cur": "27",
+   "cur": "36",
    "goal": "50"
   },
   {
@@ -254,5 +254,5 @@
    "goal": "200"
   }
  ],
- "snapshot": "20261203T2214"
+ "snapshot": "20261204T0135"
 }

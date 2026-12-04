@@ -1,5 +1,5 @@
 {
- "snapshot": "20261203T2214",
+ "snapshot": "20261204T0135",
  "found": 232,
  "night_rank": [
   {
@@ -7,24 +7,24 @@
    "currency": "beans",
    "balance": 161.803120017052,
    "cost": 31019,
-   "gain_pct": 1.4684457394641464,
-   "stat": "+13.223999999999998% crop value per per ",
+   "gain_pct": 1.5501627529182762,
+   "stat": "+16.0512% crop value per per crop you ha",
    "weight": 1,
    "share": 191.70829336746405,
    "afford": false,
-   "score": 0.007659792456914986
+   "score": 0.008086049516631728
   },
   {
    "item": "Speed Gmo 100/500",
    "currency": "beans",
    "balance": 161.803120017052,
    "cost": 12797795,
-   "gain_pct": 0.9745141764893278,
-   "stat": "+109.25% growth speed per crop you have ",
+   "gain_pct": 0.9836019874391224,
+   "stat": "+146.3% growth speed per crop you have 1",
    "weight": 1,
    "share": 79094.85922552837,
    "afford": false,
-   "score": 1.2320828256494288e-05
+   "score": 1.2435725874857599e-05
   },
   {
    "item": "Exp Gmo 38/100",
@@ -32,7 +32,7 @@
    "balance": 161.803120017052,
    "cost": 533,
    "gain_pct": null,
-   "stat": "+135.85% farming EXP gain crop you have ",
+   "stat": "+182.38% farming EXP gain crop you have ",
    "weight": 1,
    "share": 3.2941268372564667,
    "afford": false,
@@ -64,11 +64,11 @@
   }
  ],
  "stacks": {
-  "Evolution GMO": 35,
-  "Speed GMO": 35,
-  "EXP GMO": 35,
-  "Value GMO": 35,
-  "Super GMO": 34
+  "Evolution GMO": 41,
+  "Speed GMO": 41,
+  "EXP GMO": 41,
+  "Value GMO": 41,
+  "Super GMO": 40
  },
  "beans": 161.803120017052,
  "evo_base": null,
@@ -78,11 +78,6 @@
  "per_stack": 2.13,
  "stacks_for_next_crop": 0,
  "under_200": [
-  {
-   "crop": 6,
-   "family": "Basic",
-   "have": 0.0
-  },
   {
    "crop": 7,
    "family": "Basic",
@@ -151,11 +146,6 @@
   {
    "crop": 20,
    "family": "Basic",
-   "have": 0.0
-  },
-  {
-   "crop": 26,
-   "family": "Earthy",
    "have": 0.0
   },
   {
@@ -254,11 +244,6 @@
    "have": 0.0
   },
   {
-   "crop": 52,
-   "family": "Bulbo",
-   "have": 0.0
-  },
-  {
    "crop": 53,
    "family": "Bulbo",
    "have": 0.0
@@ -296,11 +281,6 @@
   {
    "crop": 60,
    "family": "Bulbo",
-   "have": 0.0
-  },
-  {
-   "crop": 66,
-   "family": "Sushi",
    "have": 0.0
   },
   {
@@ -389,11 +369,6 @@
    "have": 0.0
   },
   {
-   "crop": 89,
-   "family": "Mushie",
-   "have": 0.0
-  },
-  {
    "crop": 90,
    "family": "Mushie",
    "have": 0.0
@@ -476,11 +451,6 @@
   {
    "crop": 106,
    "family": "Mushie",
-   "have": 0.0
-  },
-  {
-   "crop": 111,
-   "family": "Glassy",
    "have": 0.0
   },
   {
@@ -1065,20 +1035,20 @@
   }
  ],
  "family_stacks": {
-  "Earthy": [
-   5,
-   25
-  ],
   "Mushie": [
-   5,
+   6,
    23
   ],
-  "Bulbo": [
+  "Earthy": [
    6,
+   25
+  ],
+  "Bulbo": [
+   7,
    15
   ],
   "Glassy": [
-   6,
+   7,
    82
   ],
   "Medal": [
@@ -1086,11 +1056,11 @@
    43
   ],
   "Sushi": [
-   5,
+   6,
    23
   ],
   "Basic": [
-   6,
+   7,
    21
   ]
  },
@@ -1115,7 +1085,7 @@
    "maxed": false,
    "have": 161.803120017052,
    "cost": 12797795,
-   "desc": "+109.25% growth speed per crop you have 1000 of"
+   "desc": "+146.3% growth speed per crop you have 1000 of"
   },
   {
    "name": "Og Fertilizer",
@@ -1135,7 +1105,7 @@
    "maxed": false,
    "have": 161.803120017052,
    "cost": 533,
-   "desc": "+135.85% farming EXP gain crop you have 2500 of"
+   "desc": "+182.38% farming EXP gain crop you have 2500 of"
   },
   {
    "name": "Value Gmo",
@@ -1145,7 +1115,7 @@
    "maxed": false,
    "have": 161.803120017052,
    "cost": 31019,
-   "desc": "+13.223999999999998% crop value per per crop you have 10000 of"
+   "desc": "+16.0512% crop value per per crop you have 10000 of"
   }
  ],
  "day": [
@@ -1185,7 +1155,7 @@
    "max": 500,
    "market": "Day",
    "maxed": false,
-   "have": 47584907608.0,
+   "have": 55490187608.0,
    "cost": 1851990167.7565734,
    "desc": "+3195% chance of crop evolution, or 'next crop' chance"
   },
@@ -1283,7 +1253,7 @@
    "creator": null
   }
  ],
- "growth_speed": 3440.0194408580005,
- "crop_value": 9361,
+ "growth_speed": 4606.634729496801,
+ "crop_value": 10000,
  "vine": 5
 }
