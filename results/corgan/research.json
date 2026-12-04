@@ -1,10 +1,10 @@
 {
  "account": "zack",
- "snapshot": "20261204T0135",
- "save_utc": "2026-12-04T01:35:42.502000+00:00",
+ "snapshot": "20261204T2102",
+ "save_utc": "2026-12-04T21:02:14.599320+00:00",
  "corgan_commit": "17adcff64e3e2422cb865a38a61555d13921651f",
  "corgan_fallback": false,
- "ran_utc": "2026-12-04T01:41:14.553Z",
+ "ran_utc": "2026-12-04T21:09:37.412Z",
  "config": {
   "target_hours": 24,
   "extendInsightLA": true,
@@ -12,28 +12,61 @@
   "includeTournament": false
  },
  "unlocked": true,
- "seconds": 0.787,
- "research_level": 45,
- "exp_hr_now": 96640.6,
- "exp_hr_opt": 100987,
- "gain_pct": 4.5,
- "final_level_24h": 46,
- "final_exp_24h": 922858,
+ "seconds": 1.118,
+ "research_level": 46,
+ "exp_hr_now": 146423,
+ "exp_hr_opt": 216547,
+ "gain_pct": 47.89,
+ "final_level_24h": 47,
+ "final_exp_24h": 383041,
  "insight_la_extension": 0,
  "included_tournament": false,
  "free_points": 0,
  "notice": null,
- "grid_steps": [],
+ "grid_steps": [
+  52,
+  52
+ ],
  "lens_moves": [
   {
    "lens": "magnifier",
-   "from_obs": 15,
-   "to_obs": 8
+   "from_obs": 16,
+   "to_obs": 17
   },
   {
    "lens": "magnifier",
-   "from_obs": 15,
-   "to_obs": 8
+   "from_obs": 16,
+   "to_obs": 17
+  },
+  {
+   "lens": "magnifier",
+   "from_obs": 18,
+   "to_obs": 19
+  },
+  {
+   "lens": "magnifier",
+   "from_obs": 18,
+   "to_obs": 19
+  },
+  {
+   "lens": "kaleidoscope",
+   "from_obs": 17,
+   "to_obs": 11
+  },
+  {
+   "lens": "kaleidoscope",
+   "from_obs": 17,
+   "to_obs": 11
+  },
+  {
+   "lens": "kaleidoscope",
+   "from_obs": 19,
+   "to_obs": 18
+  },
+  {
+   "lens": "kaleidoscope",
+   "from_obs": 19,
+   "to_obs": 18
   }
  ],
  "shape_moves": [
@@ -46,8 +79,8 @@
     "unk": 0
    },
    "to": {
-    "x": 328,
-    "y": 128,
+    "x": 355,
+    "y": 74,
     "rot": 0
    }
   },
@@ -60,24 +93,24 @@
     "unk": 0
    },
    "to": {
-    "x": 383,
-    "y": 129,
+    "x": 329,
+    "y": 128,
     "rot": 0
    }
   }
  ],
  "later_events": [
   {
-   "hour": 16.0252,
+   "hour": 22.4088,
    "event": "level-up",
-   "level": 46,
-   "exp_hr": 115722
+   "level": 47,
+   "exp_hr": 240724
   },
   {
    "hour": 24,
    "event": "end",
-   "level": 46,
-   "exp_hr": 115722
+   "level": 47,
+   "exp_hr": 240724
   }
  ]
 }
