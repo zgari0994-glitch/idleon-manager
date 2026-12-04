@@ -112,3 +112,7 @@ Full dated history of Zack's IdleOn decisions, copied verbatim from Claude's mem
 
 ## Cooking / golden food (2026-11-30)
 - Autistastic on active farming that also farms statues (~400-600, W3/W4 lower) on a W2/W3 map, building golden food stacks for every character starting with the biggest need, beanstalk golden foods to 1M. Order easiest first, Cake last; started on Dumplings; stacks spread evenly; cap from food carry capacity. All meals 111 except newest (~60-90); wants the real bottleneck and whether he's in the "need ladles" phase
+
+## Plan of record + goals list (2026-12-04, Thread 24)
+- PLAN.md (Project doc claude/PLAN.md) is the only plan source; CLAUDE.md points to it. Rebuild-Plan, Optimizer-Map, Optimizer-Inventory are detail/history only
+- Old plans parked as Zack's goals in brain/goals.yaml (sailing 400/600, bars vial-first, golden food stacks, spelunking placement), all inactive. Only Zack edits it. Active goal = temporary target for that system, efficiency gap shown. Pipeline wiring is a later step

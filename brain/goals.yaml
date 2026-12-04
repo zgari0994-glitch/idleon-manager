@@ -1,0 +1,41 @@
+# Zack's goals list (PLAN.md section 7, Zack Thread 23, 2026-12-04).
+# ONLY Zack adds, removes, or turns goals on/off. Claude never edits `active` or adds goals on its own.
+# Inactive goals affect nothing. An active goal = a temporary target for that system (PLAN 1.4 / 7.3):
+# the system's optimizer still finds the most efficient way to hit it, and the card/brief shows roughly
+# how much efficiency it costs vs the optimizer's own path (7.4); Zack decides keep or drop.
+# Old plans never override the optimizers (7.1).
+# Not wired into the pipeline yet: nothing reads this file until the temp-target step is built.
+# Fields: id, system, target (Zack's words), active, source.
+
+- id: sailing_boats_400_600
+  system: sailing
+  target: >-
+    Boats to 400 then 600 for the speed buffs. Gold trades first until all gold-bar boats hit 400.
+    All boats to one island at a time, split fleet only where needed. Siege Breaker on the skilling
+    preset before gathering treasure.
+  active: false
+  source: docs/decisions.md Sailing (2026-11-30)
+
+- id: bars_vial_first
+  system: smelting
+  target: >-
+    Ticles: only bars with a vial left to level, max that vial and keep a green stack (10M) of the bar,
+    then Godshard until everyone can wear Gods gear, then Prehistrium the same way.
+  active: false
+  source: docs/decisions.md Bars plan (2026-11-27)
+
+- id: golden_food_stacks
+  system: cooking
+  target: >-
+    Tastic on active farming that also farms statues, building golden food stacks for every character
+    starting with the biggest need, beanstalk golden foods to 1M.
+  active: false
+  source: docs/decisions.md Cooking / golden food (2026-11-30)
+
+- id: spelunking_cave_placement
+  system: spelunking
+  target: >-
+    Spread characters so the biggest need in each page type is targeted; Totle stays highest level and
+    goes where he gains most XP; Royal Guardians push higher caves; every cave up to max has someone on it.
+  active: false
+  source: docs/decisions.md Spelunking placement (2026-11-27)

@@ -1,8 +1,14 @@
 # IdleOn Manager (Zack, profile Autiszemo, 11 characters)
-Lean core. Details live in docs/ and are opened ONLY when a task needs them. Plan of record: Project doc claude/Rebuild-Plan.md.
+Lean core. Details live in docs/ and are opened ONLY when a task needs them.
+
+## Plan of record: Project doc claude/PLAN.md
+Read it whole at the start of every thread, Last handoff block first, and confirm in one line. Locked sections are law and change only on Zack's say-so. PLAN.md is the only plan source: if anything here, in docs/ or in old Project docs (Rebuild-Plan, Optimizer-Map, Optimizer-Inventory) conflicts with it, PLAN.md wins. Overwrite its Last handoff block at the end of every thread.
+
+## Zack's goals (brain/goals.yaml)
+Only Zack adds, removes, or turns goals on/off. Inactive goals affect nothing. An active goal = a temporary target for that system; its optimizer still finds the most efficient way there, and the card shows roughly what it costs vs the optimizer's own path. Not wired into the pipeline yet.
 
 ## Main goal (Laws retired, Zack 2026-12-03)
-Main goal = biggest account need, recomputed every pull (model/goalpick.py = top of model/priority.py). Changes fluidly, no confirm step. Switching cost not modeled yet (Phase 4 allocation), so until then the pick is "my read". Every system is checked on every card. Exclusive resources (AFK slots, currencies, skill training) go to the highest-value use.
+Main goal = biggest account need, recomputed every pull (model/goalpick.py = top of model/priority.py). Changes fluidly, no confirm step. Switching cost not modeled yet (Layer 2 allocation, PLAN.md 2.2), so until then the pick is "my read". Every system is checked on every card. Exclusive resources (AFK slots, currencies, skill training) go to the highest-value use.
 
 ## Cards (from the model, never hand-written)
 Built in zack-pull by model/checklist.py. GLOBAL section = jobs anyone can do (table in model/scope.py, Zack approves), done on whichever character Zack is on. Character cards = class, masterclass and personal jobs only. Order: Zack's one-day intent, then scored tasks. Overnight and parks decided in the moment from the latest save.
