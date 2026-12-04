@@ -92,13 +92,10 @@ _IN_PARK = set()
 
 
 def park(name, card_park=''):
-    """(where, why). Weekly override, the Divinity-points rule, then the AFK engine's chosen line (model/afk.py, from jobs.yaml +
+    """(where, why). Weekly override, then the AFK engine's chosen line (model/afk.py, from jobs.yaml +
     plans.yaml). No character is special-cased here (Zack 2026-11-27 clean-up)."""
     for who, do, why in weekly()['notes']:
         if who == name and 'parked' in do: return ('Monument (Hole) this week', why)
-    if name == 'Autistronaut':
-        k, pts = _div_points_needed()
-        if k: return ('W5 Divinity altar, Mindful style', f"divinity points {pts:,.0f}, next Coral Kid upgrade needs {k['cost']:,.0f} (Pulse: Mindful is the best style)")
     if name not in _IN_PARK:
         _IN_PARK.add(name)
         try:

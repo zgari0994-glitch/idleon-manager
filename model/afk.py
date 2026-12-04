@@ -163,12 +163,7 @@ def finish(spec, name):
         lv = divinity_level(name)
         if lv is None: return (f"Divinity level not found in the parser: check in game (target {spec['to']})", False, False)
         return (f"Divinity {lv:g} / {spec['to']}", lv >= spec['to'], True)
-    if k == 'divpoints':
-        import needs as N
-        kid, pts = _soft(N._div_points_needed, (None, None))
-        if kid is None and pts is None: return ('divinity points not in this save', False, False)
-        if kid is None: return (f"divinity points {short(pts)}: next Coral Kid upgrade affordable", True, True)
-        return (f"divinity points {short(pts)} / {short(kid['cost'])} for the next Coral Kid upgrade", False, True)
+    # Thread 17: 'divpoints' (cheapest Coral Kid) retired, corgan is the only Coral Kid source
     if k == 'map_past':   # Zack 2026-11-27: Arcanist Form = crystal mobs before the map timer unlocks the next map
         code = observed(name)['mob']
         moved = code != spec['code'] and re.match(r'w(\d)', code or '') and code > spec['code']
