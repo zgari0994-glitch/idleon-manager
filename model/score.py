@@ -184,7 +184,8 @@ def dynamic():
                 pts, exp, cls = key(u); KI = W.get('kind_impact') or {}
                 imp = max(KI.get('multiplier_floor', 0.5), min(1.0, max(pts, exp, cls) / 100)) if max(pts, exp, cls) > 0 else KI.get('routine', 0.3)
                 T.append({'id': 'coral_kid', 'section': 'Coral Kid', 'minutes': 5, 'impact': imp, 'kind': 'multiplier' if imp > KI.get('routine', 0.3) else 'routine',
-                          'task': f"Coral Kid: buy {u['name']} lv {u['level']} -> {u['level'] + 1} ({CK.num(u['cost'])} pts, corgan SAFE){CK.gain(u)}",
+                          'pin': True,   # Thread 19: a corgan SAFE buy always shows on the owner's card (5 min, spends nothing exclusive)
+                          'task': f"Coral Kid: {CK.buy_line(u)}{CK.gain(u)}",
                           'src': 'save + corgan Coral Divinity advisor (impact = best if-parked gain %, my read)'})
     except Exception as e: print('coral kid failed:', e, file=sys.stderr)
     try:
@@ -261,6 +262,10 @@ def pick(name, T=None):
     if mine:
         t = mine[0]; r = rank.index(t) + 1
         steps.append({'step': 'scored', 'text': t['task'], 'why': t.get('why') or f"top task in his systems, score {t['score']} (#{r} of {len(T)})", 'src': t['src'], 'score': t['score']})
+    shown = {s['text'] for s in steps}
+    for t in mine:   # Thread 19: pinned tasks (corgan SAFE Coral Kid buy) always show, whatever their score
+        if t.get('pin') and t['task'] not in shown:
+            steps.append({'step': 'pinned', 'text': t['task'], 'why': f"always shown: verified safe buy, 5 min, spends nothing exclusive (score {t['score']})", 'src': t['src'], 'score': t['score']})
     if not plans_for(name) and not hold:
         steps.append({'step': 'goal', 'text': f"Main goal (no personal goal): {goal()}", 'why': goal_target(), 'src': 'goalpick.py'})
     if hold: steps.append({'step': 'hold', 'text': f"No Spelunking until Grimoire is in a good spot (Grimoire is the #{need_rank('The Grimoire')} need)", 'why': 'masterclass rule', 'src': 'zack'})

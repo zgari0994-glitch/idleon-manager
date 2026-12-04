@@ -7,6 +7,43 @@ import json, pathlib
 R = pathlib.Path(__file__).resolve().parents[1]
 
 
+# Thread 19: runner label map (private) had wrong names for #0, #6, #10, #11. Label by index, but only when the
+# save's own description has the keyword; otherwise show the save description itself. Never trust the runner name.
+LABELS = {0: ('Volcano Link', 'volcano'), 1: ('Blessing Cap', 'Blessing'), 2: ('Class EXP', 'Class_EXP'),
+          3: ('Minor Links', 'Minor_Link'), 4: ('Divinity Points', 'Divinity_PTS_gain'), 5: ('Daily Reef Coral', 'Daily_Coral'),
+          6: ('Spiral: Transmute Unlock', 'Transmute_Divinity_PTS_into'), 7: ('Spiral: Transmute Value', 'base_value_of_the_Transmute'),
+          8: ('Spiral: Div EXP', 'Divinity_EXP_gain_for_all_characters'), 9: ('Spiral: Off-Divinity Claim', 'Time_Elapsed_when_claiming_any'),
+          10: ('Spiral: Lumi', 'Lumi'), 11: ('Spiral: God Rank DMG', 'God_Rank')}
+_NAMES = None
+
+
+def save_names():
+    """index -> name, checked against the save's coralKidUpgrades descriptions (model/data.py). {} if the save can't be read."""
+    global _NAMES
+    if _NAMES is None:
+        try:
+            import sys; sys.path.insert(0, str(R / 'model')); import data
+            _NAMES = {}
+            for u in data.load().get('account.coralReef.coralKidUpgrades', True) or []:
+                d = str(u.get('description') or ''); lb = LABELS.get(u['index'])
+                _NAMES[u['index']] = lb[0] if lb and lb[1].lower() in d.lower() else d.replace('_', ' ').split('!')[0][:50]
+        except Exception: _NAMES = {}
+    return _NAMES
+
+
+def relabel(j):
+    """Rename corgan upgrades from the save (in place, idempotent). Returns j."""
+    nm = save_names()
+    for u in j.get('upgrades') or []:
+        if u.get('index') in nm: u['name'] = nm[u['index']]
+    return j
+
+
+def buy_line(u):
+    """The one Coral Kid buy string: Naut's altar finish and Bish's card both use it."""
+    return f"corgan SAFE: buy {u['name']} lv {u['level']} -> {u['level'] + 1} ({num(u['cost'])} pts)"
+
+
 def num(x):
     if x is None: return 'n/a'
     for d, s in ((1e12, 'T'), (1e9, 'B'), (1e6, 'M'), (1e3, 'K')):
@@ -27,6 +64,7 @@ def gain(u):
 
 def best_task(j):
     """Scorer input: best SAFE points upgrade by if-parked points gain (spirals never: they need a transmute)."""
+    relabel(j)
     rows = [u for u in j.get('upgrades') or [] if u.get('unlocked') and u.get('safe') and u['currency'] == 'points']
     key = lambda u: (((u.get('if_parked') or {}).get('best_points') or {}).get('points_gain_pct') or 0,
                      ((u.get('if_parked') or {}).get('best_exp') or {}).get('exp_gain_pct') or 0, u.get('class_factor_gain_pct') or 0)
@@ -43,6 +81,7 @@ def text(root=R):
         return f"Coral Kid plan: corgan error on this save ({j['error']})"
     if j.get('unlocked') is False:
         return 'Coral Kid: not unlocked'
+    relabel(j)
     pr = j.get('parked_rates') or []
     parked = sum(c['points_hr'] or 0 for c in pr)
     best = max(pr, key=lambda c: c['points_hr'] or 0, default=None)

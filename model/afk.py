@@ -199,7 +199,7 @@ def coralkid_finish(root=None):
     if j.get('error'): return (f"Coral Kid finish: corgan error on this save ({j['error'][:60]})", False, False)
     if j.get('unlocked') is False: return ('Coral Kid not unlocked', False, False)
     best, key = CK.best_task(j)
-    if best: return (f"corgan SAFE: buy {best['name']} lv {best['level']} -> {best['level'] + 1} ({CK.num(best['cost'])} pts) on Bish's card", True, True)
+    if best: return (CK.buy_line(best) + " on Bish's card", True, True)
     rows = [u for u in j.get('upgrades') or [] if u.get('unlocked') and u['currency'] == 'points' and u.get('cost')]
     if not rows: return ('corgan: no points upgrade open (bank for God Rank)', False, True)
     t = max(rows, key=key); pts = j.get('points') or 0
