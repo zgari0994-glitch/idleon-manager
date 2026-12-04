@@ -121,3 +121,6 @@ Full dated history of Zack's IdleOn decisions, copied verbatim from Claude's mem
 - Layer 1 next system: Combat / AFK map choice (unblocks Killroy, Weekly boss, Death Note, Cards, Layer 2). Zack approved.
 - corgan's AFK tool is a comparison, not an optimizer: no map pick. Decided: run it as shipped (his defaults: 8h, normal AFK, maps each character can reach, saved loadout), full table per character, no pick. Picking the map = Layer 2 (PLAN 1.3). Zack: "follow corgan".
 - WIP: idleon-runner run-afk.mjs committed, not wired. Bug: reach list empty (needs his setup.access snapshot).
+
+## 2026-12-04 Thread 26
+- Combat / AFK comparison DONE and wired: reach fixed by building corgan's own setup.access snapshot and calling his combatSimMaps + reachableCombatSimMapIds (runner acd1eda). cogs.yml step added (continue-on-error, timeout 900), writes results/corgan/afk.json. Local run on 20261204T0135: 11 chars, 96-107 maps each, ~2 min. Only non-results are his own "not a normal fighting context" (The Rift, The Den, The Royal Castle). No map pick (Layer 2). Verify in the batch pass (PLAN 5.3) with Sneaking.
