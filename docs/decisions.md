@@ -116,3 +116,8 @@ Full dated history of Zack's IdleOn decisions, copied verbatim from Claude's mem
 ## Plan of record + goals list (2026-12-04, Thread 24)
 - PLAN.md (Project doc claude/PLAN.md) is the only plan source; CLAUDE.md points to it. Rebuild-Plan, Optimizer-Map, Optimizer-Inventory are detail/history only
 - Old plans parked as Zack's goals in brain/goals.yaml (sailing 400/600, bars vial-first, golden food stacks, spelunking placement), all inactive. Only Zack edits it. Active goal = temporary target for that system, efficiency gap shown. Pipeline wiring is a later step
+
+## 2026-12-04 Thread 25
+- Layer 1 next system: Combat / AFK map choice (unblocks Killroy, Weekly boss, Death Note, Cards, Layer 2). Zack approved.
+- corgan's AFK tool is a comparison, not an optimizer: no map pick. Decided: run it as shipped (his defaults: 8h, normal AFK, maps each character can reach, saved loadout), full table per character, no pick. Picking the map = Layer 2 (PLAN 1.3). Zack: "follow corgan".
+- WIP: idleon-runner run-afk.mjs committed, not wired. Bug: reach list empty (needs his setup.access snapshot).
