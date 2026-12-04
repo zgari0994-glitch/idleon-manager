@@ -81,13 +81,6 @@ def personal(name):
     return None
 
 
-def _div_points_needed():
-    kid = D.get('account.coralReef.coralKidUpgrades', True)
-    pts = D.get('account.divinity', True).get('divinityPoints') or 0
-    nxt = sorted([k for k in kid if k.get('cost') and k.get('level', 0) < 1], key=lambda k: k['cost'])
-    return (nxt[0], pts) if nxt and pts < nxt[0]['cost'] else (None, pts)
-
-
 _IN_PARK = set()
 
 

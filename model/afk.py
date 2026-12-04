@@ -164,6 +164,8 @@ def finish(spec, name):
         if lv is None: return (f"Divinity level not found in the parser: check in game (target {spec['to']})", False, False)
         return (f"Divinity {lv:g} / {spec['to']}", lv >= spec['to'], True)
     # Thread 17: 'divpoints' (cheapest Coral Kid) retired, corgan is the only Coral Kid source
+    if k == 'corgan_coralkid':   # Thread 18: Naut's altar finish = corgan's best Coral Kid points upgrade is SAFE
+        return coralkid_finish()
     if k == 'map_past':   # Zack 2026-11-27: Arcanist Form = crystal mobs before the map timer unlocks the next map
         code = observed(name)['mob']
         moved = code != spec['code'] and re.match(r'w(\d)', code or '') and code > spec['code']
@@ -181,6 +183,27 @@ def finish(spec, name):
         w = max(bad, key=lambda x: x[1])
         return (f"worst: {w[0]} rank {w[1]} (L{w[2]}); not #1 in {len(bad)} skill(s): " + ', '.join(f"{a} #{b}" for a, b, _ in bad[:6]), False, True)
     return ('finish line = GAP', False, False)
+
+
+def coralkid_finish(root=None):
+    """Thread 18: (text, done, measured) from corgan coralkid.json, save-matched only (never old data).
+    Done = corgan marks a points upgrade SAFE (go buy it, tools/coralkidplan.best_task). Else target = the
+    best-gain unlocked points upgrade's corgan cost vs banked points. No pick of our own."""
+    import json, pathlib, sys
+    R = pathlib.Path(root) if root else pathlib.Path(__file__).resolve().parents[1]
+    sys.path.insert(0, str(R / 'tools')); import coralkidplan as CK
+    save = (R / 'snapshots' / 'LATEST').read_text().strip()
+    f = R / 'results' / 'corgan' / 'coralkid.json'
+    j = json.loads(f.read_text()) if f.exists() else {}
+    if j.get('snapshot') != save: return (f'Coral Kid finish: pending (corgan runner has not finished for save {save})', False, False)
+    if j.get('error'): return (f"Coral Kid finish: corgan error on this save ({j['error'][:60]})", False, False)
+    if j.get('unlocked') is False: return ('Coral Kid not unlocked', False, False)
+    best, key = CK.best_task(j)
+    if best: return (f"corgan SAFE: buy {best['name']} lv {best['level']} -> {best['level'] + 1} ({CK.num(best['cost'])} pts) on Bish's card", True, True)
+    rows = [u for u in j.get('upgrades') or [] if u.get('unlocked') and u['currency'] == 'points' and u.get('cost')]
+    if not rows: return ('corgan: no points upgrade open (bank for God Rank)', False, True)
+    t = max(rows, key=key); pts = j.get('points') or 0
+    return (f"bank for {t['name']} lv {t['level'] + 1}: {CK.num(pts)} / {CK.num(t['cost'])} pts ({pts / t['cost']:.0%}, corgan not SAFE yet)", False, True)
 
 
 def skill_ranks(name):
