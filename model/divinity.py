@@ -66,8 +66,7 @@ def card_lines(o):
     if str(h['Divinity PTS/hr']).startswith('0'):
         L.append(f"TOP: you're earning 0 Divinity points because nobody is meditating. Put someone on Mindful style at the W5 altar (Pulse: Mindful is best). You have {h['Divinity points']} banked.")
     L.append('Trick from Pulse and Griffy: characters linked to Goharut who sit in Lab tubes count as meditating, so they earn Divinity and Lab EXP at the same time.')
-    aff = [c for c in o['coral'] if c['lv'] == 0 and c['cost'] and c['cost'] <= o['points']]
-    if aff: L.append(f"Coral Kid: buy the cheapest upgrade now ({spend.h(aff[0]['cost'])} points): {aff[0]['desc'].split('!')[0][:70]}.")
+    L.append('Coral Kid: buy only what the corgan Coral Kid plan marks SAFE (Thread 17: corgan is the only Coral Kid source).')
     best = [ops[0] for cur, ops in o['blessing_rank'].items() if ops and ops[0]['afford']]
     if best: L.append('Best blessing buys: ' + ', '.join(x['item'].split(' blessing')[0] for x in best[:4]) + '.')
     L.append(f"God rank {h['God rank']}. Pulse says endgame is rank 25 to 30, and Super week is when you push it.")

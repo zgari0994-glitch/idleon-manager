@@ -288,9 +288,7 @@ def divinity_line(name):
         for cur, items in bl.items():
             for it in items:
                 if it.get('afford'): sub.append(f"Blessing: {it['item'].split(' blessing')[0]} ({it['stat']})")
-        ck = [c for c in (DIV.get('coral') or []) if isinstance(c, dict) and c.get('lv') == 0 and c.get('needs_lv', 0) <= 1815]
-        nxt = next((c for c in ck if 'ALL players' not in c['desc']), None)
-        if nxt: sub.insert(0, f"Coral Kid next: {nxt['desc'][:60].rstrip()}... at {short(nxt['cost'])} points (have {short(DIV.get('points') or 0)})")
+        # Coral Kid buys come only from corgan (coral_kid task + Coral Kid plan block), Thread 17
         sub = sub[:5] + ['God rank (you are 1): Pulse targets 20 (Menagerie challenge, next-patch content) then 25-30. Push it in Divinity week. No-RNG way (Pulse): roll offerings until one shows 100%, then take it. Griffy: use cheap offerings until a guaranteed one shows']
         return {'do': 'Divinity: buy these blessings, then god rank', 'why': 'blessings raise divinity points; god ranks add divinity EXP, class EXP and talent points (Pulse, Griffy)', 'sub': sub}
     return {'do': 'Divinity: nothing needed (Doot gives every god to everyone)', 'why': '', 'sub': []}

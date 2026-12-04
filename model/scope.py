@@ -5,6 +5,11 @@ The table is keyed by the card line's label (text before the first ':' or '('). 
 Table = my read of the game, Zack-reviewed 2026-12-03.
 Writes plans/brief.md each pull: the one small file Q&A threads read first.
 """
+import datetime as _dt
+from zoneinfo import ZoneInfo as _ZI
+def _et(ts):   # Thread 17: epoch -> ET clock time (was printing the raw number)
+    try: return _dt.datetime.fromtimestamp(float(ts), _ZI('America/New_York')).strftime('%a %-I:%M %p ET')
+    except Exception: return '?'
 import json, re
 from pathlib import Path
 
@@ -80,7 +85,7 @@ def brief(save, age_h, gcard, cards):
         L.append(f"Main goal: read failed ({e})")
     try:
         t = json.loads((ROOT / 'plans' / 'boss_timers.json').read_text())
-        L.append(f"Timers: Defecaus {t.get('defecaus', '?')}; Baba " + ('up' if t.get('baba_up') else f"back {t.get('baba_back') or '?'}"))
+        L.append(f"Timers: Defecaus {t.get('defecaus', '?')}; Baba " + ('up' if t.get('baba_up') else f"back {_et(t.get('baba_back'))}"))
     except Exception:
         pass
     L += ['', f"## Global ({len(gcard['lines'])}): anyone, on whoever you're on, by world"]
