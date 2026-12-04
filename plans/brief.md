@@ -1,8 +1,8 @@
-# Brief, save 20261204T2102 (0.1 h old at build)
+# Brief, save 20261204T2102 (0.2 h old at build)
 
 Main goal: Spelunking: lore boss 6/10 in cave 6 (boss at depth 50; best depth 49; next unbroken object there needs POW 900,000,000,000,000,000 (you have 146,379,7… (score 55, my read: scorer top need)
 Next needs: Compass 51, The Tesseract 51, Bubbles 41
-Timers: Defecaus up; Baba back Fri 3:34 PM ET
+Timers: Defecaus up; Baba up
 
 ## Global (74): anyone, on whoever you're on, by world
 - **W1** (6): G.01 Statue turn-ins (farmed by others): push Level 31… | G.02 Statues: ES (Box, Seesaw): no plan for this one y… | G.03 Statues: DK crystals: no plan for this one yet | G.04 Cards: lever on Autistopher: Stamps - Card Stamp:… | G.05 Stamps: raise the max level on Ladle, Bugsack, Ba… | G.06 Stamps by group (Combat / Skills / Misc)
