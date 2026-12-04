@@ -1,5 +1,14 @@
-# Buff sources · save 20261204T2102 vs 20261204T0135
-25 stats, 214 sources owned, 199 missing
+# Buff sources · save 20261204T2110 vs 20261204T2102
+25 stats, 224 sources owned, 188 missing
+
+## Newly unlocked since last save
+- Account wide sources of Drop Rate (+6423.1%): Companions - Crystal Custard:+100% Drop Rate and Class Exp
+- Account wide sources of Drop Rate (+6423.1%): Companions - Mama Troll:+100% Drop Rate and 1.50x Drop Rate Multi
+- Account wide sources of Drop Rate (+6423.1%): Companions - Crystal Glunko:1.50x Damage, 1.40x Class EXP, 1.30x Drop Rate, and 
+- Account wide sources of Drop Rate (+6423.1%): Companions - Mallay:1.30x Drop Rate
+- Sources of Bonus Ballot Multi: Companions - Mashed Potato:+5% Ballot Bonus Multi (World 2 feature)
+- Sources of Bonus Ballot Multi: Companions - Crystal Cuttlefish:+40% Ballot Bonus Multi (World 2 feature)
+- Sources of daily Corals: Companions - Shellslug:1.75x Daily Reef Coral (World 7 feature)
 
 ## Active: Sources of Crystal Spawn Chance  (12 owned / 3 missing)
 - [x] Chocolatey Chip for more Crystal Mobs
@@ -18,26 +27,25 @@
 - [x] Best Crystal Spawn Chance on Non-Jman: 6.9238% (1 in 14.44)
 - [x] Best Crystal Spawn Chance on Jman: 23.7310% (1 in 4.21)
 
-## Drop Rate: Account wide sources of Drop Rate (+5535.7%)  (30 owned / 50 missing)
+## Drop Rate: Account wide sources of Drop Rate (+6423.1%)  (36 owned / 43 missing)
 - [ ] Bosses n Nightmares- Domeo Magmus card:+6/10.5% Total Drop Rate (Passive) 4 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Ancient Golem card:+12/28% Total Drop Rate (Passive) 3 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Crystal Glunko card:+0/42% Total Drop Rate (Passive) 0 -> 7 · Autistronaut
 - [ ] Events- IdleOn 4th Anniversary card:+0/14% Drop Rate (Passive) 0 -> 7 · Autistronaut
 - [ ] Events- Luckulyte card:+0/21% Drop Rate (Passive) 0 -> 7 · Autistronaut
 - [ ] Guild Bonus - Gold Charm:+13.68% Total Drop Rate 26 -> 50 · account
-- [ ] Codex - Drop Rate Friend Bonus: +11.24/37.5% Drop RateFrom IdleOnLech (1844) 11.24 -> 37.5 · account
+- [ ] Codex - Drop Rate Friend Bonus: +22.49/75% Drop RateFrom IdleOnLech (1844) 22.49 -> 75 · account
 - [x] Upgrade Vault - Drops for Days: +76.50% Drop Rate, also known by the IdleOn community as DR(1.53 per level aft
 - [x] Gem Shop - Deathbringer Pack: +200/200% Drop Rate
 - [ ] Skull of Major Droprate: +0.0% Drop Rate bonus for all characters, always!(1.50 per level after Writhing Grimo 0 -> 999999 · account
 - [ ] Plutus the Prosperous: Not built (1/50)1.00x Drop Rate 0 -> 1 · account
-- [ ] Owl - Drop Rate:+287.5% Drop Rate 11 -> ∞ · Autistopher
+- [ ] Owl - Drop Rate:+862.5% Drop Rate 11 -> ∞ · Autistopher
 - [ ] Stamps - Golden Sixes Stamp: +26.47% Drop RateNote: Can be increased by Exalting the stamp 90 -> 210 · Autistopher
-- [ ] Companions - Spirit Reindeer:2.00x Gold Ball Shop Bonuses 0 -> 1 · account
-- [x] Arcade Bonus 27: +30.15% Drop Rate
+- [x] Arcade Bonus 27: +60.3% Drop Rate
 - [ ] Obols - Family Obols: +108/228% Drop RateNote: Includes Rare and Hyper Obols, each rerolled with +1% DR 108 -> 228 · account
 - [ ] Alchemy Bubbles - Droppin Loads: +29.71/39.6% Drop RateNext breakpoint: 80% value at level 280 202 -> 6930 · Autistocat
 - [ ] Sigils - Level 2 Trove: +120/1200% 2 -> 5 · Autistocat
-- [x] Weekly Ballot - Drop Rate: +0.0/69.92%(Buff is Inactive)
+- [x] Weekly Ballot - Drop Rate: +0.0/87.02%(Buff is Inactive)
 - [ ] Equinox: Faux Jewels: +0/175% Drop Rate 0 -> 35 · Autistopher
 - [x] Armor Set - Efaunt Set: +25.0% Drop Rate
 - [x] Hat Rack - Drop Rate: +177.84%42 hats, 1.52x multi
@@ -46,7 +54,7 @@
 - [ ] Breeding - Shiny Xylobone: +10/20% Drop Rate 10 -> 20 · Autistacular
 - [ ] Breeding - Shiny Choccie: +5/20% Drop Rate 5 -> 20 · Autistacular
 - [ ] Grey Tome Book: 1.75x higher bonuses from the Tome(1.00 per level: Not scaled by Writhing Grimoire) 75 -> 150 · Autistopher
-- [x] Tome- Red Pages:+220.3% Drop Rate38,769 Total Tome PointsIncreases every 100 points over 8000
+- [x] Tome- Red Pages:+220.3% Drop Rate38,770 Total Tome PointsIncreases every 100 points over 8000
 - [x] Cape Vine - Chains of the Gilded Vaultguard+11.5% Drop Rate MultiPlain Vine: 0.29x
 - [ ] Cape Vine - Lovely Balloon+250% Drop RateNot deposited 0 -> 1 · Autistachio
 - [x] Cape Vine - Molten Cloak+8.62% Drop RatePlain Vine: 0.29x
@@ -61,30 +69,30 @@
 - [x] Land Ranks - Seed of Loot:Increases the Drop Rate of all characters by +914.62%
 - [ ] Exotic Market - POMMELION SEED:+0/25% Drop Rate 0 -> ∞ · Autiszemo
 - [x] Summoning Bonus:+416.32% Drop Rate
-- [ ] Emperor Showdown:+30% Drop Rate 3 -> ∞ · Autistocat
+- [ ] Emperor Showdown:+31% Drop Rate 3 -> ∞ · Autistocat
 - [x] Legend Talent - Greatest Drop Party Ever: +2500% Drop Rate for all players! This bonus is additive, not a mult
 - [ ] Spelunking - Golden Hardhat:+0/500% Drop Rate. For all characters, all the time, except for the past. Only wor 0 -> 500 · Autistomatic
 - [ ] Research - Divine Design (N4):Arctis nods in approval... all Research Grid bonuses are 1.05x higher. Also, +0/ 0 -> 1 · Autistotle
 - [ ] Gallery - Deadbones Nametag25% Drop Rate Multi35% Drop Rate 0 -> 5 · Autistachio
 - [x] Gallery - Nine Dart Finish9% Drop Rate Multi
-- [x] Gallery - One of the Divine106.24% Drop RatePodium Multi: 2x
+- [x] Gallery - One of the Divine131.44% Drop RatePodium Multi: 2x
 - [x] Gallery - Luckiest Lad777% Drop Rate
-- [x] Gallery - Luckier Lad126.47% Drop RatePodium Multi: 2x
-- [x] Gallery - Lucky Lad17.71% Drop RatePodium Multi: 2x
+- [x] Gallery - Luckier Lad195.59% Drop RatePodium Multi: 2.5x
+- [x] Gallery - Lucky Lad21.91% Drop RatePodium Multi: 2x
 - [x] Gallery - Ultra Unboxer3% Drop Rate
-- [x] Gallery - Balling Nametag126.47% Drop RateLevel Multi: 2.5x
+- [x] Gallery - Balling Nametag156.47% Drop RateLevel Multi: 2.5x
 - [ ] Gallery - Treasure Nametag25% Drop Rate 0 -> 5 · Autistachio
-- [ ] Gallery - Aethermoon Nametag12.65% Drop RateLevel Multi: 1x 1 -> 5 · Autistachio
+- [ ] Gallery - Aethermoon Nametag15.65% Drop RateLevel Multi: 1x 1 -> 5 · Autistachio
 - [ ] Gallery - 3rd Anniversary IdleOn Nametag3% Drop Rate 0 -> 5 · Autistachio
-- [ ] Companions - Crystal Custard:+100% Drop Rate and Class Exp 0 -> 1 · account
-- [ ] Companions - Quenchie:+15% Drop Rate 0 -> 1 · account
-- [ ] Companions - Santa Snake:+25% Class EXP, +25% Drop Rate, 1.01x Class EXP, and 1.01x Drop Rate 0 -> 1 · account
+- [x] Companions - Crystal Custard:+100% Drop Rate and Class Exp
+- [x] Companions - Quenchie+:+20% Drop RateUpgraded with Pet Mart+
+- [x] Companions - Santa Snake+:+50% Class EXP, +50% Drop Rate, 1.01x Class EXP, and 1.01x Drop RateUpgraded with Pe
 - [ ] Companions - Clammie:+100% Class EXP and Drop Rate 0 -> 1 · Autisticles
 - [ ] Companions - Lucky Slug:+15% Drop Rate 0 -> 1 · account
-- [ ] Companions - Mama Troll:+100% Drop Rate and 1.50x Drop Rate Multi 0 -> 1 · account
+- [x] Companions - Mama Troll:+100% Drop Rate and 1.50x Drop Rate Multi
 - [ ] Companions - Glunko The Massive:3x Total Damage, 5x Class EXP gain, 1.5x Drop Rate 0 -> 1 · account
-- [ ] Companions - Crystal Glunko:1.50x Damage, 1.40x Class EXP, 1.30x Drop Rate, and 1.20x extra Kills 0 -> 1 · account
-- [ ] Companions - Mallay:1.30x Drop Rate 0 -> 1 · account
+- [x] Companions - Crystal Glunko:1.50x Damage, 1.40x Class EXP, 1.30x Drop Rate, and 1.20x extra Kills
+- [x] Companions - Mallay:1.30x Drop Rate
 - [x] These bonuses are applied after the flat account-wide and character-specific bonuses in the shown order.
 - [ ] Siege Breaker Talent - Archlord of the Pirates: 1.18462/1.20782x Drop Rate MULTILevel 432/762 with your curren 0.01M -> 1.00M · account
 - [x] Rift - Sneaking Mastery: +30/30% Drop Rate
@@ -221,7 +229,7 @@
 - [ ] Stamps - Sigil Stamp: +20.39% Sigil Charge rate 156 -> 324 · Autistopher
 - [x] Summoning Bonus:14.32x Sigil SPD
 - [ ] Vial - Turtle Tisane (Tuttle): 3.323x 12 -> 13 · Autistocat
-- [x] Weekly Ballot - 1.000/2.472x(Buff is Inactive)
+- [x] Weekly Ballot - 1.000/2.832x(Buff is Inactive)
 - [ ] Arcade Bonus 43: +0/404% Sigil Speed 0 -> 101 · Autisticles
 - [ ] Legend Talent - Big Sig Fig: All your Sigils in Alchemy level up 1.0x faster than normalNext Lv: 2.5x Sigil le 0 -> 3 · Autistocat
 
@@ -229,14 +237,14 @@
 - [ ] Artifact - Chilled Yarn: 6/8x 5 -> 7 · Autisticles
 - [x] MeritocracyAll of your Sigils give 1.4x higher bonuses than normalBonus not active
 
-## Bonus Ballot: Sources of Bonus Ballot Multi  (3 owned / 5 missing)
+## Bonus Ballot: Sources of Bonus Ballot Multi  (5 owned / 3 missing)
 - [ ] Equinox: Voter Rights: +0/44% Ballot Bonus 0 -> 44 · Autistopher
 - [ ] Villager Cosmos Majik - Voter Integrity: Get +6/30% Ballot Box bonus multiplier! This way you can be even MORE 1 -> 5 · Autistabish
 - [x] Event Shop - Gilded Vote Button: Get +17% higher Ballot Bonus Multi from Voting
 - [x] Event Shop - Royal Vote Button: Get +30% higher Ballot Bonus Multi instead of +17%
 - [ ] Endless Summoning Bonus:+23% Ballot Bonus 100 -> 106 · Autistocat
-- [ ] Companions - Mashed Potato:+5% Ballot Bonus Multi (World 2 feature) 0 -> 1 · Autistotle
-- [ ] Companions - Crystal Cuttlefish:+40% Ballot Bonus Multi (World 2 feature) 0 -> 1 · Autistotle
+- [x] Companions - Mashed Potato:+5% Ballot Bonus Multi (World 2 feature)
+- [x] Companions - Crystal Cuttlefish:+40% Ballot Bonus Multi (World 2 feature)
 - [x] Legend Talent - Democracy FTW: The Bonus Ballot gives a +25% higher bonus for the winning bonus of the week
 
 ## Sampling: Sources of Printer Sample Rate (90% Hardcap)  (15 owned / 13 missing)
@@ -269,7 +277,7 @@
 - [ ] Autistopher: Prayer not needed. You may remove if desired. 👍 97.3% -> 90% · Autiszemo
 - [ ] Autistachio: Prayer not needed, not worn. 👍 97.3% -> 90% · Autiszemo
 
-## Sampling: Sources of Printer Output. Grand Total: 18.293 - 109.755x  (8 owned / 6 missing)
+## Sampling: Sources of Printer Output. Grand Total: 36.585 - 219.510x  (9 owned / 5 missing)
 - [x] Blue Dot before your sample = Only 2x from Lab is active
 - [x] Yellow Star = Only 3x from Harriep is active
 - [x] Purple Swirl = 6x total from Lab and Harriep
@@ -278,10 +286,10 @@
 - [x] DK's King of the Remembered: 1.239xNot max booked!Not max leveled in any preset!
 - [ ] Sailing: Level 6 Gold Relic:1.14x (2/140 days) 2 -> 140 · Autisticles
 - [ ] Event Shop: Supreme Wiring:1.00x (0/50 days) 0 -> 50 · Autistotle
-- [ ] Companions - Biggole Mole:3d Printer samples grow +1%/day for 100 days 0 -> 1 · Autiszemo
+- [x] Companions - Biggole Mole:3d Printer samples grow +1%/day for 100 days
 - [ ] Compass: Nomadic-3: Moon of Print: 1.45x (22/100 days) 22 -> 100 · Autistacular
 - [ ] Legend Talent: Yet Another Printer Multi (Lv 0/2):1.00x (0/20 days) 0 -> 20 · Autisticles
-- [x] Weekly Ballot - 1.000/1.368x(Buff is Inactive)
+- [x] Weekly Ballot - 1.000/1.458x(Buff is Inactive)
 - [ ] Rift: Skill Mastery: base 7%Additional 1% per Skill at 750: 17/18% 24% -> 25% · Autiszemo
 - [x] Pristine Charms - Lolly Flower:+25% Printer Output
 
@@ -405,7 +413,7 @@
 - [ ] Alchemy Bubbles - Boaty Bubble: +99.47/135% 196 -> 10000 · Autistocat
 - [x] Goharut Blessing: +536%
 - [x] Purrmep Blessing: +402%
-- [x] Weekly Ballot - 1.000/1.920x(Buff is Inactive)
+- [x] Weekly Ballot - 1.000/2.145x(Buff is Inactive)
 - [ ] Bagur Blessing: +400% 80 -> 100 · Autisticles
 - [ ] Artifact - 10 AD Tablet: +4035.53/5649.74% 5 -> 7 · Autisticles
 - [ ] Stamps - Sailboat Stamp: +237.5% Sailing Speed 95 -> 160 · Autistopher
@@ -447,9 +455,9 @@
 - [x] Armor Set: Godshard Set: +15/15%
 - [ ] Gemshop - Daydreamer Pack:+0/50% Summoning Winner Bonuses 0 -> 1 · Autistocat
 
-## Coral Reef: Sources of daily Corals  (5 owned / 10 missing)
+## Coral Reef: Sources of daily Corals  (6 owned / 9 missing)
 - [x] Base daily corals: 10
-- [ ] Companions - Shellslug:1.75x Daily Reef Coral (World 7 feature) 0 -> 1 · Autistachio
+- [x] Companions - Shellslug:1.75x Daily Reef Coral (World 7 feature)
 - [ ] Event Shop - Coolral: Boosts daily gain for the Coral Reef in W7 by 1.30x 0 -> 1 · Autistotle
 - [x] Gem Shop - More Coral (W7): x3.0/x3.0 Daily Corals
 - [ ] You now generate 0% more Daily Coral for the Coral Reef back in W7 town! 0 -> ∞ · Autistachio
@@ -459,7 +467,7 @@
 - [ ] Stamps - Unlock Corale Stamp 0 -> 1 · Autistopher
 - [ ] Vial - Scale On Ice: +3.87% Daily Corals 8 -> 13 · Autistocat
 - [x] Legend Talent - Coral Restoration: +60% more Daily Coral gained each and every day!
-- [ ] Arcade Bonus 57: +2.37/20.1% Daily Coral 31 -> 101 · Autisticles
+- [ ] Arcade Bonus 57: +4.73/20.1% Daily Coral 31 -> 101 · Autisticles
 - [x] Jade Emporium - Coral Conservationism:Boosts daily coral gain at the Coral Reef in World 7 in Shimmerfin Deep 
 - [ ] Shimmerfin Deep- Demonblub card:+2/14% Daily Coral (Passive) 1 -> 7 · Autistronaut
 - [ ] Statues - Gold Coral Statue: +9.3% Daily Coral 38 -> ∞ · Autisticles
