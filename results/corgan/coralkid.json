@@ -1,0 +1,1184 @@
+{
+ "account": "zack",
+ "snapshot": "20261204T0135",
+ "save_utc": "2026-12-04T01:35:42.502000+00:00",
+ "corgan_commit": "17adcff64e3e2422cb865a38a61555d13921651f",
+ "corgan_fallback": false,
+ "ran_utc": "2026-12-04T01:41:15.984Z",
+ "unlocked": true,
+ "partial": false,
+ "seconds": 1.28,
+ "points": 2873580000,
+ "rank": 14,
+ "total_levels": 2331,
+ "singularity_unlocked": true,
+ "claim_point_rate_hr": 193518000,
+ "claim_exp_rate_hr": 702000,
+ "parked_rates": [
+  {
+   "ci": 0,
+   "name": "Autiszemo",
+   "activity": "mushG",
+   "style": 5,
+   "points_hr": 0,
+   "exp_hr": 201895
+  },
+  {
+   "ci": 1,
+   "name": "Autistocat",
+   "activity": "w5c2",
+   "style": 5,
+   "points_hr": 0,
+   "exp_hr": 209616
+  },
+  {
+   "ci": 2,
+   "name": "Autisticles",
+   "activity": "Spelunking1",
+   "style": 5,
+   "points_hr": 0,
+   "exp_hr": 201856
+  },
+  {
+   "ci": 3,
+   "name": "Autistastic",
+   "activity": "w6d2",
+   "style": 5,
+   "points_hr": 0,
+   "exp_hr": 201972
+  },
+  {
+   "ci": 4,
+   "name": "Autistabish",
+   "activity": "Spelunking1",
+   "style": 5,
+   "points_hr": 0,
+   "exp_hr": 209941
+  },
+  {
+   "ci": 5,
+   "name": "Autistacular",
+   "activity": "Spelunking0",
+   "style": 5,
+   "points_hr": 0,
+   "exp_hr": 201895
+  },
+  {
+   "ci": 6,
+   "name": "Autistotle",
+   "activity": "w7a6",
+   "style": 5,
+   "points_hr": 0,
+   "exp_hr": 201295
+  },
+  {
+   "ci": 7,
+   "name": "Autistomatic",
+   "activity": "Spelunking3",
+   "style": 5,
+   "points_hr": 0,
+   "exp_hr": 201895
+  },
+  {
+   "ci": 8,
+   "name": "Autistronaut",
+   "activity": "Divinity",
+   "style": 7,
+   "points_hr": 193518000,
+   "exp_hr": 702000
+  },
+  {
+   "ci": 9,
+   "name": "Autistopher",
+   "activity": "Spelunking0",
+   "style": 5,
+   "points_hr": 0,
+   "exp_hr": 201934
+  },
+  {
+   "ci": 10,
+   "name": "Autistachio",
+   "activity": "Wisdom_Monument",
+   "style": 1,
+   "points_hr": 25802400,
+   "exp_hr": 134030
+  }
+ ],
+ "spirals_now": 198,
+ "reserve": {
+  "available": true,
+  "points": 2775230000,
+  "spirals": 198
+ },
+ "upgrades": [
+  {
+   "id": "coral-0",
+   "index": 0,
+   "name": "Divinity EXP",
+   "currency": "points",
+   "level": 40,
+   "cost": 452593000,
+   "unlocked": true,
+   "safe": false,
+   "claim_point_gain_pct": 0,
+   "claim_exp_gain_pct": 2,
+   "class_factor_gain_pct": 0,
+   "effect_before": 400,
+   "effect_after": 410,
+   "if_parked": {
+    "best_points": {
+     "ci": 0,
+     "name": "Autiszemo",
+     "points_gain_hr": 0,
+     "points_gain_pct": null,
+     "exp_gain_hr": 4037.9,
+     "exp_gain_pct": 2
+    },
+    "best_exp": {
+     "ci": 8,
+     "name": "Autistronaut",
+     "points_gain_hr": 0,
+     "points_gain_pct": 0,
+     "exp_gain_hr": 14040,
+     "exp_gain_pct": 2
+    },
+    "per_char": [
+     {
+      "ci": 0,
+      "name": "Autiszemo",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 4037.9,
+      "exp_gain_pct": 2
+     },
+     {
+      "ci": 1,
+      "name": "Autistocat",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 4192.33,
+      "exp_gain_pct": 2
+     },
+     {
+      "ci": 2,
+      "name": "Autisticles",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 4037.12,
+      "exp_gain_pct": 2
+     },
+     {
+      "ci": 3,
+      "name": "Autistastic",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 4039.45,
+      "exp_gain_pct": 2
+     },
+     {
+      "ci": 4,
+      "name": "Autistabish",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 4198.83,
+      "exp_gain_pct": 2
+     },
+     {
+      "ci": 5,
+      "name": "Autistacular",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 4037.9,
+      "exp_gain_pct": 2
+     },
+     {
+      "ci": 6,
+      "name": "Autistotle",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 4025.89,
+      "exp_gain_pct": 2
+     },
+     {
+      "ci": 7,
+      "name": "Autistomatic",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 4037.9,
+      "exp_gain_pct": 2
+     },
+     {
+      "ci": 8,
+      "name": "Autistronaut",
+      "points_gain_hr": 0,
+      "points_gain_pct": 0,
+      "exp_gain_hr": 14040,
+      "exp_gain_pct": 2
+     },
+     {
+      "ci": 9,
+      "name": "Autistopher",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 4038.68,
+      "exp_gain_pct": 2
+     },
+     {
+      "ci": 10,
+      "name": "Autistachio",
+      "points_gain_hr": 0,
+      "points_gain_pct": 0,
+      "exp_gain_hr": 2680.59,
+      "exp_gain_pct": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "coral-1",
+   "index": 1,
+   "name": "Blessing Cap",
+   "currency": "points",
+   "level": 2,
+   "cost": 93750000,
+   "unlocked": true,
+   "safe": true,
+   "claim_point_gain_pct": 0,
+   "claim_exp_gain_pct": 0,
+   "class_factor_gain_pct": 0,
+   "effect_before": 4,
+   "effect_after": 6,
+   "if_parked": {
+    "best_points": {
+     "ci": 0,
+     "name": "Autiszemo",
+     "points_gain_hr": 0,
+     "points_gain_pct": null,
+     "exp_gain_hr": 0,
+     "exp_gain_pct": 0
+    },
+    "best_exp": {
+     "ci": 0,
+     "name": "Autiszemo",
+     "points_gain_hr": 0,
+     "points_gain_pct": null,
+     "exp_gain_hr": 0,
+     "exp_gain_pct": 0
+    },
+    "per_char": [
+     {
+      "ci": 0,
+      "name": "Autiszemo",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 1,
+      "name": "Autistocat",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 2,
+      "name": "Autisticles",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 3,
+      "name": "Autistastic",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 4,
+      "name": "Autistabish",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 5,
+      "name": "Autistacular",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 6,
+      "name": "Autistotle",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 7,
+      "name": "Autistomatic",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 8,
+      "name": "Autistronaut",
+      "points_gain_hr": 0,
+      "points_gain_pct": 0,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 9,
+      "name": "Autistopher",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 10,
+      "name": "Autistachio",
+      "points_gain_hr": 0,
+      "points_gain_pct": 0,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "coral-2",
+   "index": 2,
+   "name": "Class EXP",
+   "currency": "points",
+   "level": 1,
+   "cost": 396000000,
+   "unlocked": true,
+   "safe": false,
+   "claim_point_gain_pct": 0,
+   "claim_exp_gain_pct": 0,
+   "class_factor_gain_pct": 2.86,
+   "effect_before": 0.769231,
+   "effect_after": 1.48148,
+   "if_parked": {
+    "best_points": {
+     "ci": 0,
+     "name": "Autiszemo",
+     "points_gain_hr": 0,
+     "points_gain_pct": null,
+     "exp_gain_hr": 0,
+     "exp_gain_pct": 0
+    },
+    "best_exp": {
+     "ci": 0,
+     "name": "Autiszemo",
+     "points_gain_hr": 0,
+     "points_gain_pct": null,
+     "exp_gain_hr": 0,
+     "exp_gain_pct": 0
+    },
+    "per_char": [
+     {
+      "ci": 0,
+      "name": "Autiszemo",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 1,
+      "name": "Autistocat",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 2,
+      "name": "Autisticles",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 3,
+      "name": "Autistastic",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 4,
+      "name": "Autistabish",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 5,
+      "name": "Autistacular",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 6,
+      "name": "Autistotle",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 7,
+      "name": "Autistomatic",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 8,
+      "name": "Autistronaut",
+      "points_gain_hr": 0,
+      "points_gain_pct": 0,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 9,
+      "name": "Autistopher",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 10,
+      "name": "Autistachio",
+      "points_gain_hr": 0,
+      "points_gain_pct": 0,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "coral-3",
+   "index": 3,
+   "name": "Minor Links",
+   "currency": "points",
+   "level": 0,
+   "cost": 2160000000,
+   "unlocked": true,
+   "safe": false,
+   "claim_point_gain_pct": 0,
+   "claim_exp_gain_pct": 0,
+   "class_factor_gain_pct": 0,
+   "effect_before": 0,
+   "effect_after": 1,
+   "if_parked": {
+    "best_points": {
+     "ci": 0,
+     "name": "Autiszemo",
+     "points_gain_hr": 0,
+     "points_gain_pct": null,
+     "exp_gain_hr": 0,
+     "exp_gain_pct": 0
+    },
+    "best_exp": {
+     "ci": 0,
+     "name": "Autiszemo",
+     "points_gain_hr": 0,
+     "points_gain_pct": null,
+     "exp_gain_hr": 0,
+     "exp_gain_pct": 0
+    },
+    "per_char": [
+     {
+      "ci": 0,
+      "name": "Autiszemo",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 1,
+      "name": "Autistocat",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 2,
+      "name": "Autisticles",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 3,
+      "name": "Autistastic",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 4,
+      "name": "Autistabish",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 5,
+      "name": "Autistacular",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 6,
+      "name": "Autistotle",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 7,
+      "name": "Autistomatic",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 8,
+      "name": "Autistronaut",
+      "points_gain_hr": 0,
+      "points_gain_pct": 0,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 9,
+      "name": "Autistopher",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 10,
+      "name": "Autistachio",
+      "points_gain_hr": 0,
+      "points_gain_pct": 0,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "coral-4",
+   "index": 4,
+   "name": "Divinity Points",
+   "currency": "points",
+   "level": 0,
+   "cost": 12960000000,
+   "unlocked": true,
+   "safe": false,
+   "claim_point_gain_pct": 76,
+   "claim_exp_gain_pct": 0,
+   "class_factor_gain_pct": 0,
+   "effect_before": 0,
+   "effect_after": 2,
+   "if_parked": {
+    "best_points": {
+     "ci": 8,
+     "name": "Autistronaut",
+     "points_gain_hr": 147073000,
+     "points_gain_pct": 76,
+     "exp_gain_hr": 0,
+     "exp_gain_pct": 0
+    },
+    "best_exp": {
+     "ci": 0,
+     "name": "Autiszemo",
+     "points_gain_hr": 0,
+     "points_gain_pct": null,
+     "exp_gain_hr": 0,
+     "exp_gain_pct": 0
+    },
+    "per_char": [
+     {
+      "ci": 0,
+      "name": "Autiszemo",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 1,
+      "name": "Autistocat",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 2,
+      "name": "Autisticles",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 3,
+      "name": "Autistastic",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 4,
+      "name": "Autistabish",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 5,
+      "name": "Autistacular",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 6,
+      "name": "Autistotle",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 7,
+      "name": "Autistomatic",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 8,
+      "name": "Autistronaut",
+      "points_gain_hr": 147073000,
+      "points_gain_pct": 76,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 9,
+      "name": "Autistopher",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 10,
+      "name": "Autistachio",
+      "points_gain_hr": 19609800,
+      "points_gain_pct": 76,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "coral-5",
+   "index": 5,
+   "name": "Daily Reef Coral",
+   "currency": "points",
+   "level": 0,
+   "cost": 77760000000,
+   "unlocked": true,
+   "safe": false,
+   "claim_point_gain_pct": 0,
+   "claim_exp_gain_pct": 0,
+   "class_factor_gain_pct": 0,
+   "effect_before": 0,
+   "effect_after": 2.43902,
+   "if_parked": {
+    "best_points": {
+     "ci": 0,
+     "name": "Autiszemo",
+     "points_gain_hr": 0,
+     "points_gain_pct": null,
+     "exp_gain_hr": 0,
+     "exp_gain_pct": 0
+    },
+    "best_exp": {
+     "ci": 0,
+     "name": "Autiszemo",
+     "points_gain_hr": 0,
+     "points_gain_pct": null,
+     "exp_gain_hr": 0,
+     "exp_gain_pct": 0
+    },
+    "per_char": [
+     {
+      "ci": 0,
+      "name": "Autiszemo",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 1,
+      "name": "Autistocat",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 2,
+      "name": "Autisticles",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 3,
+      "name": "Autistastic",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 4,
+      "name": "Autistabish",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 5,
+      "name": "Autistacular",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 6,
+      "name": "Autistotle",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 7,
+      "name": "Autistomatic",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 8,
+      "name": "Autistronaut",
+      "points_gain_hr": 0,
+      "points_gain_pct": 0,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 9,
+      "name": "Autistopher",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 10,
+      "name": "Autistachio",
+      "points_gain_hr": 0,
+      "points_gain_pct": 0,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "coral-6",
+   "index": 6,
+   "name": "Spiral: Div Points",
+   "currency": "spirals",
+   "level": 0,
+   "cost": 1,
+   "unlocked": true,
+   "safe": null,
+   "claim_point_gain_pct": 100,
+   "claim_exp_gain_pct": 0,
+   "class_factor_gain_pct": null,
+   "effect_before": 0,
+   "effect_after": 100,
+   "affordable": true,
+   "if_parked": {
+    "best_points": {
+     "ci": 8,
+     "name": "Autistronaut",
+     "points_gain_hr": 193518000,
+     "points_gain_pct": 100,
+     "exp_gain_hr": 0,
+     "exp_gain_pct": 0
+    },
+    "best_exp": {
+     "ci": 0,
+     "name": "Autiszemo",
+     "points_gain_hr": 0,
+     "points_gain_pct": null,
+     "exp_gain_hr": 0,
+     "exp_gain_pct": 0
+    },
+    "per_char": [
+     {
+      "ci": 0,
+      "name": "Autiszemo",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 1,
+      "name": "Autistocat",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 2,
+      "name": "Autisticles",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 3,
+      "name": "Autistastic",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 4,
+      "name": "Autistabish",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 5,
+      "name": "Autistacular",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 6,
+      "name": "Autistotle",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 7,
+      "name": "Autistomatic",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 8,
+      "name": "Autistronaut",
+      "points_gain_hr": 193518000,
+      "points_gain_pct": 100,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 9,
+      "name": "Autistopher",
+      "points_gain_hr": 0,
+      "points_gain_pct": null,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     },
+     {
+      "ci": 10,
+      "name": "Autistachio",
+      "points_gain_hr": 25802400,
+      "points_gain_pct": 100,
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "coral-7",
+   "index": 7,
+   "name": "Spiral: Spiral Value",
+   "currency": "spirals",
+   "level": 0,
+   "cost": 9,
+   "unlocked": false,
+   "safe": null,
+   "claim_point_gain_pct": null,
+   "claim_exp_gain_pct": null,
+   "class_factor_gain_pct": null,
+   "effect_before": null,
+   "effect_after": null,
+   "affordable": null,
+   "if_parked": null
+  },
+  {
+   "id": "coral-8",
+   "index": 8,
+   "name": "Spiral: Div EXP",
+   "currency": "spirals",
+   "level": 0,
+   "cost": 121,
+   "unlocked": false,
+   "safe": null,
+   "claim_point_gain_pct": null,
+   "claim_exp_gain_pct": null,
+   "class_factor_gain_pct": null,
+   "effect_before": null,
+   "effect_after": null,
+   "affordable": null,
+   "if_parked": null
+  },
+  {
+   "id": "coral-9",
+   "index": 9,
+   "name": "Spiral: Off-Divinity Claim",
+   "currency": "spirals",
+   "level": 0,
+   "cost": 2197,
+   "unlocked": false,
+   "safe": null,
+   "claim_point_gain_pct": null,
+   "claim_exp_gain_pct": null,
+   "class_factor_gain_pct": null,
+   "effect_before": null,
+   "effect_after": null,
+   "affordable": null,
+   "if_parked": null
+  },
+  {
+   "id": "coral-10",
+   "index": 10,
+   "name": "Singularity 5",
+   "currency": "spirals",
+   "level": 0,
+   "cost": 28561,
+   "unlocked": false,
+   "safe": null,
+   "claim_point_gain_pct": null,
+   "claim_exp_gain_pct": null,
+   "class_factor_gain_pct": null,
+   "effect_before": null,
+   "effect_after": null,
+   "affordable": null,
+   "if_parked": null
+  },
+  {
+   "id": "coral-11",
+   "index": 11,
+   "name": "Singularity 6",
+   "currency": "spirals",
+   "level": 0,
+   "cost": 759375,
+   "unlocked": false,
+   "safe": null,
+   "claim_point_gain_pct": null,
+   "claim_exp_gain_pct": null,
+   "class_factor_gain_pct": null,
+   "effect_before": null,
+   "effect_after": null,
+   "affordable": null,
+   "if_parked": null
+  }
+ ],
+ "rank_up": {
+  "id": "rank",
+  "index": null,
+  "name": "God Rank",
+  "currency": "offerings",
+  "level": 14,
+  "cost": 28294800000,
+  "unlocked": true,
+  "safe": false,
+  "claim_point_gain_pct": 14.25,
+  "claim_exp_gain_pct": 0.11,
+  "class_factor_gain_pct": 0.77,
+  "effect_before": null,
+  "effect_after": null
+ },
+ "offering_plan": {
+  "rankEstimate": {
+   "target": 15,
+   "paidEstimate": 37434700000,
+   "expectedSpend": 28294800000,
+   "expectedAttempts": 3.36397,
+   "stages": [
+    {
+     "rank": 14,
+     "paidEstimate": 37434700000,
+     "expectedAttempts": 3.36397
+    }
+   ]
+  },
+  "offers": [
+   {
+    "slot": 0,
+    "tier": 0,
+    "cost": 374347000,
+    "chance": 0.01,
+    "affordable": false,
+    "expectedPaidToSuccess": 37434700000,
+    "paidRemaining": null,
+    "paidSpirals": null
+   },
+   {
+    "slot": 1,
+    "tier": 3,
+    "cost": 9358670000,
+    "chance": 0.25,
+    "affordable": false,
+    "expectedPaidToSuccess": 37434700000,
+    "paidRemaining": null,
+    "paidSpirals": null
+   }
+  ]
+ },
+ "if_parked_base": [
+  {
+   "ci": 0,
+   "name": "Autiszemo",
+   "points_hr": 0,
+   "exp_hr": 201895
+  },
+  {
+   "ci": 1,
+   "name": "Autistocat",
+   "points_hr": 0,
+   "exp_hr": 209616
+  },
+  {
+   "ci": 2,
+   "name": "Autisticles",
+   "points_hr": 0,
+   "exp_hr": 201856
+  },
+  {
+   "ci": 3,
+   "name": "Autistastic",
+   "points_hr": 0,
+   "exp_hr": 201972
+  },
+  {
+   "ci": 4,
+   "name": "Autistabish",
+   "points_hr": 0,
+   "exp_hr": 209941
+  },
+  {
+   "ci": 5,
+   "name": "Autistacular",
+   "points_hr": 0,
+   "exp_hr": 201895
+  },
+  {
+   "ci": 6,
+   "name": "Autistotle",
+   "points_hr": 0,
+   "exp_hr": 201295
+  },
+  {
+   "ci": 7,
+   "name": "Autistomatic",
+   "points_hr": 0,
+   "exp_hr": 201895
+  },
+  {
+   "ci": 8,
+   "name": "Autistronaut",
+   "points_hr": 193518000,
+   "exp_hr": 702000
+  },
+  {
+   "ci": 9,
+   "name": "Autistopher",
+   "points_hr": 0,
+   "exp_hr": 201934
+  },
+  {
+   "ci": 10,
+   "name": "Autistachio",
+   "points_hr": 25802400,
+   "exp_hr": 134030
+  }
+ ],
+ "if_parked_error": null,
+ "errors": []
+}
