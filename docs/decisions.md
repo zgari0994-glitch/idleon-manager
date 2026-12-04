@@ -124,3 +124,9 @@ Full dated history of Zack's IdleOn decisions, copied verbatim from Claude's mem
 
 ## 2026-12-04 Thread 26
 - Combat / AFK comparison DONE and wired: reach fixed by building corgan's own setup.access snapshot and calling his combatSimMaps + reachableCombatSimMapIds (runner acd1eda). cogs.yml step added (continue-on-error, timeout 900), writes results/corgan/afk.json. Local run on 20261204T0135: 11 chars, 96-107 maps each, ~2 min. Only non-results are his own "not a normal fighting context" (The Rift, The Den, The Royal Castle). No map pick (Layer 2). Verify in the batch pass (PLAN 5.3) with Sneaking.
+
+## 2026-12-04 Thread 27
+- Killroy DONE and wired (runner db5bdff): run-killroy.mjs runs corgan's killroy-planner + his own combat-sim worker (loaded in-process) as shipped: 12-week forecast, baseline mode (no upgrade comparison), this week only, every eligible not-yet-used encounter, saved loadout, saved buffs off, unlimited inventory off, 3 fresh random seeds. No pick (Layer 2). Writes results/corgan/killroy.json (forecast, this week per character with eligibility reason, upgrade levels, sim means).
+- On 20261204T0135 both of this week's encounters (Archer week: W1 Winding Willows, Above the Clouds; third slot locked) are already used, so status = nothing to run. Test-only flag TEST_INCLUDE_USED=1 (never in cogs.yml) proved the sim path: Ticles + Tacular, 4 attempts, all complete, ~0.4s each, ~220 kills / ~30 skulls, 0 deaths.
+- Verify item for the batch pass (PLAN 5.3): sim ~220 kills vs saved KRbest 1313 / 1517 on those rooms. Either KRbest is a different unit or the sim undercounts. Check in game.
+- Found and fixed: Thread 26 pushed cogs.yml with an unquoted colon in the AFK step name, so the workflow file did not parse (push runs failed at 0s). Any pull since would have run no optimizers. Fixed in db5bdff.
