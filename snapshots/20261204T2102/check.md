@@ -1,15 +1,13 @@
-# Data check 20261126T1304
-Save age: 0.4h
-Toolbox source: c6efd8ebc5  |  compared with: 20261125T2340
-Systems: 97 OK, 0 missing, 3 not in parser
+# Data check 20261204T2102
+Save age: 0.1h
+Toolbox source: c375088dab  |  compared with: 20261204T0135
+Systems: 108 OK, 1 missing, 1 not in parser
 
 ## FAILS
-- none
+- basketball: account.highscores.minigameHighscores[name=hoops]: 'minigameHighscores[name=hoops]' not in the parsed save (20261204T2102)
 
 ## Warnings
-- basketball: not in Toolbox's parser
-- darts: not in Toolbox's parser
-- event_points_shop: not in Toolbox's parser
+- world_bosses: not in Toolbox's parser
 
 ## Systems
 | system | status | detail |
@@ -20,15 +18,17 @@ Systems: 97 OK, 0 missing, 3 not in parser
 | alchemy_cauldrons | OK | 13 entries |
 | alchemy_p2w | OK | 13 entries |
 | alchemy_vials | OK | 13 entries |
+| anvil | OK | 11 entries |
 | arcade | OK | 7 entries |
 | armor_sets | OK | 5 entries |
 | atom_collider | OK | 7 entries |
 | autoloot | OK | 1 entries |
 | ballot | OK | 8 entries |
-| basketball | NOT IN PARSER | use AutoReview / raw save |
+| basketball | MISSING | account.highscores.minigameHighscores[name=hoops]: 'minigameHighscores[name=hoops]' not in the parsed save (20261204T2102) |
 | beanstalk | OK | 35 entries |
 | breeding | OK | 26 entries |
 | bribes | OK | 41 entries |
+| bubba | OK | 14 entries |
 | cape_vine | OK | 11 entries |
 | cards | OK | 275 entries |
 | caverns | OK | 19 entries |
@@ -36,22 +36,22 @@ Systems: 97 OK, 0 missing, 3 not in parser
 | class_kill_talents | OK | 11 entries |
 | cog_board | OK | 17 entries |
 | colo_scores | OK | 2 entries |
-| companions | OK | 8 entries |
+| companions | OK | 4 entries |
 | compass | OK | 14 entries |
 | construction_buildings | OK | 17 entries |
 | cooking | OK | 7 entries |
-| coral_kid | OK | 9 entries |
 | coral_reef | OK | 9 entries |
 | crystal_spawn_chance | OK | 11 entries |
 | dancing_coral | OK | 9 entries |
-| darts | NOT IN PARSER | use AutoReview / raw save |
+| darts | OK | 9 entries |
 | death_note | OK | 8 entries |
 | divinity | OK | 9 entries |
+| divinity_coral_kid | OK | 12 entries |
 | drop_rate | OK | 11 entries |
 | dungeons | OK | 10 entries |
 | emperor | OK | 9 entries |
 | equinox | OK | 12 entries |
-| event_points_shop | NOT IN PARSER | use AutoReview / raw save |
+| event_points_shop | OK | 4 entries |
 | family_bonuses | OK | 11 entries |
 | farming | OK | 27 entries |
 | forge_upgrades | OK | 6 entries |
@@ -62,7 +62,7 @@ Systems: 97 OK, 0 missing, 3 not in parser
 | glimbo | OK | 22 entries |
 | greenstacks | OK | 4 entries |
 | grimoire | OK | 7 entries |
-| guild_bonuses | OK | 10 entries |
+| guild_bonuses | OK | 8 entries |
 | hat_rack | OK | 6 entries |
 | highest_dmg | OK | 2 entries |
 | inventory | OK | 11 entries |
@@ -85,12 +85,14 @@ Systems: 97 OK, 0 missing, 3 not in parser
 | npc_tokens | OK | 7 entries |
 | obols | OK | 3 entries |
 | owl | OK | 9 entries |
+| palette | OK | 38 entries |
+| poppy | OK | 24 entries |
 | post_office | OK | 6 entries |
 | prayers | OK | 19 entries |
 | printer | OK | 11 entries |
 | quests | OK | 7 entries |
 | refinery | OK | 7 entries |
-| research | OK | 54 entries |
+| research | OK | 55 entries |
 | reset_counters | OK | 701 entries |
 | rift | OK | 4 entries |
 | royal_armory | OK | 17 entries |
@@ -98,6 +100,7 @@ Systems: 97 OK, 0 missing, 3 not in parser
 | saltlick | OK | 11 entries |
 | shrines | OK | 9 entries |
 | slab | OK | 10 entries |
+| snail_mail | OK | 4 entries |
 | sneaking | OK | 30 entries |
 | spelunk | OK | 62 entries |
 | stamps | OK | 3 entries |
@@ -105,12 +108,17 @@ Systems: 97 OK, 0 missing, 3 not in parser
 | statues | OK | 32 entries |
 | storage | OK | 4 entries |
 | summoning | OK | 21 entries |
+| super_talents | OK | 11 entries |
 | sushi_station | OK | 18 entries |
+| talents | OK | 11 entries |
 | tesseract | OK | 11 entries |
 | the_button | OK | 9 entries |
 | tome | OK | 6 entries |
 | trapping | OK | 11 entries |
+| trophies | OK | 13 entries |
 | vault | OK | 4 entries |
+| weekly_boss | OK | 89 entries |
+| world_bosses | NOT IN PARSER | use AutoReview / raw save |
 | world_progress | OK | 7 entries |
 | worship | OK | 8 entries |
 | zenith_market | OK | 2 entries |

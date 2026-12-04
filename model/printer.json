@@ -1,5 +1,5 @@
 {
- "snapshot": "20261204T0135",
+ "snapshot": "20261204T2102",
  "per_char": {
   "Autiszemo": {
    "samples": [
@@ -264,8 +264,8 @@
      1338261773476.02
     ],
     [
-     "Prehistrium Ore",
-     2460341837.56343
+     "Dreadlo Ore",
+     17091288990.1256
     ]
    ]
   },
@@ -336,26 +336,26 @@
  },
  "close_buffs": [
   {
-   "label": "Rift: Skill Mastery: base 7%Additional 1% per Skill at 750: 16/18%",
-   "cur": "23%",
+   "label": "Rift: Skill Mastery: base 7%Additional 1% per Skill at 750: 17/18%",
+   "cur": "24%",
    "goal": "25%",
-   "frac": 0.92
+   "frac": 0.96
   },
   {
-   "label": "Sample It bubble: +9.33/10%",
-   "cur": "140",
+   "label": "Sample It bubble: +9.49/10%",
+   "cur": "151",
    "goal": "200",
-   "frac": 0.7
+   "frac": 0.76
   },
   {
-   "label": "Compass: Nomadic-3: Moon of Print: 1.43x (21/100 days)",
-   "cur": "21",
+   "label": "Compass: Nomadic-3: Moon of Print: 1.45x (22/100 days)",
+   "cur": "22",
    "goal": "100",
-   "frac": 0.21
+   "frac": 0.22
   },
   {
-   "label": "Sailing: Level 6 Gold Relic:1.07x (1/140 days)",
-   "cur": "1",
+   "label": "Sailing: Level 6 Gold Relic:1.14x (2/140 days)",
+   "cur": "2",
    "goal": "140",
    "frac": 0.01
   },
@@ -372,6 +372,12 @@
    "frac": 0.0
   },
   {
+   "label": "Companions - Biggole Mole:3d Printer samples grow +1%/day for 100 days",
+   "cur": "0",
+   "goal": "1",
+   "frac": 0.0
+  },
+  {
    "label": "Legend Talent: Yet Another Printer Multi (Lv 0/2):1.00x (0/20 days)",
    "cur": "0",
    "goal": "20",
@@ -379,31 +385,12 @@
   }
  ],
  "needs": {
-  "EhExPee Statue": "runs out in 0.0 days",
-  "Ol Reliable Statue": "runs out in 0.0 days",
-  "Cauldron Statue": "runs out in 0.0 days",
-  "Exp Book Statue": "runs out in 0.0 days",
-  "Mutton Statue": "runs out in 0.0 days",
-  "Pecunia Statue": "runs out in 0.0 days",
-  "Box Statue": "runs out in 0.0 days",
-  "Twosoul Statue": "runs out in 0.0 days",
-  "Egg Statue": "runs out in 0.0 days",
-  "Oceanman Statue": "runs out in 0.0 days",
-  "Thicc Skin Statue": "runs out in 0.0 days",
-  "Boat Statue": "runs out in 0.0 days",
-  "Battleaxe Statue": "runs out in 0.0 days",
-  "Spiral Statue": "runs out in 0.0 days",
-  "Anvil Statue": "runs out in 0.0 days",
-  "Speed Statue": "runs out in 0.0 days",
-  "Feasty Statue": "runs out in 0.0 days",
-  "Bullseye Statue": "runs out in 0.0 days",
-  "Beholder Statue": "runs out in 0.0 days",
-  "Lumberbob Statue": "runs out in 0.0 days",
-  "Mining Statue": "runs out in 0.0 days",
-  "Power Statue": "runs out in 0.0 days",
-  "Health Statue": "runs out in 0.0 days",
-  "Hampter": "runs out in 0.0 days",
-  "Blobfish": "runs out in 0.3 days",
+  "Godshard Ore": "runs out in 0.0 days",
+  "Prehistrium Ore": "runs out in 0.0 days",
+  "Dementia Ore": "runs out in 0.0 days",
+  "Plasma Barrel": "runs out in 0.0 days",
+  "Frigid Soul": "runs out in 2.4 days",
+  "Squishy Soul": "runs out in 2.6 days",
   "Tangled Cords": "Dream of Ironfish 68 -> 70 (exact cost: check bubble cost)",
   "Void Bar": "ran out before (Zack); construction/printer use",
   "Copper Bar": "Barium Mixture 12 -> 13 needs 1B Copper Bars (Toolbox map finding)",
@@ -416,9 +403,9 @@
  },
  "swaps": [],
  "gold_relic": [
-  1,
+  2,
   140,
-  1.07
+  1.1400000000000001
  ],
  "x1": {
   "Supreme Wiring (event shop)": [
@@ -430,7 +417,7 @@
    20
   ],
   "Moon of Print (compass)": [
-   21,
+   22,
    100
   ]
  },

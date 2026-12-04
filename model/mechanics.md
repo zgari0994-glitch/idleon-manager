@@ -1,72 +1,19 @@
-# Mechanics layer · game save 2026-12-03 08:35 PM ET
+# Mechanics layer · game save 2026-12-04 04:02 PM ET
 
 Rule-changers and account-wide buffs you own. Facts from the save; sources for missing items added separately.
 
-## Companions (56 owned, 120 missing)
-- King Doot (upgraded): All Divinities count as Active, and 1.25x Divinity PTS gain
+## Companions (3 owned, 173 missing)
+- King Doot: All Divinities from World 5 count as Active
 - Rift Slug: +25 Lv for all Talents
-- Dedotated Ram (upgraded): Use Storage Chest from anywhere, and +30% Carry Capacity
-- Crystal Custard: +100% Drop Rate and Class Exp
 - Sheepie: All big bubbles in Alchemy count as equipped
-- Molti: +5% All Skill Efficiency
-- Bored Bean: +5% AFK Gains Rate for Fighting and Skills
-- Slime: +25% Golden Balls earned in Arcade for Upgrades
-- Sandy Pot: +15 Base All Stats (STR/AGI/WIS/LUK)
-- Bloque: +20% All Skill EXP
-- Frog (upgraded): +15% Total Damage
-- Ancient Golem: 10x Total Damage
-- Samurai Guardian: 3x Villager EXP and +25 Opals
-- Rift Jocund: 2x Kills for Opening Portals and Deathnote
-- Leek Spirit: 3.50x faster Equinox Bar Fill Rate
-- Crystal Capybara: 1.75x Lab EXP and Divinity EXP Gain
-- Biggole Mole: 3d Printer samples grow +1%/day for 100 days
-- Gigafrog: +25% Carry Capacity for all item types
-- Mashed Potato: +5% Ballot Bonus Multi (World 2 feature)
-- Flying Worm: +30 Talent Points for all classes
-- Poisonic Frog: +15% Defence
-- Quenchie (upgraded): +20% Drop Rate
-- Green Mushroom: +15% Accuracy
-- Cool Bird: 4x Coins from Mobs
-- Axolotl: +50% AFK Gains
-- Mallay: 1.30x Drop Rate
-- Spirit Reindeer: 2.00x Gold Ball Shop Bonuses
-- RIP Tide: +30% AFK gains for World 7 skills, and +1 Worldclass Showcase Slot in Gallery
-- Squirrel (upgraded): 1.75x Kills for Opening Portals and Deathnote
-- Mr Pig: 2x Friend Bonuses, +2 Friend Bonus Slots, Auto Loot, Storage Quickref Usage, Infinite Teleporting
-- Whale: 2x Class EXP gain and 2x All Skill EXP gain
-- Chippy: 2x Total Damage, and 2x Class EXP gain
-- Bunny: 3x Class EXP gain
-- Panda: 2x Refinery Salts produced (affects POW produced in Refinery)
-- Hedgehog: +200% Gold Balls gained from the Arcade,
-- Whallamus: 10x Class EXP and +10 Legend Talent PTS
-- Balloonfish: 4x Coins from monsters, and 4x Masterclass drops
-- Pufferblob: +50% Meritocracy Bonus Multi (World 7 feature)
-- Shellslug: 1.75x Daily Reef Coral (World 7 feature)
-- Crystal Cuttlefish: +40% Ballot Bonus Multi (World 2 feature)
-- Eamsy Earl: +1 Grade for 2 Gallery Showcases (World 7 feature)
-- Litterfish: 1.25x Artifact Find chance (World 5 feature)
-- Spearfish: +1 Friend Bonus slot
-- Equinox Broadbass: 1.50x Coins from monsters
-- Mafioso: +15% faster Alchemy Brew Speed
-- Baby Boa: +10% Class EXP
-- Purp Mushroom (upgraded): +7% Golden Food bonus
-- Bubba the Seal: +30% Gallery Bonus Multi (World 7 feature)
-- Santa Snake (upgraded): +50% Class EXP, +50% Drop Rate, 1.01x Class EXP, and 1.01x Drop Rate
-- Santas Little Helper: 3x bonuses from Orion, Poppy, and Bubba (and all future Clickers)
-- Koi Fish: 100x Gaming Bits gained (World 5 feature)
-- Cryosnake: All Upgrade Vault upgrades are 50% cheaper!
-- Mama Troll: +100% Drop Rate and 1.50x Drop Rate Multi
-- Mantaray: All bonuses from The Button in W7 are 1.50x bigger
-- Crystal Glunko: 1.50x Damage, 1.40x Class EXP, 1.30x Drop Rate, and 1.20x extra Kills
-- Armadillo: +100% additive Crystal Monster Spawn chance
-- Missing: Glunko Supreme, Wild Boar, Jellofish, Neonscale, Pirate Deckhand, Magni Pufferfin, Dreadnaught Captain, Bubba Supreme, Nutto, Biggie Hours, Baba Yaga, Walking Stick, Carrotman, Demon Hound, Gloomie Mushroom, Crabcake, Mr Blueberry, Crystal Carrot, Crystal Crabal, Crystal Cattle, Crystal Candalight, Demon Genie, Eldritch Croaker, Lava Slimer, King Frog, Ghost, Glublin, Mamooth, Mimic, Moonmoon, Red Mushroom, Wood Mushroom, Pincermin, Wode Board, Crescent Spud, Rat, Rift Spooker, Rift Hivemind, Floofie, Sand Castle, Sand Giant, Dig Doug, Xylobone, Bloodbone, Glunko The Massive, Snelbie, Shell Snake, Snowman, Bop Box, Tyson, Beefie, Catherine, TV, Donut, Soda Can, Gelatinous Cuboid, Choccie, Clammie, Octodar, Flombeige, Stilted Seeker, Suggma, Maccie, Mister Brightside, Cheese Nub, Stiltmole, Citringe, Lampar, Fire Spirit, Crawler, Tremor Wurm, Sprout Spirit, Ricecake, River Spirit, Baby Troll, Woodlin Spirit, Bamboo Spirit, Lantern Spirit, Ceramic Spirit, Skydoggie Spirit, Royal Egg, Minichief Spirit, Doodlefish, Noble Clam, Demonblub, Coralcave Crab, Coralcave Guardian, Trench Fish, Boomy Mine, Pirate Underling, Eggroll, Kelpfish, Glowfish, Ancientfish, Bronze Champion Ram, Silver Champion Ram, Gold Champion Ram, Rift Stalker, Glimbo, Vanillie, Valenslime, Mechanical Mouse, Lucky Slug, Potluck, Poppy, Wickerlight Spirit, Smoke Devil, Bronze Champion Troll, Silver Champion Troll, Gold Champion Troll, Abacus Frog, Bin Goosey, Magician Grub, Imperial Ogre, Pipsqueak, Verminous, Bronze Champion Earl, Silver Champion Earl, Gold Champion Earl, Guppy
+- Missing: Dedotated Ram, Crystal Custard, Molti, Bored Bean, Slime, Sandy Pot, Bloque, Frog, Glunko Supreme, Ancient Golem, Samurai Guardian, Rift Jocund, Leek Spirit, Crystal Capybara, Biggole Mole, Gigafrog, Mashed Potato, Flying Worm, Poisonic Frog, Quenchie, Green Mushroom, Cool Bird, Axolotl, Mallay, Spirit Reindeer, RIP Tide, Squirrel, Mr Pig, Wild Boar, Whale, Chippy, Bunny, Panda, Hedgehog, Whallamus, Balloonfish, Pufferblob, Shellslug, Crystal Cuttlefish, Eamsy Earl, Litterfish, Spearfish, Equinox Broadbass, Mafioso, Baby Boa, Purp Mushroom, Bubba the Seal, Santa Snake, Santas Little Helper, Jellofish, Koi Fish, Neonscale, Pirate Deckhand, Magni Pufferfin, Dreadnaught Captain, Bubba Supreme, Nutto, Biggie Hours, Baba Yaga, Walking Stick, Carrotman, Demon Hound, Gloomie Mushroom, Crabcake, Mr Blueberry, Crystal Carrot, Crystal Crabal, Crystal Cattle, Crystal Candalight, Demon Genie, Eldritch Croaker, Lava Slimer, King Frog, Ghost, Glublin, Mamooth, Mimic, Moonmoon, Red Mushroom, Wood Mushroom, Pincermin, Wode Board, Crescent Spud, Rat, Rift Spooker, Rift Hivemind, Floofie, Sand Castle, Sand Giant, Dig Doug, Xylobone, Bloodbone, Glunko The Massive, Snelbie, Cryosnake, Shell Snake, Snowman, Bop Box, Tyson, Beefie, Catherine, TV, Donut, Soda Can, Gelatinous Cuboid, Choccie, Clammie, Octodar, Flombeige, Stilted Seeker, Suggma, Maccie, Mister Brightside, Cheese Nub, Stiltmole, Citringe, Lampar, Fire Spirit, Crawler, Tremor Wurm, Sprout Spirit, Ricecake, River Spirit, Baby Troll, Woodlin Spirit, Bamboo Spirit, Lantern Spirit, Mama Troll, Ceramic Spirit, Skydoggie Spirit, Royal Egg, Minichief Spirit, Doodlefish, Noble Clam, Demonblub, Coralcave Crab, Coralcave Guardian, Trench Fish, Boomy Mine, Pirate Underling, Eggroll, Kelpfish, Mantaray, Glowfish, Ancientfish, Bronze Champion Ram, Silver Champion Ram, Gold Champion Ram, Rift Stalker, Glimbo, Vanillie, Valenslime, Mechanical Mouse, Lucky Slug, Potluck, Poppy, Wickerlight Spirit, Smoke Devil, Bronze Champion Troll, Silver Champion Troll, Gold Champion Troll, Abacus Frog, Crystal Glunko, Bin Goosey, Magician Grub, Armadillo, Imperial Ogre, Pipsqueak, Verminous, Bronze Champion Earl, Silver Champion Earl, Gold Champion Earl, Guppy
 
 ## Packs (38 owned)
 - Owned: Lava Supporter Pack, New Year Pack, Easter Bundle, Totally Chill Pack, Summer Bundle, Giftmas Bundle, Auto-Loot Pack, Outta This World Pack, Super Hot Fire Pack, Riftwalker Pack, Bloomin' Pet Pack, Island Explorer Pack, Equinox Pack, Calm Serenity Pack, Sacred Methods Pack, Timeless Pack, Ancient Echos Pack, Deathbringer Pack, Windwalker Pack, Arcane Cultist Pack, Fallen Spirits Pet Pack, Storage Ram Pack, Blazing Star Anniversary Pack, Midnight Tide Anniversary Pack, Lush Emerald Anniversary Pack, Eternal Hunter Pack, Gilded Treasure, Lil' Squirrel Pack, Ocean Raider Pack, Piggy Pal, Autumn Breeze Pack, Chonky Seal Pack, Giftmas Bunny Pack, Giftmas Hedgehog Pack, Giftmas Panda Pack, Santa's Little Helper Pack, Crystal Glunko Pack, Armadillo Pack
 - Not owned: Starter Pack, Dungeon Bundle, Eggscellent Pack, Gem Motherlode Pack, Valenslime Day Pack, The Robot Pack, Glimbo Pack, Heavy Armor Pack, Vanillie Pack, Potluck Pack, Eggroll Pack, Wicker Spirit Anniversary Pack, Time Traveler Pack, Beeg Egg Pack, Spooker Pack, Boaring Pack, Coralcave Guardian Pack, Daydreamer Pack, Gelatinous Pack, Alpha Omega Pack, Imperial Power Pack, Pack of Magnificence, Halloween Pack, Cathie's Big Day Pack
 
-## Gem shop upgrades owned (65)
-- Parallel Villagers 5/5; Resource Boost 10/10; Conjuror Pts 12/12; Item Backpack Space 6/6; Storage Chest Space 12/12; Carry Capacity 10/10; Food Slot 2/2; More Storage Space 10/10; Card Presets 5/5; Daily Minigame Plays 1/4; Subclass Swap Token 1/2; Complete Class Redo 1/1; Ancient Card Pack 3/100000; Eternal Card Pack 3/100000; Extra Card Slot 4/4; 4 Star Cardifier 9/100000; Biggy Arcade Balls 2/100000; Tier 3 Keychain 2/100000; Legion Commander Hat 10/1; World 6 Kills Ring 1/2; Legend Tier Ribbon 5/10; Infinity Hammer 1/1; Brimstone Forge Slot 16/16; Ivory Bubble Cauldrons 4/4; Bleach Liquid Cauldrons 4/4; Obol Storage Space 2/12; Sigil Supercharge 10/10; Crystal 3D Printer 1/1; More Sample Spaces 6/6; Burning Bad Books 4/4; Zen Cogs 8/8; Cog Inventory Space 10/20; Tower Building Slots 4/4; Fluorescent Flaggies 6/6; Royal Egg Cap 5/5; Richelin Kitchen 10/10; Console Chip 7/7; Mainframe Jewel 2/2; Souped Up Tube 5/5; Mob Storage 3/12; Fenceyard Space 6/6; New Meal 5/100000; Davey Jones Training 8/8; Chest Sluggo 12/12; Divinity Sparkie 8/8; Golden Sprinkler 4/4; Lava Sprouts 6/6; Snehebatu Link 1/1; Plot Of Land 12/12; Shroom Familiar 6/6; Novelty Jade Coins 7/7; Instagrow Generator 8/8; King Of All Winners 5/5; Gallery Showcases 6/6; More Coral 10/10; Legend Talent Pts 5/5; Super Auto Mode 4/4; Bling Bags 8/8; Professional Papers 10/10; Parallel Villagers The Explorer 1/1; Parallel Villagers The Engineer 1/1; Parallel Villagers The Conjuror 1/1; Parallel Villagers The Measurer 1/1; Parallel Villagers The Librarian 1/1; Dragonic Liquid Cauldron 1/4
+## Gem shop upgrades owned (66)
+- Parallel Villagers 5/5; Resource Boost 10/10; Conjuror Pts 12/12; Item Backpack Space 6/6; Storage Chest Space 12/12; Carry Capacity 10/10; Food Slot 2/2; More Storage Space 10/10; Card Presets 5/5; Daily Minigame Plays 1/4; Subclass Swap Token 1/2; Complete Class Redo 1/1; Ancient Card Pack 3/100000; Eternal Card Pack 3/100000; Extra Card Slot 4/4; 4 Star Cardifier 9/100000; Biggy Arcade Balls 2/100000; Tier 3 Keychain 2/100000; Legion Commander Hat 10/1; Cosmic Time Candy 1/20; World 6 Kills Ring 1/2; Legend Tier Ribbon 5/10; Infinity Hammer 1/1; Brimstone Forge Slot 16/16; Ivory Bubble Cauldrons 4/4; Bleach Liquid Cauldrons 4/4; Obol Storage Space 2/12; Sigil Supercharge 10/10; Crystal 3D Printer 1/1; More Sample Spaces 6/6; Burning Bad Books 4/4; Zen Cogs 8/8; Cog Inventory Space 10/20; Tower Building Slots 4/4; Fluorescent Flaggies 6/6; Royal Egg Cap 5/5; Richelin Kitchen 10/10; Console Chip 7/7; Mainframe Jewel 2/2; Souped Up Tube 5/5; Mob Storage 3/12; Fenceyard Space 6/6; New Meal 5/100000; Davey Jones Training 8/8; Chest Sluggo 12/12; Divinity Sparkie 8/8; Golden Sprinkler 4/4; Lava Sprouts 6/6; Snehebatu Link 1/1; Plot Of Land 12/12; Shroom Familiar 6/6; Novelty Jade Coins 7/7; Instagrow Generator 8/8; King Of All Winners 5/5; Gallery Showcases 6/6; More Coral 10/10; Legend Talent Pts 5/5; Super Auto Mode 4/4; Bling Bags 8/8; Professional Papers 10/10; Parallel Villagers The Explorer 1/1; Parallel Villagers The Engineer 1/1; Parallel Villagers The Conjuror 1/1; Parallel Villagers The Measurer 1/1; Parallel Villagers The Librarian 1/1; Dragonic Liquid Cauldron 1/4
 
 ## Event shop (16 owned)
 - Equinox Enhancement: Get 1.5x faster Bar Fill Rate in Equinox Valley in World 3
@@ -156,12 +103,12 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Smart Eye: Raises the minimum possible Roll by +1 for each failed Roll, up to +$. This resets back to 0 upon a successful Roll. Also +{% Research EXP Gain.
 
 ## Kill-count talents
-- Archlord of the Pirates (Drop Rate and Class EXP): 6209 kills, value 16.89. Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day
-- King of the Remembered (Printer Output): 3518974 kills, value 23.81. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
-- Wormhole Emperor (Damage): 571654 kills, value 6.07. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
+- Archlord of the Pirates (Drop Rate and Class EXP): 13978 kills, value 18.46. Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day
+- King of the Remembered (Printer Output): 3520207 kills, value 23.81. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
+- Wormhole Emperor (Damage): 572066 kills, value 6.07. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
 
 ## Family bonuses (top level of each class, account-wide)
-- Journeyman 904; Maestro 904; Voidwalker 904; Warrior 994; Barbarian 987; Squire 994; Blood Berserker 987; Death Bringer 987; Divine Knight 994; Royal Guardian 994; Archer 1011; Bowman 929; Hunter 1011; Siege Breaker 929; Wind Walker 1011; Beast Master 1011; Mage 1008; Wizard 1008; Shaman 976; Elemental Sorcerer 1008; Bubonic Conjuror 976; Arcane Cultist 976
+- Journeyman 905; Maestro 905; Voidwalker 905; Warrior 994; Barbarian 987; Squire 994; Blood Berserker 987; Death Bringer 987; Divine Knight 994; Royal Guardian 994; Archer 1011; Bowman 954; Hunter 1011; Siege Breaker 954; Wind Walker 1011; Beast Master 1011; Mage 1008; Wizard 1008; Shaman 976; Elemental Sorcerer 1008; Bubonic Conjuror 976; Arcane Cultist 976
 
 ## Divinity blessings
 - Snehebatu None; Arctis None; Nobisect None; Harriep None; Goharut None; Omniphau None; Purrmep None; Flutterbis None; Kattlekruk None; Bagur None
@@ -172,7 +119,7 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 ## Cosmetics with stats
 - Hats on rack: 42
 - Capes on vine: 15; missing: Easter Egg Backpack, Giant Rose, Giant Violet, Giant Starflower, Dragonroll Mantlepiece, Beeg Egg, Bladed Rucksack, Lovely Balloon
-- Gallery multi 1.56x
+- Gallery multi 1.26x
 - Trophies missing: Ultra Unboxer, Megalodon, Idle Skiller, Master of Nothing, Nebula Royal, Baller, Heroic Spirit, Nine Dart Finish, Luckiest Lad
 - Nametags missing: Spring Flowers Nametag, Trash Tuna Nametag, Summer Shovel Nametag, 3rd Anniversary IdleOn Nametag, Lovely Day Nametag, Spectacular 4th Year Nametag, 4th Anniversary IdleOn Nametag, Deadbones Nametag, Treasure Nametag, Tome Expert Nametag, Tome Elite Nametag, Tome Pro Nametag, Tome Master Nametag, Reliquarium Nametag, Sweet Chocolate Nametag, Pot of Gold Nametag, Emerald Nametag, 5th Anniversary IdleOn Nametag, Wonderful 5th Year Nametag, Grand Egg Nametag, All That Glitters Nametag, Singed Nametag, Spooky Scary Nametag
 - How to get each missing one (pack vs in-game): source pass pending (wiki).
