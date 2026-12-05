@@ -1,14 +1,5 @@
-# Buff sources · save 20261204T2110 vs 20261204T2102
+# Buff sources · save 20261205T0355 vs 20261204T2110
 25 stats, 224 sources owned, 188 missing
-
-## Newly unlocked since last save
-- Account wide sources of Drop Rate (+6423.1%): Companions - Crystal Custard:+100% Drop Rate and Class Exp
-- Account wide sources of Drop Rate (+6423.1%): Companions - Mama Troll:+100% Drop Rate and 1.50x Drop Rate Multi
-- Account wide sources of Drop Rate (+6423.1%): Companions - Crystal Glunko:1.50x Damage, 1.40x Class EXP, 1.30x Drop Rate, and 
-- Account wide sources of Drop Rate (+6423.1%): Companions - Mallay:1.30x Drop Rate
-- Sources of Bonus Ballot Multi: Companions - Mashed Potato:+5% Ballot Bonus Multi (World 2 feature)
-- Sources of Bonus Ballot Multi: Companions - Crystal Cuttlefish:+40% Ballot Bonus Multi (World 2 feature)
-- Sources of daily Corals: Companions - Shellslug:1.75x Daily Reef Coral (World 7 feature)
 
 ## Active: Sources of Crystal Spawn Chance  (12 owned / 3 missing)
 - [x] Chocolatey Chip for more Crystal Mobs
@@ -54,7 +45,7 @@
 - [ ] Breeding - Shiny Xylobone: +10/20% Drop Rate 10 -> 20 · Autistacular
 - [ ] Breeding - Shiny Choccie: +5/20% Drop Rate 5 -> 20 · Autistacular
 - [ ] Grey Tome Book: 1.75x higher bonuses from the Tome(1.00 per level: Not scaled by Writhing Grimoire) 75 -> 150 · Autistopher
-- [x] Tome- Red Pages:+220.3% Drop Rate38,770 Total Tome PointsIncreases every 100 points over 8000
+- [x] Tome- Red Pages:+220.3% Drop Rate38,792 Total Tome PointsIncreases every 100 points over 8000
 - [x] Cape Vine - Chains of the Gilded Vaultguard+11.5% Drop Rate MultiPlain Vine: 0.29x
 - [ ] Cape Vine - Lovely Balloon+250% Drop RateNot deposited 0 -> 1 · Autistachio
 - [x] Cape Vine - Molten Cloak+8.62% Drop RatePlain Vine: 0.29x
@@ -277,7 +268,7 @@
 - [ ] Autistopher: Prayer not needed. You may remove if desired. 👍 97.3% -> 90% · Autiszemo
 - [ ] Autistachio: Prayer not needed, not worn. 👍 97.3% -> 90% · Autiszemo
 
-## Sampling: Sources of Printer Output. Grand Total: 36.585 - 219.510x  (9 owned / 5 missing)
+## Sampling: Sources of Printer Output. Grand Total: 36.585 - 219.511x  (9 owned / 5 missing)
 - [x] Blue Dot before your sample = Only 2x from Lab is active
 - [x] Yellow Star = Only 3x from Harriep is active
 - [x] Purple Swirl = 6x total from Lab and Harriep
@@ -365,13 +356,13 @@
 - [x] W5 Taskboard Merit: 28/28%The in-game display is incorrect. Don't @ me.
 - [ ] Neon - Damage N' Cheapener: 48/50% 48 -> 50 · Autistastic
 - [x] Superbit: Atom Redux: 10/10%
-- [ ] Atom Collider building: 15.0/20.0% 150 -> 200 · Autistastic
+- [ ] Atom Collider building: 15.2/20.0% 152 -> 200 · Autistastic
 - [x] Atom Split bubble: 9.94/14%
 - [x] Stamps - Atomic Stamp: +12.92% lower Atom upgrade costs
 - [ ] Death of the Atom Price: All Atoms are +0.0% cheaper to upgrade(1.50 per level after Writhing Grimoire)Require 0 -> 999999 · Autistastic
 - [ ] Nomadic-15: Atomic Cost Crash: All Atoms are +4.00% cheaper to upgrade(1.00 per level) 4 -> 999999 · Autistastic
-- [x] Remaining cost: 43.89%
-- [x] Total discount: 56.11% off
+- [x] Remaining cost: 43.85%
+- [x] Total discount: 56.15% off
 
 ## Breeding: Sources of Shiny Pet Level Rate  (5 owned / 5 missing)
 - [x] Summoning Bonus:16.82x Shiny EXP
@@ -461,7 +452,7 @@
 - [ ] Event Shop - Coolral: Boosts daily gain for the Coral Reef in W7 by 1.30x 0 -> 1 · Autistotle
 - [x] Gem Shop - More Coral (W7): x3.0/x3.0 Daily Corals
 - [ ] You now generate 0% more Daily Coral for the Coral Reef back in W7 town! 0 -> ∞ · Autistachio
-- [x] +2% Daily Reef Coral per Woodular Shrine level above 200Total Bonus: +92% Daily Reef Coral
+- [x] +2% Daily Reef Coral per Woodular Shrine level above 200Total Bonus: +94% Daily Reef Coral
 - [ ] Clam Work: +0% Daily Corals past level 5 2 -> 6 · Autistachio
 - [ ] Killroy - Daily Coral: Permanently boosts daily coral gain by +0%0 purchase 0.00% -> 100% · Autistachio
 - [ ] Stamps - Unlock Corale Stamp 0 -> 1 · Autistopher

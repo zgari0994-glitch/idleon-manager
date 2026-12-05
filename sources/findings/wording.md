@@ -43,7 +43,6 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Greenstacks: Next goal: Potent (2x): Greenstacks: Next goal: Potent Speed Potion (W4 Town) 72% -> 100%
 - Next goal: Red Mushroom (2x): Next goal: Red Mushroom in Birch Enclave (100M remaining) 0% -> 100%
 - Coral Reef: Next goal: (2x): Coral Reef: Next goal: Unlock Carnation Coral: Instantly gives Shells for the Luminous Menagerie! 0 -> 13
-- Sources of Bonus Ballot (2x): Sources of Bonus Ballot Multi: Companions - Mashed Potato:+5% Ballot Bonus Multi (World 2 feature)
 - Drop Rate: Smolderin' Plateau- (2x): Drop Rate: Smolderin' Plateau- Ancient Golem card:+12/28% Total Drop Rate (Passive) (3 -> 7)
 - Exotic Market: 3 buys (1x): Exotic Market: 3 buys left this rotation (None left). Pulse likes Vigouroot Ii.
 - Farming: Next goal: Stronger (1x): Farming: Next goal: Stronger Vines:+246/340% chance for +1 crop when fully grown 123 -> 170
@@ -81,7 +80,7 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Kruk be Bubblin': Kattlekruk (1x): Kruk be Bubblin': Kattlekruk gives +0 more Bubble LVs per day for each of his bu 0 -> 5 (toward Autisticles W7 minis)
 - Sources of Stamp Cost Reduction (1x): Sources of Stamp Cost Reduction · Sigils - Level 1 Envelope Pile: +72/600% 1 -> 5
 - Sailing gold track: Boat (1x): Sailing gold track: Boat 3 (Lv 340 -> 400): buy 2 speed + 0 loot levels now. Gold bars 20.2B; still need 7.13T gold to 400 (plus 912B T1). Next gold boats: 4.
-- Sailing trades next 24h (1x): Sailing trades next 24h (one per 6h): now T16 406M -> 88.9B gold TAKE (you hold less than it asks; take it if the game lets you); +6h T18 406M -> 142B gold TAKE
+- Sailing trades next 24h (1x): Sailing trades next 24h (one per 6h): now T18 406M -> 142B gold TAKE (you hold less than it asks; take it if the game lets you); +6h T18 406M -> 142B gold TAKE 
 - Next goal: Me First (1x): Next goal: Me First Dollar 0 -> 4
 - Next goal: Anyone Minor (1x): Next goal: Anyone Minor Linked to Purrmep 0 -> 1
 - Next goal: Moai HeadGet (1x): Next goal: Moai HeadGet bonuses from all shrines from any map! You must be in same map/worl 6 -> 7
@@ -99,7 +98,7 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Arcade: Next goal: Bonus (1x): Arcade: Next goal: Bonus 0: +22/404 Base Damage 11 -> 101
 - Sources of Sigil Bonus multi. Grand total: 6/ (1x): Sources of Sigil Bonus multi. Grand total: 6/ · Artifact - Chilled Yarn: 6/8x 5 -> 7
 - Buildings: Next goal: Crescent (1x): Buildings: Next goal: Crescent Shrine 102 -> 200
-- Buildings: Next goal: Summereading (1x): Buildings: Next goal: Summereading Shrine 158 -> 200
+- Buildings: Next goal: Summereading (1x): Buildings: Next goal: Summereading Shrine 177 -> 200
 - Buildings: Next goal: Voidinator (1x): Buildings: Next goal: Voidinator 74 -> 240
 - Refinery: Next goal: Rank (1x): Refinery: Next goal: Rank 44 Red Salt: excess  -> 340
 - Refinery: Next goal: Red (1x): Refinery: Next goal: Red Salt 44 -> 8332
@@ -143,10 +142,10 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Next goal: Adds another (1x): Next goal: Adds another shape to your Research Grid! 0 -> 1
 - Your call on the (1x): Your call on the free exalt: Pulse says the vendor shop stamp, AutoReview says Summoner Stone.
 - Greenstacks: Next goal: Collect (1x): Greenstacks: Next goal: Collect 250 Greenstacks 207 -> 250
-- Endangered Greenstacks: Next goal: (1x): Endangered Greenstacks: Next goal: Strange Rock- Stiltzcho: No Stone Unturned 0% -> 100%
+- Endangered Greenstacks: Next goal: (1x): Endangered Greenstacks: Next goal: Casual Confidante- Goldric: Only Winners have Portraits 0% -> 100%
 - Event Shop: Next goal: (1x): Event Shop: Next goal: Golden Tome: Adds a new DMG Multi bonus type to the Tome in World 4 8 -> 35
 - Bonus Ballot: Next goal: (1x): Bonus Ballot: Next goal: Equinox: Voter Rights: +0/44% Ballot Bonus 0 -> 44
-- Meritocracy: Next goal: Multiplies (1x): Meritocracy: Next goal: Multiplies your Total Damage dealt to monsters by 3x  -> 21%
+- Meritocracy: Next goal: Multiplies (1x): Meritocracy: Next goal: Multiplies your Total Damage dealt to monsters by 3x  -> 22%
 - Amber buys in sourced (1x): Amber buys in sourced order (you have 47.2Q amber): Overpow Technique 1 -> 2: 106B amber (can buy). Griffy (Apr 2026): POW upgrades first | Depthing the POW 242
 - Next goal: Lunarheim:+30 Max (1x): Next goal: Lunarheim:+30 Max LV for Cooking Meals! +1 Super Talent PTS! +2 Gallery Slots! 0 -> 1
 - Next goal: Level 128 (1x): Next goal: Level 128 11.3% -> 100%
@@ -163,13 +162,13 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Next goal: Skill 160 (1x): Next goal: Skill 160 -> 180
 - Next goal: Skill 0 (1x): Next goal: Skill 0 -> 1
 - Buy Wicked Smart first: (1x): Buy Wicked Smart first: 417 -> 497. Autistronaut has the coins for about 3 levels.
-- Then Kitchen Dream-mare 327 (1x): Then Kitchen Dream-mare 327 -> 438.
+- Then Kitchen Dream-mare 339 (1x): Then Kitchen Dream-mare 339 -> 438.
 - Then Teh TOM 267 (1x): Then Teh TOM 267 -> 352.
 - Then Cooking Knowledge 443 (1x): Then Cooking Knowledge 443 -> 500.
 - Then Go Go Bubba (1x): Then Go Go Bubba the Seal 251 -> 345.
 - Then Mega Bits 250 (1x): Then Mega Bits 250 -> 300.
 - Next goal: Wicked Smart (1x): Next goal: Wicked Smart 417 -> 497
-- Next goal: Kitchen Dream-mare (1x): Next goal: Kitchen Dream-mare 327 -> 532
+- Next goal: Kitchen Dream-mare (1x): Next goal: Kitchen Dream-mare 339 -> 532
 - AutoReview wants: Equinox Symbols (1x): AutoReview wants: Equinox Symbols 0 -> 23, Metal Detector 0 -> 20, Slow Roast Wiz 11 -> 25, Faux Jewels 0 -> 35, Matching Scims 36 -> 57, Voter Rights 0 -> 44, 
 - Next goal: Complete all (1x): Next goal: Complete all 76 possible Dreams 31 -> 76
 - Next goal: Equinox Symbols (1x): Next goal: Equinox Symbols 0 -> 23
@@ -189,7 +188,6 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Autistachio- Kill 1M Crabcakes (1x): Autistachio- Kill 1M Crabcakes for W2 Weekly Boss (26.04K -> 1000K)
 - Autistachio- Kill 1M Dedotated (1x): Autistachio- Kill 1M Dedotated Rams for W2 Weekly Boss (261.58K -> 1000K)
 - Autistachio- Kill 1M Choccies (1x): Autistachio- Kill 1M Choccies for W2 Weekly Boss (192.22K -> 1000K)
-- Account wide sources of (1x): Account wide sources of Drop Rate (+6423.1%): Companions - Mama Troll:+100% Drop Rate and 1.50x Drop Rate Multi
 - Prayers: Beefy For Real (1x): Prayers: Beefy For Real (29 -> 40)
 - Smithing: Hard Resources- Godshard (1x): Smithing: Hard Resources- Godshard Ore card:+150/210% Forge Cap and SPD (Passive) (5 -> 7)
 - Smithing: Stamps - Forge (1x): Smithing: Stamps - Forge Stamp: +41% Forge Capacity (130 -> 240)

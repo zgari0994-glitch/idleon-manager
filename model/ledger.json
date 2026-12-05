@@ -29,7 +29,7 @@
    "target": 100,
    "coins": 5881240195196,
    "material": "Golden Nomwich",
-   "owned": 2912588,
+   "owned": 3301626,
    "next_raise": 445773.00044028956,
    "total_mat": 10506509.91819525
   },
@@ -111,28 +111,29 @@
    "total_mat": 183679.3107411254
   }
  ],
- "stamp": "20261204T2110",
- "vs": "20261204T2102",
- "hours": 0.1338888888888889,
+ "stamp": "20261205T0355",
+ "vs": "20261204T2110",
+ "hours": 6.759913266698519,
  "watch": [
   {
    "item": "Tangled Cords",
    "owned": 13246102,
-   "rate_hr": null,
+   "rate_hr": 0.0,
    "owner": "Autistocat",
    "why": "Dream of Ironfish 68 -> 70 (exact cost: check bubble cost)"
   },
   {
    "item": "Void Bar",
-   "owned": 43003412,
-   "rate_hr": null,
+   "owned": 42941652,
+   "rate_hr": -9136.21189553561,
    "owner": "Autistastic",
-   "why": "ran out before (Zack); construction/printer use"
+   "why": "ran out before (Zack); construction/printer use",
+   "runout_days": 195.8399739912234
   },
   {
    "item": "Copper Bar",
    "owned": 60569952,
-   "rate_hr": null,
+   "rate_hr": 0.0,
    "owner": "Autistocat",
    "why": "Barium Mixture 12 -> 13 needs 1B Copper Bars (Toolbox map finding)",
    "target": 1000000000,
@@ -141,5 +142,24 @@
    "flag": "no net income: change producer"
   }
  ],
- "runout": []
+ "runout": [
+  {
+   "item": "Gold Bar",
+   "owned": 15348116,
+   "rate_hr": -1065398.2848388515,
+   "runout_days": 0.6002495427614308
+  },
+  {
+   "item": "Empty Oyster Shell",
+   "owned": 1050000000,
+   "rate_hr": -49935297.78894048,
+   "runout_days": 0.8761337558237136
+  },
+  {
+   "item": "Frigid Soul",
+   "owned": 465500,
+   "rate_hr": -9136.21189553561,
+   "runout_days": 2.122962290619711
+  }
+ ]
 }

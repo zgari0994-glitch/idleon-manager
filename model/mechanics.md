@@ -1,4 +1,4 @@
-# Mechanics layer · game save 2026-12-04 04:10 PM ET
+# Mechanics layer · game save 2026-12-04 10:55 PM ET
 
 Rule-changers and account-wide buffs you own. Facts from the save; sources for missing items added separately.
 
@@ -153,12 +153,13 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Polymer Refinery: Unlocks a new tab in the Refinery, POLYMERIZATION! Also, +{% faster refinery cycles for ALL tabs!
 - Pts Every Ten: Get +| extra Research PTS every 10 Research LVs! Also, +{% Research EXP Gain!
 - Sharp Eye: Increase the max possible Roll while searching for new observations by +|, and +{% Research EXP gain!
+- Holding Onto You: Twists the Kaleidoscope behind both of your eyes, increasing their effect by +{%
 - Smart Eye: Raises the minimum possible Roll by +1 for each failed Roll, up to +$. This resets back to 0 upon a successful Roll. Also +{% Research EXP Gain.
 
 ## Kill-count talents
 - Archlord of the Pirates (Drop Rate and Class EXP): 13978 kills, value 18.46. Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day
-- King of the Remembered (Printer Output): 3520207 kills, value 23.81. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
-- Wormhole Emperor (Damage): 572066 kills, value 6.07. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
+- King of the Remembered (Printer Output): 3521109 kills, value 23.81. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
+- Wormhole Emperor (Damage): 632156 kills, value 6.12. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
 
 ## Family bonuses (top level of each class, account-wide)
 - Journeyman 905; Maestro 905; Voidwalker 905; Warrior 994; Barbarian 987; Squire 994; Blood Berserker 987; Death Bringer 987; Divine Knight 994; Royal Guardian 994; Archer 1011; Bowman 954; Hunter 1011; Siege Breaker 954; Wind Walker 1011; Beast Master 1011; Mage 1008; Wizard 1008; Shaman 976; Elemental Sorcerer 1008; Bubonic Conjuror 976; Arcane Cultist 976
