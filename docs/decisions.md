@@ -192,3 +192,9 @@ Full dated history of Zack's IdleOn decisions, copied verbatim from Claude's mem
 - in_rotation = Toolbox active flag (my read: shop rotation, only those buyable now). Level 0 rows stay rows.
 - Result on 20261205T1917: 78 rows, 25 move a stat, 53 no stat effect. Arcade alone 32s on 2 cores (adds well under the 5 min pull budget).
 - 2026-12-05 (Thread 60): Queue item 23 Salt Lick adapter in run-upgrades.mjs (runner e07f172). Rows from tb_parsed account.saltLick, order checked vs corgan SaltLicks desc. Next cost from Toolbox pages/account/world-3/salt-lick.jsx calcBonusCost = floor(baseCost * increment^level); each row a different salt so cost null (raw gain ranked) with next_cost, owned, affordable. get/set saltLickData[idx]. His save 20261205T1917: 3 open rows (Refinery speed 80/100, Damage 195/250, Cooking mastery 37/100), 8 maxed, 0 locked; all 3 affordable. ~6s alone.
+
+## 2026-12-05 Thread 61: Sigils adapter (queue item 24), runner 5b9db30
+- Level = cauldronP2WData[4][1+2i], tiers per corgan sigilBonus: -1 locked, 0 unlocked, 1 boosted, 2 jade, 3 ethereal, 4 eclectic. Progress, next cost, charge rate, assigned chars from Toolbox parser (alchemy.p2w.sigils).
+- Cost = nextCost - progress (sigil charge; same for every sigil, so gain per charge ranks). hours_one_char = cost / Toolbox sigilSpeed (641/hr; Trove chargeRate 2564 = 4 chars x 641 confirms per-char). Toolbox nextCost null = no next tier open -> maxed_for_now, not scored.
+- His save 20261205T1917: Pea Pod jade (next not open), Pipe Gauge + Trove boosted, 20 sigils at base tier (first 4 boosts each under 0.5 char-hours), 0 ethereal/eclectic. Only Trove charging (Cat, Ticles, Naut, Topher). Zack's "maxed at red" remark = context only, not checked against a color (data shows tiers, not colors).
+- 12 sigils move no scored stat (effects outside the stat list: sailing chests, divinity, etc.). ~32s on 2 cores alone.
