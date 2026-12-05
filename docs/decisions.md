@@ -198,3 +198,9 @@ Full dated history of Zack's IdleOn decisions, copied verbatim from Claude's mem
 - Cost = nextCost - progress (sigil charge; same for every sigil, so gain per charge ranks). hours_one_char = cost / Toolbox sigilSpeed (641/hr; Trove chargeRate 2564 = 4 chars x 641 confirms per-char). Toolbox nextCost null = no next tier open -> maxed_for_now, not scored.
 - His save 20261205T1917: Pea Pod jade (next not open), Pipe Gauge + Trove boosted, 20 sigils at base tier (first 4 boosts each under 0.5 char-hours), 0 ethereal/eclectic. Only Trove charging (Cat, Ticles, Naut, Topher). Zack's "maxed at red" remark = context only, not checked against a color (data shows tiers, not colors).
 - 12 sigils move no scored stat (effects outside the stat list: sailing chests, divinity, etc.). ~32s on 2 cores alone.
+
+## 2026-12-05 Thread 62: queue item 25 Atom Collider adapter (runner 2bcc40a)
+- Adapter atom_collider in run-upgrades.mjs: levels = his atomsData[i]; next cost = Toolbox "cost" (this level -> next, cost divisor already applied; checked: Helium lv8 = (x1+x3) x x2^8 x 0.364 = 364M); locked/maxed from Toolbox; name checked vs his AtomInfo.
+- One currency (particles) -> ranked by gain per particle; affordable flag vs particles owned.
+- Neon (#9) cost cut shown only as raw cost change (divisor 1+sum/100, +1 Neon = +1): -0.363% every atom cost, 9.5M particles off next level of the 11 open rows. Not counted as stat gain (queue rule).
+- His save: Neon +1 damage only +0.0003% in his descriptor, Fluoride moves no Cooking stat: values unverified vs in-game (PLAN 3.5), raw output kept.
