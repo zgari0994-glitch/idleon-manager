@@ -3,10 +3,10 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 55, 2026-12-05. Runner head a10c684, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
-- Done: queue item 18 (bubbles + vials adapters). PLAN.md trimmed to rules only; queue + handoff moved here (A: Zack, Thread 55, "1+2").
+Thread 56, 2026-12-05. Runner head 609bde4, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
+- Done: queue item 19 (Post Office adapter; engine now supports per-character adapters).
 - Half done: none.
-- Next: queue item 19, Post Office adapter.
+- Next: queue item 20, Prayers adapter (per-character, reuse perChar).
 - Open [?]: none. Tabled: brother Research guard.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
@@ -31,7 +31,7 @@ One numbered list, each item DONE or TODO. Every thread takes the first TODO, wo
 16. DONE (T53, manager 9b2b1d6): Tier B expanded into 17-54; Toolbox parse layer already exists.
 17. DONE (T54, runner 025d9b2, manager c4b75fb): Upgrade-order engine (run-upgrades.mjs, ADAPTERS list/get/set, group testing, +1 re-score per character per stat, ranked by gain per cost, no pick) + Stamps. In cogs.yml.
 18. DONE (T55, runner a10c684, manager b8ae37e): Bubbles (his bubbleUpgradeCosts; cauldronInfoData[8] filled from Toolbox for his call only) + Vials (random roll, cost null). Ranked by raw gain, costs beside it. Engine total 189s, timeout 900.
-19. TODO: Post Office adapter (postOfficeData).
+19. DONE (T56, runner 609bde4): Post Office (per-character adapter support added; cost 1 box point, unspent points beside it). ~7s.
 20. TODO: Prayers adapter (prayersPerCharData; curse side shown as raw negative gains).
 21. TODO: Star Signs adapter (starSignData; equip slots, not levels: treat as swap like stat engine, my read).
 22. TODO: Arcade adapter.
@@ -70,7 +70,7 @@ One numbered list, each item DONE or TODO. Every thread takes the first TODO, wo
 
 ## How to build
 - System item: runner hook on (git config core.hooksPath .githooks), scout his calc page + workers, on-load defaults, every tab, buttons at defaults, no pick, local run on latest save, cogs.yml step with YAML validated, decisions.md line, queue mark.
-- Engine adapter (19-48): read the system from tb_parsed (levels, max, next cost, currency); prefer his own cost code if it exists (bubbles: bubbleUpgradeCosts); find where corgan's descriptors read it (js/save/data.js export or saveData key); add to ADAPTERS in run-upgrades.mjs (list / get / set); local run (UP_SYSTEMS=<name>, UP_CHARS=0 for a quick check); watch total runtime vs the ~5 min bar (189s now, ~110s headroom; tell Zack before going over); decisions.md line; queue mark.
+- Engine adapter (19-48): read the system from tb_parsed (levels, max, next cost, currency); prefer his own cost code if it exists (bubbles: bubbleUpgradeCosts); find where corgan's descriptors read it (js/save/data.js export or saveData key); add to ADAPTERS in run-upgrades.mjs (list / get / set); local run (UP_SYSTEMS=<name>, UP_CHARS=0 for a quick check); watch total runtime vs the ~5 min bar (~196s now, ~100s headroom; tell Zack before going over); decisions.md line; queue mark.
 
 ## Zack-only (in game, not queue)
 - Sneak gear swap check (twin 6 Lotus Flower 326 -> Black Belt 85, proven=false).
