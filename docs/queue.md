@@ -1,0 +1,84 @@
+# Build queue + Last handoff (moved from PLAN.md section 4, Thread 55, A: Zack "1+2")
+
+Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
+
+## Last handoff
+Thread 55, 2026-12-05. Runner head a10c684, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
+- Done: queue item 18 (bubbles + vials adapters). PLAN.md trimmed to rules only; queue + handoff moved here (A: Zack, Thread 55, "1+2").
+- Half done: none.
+- Next: queue item 19, Post Office adapter.
+- Open [?]: none. Tabled: brother Research guard.
+
+## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
+One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.
+
+## Queue
+1. DONE (T42, runner fa7251f, manager 9a846e5): Zemo/Cat/Tacular sim = his Forms toggle on Auto; form classes also run Forms Off in Statues + 3 Clamworks sim buttons, both kept (A: Zack T42 "run both side by side").
+2. DONE (T43, runner 9141d13 + a9a84ce, manager 6b6f107): Clamworks buttons on every character on first pull, then saved best only (state/clamworks-best.json; best = highest pearls/hr across both modes). Delete state file to redo.
+3. DONE (T43, runner 1f7c312, manager 1bca1c5): Research free_points = points that can't raise EXP (his meaning); relabeled.
+4. DONE (T44, runner b1c4f92, manager c69afb6): 0s push failures = invalid YAML; runner pre-commit hook (git config core.hooksPath .githooks).
+5. DONE (T44, runner c4ba227, manager 284e040): Cglunko. Cove locked on all 11; Grow DR untested until it unlocks.
+6. DONE (T45, runner 82f2ba4, manager 03929ca): Opal.
+7. DONE (T45, runner be58250, manager cc2e599): Prisma, all 4 tabs, ~8 min, ~7 MB. Known his-code row error: Quicc "Cuz I Catch Em All".
+8. DONE (T45, runner b7e18e5, manager eb9cb23): Monument.
+9. DONE (T45, runner 5c0d40e, manager 609bc90): Glimbo (Run until affordable = first material only; all >8 min).
+10. DONE (T46, runner 49213d0, manager 7a2eec0): Minehead.
+11. DONE (T46, runner 8e5a0f0, manager 679fe19): Fishing.
+12. DONE (T47, runner b5a326d, manager 1d30211): Coin multi.
+13. DONE (T48, runner 8125d35, manager 5124266): Pickle (DPS stand-in = my read).
+14. DONE (T48, manager 2f55e92): Batch pass on 20261205T1917, chain 31m22s, all clean.
+15. DONE (T49-52, last runner 658041f, manager 9e77b7f): Stat engine (Idleoneer Stat Optimizer rebuild). ON DEMAND ONLY, never in the pull (A: Zack T49). Dispatch: gh api -X POST repos/zgari0994-glitch/idleon-runner/actions/workflows/statengine.yml/dispatches -f ref=main -f 'inputs[char]=Zemo' -f 'inputs[stat]=kills'. Talents respec shown only past 5% bar (SE_TALENT_BAR). Validation vs Idleoneer = Zack by hand.
+16. DONE (T53, manager 9b2b1d6): Tier B expanded into 17-54; Toolbox parse layer already exists.
+17. DONE (T54, runner 025d9b2, manager c4b75fb): Upgrade-order engine (run-upgrades.mjs, ADAPTERS list/get/set, group testing, +1 re-score per character per stat, ranked by gain per cost, no pick) + Stamps. In cogs.yml.
+18. DONE (T55, runner a10c684, manager b8ae37e): Bubbles (his bubbleUpgradeCosts; cauldronInfoData[8] filled from Toolbox for his call only) + Vials (random roll, cost null). Ranked by raw gain, costs beside it. Engine total 189s, timeout 900.
+19. TODO: Post Office adapter (postOfficeData).
+20. TODO: Prayers adapter (prayersPerCharData; curse side shown as raw negative gains).
+21. TODO: Star Signs adapter (starSignData; equip slots, not levels: treat as swap like stat engine, my read).
+22. TODO: Arcade adapter.
+23. TODO: Salt Lick adapter.
+24. TODO: Sigils adapter (red tier check vs Zack's "maxed at red" remark = context only).
+25. TODO: Atom Collider adapter (purchase order; Neon cost cut shown as raw cost change, not stat gain).
+26. TODO: Anvil adapter.
+27. TODO: Forge adapter.
+28. TODO: Bribes adapter.
+29. TODO: Hat Rack adapter.
+30. TODO: Obols BIS: check stat engine item 15 already covers it (personal board); if so mark DONE with no build, family board flagged.
+31. TODO: Equinox adapter.
+32. TODO: Cape Vine adapter.
+33. TODO: Tome adapter (points per line, not purchasable: show current vs next threshold per line, my read).
+34. TODO: Gallery adapter.
+35. TODO: Menagerie adapter.
+36. TODO: Zenith Market adapter.
+37. TODO: Legend Talents adapter.
+38. TODO: Emperor adapter.
+39. TODO: Beanstalk adapter.
+40. TODO: Gaming adapter.
+41. TODO: Summoning upgrades adapter.
+42. TODO: Islands adapter.
+43. TODO: Tesseract adapter.
+44. TODO: Grimoire adapter.
+45. TODO: Compass adapter.
+46. TODO: 3D Printer best sample method (not upgrade order: rank sample options per character from the save; Toolbox printer logic cross-check).
+47. TODO: Death Note (kills to next tier / eclipse per monster from the save, raw list, no pick).
+48. TODO: Owl / Kangaroo / Bubba clickers (upgrade order through the engine where they move a descriptor, else cost list).
+49. TODO: Tier C Breeding (shiny / breedability priority plan, Toolbox breeding + corgan breeding).
+50. TODO: Tier C Refinery global flow (salts never fill or stall, Toolbox refinery).
+51. TODO: Tier C Cards (best character + location per card, Toolbox cards/cardMath + corgan cards).
+52. TODO: Tier C Summoning battle plan (Toolbox + corgan summoning).
+53. TODO: Tier C Traps (best trap/critter loop, Toolbox + corgan trapping).
+54. TODO: Tier C Lab (tracked only, Zack: no help needed) + batch pass on one pull for everything built since item 14.
+
+## How to build
+- System item: runner hook on (git config core.hooksPath .githooks), scout his calc page + workers, on-load defaults, every tab, buttons at defaults, no pick, local run on latest save, cogs.yml step with YAML validated, decisions.md line, queue mark.
+- Engine adapter (19-48): read the system from tb_parsed (levels, max, next cost, currency); prefer his own cost code if it exists (bubbles: bubbleUpgradeCosts); find where corgan's descriptors read it (js/save/data.js export or saveData key); add to ADAPTERS in run-upgrades.mjs (list / get / set); local run (UP_SYSTEMS=<name>, UP_CHARS=0 for a quick check); watch total runtime vs the ~5 min bar (189s now, ~110s headroom; tell Zack before going over); decisions.md line; queue mark.
+
+## Zack-only (in game, not queue)
+- Sneak gear swap check (twin 6 Lotus Flower 326 -> Black Belt 85, proven=false).
+- Killroy sim vs KRbest waits for a week with an eligible unused encounter.
+
+## Open items (not queue work)
+- Brother cog plan crashes inside corgan's code (workaround only).
+- Research runtime with unspent grid points unknown.
+- Brother Research guard: TABLED, decide when we reach brother's Research.
+- Pull chain ~24 min + engine ~3 min on later pulls (60 min job limit). Don't add >5 min without telling Zack.
+- results size: prisma ~7 MB, afk 1.5 MB, upgrades ~1.3 MB, dropdmg 1.2 MB, fishing 1.1 MB per pull. Check repo growth at the batch pass.

@@ -2,7 +2,7 @@
 Lean core. Details live in docs/ and are opened ONLY when a task needs them.
 
 ## Plan of record: Project doc claude/PLAN.md
-Read it whole at the start of every thread, Last handoff block first, and confirm in one line. Locked sections are law and change only on Zack's say-so. PLAN.md is the only plan source: if anything here, in docs/ or in old Project docs (Rebuild-Plan, Optimizer-Map, Optimizer-Inventory) conflicts with it, PLAN.md wins. Overwrite its Last handoff block at the end of every thread.
+Read it whole at the start of every thread (it is rules only, ~10 KB), then docs/queue.md (Last handoff first, then the Build queue), and confirm in one line. Locked sections are law and change only on Zack's say-so. PLAN.md + docs/queue.md are the only plan source: if anything else here, in docs/ or in old Project docs (Rebuild-Plan, Optimizer-Map, Optimizer-Inventory) conflicts, they win. At the end of every thread, patch docs/queue.md in place (queue marks + Last handoff); rewrite PLAN.md only when a locked rule changes (Thread 55, A: Zack "1+2").
 
 ## Zack's goals (brain/goals.yaml)
 Only Zack adds, removes, or turns goals on/off. Inactive goals affect nothing. An active goal = a temporary target for that system; its optimizer still finds the most efficient way there, and the card shows roughly what it costs vs the optimizer's own path. Not wired into the pipeline yet.
