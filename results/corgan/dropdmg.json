@@ -1,32 +1,32 @@
 {
  "account": "zack",
- "snapshot": "20261205T0355",
- "save_utc": "2026-12-05T03:55:52.287080+00:00",
+ "snapshot": "20261205T1917",
+ "save_utc": "2026-12-05T19:17:56.343000+00:00",
  "corgan_commit": "17adcff64e3e2422cb865a38a61555d13921651f",
  "corgan_fallback": false,
- "ran_utc": "2026-12-05T04:33:22.886Z",
- "seconds": 0.798,
+ "ran_utc": "2026-12-05T19:28:46.438Z",
+ "seconds": 0.454,
  "map_rule": "current map per character (page default)",
  "characters": [
   {
    "idx": 0,
    "name": "Autiszemo",
    "class": "DEATH BRINGER",
-   "map": 1,
-   "map_name": "Spore Meadows",
+   "map": 317,
+   "map_name": "Pirate Upper Deck",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 559.768,
+    "total_x": 608.768,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 559.768,
+     "val": 608.768,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 4911.38,
+       "val": 5136.38,
        "fmt": "+",
        "children": [
         {
@@ -215,6 +215,30 @@
          ]
         },
         {
+         "name": "Grimoire: Skull of Major Droprate",
+         "val": 225,
+         "fmt": "+",
+         "note": "grimoire 44",
+         "children": [
+          {
+           "name": "Level",
+           "val": 150,
+           "fmt": "raw"
+          },
+          {
+           "name": "Grimoire: Writhing Grimoire",
+           "val": 1.5,
+           "fmt": "x",
+           "note": "Level 50"
+          },
+          {
+           "name": "Per Level",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Vault: Drops for Days",
          "val": 76.5,
          "fmt": "+",
@@ -269,7 +293,7 @@
          "children": [
           {
            "name": "Emperor Kills",
-           "val": 82,
+           "val": 86,
            "fmt": "raw"
           },
           {
@@ -564,11 +588,6 @@
          ]
         },
         {
-         "name": "Grimoire: Skull of Major Droprate",
-         "val": 0,
-         "note": "grimoire 44"
-        },
-        {
          "name": "Measurement: Drop Rate",
          "val": 0,
          "note": "hole:meas15"
@@ -653,7 +672,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2689.13,
+       "val": 2751.7,
        "fmt": "+",
        "children": [
         {
@@ -1537,24 +1556,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 220.321,
+         "val": 220.824,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 38793,
+           "val": 38897,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 307,
+           "val": 308,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 110.161,
+           "val": 110.412,
            "fmt": "raw"
           },
           {
@@ -1747,6 +1766,38 @@
            "name": "Owned",
            "val": 1,
            "fmt": "raw"
+          }
+         ]
+        },
+        {
+         "name": "Talent: Boss Battle Spillover",
+         "val": 57.0652,
+         "fmt": "+",
+         "children": [
+          {
+           "name": "Base Level",
+           "val": 84,
+           "fmt": "raw"
+          },
+          {
+           "name": "Effective Level",
+           "val": 84,
+           "fmt": "raw"
+          },
+          {
+           "name": "Per Skull",
+           "val": 11.413,
+           "fmt": "raw"
+          },
+          {
+           "name": "Skulls Beaten",
+           "val": 5,
+           "fmt": "raw"
+          },
+          {
+           "name": "Bonus Levels",
+           "val": 0,
+           "fmt": "+"
           }
          ]
         },
@@ -2056,6 +2107,24 @@
          ]
         },
         {
+         "name": "Dream: Faux Jewels",
+         "val": 5,
+         "fmt": "+",
+         "note": "dream 10",
+         "children": [
+          {
+           "name": "Per Level",
+           "val": 5,
+           "fmt": "raw"
+          },
+          {
+           "name": "Dream Upgrade Level",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Talent: Robbinghood",
          "val": 0
         },
@@ -2093,28 +2162,6 @@
          "fmt": "+"
         },
         {
-         "name": "Talent: Boss Battle Spillover",
-         "val": 0
-        },
-        {
-         "name": "Dream: Faux Jewels",
-         "val": 0,
-         "fmt": "+",
-         "note": "dream 10",
-         "children": [
-          {
-           "name": "Per Level",
-           "val": 5,
-           "fmt": "raw"
-          },
-          {
-           "name": "Dream Upgrade Level",
-           "val": 0,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Grid: N4 Divine Design",
          "val": 0
         }
@@ -2122,13 +2169,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 78.107,
+       "val": 80.9827,
        "fmt": "x",
-       "note": "(1.10 + 7600.5/100 + 1)"
+       "note": "(1.10 + 7888.1/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 7.16669,
+       "val": 7.51726,
        "fmt": "x",
        "children": [
         {
@@ -2321,7 +2368,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.1952,
+         "val": 5.20096,
          "fmt": "+"
         },
         {
@@ -2566,6 +2613,38 @@
          ]
         },
         {
+         "name": "RoG 48 + Jelly Reward 14",
+         "val": 1.05,
+         "fmt": "x",
+         "note": "1 + (RoG 48 + Jelly 14) / 100",
+         "children": [
+          {
+           "name": "Jelly Reward 14",
+           "val": 5,
+           "fmt": "+",
+           "note": "Gold Bangle"
+          },
+          {
+           "name": "Ring of Glory: Drop Rate",
+           "val": 0,
+           "fmt": "+",
+           "children": [
+            {
+             "name": "Unique Sushi Found",
+             "val": 25,
+             "fmt": "raw"
+            },
+            {
+             "name": "Bonus Value",
+             "val": 10,
+             "fmt": "raw",
+             "note": "Locked (need 49)"
+            }
+           ]
+          }
+         ]
+        },
+        {
          "name": "Companion 50 Multiplier",
          "val": 1.01,
          "fmt": "x",
@@ -2596,38 +2675,6 @@
          ]
         },
         {
-         "name": "RoG 48 + Jelly Reward 14",
-         "val": 1,
-         "fmt": "x",
-         "note": "1 + (RoG 48 + Jelly 14) / 100",
-         "children": [
-          {
-           "name": "Ring of Glory: Drop Rate",
-           "val": 0,
-           "fmt": "+",
-           "children": [
-            {
-             "name": "Unique Sushi Found",
-             "val": 25,
-             "fmt": "raw"
-            },
-            {
-             "name": "Bonus Value",
-             "val": 10,
-             "fmt": "raw",
-             "note": "Locked (need 49)"
-            }
-           ]
-          },
-          {
-           "name": "Jelly Reward 14",
-           "val": 0,
-           "fmt": "+",
-           "note": "Gold Bangle"
-          }
-         ]
-        },
-        {
          "name": "Ola: Sneaking Mastery",
          "val": 0.3,
          "fmt": "+",
@@ -2651,7 +2698,7 @@
         },
         {
          "name": "Arcane Map Bonus",
-         "val": 0.009,
+         "val": 0,
          "fmt": "+",
          "note": "arcane map",
          "children": [
@@ -2662,17 +2709,17 @@
           },
           {
            "name": "Map Kills",
-           "val": 9,
+           "val": 0,
            "fmt": "raw"
           },
           {
            "name": "Raw Bonus",
-           "val": 0.009,
+           "val": 0,
            "fmt": "+"
           },
           {
            "name": "Capped Bonus",
-           "val": 0.009,
+           "val": 0,
            "fmt": "+"
           }
          ]
@@ -2756,18 +2803,18 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10188,
+       "val": 1.1019,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.787059,
+       "val": 0.787069,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 173536,
+         "val": 173713,
          "fmt": "full"
         },
         {
@@ -2964,23 +3011,23 @@
         },
         {
          "name": "Top Level",
-         "val": 2853.34,
+         "val": 3005.21,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 2538.34,
+           "val": 2690.21,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1170,
+             "val": 1240,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1170,
+             "val": 1240,
              "fmt": "raw"
             },
             {
@@ -3751,17 +3798,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 27.0196,
+         "val": 27.0236,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 2534.1,
+           "val": 2534.5,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 1877.89,
+             "val": 1878.29,
              "fmt": "raw"
             },
             {
@@ -4241,9 +4288,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.787059,
+         "val": 0.787069,
          "fmt": "raw",
-         "note": "(173536-1000)/(173536+2500)*0.5+0.297"
+         "note": "(173713-1000)/(173713+2500)*0.5+0.297"
         }
        ]
       },
@@ -4265,47 +4312,47 @@
     }
    },
    "damage": {
-    "max": 5.3111e+24,
-    "min": 2.53763e+24,
+    "max": 5.35095e+24,
+    "min": 2.55667e+24,
     "mastery_pct": 47.7798,
     "mastery_cap_pct": 80,
-    "base": 564087,
-    "pct_mult": 2894970,
+    "base": 564179,
+    "pct_mult": 2897520,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 5.3111e+24,
+     "val": 5.35095e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 5.3111e+24,
+       "val": 5.35095e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 2.53763e+24,
+       "val": 2.55667e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 3252330000000,
+       "val": 3273310000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 2894970,
+       "val": 2897520,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 2425640,
+       "val": 2432660,
        "fmt": "raw",
-       "note": "raw=601520"
+       "note": "raw=603261"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 564087,
+       "val": 564179,
        "fmt": "raw"
       },
       {
@@ -4344,21 +4391,21 @@
    "idx": 1,
    "name": "Autistocat",
    "class": "ARCANE CULTIST",
-   "map": 1,
-   "map_name": "Spore Meadows",
+   "map": 317,
+   "map_name": "Pirate Upper Deck",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 560.23,
+    "total_x": 606.8,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 560.23,
+     "val": 606.8,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 4911.38,
+       "val": 5136.38,
        "fmt": "+",
        "children": [
         {
@@ -4547,6 +4594,30 @@
          ]
         },
         {
+         "name": "Grimoire: Skull of Major Droprate",
+         "val": 225,
+         "fmt": "+",
+         "note": "grimoire 44",
+         "children": [
+          {
+           "name": "Level",
+           "val": 150,
+           "fmt": "raw"
+          },
+          {
+           "name": "Grimoire: Writhing Grimoire",
+           "val": 1.5,
+           "fmt": "x",
+           "note": "Level 50"
+          },
+          {
+           "name": "Per Level",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Vault: Drops for Days",
          "val": 76.5,
          "fmt": "+",
@@ -4601,7 +4672,7 @@
          "children": [
           {
            "name": "Emperor Kills",
-           "val": 82,
+           "val": 86,
            "fmt": "raw"
           },
           {
@@ -4896,11 +4967,6 @@
          ]
         },
         {
-         "name": "Grimoire: Skull of Major Droprate",
-         "val": 0,
-         "note": "grimoire 44"
-        },
-        {
          "name": "Measurement: Drop Rate",
          "val": 0,
          "note": "hole:meas15"
@@ -4985,12 +5051,12 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2585.58,
+       "val": 2611.09,
        "fmt": "+",
        "children": [
         {
          "name": "Combined Item Sources: DROP RATE",
-         "val": 1093.38,
+         "val": 1113.38,
          "fmt": "+",
          "children": [
           {
@@ -5751,7 +5817,7 @@
           },
           {
            "name": "Equipment Bonuses",
-           "val": 140,
+           "val": 160,
            "fmt": "+",
            "note": "equipment 2",
            "children": [
@@ -5778,6 +5844,12 @@
              "val": 25,
              "fmt": "+",
              "note": "R0 saveData0"
+            },
+            {
+             "name": "Magnifique Godcaster",
+             "val": 20,
+             "fmt": "+",
+             "note": "R0 saveData1"
             }
            ]
           },
@@ -5899,24 +5971,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 220.321,
+         "val": 220.824,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 38793,
+           "val": 38897,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 307,
+           "val": 308,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 110.161,
+           "val": 110.412,
            "fmt": "raw"
           },
           {
@@ -6391,6 +6463,24 @@
          ]
         },
         {
+         "name": "Dream: Faux Jewels",
+         "val": 5,
+         "fmt": "+",
+         "note": "dream 10",
+         "children": [
+          {
+           "name": "Per Level",
+           "val": 5,
+           "fmt": "raw"
+          },
+          {
+           "name": "Dream Upgrade Level",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Talent: Robbinghood",
          "val": 0
         },
@@ -6460,24 +6550,6 @@
          "val": 0
         },
         {
-         "name": "Dream: Faux Jewels",
-         "val": 0,
-         "fmt": "+",
-         "note": "dream 10",
-         "children": [
-          {
-           "name": "Per Level",
-           "val": 5,
-           "fmt": "raw"
-          },
-          {
-           "name": "Dream Upgrade Level",
-           "val": 0,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Grid: N4 Divine Design",
          "val": 0
         }
@@ -6485,13 +6557,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 77.0703,
+       "val": 79.5757,
        "fmt": "x",
-       "note": "(1.10 + 7497.0/100 + 1)"
+       "note": "(1.10 + 7747.5/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 7.26908,
+       "val": 7.62544,
        "fmt": "x",
        "children": [
         {
@@ -6690,7 +6762,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.1952,
+         "val": 5.20096,
          "fmt": "+"
         },
         {
@@ -6935,6 +7007,38 @@
          ]
         },
         {
+         "name": "RoG 48 + Jelly Reward 14",
+         "val": 1.05,
+         "fmt": "x",
+         "note": "1 + (RoG 48 + Jelly 14) / 100",
+         "children": [
+          {
+           "name": "Jelly Reward 14",
+           "val": 5,
+           "fmt": "+",
+           "note": "Gold Bangle"
+          },
+          {
+           "name": "Ring of Glory: Drop Rate",
+           "val": 0,
+           "fmt": "+",
+           "children": [
+            {
+             "name": "Unique Sushi Found",
+             "val": 25,
+             "fmt": "raw"
+            },
+            {
+             "name": "Bonus Value",
+             "val": 10,
+             "fmt": "raw",
+             "note": "Locked (need 49)"
+            }
+           ]
+          }
+         ]
+        },
+        {
          "name": "Companion 50 Multiplier",
          "val": 1.01,
          "fmt": "x",
@@ -6965,38 +7069,6 @@
          ]
         },
         {
-         "name": "RoG 48 + Jelly Reward 14",
-         "val": 1,
-         "fmt": "x",
-         "note": "1 + (RoG 48 + Jelly 14) / 100",
-         "children": [
-          {
-           "name": "Ring of Glory: Drop Rate",
-           "val": 0,
-           "fmt": "+",
-           "children": [
-            {
-             "name": "Unique Sushi Found",
-             "val": 25,
-             "fmt": "raw"
-            },
-            {
-             "name": "Bonus Value",
-             "val": 10,
-             "fmt": "raw",
-             "note": "Locked (need 49)"
-            }
-           ]
-          },
-          {
-           "name": "Jelly Reward 14",
-           "val": 0,
-           "fmt": "+",
-           "note": "Gold Bangle"
-          }
-         ]
-        },
-        {
          "name": "Ola: Sneaking Mastery",
          "val": 0.3,
          "fmt": "+",
@@ -7020,7 +7092,7 @@
         },
         {
          "name": "Arcane Map Bonus",
-         "val": 0.009,
+         "val": 0,
          "fmt": "+",
          "note": "arcane map",
          "children": [
@@ -7031,17 +7103,17 @@
           },
           {
            "name": "Map Kills",
-           "val": 9,
+           "val": 0,
            "fmt": "raw"
           },
           {
            "name": "Raw Bonus",
-           "val": 0.009,
+           "val": 0,
            "fmt": "+"
           },
           {
            "name": "Capped Bonus",
-           "val": 0.009,
+           "val": 0,
            "fmt": "+"
           }
          ]
@@ -7125,23 +7197,23 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10069,
+       "val": 1.10108,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.786207,
+       "val": 0.786487,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 159643,
+         "val": 163962,
          "fmt": "full"
         },
         {
          "name": "Flat Add",
-         "val": 3361.67,
+         "val": 3372.67,
          "fmt": "raw",
          "children": [
           {
@@ -7267,25 +7339,20 @@
            ]
           },
           {
-           "name": "Sigil: Good Fortune",
-           "val": 60,
-           "fmt": "raw"
-          },
-          {
            "name": "Shared Base Stats",
-           "val": 58,
+           "val": 69,
            "fmt": "raw",
            "children": [
             {
              "name": "Box Rewards: All Stats",
-             "val": 51.492,
+             "val": 62.5469,
              "fmt": "raw",
              "children": [
               {
                "name": "Myriad_Crate slot0",
-               "val": 51.492,
+               "val": 62.5469,
                "fmt": "raw",
-               "note": "decay(400,20000,2955)"
+               "note": "decay(400,20000,3707)"
               }
              ]
             },
@@ -7302,6 +7369,11 @@
              "note": "No current meal has this effect"
             }
            ]
+          },
+          {
+           "name": "Sigil: Good Fortune",
+           "val": 60,
+           "fmt": "raw"
           },
           {
            "name": "Talent: Will Of The Eldest",
@@ -7333,23 +7405,23 @@
         },
         {
          "name": "Top Level",
-         "val": 2853.34,
+         "val": 3005.21,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 2538.34,
+           "val": 2690.21,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1170,
+             "val": 1240,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1170,
+             "val": 1240,
              "fmt": "raw"
             },
             {
@@ -7373,7 +7445,7 @@
         },
         {
          "name": "Equipment and Obol Stats",
-         "val": 1574.96,
+         "val": 1674.96,
          "fmt": "raw",
          "children": [
           {
@@ -7714,7 +7786,7 @@
           },
           {
            "name": "Equipment Base LUK",
-           "val": 339,
+           "val": 439,
            "fmt": "raw",
            "children": [
             {
@@ -7740,6 +7812,18 @@
              "val": 65,
              "fmt": "raw",
              "note": "base=65 stone=0"
+            },
+            {
+             "name": "R0S5 EquipmentRings36",
+             "val": 50,
+             "fmt": "raw",
+             "note": "base=50 stone=0"
+            },
+            {
+             "name": "R0S7 EquipmentRings36",
+             "val": 50,
+             "fmt": "raw",
+             "note": "base=50 stone=0"
             },
             {
              "name": "R0S3 EquipmentPendant30",
@@ -8114,17 +8198,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 24.4311,
+         "val": 24.6541,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 2295.7,
+           "val": 2296,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 1638.13,
+             "val": 1638.48,
              "fmt": "raw"
             },
             {
@@ -8557,13 +8641,13 @@
            ]
           },
           {
-           "name": "Combined Item Sources: LUK",
-           "val": 24.253,
+           "name": "Combined Item Sources: ALL STATS",
+           "val": 37.365,
            "fmt": "raw"
           },
           {
-           "name": "Combined Item Sources: ALL STATS",
-           "val": 15.365,
+           "name": "Combined Item Sources: LUK",
+           "val": 24.253,
            "fmt": "raw"
           },
           {
@@ -8604,9 +8688,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.786207,
+         "val": 0.786487,
          "fmt": "raw",
-         "note": "(159643-1000)/(159643+2500)*0.5+0.297"
+         "note": "(163962-1000)/(163962+2500)*0.5+0.297"
         }
        ]
       },
@@ -8628,47 +8712,47 @@
     }
    },
    "damage": {
-    "max": 1.31502e+24,
-    "min": 6.28313e+23,
+    "max": 1.97433e+24,
+    "min": 9.4333e+23,
     "mastery_pct": 47.7798,
     "mastery_cap_pct": 80,
-    "base": 326570,
-    "pct_mult": 2104950,
+    "base": 406677,
+    "pct_mult": 2155040,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.31502e+24,
+     "val": 1.97433e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.31502e+24,
+       "val": 1.97433e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 6.28313e+23,
+       "val": 9.4333e+23,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 1913000000000,
+       "val": 2252760000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (WIS)",
-       "val": 3308740,
+       "val": 3633570,
        "fmt": "raw",
-       "note": "raw=495744"
+       "note": "raw=544414"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 2104950,
+       "val": 2155040,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 326570,
+       "val": 406677,
        "fmt": "raw"
       },
       {
@@ -8707,21 +8791,21 @@
    "idx": 2,
    "name": "Autisticles",
    "class": "SIEGE BREAKER",
-   "map": 319,
-   "map_name": "Jellofish Fields",
+   "map": 317,
+   "map_name": "Pirate Upper Deck",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 557.643,
+    "total_x": 602.414,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 557.643,
+     "val": 602.414,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 4910.77,
+       "val": 5135.77,
        "fmt": "+",
        "children": [
         {
@@ -8910,6 +8994,30 @@
          ]
         },
         {
+         "name": "Grimoire: Skull of Major Droprate",
+         "val": 225,
+         "fmt": "+",
+         "note": "grimoire 44",
+         "children": [
+          {
+           "name": "Level",
+           "val": 150,
+           "fmt": "raw"
+          },
+          {
+           "name": "Grimoire: Writhing Grimoire",
+           "val": 1.5,
+           "fmt": "x",
+           "note": "Level 50"
+          },
+          {
+           "name": "Per Level",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Vault: Drops for Days",
          "val": 76.5,
          "fmt": "+",
@@ -8964,7 +9072,7 @@
          "children": [
           {
            "name": "Emperor Kills",
-           "val": 82,
+           "val": 86,
            "fmt": "raw"
           },
           {
@@ -9259,11 +9367,6 @@
          ]
         },
         {
-         "name": "Grimoire: Skull of Major Droprate",
-         "val": 0,
-         "note": "grimoire 44"
-        },
-        {
          "name": "Measurement: Drop Rate",
          "val": 0,
          "note": "hole:meas15"
@@ -9348,7 +9451,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2660.66,
+       "val": 2666.16,
        "fmt": "+",
        "children": [
         {
@@ -10232,24 +10335,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 220.321,
+         "val": 220.824,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 38793,
+           "val": 38897,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 307,
+           "val": 308,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 110.161,
+           "val": 110.412,
            "fmt": "raw"
           },
           {
@@ -10839,6 +10942,24 @@
          ]
         },
         {
+         "name": "Dream: Faux Jewels",
+         "val": 5,
+         "fmt": "+",
+         "note": "dream 10",
+         "children": [
+          {
+           "name": "Per Level",
+           "val": 5,
+           "fmt": "raw"
+          },
+          {
+           "name": "Dream Upgrade Level",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Combined Item Sources: DROP CHANCE",
          "val": 0,
          "fmt": "+"
@@ -10900,24 +11021,6 @@
          ]
         },
         {
-         "name": "Dream: Faux Jewels",
-         "val": 0,
-         "fmt": "+",
-         "note": "dream 10",
-         "children": [
-          {
-           "name": "Per Level",
-           "val": 5,
-           "fmt": "raw"
-          },
-          {
-           "name": "Dream Upgrade Level",
-           "val": 0,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Grid: N4 Divine Design",
          "val": 0
         }
@@ -10925,13 +11028,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 77.8166,
+       "val": 80.1216,
        "fmt": "x",
-       "note": "(1.10 + 7571.4/100 + 1)"
+       "note": "(1.10 + 7801.9/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 7.16612,
+       "val": 7.51875,
        "fmt": "x",
        "children": [
         {
@@ -11124,7 +11227,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.1952,
+         "val": 5.20096,
          "fmt": "+"
         },
         {
@@ -11369,6 +11472,38 @@
          ]
         },
         {
+         "name": "RoG 48 + Jelly Reward 14",
+         "val": 1.05,
+         "fmt": "x",
+         "note": "1 + (RoG 48 + Jelly 14) / 100",
+         "children": [
+          {
+           "name": "Jelly Reward 14",
+           "val": 5,
+           "fmt": "+",
+           "note": "Gold Bangle"
+          },
+          {
+           "name": "Ring of Glory: Drop Rate",
+           "val": 0,
+           "fmt": "+",
+           "children": [
+            {
+             "name": "Unique Sushi Found",
+             "val": 25,
+             "fmt": "raw"
+            },
+            {
+             "name": "Bonus Value",
+             "val": 10,
+             "fmt": "raw",
+             "note": "Locked (need 49)"
+            }
+           ]
+          }
+         ]
+        },
+        {
          "name": "Companion 50 Multiplier",
          "val": 1.01,
          "fmt": "x",
@@ -11395,38 +11530,6 @@
              "fmt": "raw"
             }
            ]
-          }
-         ]
-        },
-        {
-         "name": "RoG 48 + Jelly Reward 14",
-         "val": 1,
-         "fmt": "x",
-         "note": "1 + (RoG 48 + Jelly 14) / 100",
-         "children": [
-          {
-           "name": "Ring of Glory: Drop Rate",
-           "val": 0,
-           "fmt": "+",
-           "children": [
-            {
-             "name": "Unique Sushi Found",
-             "val": 25,
-             "fmt": "raw"
-            },
-            {
-             "name": "Bonus Value",
-             "val": 10,
-             "fmt": "raw",
-             "note": "Locked (need 49)"
-            }
-           ]
-          },
-          {
-           "name": "Jelly Reward 14",
-           "val": 0,
-           "fmt": "+",
-           "note": "Gold Bangle"
           }
          ]
         },
@@ -11559,18 +11662,18 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10229,
+       "val": 1.1023,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.787348,
+       "val": 0.787358,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 178817,
+         "val": 178995,
          "fmt": "full"
         },
         {
@@ -11784,23 +11887,23 @@
         },
         {
          "name": "Top Level",
-         "val": 2853.34,
+         "val": 3005.21,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 2538.34,
+           "val": 2690.21,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1170,
+             "val": 1240,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1170,
+             "val": 1240,
              "fmt": "raw"
             },
             {
@@ -12565,17 +12668,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 26.2646,
+         "val": 26.2686,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 2483.6,
+           "val": 2484,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 1827.66,
+             "val": 1828.05,
              "fmt": "raw"
             },
             {
@@ -13055,9 +13158,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.787348,
+         "val": 0.787358,
          "fmt": "raw",
-         "note": "(178817-1000)/(178817+2500)*0.5+0.297"
+         "note": "(178995-1000)/(178995+2500)*0.5+0.297"
         }
        ]
       },
@@ -13079,47 +13182,47 @@
     }
    },
    "damage": {
-    "max": 1.96527e+24,
-    "min": 1.39128e+24,
+    "max": 1.98999e+24,
+    "min": 1.40879e+24,
     "mastery_pct": 70.7936,
     "mastery_cap_pct": 80,
-    "base": 350547,
-    "pct_mult": 3789640,
+    "base": 350564,
+    "pct_mult": 3790990,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.96527e+24,
+     "val": 1.98999e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.96527e+24,
+       "val": 1.98999e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 1.39128e+24,
+       "val": 1.40879e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 1479370000000,
+       "val": 1497380000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 3789640,
+       "val": 3790990,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (AGI)",
-       "val": 1219320,
+       "val": 1220380,
        "fmt": "raw",
-       "note": "raw=588387"
+       "note": "raw=588901"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 350547,
+       "val": 350564,
        "fmt": "raw"
       },
       {
@@ -13158,21 +13261,21 @@
    "idx": 3,
    "name": "Autistastic",
    "class": "ROYAL GUARDIAN",
-   "map": 319,
-   "map_name": "Jellofish Fields",
+   "map": 320,
+   "map_name": "Where the Kelp Meets Trench",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 966.183,
+    "total_x": 1041.11,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 966.183,
+     "val": 1041.11,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 5177.12,
+       "val": 5402.17,
        "fmt": "+",
        "children": [
         {
@@ -13362,12 +13465,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 264.534,
+         "val": 264.589,
          "fmt": "+",
          "children": [
           {
            "name": "Equipped: Golden Cake",
-           "val": 264.534,
+           "val": 264.589,
            "fmt": "raw",
            "children": [
             {
@@ -13389,7 +13492,7 @@
           },
           {
            "name": "GFood Multi",
-           "val": 79.6845,
+           "val": 79.7012,
            "fmt": "x",
            "children": [
             {
@@ -13539,12 +13642,12 @@
             },
             {
              "name": "Talent: Apocalypse Wow × Maps",
-             "val": 29.4305,
+             "val": 30.7682,
              "fmt": "raw",
              "children": [
               {
                "name": "1B+ Overkill Maps",
-               "val": 22,
+               "val": 23,
                "fmt": "raw",
                "children": [
                 {
@@ -13682,6 +13785,30 @@
          ]
         },
         {
+         "name": "Grimoire: Skull of Major Droprate",
+         "val": 225,
+         "fmt": "+",
+         "note": "grimoire 44",
+         "children": [
+          {
+           "name": "Level",
+           "val": 150,
+           "fmt": "raw"
+          },
+          {
+           "name": "Grimoire: Writhing Grimoire",
+           "val": 1.5,
+           "fmt": "x",
+           "note": "Level 50"
+          },
+          {
+           "name": "Per Level",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Vault: Drops for Days",
          "val": 76.5,
          "fmt": "+",
@@ -13736,7 +13863,7 @@
          "children": [
           {
            "name": "Emperor Kills",
-           "val": 82,
+           "val": 86,
            "fmt": "raw"
           },
           {
@@ -14027,11 +14154,6 @@
          ]
         },
         {
-         "name": "Grimoire: Skull of Major Droprate",
-         "val": 0,
-         "note": "grimoire 44"
-        },
-        {
          "name": "Measurement: Drop Rate",
          "val": 0,
          "note": "hole:meas15"
@@ -14116,7 +14238,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3386.77,
+       "val": 3392.28,
        "fmt": "+",
        "children": [
         {
@@ -14979,7 +15101,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 90974,
+             "val": 91046,
              "fmt": "raw"
             },
             {
@@ -15117,7 +15239,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 34896800,
+             "val": 34909500,
              "fmt": "raw"
             },
             {
@@ -15150,7 +15272,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 291034,
+             "val": 292453,
              "fmt": "raw"
             },
             {
@@ -15298,24 +15420,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 220.321,
+         "val": 220.824,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 38793,
+           "val": 38897,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 307,
+           "val": 308,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 110.161,
+           "val": 110.412,
            "fmt": "raw"
           },
           {
@@ -15849,6 +15971,24 @@
          ]
         },
         {
+         "name": "Dream: Faux Jewels",
+         "val": 5,
+         "fmt": "+",
+         "note": "dream 10",
+         "children": [
+          {
+           "name": "Per Level",
+           "val": 5,
+           "fmt": "raw"
+          },
+          {
+           "name": "Dream Upgrade Level",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Talent: Robbinghood",
          "val": 0
         },
@@ -15890,24 +16030,6 @@
          ]
         },
         {
-         "name": "Dream: Faux Jewels",
-         "val": 0,
-         "fmt": "+",
-         "note": "dream 10",
-         "children": [
-          {
-           "name": "Per Level",
-           "val": 5,
-           "fmt": "raw"
-          },
-          {
-           "name": "Dream Upgrade Level",
-           "val": 0,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Grid: N4 Divine Design",
          "val": 0
         }
@@ -15915,13 +16037,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 87.7419,
+       "val": 90.0475,
        "fmt": "x",
-       "note": "(1.10 + 8563.9/100 + 1)"
+       "note": "(1.10 + 8794.4/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.0116,
+       "val": 11.5618,
        "fmt": "x",
        "children": [
         {
@@ -16141,7 +16263,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 6.59552,
+         "val": 6.6602,
          "fmt": "+"
         },
         {
@@ -16386,6 +16508,38 @@
          ]
         },
         {
+         "name": "RoG 48 + Jelly Reward 14",
+         "val": 1.05,
+         "fmt": "x",
+         "note": "1 + (RoG 48 + Jelly 14) / 100",
+         "children": [
+          {
+           "name": "Jelly Reward 14",
+           "val": 5,
+           "fmt": "+",
+           "note": "Gold Bangle"
+          },
+          {
+           "name": "Ring of Glory: Drop Rate",
+           "val": 0,
+           "fmt": "+",
+           "children": [
+            {
+             "name": "Unique Sushi Found",
+             "val": 25,
+             "fmt": "raw"
+            },
+            {
+             "name": "Bonus Value",
+             "val": 10,
+             "fmt": "raw",
+             "note": "Locked (need 49)"
+            }
+           ]
+          }
+         ]
+        },
+        {
          "name": "Companion 50 Multiplier",
          "val": 1.01,
          "fmt": "x",
@@ -16412,38 +16566,6 @@
              "fmt": "raw"
             }
            ]
-          }
-         ]
-        },
-        {
-         "name": "RoG 48 + Jelly Reward 14",
-         "val": 1,
-         "fmt": "x",
-         "note": "1 + (RoG 48 + Jelly 14) / 100",
-         "children": [
-          {
-           "name": "Ring of Glory: Drop Rate",
-           "val": 0,
-           "fmt": "+",
-           "children": [
-            {
-             "name": "Unique Sushi Found",
-             "val": 25,
-             "fmt": "raw"
-            },
-            {
-             "name": "Bonus Value",
-             "val": 10,
-             "fmt": "raw",
-             "note": "Locked (need 49)"
-            }
-           ]
-          },
-          {
-           "name": "Jelly Reward 14",
-           "val": 0,
-           "fmt": "+",
-           "note": "Gold Bangle"
           }
          ]
         },
@@ -16571,18 +16693,18 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10302,
+       "val": 1.10303,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.787872,
+       "val": 0.787881,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 189221,
+         "val": 189399,
          "fmt": "full"
         },
         {
@@ -16779,23 +16901,23 @@
         },
         {
          "name": "Top Level",
-         "val": 2853.34,
+         "val": 3005.21,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 2538.34,
+           "val": 2690.21,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1170,
+             "val": 1240,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1170,
+             "val": 1240,
              "fmt": "raw"
             },
             {
@@ -17572,17 +17694,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 28.0741,
+         "val": 28.0781,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 2628,
+           "val": 2628.4,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 1971.17,
+             "val": 1971.58,
              "fmt": "raw"
             },
             {
@@ -18062,9 +18184,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.787872,
+         "val": 0.787881,
          "fmt": "raw",
-         "note": "(189221-1000)/(189221+2500)*0.5+0.297"
+         "note": "(189399-1000)/(189399+2500)*0.5+0.297"
         }
        ]
       },
@@ -18086,47 +18208,47 @@
     }
    },
    "damage": {
-    "max": 1.05983e+24,
-    "min": 6.75813e+23,
+    "max": 1.07167e+24,
+    "min": 6.83367e+23,
     "mastery_pct": 63.7664,
     "mastery_cap_pct": 80,
-    "base": 444016,
-    "pct_mult": 2275210,
+    "base": 444211,
+    "pct_mult": 2283690,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.05983e+24,
+     "val": 1.07167e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.05983e+24,
+       "val": 1.07167e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 6.75813e+23,
+       "val": 6.83367e+23,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 1049090000000,
+       "val": 1056420000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 2886610,
+       "val": 2900470,
        "fmt": "raw",
-       "note": "raw=717168"
+       "note": "raw=720611"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 2275210,
+       "val": 2283690,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 444016,
+       "val": 444211,
        "fmt": "raw"
       },
       {
@@ -18165,21 +18287,21 @@
    "idx": 4,
    "name": "Autistabish",
    "class": "ELEMENTAL SORCERER",
-   "map": 28,
-   "map_name": "Tucked Away",
+   "map": 27,
+   "map_name": "Encroaching Forest Villas",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 596.117,
+    "total_x": 643.122,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 596.117,
+     "val": 643.122,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 4910.77,
+       "val": 5135.77,
        "fmt": "+",
        "children": [
         {
@@ -18368,6 +18490,30 @@
          ]
         },
         {
+         "name": "Grimoire: Skull of Major Droprate",
+         "val": 225,
+         "fmt": "+",
+         "note": "grimoire 44",
+         "children": [
+          {
+           "name": "Level",
+           "val": 150,
+           "fmt": "raw"
+          },
+          {
+           "name": "Grimoire: Writhing Grimoire",
+           "val": 1.5,
+           "fmt": "x",
+           "note": "Level 50"
+          },
+          {
+           "name": "Per Level",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Vault: Drops for Days",
          "val": 76.5,
          "fmt": "+",
@@ -18422,7 +18568,7 @@
          "children": [
           {
            "name": "Emperor Kills",
-           "val": 82,
+           "val": 86,
            "fmt": "raw"
           },
           {
@@ -18717,11 +18863,6 @@
          ]
         },
         {
-         "name": "Grimoire: Skull of Major Droprate",
-         "val": 0,
-         "note": "grimoire 44"
-        },
-        {
          "name": "Measurement: Drop Rate",
          "val": 0,
          "note": "hole:meas15"
@@ -18806,7 +18947,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3213.32,
+       "val": 3218.83,
        "fmt": "+",
        "children": [
         {
@@ -19633,7 +19774,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 90974,
+             "val": 91046,
              "fmt": "raw"
             },
             {
@@ -19765,7 +19906,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 34896800,
+             "val": 34909500,
              "fmt": "raw"
             },
             {
@@ -19798,7 +19939,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 291034,
+             "val": 292453,
              "fmt": "raw"
             },
             {
@@ -19946,24 +20087,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 220.321,
+         "val": 220.824,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 38793,
+           "val": 38897,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 307,
+           "val": 308,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 110.161,
+           "val": 110.412,
            "fmt": "raw"
           },
           {
@@ -20470,6 +20611,24 @@
          ]
         },
         {
+         "name": "Dream: Faux Jewels",
+         "val": 5,
+         "fmt": "+",
+         "note": "dream 10",
+         "children": [
+          {
+           "name": "Per Level",
+           "val": 5,
+           "fmt": "raw"
+          },
+          {
+           "name": "Dream Upgrade Level",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Talent: Robbinghood",
          "val": 0
         },
@@ -20516,24 +20675,6 @@
          ]
         },
         {
-         "name": "Dream: Faux Jewels",
-         "val": 0,
-         "fmt": "+",
-         "note": "dream 10",
-         "children": [
-          {
-           "name": "Per Level",
-           "val": 5,
-           "fmt": "raw"
-          },
-          {
-           "name": "Dream Upgrade Level",
-           "val": 0,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Grid: N4 Divine Design",
          "val": 0
         }
@@ -20541,13 +20682,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 83.3409,
+       "val": 85.6459,
        "fmt": "x",
-       "note": "(1.10 + 8124.1/100 + 1)"
+       "note": "(1.10 + 8354.6/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 7.15275,
+       "val": 7.50908,
        "fmt": "x",
        "children": [
         {
@@ -20740,7 +20881,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.1952,
+         "val": 5.20096,
          "fmt": "+"
         },
         {
@@ -20985,6 +21126,38 @@
          ]
         },
         {
+         "name": "RoG 48 + Jelly Reward 14",
+         "val": 1.05,
+         "fmt": "x",
+         "note": "1 + (RoG 48 + Jelly 14) / 100",
+         "children": [
+          {
+           "name": "Jelly Reward 14",
+           "val": 5,
+           "fmt": "+",
+           "note": "Gold Bangle"
+          },
+          {
+           "name": "Ring of Glory: Drop Rate",
+           "val": 0,
+           "fmt": "+",
+           "children": [
+            {
+             "name": "Unique Sushi Found",
+             "val": 25,
+             "fmt": "raw"
+            },
+            {
+             "name": "Bonus Value",
+             "val": 10,
+             "fmt": "raw",
+             "note": "Locked (need 49)"
+            }
+           ]
+          }
+         ]
+        },
+        {
          "name": "Companion 50 Multiplier",
          "val": 1.01,
          "fmt": "x",
@@ -21015,38 +21188,6 @@
          ]
         },
         {
-         "name": "RoG 48 + Jelly Reward 14",
-         "val": 1,
-         "fmt": "x",
-         "note": "1 + (RoG 48 + Jelly 14) / 100",
-         "children": [
-          {
-           "name": "Ring of Glory: Drop Rate",
-           "val": 0,
-           "fmt": "+",
-           "children": [
-            {
-             "name": "Unique Sushi Found",
-             "val": 25,
-             "fmt": "raw"
-            },
-            {
-             "name": "Bonus Value",
-             "val": 10,
-             "fmt": "raw",
-             "note": "Locked (need 49)"
-            }
-           ]
-          },
-          {
-           "name": "Jelly Reward 14",
-           "val": 0,
-           "fmt": "+",
-           "note": "Gold Bangle"
-          }
-         ]
-        },
-        {
          "name": "Ola: Sneaking Mastery",
          "val": 0.3,
          "fmt": "+",
@@ -21070,28 +21211,28 @@
         },
         {
          "name": "Arcane Map Bonus",
-         "val": 0,
+         "val": 0.048,
          "fmt": "+",
          "note": "arcane map",
          "children": [
+          {
+           "name": "Map Kills",
+           "val": 48,
+           "fmt": "raw"
+          },
           {
            "name": "Cap",
            "val": 44.1964,
            "fmt": "raw"
           },
           {
-           "name": "Map Kills",
-           "val": 0,
-           "fmt": "raw"
-          },
-          {
            "name": "Raw Bonus",
-           "val": 0,
+           "val": 0.048,
            "fmt": "+"
           },
           {
            "name": "Capped Bonus",
-           "val": 0,
+           "val": 0.048,
            "fmt": "+"
           }
          ]
@@ -21175,18 +21316,18 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.09996,
+       "val": 1.09998,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.785684,
+       "val": 0.785697,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 152143,
+         "val": 152320,
          "fmt": "full"
         },
         {
@@ -21383,23 +21524,23 @@
         },
         {
          "name": "Top Level",
-         "val": 2853.34,
+         "val": 3005.21,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 2538.34,
+           "val": 2690.21,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1170,
+             "val": 1240,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1170,
+             "val": 1240,
              "fmt": "raw"
             },
             {
@@ -22158,17 +22299,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 23.7306,
+         "val": 23.7346,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 2227.2,
+           "val": 2227.6,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 1571.28,
+             "val": 1571.62,
              "fmt": "raw"
             },
             {
@@ -22648,9 +22789,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.785684,
+         "val": 0.785697,
          "fmt": "raw",
-         "note": "(152143-1000)/(152143+2500)*0.5+0.297"
+         "note": "(152320-1000)/(152320+2500)*0.5+0.297"
         }
        ]
       },
@@ -22672,47 +22813,47 @@
     }
    },
    "damage": {
-    "max": 1.45512e+24,
-    "min": 6.95254e+23,
+    "max": 1.46447e+24,
+    "min": 6.99721e+23,
     "mastery_pct": 47.7798,
     "mastery_cap_pct": 80,
-    "base": 429859,
-    "pct_mult": 2066240,
+    "base": 429898,
+    "pct_mult": 2067070,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.45512e+24,
+     "val": 1.46447e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.45512e+24,
+       "val": 1.46447e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 6.95254e+23,
+       "val": 6.99721e+23,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 1638290000000,
+       "val": 1648010000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (WIS)",
-       "val": 3272060,
+       "val": 3274790,
        "fmt": "raw",
-       "note": "raw=474261"
+       "note": "raw=474657"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 2066240,
+       "val": 2067070,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 429859,
+       "val": 429898,
        "fmt": "raw"
       },
       {
@@ -22751,21 +22892,21 @@
    "idx": 5,
    "name": "Autistacular",
    "class": "WIND WALKER",
-   "map": 160,
-   "map_name": "Shelled Shores",
+   "map": 159,
+   "map_name": "Standstill Plains",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 561.159,
+    "total_x": 604.889,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 561.159,
+     "val": 604.889,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 4911.38,
+       "val": 5136.38,
        "fmt": "+",
        "children": [
         {
@@ -22954,6 +23095,30 @@
          ]
         },
         {
+         "name": "Grimoire: Skull of Major Droprate",
+         "val": 225,
+         "fmt": "+",
+         "note": "grimoire 44",
+         "children": [
+          {
+           "name": "Level",
+           "val": 150,
+           "fmt": "raw"
+          },
+          {
+           "name": "Grimoire: Writhing Grimoire",
+           "val": 1.5,
+           "fmt": "x",
+           "note": "Level 50"
+          },
+          {
+           "name": "Per Level",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Vault: Drops for Days",
          "val": 76.5,
          "fmt": "+",
@@ -23008,7 +23173,7 @@
          "children": [
           {
            "name": "Emperor Kills",
-           "val": 82,
+           "val": 86,
            "fmt": "raw"
           },
           {
@@ -23303,11 +23468,6 @@
          ]
         },
         {
-         "name": "Grimoire: Skull of Major Droprate",
-         "val": 0,
-         "note": "grimoire 44"
-        },
-        {
          "name": "Measurement: Drop Rate",
          "val": 0,
          "note": "hole:meas15"
@@ -23392,12 +23552,12 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2697.58,
+       "val": 2686.76,
        "fmt": "+",
        "children": [
         {
          "name": "Combined Item Sources: DROP RATE",
-         "val": 1153.93,
+         "val": 1133.93,
          "fmt": "+",
          "children": [
           {
@@ -23564,50 +23724,6 @@
                ]
               }
              ]
-            }
-           ]
-          },
-          {
-           "name": "Equipment Bonuses",
-           "val": 235,
-           "fmt": "+",
-           "note": "equipment 2",
-           "children": [
-            {
-             "name": "Evergreen Robe",
-             "val": 75,
-             "fmt": "+",
-             "note": "R0 saveData15"
-            },
-            {
-             "name": "Emperor Sokutai Ho",
-             "val": 40,
-             "fmt": "+",
-             "note": "R0 saveData2"
-            },
-            {
-             "name": "Emperor Geta",
-             "val": 40,
-             "fmt": "+",
-             "note": "R0 saveData6"
-            },
-            {
-             "name": "Emperor Zubon",
-             "val": 35,
-             "fmt": "+",
-             "note": "R0 saveData4"
-            },
-            {
-             "name": "Emperor Kabuto",
-             "val": 25,
-             "fmt": "+",
-             "note": "R0 saveData0"
-            },
-            {
-             "name": "Doublestring Godshooter",
-             "val": 20,
-             "fmt": "+",
-             "note": "R0 saveData1"
             }
            ]
           },
@@ -23870,6 +23986,44 @@
                "note": "slot 17"
               }
              ]
+            }
+           ]
+          },
+          {
+           "name": "Equipment Bonuses",
+           "val": 215,
+           "fmt": "+",
+           "note": "equipment 2",
+           "children": [
+            {
+             "name": "Evergreen Robe",
+             "val": 75,
+             "fmt": "+",
+             "note": "R0 saveData15"
+            },
+            {
+             "name": "Emperor Sokutai Ho",
+             "val": 40,
+             "fmt": "+",
+             "note": "R0 saveData2"
+            },
+            {
+             "name": "Emperor Geta",
+             "val": 40,
+             "fmt": "+",
+             "note": "R0 saveData6"
+            },
+            {
+             "name": "Emperor Zubon",
+             "val": 35,
+             "fmt": "+",
+             "note": "R0 saveData4"
+            },
+            {
+             "name": "Emperor Kabuto",
+             "val": 25,
+             "fmt": "+",
+             "note": "R0 saveData0"
             }
            ]
           },
@@ -24282,24 +24436,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 220.321,
+         "val": 220.824,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 38793,
+           "val": 38897,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 307,
+           "val": 308,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 110.161,
+           "val": 110.412,
            "fmt": "raw"
           },
           {
@@ -24469,6 +24623,38 @@
          ]
         },
         {
+         "name": "Talent: Boss Battle Spillover",
+         "val": 51.0355,
+         "fmt": "+",
+         "children": [
+          {
+           "name": "Base Level",
+           "val": 69,
+           "fmt": "raw"
+          },
+          {
+           "name": "Effective Level",
+           "val": 69,
+           "fmt": "raw"
+          },
+          {
+           "name": "Per Skull",
+           "val": 10.2071,
+           "fmt": "raw"
+          },
+          {
+           "name": "Skulls Beaten",
+           "val": 5,
+           "fmt": "raw"
+          },
+          {
+           "name": "Bonus Levels",
+           "val": 0,
+           "fmt": "+"
+          }
+         ]
+        },
+        {
          "name": "Companion: Santa Snake",
          "val": 50,
          "fmt": "+",
@@ -24487,38 +24673,6 @@
            "name": "Pet+",
            "val": 1,
            "fmt": "raw"
-          }
-         ]
-        },
-        {
-         "name": "Talent: Boss Battle Spillover",
-         "val": 47.3602,
-         "fmt": "+",
-         "children": [
-          {
-           "name": "Base Level",
-           "val": 61,
-           "fmt": "raw"
-          },
-          {
-           "name": "Effective Level",
-           "val": 61,
-           "fmt": "raw"
-          },
-          {
-           "name": "Per Skull",
-           "val": 9.47205,
-           "fmt": "raw"
-          },
-          {
-           "name": "Skulls Beaten",
-           "val": 5,
-           "fmt": "raw"
-          },
-          {
-           "name": "Bonus Levels",
-           "val": 0,
-           "fmt": "+"
           }
          ]
         },
@@ -24884,6 +25038,24 @@
          ]
         },
         {
+         "name": "Dream: Faux Jewels",
+         "val": 5,
+         "fmt": "+",
+         "note": "dream 10",
+         "children": [
+          {
+           "name": "Per Level",
+           "val": 5,
+           "fmt": "raw"
+          },
+          {
+           "name": "Dream Upgrade Level",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Combined Item Sources: DROP CHANCE",
          "val": 0,
          "fmt": "+"
@@ -24950,24 +25122,6 @@
          ]
         },
         {
-         "name": "Dream: Faux Jewels",
-         "val": 0,
-         "fmt": "+",
-         "note": "dream 10",
-         "children": [
-          {
-           "name": "Per Level",
-           "val": 5,
-           "fmt": "raw"
-          },
-          {
-           "name": "Dream Upgrade Level",
-           "val": 0,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Grid: N4 Divine Design",
          "val": 0
         }
@@ -24975,13 +25129,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 78.1909,
+       "val": 80.3325,
        "fmt": "x",
-       "note": "(1.10 + 7609.0/100 + 1)"
+       "note": "(1.10 + 7823.1/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 7.17679,
+       "val": 7.52981,
        "fmt": "x",
        "children": [
         {
@@ -25174,7 +25328,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.1952,
+         "val": 5.20096,
          "fmt": "+"
         },
         {
@@ -25419,6 +25573,38 @@
          ]
         },
         {
+         "name": "RoG 48 + Jelly Reward 14",
+         "val": 1.05,
+         "fmt": "x",
+         "note": "1 + (RoG 48 + Jelly 14) / 100",
+         "children": [
+          {
+           "name": "Jelly Reward 14",
+           "val": 5,
+           "fmt": "+",
+           "note": "Gold Bangle"
+          },
+          {
+           "name": "Ring of Glory: Drop Rate",
+           "val": 0,
+           "fmt": "+",
+           "children": [
+            {
+             "name": "Unique Sushi Found",
+             "val": 25,
+             "fmt": "raw"
+            },
+            {
+             "name": "Bonus Value",
+             "val": 10,
+             "fmt": "raw",
+             "note": "Locked (need 49)"
+            }
+           ]
+          }
+         ]
+        },
+        {
          "name": "Companion 50 Multiplier",
          "val": 1.01,
          "fmt": "x",
@@ -25449,38 +25635,6 @@
          ]
         },
         {
-         "name": "RoG 48 + Jelly Reward 14",
-         "val": 1,
-         "fmt": "x",
-         "note": "1 + (RoG 48 + Jelly 14) / 100",
-         "children": [
-          {
-           "name": "Ring of Glory: Drop Rate",
-           "val": 0,
-           "fmt": "+",
-           "children": [
-            {
-             "name": "Unique Sushi Found",
-             "val": 25,
-             "fmt": "raw"
-            },
-            {
-             "name": "Bonus Value",
-             "val": 10,
-             "fmt": "raw",
-             "note": "Locked (need 49)"
-            }
-           ]
-          },
-          {
-           "name": "Jelly Reward 14",
-           "val": 0,
-           "fmt": "+",
-           "note": "Gold Bangle"
-          }
-         ]
-        },
-        {
          "name": "Ola: Sneaking Mastery",
          "val": 0.3,
          "fmt": "+",
@@ -25504,13 +25658,13 @@
         },
         {
          "name": "Arcane Map Bonus",
-         "val": 0.153,
+         "val": 0.145,
          "fmt": "+",
          "note": "arcane map",
          "children": [
           {
            "name": "Map Kills",
-           "val": 153,
+           "val": 145,
            "fmt": "raw"
           },
           {
@@ -25520,12 +25674,12 @@
           },
           {
            "name": "Raw Bonus",
-           "val": 0.153,
+           "val": 0.145,
            "fmt": "+"
           },
           {
            "name": "Capped Bonus",
-           "val": 0.153,
+           "val": 0.145,
            "fmt": "+"
           }
          ]
@@ -25609,18 +25763,18 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10126,
+       "val": 1.10111,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.786615,
+       "val": 0.786509,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 166010,
+         "val": 164317,
          "fmt": "full"
         },
         {
@@ -25834,23 +25988,23 @@
         },
         {
          "name": "Top Level",
-         "val": 2853.34,
+         "val": 3005.21,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 2538.34,
+           "val": 2690.21,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1170,
+             "val": 1240,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1170,
+             "val": 1240,
              "fmt": "raw"
             },
             {
@@ -25874,7 +26028,7 @@
         },
         {
          "name": "Equipment and Obol Stats",
-         "val": 1619.35,
+         "val": 1569.35,
          "fmt": "raw",
          "children": [
           {
@@ -26215,7 +26369,7 @@
           },
           {
            "name": "Equipment Base LUK",
-           "val": 437,
+           "val": 387,
            "fmt": "raw",
            "children": [
             {
@@ -26241,12 +26395,6 @@
              "val": 65,
              "fmt": "raw",
              "note": "base=65 stone=0"
-            },
-            {
-             "name": "R0S7 EquipmentRings36",
-             "val": 50,
-             "fmt": "raw",
-             "note": "base=50 stone=0"
             },
             {
              "name": "R0S3 EquipmentPendant30",
@@ -26633,17 +26781,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 23.8336,
+         "val": 23.7376,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 2227.5,
+           "val": 2227.9,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 1571.29,
+             "val": 1571.62,
              "fmt": "raw"
             },
             {
@@ -27076,13 +27224,13 @@
            ]
           },
           {
-           "name": "Combined Item Sources: ALL STATS",
-           "val": 25.365,
+           "name": "Combined Item Sources: LUK",
+           "val": 22.703,
            "fmt": "raw"
           },
           {
-           "name": "Combined Item Sources: LUK",
-           "val": 22.703,
+           "name": "Combined Item Sources: ALL STATS",
+           "val": 15.365,
            "fmt": "raw"
           },
           {
@@ -27123,9 +27271,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.786615,
+         "val": 0.786509,
          "fmt": "raw",
-         "note": "(166010-1000)/(166010+2500)*0.5+0.297"
+         "note": "(164317-1000)/(164317+2500)*0.5+0.297"
         }
        ]
       },
@@ -27147,47 +27295,47 @@
     }
    },
    "damage": {
-    "max": 1.57944e+24,
-    "min": 1.11814e+24,
+    "max": 1.1548e+24,
+    "min": 8.17525e+23,
     "mastery_pct": 70.7936,
     "mastery_cap_pct": 80,
-    "base": 388833,
-    "pct_mult": 3022170,
+    "base": 318187,
+    "pct_mult": 2983480,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.57944e+24,
+     "val": 1.1548e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.57944e+24,
+       "val": 1.1548e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 1.11814e+24,
+       "val": 8.17525e+23,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 1344070000000,
+       "val": 1216470000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 3022170,
+       "val": 2983480,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (AGI)",
-       "val": 1060910,
+       "val": 992649,
        "fmt": "raw",
-       "note": "raw=511946"
+       "note": "raw=479007"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 388833,
+       "val": 318187,
        "fmt": "raw"
       },
       {
@@ -27230,17 +27378,17 @@
    "map_name": "The Clamworks",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 552.047,
+    "total_x": 596.515,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 552.047,
+     "val": 596.515,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 4902.01,
+       "val": 5127.01,
        "fmt": "+",
        "children": [
         {
@@ -27429,6 +27577,30 @@
          ]
         },
         {
+         "name": "Grimoire: Skull of Major Droprate",
+         "val": 225,
+         "fmt": "+",
+         "note": "grimoire 44",
+         "children": [
+          {
+           "name": "Level",
+           "val": 150,
+           "fmt": "raw"
+          },
+          {
+           "name": "Grimoire: Writhing Grimoire",
+           "val": 1.5,
+           "fmt": "x",
+           "note": "Level 50"
+          },
+          {
+           "name": "Per Level",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Vault: Drops for Days",
          "val": 76.5,
          "fmt": "+",
@@ -27483,7 +27655,7 @@
          "children": [
           {
            "name": "Emperor Kills",
-           "val": 82,
+           "val": 86,
            "fmt": "raw"
           },
           {
@@ -27778,11 +27950,6 @@
          ]
         },
         {
-         "name": "Grimoire: Skull of Major Droprate",
-         "val": 0,
-         "note": "grimoire 44"
-        },
-        {
          "name": "Measurement: Drop Rate",
          "val": 0,
          "note": "hole:meas15"
@@ -27867,7 +28034,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2599.43,
+       "val": 2604.93,
        "fmt": "+",
        "children": [
         {
@@ -28757,24 +28924,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 220.321,
+         "val": 220.824,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 38793,
+           "val": 38897,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 307,
+           "val": 308,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 110.161,
+           "val": 110.412,
            "fmt": "raw"
           },
           {
@@ -29310,6 +29477,24 @@
          ]
         },
         {
+         "name": "Dream: Faux Jewels",
+         "val": 5,
+         "fmt": "+",
+         "note": "dream 10",
+         "children": [
+          {
+           "name": "Per Level",
+           "val": 5,
+           "fmt": "raw"
+          },
+          {
+           "name": "Dream Upgrade Level",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Talent: Robbinghood",
          "val": 0
         },
@@ -29380,24 +29565,6 @@
          "val": 0
         },
         {
-         "name": "Dream: Faux Jewels",
-         "val": 0,
-         "fmt": "+",
-         "note": "dream 10",
-         "children": [
-          {
-           "name": "Per Level",
-           "val": 5,
-           "fmt": "raw"
-          },
-          {
-           "name": "Dream Upgrade Level",
-           "val": 0,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Grid: N4 Divine Design",
          "val": 0
         }
@@ -29405,13 +29572,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 77.1197,
+       "val": 79.4248,
        "fmt": "x",
-       "note": "(1.11 + 7501.4/100 + 1)"
+       "note": "(1.11 + 7731.9/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 7.15831,
+       "val": 7.51044,
        "fmt": "x",
        "children": [
         {
@@ -29604,7 +29771,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.1952,
+         "val": 5.20096,
          "fmt": "+"
         },
         {
@@ -29832,6 +29999,38 @@
          ]
         },
         {
+         "name": "RoG 48 + Jelly Reward 14",
+         "val": 1.05,
+         "fmt": "x",
+         "note": "1 + (RoG 48 + Jelly 14) / 100",
+         "children": [
+          {
+           "name": "Jelly Reward 14",
+           "val": 5,
+           "fmt": "+",
+           "note": "Gold Bangle"
+          },
+          {
+           "name": "Ring of Glory: Drop Rate",
+           "val": 0,
+           "fmt": "+",
+           "children": [
+            {
+             "name": "Unique Sushi Found",
+             "val": 25,
+             "fmt": "raw"
+            },
+            {
+             "name": "Bonus Value",
+             "val": 10,
+             "fmt": "raw",
+             "note": "Locked (need 49)"
+            }
+           ]
+          }
+         ]
+        },
+        {
          "name": "Companion 50 Multiplier",
          "val": 1.01,
          "fmt": "x",
@@ -29858,38 +30057,6 @@
              "fmt": "raw"
             }
            ]
-          }
-         ]
-        },
-        {
-         "name": "RoG 48 + Jelly Reward 14",
-         "val": 1,
-         "fmt": "x",
-         "note": "1 + (RoG 48 + Jelly 14) / 100",
-         "children": [
-          {
-           "name": "Ring of Glory: Drop Rate",
-           "val": 0,
-           "fmt": "+",
-           "children": [
-            {
-             "name": "Unique Sushi Found",
-             "val": 25,
-             "fmt": "raw"
-            },
-            {
-             "name": "Bonus Value",
-             "val": 10,
-             "fmt": "raw",
-             "note": "Locked (need 49)"
-            }
-           ]
-          },
-          {
-           "name": "Jelly Reward 14",
-           "val": 0,
-           "fmt": "+",
-           "note": "Gold Bangle"
           }
          ]
         },
@@ -30022,18 +30189,18 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10539,
+       "val": 1.1054,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.789565,
+       "val": 0.789571,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 232878,
+         "val": 233068,
          "fmt": "full"
         },
         {
@@ -30894,23 +31061,23 @@
         },
         {
          "name": "Top Level",
-         "val": 2853.34,
+         "val": 3005.21,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 2538.34,
+           "val": 2690.21,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1170,
+             "val": 1240,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1170,
+             "val": 1240,
              "fmt": "raw"
             },
             {
@@ -31011,17 +31178,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 23.7256,
+         "val": 23.7296,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 2222.7,
+           "val": 2223.1,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 1571.16,
+             "val": 1571.49,
              "fmt": "raw"
             },
             {
@@ -31501,9 +31668,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.789565,
+         "val": 0.789571,
          "fmt": "raw",
-         "note": "(232878-1000)/(232878+2500)*0.5+0.297"
+         "note": "(233068-1000)/(233068+2500)*0.5+0.297"
         }
        ]
       },
@@ -31525,47 +31692,47 @@
     }
    },
    "damage": {
-    "max": 5.97323e+22,
-    "min": 2.854e+22,
+    "max": 6.07623e+22,
+    "min": 2.90321e+22,
     "mastery_pct": 47.7798,
     "mastery_cap_pct": 80,
-    "base": 97027.8,
-    "pct_mult": 1065740,
+    "base": 97040.4,
+    "pct_mult": 1066250,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 5.97323e+22,
+     "val": 6.07623e+22,
      "children": [
       {
        "name": "Max Damage",
-       "val": 5.97323e+22,
+       "val": 6.07623e+22,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 2.854e+22,
+       "val": 2.90321e+22,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 577644000000,
+       "val": 587252000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 1065740,
+       "val": 1066250,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (LUK)",
-       "val": 637289,
+       "val": 637809,
        "fmt": "raw",
-       "note": "raw=232878"
+       "note": "raw=233068"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 97027.8,
+       "val": 97040.4,
        "fmt": "raw"
       },
       {
@@ -31608,17 +31775,17 @@
    "map_name": "Pirate Upper Deck",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 594.644,
+    "total_x": 641.546,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 594.644,
+     "val": 641.546,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 4911.38,
+       "val": 5136.38,
        "fmt": "+",
        "children": [
         {
@@ -31807,6 +31974,30 @@
          ]
         },
         {
+         "name": "Grimoire: Skull of Major Droprate",
+         "val": 225,
+         "fmt": "+",
+         "note": "grimoire 44",
+         "children": [
+          {
+           "name": "Level",
+           "val": 150,
+           "fmt": "raw"
+          },
+          {
+           "name": "Grimoire: Writhing Grimoire",
+           "val": 1.5,
+           "fmt": "x",
+           "note": "Level 50"
+          },
+          {
+           "name": "Per Level",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Vault: Drops for Days",
          "val": 76.5,
          "fmt": "+",
@@ -31861,7 +32052,7 @@
          "children": [
           {
            "name": "Emperor Kills",
-           "val": 82,
+           "val": 86,
            "fmt": "raw"
           },
           {
@@ -32156,11 +32347,6 @@
          ]
         },
         {
-         "name": "Grimoire: Skull of Major Droprate",
-         "val": 0,
-         "note": "grimoire 44"
-        },
-        {
          "name": "Measurement: Drop Rate",
          "val": 0,
          "note": "hole:meas15"
@@ -32245,7 +32431,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3058.26,
+       "val": 3063.76,
        "fmt": "+",
        "children": [
         {
@@ -33066,7 +33252,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 90974,
+             "val": 91046,
              "fmt": "raw"
             },
             {
@@ -33198,7 +33384,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 34896800,
+             "val": 34909500,
              "fmt": "raw"
             },
             {
@@ -33231,7 +33417,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 291034,
+             "val": 292453,
              "fmt": "raw"
             },
             {
@@ -33379,24 +33565,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 220.321,
+         "val": 220.824,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 38793,
+           "val": 38897,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 307,
+           "val": 308,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 110.161,
+           "val": 110.412,
            "fmt": "raw"
           },
           {
@@ -33866,6 +34052,24 @@
          ]
         },
         {
+         "name": "Dream: Faux Jewels",
+         "val": 5,
+         "fmt": "+",
+         "note": "dream 10",
+         "children": [
+          {
+           "name": "Per Level",
+           "val": 5,
+           "fmt": "raw"
+          },
+          {
+           "name": "Dream Upgrade Level",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Talent: Robbinghood",
          "val": 0
         },
@@ -33921,24 +34125,6 @@
          "val": 0
         },
         {
-         "name": "Dream: Faux Jewels",
-         "val": 0,
-         "fmt": "+",
-         "note": "dream 10",
-         "children": [
-          {
-           "name": "Per Level",
-           "val": 5,
-           "fmt": "raw"
-          },
-          {
-           "name": "Dream Upgrade Level",
-           "val": 0,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Grid: N4 Divine Design",
          "val": 0
         }
@@ -33946,13 +34132,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 81.7966,
+       "val": 84.1016,
        "fmt": "x",
-       "note": "(1.10 + 7969.6/100 + 1)"
+       "note": "(1.10 + 8200.1/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 7.2698,
+       "val": 7.62822,
        "fmt": "x",
        "children": [
         {
@@ -34145,7 +34331,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 6.85346,
+         "val": 6.86106,
          "fmt": "+"
         },
         {
@@ -34390,6 +34576,38 @@
          ]
         },
         {
+         "name": "RoG 48 + Jelly Reward 14",
+         "val": 1.05,
+         "fmt": "x",
+         "note": "1 + (RoG 48 + Jelly 14) / 100",
+         "children": [
+          {
+           "name": "Jelly Reward 14",
+           "val": 5,
+           "fmt": "+",
+           "note": "Gold Bangle"
+          },
+          {
+           "name": "Ring of Glory: Drop Rate",
+           "val": 0,
+           "fmt": "+",
+           "children": [
+            {
+             "name": "Unique Sushi Found",
+             "val": 25,
+             "fmt": "raw"
+            },
+            {
+             "name": "Bonus Value",
+             "val": 10,
+             "fmt": "raw",
+             "note": "Locked (need 49)"
+            }
+           ]
+          }
+         ]
+        },
+        {
          "name": "Companion 50 Multiplier",
          "val": 1.01,
          "fmt": "x",
@@ -34416,38 +34634,6 @@
              "fmt": "raw"
             }
            ]
-          }
-         ]
-        },
-        {
-         "name": "RoG 48 + Jelly Reward 14",
-         "val": 1,
-         "fmt": "x",
-         "note": "1 + (RoG 48 + Jelly 14) / 100",
-         "children": [
-          {
-           "name": "Ring of Glory: Drop Rate",
-           "val": 0,
-           "fmt": "+",
-           "children": [
-            {
-             "name": "Unique Sushi Found",
-             "val": 25,
-             "fmt": "raw"
-            },
-            {
-             "name": "Bonus Value",
-             "val": 10,
-             "fmt": "raw",
-             "note": "Locked (need 49)"
-            }
-           ]
-          },
-          {
-           "name": "Jelly Reward 14",
-           "val": 0,
-           "fmt": "+",
-           "note": "Gold Bangle"
           }
          ]
         },
@@ -34580,18 +34766,18 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10021,
+       "val": 1.10023,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.785866,
+       "val": 0.785879,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 154677,
+         "val": 154854,
          "fmt": "full"
         },
         {
@@ -34788,23 +34974,23 @@
         },
         {
          "name": "Top Level",
-         "val": 2853.34,
+         "val": 3005.21,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 2538.34,
+           "val": 2690.21,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1170,
+             "val": 1240,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1170,
+             "val": 1240,
              "fmt": "raw"
             },
             {
@@ -35557,17 +35743,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 24.1066,
+         "val": 24.1106,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 2264.8,
+           "val": 2265.2,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 1608.57,
+             "val": 1608.9,
              "fmt": "raw"
             },
             {
@@ -36047,9 +36233,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.785866,
+         "val": 0.785879,
          "fmt": "raw",
-         "note": "(154677-1000)/(154677+2500)*0.5+0.297"
+         "note": "(154854-1000)/(154854+2500)*0.5+0.297"
         }
        ]
       },
@@ -36071,47 +36257,47 @@
     }
    },
    "damage": {
-    "max": 6.95239e+23,
-    "min": 4.42741e+23,
+    "max": 7.02353e+23,
+    "min": 4.47271e+23,
     "mastery_pct": 63.6819,
     "mastery_cap_pct": 80,
-    "base": 457233,
-    "pct_mult": 2054690,
+    "base": 457321,
+    "pct_mult": 2061420,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 6.95239e+23,
+     "val": 7.02353e+23,
      "children": [
       {
        "name": "Max Damage",
-       "val": 6.95239e+23,
+       "val": 7.02353e+23,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 4.42741e+23,
+       "val": 4.47271e+23,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 740033000000,
+       "val": 745018000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 2054690,
+       "val": 2061420,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 1893600,
+       "val": 1899950,
        "fmt": "raw",
-       "note": "raw=494410"
+       "note": "raw=496069"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 457233,
+       "val": 457321,
        "fmt": "raw"
       },
       {
@@ -36154,17 +36340,17 @@
    "map_name": "Magma Rivertown",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 549.763,
+    "total_x": 594.147,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 549.763,
+     "val": 594.147,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 4913.78,
+       "val": 5138.78,
        "fmt": "+",
        "children": [
         {
@@ -36353,6 +36539,30 @@
          ]
         },
         {
+         "name": "Grimoire: Skull of Major Droprate",
+         "val": 225,
+         "fmt": "+",
+         "note": "grimoire 44",
+         "children": [
+          {
+           "name": "Level",
+           "val": 150,
+           "fmt": "raw"
+          },
+          {
+           "name": "Grimoire: Writhing Grimoire",
+           "val": 1.5,
+           "fmt": "x",
+           "note": "Level 50"
+          },
+          {
+           "name": "Per Level",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Vault: Drops for Days",
          "val": 76.5,
          "fmt": "+",
@@ -36407,7 +36617,7 @@
          "children": [
           {
            "name": "Emperor Kills",
-           "val": 82,
+           "val": 86,
            "fmt": "raw"
           },
           {
@@ -36702,11 +36912,6 @@
          ]
         },
         {
-         "name": "Grimoire: Skull of Major Droprate",
-         "val": 0,
-         "note": "grimoire 44"
-        },
-        {
          "name": "Measurement: Drop Rate",
          "val": 0,
          "note": "hole:meas15"
@@ -36791,7 +36996,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2541.13,
+       "val": 2546.64,
        "fmt": "+",
        "children": [
         {
@@ -37675,24 +37880,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 220.321,
+         "val": 220.824,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 38793,
+           "val": 38897,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 307,
+           "val": 308,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 110.161,
+           "val": 110.412,
            "fmt": "raw"
           },
           {
@@ -38162,6 +38367,24 @@
          ]
         },
         {
+         "name": "Dream: Faux Jewels",
+         "val": 5,
+         "fmt": "+",
+         "note": "dream 10",
+         "children": [
+          {
+           "name": "Per Level",
+           "val": 5,
+           "fmt": "raw"
+          },
+          {
+           "name": "Dream Upgrade Level",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Talent: Robbinghood",
          "val": 0
         },
@@ -38236,24 +38459,6 @@
          "val": 0
         },
         {
-         "name": "Dream: Faux Jewels",
-         "val": 0,
-         "fmt": "+",
-         "note": "dream 10",
-         "children": [
-          {
-           "name": "Per Level",
-           "val": 5,
-           "fmt": "raw"
-          },
-          {
-           "name": "Dream Upgrade Level",
-           "val": 0,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Grid: N4 Divine Design",
          "val": 0
         }
@@ -38261,13 +38466,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 76.6485,
+       "val": 78.9535,
        "fmt": "x",
-       "note": "(1.10 + 7454.9/100 + 1)"
+       "note": "(1.10 + 7685.4/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 7.17252,
+       "val": 7.52528,
        "fmt": "x",
        "children": [
         {
@@ -38460,7 +38665,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.1952,
+         "val": 5.20096,
          "fmt": "+"
         },
         {
@@ -38705,6 +38910,38 @@
          ]
         },
         {
+         "name": "RoG 48 + Jelly Reward 14",
+         "val": 1.05,
+         "fmt": "x",
+         "note": "1 + (RoG 48 + Jelly 14) / 100",
+         "children": [
+          {
+           "name": "Jelly Reward 14",
+           "val": 5,
+           "fmt": "+",
+           "note": "Gold Bangle"
+          },
+          {
+           "name": "Ring of Glory: Drop Rate",
+           "val": 0,
+           "fmt": "+",
+           "children": [
+            {
+             "name": "Unique Sushi Found",
+             "val": 25,
+             "fmt": "raw"
+            },
+            {
+             "name": "Bonus Value",
+             "val": 10,
+             "fmt": "raw",
+             "note": "Locked (need 49)"
+            }
+           ]
+          }
+         ]
+        },
+        {
          "name": "Companion 50 Multiplier",
          "val": 1.01,
          "fmt": "x",
@@ -38731,38 +38968,6 @@
              "fmt": "raw"
             }
            ]
-          }
-         ]
-        },
-        {
-         "name": "RoG 48 + Jelly Reward 14",
-         "val": 1,
-         "fmt": "x",
-         "note": "1 + (RoG 48 + Jelly 14) / 100",
-         "children": [
-          {
-           "name": "Ring of Glory: Drop Rate",
-           "val": 0,
-           "fmt": "+",
-           "children": [
-            {
-             "name": "Unique Sushi Found",
-             "val": 25,
-             "fmt": "raw"
-            },
-            {
-             "name": "Bonus Value",
-             "val": 10,
-             "fmt": "raw",
-             "note": "Locked (need 49)"
-            }
-           ]
-          },
-          {
-           "name": "Jelly Reward 14",
-           "val": 0,
-           "fmt": "+",
-           "note": "Gold Bangle"
           }
          ]
         },
@@ -38878,18 +39083,18 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.0993,
+       "val": 1.09932,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.785215,
+       "val": 0.785229,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 145998,
+         "val": 146168,
          "fmt": "full"
         },
         {
@@ -39086,23 +39291,23 @@
         },
         {
          "name": "Top Level",
-         "val": 2853.34,
+         "val": 3005.21,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 2538.34,
+           "val": 2690.21,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1170,
+             "val": 1240,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1170,
+             "val": 1240,
              "fmt": "raw"
             },
             {
@@ -39861,17 +40066,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 23.7466,
+         "val": 23.7496,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 2228.8,
+           "val": 2229.1,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 1571.31,
+             "val": 1571.65,
              "fmt": "raw"
             },
             {
@@ -40351,9 +40556,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.785215,
+         "val": 0.785229,
          "fmt": "raw",
-         "note": "(145998-1000)/(145998+2500)*0.5+0.297"
+         "note": "(146168-1000)/(146168+2500)*0.5+0.297"
         }
        ]
       },
@@ -40375,47 +40580,47 @@
     }
    },
    "damage": {
-    "max": 7.41203e+22,
-    "min": 3.54145e+22,
+    "max": 7.45758e+22,
+    "min": 3.56321e+22,
     "mastery_pct": 47.7798,
     "mastery_cap_pct": 80,
-    "base": 130698,
-    "pct_mult": 721221,
+    "base": 130712,
+    "pct_mult": 721552,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 7.41203e+22,
+     "val": 7.45758e+22,
      "children": [
       {
        "name": "Max Damage",
-       "val": 7.41203e+22,
+       "val": 7.45758e+22,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 3.54145e+22,
+       "val": 3.56321e+22,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 786320000000,
+       "val": 790706000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (WIS)",
-       "val": 890350,
+       "val": 890985,
        "fmt": "raw",
-       "note": "raw=539840"
+       "note": "raw=540225"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 721221,
+       "val": 721552,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 130698,
+       "val": 130712,
        "fmt": "raw"
       },
       {
@@ -40454,21 +40659,21 @@
    "idx": 9,
    "name": "Autistopher",
    "class": "DEATH BRINGER",
-   "map": 301,
-   "map_name": "Refraction Bend",
+   "map": 302,
+   "map_name": "Doodle Reef",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 553.427,
+    "total_x": 597.99,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 553.427,
+     "val": 597.99,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 4911.98,
+       "val": 5136.98,
        "fmt": "+",
        "children": [
         {
@@ -40657,6 +40862,30 @@
          ]
         },
         {
+         "name": "Grimoire: Skull of Major Droprate",
+         "val": 225,
+         "fmt": "+",
+         "note": "grimoire 44",
+         "children": [
+          {
+           "name": "Level",
+           "val": 150,
+           "fmt": "raw"
+          },
+          {
+           "name": "Grimoire: Writhing Grimoire",
+           "val": 1.5,
+           "fmt": "x",
+           "note": "Level 50"
+          },
+          {
+           "name": "Per Level",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Vault: Drops for Days",
          "val": 76.5,
          "fmt": "+",
@@ -40711,7 +40940,7 @@
          "children": [
           {
            "name": "Emperor Kills",
-           "val": 82,
+           "val": 86,
            "fmt": "raw"
           },
           {
@@ -41006,11 +41235,6 @@
          ]
         },
         {
-         "name": "Grimoire: Skull of Major Droprate",
-         "val": 0,
-         "note": "grimoire 44"
-        },
-        {
          "name": "Measurement: Drop Rate",
          "val": 0,
          "note": "hole:meas15"
@@ -41095,7 +41319,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2598.2,
+       "val": 2603.7,
        "fmt": "+",
        "children": [
         {
@@ -41979,24 +42203,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 220.321,
+         "val": 220.824,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 38793,
+           "val": 38897,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 307,
+           "val": 308,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 110.161,
+           "val": 110.412,
            "fmt": "raw"
           },
           {
@@ -42498,6 +42722,24 @@
          ]
         },
         {
+         "name": "Dream: Faux Jewels",
+         "val": 5,
+         "fmt": "+",
+         "note": "dream 10",
+         "children": [
+          {
+           "name": "Per Level",
+           "val": 5,
+           "fmt": "raw"
+          },
+          {
+           "name": "Dream Upgrade Level",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Talent: Robbinghood",
          "val": 0
         },
@@ -42568,24 +42810,6 @@
          ]
         },
         {
-         "name": "Dream: Faux Jewels",
-         "val": 0,
-         "fmt": "+",
-         "note": "dream 10",
-         "children": [
-          {
-           "name": "Per Level",
-           "val": 5,
-           "fmt": "raw"
-          },
-          {
-           "name": "Dream Upgrade Level",
-           "val": 0,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Grid: N4 Divine Design",
          "val": 0
         }
@@ -42593,13 +42817,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 77.1963,
+       "val": 79.5014,
        "fmt": "x",
-       "note": "(1.09 + 7510.2/100 + 1)"
+       "note": "(1.09 + 7740.7/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 7.16908,
+       "val": 7.52176,
        "fmt": "x",
        "children": [
         {
@@ -42792,7 +43016,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.1952,
+         "val": 5.20096,
          "fmt": "+"
         },
         {
@@ -43037,6 +43261,38 @@
          ]
         },
         {
+         "name": "RoG 48 + Jelly Reward 14",
+         "val": 1.05,
+         "fmt": "x",
+         "note": "1 + (RoG 48 + Jelly 14) / 100",
+         "children": [
+          {
+           "name": "Jelly Reward 14",
+           "val": 5,
+           "fmt": "+",
+           "note": "Gold Bangle"
+          },
+          {
+           "name": "Ring of Glory: Drop Rate",
+           "val": 0,
+           "fmt": "+",
+           "children": [
+            {
+             "name": "Unique Sushi Found",
+             "val": 25,
+             "fmt": "raw"
+            },
+            {
+             "name": "Bonus Value",
+             "val": 10,
+             "fmt": "raw",
+             "note": "Locked (need 49)"
+            }
+           ]
+          }
+         ]
+        },
+        {
          "name": "Companion 50 Multiplier",
          "val": 1.01,
          "fmt": "x",
@@ -43063,38 +43319,6 @@
              "fmt": "raw"
             }
            ]
-          }
-         ]
-        },
-        {
-         "name": "RoG 48 + Jelly Reward 14",
-         "val": 1,
-         "fmt": "x",
-         "note": "1 + (RoG 48 + Jelly 14) / 100",
-         "children": [
-          {
-           "name": "Ring of Glory: Drop Rate",
-           "val": 0,
-           "fmt": "+",
-           "children": [
-            {
-             "name": "Unique Sushi Found",
-             "val": 25,
-             "fmt": "raw"
-            },
-            {
-             "name": "Bonus Value",
-             "val": 10,
-             "fmt": "raw",
-             "note": "Locked (need 49)"
-            }
-           ]
-          },
-          {
-           "name": "Jelly Reward 14",
-           "val": 0,
-           "fmt": "+",
-           "note": "Gold Bangle"
           }
          ]
         },
@@ -43227,18 +43451,18 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.09456,
+       "val": 1.09459,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.781825,
+       "val": 0.781847,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 112823,
+         "val": 112987,
          "fmt": "full"
         },
         {
@@ -43435,23 +43659,23 @@
         },
         {
          "name": "Top Level",
-         "val": 2853.34,
+         "val": 3005.21,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 2538.34,
+           "val": 2690.21,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1170,
+             "val": 1240,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1170,
+             "val": 1240,
              "fmt": "raw"
             },
             {
@@ -44204,17 +44428,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 17.1586,
+         "val": 17.1606,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 1566,
+           "val": 1566.2,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 909.444,
+             "val": 909.634,
              "fmt": "raw"
             },
             {
@@ -44694,9 +44918,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.781825,
+         "val": 0.781847,
          "fmt": "raw",
-         "note": "(112823-1000)/(112823+2500)*0.5+0.297"
+         "note": "(112987-1000)/(112987+2500)*0.5+0.297"
         }
        ]
       },
@@ -44718,47 +44942,47 @@
     }
    },
    "damage": {
-    "max": 4.37344e+23,
-    "min": 2.08962e+23,
+    "max": 4.41366e+23,
+    "min": 2.10884e+23,
     "mastery_pct": 47.7798,
     "mastery_cap_pct": 80,
-    "base": 347693,
-    "pct_mult": 1750570,
+    "base": 347780,
+    "pct_mult": 1754060,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 4.37344e+23,
+     "val": 4.41366e+23,
      "children": [
       {
        "name": "Max Damage",
-       "val": 4.37344e+23,
+       "val": 4.41366e+23,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 2.08962e+23,
+       "val": 2.10884e+23,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 718535000000,
+       "val": 723520000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 1750570,
+       "val": 1754060,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 1602040,
+       "val": 1607750,
        "fmt": "raw",
-       "note": "raw=405578"
+       "note": "raw=407024"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 347693,
+       "val": 347780,
        "fmt": "raw"
       },
       {
@@ -44801,17 +45025,17 @@
    "map_name": "The Hole",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 578.901,
+    "total_x": 624.703,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 578.901,
+     "val": 624.703,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 4898.1,
+       "val": 5123.1,
        "fmt": "+",
        "children": [
         {
@@ -45000,6 +45224,30 @@
          ]
         },
         {
+         "name": "Grimoire: Skull of Major Droprate",
+         "val": 225,
+         "fmt": "+",
+         "note": "grimoire 44",
+         "children": [
+          {
+           "name": "Level",
+           "val": 150,
+           "fmt": "raw"
+          },
+          {
+           "name": "Grimoire: Writhing Grimoire",
+           "val": 1.5,
+           "fmt": "x",
+           "note": "Level 50"
+          },
+          {
+           "name": "Per Level",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Vault: Drops for Days",
          "val": 76.5,
          "fmt": "+",
@@ -45054,7 +45302,7 @@
          "children": [
           {
            "name": "Emperor Kills",
-           "val": 82,
+           "val": 86,
            "fmt": "raw"
           },
           {
@@ -45349,11 +45597,6 @@
          ]
         },
         {
-         "name": "Grimoire: Skull of Major Droprate",
-         "val": 0,
-         "note": "grimoire 44"
-        },
-        {
          "name": "Measurement: Drop Rate",
          "val": 0,
          "note": "hole:meas15"
@@ -45438,7 +45681,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2995.39,
+       "val": 3000.89,
        "fmt": "+",
        "children": [
         {
@@ -46235,7 +46478,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 90974,
+             "val": 91046,
              "fmt": "raw"
             },
             {
@@ -46367,7 +46610,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 34896800,
+             "val": 34909500,
              "fmt": "raw"
             },
             {
@@ -46400,7 +46643,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 291034,
+             "val": 292453,
              "fmt": "raw"
             },
             {
@@ -46548,24 +46791,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 220.321,
+         "val": 220.824,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 38793,
+           "val": 38897,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 307,
+           "val": 308,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 110.161,
+           "val": 110.412,
            "fmt": "raw"
           },
           {
@@ -47079,6 +47322,24 @@
          ]
         },
         {
+         "name": "Dream: Faux Jewels",
+         "val": 5,
+         "fmt": "+",
+         "note": "dream 10",
+         "children": [
+          {
+           "name": "Per Level",
+           "val": 5,
+           "fmt": "raw"
+          },
+          {
+           "name": "Dream Upgrade Level",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Talent: Robbinghood",
          "val": 0
         },
@@ -47106,24 +47367,6 @@
          "val": 0
         },
         {
-         "name": "Dream: Faux Jewels",
-         "val": 0,
-         "fmt": "+",
-         "note": "dream 10",
-         "children": [
-          {
-           "name": "Per Level",
-           "val": 5,
-           "fmt": "raw"
-          },
-          {
-           "name": "Dream Upgrade Level",
-           "val": 0,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Grid: N4 Divine Design",
          "val": 0
         }
@@ -47131,13 +47374,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 81.0306,
+       "val": 83.3356,
        "fmt": "x",
-       "note": "(1.10 + 7893.5/100 + 1)"
+       "note": "(1.10 + 8124.0/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 7.14423,
+       "val": 7.49624,
        "fmt": "x",
        "children": [
         {
@@ -47330,7 +47573,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.1952,
+         "val": 5.20096,
          "fmt": "+"
         },
         {
@@ -47558,6 +47801,38 @@
          ]
         },
         {
+         "name": "RoG 48 + Jelly Reward 14",
+         "val": 1.05,
+         "fmt": "x",
+         "note": "1 + (RoG 48 + Jelly 14) / 100",
+         "children": [
+          {
+           "name": "Jelly Reward 14",
+           "val": 5,
+           "fmt": "+",
+           "note": "Gold Bangle"
+          },
+          {
+           "name": "Ring of Glory: Drop Rate",
+           "val": 0,
+           "fmt": "+",
+           "children": [
+            {
+             "name": "Unique Sushi Found",
+             "val": 25,
+             "fmt": "raw"
+            },
+            {
+             "name": "Bonus Value",
+             "val": 10,
+             "fmt": "raw",
+             "note": "Locked (need 49)"
+            }
+           ]
+          }
+         ]
+        },
+        {
          "name": "Companion 50 Multiplier",
          "val": 1.01,
          "fmt": "x",
@@ -47584,38 +47859,6 @@
              "fmt": "raw"
             }
            ]
-          }
-         ]
-        },
-        {
-         "name": "RoG 48 + Jelly Reward 14",
-         "val": 1,
-         "fmt": "x",
-         "note": "1 + (RoG 48 + Jelly 14) / 100",
-         "children": [
-          {
-           "name": "Ring of Glory: Drop Rate",
-           "val": 0,
-           "fmt": "+",
-           "children": [
-            {
-             "name": "Unique Sushi Found",
-             "val": 25,
-             "fmt": "raw"
-            },
-            {
-             "name": "Bonus Value",
-             "val": 10,
-             "fmt": "raw",
-             "note": "Locked (need 49)"
-            }
-           ]
-          },
-          {
-           "name": "Jelly Reward 14",
-           "val": 0,
-           "fmt": "+",
-           "note": "Gold Bangle"
           }
          ]
         },
@@ -47731,18 +47974,18 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.09566,
+       "val": 1.09569,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.782616,
+       "val": 0.782635,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 119161,
+         "val": 119320,
          "fmt": "full"
         },
         {
@@ -47939,23 +48182,23 @@
         },
         {
          "name": "Top Level",
-         "val": 2853.34,
+         "val": 3005.21,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 2538.34,
+           "val": 2690.21,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1170,
+             "val": 1240,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1170,
+             "val": 1240,
              "fmt": "raw"
             },
             {
@@ -48726,17 +48969,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 17.3086,
+         "val": 17.3096,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 1543.2,
+           "val": 1543.3,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 893.537,
+             "val": 893.724,
              "fmt": "raw"
             },
             {
@@ -49216,9 +49459,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.782616,
+         "val": 0.782635,
          "fmt": "raw",
-         "note": "(119161-1000)/(119161+2500)*0.5+0.297"
+         "note": "(119320-1000)/(119320+2500)*0.5+0.297"
         }
        ]
       },
@@ -49240,47 +49483,47 @@
     }
    },
    "damage": {
-    "max": 1.5912e+22,
-    "min": 7.60272e+21,
+    "max": 1.62691e+22,
+    "min": 7.77333e+21,
     "mastery_pct": 47.7798,
     "mastery_cap_pct": 80,
-    "base": 83433.3,
-    "pct_mult": 541036,
+    "base": 83440.7,
+    "pct_mult": 541313,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.5912e+22,
+     "val": 1.62691e+22,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.5912e+22,
+       "val": 1.62691e+22,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 7.60272e+21,
+       "val": 7.77333e+21,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 352500000000,
+       "val": 360194000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 541036,
+       "val": 541313,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (LUK)",
-       "val": 213129,
+       "val": 213413,
        "fmt": "raw",
-       "note": "raw=119161"
+       "note": "raw=119320"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 83433.3,
+       "val": 83440.7,
        "fmt": "raw"
       },
       {
