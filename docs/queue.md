@@ -3,10 +3,10 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 57, 2026-12-05. Runner head 38d537c, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
-- Done: queue item 20 (Prayers adapter).
+Thread 58, 2026-12-05. Runner head 53124d1, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
+- Done: queue item 21 (Star Signs adapter).
 - Half done: none.
-- Next: queue item 21, Star Signs adapter (starSignData; equip slots, swap like stat engine, my read).
+- Next: queue item 22, Arcade adapter.
 - Open [?]: none. Tabled: brother Research guard.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
@@ -33,7 +33,7 @@ One numbered list, each item DONE or TODO. Every thread takes the first TODO, wo
 18. DONE (T55, runner a10c684, manager b8ae37e): Bubbles (his bubbleUpgradeCosts; cauldronInfoData[8] filled from Toolbox for his call only) + Vials (random roll, cost null). Ranked by raw gain, costs beside it. Engine total 189s, timeout 900.
 19. DONE (T56, runner 609bde4): Post Office (per-character adapter support added; cost 1 box point, unspent points beside it). ~7s.
 20. DONE (T57, runner 38d537c): Prayers (per character; all 19 maxed on his account, so 0 rows; equipped list per character; soul cost beside raw gain). +4s.
-21. TODO: Star Signs adapter (starSignData; equip slots, not levels: treat as swap like stat engine, my read).
+21. DONE (T58, runner 53124d1): Star Signs (swap adapter: slot x unlocked sign not already active, each tested alone; point cost beside it, budget not checked). His account: Infinite Star Signs 83 covers all 80 unlocked signs, so 0 swaps and every equipped slot flagged redundant; 1 locked (Glimmer of Beyond). +4s.
 22. TODO: Arcade adapter.
 23. TODO: Salt Lick adapter.
 24. TODO: Sigils adapter (red tier check vs Zack's "maxed at red" remark = context only).
