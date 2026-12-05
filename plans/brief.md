@@ -1,4 +1,4 @@
-# Brief, save 20261205T0355 (0.4 h old at build)
+# Brief, save 20261205T0355 (0.8 h old at build)
 
 Main goal: Spelunking: lore boss 6/10 in cave 6 (boss at depth 50; best depth 49; next unbroken object there needs POW 900,000,000,000,000,000 (you have 161,865,4… (score 55, my read: scorer top need)
 Next needs: Compass 51, The Tesseract 51, Bubbles 41
@@ -20,7 +20,7 @@ Timers: Defecaus up; Baba up
 - Cat (15 lines): Tesseract: push Total Tesseract Upgrades to 2750 (now… | Tesseract: tachyon per map + Toolbox upgrade optimizer… || Park AFK: W7 Spelunking cave 2 (Decaying Crevasse)
 - Ticles (10 lines): Ready to claim (14): do these before AFK | Buy the missing bag Loot Luggage: 1 slots (Vendor) || Park AFK: W7 Spelunking cave 2 (Decaying Crevasse)
 - Tastic (15 lines): Do the weekly boss today: Unit T-31 (2026-12-03 to 202… || Park AFK: W7 Spelunking cave 4 (One Way Opening)
-- Bish (15 lines): Active play setup: autistabish- Kill 1M Crabcakes for… || Park AFK: W7 Spelunking cave 3 (Buried Church)
+- Bish (16 lines): Active play setup: autistabish- Kill 1M Crabcakes for… || Park AFK: W7 Spelunking cave 3 (Buried Church)
 - Tacular (18 lines): Active play setup: autistacular- Kill 1M Choccies for… | Compass: kill Bloodbane the Conglomerate next (Hell Ha… | Compass: Elemental Path's next level costs 39.5M stard… || Park AFK: Fighting AFK (no candy) on a Stardust map, your pick (per-map AFK dust rates aren't in the data)
 - Totle (18 lines): Buy the Bone Joe Pickle from the W2 town shop (daily r… | Spend the unspent super talent point (5 unspent) | Unblocks other characters (do these first): autisticle… || Park AFK: W7 Spelunking cave 3 (Buried Church)
 - Matic (15 lines): Active play setup: autistomatic- Kill 1M Crabcakes for… || Park AFK: W7 Spelunking cave 4 (One Way Opening)
