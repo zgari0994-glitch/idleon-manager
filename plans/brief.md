@@ -1,8 +1,8 @@
-# Brief, save 20261205T1917 (0.1 h old at build)
+# Brief, save 20261205T1917 (0.6 h old at build)
 
 Main goal: Spelunking: lore boss 6/10 in cave 6 (boss at depth 50; best depth 49; next unbroken object there needs POW 900,000,000,000,000,000 (you have 182,126,7… (score 55, my read: scorer top need)
 Next needs: Compass 42, Bubbles 41, Sigils 41
-Timers: Defecaus up; Baba up
+Timers: Defecaus up; Baba back Sun 12:37 PM ET
 
 ## Global (77): anyone, on whoever you're on, by world
 - **W1** (6): G.01 Statue turn-ins (farmed by others): push Level 31… | G.02 Statues: ES (Box, Seesaw): no plan for this one y… | G.03 Statues: DK crystals: no plan for this one yet | G.04 Cards: lever on Autistopher: Stamps - Card Stamp:… | G.05 Stamps: raise the max level on Ladle, Bugsack, Ba… | G.06 Stamps by group (Combat / Skills / Misc)
@@ -20,7 +20,7 @@ Timers: Defecaus up; Baba up
 - Cat (15 lines): Tesseract: push Total Tesseract Upgrades to 2750 (now… | Tesseract: tachyon per map + Toolbox upgrade optimizer… || Park AFK: W7 Spelunking cave 2 (Decaying Crevasse)
 - Ticles (10 lines): Ready to claim (14): do these before AFK | Buy the missing bag Loot Luggage: 1 slots (Vendor) || Park AFK: W7 Spelunking cave 2 (Decaying Crevasse)
 - Tastic (15 lines): Do the weekly boss today: Unit T-31 (2026-12-03 to 202… || Park AFK: W7 Spelunking cave 4 (One Way Opening)
-- Bish (15 lines): Active play setup: autistabish- Kill 1M Crabcakes for… || Park AFK: W7 Spelunking cave 3 (Buried Church)
+- Bish (16 lines): Active play setup: autistabish- Kill 1M Crabcakes for… || Park AFK: W7 Spelunking cave 3 (Buried Church)
 - Tacular (16 lines): Compass: kill Purple Flurp next (Mountainous Deugh) | Compass: Elemental Path's next level costs 5.64B stard… || Park AFK: Fighting AFK (no candy) on a Stardust map, your pick (per-map AFK dust rates aren't in the data)
 - Totle (18 lines): Buy the Bone Joe Pickle from the W2 town shop (daily r… | Spend the unspent super talent point (5 unspent) | Unblocks other characters (do these first): autisticle… || Park AFK: W7 Spelunking cave 3 (Buried Church)
 - Matic (15 lines): Active play setup: autistomatic- Kill 1M Crabcakes for… || Park AFK: W7 Spelunking cave 4 (One Way Opening)
