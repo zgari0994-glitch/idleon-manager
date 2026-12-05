@@ -3,10 +3,10 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 59, 2026-12-05. Runner head ce93fd8, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
-- Done: queue item 22 (Arcade adapter).
+Thread 60, 2026-12-05. Runner head e07f172, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
+- Done: queue item 23 (Salt Lick adapter).
 - Half done: none.
-- Next: queue item 23, Salt Lick adapter.
+- Next: queue item 24, Sigils adapter.
 - Open [?]: none. Tabled: brother Research guard.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
@@ -35,7 +35,7 @@ One numbered list, each item DONE or TODO. Every thread takes the first TODO, wo
 20. DONE (T57, runner 38d537c): Prayers (per character; all 19 maxed on his account, so 0 rows; equipped list per character; soul cost beside raw gain). +4s.
 21. DONE (T58, runner 53124d1): Star Signs (swap adapter: slot x unlocked sign not already active, each tested alone; point cost beside it, budget not checked). His account: Infinite Star Signs 83 covers all 80 unlocked signs, so 0 swaps and every equipped slot flagged redundant; 1 locked (Glimmer of Beyond). +4s.
 22. DONE (T59, runner ce93fd8): Arcade (+1 per shop row from his arcadeUpgData; 100/101 scored as gold/cosmic tier, 102 maxed; ball cost per level in neither source = null, raw gain ranked, ball counts beside it; in_rotation flag). His account: 78 rows, 2 maxed, 25 move a stat. ~32s alone on 2 cores.
-23. TODO: Salt Lick adapter.
+23. DONE (T60, runner e07f172): Salt Lick (Toolbox rows; next cost = Toolbox page formula floor(baseCost x increment^level); different salt per row so cost null, raw gain ranked, next_cost/owned/affordable beside it). His account: 11 rows, 8 maxed, 3 open (Refinery speed 80/100, Damage 195/250, Cooking mastery 37/100), all affordable now. ~6s.
 24. TODO: Sigils adapter (red tier check vs Zack's "maxed at red" remark = context only).
 25. TODO: Atom Collider adapter (purchase order; Neon cost cut shown as raw cost change, not stat gain).
 26. TODO: Anvil adapter.
