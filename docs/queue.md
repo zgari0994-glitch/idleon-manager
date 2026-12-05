@@ -3,10 +3,10 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 56, 2026-12-05. Runner head 609bde4, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
-- Done: queue item 19 (Post Office adapter; engine now supports per-character adapters).
+Thread 57, 2026-12-05. Runner head 38d537c, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
+- Done: queue item 20 (Prayers adapter).
 - Half done: none.
-- Next: queue item 20, Prayers adapter (per-character, reuse perChar).
+- Next: queue item 21, Star Signs adapter (starSignData; equip slots, swap like stat engine, my read).
 - Open [?]: none. Tabled: brother Research guard.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
@@ -32,7 +32,7 @@ One numbered list, each item DONE or TODO. Every thread takes the first TODO, wo
 17. DONE (T54, runner 025d9b2, manager c4b75fb): Upgrade-order engine (run-upgrades.mjs, ADAPTERS list/get/set, group testing, +1 re-score per character per stat, ranked by gain per cost, no pick) + Stamps. In cogs.yml.
 18. DONE (T55, runner a10c684, manager b8ae37e): Bubbles (his bubbleUpgradeCosts; cauldronInfoData[8] filled from Toolbox for his call only) + Vials (random roll, cost null). Ranked by raw gain, costs beside it. Engine total 189s, timeout 900.
 19. DONE (T56, runner 609bde4): Post Office (per-character adapter support added; cost 1 box point, unspent points beside it). ~7s.
-20. TODO: Prayers adapter (prayersPerCharData; curse side shown as raw negative gains).
+20. DONE (T57, runner 38d537c): Prayers (per character; all 19 maxed on his account, so 0 rows; equipped list per character; soul cost beside raw gain). +4s.
 21. TODO: Star Signs adapter (starSignData; equip slots, not levels: treat as swap like stat engine, my read).
 22. TODO: Arcade adapter.
 23. TODO: Salt Lick adapter.
