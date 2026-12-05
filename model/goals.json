@@ -1,6 +1,6 @@
 {
  "v": 2,
- "save": "20261205T0355",
+ "save": "20261205T1917",
  "day": "2026-12-05",
  "systems": {
   "achievements": {
@@ -327,7 +327,7 @@
    "section": "Anvil",
    "rung": 1,
    "rungs": 3,
-   "now": 59.0,
+   "now": 60.0,
    "now_src": "live",
    "now_path": "anvil[*].anvilStats.availablePoints|max",
    "op": ">=",
@@ -425,7 +425,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Anvil [feeder] rung 1/3: now 59 (live) -> 0 unspent on all 11, no cap 0. Next: Spend 29 anvil points on Ticles, 11 on Totle (then the 2-4 on the rest) [my_read (data)] (+3 more scored) | STALL: live now unchanged 3 pulls"
+   "summary": "Anvil [feeder] rung 1/3: now 60 (live) -> 0 unspent on all 11, no cap 0. Next: Spend 29 anvil points on Ticles, 11 on Totle (then the 2-4 on the rest) [my_read (data)] (+3 more scored) | STALL: live now unchanged 3 pulls"
   },
   "arcade": {
    "slug": "arcade",
@@ -435,7 +435,7 @@
    "section": "Arcade",
    "rung": 1,
    "rungs": 3,
-   "now": 264,
+   "now": 288,
    "now_src": "live",
    "now_path": "arcade.balls",
    "op": "<=",
@@ -476,7 +476,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Arcade [feeder] rung 1/3: now 264 (live) -> Spend 292 balls on S tier (Tab 1 talent points first). Next: Dump balls into Tab 1 talent points bonus [Griffy]"
+   "summary": "Arcade [feeder] rung 1/3: now 288 (live) -> Spend 292 balls on S tier (Tab 1 talent points first). Next: Dump balls into Tab 1 talent points bonus [Griffy]"
   },
   "armor_sets": {
    "slug": "armor_sets",
@@ -925,9 +925,7 @@
    "target": "459T",
    "src": "Pulse + Toolbox (parser)",
    "finished": false,
-   "flags": [
-    "STALL: live now unchanged 3 pulls"
-   ],
+   "flags": [],
    "cadence": "daily",
    "look_at": "bubba.meatSlices vs upgrades[].cost; in game: Gem Shop Santa's Little Helper + Pot of Gold + Best Friend Bubba packs, coins unlocked?",
    "who": "Autistopher",
@@ -973,7 +971,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Bubba [feeder] rung 2/4: now 1,969 (live) -> 459T. Next: Buy the 12 affordable upgrades now (Dice Roll 1.4B, Buyer Grin 2.6B, Bargain 9.1B, Charisma 10B, Great Meat... [my_read (parser costs) + Pulse 2026-09-11 cap] (+1 more scored) | STALL: live now unchanged 3 pulls"
+   "summary": "Bubba [feeder] rung 2/4: now 1,969 (live) -> 459T. Next: Buy the 12 affordable upgrades now (Dice Roll 1.4B, Buyer Grin 2.6B, Bargain 9.1B, Charisma 10B, Great Meat... [my_read (parser costs) + Pulse 2026-09-11 cap] (+1 more scored)"
   },
   "cape_vine": {
    "slug": "cape_vine",
@@ -1371,7 +1369,7 @@
    "section": "none (AutoReview does not rate it)",
    "rung": 2,
    "rungs": 2,
-   "now": 189,
+   "now": 190,
    "now_src": "live",
    "now_path": "currencies.ColosseumTickets.totalAmount",
    "op": ">=",
@@ -1412,7 +1410,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Colo Scores [independent] rung 2/2: now 189 (live) -> Farm W5 + W6 colos for golden foods. Next: Spend tickets on W6 (and W5, lagging at 23.8M) for golden food [Griffy]"
+   "summary": "Colo Scores [independent] rung 2/2: now 190 (live) -> Farm W5 + W6 colos for golden foods. Next: Spend tickets on W6 (and W5, lagging at 23.8M) for golden food [Griffy]"
   },
   "companions": {
    "slug": "companions",
@@ -2152,7 +2150,7 @@
    "section": "none (AutoReview does not rate it)",
    "rung": 2,
    "rungs": 5,
-   "now": 543541,
+   "now": 544661,
    "now_src": "live",
    "now_path": "dungeons.progress",
    "op": ">=",
@@ -2160,7 +2158,7 @@
    "src": "Griffy",
    "finished": false,
    "flags": [
-    "TARGET HIT (live 543,541 >= 490,000): rung 1 done, now rung 2 -> flurbos (14.9K) into weapon power and class XP / accuracy...",
+    "TARGET HIT (live 544,661 >= 490,000): rung 1 done, now rung 2 -> flurbos (14.9K) into weapon power and class XP / accuracy...",
     "STALL: live now unchanged 4 pulls"
    ],
    "cadence": "weekly",
@@ -2225,7 +2223,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Dungeons [independent] rung 2/5: now 543,541 (live) -> flurbos (14.9K) into weapon power and class XP / accuracy, not Mega Crit gambling. Next: Spend flurbos on weapon power then class XP / accuracy [Griffy 2026-10-04] (+2 more scored) | TARGET HIT (live 543,541 >= 490,000): rung 1 done, now rung 2 -> flurbos (14.9K) into weapon power and class XP / accuracy... | STALL: live now unchanged 4 pulls"
+   "summary": "Dungeons [independent] rung 2/5: now 544,661 (live) -> flurbos (14.9K) into weapon power and class XP / accuracy, not Mega Crit gambling. Next: Spend flurbos on weapon power then class XP / accuracy [Griffy 2026-10-04] (+2 more scored) | TARGET HIT (live 544,661 >= 490,000): rung 1 done, now rung 2 -> flurbos (14.9K) into weapon power and class XP / accuracy... | STALL: live now unchanged 4 pulls"
   },
   "emperor": {
    "slug": "emperor",
@@ -2235,7 +2233,7 @@
    "section": "Emperor",
    "rung": 3,
    "rungs": 3,
-   "now": 82,
+   "now": 86,
    "now_src": "live",
    "now_path": "emperor.highestEmperorShowdown",
    "op": ">=",
@@ -2243,7 +2241,7 @@
    "src": "Pulse",
    "finished": false,
    "flags": [
-    "TARGET HIT (live 82 >= 78): rung 2 done, now rung 3 -> Big pushes in statue week with boost foods (Feasty + drag...",
+    "TARGET HIT (live 86 >= 78): rung 2 done, now rung 3 -> Big pushes in statue week with boost foods (Feasty + drag...",
     "STALL: live now unchanged 3 pulls"
    ],
    "cadence": "daily",
@@ -2287,7 +2285,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Emperor [multiplier] rung 3/3: now 82 (live) -> Big pushes in statue week with boost foods (Feasty + dragon statue multiply foods). Next: Emperor fights on Cat: stand on the small platform next to the boss and auto (skulls bounce) [Griffy 2026-08-03 ypb7kpQov30 00:05:36 + Pulse 2026-10-31 6JgdYbiEKus 00:14:18] (+1 more scored) | TARGET HIT (live 82 >= 78): rung 2 done, now rung 3 -> Big pushes in statue week with boost foods (Feasty + drag... | STALL: live now unchanged 3 pulls"
+   "summary": "Emperor [multiplier] rung 3/3: now 86 (live) -> Big pushes in statue week with boost foods (Feasty + dragon statue multiply foods). Next: Emperor fights on Cat: stand on the small platform next to the boss and auto (skulls bounce) [Griffy 2026-08-03 ypb7kpQov30 00:05:36 + Pulse 2026-10-31 6JgdYbiEKus 00:14:18] (+1 more scored) | TARGET HIT (live 86 >= 78): rung 2 done, now rung 3 -> Big pushes in statue week with boost foods (Feasty + drag... | STALL: live now unchanged 3 pulls"
   },
   "equinox": {
    "slug": "equinox",
@@ -2865,7 +2863,7 @@
    "section": "Greenstacks",
    "rung": 2,
    "rungs": 3,
-   "now": 207,
+   "now": 209,
    "now_src": "live",
    "now_path": "storage.greenStacks|len",
    "op": ">=",
@@ -2873,7 +2871,8 @@
    "src": "AutoReview + Griffy",
    "finished": false,
    "flags": [
-    "TARGET HIT (live 207 >= 200): rung 1 done, now rung 2 -> 250 greenstacks (Griffy bingo square 230+)"
+    "TARGET HIT (live 209 >= 200): rung 1 done, now rung 2 -> 250 greenstacks (Griffy bingo square 230+)",
+    "STALL: live now unchanged 3 pulls"
    ],
    "cadence": "daily",
    "look_at": "storage.greenStacks count + closest items (model/greenstacks.py)",
@@ -2924,7 +2923,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Greenstacks [feeder] rung 2/3: now 207 (live) -> 250 greenstacks (Griffy bingo square 230+). Next: Greenstack runs on the closest items (candy + skips) [Zack plan + Griffy Lt1hV8p84Oc 18:36] (+2 more scored) | TARGET HIT (live 207 >= 200): rung 1 done, now rung 2 -> 250 greenstacks (Griffy bingo square 230+)"
+   "summary": "Greenstacks [feeder] rung 2/3: now 209 (live) -> 250 greenstacks (Griffy bingo square 230+). Next: Greenstack runs on the closest items (candy + skips) [Zack plan + Griffy Lt1hV8p84Oc 18:36] (+2 more scored) | TARGET HIT (live 209 >= 200): rung 1 done, now rung 2 -> 250 greenstacks (Griffy bingo square 230+) | STALL: live now unchanged 3 pulls"
   },
   "grimoire": {
    "slug": "grimoire",
@@ -2934,7 +2933,7 @@
    "section": "The Grimoire",
    "rung": 2,
    "rungs": 3,
-   "now": 5457,
+   "now": 5958,
    "now_src": "live",
    "now_path": "grimoire.totalUpgradeLevels",
    "op": ">=",
@@ -2942,7 +2941,7 @@
    "src": "Griffy",
    "finished": false,
    "flags": [
-    "TARGET HIT (live 5,457 >= 3,150): rung 1 done, now rung 2 -> Damage + accuracy so AFK Info hits the target map",
+    "TARGET HIT (live 5,958 >= 3,150): rung 1 done, now rung 2 -> Damage + accuracy so AFK Info hits the target map",
     "STALL: live now unchanged 3 pulls"
    ],
    "cadence": "daily",
@@ -2992,7 +2991,7 @@
     "Autistopher"
    ],
    "split": null,
-   "summary": "Grimoire [blocker] rung 2/3: now 5,457 (live) -> Damage + accuracy so AFK Info hits the target map. Next: Buy every affordable level now (about 11 first levels: 6 on bone type 0, 3 on type 1, 2 on type 2), then fa... [AutoReview + Griffy 2026-10-16 yxgmoZQ59mY 00:46:35] (+1 more scored) | TARGET HIT (live 5,457 >= 3,150): rung 1 done, now rung 2 -> Damage + accuracy so AFK Info hits the target map | STALL: live now unchanged 3 pulls"
+   "summary": "Grimoire [blocker] rung 2/3: now 5,958 (live) -> Damage + accuracy so AFK Info hits the target map. Next: Buy every affordable level now (about 11 first levels: 6 on bone type 0, 3 on type 1, 2 on type 2), then fa... [AutoReview + Griffy 2026-10-16 yxgmoZQ59mY 00:46:35] (+1 more scored) | TARGET HIT (live 5,958 >= 3,150): rung 1 done, now rung 2 -> Damage + accuracy so AFK Info hits the target map | STALL: live now unchanged 3 pulls"
   },
   "hat_rack": {
    "slug": "hat_rack",
@@ -3096,7 +3095,7 @@
    "section": "Islands",
    "rung": 2,
    "rungs": 3,
-   "now": 11.125,
+   "now": 20.125,
    "now_src": "live",
    "now_path": "islands.bottles",
    "op": ">=",
@@ -3149,7 +3148,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Islands [independent] rung 2/3: now 11.12 (live) -> 570. Next: Collect trash; buy any missing island stamp [Griffy 2026-09-21 KHuU392EW-4 00:58:30] (+1 more scored)"
+   "summary": "Islands [independent] rung 2/3: now 20.12 (live) -> 570. Next: Collect trash; buy any missing island stamp [Griffy 2026-09-21 KHuU392EW-4 00:58:30] (+1 more scored)"
   },
   "jelly_operator": {
    "slug": "jelly_operator",
@@ -3545,7 +3544,7 @@
    "section": "Library",
    "rung": 1,
    "rungs": 3,
-   "now": 77,
+   "now": 49,
    "now_src": "live",
    "now_path": "libraryTimes.bookCount",
    "op": ">=",
@@ -3586,7 +3585,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Library [feeder] rung 1/3: now 77 (live) -> Book the card's #1-9 ranked talents to 328 (e.g. Archlord Of The Pirates 223, Dank Rank.... Next: Spend books on the top ranked talent (always show #1-55 rank) [AutoReview + Griffy 2026-10-04]"
+   "summary": "Library [feeder] rung 1/3: now 49 (live) -> Book the card's #1-9 ranked talents to 328 (e.g. Archlord Of The Pirates 223, Dank Rank.... Next: Spend books on the top ranked talent (always show #1-55 rank) [AutoReview + Griffy 2026-10-04]"
   },
   "meals": {
    "slug": "meals",
@@ -4680,7 +4679,7 @@
      "then": "buy Resource Grades once 270 armory levels unlock it",
      "source": "Toolbox",
      "state": "fired",
-     "cur": 217245.689575907,
+     "cur": 282612.330370271,
      "val": 61824
     },
     {
@@ -4881,7 +4880,7 @@
    "section": "Slab",
    "rung": 1,
    "rungs": 3,
-   "now": 1587,
+   "now": 1595,
    "now_src": "live",
    "now_path": "looty.lootedItems",
    "op": ">=",
@@ -4917,7 +4916,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Slab [independent] rung 1/3: now 1,587 (live) -> 1,600. Next: Grab 40 easy Slab items (fish, catching tool, marbles, Bone Meal, Icebreaker) [Griffy 2026-04-23 kD7KZ5zX6Ss 00:47:59]"
+   "summary": "Slab [independent] rung 1/3: now 1,595 (live) -> 1,600. Next: Grab 40 easy Slab items (fish, catching tool, marbles, Bone Meal, Icebreaker) [Griffy 2026-04-23 kD7KZ5zX6Ss 00:47:59]"
   },
   "snail_mail": {
    "slug": "snail_mail",
@@ -4934,7 +4933,9 @@
    "target": "Snail Mail comes from Meadow runs: normal run (no shortcut), go as deep as possible, 3-4 characters",
    "src": "Pulse",
    "finished": false,
-   "flags": [],
+   "flags": [
+    "STALL: live now unchanged 4 pulls"
+   ],
    "cadence": "daily",
    "look_at": "account.gaming.snailLevel / snail",
    "who": "Autistastic\"   # Gaming owner",
@@ -4962,7 +4963,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Snail Mail [feeder] rung 1/3: now 16 (live) -> Snail Mail comes from Meadow runs: normal run (no shortcut), go as deep as possible, 3-.... Next: Meadow run (normal, deepest) with 3-4 characters for Snail Mail + Blinding Lanterns [Pulse]"
+   "summary": "Snail Mail [feeder] rung 1/3: now 16 (live) -> Snail Mail comes from Meadow runs: normal run (no shortcut), go as deep as possible, 3-.... Next: Meadow run (normal, deepest) with 3-4 characters for Snail Mail + Blinding Lanterns [Pulse] | STALL: live now unchanged 4 pulls"
   },
   "sneaking": {
    "slug": "sneaking",
@@ -5117,7 +5118,7 @@
    "section": "Stamps",
    "rung": 2,
    "rungs": 4,
-   "now": 10197.0,
+   "now": 10207.0,
    "now_src": "live",
    "now_path": "stamps.*[*].level|sum",
    "op": ">=",
@@ -5160,7 +5161,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Stamps [feeder] rung 2/4: now 10,197 (live) -> 11000. Next: Level Ladle stamp toward 180 if materials not reserved [Toolbox]"
+   "summary": "Stamps [feeder] rung 2/4: now 10,207 (live) -> 11000. Next: Level Ladle stamp toward 180 if materials not reserved [Toolbox]"
   },
   "star_signs": {
    "slug": "star_signs",
@@ -5499,7 +5500,7 @@
    "section": "Sushi Station",
    "rung": 1,
    "rungs": 3,
-   "now": 1694468111224400,
+   "now": 3288906766830780,
    "now_src": "live",
    "now_path": "sushiStation.currency.bucks",
    "op": ">=",
@@ -5547,7 +5548,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Sushi Station [independent] rung 1/3: now 1.69e+15 (live) -> Fuel Capacity III 1. Next: Buy Fuel Capacity III (319M), Sushi Tier Vision (1.07B), Shake N' Bake (1.31B), then Fuel Capacity II/I + F... [AutoReview + data]"
+   "summary": "Sushi Station [independent] rung 1/3: now 3.29e+15 (live) -> Fuel Capacity III 1. Next: Buy Fuel Capacity III (319M), Sushi Tier Vision (1.07B), Shake N' Bake (1.31B), then Fuel Capacity II/I + F... [AutoReview + data]"
   },
   "talents": {
    "slug": "talents",
@@ -5768,7 +5769,7 @@
    "section": "none (AutoReview does not rate it)",
    "rung": 1,
    "rungs": 3,
-   "now": 38779,
+   "now": 38878,
    "now_src": "live",
    "now_path": "tome.totalPoints",
    "op": ">=",
@@ -5799,7 +5800,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Tome [independent] rung 1/3: now 38,779 (live) -> No Tome-only pushes; rank follows account progress. Next: None standalone. When working Bubbles/Menagerie/Arcade, note the Tome gain [Griffy 2026-04-23 kD7KZ5zX6Ss 00:42:49]"
+   "summary": "Tome [independent] rung 1/3: now 38,878 (live) -> No Tome-only pushes; rank follows account progress. Next: None standalone. When working Bubbles/Menagerie/Arcade, note the Tome gain [Griffy 2026-04-23 kD7KZ5zX6Ss 00:42:49]"
   },
   "trapping": {
    "slug": "trapping",
