@@ -3,10 +3,10 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 62, 2026-12-05. Runner head 2bcc40a, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
-- Done: queue item 25 (Atom Collider adapter).
+Thread 63, 2026-12-05. Runner head 81cba05, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
+- Done: queue item 26 (Anvil adapter).
 - Half done: none.
-- Next: queue item 26, Anvil adapter.
+- Next: queue item 27, Forge adapter.
 - Open [?]: none. Tabled: brother Research guard.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
@@ -38,7 +38,7 @@ One numbered list, each item DONE or TODO. Every thread takes the first TODO, wo
 23. DONE (T60, runner e07f172): Salt Lick (Toolbox rows; next cost = Toolbox page formula floor(baseCost x increment^level); different salt per row so cost null, raw gain ranked, next_cost/owned/affordable beside it). His account: 11 rows, 8 maxed, 3 open (Refinery speed 80/100, Damage 195/250, Cooking mastery 37/100), all affordable now. ~6s.
 24. DONE (T61, runner 5b9db30): Sigils (+1 tier per sigil from cauldronP2WData[4]; cost = charge still needed, one currency, ranked by gain per charge; hours on one char at Toolbox sigil speed 641/hr beside it; Toolbox nextCost null = maxed_for_now). His save: 23 rows, Pea Pod jade (next tier not open), Pipe Gauge + Trove boosted, 20 at base unlocked tier, 0 ethereal/eclectic; only Trove has chars assigned (Cat, Ticles, Naut, Topher). ~32s.
 25. DONE (T62, runner 2bcc40a): Atom Collider (atomsData; Toolbox next cost with divisor applied, one currency = particles, ranked by gain per particle, affordable flag; Neon cost cut = raw cost change only: -0.36% on every atom cost, ~9.5M particles off the next level of open rows). His save: 11 open, 3 maxed, 3 locked (#14-16), 320M particles; 3 rows move a stat (Helium + Neon damage, Aluminium skill eff), 8 no stat effect in his descriptors. ~9s.
-26. TODO: Anvil adapter.
+26. DONE (T63, runner 81cba05): Anvil (per character; +1 EXP/Speed/Capacity point, cost 1 anvil point; points feed no stat descriptor, so scored as raw anvil change on his anvilProductionStats; next point coin/material price beside it). His save: EXP point ~+0.9-1.1% EXP multi vs Speed ~+0.06-0.08%, Capacity ~+0.2-0.3%; unspent points on 10 chars (Ticles 60, Tacular 56), Topher -426 flagged. ~5s.
 27. TODO: Forge adapter.
 28. TODO: Bribes adapter.
 29. TODO: Hat Rack adapter.

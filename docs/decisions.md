@@ -204,3 +204,10 @@ Full dated history of Zack's IdleOn decisions, copied verbatim from Claude's mem
 - One currency (particles) -> ranked by gain per particle; affordable flag vs particles owned.
 - Neon (#9) cost cut shown only as raw cost change (divisor 1+sum/100, +1 Neon = +1): -0.363% every atom cost, 9.5M particles off next level of the 11 open rows. Not counted as stat gain (queue rule).
 - His save: Neon +1 damage only +0.0003% in his descriptor, Fluoride moves no Cooking stat: values unverified vs in-game (PLAN 3.5), raw output kept.
+
+## 2026-12-05 Thread 63: queue item 26 Anvil adapter (runner 81cba05)
+- Adapter anvil in run-upgrades.mjs, per character. Points = his anvilPAStatsData[ci] ([0] unspent, [1] coin-bought, [2] material-bought, [3] EXP, [4] Speed, [5] Capacity); indices match Toolbox anvilStats on all 11.
+- Rows = +1 EXP / Speed / Capacity point, cost 1 anvil point. Anvil points feed none of his stat descriptors (engine finds 0 moves, as expected), so each row carries anvil_change = raw % change in his anvilProductionStats speed / EXP multiplier / capacity. Kept apart from stat gain (same rule as Neon cost cut, T62).
+- Per character beside it: anvil_now (speed, EXP multi, capacity, next point coin + material price = his coinCost/materialCost), unspent points, bought counts, toolbox_points_match.
+- His save: coin 600 / material 700 bought on all 11 (my read: likely the caps, not checked). EXP point ~+0.9-1.1% EXP multi (multi ~43-54, soft-capped above 20), Speed ~+0.06-0.08%, Capacity ~+0.2-0.3%. Unspent: Cat 5, Ticles 60, Tastic 2, Bish 7, Tacular 56, Totle 1, Matic 14, Naut 3, Tachio 5; Topher -426 (flagged, no guess why). Values unverified vs in-game (PLAN 3.5).
+- One descriptor error in the run is his code (skill-exp/Alchemy "Saved Alchemy job is missing"), untouched. ~5s alone.
