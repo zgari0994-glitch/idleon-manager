@@ -3,10 +3,11 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 83, 2026-12-05. Runner head 8c55540, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
-- Done: queue item 49 (Breeding adapter, in the pull).
-- Half done: none. Setup note: runner is private, clone it after add_repo (git clone --depth 1). Snapshot path = idleon-manager snapshots/<contents of snapshots/LATEST>. corgan = git clone github.com/corgan/idleon-research-optimizer, checkout state/last-good.txt. Toolbox = git clone --depth 1 github.com/Morta1/IdleonToolbox.
-- Next: queue item 50 (Tier C Refinery global flow).
+Thread 84, 2026-12-05. Runner head 8c55540, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
+- Done: none (thread hit ~15 calls on setup + scoping).
+- Half done: queue item 50 (Refinery). Scoped, nothing built. Toolbox already has the whole flow logic in parsers/world-3/refinery.ts: getSaltsBalance (per salt output/hr, consumed/hr by next salt, isDeficit, maxSafeRank = highest rank the salt above + printed mats can feed, limitedBy, outputMaxed), getSaltMatsTimeLeft (hours until each mat runs dry, net of salt income + printer), getPrinterCoveredMats, calcTimeToRankUp (hours to power cap, ready flag), getRefineryCycleTimes. tb_parsed today has account.refinery (salts with rank/refined/powerCap/active/cost+totalAmount) but none of those computed numbers. His save: 7 of 9 salts unlocked, all active, auto-refine 0% on all; ranks 45/34/28/20/17/16/4; Crosslink 612/3000; Propagated + Anionic locked.
+  Build: (1) tools/tbparse/zack.test.mjs websiteExtras: add out.refinery = safe(() => ({ cycleTimes, balance: getSaltsBalance(...) minus maxSafeRankBreakdown, matsTimeLeft: getSaltMatsTimeLeft(...), printerCovered: getPrinterCoveredMats(...), rankUp: salts.map(calcTimeToRankUp(..., includeSquireCycles=false)) })) (imports from @parsers/world-3/refinery). (2) runner run-refinery.mjs reads tb_parsed account._zack.web.refinery, writes refinery.json: per salt rank vs maxSafeRank (rank up / hold / over-ranked = deficit), hours to rank-up ready, hours until first mat runs dry + which mat, printer-covered mats; flags = stall (deficit or mat < 24h) and fill (ready to rank up); raw, no pick. (3) cogs.yml step + publish copy like printer.json. (4) test on 20261205T1917 (tb_parse.sh then node run-refinery.mjs), 0 mismatches vs Toolbox fields, mark DONE.
+- Next: finish queue item 50 (steps above), then 51.
 - Open [?]: none. Tabled: brother Research guard.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
