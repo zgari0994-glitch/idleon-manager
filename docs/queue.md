@@ -3,11 +3,11 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 68, 2026-12-05. Runner head 9d0cab3, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
-- Done: queue item 32 (Cape Vine adapter, ~14s alone on 2 cores), built and tested but HELD out of the pull (HELD list in run-upgrades.mjs; UP_EXTRA=cape_vine turns it on) because the engine is at the 5 min bar.
-- Waiting on Zack: OK to add Cape Vine (~+14s, engine ~5.2 min) and later adapters to the pull past the 5 min bar (asked Thread 68 with exact text).
+Thread 69, 2026-12-05. Runner head 51d715a, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
+- Done: queue item 33 (Tome adapter, info only, ~1s), HELD out of the pull with Cape Vine (HELD list in run-upgrades.mjs; UP_EXTRA=tome). Engine now skips re-scoring for adapters with no rows.
+- Waiting on Zack: OK to add Cape Vine (~+14s, engine ~5.2 min), Tome (~1s) and later adapters to the pull past the 5 min bar (asked Thread 68 and 69 with exact text).
 - Half done: none.
-- Next: queue item 33, Tome adapter (build it held the same way if Zack hasn't answered).
+- Next: queue item 34, Gallery adapter (build it held the same way if Zack hasn't answered).
 - Open [?]: none. Tabled: brother Research guard.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
@@ -46,7 +46,7 @@ One numbered list, each item DONE or TODO. Every thread takes the first TODO, wo
 30. DONE (T67, no build): Obols BIS already covered by stat engine item 15 (T51, runner 1a7d74d): personal board swaps from shared obol inventory, on demand. Family board NOT swapped (shared by all 11, my read), flagged.
 31. DONE (T67, runner 45eeb9c): Equinox (account-wide; his dreamData[i+2] from save/data.js, not saveData; Toolbox equinox rows with cloud-raised max; cost = 1 full bar per level, raw gain ranked; bar now/required/rate/hours to full + open clouds beside it). His save: 72 levels, 31 clouds, save matches Toolbox; 7 open, 5 maxed, 2 locked (Nonstop Studies, Hmm...); Equinox Symbols tops most stats (~+1% HP, ~+0.5% Catching eff), Faux Jewels drop rate ~+0.06%; 4 move no stat (Slow Roast Wiz, Lab Fuse, Metal Detector, Food Lust). ~12s on 2 cores.
 32. DONE (T68, runner 9d0cab3): Cape Vine (account-wide swap adapter like hat rack: each eligible cape not on his vine, spelunkData[54], put on alone and re-scored; Toolbox capeVine rows; cost null, drops/crafts/events; in_storage flag; golden slot contents beside it, no reorder tested). His save: 15 of 23 on the vine (multi 1.15), 8 rows all unacquired, 0 in storage, save matches Toolbox; golden slot holds Radiant Amarok Backstabber (10% defence). ~14s. HELD out of the pull until Zack OKs the time (UP_EXTRA=cape_vine).
-33. TODO: Tome adapter (points per line, not purchasable: show current vs next threshold per line, my read).
+33. DONE (T69, runner 51d715a): Tome adapter, info only (tome_lines: qty, points/max, next 10% step qty via corgan's tomePCT on Toolbox x1-x3, next colour tier; 0 mismatches vs Toolbox; ~1s). HELD out of the pull (UP_EXTRA=tome).
 34. TODO: Gallery adapter.
 35. TODO: Menagerie adapter.
 36. TODO: Zenith Market adapter.
