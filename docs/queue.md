@@ -3,10 +3,10 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 69, 2026-12-05. Runner head 124a987, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
-- Done: queue item 33 (Tome adapter, info only, ~1s). Zack OKd going past the 5 min engine bar: Cape Vine + Tome now in the pull (HELD list empty). Engine skips re-scoring for adapters with no rows.
+Thread 70, 2026-12-05. Runner head 6daeadf, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
+- Done: queue item 34 (Gallery adapter, ~100s, in the pull). Engine now ~6.8 min alone (OK per Zack T69); whole pull still well under the 60 min limit.
 - Half done: none.
-- Next: queue item 34, Gallery adapter (goes straight into the pull).
+- Next: queue item 35, Menagerie adapter (goes straight into the pull).
 - Open [?]: none. Tabled: brother Research guard.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
@@ -46,7 +46,7 @@ One numbered list, each item DONE or TODO. Every thread takes the first TODO, wo
 31. DONE (T67, runner 45eeb9c): Equinox (account-wide; his dreamData[i+2] from save/data.js, not saveData; Toolbox equinox rows with cloud-raised max; cost = 1 full bar per level, raw gain ranked; bar now/required/rate/hours to full + open clouds beside it). His save: 72 levels, 31 clouds, save matches Toolbox; 7 open, 5 maxed, 2 locked (Nonstop Studies, Hmm...); Equinox Symbols tops most stats (~+1% HP, ~+0.5% Catching eff), Faux Jewels drop rate ~+0.06%; 4 move no stat (Slow Roast Wiz, Lab Fuse, Metal Detector, Food Lust). ~12s on 2 cores.
 32. DONE (T68, runner 9d0cab3): Cape Vine (account-wide swap adapter like hat rack: each eligible cape not on his vine, spelunkData[54], put on alone and re-scored; Toolbox capeVine rows; cost null, drops/crafts/events; in_storage flag; golden slot contents beside it, no reorder tested). His save: 15 of 23 on the vine (multi 1.15), 8 rows all unacquired, 0 in storage, save matches Toolbox; golden slot holds Radiant Amarok Backstabber (10% defence). ~14s. In the pull from runner 124a987 (Zack OK T69).
 33. DONE (T69, runner 51d715a): Tome adapter, info only (tome_lines: qty, points/max, next 10% step qty via corgan's tomePCT on Toolbox x1-x3, next colour tier; 0 mismatches vs Toolbox; ~1s). In the pull from runner 124a987 (Zack OK T69).
-34. TODO: Gallery adapter.
+34. DONE (T70, runner 6daeadf): Gallery (account-wide swap adapter: nametag +1 level from spelunkData[17], trophy not on a podium put alone on the first empty podium from spelunkData[16]; cost null, raw gain ranked; no podium reorder tested). His save: 48 rows (37 nametag, 11 trophy), 15 maxed, 0 mismatches; 15 podiums, 2 empty; Club Member + Original Gamer in gallery inventory. ~100s. In the pull.
 35. TODO: Menagerie adapter.
 36. TODO: Zenith Market adapter.
 37. TODO: Legend Talents adapter.
