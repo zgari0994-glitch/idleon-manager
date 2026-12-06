@@ -284,3 +284,9 @@ Full dated history of Zack's IdleOn decisions, copied verbatim from Claude's mem
 
 ## T98 (2026-12-06)
 - Queue 55 DONE: run-deathnote.mjs, run-printer.mjs, run-refinery.mjs write account/snapshot/save_utc (runner 408fcde). No manager change needed; resultage.wrap reads snapshot when these get wired to cards.
+
+
+## 2026-12-06 Thread 99 (queue 56)
+- Runner 111a871: run-upgrades.mjs records seconds per system (max across parts = wall time), system_seconds sorted, slowest list in step summary, per-system line on stderr (shows where a killed run was).
+- Local run on 20261206T0346, 2 cores, UP_DEADLINE 2400: 667.5s, 215,707 re-scores, 34/34 systems, not partial. Slowest: breeding 84s, bubbles 82s, stamps 72s, hat_rack 72s, gallery 68s, vials 43s, arcade 33s; rest under 25s. No runaway adapter: total growth from adding ~30 adapters (T54-T79), confirms T94.
+- Kill visibility already built T94 (partial write + ::warning::). Item 56 DONE.
