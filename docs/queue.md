@@ -3,10 +3,10 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 65, 2026-12-05. Runner head 7c95090, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
-- Done: queue items 27 (Forge adapter), 28 (Bribes adapter).
+Thread 66, 2026-12-05. Runner head c97262b, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
+- Done: queue item 29 (Hat Rack adapter). Engine now ~196s + ~92s hat rack (2 cores) = ~4.8 min; under the 5 min add bar but headroom is nearly gone, tell Zack before the next slow adapter.
 - Half done: none.
-- Next: queue item 29, Hat Rack adapter.
+- Next: queue item 30, Obols BIS check vs stat engine.
 - Open [?]: none. Tabled: brother Research guard.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
@@ -41,7 +41,7 @@ One numbered list, each item DONE or TODO. Every thread takes the first TODO, wo
 26. DONE (T63, runner 81cba05): Anvil (per character; +1 EXP/Speed/Capacity point, cost 1 anvil point; points feed no stat descriptor, so scored as raw anvil change on his anvilProductionStats; next point coin/material price beside it). His save: EXP point ~+0.9-1.1% EXP multi vs Speed ~+0.06-0.08%, Capacity ~+0.2-0.3%; unspent points on 10 chars (Ticles 60, Tacular 56), Topher -426 flagged. ~5s.
 27. DONE (T65, runner 25f2b84): Forge (account-wide; Toolbox forge.upgrades rows, level checked vs his ForgeLV, next coin cost; forge state beside it). His save: all 6 upgrades maxed (16 slots, 700% speed, 178M ore cap), 0 rows; 0 of 16 slots hold ore at save time. ~8s.
 28. DONE (T65, runner 7c95090): Bribes (account-wide one-time buys; his bribeStatusData 0->1 re-scored through getBribeBonus; Toolbox name/effect/price/state beside it). His save: 40 of 41 bought; the 41st is the game's 'no more bribes' filler, flagged placeholder in locked. 0 rows. ~6s.
-29. TODO: Hat Rack adapter.
+29. DONE (T66, runner c97262b): Hat Rack (account-wide swap adapter: each premium hat not on his rack, S.spelunkData[46], put on alone and re-scored; his premhat UQ + base stats x hatrack multi, +1% multi per hat; cost null, gem shop / event hats, raw gain ranked; in_storage flag = hat in a chest/inventory). His save: 42 of 93 racked (multi 1.52), 51 rows, 0 in storage, save matches Toolbox. Top: Time Traveler Top Hat (credited kills ~+45%), Warlock Hat (class EXP ~+18%, damage ~+19%), Festive Beast Mask (coins ~+23%), Fanned Blossomage (drop rate ~+2%). ~92s alone on 2 cores.
 30. TODO: Obols BIS: check stat engine item 15 already covers it (personal board); if so mark DONE with no build, family board flagged.
 31. TODO: Equinox adapter.
 32. TODO: Cape Vine adapter.
@@ -73,7 +73,7 @@ One numbered list, each item DONE or TODO. Every thread takes the first TODO, wo
 - Batch adapters: 2-3 per thread so startup cost is shared; hand off at ~15 calls.
 - Adapter recipe (don't read run-upgrades.mjs whole): `grep -n "^  [a-z_]*: {\|^const WANT_SYS" run-upgrades.mjs` then read only the closest existing adapter as a model (global: stamps/bubbles/vials; per character: post_office). Shape: `name: { currency, perChar?: true, list(ci?) -> { rows, locked, maxed?, name_mismatch?, ...extras }, get(r), set(r, lv) }`. Row = { key (unique, per-char keys include ci), name, category, effect, level, max_level, cost (number = gain/cost ranking, else null + cost_currency), ...ids for get/set }. Check Toolbox order against his data by name (mismatch list). Imports at top: add his data/customlists names to the existing import lines. Quick test: `UP_SYSTEMS=<name> node run-upgrades.mjs /tmp/corgan $S/raw.json.gz $S/tb_parsed.json.gz /tmp/x.json`. Engine already runs every adapter in the pull: no cogs.yml change.
 - System item: runner hook on (git config core.hooksPath .githooks), scout his calc page + workers, on-load defaults, every tab, buttons at defaults, no pick, local run on latest save, cogs.yml step with YAML validated, decisions.md line, queue mark.
-- Engine adapter (19-48): read the system from tb_parsed (levels, max, next cost, currency); prefer his own cost code if it exists (bubbles: bubbleUpgradeCosts); find where corgan's descriptors read it (js/save/data.js export or saveData key); add to ADAPTERS in run-upgrades.mjs (list / get / set); local run (UP_SYSTEMS=<name>, UP_CHARS=0 for a quick check); watch total runtime vs the ~5 min bar (~196s now, ~100s headroom; tell Zack before going over); decisions.md line; queue mark.
+- Engine adapter (19-48): read the system from tb_parsed (levels, max, next cost, currency); prefer his own cost code if it exists (bubbles: bubbleUpgradeCosts); find where corgan's descriptors read it (js/save/data.js export or saveData key); add to ADAPTERS in run-upgrades.mjs (list / get / set); local run (UP_SYSTEMS=<name>, UP_CHARS=0 for a quick check); watch total runtime vs the ~5 min bar (~288s now with hat rack, ~10s headroom under 5 min; tell Zack before adding a slow adapter); decisions.md line; queue mark.
 
 ## Zack-only (in game, not queue)
 - Sneak gear swap check (twin 6 Lotus Flower 326 -> Black Belt 85, proven=false).
