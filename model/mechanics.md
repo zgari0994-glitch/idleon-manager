@@ -1,4 +1,4 @@
-# Mechanics layer · game save 2026-12-06 01:57 PM ET
+# Mechanics layer · game save 2026-12-06 04:14 PM ET
 
 Rule-changers and account-wide buffs you own. Facts from the save; sources for missing items added separately.
 
@@ -109,7 +109,7 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Daily Shopping Spree 4/4: The first { upgrades you buy each day for Masterclasses are 80% cheaper
 - May the Best Man Win 1/1: The Multi Meritocracy gives a +{% higher multiplier for the winning bonus of the week
 - Furry Friends Forever 2/2: The 'rest-of-the-game' bonuses from your friends Orion and Poppy are all }x bigger
-- Best Story Ever Told 2/3: }x higher Reward Multi for all Monument Stories in the W5 caverns. Also, reward multi's build up for an extra +{ hours!
+- Best Story Ever Told 3/3: }x higher Reward Multi for all Monument Stories in the W5 caverns. Also, reward multi's build up for an extra +{ hours!
 - Lightning Fast Naps 2/2: }x faster Stamina regeneration for Spelunking
 - Inevitable Builder 3/3: Gives 1 additional Trimmed Construction Slot, and makes them }x faster for a total bonus speed of $x!
 - Obsolete No More 1/1: The Metal Detector bonus from Equinox Valley no longer resets when you find a new best nugget. Also, }x Equinox Bar Fill Rate
@@ -157,12 +157,12 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Smart Eye: Raises the minimum possible Roll by +1 for each failed Roll, up to +$. This resets back to 0 upon a successful Roll. Also +{% Research EXP Gain.
 
 ## Kill-count talents
-- Archlord of the Pirates (Drop Rate and Class EXP): 14917 kills, value 18.59. Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day
-- King of the Remembered (Printer Output): 3563725 kills, value 23.83. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
+- Archlord of the Pirates (Drop Rate and Class EXP): 14920 kills, value 18.59. Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day
+- King of the Remembered (Printer Output): 3572500 kills, value 23.91. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
 - Wormhole Emperor (Damage): 632961 kills, value 6.12. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
 
 ## Family bonuses (top level of each class, account-wide)
-- Journeyman 905; Maestro 905; Voidwalker 905; Warrior 996; Barbarian 987; Squire 996; Blood Berserker 987; Death Bringer 987; Divine Knight 996; Royal Guardian 996; Archer 1015; Bowman 992; Hunter 1015; Siege Breaker 992; Wind Walker 1015; Beast Master 1015; Mage 1008; Wizard 1008; Shaman 984; Elemental Sorcerer 1008; Bubonic Conjuror 984; Arcane Cultist 984
+- Journeyman 905; Maestro 905; Voidwalker 905; Warrior 997; Barbarian 988; Squire 997; Blood Berserker 988; Death Bringer 988; Divine Knight 997; Royal Guardian 997; Archer 1015; Bowman 993; Hunter 1015; Siege Breaker 993; Wind Walker 1015; Beast Master 1015; Mage 1008; Wizard 1008; Shaman 984; Elemental Sorcerer 1008; Bubonic Conjuror 984; Arcane Cultist 984
 
 ## Divinity blessings
 - Snehebatu None; Arctis None; Nobisect None; Harriep None; Goharut None; Omniphau None; Purrmep None; Flutterbis None; Kattlekruk None; Bagur None
@@ -173,7 +173,7 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 ## Cosmetics with stats
 - Hats on rack: 42
 - Capes on vine: 15; missing: Easter Egg Backpack, Giant Rose, Giant Violet, Giant Starflower, Dragonroll Mantlepiece, Beeg Egg, Bladed Rucksack, Lovely Balloon
-- Gallery multi 1.56x
+- Gallery multi 1.62x
 - Trophies missing: Ultra Unboxer, Megalodon, Idle Skiller, Master of Nothing, Nebula Royal, Baller, Heroic Spirit, Nine Dart Finish, Luckiest Lad
 - Nametags missing: Spring Flowers Nametag, Trash Tuna Nametag, Summer Shovel Nametag, 3rd Anniversary IdleOn Nametag, Lovely Day Nametag, Spectacular 4th Year Nametag, 4th Anniversary IdleOn Nametag, Deadbones Nametag, Treasure Nametag, Tome Expert Nametag, Tome Elite Nametag, Tome Pro Nametag, Tome Master Nametag, Reliquarium Nametag, Sweet Chocolate Nametag, Pot of Gold Nametag, Emerald Nametag, 5th Anniversary IdleOn Nametag, Wonderful 5th Year Nametag, Grand Egg Nametag, All That Glitters Nametag, Singed Nametag, Spooky Scary Nametag
 - How to get each missing one (pack vs in-game): source pass pending (wiki).

@@ -1,9 +1,9 @@
 {
  "meta": {
-  "game_save_utc": "2026-12-06T18:57:57.313000+00:00",
-  "game_save_et": "2026-12-06 01:57 PM ET",
-  "review_run_et": "2026-12-06 02:01 PM ET",
-  "autoreview_last_update": "Dec 6, 2026, 6:57:57 PM UTC",
+  "game_save_utc": "2026-12-06T21:14:31.313000+00:00",
+  "game_save_et": "2026-12-06 04:14 PM ET",
+  "review_run_et": "2026-12-06 04:18 PM ET",
+  "autoreview_last_update": "Dec 6, 2026, 9:14:31 PM UTC",
   "switches": {
    "autoloot": "on",
    "doot": "on",
@@ -43,7 +43,7 @@
    }
   },
   {
-   "_i": 1529,
+   "_i": 1528,
    "score": 150,
    "section": "Farming",
    "world": "Spirited Valley",
@@ -253,7 +253,7 @@
    }
   },
   {
-   "_i": 1546,
+   "_i": 1545,
    "score": 126,
    "section": "Beanstalk",
    "world": "Spirited Valley",
@@ -268,7 +268,7 @@
    }
   },
   {
-   "_i": 9,
+   "_i": 13,
    "score": 126,
    "section": "Endangered Greenstacks",
    "world": "General",
@@ -379,7 +379,7 @@
    "world": "General",
    "group": "Collect Greenstacks to complete Equinox Dreams",
    "label": "Collect 250 Greenstacks",
-   "cur": "209",
+   "cur": "210",
    "goal": "250",
    "factors": {
     "gap": 0.5,
@@ -975,7 +975,7 @@
    }
   },
   {
-   "_i": 1529,
+   "_i": 1528,
    "score": 150,
    "section": "Farming",
    "world": "Spirited Valley",
@@ -990,7 +990,7 @@
    }
   },
   {
-   "_i": 1542,
+   "_i": 1541,
    "score": 150,
    "section": "Farming",
    "world": "Spirited Valley",
@@ -1005,7 +1005,7 @@
    }
   },
   {
-   "_i": 1543,
+   "_i": 1542,
    "score": 150,
    "section": "Farming",
    "world": "Spirited Valley",
@@ -1020,7 +1020,7 @@
    }
   },
   {
-   "_i": 1539,
+   "_i": 1538,
    "score": 150,
    "section": "Farming",
    "world": "Spirited Valley",
@@ -1035,7 +1035,7 @@
    }
   },
   {
-   "_i": 1540,
+   "_i": 1539,
    "score": 150,
    "section": "Farming",
    "world": "Spirited Valley",
@@ -1050,7 +1050,7 @@
    }
   },
   {
-   "_i": 1541,
+   "_i": 1540,
    "score": 150,
    "section": "Farming",
    "world": "Spirited Valley",
@@ -1065,28 +1065,13 @@
    }
   },
   {
-   "_i": 1523,
+   "_i": 1531,
    "score": 150,
    "section": "Farming",
    "world": "Spirited Valley",
    "group": "Continue Farming",
-   "label": "More Beenz:+184/200% magic beans gained when trading in crops",
-   "cur": "92",
-   "goal": "100",
-   "factors": {
-    "gap": 1.0,
-    "act": 1.25,
-    "griffy": 1.2
-   }
-  },
-  {
-   "_i": 1532,
-   "score": 150,
-   "section": "Farming",
-   "world": "Spirited Valley",
-   "group": "Continue Farming",
-   "label": "More Beenz:+184/308% magic beans gained when trading in crops",
-   "cur": "92",
+   "label": "More Beenz:+220/308% magic beans gained when trading in crops",
+   "cur": "110",
    "goal": "154",
    "factors": {
     "gap": 1.0,
@@ -1095,7 +1080,7 @@
    }
   },
   {
-   "_i": 1531,
+   "_i": 1530,
    "score": 150,
    "section": "Farming",
    "world": "Spirited Valley",
@@ -1110,13 +1095,13 @@
    }
   },
   {
-   "_i": 1524,
+   "_i": 1523,
    "score": 150,
    "section": "Farming",
    "world": "Spirited Valley",
    "group": "Continue Farming",
-   "label": "Rank Boost:Plots earn +246/300% more Rank XP when a crop is collected",
-   "cur": "82",
+   "label": "Rank Boost:Plots earn +273/300% more Rank XP when a crop is collected",
+   "cur": "91",
    "goal": "100",
    "factors": {
     "gap": 1.0,
@@ -1125,14 +1110,29 @@
    }
   },
   {
-   "_i": 1533,
+   "_i": 1532,
    "score": 150,
    "section": "Farming",
    "world": "Spirited Valley",
    "group": "Continue Farming",
-   "label": "Rank Boost:Plots earn +246/327% more Rank XP when a crop is collected",
-   "cur": "82",
+   "label": "Rank Boost:Plots earn +273/327% more Rank XP when a crop is collected",
+   "cur": "91",
    "goal": "109",
+   "factors": {
+    "gap": 1.0,
+    "act": 1.25,
+    "griffy": 1.2
+   }
+  },
+  {
+   "_i": 1524,
+   "score": 150,
+   "section": "Farming",
+   "world": "Spirited Valley",
+   "group": "Continue Farming",
+   "label": "Stacks for Evolution Gmo (200 crops)",
+   "cur": "94",
+   "goal": "180",
    "factors": {
     "gap": 1.0,
     "act": 1.25,
@@ -1145,38 +1145,8 @@
    "section": "Farming",
    "world": "Spirited Valley",
    "group": "Continue Farming",
-   "label": "Stacks for Evolution Gmo (200 crops)",
-   "cur": "60",
-   "goal": "180",
-   "factors": {
-    "gap": 1.0,
-    "act": 1.25,
-    "griffy": 1.2
-   }
-  },
-  {
-   "_i": 1526,
-   "score": 150,
-   "section": "Farming",
-   "world": "Spirited Valley",
-   "group": "Continue Farming",
    "label": "Stacks for Speed Gmo (1000 crops)",
-   "cur": "60",
-   "goal": "180",
-   "factors": {
-    "gap": 1.0,
-    "act": 1.25,
-    "griffy": 1.2
-   }
-  },
-  {
-   "_i": 1528,
-   "score": 150,
-   "section": "Farming",
-   "world": "Spirited Valley",
-   "group": "Continue Farming",
-   "label": "Stacks for Super Gmo (100000 crops)",
-   "cur": "59",
+   "cur": "94",
    "goal": "180",
    "factors": {
     "gap": 1.0,
@@ -1190,8 +1160,23 @@
    "section": "Farming",
    "world": "Spirited Valley",
    "group": "Continue Farming",
+   "label": "Stacks for Super Gmo (100000 crops)",
+   "cur": "93",
+   "goal": "180",
+   "factors": {
+    "gap": 1.0,
+    "act": 1.25,
+    "griffy": 1.2
+   }
+  },
+  {
+   "_i": 1526,
+   "score": 150,
+   "section": "Farming",
+   "world": "Spirited Valley",
+   "group": "Continue Farming",
    "label": "Stacks for Value Gmo (10000 crops)",
-   "cur": "60",
+   "cur": "94",
    "goal": "180",
    "factors": {
     "gap": 1.0,
@@ -1215,7 +1200,7 @@
    }
   },
   {
-   "_i": 1530,
+   "_i": 1529,
    "score": 150,
    "section": "Farming",
    "world": "Spirited Valley",
@@ -1230,7 +1215,7 @@
    }
   },
   {
-   "_i": 1538,
+   "_i": 1537,
    "score": 150,
    "section": "Farming",
    "world": "Spirited Valley",
@@ -1986,7 +1971,7 @@
    "world": "Smolderin' Plateau",
    "group": "Amass booty! Collect all artifacts",
    "label": "Me First Dollar",
-   "cur": "1",
+   "cur": "2",
    "goal": "4",
    "factors": {
     "gap": 1.0,
@@ -2331,7 +2316,7 @@
    "world": "Yum-Yum Desert",
    "group": "Late Vial Goals",
    "label": "Slowergy Drink (Frigid Soul)Ready for level 10",
-   "cur": "349.3%",
+   "cur": "345.4%",
    "goal": "100%",
    "factors": {
     "gap": 1.0,
@@ -2751,7 +2736,7 @@
    "world": "Frostbite Tundra",
    "group": "Level Priority Atoms",
    "label": "Boron - Particle Upgrader",
-   "cur": "40",
+   "cur": "45",
    "goal": "50",
    "factors": {
     "gap": 1.0,
@@ -2856,7 +2841,7 @@
    "world": "Frostbite Tundra",
    "group": "Level Priority Atoms",
    "label": "Oxygen - Library Booker",
-   "cur": "40",
+   "cur": "43",
    "goal": "50",
    "factors": {
     "gap": 1.0,
@@ -3225,7 +3210,7 @@
    }
   },
   {
-   "_i": 1425,
+   "_i": 1424,
    "score": 129,
    "section": "Death Note",
    "world": "Frostbite Tundra",
@@ -3360,7 +3345,7 @@
    }
   },
   {
-   "_i": 1429,
+   "_i": 1428,
    "score": 129,
    "section": "Death Note",
    "world": "Frostbite Tundra",
@@ -3405,13 +3390,13 @@
    }
   },
   {
-   "_i": 1424,
+   "_i": 1429,
    "score": 129,
    "section": "Death Note",
    "world": "Frostbite Tundra",
    "group": "Complete 57 more WOWs with Autistopher (23/80)",
-   "label": "Doodlefish in Doodle Reef (799M remaining)",
-   "cur": "20%",
+   "label": "Doodlefish in Doodle Reef (312M remaining)",
+   "cur": "69%",
    "goal": "100%",
    "factors": {
     "gap": 1.0,
@@ -3705,7 +3690,7 @@
    }
   },
   {
-   "_i": 1427,
+   "_i": 1426,
    "score": 129,
    "section": "Death Note",
    "world": "Frostbite Tundra",
@@ -3780,7 +3765,7 @@
    }
   },
   {
-   "_i": 1428,
+   "_i": 1427,
    "score": 129,
    "section": "Death Note",
    "world": "Frostbite Tundra",
@@ -4335,7 +4320,7 @@
    }
   },
   {
-   "_i": 1426,
+   "_i": 1425,
    "score": 129,
    "section": "Death Note",
    "world": "Frostbite Tundra",
@@ -5580,7 +5565,7 @@
    }
   },
   {
-   "_i": 1546,
+   "_i": 1545,
    "score": 126,
    "section": "Beanstalk",
    "world": "Spirited Valley",
@@ -5595,7 +5580,7 @@
    }
   },
   {
-   "_i": 1544,
+   "_i": 1543,
    "score": 126,
    "section": "Beanstalk",
    "world": "Spirited Valley",
@@ -5610,7 +5595,7 @@
    }
   },
   {
-   "_i": 1545,
+   "_i": 1544,
    "score": 126,
    "section": "Beanstalk",
    "world": "Spirited Valley",
@@ -5625,7 +5610,7 @@
    }
   },
   {
-   "_i": 9,
+   "_i": 13,
    "score": 126,
    "section": "Endangered Greenstacks",
    "world": "General",
@@ -5640,7 +5625,7 @@
    }
   },
   {
-   "_i": 10,
+   "_i": 8,
    "score": 126,
    "section": "Endangered Greenstacks",
    "world": "General",
@@ -5655,7 +5640,7 @@
    }
   },
   {
-   "_i": 11,
+   "_i": 12,
    "score": 126,
    "section": "Endangered Greenstacks",
    "world": "General",
@@ -5670,7 +5655,7 @@
    }
   },
   {
-   "_i": 12,
+   "_i": 7,
    "score": 126,
    "section": "Endangered Greenstacks",
    "world": "General",
@@ -5700,7 +5685,7 @@
    }
   },
   {
-   "_i": 7,
+   "_i": 11,
    "score": 126,
    "section": "Endangered Greenstacks",
    "world": "General",
@@ -5715,7 +5700,7 @@
    }
   },
   {
-   "_i": 8,
+   "_i": 10,
    "score": 126,
    "section": "Endangered Greenstacks",
    "world": "General",
@@ -5730,7 +5715,7 @@
    }
   },
   {
-   "_i": 13,
+   "_i": 9,
    "score": 126,
    "section": "Endangered Greenstacks",
    "world": "General",
@@ -11910,7 +11895,7 @@
    }
   },
   {
-   "_i": 1259,
+   "_i": 1260,
    "score": 65,
    "section": "Death Note",
    "world": "Frostbite Tundra",
@@ -11985,13 +11970,13 @@
    }
   },
   {
-   "_i": 1261,
+   "_i": 1257,
    "score": 65,
    "section": "Death Note",
    "world": "Frostbite Tundra",
    "group": "Complete a minimum of Eclipse Skull (1B) in W7",
-   "label": "Doodlefish in Doodle Reef (681M remaining)",
-   "cur": "32%",
+   "label": "Doodlefish in Doodle Reef (194M remaining)",
+   "cur": "81%",
    "goal": "100%",
    "factors": {
     "gap": 0.5,
@@ -12225,13 +12210,13 @@
    }
   },
   {
-   "_i": 1258,
+   "_i": 1259,
    "score": 65,
    "section": "Death Note",
    "world": "Frostbite Tundra",
    "group": "Complete a minimum of Eclipse Skull (1B) in W7",
-   "label": "Noble Clam in The Clamworks (299M remaining)",
-   "cur": "70%",
+   "label": "Noble Clam in The Clamworks (237M remaining)",
+   "cur": "76%",
    "goal": "100%",
    "factors": {
     "gap": 0.5,
@@ -12300,7 +12285,7 @@
    }
   },
   {
-   "_i": 1257,
+   "_i": 1258,
    "score": 65,
    "section": "Death Note",
    "world": "Frostbite Tundra",
@@ -12360,7 +12345,7 @@
    }
   },
   {
-   "_i": 1260,
+   "_i": 1261,
    "score": 65,
    "section": "Death Note",
    "world": "Frostbite Tundra",
@@ -12441,7 +12426,7 @@
    "world": "General",
    "group": "Collect Greenstacks to complete Equinox Dreams",
    "label": "Collect 250 Greenstacks",
-   "cur": "209",
+   "cur": "210",
    "goal": "250",
    "factors": {
     "gap": 0.5,
@@ -12456,7 +12441,7 @@
    "world": "General",
    "group": "Collect Greenstacks to complete Equinox Dreams",
    "label": "Collect 300 Greenstacks",
-   "cur": "209",
+   "cur": "210",
    "goal": "300",
    "factors": {
     "gap": 0.5,
@@ -12471,7 +12456,7 @@
    "world": "General",
    "group": "Collect Greenstacks to complete Equinox Dreams",
    "label": "Collect 350 Greenstacks",
-   "cur": "209",
+   "cur": "210",
    "goal": "350",
    "factors": {
     "gap": 0.5,
@@ -12486,7 +12471,7 @@
    "world": "General",
    "group": "Collect Greenstacks to complete Equinox Dreams",
    "label": "Collect 400 Greenstacks",
-   "cur": "209",
+   "cur": "210",
    "goal": "400",
    "factors": {
     "gap": 0.5,
@@ -12501,7 +12486,7 @@
    "world": "General",
    "group": "Collect Greenstacks to complete Equinox Dreams",
    "label": "Collect 452 Greenstacks",
-   "cur": "209",
+   "cur": "210",
    "goal": "452",
    "factors": {
     "gap": 0.5,

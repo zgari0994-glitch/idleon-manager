@@ -1,6 +1,6 @@
 {
- "particles": 4907864267.11769,
- "per_hr": 105839255.34326361,
+ "particles": 1571365774.61444,
+ "per_hr": null,
  "cost_cut": 194.6454772613693,
  "unlocked": [
   14,
@@ -30,9 +30,9 @@
   {
    "atom": "Lithium",
    "name": "Bubble Insta Expander",
-   "lv": 50,
+   "lv": 60,
    "max": 64,
-   "cost": 12484184.39353699,
+   "cost": 138414318.46861005,
    "eta": null,
    "locked": false,
    "desc": "No Bubble Left Behind bonus now has a 15% chance to level up the lowest bubble out of ALL bubbles, not just the first 15"
@@ -50,9 +50,9 @@
   {
    "atom": "Boron",
    "name": "Particle Upgrader",
-   "lv": 40,
+   "lv": 45,
    "max": 64,
-   "cost": 297173361.70869154,
+   "cost": 1602940465.153883,
    "eta": null,
    "locked": false,
    "desc": "When a bubble has a cost of 100M or more to upgrade, you can instead spend particles. However, you can only do this { ti"
@@ -80,9 +80,9 @@
   {
    "atom": "Oxygen",
    "name": "Library Booker",
-   "lv": 40,
+   "lv": 43,
    "max": 64,
-   "cost": 80085471.92659748,
+   "cost": 163284296.66425863,
    "eta": null,
    "locked": false,
    "desc": "Increases the Checkout Refresh Speed of the Talent Library by +{%. Also, the Minimum Talent LV is increased by +<, and t"
@@ -110,9 +110,9 @@
   {
    "atom": "Sodium",
    "name": "Snail Kryptonite",
-   "lv": 8,
+   "lv": 10,
    "max": 64,
-   "cost": 9383480.19354611,
+   "cost": 45874792.05733654,
    "eta": null,
    "locked": false,
    "desc": "When you fail a snail upgrade, it's LV gets reset to the nearest 5 (Up to Lv {) instead of back to 0, like failing at Lv"
@@ -212,7 +212,7 @@
    "group": "Level Priority Atoms",
    "tab": "To reach Optional Tier 14",
    "label": "Boron - Particle Upgrader",
-   "cur": "40",
+   "cur": "45",
    "goal": "50"
   },
   {
@@ -233,7 +233,7 @@
    "group": "Level Priority Atoms",
    "tab": "To reach Optional Tier 14",
    "label": "Oxygen - Library Booker",
-   "cur": "40",
+   "cur": "43",
    "goal": "50"
   },
   {
@@ -261,7 +261,7 @@
   {
    "group": "Collider Alerts and General Information",
    "tab": "Information",
-   "label": "Particles Owned: 4,907,864,267",
+   "label": "Particles Owned: 1,571,365,775",
    "cur": "",
    "goal": "",
    "completed": true
@@ -283,8 +283,8 @@
   {
    "group": "Collider Alerts and General Information",
    "tab": "Information",
-   "label": "Lithium - Bubble Insta Expander: No Bubble Left Behind bonus now has a 15% chance to level up the lowest bubble out of ALL bubbles, not just the first 15 of each colour. Also, +50% chance to give +1 additional Lv.(1 per level)",
-   "cur": "50",
+   "label": "Lithium - Bubble Insta Expander: No Bubble Left Behind bonus now has a 15% chance to level up the lowest bubble out of ALL bubbles, not just the first 15 of each colour. Also, +60% chance to give +1 additional Lv.(1 per level)",
+   "cur": "60",
    "goal": "64"
   },
   {
@@ -297,8 +297,8 @@
   {
    "group": "Collider Alerts and General Information",
    "tab": "Information",
-   "label": "Boron - Particle Upgrader: When a bubble has a cost of 100M or more to upgrade, you can instead spend particles. However, you can only do this 80 times a day, after which the cost will return to resources.(2 per level)",
-   "cur": "40",
+   "label": "Boron - Particle Upgrader: When a bubble has a cost of 100M or more to upgrade, you can instead spend particles. However, you can only do this 90 times a day, after which the cost will return to resources.(2 per level)",
+   "cur": "45",
    "goal": "64"
   },
   {
@@ -318,8 +318,8 @@
   {
    "group": "Collider Alerts and General Information",
    "tab": "Information",
-   "label": "Oxygen - Library Booker: Increases the Checkout Refresh Speed of the Talent Library by +80%. Also, the Minimum Talent LV is increased by +(2 per level)",
-   "cur": "40",
+   "label": "Oxygen - Library Booker: Increases the Checkout Refresh Speed of the Talent Library by +86%. Also, the Minimum Talent LV is increased by +(2 per level)",
+   "cur": "43",
    "goal": "64"
   },
   {
@@ -339,8 +339,8 @@
   {
    "group": "Collider Alerts and General Information",
    "tab": "Information",
-   "label": "Sodium - Snail Kryptonite: When you fail a snail upgrade, it's LV gets reset to the nearest 5 (Up to Lv 40) instead of back to 0, like failing at Lv 7 will reset to Lv 5.(5 per level)",
-   "cur": "8",
+   "label": "Sodium - Snail Kryptonite: When you fail a snail upgrade, it's LV gets reset to the nearest 5 (Up to Lv 50) instead of back to 0, like failing at Lv 7 will reset to Lv 5.(5 per level)",
+   "cur": "10",
    "goal": "64"
   },
   {
@@ -497,5 +497,5 @@
    "completed": true
   }
  ],
- "snapshot": "20261206T1857"
+ "snapshot": "20261206T2114"
 }

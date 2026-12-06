@@ -1,15 +1,15 @@
-# Coins vs costs · save 20261206T1857
-Money: total 4.99e+35; richest Autisticles 1.19e+35
+# Coins vs costs · save 20261206T2114
+Money: total 5.38e+35; richest Autisticles 1.25e+35
 
 ## Upgrade Vault (cheapest next first)
-- Mega Bits 250/300: next 1.16e+33 (8 chars can) · Autisticles can buy +15 (9.92e+34) · to max 1.10e+38 (nobody)
-- Go Go Bubba the Seal 251/500: next 1.36e+33 (8 chars can) · Autisticles can buy +14 (1.01e+35) · to max 1.43e+56 (nobody)
+- Mega Bits 250/300: next 1.16e+33 (9 chars can) · Autisticles can buy +16 (1.22e+35) · to max 1.10e+38 (nobody)
+- Go Go Bubba the Seal 251/500: next 1.36e+33 (9 chars can) · Autisticles can buy +14 (1.01e+35) · to max 1.43e+56 (nobody)
 - Finders Keepers 200/250: next 2.28e+33 (8 chars can) · Autisticles can buy +12 (1.03e+35) · to max 2.16e+38 (nobody)
-- Cooking Knowledge 443/500: next 2.71e+33 (8 chars can) · Autisticles can buy +14 (1.02e+35) · to max 3.39e+37 (nobody)
+- Cooking Knowledge 443/500: next 2.71e+33 (8 chars can) · Autisticles can buy +15 (1.19e+35) · to max 3.39e+37 (nobody)
 - Teh TOM 268/500: next 2.93e+33 (8 chars can) · Autisticles can buy +10 (9.75e+34) · to max 3.57e+56 (nobody)
 - Vault Mastery III 21/50: next 3.39e+33 (8 chars can) · Autisticles can buy +3 (5.03e+34) · to max 1.05e+48 (nobody)
-- Rest of the Essentials 161/200: next 3.73e+33 (7 chars can) · Autisticles can buy +10 (9.68e+34) · to max 2.28e+37 (nobody)
-- Kitchen Dream-mare 340/500: next 5.83e+33 (7 chars can) · Autisticles can buy +8 (9.62e+34) · to max 1.36e+47 (nobody)
+- Rest of the Essentials 161/200: next 3.73e+33 (7 chars can) · Autisticles can buy +11 (1.20e+35) · to max 2.28e+37 (nobody)
+- Kitchen Dream-mare 340/500: next 5.83e+33 (7 chars can) · Autisticles can buy +9 (1.21e+35) · to max 1.36e+47 (nobody)
 - Bigger Better Beans 38/50: next 9.10e+33 (7 chars can) · Autisticles can buy +3 (8.88e+34) · to max 3.62e+38 (nobody)
 - Raw Damage 106/500: next 1.58e+34 (6 chars can) · Autisticles can buy +3 (7.52e+34) · to max 7.59e+103 (nobody)
 - Croppius Evolvius 222/250: next 2.83e+34 (6 chars can) · Autisticles can buy +3 (1.06e+35) · to max 4.03e+37 (nobody)

@@ -1,16 +1,16 @@
 # Wording: spots to check next card build
 One line per spot that keeps producing jargon/padding (count = lines this build, example). Raw labels were dropped from cards. Fix at the planner, then delete the line. Rewritten each build.
 
-- Account wide sources of Drop Rate (+6708.7%) (42x): Account wide sources of Drop Rate (+6708.7%) · Farming Crop Depot - Highlighter:+428.2/746.1% DR 232 -> 330
-- Statue Effect multis and Statue bonuses (35x): Statue Effect multis and Statue bonuses · Zenith Mutton Statue: +5,774% Cooking Exp 296 -> ∞
+- Account wide sources of Drop Rate (+6954.2%) (42x): Account wide sources of Drop Rate (+6954.2%) · Farming Crop Depot - Highlighter:+428.2/746.1% DR 232 -> 330
+- Statue Effect multis and Statue bonuses (35x): Statue Effect multis and Statue bonuses · Zenith Mutton Statue: +5,902% Cooking Exp 296 -> ∞
 - Sources of Printer Sample Rate (90% Hardcap) (13x): Sources of Printer Sample Rate (90% Hardcap) · Autiszemo: Prayer not needed. You may remove if desired. 👍 97.3% -> 90%
 - (Equipped per character. Royal (11x): (Equipped per character. Royal Sampler not needed on anyone (AutoReview Sampling))
 - (Zack 2026-11-19: each character (11x): (Zack 2026-11-19: each character has its own box target (AutoReview); Beryllium atom converts 280 silver pens/day)
 - Sources of Sailing Speed (11x): Sources of Sailing Speed · Meal - Popped Corn: +3,043% Sailing Speed 111 -> 180
 - Sources of Carry Capacity (10x): Sources of Carry Capacity · Star Sign - Seraph Cosmos: Multis Passive signs by 1.9/5x. Increases every 20 Summoning  133 -> 140
 - Sources of daily Corals (9x): Sources of daily Corals · Vial - Scale On Ice: +3.9% Daily Corals 8 -> 13
-- Sources of Magic Bean Bonus (7x): Sources of Magic Bean Bonus · More Beenz:+184/1000% magic beans gained when trading in crops 92 -> 500
-- Sources of Printer Output. Grand Total: 46.5 (5x): Sources of Printer Output. Grand Total: 46.5 · Rift: Skill Mastery: base 7%Additional 1% per Skill at 750: 17/18% 24% -> 25%
+- Sources of Magic Bean Bonus (7x): Sources of Magic Bean Bonus · More Beenz:+220/1000% magic beans gained when trading in crops 110 -> 500
+- Sources of Printer Output. Grand Total: 43.4 (5x): Sources of Printer Output. Grand Total: 43.4 · Rift: Skill Mastery: base 7%Additional 1% per Skill at 750: 17/18% 24% -> 25%
 - Sources of Shiny Pet Level Rate (5x): Sources of Shiny Pet Level Rate · Farming Crop Depot - Crayon:+5268.1/7,493% Mobs 232 -> 330
 - Sources of Pet Damage (5x): Sources of Pet Damage · Meal - Croissant: +430% Mob Fighting Damage 111 -> 180
 - Sources of Sigil Charging Speed. Grand total: (5x): Sources of Sigil Charging Speed. Grand total: · Level 3 Pea Pod: +600/4800% 3 -> 5
@@ -37,17 +37,17 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Sigils: Next goal: Level (2x): Sigils: Next goal: Level up Envelope Pile 24.2 -> 2500
 - Sources of bonus Vial Effect (2x): Sources of bonus Vial Effect · Total Vial Effect bonus: 4.84x 4.84x -> 5.96x
 - Sources of Max Book Levels (332/441) (2x): Sources of Max Book Levels (332/441) · Summoning Bonus:+62 Library Max 62 -> 96
-- Sushi Station: Next goal: (2x): Sushi Station: Next goal: Sushi Slot:Adds a new slot for your Sushi Station! 24 -> 50
+- Sushi Station: Next goal: (2x): Sushi Station: Next goal: Sushi Slot:Adds a new slot for your Sushi Station! 26 -> 50
 - Atom Collider: Next goal: (2x): Atom Collider: Next goal: Helium - Talent Power Stacker 8 -> 9
 - Sources of Max Atom Levels (2x): Sources of Max Atom Levels · Nomadic-17: Atomic Potential: +14 Max LV for all atoms in the Atom Collider(1 per le 14 -> 20
 - Greenstacks: Next goal: Potent (2x): Greenstacks: Next goal: Potent Speed Potion (W4 Town) 72% -> 100%
 - Next goal: Red Mushroom (2x): Next goal: Red Mushroom in Birch Enclave (100M remaining) 0% -> 100%
 - Coral Reef: Next goal: (2x): Coral Reef: Next goal: Unlock Carnation Coral: Instantly gives Shells for the Luminous Menagerie! 0 -> 13
 - Drop Rate: Smolderin' Plateau- (2x): Drop Rate: Smolderin' Plateau- Ancient Golem card:+12/28% Total Drop Rate (Passive) (3 -> 7)
-- Exotic Market: 3 buys (1x): Exotic Market: 3 buys left this rotation (None left). Pulse likes Vigouroot Ii.
+- Exotic Market: 1 buys (1x): Exotic Market: 1 buys left this rotation (None left). Pulse likes Vigouroot Ii.
 - Farming: Next goal: Stronger (1x): Farming: Next goal: Stronger Vines:+300/340% chance for +1 crop when fully grown 150 -> 170
-- Farming: Next goal: Medal (1x): Farming: Next goal: Medal Crop 30 chance1.4.6e72 for 100% chance 0% -> 100%
-- Farming: Next goal: More (1x): Farming: Next goal: More Beenz:+184/1000% magic beans gained when trading in crops 92 -> 500
+- Farming: Next goal: Medal (1x): Farming: Next goal: Medal Crop 30 chance1.4.6e72 for 100% chance 0.5% -> 100%
+- Farming: Next goal: More (1x): Farming: Next goal: More Beenz:+220/1000% magic beans gained when trading in crops 110 -> 500
 - Speed affordable now on (1x): Speed affordable now on kitchens 1, 2, 3, 4, 5, 6, 7, 8, 9, 10: spend every spice on Speed, none on Fire or Luck (all recipes unlocked).
 - Next goal: Unlock max (1x): Next goal: Unlock max level 150 plates 120 -> 150
 - Next goal: Artifact 0 (1x): Next goal: Artifact 0 -> 1
@@ -77,28 +77,29 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Sample It bubble: +9.5/10% (1x): Sample It bubble: +9.5/10% 151 -> 200 (toward Autisticles Bug prints)
 - Kruk be Bubblin': Kattlekruk (1x): Kruk be Bubblin': Kattlekruk gives +0 more Bubble LVs per day for each of his bu 0 -> 5 (toward Autisticles W7 minis)
 - Sources of Stamp Cost Reduction (1x): Sources of Stamp Cost Reduction · Sigils - Level 1 Envelope Pile: +72/600% 1 -> 5
-- Sailing gold track: Boat (1x): Sailing gold track: Boat 3 (Lv 341 -> 400): buy 3 speed + 0 loot levels now. Gold bars 43.6B; still need 7.13T gold to 400 (plus 910B T1). Next gold boats: 4.
-- Sailing trades next 24h (1x): Sailing trades next 24h (one per 6h): now T14 408M -> 55.8B gold TAKE (you hold less than it asks; take it if the game lets you); +6h T26 408M -> 937B gold TAKE
-- Next goal: Me First (1x): Next goal: Me First Dollar 1 -> 4
+- Sailing gold track: Boat (1x): Sailing gold track: Boat 3 (Lv 344 -> 400): buy 3 speed + 0 loot levels now. Gold bars 60.3B; still need 7.13T gold to 400 (plus 904B T1). Next gold boats: 4.
+- Sailing trades next 24h (1x): Sailing trades next 24h (one per 6h): now T14 410M -> 56.1B gold TAKE (you hold less than it asks; take it if the game lets you); +6h T26 410M -> 941B gold TAKE
+- Next goal: Me First (1x): Next goal: Me First Dollar 2 -> 4
 - Next goal: Anyone Minor (1x): Next goal: Anyone Minor Linked to Purrmep 0 -> 1
 - Next goal: Moai HeadGet (1x): Next goal: Moai HeadGet bonuses from all shrines from any map! You must be in same map/worl 6 -> 7
-- Next goal: Sailing 1 (1x): Next goal: Sailing 1 -> 140
+- Next goal: Sailing 0 (1x): Next goal: Sailing 0 -> 140
 - Before farming Onyx: Level (1x): Before farming Onyx: Level 313/332 booked Orb of Remembrance talent (Divine Knight only) (313 -> 332); Startue Exp bubble.
 - Next goal: Level 313/332 (1x): Next goal: Level 313/332 booked Orb of Remembrance talent (Divine Knight only) 313 -> 332
 - Next goal: Artifact - (1x): Next goal: Artifact - The Onyx Lantern 4 -> 7
-- Next goal: Shells needed (1x): Next goal: Shells needed for Menagerie Rank 8 2 -> 3
-- Next goal: Mission 1 (1x): Next goal: Mission 1 10730 -> 12000
+- Next goal: Shells needed (1x): Next goal: Shells needed for Menagerie Rank 9 0 -> 4
+- Next goal: Mission 1 (1x): Next goal: Mission 1 10733 -> 12000
 - Next goal: Unlock 8 (1x): Next goal: Unlock 8 0 -> 1
+- Clam: buy Multi-Scalping (7,787 (1x): Clam: buy Multi-Scalping (7,787 pearls).
 - Sushi Station: Griffy: After (1x): Sushi Station: Griffy: After the cascade leaves one tier 28, merge tier-27 sushi to restart paired upgrades.
 - Clam Work: Next goal: (1x): Clam Work: Next goal: +5% Meritocracy Multi bonus 0 -> 1
 - Advice Fish: Next goal: (1x): Advice Fish: Next goal: Advice on Life and Death:Level 107: +5.2/10% faster W7 mob respawn rate 51.7% -> 100%
-- Zenith Market: Next goal: (1x): Zenith Market: Next goal: TRUE ZEN:1.16x higher bonuses from Zenith Statues 8 -> 250
+- Zenith Market: Next goal: (1x): Zenith Market: Next goal: TRUE ZEN:1.18x higher bonuses from Zenith Statues 9 -> 250
 - Arcade: Next goal: Bonus (1x): Arcade: Next goal: Bonus 0: +22/404 Base Damage 11 -> 101
 - Sources of Sigil Bonus multi. Grand total: 6/ (1x): Sources of Sigil Bonus multi. Grand total: 6/ · Artifact - Chilled Yarn: 6/8x 5 -> 7
-- Buildings: Next goal: Undead (1x): Buildings: Next goal: Undead Shrine 160 -> 200
+- Buildings: Next goal: Undead (1x): Buildings: Next goal: Undead Shrine 171 -> 200
 - Buildings: Next goal: Voidinator (1x): Buildings: Next goal: Voidinator 76 -> 240
-- Refinery: Next goal: Rank (1x): Refinery: Next goal: Rank 45 Red Salt: excess  -> 348
-- Refinery: Next goal: Red (1x): Refinery: Next goal: Red Salt 45 -> 8332
+- Refinery: Next goal: Rank (1x): Refinery: Next goal: Rank 46 Red Salt: excess  -> 384
+- Refinery: Next goal: Red (1x): Refinery: Next goal: Red Salt 46 -> 8332
 - Refinery: Next goal: Green (1x): Refinery: Next goal: Green Salt 20 -> 8332
 - AutoReview's top atom is (1x): AutoReview's top atom is Helium: 339M particles.
 - Next goal: Current Snail (1x): Next goal: Current Snail Rank 16 -> 49
@@ -113,7 +114,7 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - sources/findings/hole_caverns_1-5.md (1x): sources/findings/hole_caverns_1-5.md
 - Move Well buckets onto (1x): Move Well buckets onto the rock layer: Cobaltine 125K left gates #27, #30, #53 [Griffy gPQrOK53BDI + findings/hole_caverns_1-5.md]
 - Zack 2026-11-27: Bish drives (1x): Zack 2026-11-27: Bish drives Worship (system owner). Totem waves are Autistacular's. Prayers moved to every_character 2026-11-19
-- Divinity: Next goal: 50% (1x): Divinity: Next goal: 50% Offering: Hearty Meal 56.4% -> 100%
+- Divinity: Next goal: 1% (1x): Divinity: Next goal: 1% Offering: Olive Branch 30.5% -> 100%
 - Divinity: Next goal: Bagur (1x): Divinity: Next goal: Bagur Blessing 80 -> 100
 - Divinity: Next goal: 60 (1x): Divinity: Next goal: 60 Divinity and 841 Big P 276 -> 841
 - Coral Kid: Next goal: The base value of the Transmute, which is based on how man (1x): Coral Kid: Next goal: The base value of the Transmute, which is based on how many Divinity PTS you hav 0 -> 1 · BLOCKED: Requires Total Divinity LV of 3000 acro
@@ -137,7 +138,7 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Next goal: Happy Piggy (1x): Next goal: Happy Piggy (Jelly Cube Bridge)Found in World 4, where the party never ends 0 -> 1
 - Next goal: Adds another (1x): Next goal: Adds another shape to your Research Grid! 0 -> 1
 - Your call on the (1x): Your call on the free exalt: Pulse says the vendor shop stamp, AutoReview says Summoner Stone.
-- Greenstacks: Next goal: Collect (1x): Greenstacks: Next goal: Collect 250 Greenstacks 209 -> 250
+- Greenstacks: Next goal: Collect (1x): Greenstacks: Next goal: Collect 250 Greenstacks 210 -> 250
 - Endangered Greenstacks: Next goal: (1x): Endangered Greenstacks: Next goal: Monster Rating- XxX_Cattleprod_XxX: Ok, NOW it's Peak Gaming! 6% -> 100%
 - Event Shop: Next goal: (1x): Event Shop: Next goal: Golden Tome: Adds a new DMG Multi bonus type to the Tome in World 4 8 -> 35
 - Bonus Ballot: Next goal: (1x): Bonus Ballot: Next goal: Equinox: Voter Rights: +0/44% Ballot Bonus 0 -> 44
@@ -164,7 +165,7 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Then Mega Bits 250 (1x): Then Mega Bits 250 -> 300.
 - Next goal: Wicked Smart (1x): Next goal: Wicked Smart 431 -> 497
 - Next goal: Kitchen Dream-mare (1x): Next goal: Kitchen Dream-mare 340 -> 532
-- AutoReview wants: Equinox Symbols (1x): AutoReview wants: Equinox Symbols 0 -> 23, Metal Detector 0 -> 20, Slow Roast Wiz 11 -> 25, Faux Jewels 2 -> 35, Matching Scims 37 -> 57, Voter Rights 0 -> 44, 
+- AutoReview wants: Equinox Symbols (1x): AutoReview wants: Equinox Symbols 0 -> 23, Metal Detector 0 -> 20, Slow Roast Wiz 11 -> 25, Faux Jewels 3 -> 35, Matching Scims 37 -> 57, Voter Rights 0 -> 44, 
 - Next goal: Complete all (1x): Next goal: Complete all 76 possible Dreams 31 -> 76
 - Next goal: Equinox Symbols (1x): Next goal: Equinox Symbols 0 -> 23
 - Next goal: Damage 195 (1x): Next goal: Damage 195 -> 250
@@ -177,7 +178,7 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Autistopher- Kill 1M Crabcakes (1x): Autistopher- Kill 1M Crabcakes for W2 Weekly Boss (0.19K -> 1000K)
 - AutoReview (tier ): Ultra (1x): AutoReview (tier ): Ultra Unboxer3% Drop Rate 0->1; Megalodon15% Crit Chance10% Total Damage 0->1; Idle Skiller15% Skill Efficiency 0->1; Master of Nothing10% A
 - Gallery: Next goal: Ultra (1x): Gallery: Next goal: Ultra Unboxer3% Drop Rate 0 -> 1
-- Gallery: Next goal: Riftwalker (1x): Gallery: Next goal: Riftwalker Nametag78.24% Xp From MonstersLevel Multi: 1x 1 -> 5
+- Gallery: Next goal: Riftwalker (1x): Gallery: Next goal: Riftwalker Nametag81.24% Xp From MonstersLevel Multi: 1x 1 -> 5
 - Dancing Coral: Next goal: (1x): Dancing Coral: Next goal: 1.04x Class EXP gain per Pantheon Shrine level above 200Unlock for 991 Char Cora 288 -> 991
 - Prayers on: none. (1x): Prayers on: none.
 - Autistachio- Kill 1M Green (1x): Autistachio- Kill 1M Green Mushrooms for W2 Weekly Boss (376.48K -> 1000K)
