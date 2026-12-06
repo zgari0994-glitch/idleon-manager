@@ -269,3 +269,5 @@ Full dated history of Zack's IdleOn decisions, copied verbatim from Claude's mem
 - His save 20261205T1917: cycles 31s / 126s / 12,230s. Ranks 45/34/28/20/17/16/4, all hold (next rank-up ready in 21-676h), 0 deficits, no mat dry inside 24h, printer covers Redox (Grasslands1, Copper) and Spontaneity (DesertA1, Fish1, Bug1). Propagated + Anionic locked. 0 mismatches vs Toolbox ranks.
 - 2026-12-05 (T87): Queue 52 Summoning battles: swap adapter on summonData[1] (runner b9cfb5d). 9 unbeaten (all Teal/W7), 0 mismatches. Next Teal battle = damage ~+21-45% per char (corgan math, unverified in game). No battle sim in any source: difficulty + army stats shown, no win odds.
 - 2026-12-05 (T87): Zack approved item 51 Cards scope ("Approve as you see fit"): Thread 86 scope + base card drop chance from the game's monster data (sourced), DataMissing if not found.
+
+- 2026-12-05 Thread 88: queue 51 dig done. Base card drop chance per monster = Toolbox monsterDrops.json effectiveChance (game data via Toolbox parser, sourced). Adapter next thread.
