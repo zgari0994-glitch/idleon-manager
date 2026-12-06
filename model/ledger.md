@@ -1,19 +1,17 @@
-# Material ledger · save 20261205T1917 vs 20261205T0355 (15.4 h)
+# Material ledger · save 20261206T0346 vs 20261205T1917 (8.5 h)
 
 ## Watchlist
 - Tangled Cords: 13,246,102, +0/hr · Autistocat: Dream of Ironfish 68 -> 70 (exact cost: check bubble cost)
-- Void Bar: 42,573,012, -23,988/hr, RUNS OUT 73.9 d · Autistastic: ran out before (Zack); construction/printer use
-- Copper Bar: 60,594,652 / target 1,000,000,000, short 939,405,348, +1,607/hr, ETA 24353.2 d · Autistocat: Barium Mixture 12 -> 13 needs 1B Copper Bars (Toolbox map finding)
+- Void Bar: 42,420,692, -17,965/hr, RUNS OUT 98.4 d · Autistastic: ran out before (Zack); construction/printer use
+- Copper Bar: 60,594,652 / target 1,000,000,000, short 939,405,348, +0/hr · no net income: change producer · Autistocat: Barium Mixture 12 -> 13 needs 1B Copper Bars (Toolbox map finding)
 
 ## Falling, out within 7 days
-- OJ Juice: 2,762 at -568/hr -> 0.2 d
-- Worker Bee: 325,509,315 at -7,409,420/hr -> 1.8 d
-- Dung Beat: 1,330,881 at -10,398/hr -> 5.3 d
+- Gold Bar: 12,399,116 at -347,813/hr -> 1.5 d
 
 ## Stamp material needs (AutoReview targets; vial cap applied, sigil/atom reducers not)
 - Bag o Heads Stamp 120 (max 120) -> 224: next raise 33,368,016 Butterfly (own 1,049,997,500) READY · to target 1,771,693,458,572
 - Bugsack Stamp 128 (max 128) -> 224: next raise 83,056,768 Hermit Can (own 1,050,000,000) READY · to target 1,771,660,090,556
-- Golden Apple Stamp 80 (max 80) -> 100: next raise 445,773 Golden Nomwich (own 3,524,396) READY · to target 10,506,510
+- Golden Apple Stamp 80 (max 80) -> 100: next raise 445,773 Golden Nomwich (own 3,565,768) READY · to target 10,506,510
 - Ladle Stamp 160 (max 160) -> 180: next raise 25,179,902 Sand Shark (own 68,466,606) READY · to target 78,179,862
 - Potion Stamp 45 (max 45) -> 60: next raise 292,084 Icing Ironbite (own 291,334) · to target 3,651,090
 - Lil' Mining Baggy Stamp 220 (max 220) -> 310: next raise 1,934,927,544 Jungle Logs (own 1,050,000,000) · to target 1,538,973,883,255

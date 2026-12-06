@@ -1,14 +1,11 @@
 {
- "stamp": "20261127T2212",
- "age_h": 0.2137831414408154,
+ "stamp": "20261206T0346",
+ "age_h": 0.043628959854443865,
  "fails": [
-  "autoloot: account.serverVars.AutoLoot: 'serverVars' not in the parsed save (20261127T2212)",
-  "autoloot: was there in 20261127T1704, gone now"
+  "basketball: account.highscores.minigameHighscores[name=hoops]: 'minigameHighscores[name=hoops]' not in the parsed save (20261206T0346)"
  ],
  "warns": [
-  "basketball: not in Toolbox's parser",
-  "darts: not in Toolbox's parser",
-  "event_points_shop: not in Toolbox's parser"
+  "world_bosses: not in Toolbox's parser"
  ],
  "rows": [
   [
@@ -42,6 +39,11 @@
    "13 entries"
   ],
   [
+   "anvil",
+   "OK",
+   "11 entries"
+  ],
+  [
    "arcade",
    "OK",
    "7 entries"
@@ -58,8 +60,8 @@
   ],
   [
    "autoloot",
-   "MISSING",
-   "account.serverVars.AutoLoot: 'serverVars' not in the parsed save (20261127T2212)"
+   "OK",
+   "1 entries"
   ],
   [
    "ballot",
@@ -68,8 +70,8 @@
   ],
   [
    "basketball",
-   "NOT IN PARSER",
-   "use AutoReview / raw save"
+   "MISSING",
+   "account.highscores.minigameHighscores[name=hoops]: 'minigameHighscores[name=hoops]' not in the parsed save (20261206T0346)"
   ],
   [
    "beanstalk",
@@ -85,6 +87,11 @@
    "bribes",
    "OK",
    "41 entries"
+  ],
+  [
+   "bubba",
+   "OK",
+   "14 entries"
   ],
   [
    "cape_vine",
@@ -124,7 +131,7 @@
   [
    "companions",
    "OK",
-   "4 entries"
+   "8 entries"
   ],
   [
    "compass",
@@ -140,11 +147,6 @@
    "cooking",
    "OK",
    "7 entries"
-  ],
-  [
-   "coral_kid",
-   "OK",
-   "9 entries"
   ],
   [
    "coral_reef",
@@ -163,8 +165,8 @@
   ],
   [
    "darts",
-   "NOT IN PARSER",
-   "use AutoReview / raw save"
+   "OK",
+   "9 entries"
   ],
   [
    "death_note",
@@ -175,6 +177,11 @@
    "divinity",
    "OK",
    "9 entries"
+  ],
+  [
+   "divinity_coral_kid",
+   "OK",
+   "12 entries"
   ],
   [
    "drop_rate",
@@ -198,8 +205,8 @@
   ],
   [
    "event_points_shop",
-   "NOT IN PARSER",
-   "use AutoReview / raw save"
+   "OK",
+   "4 entries"
   ],
   [
    "family_bonuses",
@@ -367,6 +374,16 @@
    "9 entries"
   ],
   [
+   "palette",
+   "OK",
+   "38 entries"
+  ],
+  [
+   "poppy",
+   "OK",
+   "24 entries"
+  ],
+  [
    "post_office",
    "OK",
    "6 entries"
@@ -432,6 +449,11 @@
    "10 entries"
   ],
   [
+   "snail_mail",
+   "OK",
+   "4 entries"
+  ],
+  [
    "sneaking",
    "OK",
    "30 entries"
@@ -467,9 +489,19 @@
    "21 entries"
   ],
   [
+   "super_talents",
+   "OK",
+   "11 entries"
+  ],
+  [
    "sushi_station",
    "OK",
    "18 entries"
+  ],
+  [
+   "talents",
+   "OK",
+   "11 entries"
   ],
   [
    "tesseract",
@@ -492,9 +524,24 @@
    "11 entries"
   ],
   [
+   "trophies",
+   "OK",
+   "13 entries"
+  ],
+  [
    "vault",
    "OK",
    "4 entries"
+  ],
+  [
+   "weekly_boss",
+   "OK",
+   "89 entries"
+  ],
+  [
+   "world_bosses",
+   "NOT IN PARSER",
+   "use AutoReview / raw save"
   ],
   [
    "world_progress",

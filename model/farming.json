@@ -1,5 +1,5 @@
 {
- "snapshot": "20261205T1917",
+ "snapshot": "20261206T0346",
  "found": 232,
  "night_rank": [
   {
@@ -7,24 +7,24 @@
    "currency": "beans",
    "balance": 161.803120017052,
    "cost": 29282,
-   "gain_pct": 1.6464720061083027,
-   "stat": "+22.310399999999998% crop value per per ",
+   "gain_pct": 1.6794242994214423,
+   "stat": "+26.334000000000003% crop value per per ",
    "weight": 1,
    "share": 180.97302448132055,
    "afford": false,
-   "score": 0.009097886333210098
+   "score": 0.00927997033941811
   },
   {
    "item": "Speed Gmo 100/500",
    "currency": "beans",
    "balance": 161.803120017052,
    "cost": 12081119,
-   "gain_pct": 0.9920884824126964,
-   "stat": "+236.59999999999997% growth speed per cr",
+   "gain_pct": 0.9944613680420936,
+   "stat": "+299.25% growth speed per crop you have ",
    "weight": 1,
    "share": 74665.55032268105,
    "afford": false,
-   "score": 1.3287097973900972e-05
+   "score": 1.3318878167298626e-05
   },
   {
    "item": "Exp Gmo 38/100",
@@ -32,7 +32,7 @@
    "balance": 161.803120017052,
    "cost": 503,
    "gain_pct": null,
-   "stat": "+295.96000000000004% farming EXP gain cr",
+   "stat": "+374.85% farming EXP gain crop you have ",
    "weight": 1,
    "share": 3.108716321088185,
    "afford": false,
@@ -64,11 +64,11 @@
   }
  ],
  "stacks": {
-  "Evolution GMO": 53,
-  "Speed GMO": 53,
-  "EXP GMO": 53,
-  "Value GMO": 53,
-  "Super GMO": 52
+  "Evolution GMO": 60,
+  "Speed GMO": 60,
+  "EXP GMO": 60,
+  "Value GMO": 60,
+  "Super GMO": 59
  },
  "beans": 161.803120017052,
  "evo_base": null,
@@ -80,11 +80,6 @@
  "under_200": [
   {
    "crop": 7,
-   "family": "Basic",
-   "have": 0.0
-  },
-  {
-   "crop": 9,
    "family": "Basic",
    "have": 0.0
   },
@@ -141,11 +136,6 @@
   {
    "crop": 20,
    "family": "Basic",
-   "have": 0.0
-  },
-  {
-   "crop": 29,
-   "family": "Earthy",
    "have": 0.0
   },
   {
@@ -229,11 +219,6 @@
    "have": 0.0
   },
   {
-   "crop": 55,
-   "family": "Bulbo",
-   "have": 0.0
-  },
-  {
    "crop": 56,
    "family": "Bulbo",
    "have": 0.0
@@ -256,11 +241,6 @@
   {
    "crop": 60,
    "family": "Bulbo",
-   "have": 0.0
-  },
-  {
-   "crop": 69,
-   "family": "Sushi",
    "have": 0.0
   },
   {
@@ -334,11 +314,6 @@
    "have": 0.0
   },
   {
-   "crop": 92,
-   "family": "Mushie",
-   "have": 0.0
-  },
-  {
    "crop": 93,
    "family": "Mushie",
    "have": 0.0
@@ -406,11 +381,6 @@
   {
    "crop": 106,
    "family": "Mushie",
-   "have": 0.0
-  },
-  {
-   "crop": 114,
-   "family": "Glassy",
    "have": 0.0
   },
   {
@@ -774,11 +744,6 @@
    "have": 0.0
   },
   {
-   "crop": 233,
-   "family": "Medal",
-   "have": 0.0
-  },
-  {
    "crop": 234,
    "family": "Medal",
    "have": 0.0
@@ -975,36 +940,36 @@
   }
  ],
  "family_stacks": {
-  "Mushie": [
-   8,
-   23
+  "Basic": [
+   9,
+   21
   ],
   "Earthy": [
-   8,
+   9,
    25
   ],
   "Bulbo": [
-   9,
+   10,
    15
   ],
-  "Glassy": [
+  "Sushi": [
    9,
+   23
+  ],
+  "Mushie": [
+   9,
+   23
+  ],
+  "Glassy": [
+   10,
    82
   ],
   "Medal": [
-   3,
+   4,
    43
-  ],
-  "Sushi": [
-   8,
-   23
-  ],
-  "Basic": [
-   8,
-   21
   ]
  },
- "rank_unspent": 0,
+ "rank_unspent": 61,
  "rank_plan": [],
  "night": [
   {
@@ -1025,7 +990,7 @@
    "maxed": false,
    "have": 161.803120017052,
    "cost": 12081119,
-   "desc": "+236.59999999999997% growth speed per crop you have 1000 of"
+   "desc": "+299.25% growth speed per crop you have 1000 of"
   },
   {
    "name": "Og Fertilizer",
@@ -1045,7 +1010,7 @@
    "maxed": false,
    "have": 161.803120017052,
    "cost": 503,
-   "desc": "+295.96000000000004% farming EXP gain crop you have 2500 of"
+   "desc": "+374.85% farming EXP gain crop you have 2500 of"
   },
   {
    "name": "Value Gmo",
@@ -1055,19 +1020,19 @@
    "maxed": false,
    "have": 161.803120017052,
    "cost": 29282,
-   "desc": "+22.310399999999998% crop value per per crop you have 10000 of"
+   "desc": "+26.334000000000003% crop value per per crop you have 10000 of"
   }
  ],
  "day": [
   {
    "name": "Stronger Vines",
-   "lv": 123,
+   "lv": 150,
    "max": 500,
    "market": "Day",
    "maxed": false,
    "have": 100000.0,
-   "cost": 1801553,
-   "desc": "+246% chance for +1 crop when fully grown"
+   "cost": 48838829,
+   "desc": "+300% chance for +1 crop when fully grown"
   },
   {
    "name": "Nutritious Soil",
@@ -1081,13 +1046,13 @@
   },
   {
    "name": "Smarter Seeds",
-   "lv": 179,
+   "lv": 186,
    "max": 500,
    "market": "Day",
    "maxed": false,
    "have": 1635437983.0,
-   "cost": 41059213,
-   "desc": "+537% farming EXP gain from all sources"
+   "cost": 80012791,
+   "desc": "+558% farming EXP gain from all sources"
   },
   {
    "name": "Biology Boost",
@@ -1095,19 +1060,19 @@
    "max": 500,
    "market": "Day",
    "maxed": false,
-   "have": 107343627608.0,
+   "have": 56943870655.1356,
    "cost": 1748278718.362206,
    "desc": "+3195% chance of crop evolution, or 'next crop' chance"
   },
   {
    "name": "Product Doubler",
-   "lv": 134,
+   "lv": 135,
    "max": 500,
    "market": "Day",
    "maxed": false,
    "have": 0.0,
-   "cost": 163059821176.86444,
-   "desc": "+402% chance for crops to be worth 2x when collected"
+   "cost": 195671785412.23734,
+   "desc": "+405% chance for crops to be worth 2x when collected"
   },
   {
    "name": "More Beenz",
@@ -1121,13 +1086,13 @@
   },
   {
    "name": "Rank Boost",
-   "lv": 73,
+   "lv": 82,
    "max": 500,
    "market": "Day",
    "maxed": false,
    "have": 512000000.0,
-   "cost": 4823040,
-   "desc": "Plots earn +219% more Rank XP when a crop is collected"
+   "cost": 24885831,
+   "desc": "Plots earn +246% more Rank XP when a crop is collected"
   }
  ],
  "exotic_left": [
@@ -1193,7 +1158,7 @@
    "creator": null
   }
  ],
- "growth_speed": 7449.9642993776,
+ "growth_speed": 9422.661946698001,
  "crop_value": 10000,
  "vine": 5
 }

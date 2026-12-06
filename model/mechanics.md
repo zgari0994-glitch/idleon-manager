@@ -1,4 +1,4 @@
-# Mechanics layer · game save 2026-12-05 02:17 PM ET
+# Mechanics layer · game save 2026-12-05 10:46 PM ET
 
 Rule-changers and account-wide buffs you own. Facts from the save; sources for missing items added separately.
 
@@ -157,12 +157,12 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Smart Eye: Raises the minimum possible Roll by +1 for each failed Roll, up to +$. This resets back to 0 upon a successful Roll. Also +{% Research EXP Gain.
 
 ## Kill-count talents
-- Archlord of the Pirates (Drop Rate and Class EXP): 13978 kills, value 18.46. Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day
-- King of the Remembered (Printer Output): 3521227 kills, value 23.81. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
-- Wormhole Emperor (Damage): 632652 kills, value 6.12. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
+- Archlord of the Pirates (Drop Rate and Class EXP): 14059 kills, value 18.47. Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day
+- King of the Remembered (Printer Output): 3547499 kills, value 23.82. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
+- Wormhole Emperor (Damage): 632961 kills, value 6.12. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
 
 ## Family bonuses (top level of each class, account-wide)
-- Journeyman 905; Maestro 905; Voidwalker 905; Warrior 996; Barbarian 987; Squire 996; Blood Berserker 987; Death Bringer 987; Divine Knight 996; Royal Guardian 996; Archer 1011; Bowman 991; Hunter 1011; Siege Breaker 991; Wind Walker 1011; Beast Master 1011; Mage 1008; Wizard 1008; Shaman 976; Elemental Sorcerer 1008; Bubonic Conjuror 976; Arcane Cultist 976
+- Journeyman 905; Maestro 905; Voidwalker 905; Warrior 996; Barbarian 987; Squire 996; Blood Berserker 987; Death Bringer 987; Divine Knight 996; Royal Guardian 996; Archer 1011; Bowman 992; Hunter 1011; Siege Breaker 992; Wind Walker 1011; Beast Master 1011; Mage 1008; Wizard 1008; Shaman 978; Elemental Sorcerer 1008; Bubonic Conjuror 978; Arcane Cultist 978
 
 ## Divinity blessings
 - Snehebatu None; Arctis None; Nobisect None; Harriep None; Goharut None; Omniphau None; Purrmep None; Flutterbis None; Kattlekruk None; Bagur None

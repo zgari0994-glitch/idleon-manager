@@ -1,9 +1,9 @@
 {
  "meta": {
-  "game_save_utc": "2026-12-05T19:17:56.343000+00:00",
-  "game_save_et": "2026-12-05 02:17 PM ET",
-  "review_run_et": "2026-12-05 02:19 PM ET",
-  "autoreview_last_update": "Dec 5, 2026, 7:17:56 PM UTC",
+  "game_save_utc": "2026-12-06T03:46:39.659000+00:00",
+  "game_save_et": "2026-12-05 10:46 PM ET",
+  "review_run_et": "2026-12-05 10:48 PM ET",
+  "autoreview_last_update": "Dec 6, 2026, 3:46:39 AM UTC",
   "switches": {
    "autoloot": "on",
    "doot": "on",
@@ -30,13 +30,13 @@
    "slot": 1,
    "name": "Autiszemo",
    "class": "Death Bringer",
-   "level": 976,
+   "level": 979,
    "afk": {
     "text": "GAP",
     "src": "GAP"
    },
    "save_map": "WNone map 317.0",
-   "money": 5.22990745940792e+33,
+   "money": 2.861258621140616e+34,
    "jobs": [
     {
      "job": "Farming",
@@ -54,8 +54,8 @@
          "locked": "",
          "section": "Farming",
          "group": "Continue Farming",
-         "label": "Stronger Vines:+246/340% chance for +1 crop when fully grown",
-         "cur": "123",
+         "label": "Stronger Vines:+300/340% chance for +1 crop when fully grown",
+         "cur": "150",
          "goal": "170",
          "score": 150,
          "ready": false,
@@ -84,7 +84,7 @@
          "section": "Farming",
          "group": "tabbed",
          "label": "Total on Lowest ranked plotNote: 10,000x is a HARD cap, only raised by Stalk Value.",
-         "cur": "67,254",
+         "cur": "83,892",
          "goal": "10,000",
          "score": 0,
          "ready": true,
@@ -170,7 +170,7 @@
          "locked": "",
          "section": "Beanstalk",
          "group": "Golden Food Bonus",
-         "label": "Golden Peanut:Increases Mining Efficiency by 1372.3/2728.9%.",
+         "label": "Golden Peanut:Increases Mining Efficiency by 1372.3/2,729%.",
          "cur": "1",
          "goal": "3",
          "score": 0,
@@ -181,7 +181,7 @@
          "locked": "",
          "section": "Beanstalk",
          "group": "Golden Food Bonus",
-         "label": "Golden Jam:Increases your Max Health by 1,995/2728.9%.",
+         "label": "Golden Jam:Increases your Max Health by 1,995/2,729%.",
          "cur": "2",
          "goal": "3",
          "score": 0,
@@ -198,7 +198,7 @@
        "section": "Farming",
        "group": "tabbed",
        "label": "Total on Lowest ranked plotNote: 10,000x is a HARD cap, only raised by Stalk Value.",
-       "cur": "67,254",
+       "cur": "83,892",
        "goal": "10,000",
        "score": 0,
        "ready": true,
@@ -208,8 +208,8 @@
        "locked": "",
        "section": "Farming",
        "group": "Continue Farming",
-       "label": "Stronger Vines:+246/340% chance for +1 crop when fully grown",
-       "cur": "123",
+       "label": "Stronger Vines:+300/340% chance for +1 crop when fully grown",
+       "cur": "150",
        "goal": "170",
        "score": 150,
        "ready": false,
@@ -715,7 +715,7 @@
          "group": "All kills for Autiszemo without a filter. Have fun",
          "label": "Poops in The Office",
          "cur": "",
-         "goal": "31.6M",
+         "goal": "31.8M",
          "score": 0,
          "ready": false,
          "infinite": false
@@ -772,11 +772,11 @@
    ],
    "flags": [],
    "move": {
-    "text": "Farming: Total on Lowest ranked plotNote: 10,000x is a HARD cap, only raised by Stalk Value. 67,254 -> 10,000",
+    "text": "Farming: Total on Lowest ranked plotNote: 10,000x is a HARD cap, only raised by Stalk Value. 83,892 -> 10,000",
     "src": "rinse (Griffy-weighted AutoReview)"
    },
    "quick": [
-    "Farming / tabbed: Total on Lowest ranked plotNote: 10,000x is a HARD cap, only raised by Stalk Value. (67,254 / 10,000)"
+    "Farming / tabbed: Total on Lowest ranked plotNote: 10,000x is a HARD cap, only raised by Stalk Value. (83,892 / 10,000)"
    ],
    "active": [
     {
@@ -840,12 +840,12 @@
     "first": "Farming",
     "priority": "Spelunking",
     "priority_jobs": [],
-    "rinse1": "Farming: Stronger Vines:+246/340% chance for +1 crop when fully grown 123 -> 170 (score 150)",
+    "rinse1": "Farming: Stronger Vines:+300/340% chance for +1 crop when fully grown 150 -> 170 (score 150)",
     "flag": ""
    },
    "today": [
     {
-     "do": "FIRST (Farming, Zack's order): Total on Lowest ranked plotNote: 10,000x is a HARD cap, only raised by Stalk Value. 67,254 -> 10,000",
+     "do": "FIRST (Farming, Zack's order): Total on Lowest ranked plotNote: 10,000x is a HARD cap, only raised by Stalk Value. 83,892 -> 10,000",
      "done": "10,000",
      "src": "rinse within that job"
     },
@@ -872,13 +872,14 @@
      "block": "Farming",
      "kind": "playbook",
      "steps": [
-      "TOP: hold 200 or more of every crop you've found (53 of 232 so far). Each one raises the chance to discover new crops. Lock them before bean trades so a trade can't empty them (Griffy does this).",
-      "Weakest families: Medal (3 of 43), Glassy (9 of 82), Earthy (8 of 25). Pulse: farm the low ones first. Basic grows fastest if you want quick stacks.",
+      "TOP: hold 200 or more of every crop you've found (60 of 232 so far). Each one raises the chance to discover new crops. Lock them before bean trades so a trade can't empty them (Griffy does this).",
+      "Weakest families: Medal (4 of 43), Glassy (10 of 82), Earthy (9 of 25). Pulse: farm the low ones first. Basic grows fastest if you want quick stacks.",
+      "Spend 61 Land Rank points, Toolbox's optimizer puts them into the Evolution boosts.",
       "Day Market is paid in crops and 3 upgrades are waiting on them. Holding crops fixes this too.",
       "Farming: Griffy: Before Overgrowth, focus on crop discoveries and possibly additional plots.",
       "Farming: Griffy: Develop farming and summoning before heavily pushing World 7 because World 6 skills accelerate account progress.",
-      "Farming: Total on Lowest ranked plotNote: 10,000x is a HARD cap, only raised by Stalk Val (67,254 / 10,000) READY",
-      "Farming: Next goal: Stronger Vines:+246/340% chance for +1 crop when fully grown 123 -> 170",
+      "Farming: Total on Lowest ranked plotNote: 10,000x is a HARD cap, only raised by Stalk Val (83,892 / 10,000) READY",
+      "Farming: Next goal: Stronger Vines:+300/340% chance for +1 crop when fully grown 150 -> 170",
       "Farming: Next goal: Medal Crop 30 chance1.4.6e72 for 100% chance 0% -> 100%",
       "Farming:   HOW: The update adds many new crops for medal progression.",
       "Farming:   HOW: The medal hack no longer works; medal crops now mainly progress through quick growth and are an exception to normal sticker ordering.",
@@ -886,7 +887,7 @@
       "Beanstalk: Griffy: Concentrate golden food on one character, usually the active farmer, and deposit it for everyone once the threshold is reached.",
       "Beanstalk: Griffy: Focus on Golden Ham and Golden Cheese and Golden Grilled Cheese and Golden Hamsters and Golden Dumplings.",
       "Beanstalk: Next goal: Golden Cake: Smithing 2.94K -> 10K",
-      "Beanstalk: Next goal: Golden Peanut:Increases Mining Efficiency by 1372.3/2728.9%. 1 -> 3",
+      "Beanstalk: Next goal: Golden Peanut:Increases Mining Efficiency by 1372.3/2,729%. 1 -> 3",
       "Beanstalk, closest to the next rank: Golden Jam:Increases your Max Health by  (67%), Golden Kebabs:Increases Total Damage to  (67%), Golden Peanut:Increases Mining Efficienc (33%), Golden Bread:Boosts coins dropped by mob (33%)."
      ]
     },
@@ -926,9 +927,9 @@
      "block": "Fish prints",
      "kind": "playbook",
      "steps": [
-      "Printing: Goldfish (26.7B), Goldfish (26.7B) | samples held: Equinox Fish 2.2M, Goldfish 26.7B, Hermit Can 11.4B, Bloach 1.3B, Jellyfish 5.1B",
-      "Gold Relic is at 3 of 140 days (1.21x print output). Taking any sample resets it, so hold off on new samples unless it's worth it (my read).",
-      "Print day is when all 6 print buffs are done. The day counters finish around Apr 21. Push these by then: Rift, Sample It bubble, Arcade Bonus 5.",
+      "Printing: Goldfish (26.7B), Kraken (2M) | samples held: Equinox Fish 2.2M, Goldfish 26.7B, Hermit Can 11.4B, Bloach 1.3B, Jellyfish 5.1B",
+      "Gold Relic is at 0 of 140 days (1.0x print output). Taking any sample resets it, so hold off on new samples unless it's worth it (my read).",
+      "Print day is when all 6 print buffs are done. The day counters finish around Apr 25. Push these by then: Rift, Sample It bubble, Arcade Bonus 5.",
       "AutoReview wants one sample goal next: Oak Logs to 10B. That sample resets Gold Relic, so time it for print day."
      ]
     },
@@ -939,7 +940,7 @@
       "AutoReview: You could complete 5 more ZOWs with Autiszemo (103/108). Next: Mantaray in Trench Precipice (100K remaining), Glowfish in The Glowing Underbelly (100K remaining), Ancientfish in Ancient Fissure (100K remaining), Magni Pufferfin in Molten Edge (100K remaining), Pirate Deckhand in Pirate Mess Hall (100K remaining), Dreadnaught Captain in Dreadnaught Chamber (100K remaining)...",
       "AutoReview: You could complete 8 more CHOWs with Autiszemo (100/108). Next: Mantaray in Trench Precipice (1M remaining), Glowfish in The Glowing Underbelly (1M remaining), Ancientfish in Ancient Fissure (1M remaining), Magni Pufferfin in Molten Edge (1M remaining), Pirate Deckhand in Pirate Mess Hall (1M remaining), Dreadnaught Captain in Dreadnaught Chamber (1M remaining)...",
       "AutoReview: All kills for Autiszemo without a filter. Have fun. Next: Rift Monsters in The Rift, Poops in The Office, Boops in Meel's Crypt, Nutto in The Roots, Green Mushroom in Mummy Memorial, Dedotated Ram in Equinox Valley...",
-      "Closest Eclipse skulls: Eggroll (122M kills left), Pufferblob (231M kills left, about 349 days at your current pace), Noble Clam (439M kills left).",
+      "Closest Eclipse skulls: Eggroll (122M kills left), Pufferblob (231M kills left), Noble Clam (299M kills left, about 1 days at your current pace).",
       "Griffy: Eclipse skulls are slow without big multikill. Skip WOWs, they scale badly.",
       "Griffy: Continue building Death Note.",
       "Griffy: World 1 Eclipse Skulls would strongly help Blood Berserker progression.",
@@ -952,8 +953,7 @@
      "block": "Levers for other jobs",
      "kind": "lever",
      "steps": [
-      "Sailing artifact odds: Exotic Market is still x1 (Autisticles' artifact hunt)",
-      "Cooking gated by Spelunking cave Lunarheim (Autistomatic): +30 Max LV for Cooking Meals! +1 Super Talent PTS! +2 Gallery Slots!"
+      "Sailing artifact odds: Exotic Market is still x1 (Autisticles' artifact hunt)"
      ]
     },
     {
@@ -969,7 +969,7 @@
      "block": "Every character: Combat level",
      "kind": "every",
      "steps": [
-      "Combat Lv 976"
+      "Combat Lv 979"
      ]
     },
     {
@@ -983,13 +983,13 @@
      "block": "Every character: Worship",
      "kind": "every",
      "steps": [
-      "Worship level 98, charge full in 20d 19h."
+      "Worship level 98, charge full in 20d 10h."
      ]
     }
    ],
    "buffs_missing": [
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Farming Crop Depot - Highlighter:+428.2/746.1% DR 232 -> 330",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Exotic Market - POMMELION SEED:+0/25% Drop Rate 0 -> \u221e",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Farming Crop Depot - Highlighter:+428.2/746.1% DR 232 -> 330",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Exotic Market - POMMELION SEED:+0/25% Drop Rate 0 -> \u221e",
     "Statue Effect multis and Statue bonuses \u00b7 Zenith Mutton Statue: +5,774% Cooking Exp 296 -> \u221e",
     "Statue Effect multis and Statue bonuses \u00b7 Zenith Compost Statue: +7,075% Farming Exp 272 -> \u221e",
     "Sources of Printer Sample Rate (90% Hardcap) \u00b7 Autiszemo: Prayer not needed. You may remove if desired. \ud83d\udc4d 97.3% -> 90%",
@@ -1003,7 +1003,7 @@
     "Sources of Printer Sample Rate (90% Hardcap) \u00b7 Autistronaut: Prayer not needed. You may remove if desired. \ud83d\udc4d 97.3% -> 90%",
     "Sources of Printer Sample Rate (90% Hardcap) \u00b7 Autistopher: Prayer not needed. You may remove if desired. \ud83d\udc4d 97.3% -> 90%",
     "Sources of Printer Sample Rate (90% Hardcap) \u00b7 Autistachio: Prayer not needed, not worn. \ud83d\udc4d 97.3% -> 90%",
-    "Sources of Printer Output. Grand Total: 39.4 \u00b7 Rift: Skill Mastery: base 7%Additional 1% per Skill at 750: 17/18% 24% -> 25%",
+    "Sources of Printer Output. Grand Total: 42.5 \u00b7 Rift: Skill Mastery: base 7%Additional 1% per Skill at 750: 17/18% 24% -> 25%",
     "Sources of Checkout Speed \u00b7 Meal - Fortune Cookie: +1,719% Library Checkout Spd 111 -> 180",
     "Sources of Shiny Pet Level Rate \u00b7 Farming Crop Depot - Crayon:+5268.1/7,493% Mobs 232 -> 330",
     "Sources of Pet Damage \u00b7 Meal - Croissant: +430% Mob Fighting Damage 111 -> 180",
@@ -1023,13 +1023,13 @@
    "slot": 2,
    "name": "Autistocat",
    "class": "Arcane Cultist",
-   "level": 976,
+   "level": 978,
    "afk": {
     "text": "GAP",
     "src": "GAP"
    },
    "save_map": "WNone map 317.0",
-   "money": 6.61007231061735e+33,
+   "money": 2.252793161862655e+34,
    "jobs": [
     {
      "job": "Alchemy",
@@ -1282,7 +1282,7 @@
          "section": "Vials",
          "group": "Late Vial Goals",
          "label": "Slowergy Drink (Frigid Soul)Ready for level 10",
-         "cur": "355.4%",
+         "cur": "352.4%",
          "goal": "100%",
          "score": 134,
          "ready": true,
@@ -1414,7 +1414,7 @@
        "section": "Vials",
        "group": "Late Vial Goals",
        "label": "Slowergy Drink (Frigid Soul)Ready for level 10",
-       "cur": "355.4%",
+       "cur": "352.4%",
        "goal": "100%",
        "score": 134,
        "ready": true,
@@ -2077,11 +2077,11 @@
     "Weekly killroy: not confirmed for week of ?"
    ],
    "move": {
-    "text": "Alchemy: Slowergy Drink (Frigid Soul)Ready for level 10 355.4% -> 100%",
+    "text": "Alchemy: Slowergy Drink (Frigid Soul)Ready for level 10 352.4% -> 100%",
     "src": "rinse (Griffy-weighted AutoReview)"
    },
    "quick": [
-    "Alchemy / Late Vial Goals: Slowergy Drink (Frigid Soul)Ready for level 10 (355.4% / 100%) +1 more ready"
+    "Alchemy / Late Vial Goals: Slowergy Drink (Frigid Soul)Ready for level 10 (352.4% / 100%) +1 more ready"
    ],
    "active": [
     {
@@ -2164,12 +2164,12 @@
    },
    "today": [
     {
-     "do": "BIGGEST NEED (Vials): Alchemy: Slowergy Drink (Frigid Soul)Ready for level 10 355.4% -> 100%",
+     "do": "BIGGEST NEED (Vials): Alchemy: Slowergy Drink (Frigid Soul)Ready for level 10 352.4% -> 100%",
      "done": "100%",
      "src": "priority.py (biggest current need)"
     },
     {
-     "do": "Alchemy: Slowergy Drink (Frigid Soul)Ready for level 10 355.4% -> 100%",
+     "do": "Alchemy: Slowergy Drink (Frigid Soul)Ready for level 10 352.4% -> 100%",
      "done": "goal reached or next step",
      "src": "rinse (Griffy-weighted AutoReview)"
     },
@@ -2213,7 +2213,7 @@
       "Bubbles:   WHY: Tree Sleeper increases chopping AFK gains.",
       "Vials: Griffy: Keep making vial attempts.",
       "Vials: Griffy: The turtle vial is exceptionally strong because its bonus is multiplicative.",
-      "Vials: Slowergy Drink (Frigid Soul)Ready for level 10 (355.4% / 100%) READY",
+      "Vials: Slowergy Drink (Frigid Soul)Ready for level 10 (352.4% / 100%) READY",
       "Vials: Bloat Draft (Blobfish)Ready for level 13 (104.0% / 100%) READY",
       "Vials: Next goal: Unlock 4 more vials 82 -> 86",
       "Vials:   HOW: Vials unlock by dropping certain items on the ground which have a chance to roll the vial. (Griffy nodate @00:45:03)",
@@ -2238,7 +2238,7 @@
      "block": "Summoning",
      "kind": "playbook",
      "steps": [
-      "TOP: claim the familiar EXP (242M EXP, 1.1d of it).",
+      "TOP: claim the familiar EXP (20.2M EXP, 0.1d of it).",
       "Teal battles: 9 of 18 won. Next: Maple (18.50x Total DMG).",
       "Griffy: Place summons near clustered enemies so spike area damage hits multiple targets.",
       "Griffy: Sometimes concentrating summons along the top or bottom can win using the Zerg strategy.",
@@ -2289,10 +2289,8 @@
      "kind": "lever",
      "steps": [
       "Sample It bubble: +9.5/10% 151 -> 200 (toward Autisticles Bug prints)",
-      "+10 LV/day for Kattlekruk bubbles 0 -> 1 (toward Autisticles W7 minis)",
       "Kruk be Bubblin': Kattlekruk gives +0 more Bubble LVs per day for each of his bu 0 -> 5 (toward Autisticles W7 minis)",
-      "Sailing artifact odds: Summoning - Vote Bonus is still x1 (Autisticles' artifact hunt)",
-      "Sigils gated by Spelunking cave Bizarrio (Autistomatic): Sigils can be upgraded a 4th time to Ethereal! Each one also gives +0.2% Prisma"
+      "Sailing artifact odds: Summoning - Vote Bonus is still x1 (Autisticles' artifact hunt)"
      ]
     },
     {
@@ -2308,7 +2306,7 @@
      "block": "Every character: Combat level",
      "kind": "every",
      "steps": [
-      "Combat Lv 976"
+      "Combat Lv 978"
      ]
     },
     {
@@ -2322,7 +2320,7 @@
      "block": "Every character: Worship",
      "kind": "every",
      "steps": [
-      "Worship level 126, charge full in 33d 20h."
+      "Worship level 126, charge full in 33d 11h."
      ]
     },
     {
@@ -2334,10 +2332,10 @@
     }
    ],
    "buffs_missing": [
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Alchemy Bubbles - Droppin Loads: +29.7/39.6% Drop RateNext breakpoint: 80% value at level 202 -> 6930",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Sigils - Level 2 Trove: +120/1200% 2 -> 5",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Emperor Showdown:+31% Drop Rate 3 -> \u221e",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Vial - Shipinabottle: 1x Drop Rate MULTI 0 -> 13",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Alchemy Bubbles - Droppin Loads: +29.7/39.6% Drop RateNext breakpoint: 80% value at level 202 -> 6930",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Sigils - Level 2 Trove: +120/1200% 2 -> 5",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Emperor Showdown:+31% Drop Rate 3 -> \u221e",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Vial - Shipinabottle: 1x Drop Rate MULTI 0 -> 13",
     "Sources of Card Drop Chance \u00b7 Alchemy Bubbles - Card Champ: +66.9/100% 81 -> 3960",
     "Sources of Carry Capacity \u00b7 Star Sign - Seraph Cosmos: Multis Passive signs by 1.9/5x. Increases every 20 Summoning  133 -> 140",
     "Sources of Stamp Cost Reduction \u00b7 Sigils - Level 1 Envelope Pile: +72/600% 1 -> 5",
@@ -2364,13 +2362,13 @@
    "slot": 3,
    "name": "Autisticles",
    "class": "Siege Breaker",
-   "level": 991,
+   "level": 992,
    "afk": {
     "text": "GAP",
     "src": "Griffy gWnmQ6u_2oY 03:03 (2024-08-01, map); mechanic Griffy ypb7kpQov30 01:31 (2026-08-03) + Pulse DWEVaYI4iWA 38:25 (2026-09-20)"
    },
-   "save_map": "WNone map 317.0",
-   "money": 9.5432967842727e+34,
+   "save_map": "W5 map 208",
+   "money": 1.1457816499347555e+35,
    "jobs": [
     {
      "job": "Sailing",
@@ -2388,7 +2386,7 @@
          "section": "Sailing",
          "group": "Amass booty! Collect all artifacts",
          "label": "Me First Dollar",
-         "cur": "0",
+         "cur": "1",
          "goal": "4",
          "score": 136,
          "ready": false,
@@ -2473,7 +2471,7 @@
        "section": "Sailing",
        "group": "Amass booty! Collect all artifacts",
        "label": "Me First Dollar",
-       "cur": "0",
+       "cur": "1",
        "goal": "4",
        "score": 136,
        "ready": false,
@@ -2549,15 +2547,15 @@
        "more": 0
       },
       {
-       "name": "Sampling: Sources of Printer Output. Grand Total: 39.378 - 236.270x",
+       "name": "Sampling: Sources of Printer Output. Grand Total: 42.534 - 255.203x",
        "state": "open",
        "items": [
         {
          "locked": "",
          "section": "Sampling",
-         "group": "Sources of Printer Output. Grand Total: 39.4 - 236.270x",
-         "label": "Sailing: Level 6 Gold Relic:1.21x (3/140 days)",
-         "cur": "3",
+         "group": "Sources of Printer Output. Grand Total: 42.5 - 255.203x",
+         "label": "Sailing: Level 6 Gold Relic:1.00x (0/140 days)",
+         "cur": "0",
          "goal": "140",
          "score": 0,
          "ready": false,
@@ -2566,7 +2564,7 @@
         {
          "locked": "",
          "section": "Sampling",
-         "group": "Sources of Printer Output. Grand Total: 39.4 - 236.270x",
+         "group": "Sources of Printer Output. Grand Total: 42.5 - 255.203x",
          "label": "Event Shop: Supreme Wiring:1.00x (0/50 days)",
          "cur": "0",
          "goal": "50",
@@ -2604,9 +2602,9 @@
       {
        "locked": "",
        "section": "Sampling",
-       "group": "Sources of Printer Output. Grand Total: 39.4 - 236.270x",
-       "label": "Sailing: Level 6 Gold Relic:1.21x (3/140 days)",
-       "cur": "3",
+       "group": "Sources of Printer Output. Grand Total: 42.5 - 255.203x",
+       "label": "Sailing: Level 6 Gold Relic:1.00x (0/140 days)",
+       "cur": "0",
        "goal": "140",
        "score": 0,
        "ready": false,
@@ -2752,7 +2750,7 @@
          "section": "Luminous Menagerie",
          "group": "Shells",
          "label": "Shells needed for Menagerie Rank 8",
-         "cur": "1",
+         "cur": "2",
          "goal": "3",
          "score": 0,
          "ready": false,
@@ -2781,7 +2779,7 @@
          "section": "Luminous Menagerie",
          "group": "Missions",
          "label": "Mission 1: Reach a Total Account LV of 12,000",
-         "cur": "10702",
+         "cur": "10716",
          "goal": "12000",
          "score": 0,
          "ready": false,
@@ -2895,7 +2893,7 @@
        "section": "Luminous Menagerie",
        "group": "Shells",
        "label": "Shells needed for Menagerie Rank 8",
-       "cur": "1",
+       "cur": "2",
        "goal": "3",
        "score": 0,
        "ready": false,
@@ -2996,8 +2994,8 @@
          "locked": "",
          "section": "Sushi Station",
          "group": "Unique Sushi Bonuses",
-         "label": "Unique Sushi (consecutive tiers cooked): 25",
-         "cur": "25",
+         "label": "Unique Sushi (consecutive tiers cooked): 26",
+         "cur": "26",
          "goal": "64",
          "score": 0,
          "ready": false,
@@ -3007,7 +3005,7 @@
          "locked": "",
          "section": "Sushi Station",
          "group": "Unique Sushi Bonuses",
-         "label": "Unique Sushi #26: 1.3x Burger.",
+         "label": "Unique Sushi #27: All Sushi Station upgrades are 25% cheaper",
          "cur": "0",
          "goal": "1",
          "score": 0,
@@ -3015,23 +3013,12 @@
          "infinite": false
         }
        ],
-       "more": 38
+       "more": 37
       },
       {
        "name": "Clam Work: Clam Work Compensations",
        "state": "open",
        "items": [
-        {
-         "locked": "",
-         "section": "Clam Work",
-         "group": "Clam Work Compensations",
-         "label": "+10 LV/day for Kattlekruk bubbles",
-         "cur": "0",
-         "goal": "1",
-         "score": 0,
-         "ready": false,
-         "infinite": false
-        },
         {
          "locked": "",
          "section": "Clam Work",
@@ -3042,9 +3029,20 @@
          "score": 0,
          "ready": false,
          "infinite": false
+        },
+        {
+         "locked": "",
+         "section": "Clam Work",
+         "group": "Clam Work Compensations",
+         "label": "+1 Legend Talent PTS",
+         "cur": "0",
+         "goal": "1",
+         "score": 0,
+         "ready": false,
+         "infinite": false
         }
        ],
-       "more": 8
+       "more": 7
       },
       {
        "name": "Jelly Operator: Cells",
@@ -3377,7 +3375,7 @@
    ],
    "flags": [],
    "move": {
-    "text": "Sailing: Me First Dollar 0 -> 4",
+    "text": "Sailing: Me First Dollar 1 -> 4",
     "src": "rinse (Griffy-weighted AutoReview)"
    },
    "quick": [],
@@ -3433,12 +3431,12 @@
     "first": null,
     "priority": "Spelunking",
     "priority_jobs": [],
-    "rinse1": "Sailing: Me First Dollar 0 -> 4 (score 136)",
+    "rinse1": "Sailing: Me First Dollar 1 -> 4 (score 136)",
     "flag": ""
    },
    "today": [
     {
-     "do": "Sailing: Me First Dollar 0 -> 4",
+     "do": "Sailing: Me First Dollar 1 -> 4",
      "done": "goal reached or next step",
      "src": "rinse (Griffy-weighted AutoReview)"
     }
@@ -3457,16 +3455,17 @@
      "steps": [
       "Sailing: switch Siege Breaker to the skilling preset before gathering treasure (sailing talents only count there).",
       "Sailing: boats at Lv 400: 1.",
-      "Sailing gold track: Boat 3 (Lv 341 -> 400): nothing affordable yet. Gold bars 7.18B; still need 7.13T gold to 400 (plus 910B T1). Next gold boats: 4.",
-      "Sailing island squad (Boats 5-20): all to Safari Island (island 1) until its treasures cover Lv 400 for Boats 5, 6 (T1 916B short, T2 26B short). Then everyone moves to the next island. All there.",
-      "Sailing trades next 24h (one per 6h): now T9 408M -> 7.62B gold TAKE (you hold less than it asks; take it if the game lets you); +6h T27 408M -> 523B gold TAKE (you hold less than it asks; take it if the game lets you); +12h T4 408M -> 5.32B gold TAKE (you hold less than it asks; and 3 more",
+      "Sailing gold track: Boat 3 (Lv 341 -> 400): buy 5 speed + 0 loot levels now. Gold bars 26B; still need 7.13T gold to 400 (plus 910B T1). Next gold boats: 4.",
+      "Sailing island squad (Boats 5-20): all to Safari Island (island 1) until its treasures cover Lv 400 for Boats 5, 6 (T1 905B short, T2 25.9B short). Then everyone moves to the next island. All there.",
+      "Sailing level now (speed first): Boat 5 +0 speed +7 loot; Boat 6 +1 speed +0 loot.",
+      "Sailing trades next 24h (one per 6h): now T27 408M -> 523B gold TAKE (you hold less than it asks; take it if the game lets you); +6h T4 408M -> 5.32B gold TAKE (you hold less than it asks; take it if the game lets you); +12h T20 408M -> 229B gold TAKE (you hold less than it asks; and 3 more",
       "Claim chests about every hour. The pile holds 30 and fills in about 47 minutes.",
       "Captains: buy the shop captain with Loot Value +22% and Rare Chest Chance +10% per level for 76,349 gold bars. It replaces Captain R (Loot Value +9% and Artifact Find Chance +9% per level) on Boat 19. Send Boat 19 home, take R off, delete R, put the new one on, send Boat 19 to Crystal Enclave. Griffy: replace low base-roll captains, the stronger roll passes them at equal levels; keep captains equal to boats.",
       "Trades: best upcoming gold bar trades:  give 408M get 937B;  give 408M get 937B;  give 408M get 937M,659. (Griffy: trade treasures for gold bars to upgrade boats)",
-      "Boat upgrades you can afford now: Boat 8 loot to 119; Boat 11 loot to 150; Boat 12 loot to 124; Boat 13 loot to 151; Boat 18 loot to 133; Boat 19 loot to 149. (my read: speed on World's End boats, loot elsewhere)",
+      "Boat upgrades you can afford now: Boat 5 loot to 150; Boat 8 loot to 119; Boat 11 loot to 150; Boat 12 loot to 124; Boat 13 loot to 151; Boat 18 loot to 133. (my read: speed on World's End boats, loot elsewhere)",
       "Griffy: Wait for good sailing trades to support upgrades.",
       "Griffy: Prioritize sailing speed and artifact find chance because current sailing speed is very poor.",
-      "Next goal: Me First Dollar 0 -> 4",
+      "Next goal: Me First Dollar 1 -> 4",
       "Next goal: Anyone Minor Linked to Purrmep 0 -> 1",
       "Next goal: Moai HeadGet bonuses from all shrines from any map! You must be in same map/worl 6 -> 7"
      ]
@@ -3478,7 +3477,7 @@
       "Printing: Fly (27.8B), Fly (27.8B) | samples held: Fly 27.8B, Butterfly 63.3M, Sentient Cereal 36M, Fruitfly 20.4M, Worker Bee 7.9M",
       "Griffy: Book talents before taking new printer samples.",
       "Griffy: Food nonconsumption currently helps health food and preserves skilling food during sampling but becomes irrelevant later.",
-      "Next goal: Sailing 3 -> 140"
+      "Next goal: Sailing 0 -> 140"
      ]
     },
     {
@@ -3499,13 +3498,13 @@
      "kind": "playbook",
      "steps": [
       "TOP: claim 4 missions.",
-      "Buy Research EXP gains, Cooking Speed with Lumi (you have 11,154).",
+      "Buy Research EXP gains, Cooking Speed with Lumi (you have 13,741).",
       "Next rank unlocks: +0 Organic Labels to use in the Exotic Market (rank 8 required). You're rank 7.",
-      "Missions in progress: Account LV 10,702 / 12,000, Sneaking Mastery 2 / 3, Total Depths, including Manic 472 / 500, Crops Discovered 232 / 250.",
+      "Missions in progress: Account LV 10,716 / 12,000, Sneaking Mastery 2 / 3, Total Depths, including Manic 472 / 500, Crops Discovered 232 / 250.",
       "Pulse: Extra Menagerie missions boost scales aggressively; 19 levels at roughly 6-7 hours per level; critical for progressing missions.",
       "Pulse: Keep missions boost and second shelf second upgrade roughly level with slight priority on the second shelf.",
-      "Next goal: Shells needed for Menagerie Rank 8 1 -> 3",
-      "Next goal: Mission 1 10702 -> 12000",
+      "Next goal: Shells needed for Menagerie Rank 8 2 -> 3",
+      "Next goal: Mission 1 10716 -> 12000",
       "Next goal: Unlock 8 0 -> 1"
      ]
     },
@@ -3520,19 +3519,20 @@
      "block": "W7 minis",
      "kind": "playbook",
      "steps": [
-      "TOP dailies: play 3 Minehead tries, spend Sushi fuel (nearly full).",
+      "TOP dailies: play 3 Minehead tries.",
       "Spend 1 Legend Talent points: Coral Restoration first (Griffy: +60% daily coral, an absolute must). Keep Blue Ribbon and Extended Database on hold.",
       "Cheap Sushi upgrades: Hourly Wage Meter, Fastburn Fuel I, Fuel Capacity I, Customer Surcharge I, Fastburn Fuel II.",
-      "Clam: buy Pearl Value (9.9M pearls), Lucky Day (1.2M pearls), Multi-Scalping (1.8M pearls), Frugality (2.5M pearls), Pure Pearls (4.9M pearls), Encystation Up (22M pearls).",
-      "Minehead: buy Base Damage I, Numbahs, Bettah Numbahs, Mega Damage I.",
+      "Clam: buy Pearl Value (209 pearls), Clam Comrades (511 pearls), Lucky Day (76 pearls).",
+      "Minehead: buy Base Damage I, Bettah Numbahs, Mega Damage I, Base Damage II.",
       "Beat Threadhead next: +80 max lvs for blessing upgrades, for all divinities.",
       "Glimbo: make 12 trades (Char Coral, Divinity Pearl, Dioxide Synthesis, Purple Salt...). Each one raises a Vault max level. Pulse: push to about 1,000 total trades (you're at 280).",
       "Sushi Station: Griffy: The sushi strategy obtains high tiers without excessive spending.",
       "Sushi Station: Griffy: After the cascade leaves one tier 28, merge tier-27 sushi to restart paired upgrades.",
       "Sushi Station: Next goal: Sushi Slot:Adds a new slot for your Sushi Station! 24 -> 50",
-      "Sushi Station: Next goal: Unique Sushi (consecutive tiers cooked): 25 25 -> 64",
+      "Sushi Station: Next goal: Unique Sushi (consecutive tiers cooked): 26 26 -> 64",
       "Clam Work: Griffy: Void Walker's additional rerolls improve the chance of stronger pearls from clams.",
       "Clam Work: Pulse: Pollen Faction gives more pearls, accelerating the mechanic; the upgrade to care about until later upgrades.",
+      "Clam Work: Next goal: +5% Meritocracy Multi bonus 0 -> 1",
       "Jelly Operator: Pulse: Cell mutation is much stronger than thought; reaching level five and six is a big deal and worth saving for; cell destructions are good.",
       "Jelly Operator: Pulse: Once blue blocks die pop strongroid for burst damage then let the run play out",
       "Jelly Operator: Next goal: Immunoid:Unlock the Immunoid Cell! It takes aggro during Critical Condition, whi 0 -> 1",
@@ -3586,7 +3586,7 @@
      "block": "Every character: Combat level",
      "kind": "every",
      "steps": [
-      "Combat Lv 991"
+      "Combat Lv 992"
      ]
     },
     {
@@ -3600,13 +3600,13 @@
      "block": "Every character: Worship",
      "kind": "every",
      "steps": [
-      "Worship level 117, charge full in 24d 18h."
+      "Worship level 117, charge full in 24d 9h."
      ]
     }
    ],
    "buffs_missing": [
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Companions - Clammie:+100% Class EXP and Drop Rate 0 -> 1",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Unique Sushi #49: 1.1x Drop Rate 0 -> 1",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Companions - Clammie:+100% Class EXP and Drop Rate 0 -> 1",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Unique Sushi #49: 1.1x Drop Rate 0 -> 1",
     "Sources of Forge Ore Capacity \u00b7 Arcade Bonus 26: +0/201% Forge Capacity 0 -> 101",
     "Statue Effect multis and Statue bonuses \u00b7 Artifact - The Onyx Lantern: 3.2/4.1xHigher bonuses from Onyx or higher Statues 4 -> 7",
     "Statue Effect multis and Statue bonuses \u00b7 TRUE ZEN:1.16x higher bonuses from Zenith Statues 8 -> 250",
@@ -3642,8 +3642,8 @@
     "Sources of Sigil Charging Speed. Grand total: \u00b7 Arcade Bonus 43: +0/404% Sigil Speed 0 -> 101",
     "Sources of Sigil Bonus multi. Grand total: 6/ \u00b7 Artifact - Chilled Yarn: 6/8x 5 -> 7",
     "Sources of Printer Sample Rate (90% Hardcap) \u00b7 Arcade Bonus 5: +0/8% Sample Size 0 -> 101",
-    "Sources of Printer Output. Grand Total: 39.4 \u00b7 Sailing: Level 6 Gold Relic:1.21x (3/140 days) 3 -> 140",
-    "Sources of Printer Output. Grand Total: 39.4 \u00b7 Legend Talent: Yet Another Printer Multi (Lv 0/2):1.00x (0/20 days) 0 -> 20",
+    "Sources of Printer Output. Grand Total: 42.5 \u00b7 Sailing: Level 6 Gold Relic:1.00x (0/140 days) 0 -> 140",
+    "Sources of Printer Output. Grand Total: 42.5 \u00b7 Legend Talent: Yet Another Printer Multi (Lv 0/2):1.00x (0/20 days) 0 -> 20",
     "Sources of Max Book Levels (332/441) \u00b7 Artifact - Fury Relic: +100/175 4 -> 7",
     "Remaining sources of max plate levels \u00b7 Artifact: Transcendent Causticolumn 0 -> 1",
     "Remaining sources of max plate levels \u00b7 Artifact: Verisimilitude Causticolumn 0 -> 1",
@@ -3661,13 +3661,13 @@
    "slot": 4,
    "name": "Autistastic",
    "class": "Royal Guardian",
-   "level": 984,
+   "level": 992,
    "afk": {
     "text": "GAP",
     "src": "AutoReview statue table"
    },
-   "save_map": "WNone map 320.0",
-   "money": 7.33970317700315e+35,
+   "save_map": "WNone map 203.0",
+   "money": 1.2817783932533191e+35,
    "jobs": [
     {
      "job": "Construction",
@@ -3686,8 +3686,8 @@
          "locked": "",
          "section": "Buildings",
          "group": "A Tier",
-         "label": "Crescent Shrine",
-         "cur": "102",
+         "label": "Undead Shrine",
+         "cur": "74",
          "goal": "200",
          "score": 0,
          "ready": false,
@@ -3697,33 +3697,15 @@
          "locked": "",
          "section": "Buildings",
          "group": "A Tier",
-         "label": "Undead Shrine",
-         "cur": "74",
-         "goal": "200",
+         "label": "Kraken Cosplayer",
+         "cur": "114",
+         "goal": "240",
          "score": 0,
          "ready": false,
          "infinite": false
         }
        ],
-       "more": 3
-      },
-      {
-       "name": "Buildings: B Tier",
-       "state": "open",
-       "items": [
-        {
-         "locked": "",
-         "section": "Buildings",
-         "group": "B Tier",
-         "label": "Summereading Shrine",
-         "cur": "187",
-         "goal": "200",
-         "score": 0,
-         "ready": false,
-         "infinite": false
-        }
-       ],
-       "more": -1
+       "more": 2
       },
       {
        "name": "Buildings: C Tier",
@@ -3791,9 +3773,9 @@
          "locked": "",
          "section": "Atom Collider",
          "group": "Collider Alerts and General Information",
-         "label": "Helium - Talent Power Stacker: All talents that give more bonus per 'Power of 10 resources you own' will count +8 more powers of 10 than you actually",
-         "cur": "8",
-         "goal": "50",
+         "label": "Hydrogen - Stamp Decreaser: Every day you log in, the resource cost to upgrade a stamp's max lv decreases by 50% up to a max of 90%. This reduction re",
+         "cur": "50",
+         "goal": "64",
          "score": 0,
          "ready": false,
          "infinite": false
@@ -3802,15 +3784,15 @@
          "locked": "",
          "section": "Atom Collider",
          "group": "Collider Alerts and General Information",
-         "label": "Boron - Particle Upgrader: When a bubble has a cost of 100M or more to upgrade, you can instead spend particles. However, you can only do this 80 time",
-         "cur": "40",
-         "goal": "50",
+         "label": "Helium - Talent Power Stacker: All talents that give more bonus per 'Power of 10 resources you own' will count +8 more powers of 10 than you actually",
+         "cur": "8",
+         "goal": "64",
          "score": 0,
          "ready": false,
          "infinite": false
         }
        ],
-       "more": 12
+       "more": 15
       },
       {
        "name": "Atom Collider: Sources of Max Atom Levels",
@@ -3820,8 +3802,8 @@
          "locked": "",
          "section": "Atom Collider",
          "group": "Sources of Max Atom Levels",
-         "label": "Nomadic-17: Atomic Potential: +0 Max LV for all atoms in the Atom Collider(1 per level)",
-         "cur": "0",
+         "label": "Nomadic-17: Atomic Potential: +14 Max LV for all atoms in the Atom Collider(1 per level)",
+         "cur": "14",
          "goal": "20",
          "score": 0,
          "ready": false,
@@ -3849,9 +3831,9 @@
          "locked": "",
          "section": "Atom Collider",
          "group": "Sources of Atom Collider Cost Reduction",
-         "label": "Neon - Damage N' Cheapener: 48/50%",
+         "label": "Neon - Damage N' Cheapener: 48/64%",
          "cur": "48",
-         "goal": "50",
+         "goal": "64",
          "score": 0,
          "ready": false,
          "infinite": false
@@ -4766,16 +4748,13 @@
       "Salt Lick Refinery Speed is 80/100, Autistopher can buy 2 more now.",
       "Buildings: Griffy: Build Crescent Shrine for increased crystal and giant mob spawn chances.",
       "Buildings: Griffy: Upgrade Death Note while its construction cost remains cheap.",
-      "Buildings: Next goal: Crescent Shrine 102 -> 200",
-      "Buildings:   HOW: Build Crescent Shrine for increased crystal and giant mob spawn chances.",
-      "Buildings:   HOW: Place new shrines before large claims; he forgot Crescent Shrine and lost substantial shrine XP.",
-      "Buildings: Next goal: Summereading Shrine 187 -> 200",
+      "Buildings: Next goal: Undead Shrine 74 -> 200",
+      "Buildings:   HOW: Undead Shrine is another upcoming shrine.",
       "Buildings: Next goal: Voidinator 75 -> 240",
       "Atom Collider: Griffy: Void Walker becomes important for atom farming once the printer setup is established.",
       "Atom Collider: Griffy: Prioritize Boron because it makes alchemy upgrading much easier.",
       "Atom Collider: Next goal: Helium - Talent Power Stacker 8 -> 9",
-      "Atom Collider: Next goal: Helium - Talent Power Stacker: All talents that give more bonus per 'Power of 10 8 -> 50",
-      "Atom Collider: Next goal: Nomadic-17: Atomic Potential: +0 Max LV for all atoms in the Atom Collider(1. 0 -> 20",
+      "Atom Collider: Next goal: Nomadic-17: Atomic Potential: +14 Max LV for all atoms in the Atom Collider(1 14 -> 20",
       "Refinery: Griffy: Decide whether to wait for a fourteen-thousand cycle or refine sooner to unlock deeper salts for gear.",
       "Refinery: Griffy: Enable blue salt production to reach green salts and support Poisonic Elder progression.",
       "Refinery: Next goal: Rank 45 Red Salt: excess  -> 348",
@@ -4785,8 +4764,9 @@
       "Refinery: Next goal: Green Salt 20 -> 8332",
       "Refinery:   HOW: Enable blue salt production to reach green salts and support Poisonic Elder progression.",
       "Refinery:   HOW: Upgrade red salts first; limit explosive and blue and green salts levels; aim for perpetual motion (Griffy nodate @04:51:40)",
-      "AutoReview's top atom is Helium: 364M particles.",
-      "Also affordable now: Phosphorus (146K), Sulfur (547K), Chlorine (3.64M), Sodium (10.1M), Magnesium (13.2M), Silicon (18.6M), Aluminium (20.6M), Oxygen (86M), Fluoride (147M), Nitrogen (197M), Carbon (201M), Boron (319M).",
+      "TOP: buy Neon (1.16B particles, you have 3.3B). It makes every other atom cheaper, so get it before saving for the big ones (my read).",
+      "AutoReview's top atom is Helium: 339M particles.",
+      "Also affordable now: Phosphorus (136K), Sulfur (509K), Chlorine (3.39M), Sodium (9.38M), Magnesium (12.3M), Lithium (12.5M), Silicon (17.4M), Aluminium (19.2M), Beryllium (38.1M), Hydrogen (58M), Oxygen (80.1M), Fluoride (137M), Nitrogen (183M), Carbon (187M), Boron (297M), Helium (339M).",
       "14 of 17 atoms unlocked. Aluminium comes from Compass Nomadic 32 on Autistacular."
      ]
     },
@@ -4802,9 +4782,9 @@
      "kind": "playbook",
      "steps": [
       "TOP: the garden is full, harvest it. Nothing new grows until you do.",
-      "Dig with the shovel and collect the squirrel's acorns, neither has been touched in 8d.",
+      "Dig with the shovel and collect the squirrel's acorns, neither has been touched in 10d.",
       "Snail is level 16 of 30 (67% success, 13% reset chance).",
-      "Next superbit: Peripheral Vision at 6.0e63 bits (you have 1.0e63).",
+      "Next superbit: Peripheral Vision at 6.0e63 bits (you have 7.5e62).",
       "Griffy: After harvesting all plants use the sprinkler to repopulate the garden.",
       "Griffy: Completing additional quests builds the multiplier for Gaming bits.",
       "Next goal: Current Snail Rank 16 -> 49"
@@ -4818,7 +4798,7 @@
       "Armory upgrades to push: Royal Talent Points I, Solo Militia Status, Blunder Outpost PTS.",
       "Affordable Armory upgrades: Resource Replenish, Solo Militia Status, Blunder Outpost PTS, Royal Talent Points I.",
       "Armory levels 323 / 340 for the next shelf.",
-      "Next unlock at 340 armory levels (have 323): Guard Profession costs 173K RGres12 (have 346K).",
+      "Next unlock at 340 armory levels (have 323): Guard Profession costs 173K RGres12 (have 371K).",
       "Idle Royal Guardian deployment: Clearing on Encroaching Forest Villas, Clearing on Encroaching Forest Villas, Clearing on Encroaching Forest Villas.",
       "Griffy: Assign the initial ability, open Royal Armory, acquire the resource tool, collect wheat, and build an outpost on the frog map.",
       "Griffy: Find marble in each world with Royal Guardian and spend it attempting statue unlocks that grant account-wide bonuses.",
@@ -4896,9 +4876,8 @@
      "kind": "lever",
      "steps": [
       "Sailing artifact odds: Palette Bonus is still x1 (Autisticles' artifact hunt)",
-      "Level Summereading Shrine from 187 to 201 to start Autistachio's Aegean Coral bonus.",
-      "Level Crescent Shrine from 102 to 201 to start Autistachio's Gilded Coral bonus.",
-      "Level Undead Shrine from 74 to 201 to start Autistachio's Twisted Coral bonus."
+      "Level Undead Shrine from 74 to 201 to start Autistachio's Twisted Coral bonus.",
+      "Level Primordial Shrine from 70 to 201 to start Autistachio's Eternal Coral bonus."
      ]
     },
     {
@@ -4914,7 +4893,7 @@
      "block": "Every character: Combat level",
      "kind": "every",
      "steps": [
-      "Combat Lv 984"
+      "Combat Lv 992"
      ]
     },
     {
@@ -4928,7 +4907,7 @@
      "block": "Every character: Worship",
      "kind": "every",
      "steps": [
-      "Worship level 101, charge full in 21d 3h."
+      "Worship level 101, charge full in 20d 19h."
      ]
     },
     {
@@ -4942,12 +4921,12 @@
    "buffs_missing": [
     "Sources of Crystal Spawn Chance \u00b7 Level 25 Crescent Shrine: +310%Shrines have no Max level. Goal of 32 is arbitrary 25 -> 32",
     "Sources of Carry Capacity \u00b7 Level 25 Pantheon Shrine: +78%Shrines have no Max level. Goal of 32 is arbitrary 25 -> 32",
-    "Sources of Max Atom Levels \u00b7 Nomadic-17: Atomic Potential: +0 Max LV for all atoms in the Atom Collider(1 per lev 0 -> 20",
+    "Sources of Max Atom Levels \u00b7 Nomadic-17: Atomic Potential: +14 Max LV for all atoms in the Atom Collider(1 per le 14 -> 20",
     "Sources of Max Atom Levels \u00b7 Menagerie - Boost 18: +0 Max LVs for all AtomsNeeds a higher Menagerie Rank 0 -> \u221e",
-    "Sources of Atom Collider Cost Reduction \u00b7 Neon - Damage N' Cheapener: 48/50% 48 -> 50",
+    "Sources of Atom Collider Cost Reduction \u00b7 Neon - Damage N' Cheapener: 48/64% 48 -> 64",
     "Sources of Atom Collider Cost Reduction \u00b7 Atom Collider building: 15.4/20.0% 154 -> 200",
     "Sources of Atom Collider Cost Reduction \u00b7 Death of the Atom Price: All Atoms are +0.0% cheaper to upgrade(1.5 per level after Writh 0 -> 999999",
-    "Sources of Atom Collider Cost Reduction \u00b7 Nomadic-15: Atomic Cost Crash: All Atoms are +25% cheaper to upgrade(1 per level) 25 -> 999999"
+    "Sources of Atom Collider Cost Reduction \u00b7 Nomadic-15: Atomic Cost Crash: All Atoms are +45% cheaper to upgrade(1 per level) 45 -> 999999"
    ]
   },
   {
@@ -4960,7 +4939,7 @@
     "src": "AutoReview statue table"
    },
    "save_map": "WNone map 27.0",
-   "money": 3.70721318704673e+33,
+   "money": 3.7073453538972174e+33,
    "jobs": [
     {
      "job": "Worship: souls (town)",
@@ -4988,8 +4967,8 @@
          "locked": "",
          "section": "Divinity",
          "group": "Offerings",
-         "label": "25% Offering: Tithe",
-         "cur": "70.2%",
+         "label": "50% Offering: Hearty Meal",
+         "cur": "56.4%",
          "goal": "100%",
          "score": 0,
          "ready": false,
@@ -5043,7 +5022,7 @@
          "infinite": false
         }
        ],
-       "more": 52
+       "more": 59
       },
       {
        "name": "Coral Kid: Bonuses",
@@ -5109,8 +5088,8 @@
        "locked": "",
        "section": "Divinity",
        "group": "Offerings",
-       "label": "25% Offering: Tithe",
-       "cur": "70.2%",
+       "label": "50% Offering: Hearty Meal",
+       "cur": "56.4%",
        "goal": "100%",
        "score": 0,
        "ready": false,
@@ -5187,7 +5166,7 @@
          "section": "Villagers",
          "group": "Level 16 Polonai, The Explorer",
          "label": "Next level progress",
-         "cur": "48.1%",
+         "cur": "51.4%",
          "goal": "100%",
          "score": 0,
          "ready": false,
@@ -5205,7 +5184,7 @@
          "section": "Villagers",
          "group": "Level 35 Kaipu, The Engineer",
          "label": "Next level progress",
-         "cur": "58.1%",
+         "cur": "70.3%",
          "goal": "100%",
          "score": 0,
          "ready": false,
@@ -5263,7 +5242,7 @@
          "section": "Villagers",
          "group": "Level 21 Minau, The Measurer",
          "label": "Next level progress",
-         "cur": "20.8%",
+         "cur": "27.1%",
          "goal": "100%",
          "score": 0,
          "ready": false,
@@ -5273,7 +5252,7 @@
          "locked": "",
          "section": "Villagers",
          "group": "Level 21 Minau, The Measurer",
-         "label": "Level 195Base: +59.5% Villager Exp Gainx4.645 (38,895 Tome Score)Total: +276%",
+         "label": "Level 195Base: +59.5% Villager Exp Gainx4.654 (38,983 Tome Score)Total: +277%",
          "cur": "66.1%",
          "goal": "100%",
          "score": 0,
@@ -5284,15 +5263,15 @@
        "more": 16
       },
       {
-       "name": "Villagers: Level 95 Bolaia, The Librarian",
+       "name": "Villagers: Level 96 Bolaia, The Librarian",
        "state": "open",
        "items": [
         {
          "locked": "",
          "section": "Villagers",
-         "group": "Level 95 Bolaia, The Librarian",
+         "group": "Level 96 Bolaia, The Librarian",
          "label": "Next level progress",
-         "cur": "82.0%",
+         "cur": "31.1%",
          "goal": "100%",
          "score": 0,
          "ready": false,
@@ -5301,7 +5280,7 @@
         {
          "locked": "",
          "section": "Villagers",
-         "group": "Level 95 Bolaia, The Librarian",
+         "group": "Level 96 Bolaia, The Librarian",
          "label": "Bravery Monument: Minimum DMG is at least 18% of Max, and you now skip trivial fights!12 base, +3 per level, capped at 32%",
          "cur": "2",
          "goal": "7",
@@ -5566,7 +5545,7 @@
          "locked": "",
          "section": "Underground Overgrowth",
          "group": "Cavern 11- The Jar",
-         "label": "Ultramarine Rupies: 0.00Collected from Epic Jars once you have 6M+ Orange Rupies",
+         "label": "Purple Rupies: 0.00Collected from Epic Jars once you have 50M+ Ultramarine Rupies",
          "cur": "0",
          "goal": "1",
          "score": 0,
@@ -5577,15 +5556,15 @@
          "locked": "",
          "section": "Underground Overgrowth",
          "group": "Cavern 11- The Jar",
-         "label": "Purple Rupies: 0.00Collected from Epic Jars once you have 50M+ Ultramarine Rupies",
+         "label": "Legend Talent - Whats in your Jar?: 1.0x higher bonuses from all of your Jar Collectibles in Cavern 11Next Lv: 1.2x collectible bonuses",
          "cur": "0",
-         "goal": "1",
+         "goal": "2",
          "score": 0,
          "ready": false,
          "infinite": false
         }
        ],
-       "more": 51
+       "more": 50
       },
       {
        "name": "Underground Overgrowth: Cavern 12- Evertree",
@@ -5614,7 +5593,7 @@
          "section": "Underground Overgrowth",
          "group": "Cavern 13- Wisdom Monument",
          "label": "750 hour bonus: Start with 4 Insta Matches per story",
-         "cur": "404",
+         "cur": "535",
          "goal": "750",
          "score": 0,
          "ready": false,
@@ -5625,7 +5604,7 @@
          "section": "Underground Overgrowth",
          "group": "Cavern 13- Wisdom Monument",
          "label": "2,000 hour bonus: +4 additional Starting Attempts",
-         "cur": "404",
+         "cur": "535",
          "goal": "2000",
          "score": 0,
          "ready": false,
@@ -5981,7 +5960,7 @@
     "first": null,
     "priority": "Spelunking",
     "priority_jobs": [],
-    "rinse1": "Divinity: 25% Offering: Tithe 70.2% -> 100% (score 0)",
+    "rinse1": "Divinity: 50% Offering: Hearty Meal 56.4% -> 100% (score 0)",
     "flag": ""
    },
    "today": [
@@ -6030,12 +6009,12 @@
      "steps": [
       "Trick from Pulse and Griffy: characters linked to Goharut who sit in Lab tubes count as meditating, so they earn Divinity and Lab EXP at the same time.",
       "Coral Kid: buy only what the corgan Coral Kid plan marks SAFE (Thread 17: corgan is the only Coral Kid source).",
-      "Best blessing buys: Omniphau, Kattlekruk.",
+      "Best blessing buys: Omniphau.",
       "God rank 4. Pulse says endgame is rank 25 to 30, and Super week is when you push it.",
       "God links are on the review list for later.",
       "Divinity: Griffy: Choose Doot to use Omniphau's AFK-time procs on the account's accumulated hours.",
       "Divinity: Griffy: Divinity pearls help difficult skill levels and meeting tool requirements.",
-      "Divinity: Next goal: 25% Offering: Tithe 70.2% -> 100%",
+      "Divinity: Next goal: 50% Offering: Hearty Meal 56.4% -> 100%",
       "Divinity: Next goal: Bagur Blessing 80 -> 100",
       "Divinity: Next goal: 60 Divinity and 841 Big P 276 -> 841",
       "Coral Kid: Next goal: The base value of the Transmute, which is based on how many Divinity PTS you hav 0 -> 1 \u00b7 BLOCKED: Requires Total Divinity LV of 3000 across all play"
@@ -6057,7 +6036,7 @@
      "block": "Slab",
      "kind": "playbook",
      "steps": [
-      "Slab: 320 items you've never picked up. Each new one raises the slab bonus.",
+      "Slab: 318 items you've never picked up. Each new one raises the slab bonus.",
       "Griffy: Crafting the inexpensive catching tool supplies another Slab entry.",
       "Griffy: A fishing level-up gift supplied Fun Flags, adding one Slab item."
      ]
@@ -6118,7 +6097,7 @@
      "block": "Every character: Worship",
      "kind": "every",
      "steps": [
-      "Worship level 157, charge full in 24d 10h.",
+      "Worship level 157, charge full in 24d 1h.",
       "Charges much faster than the rest, probably from mage worship talents (my read)."
      ]
     },
@@ -6131,10 +6110,10 @@
     }
    ],
    "buffs_missing": [
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Caverns - Measurement #16:+0% Drop Rate (scales with Golem Kills) 0 -> \u221e",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Schematic #45 - Gloomie Lootie:+5% Drop Rate for each Colony of Gloomie Mushrooms defeated 10 -> \u221e",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Schematic #82 - Sanctum of LOOT:+20% Drop Rate for each Sanctum of Ancient Golems you've c 0 -> 1",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Cavern 13- Wisdom Monument:+0.0% Player Drop Rate 0 -> \u221e",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Caverns - Measurement #16:+0% Drop Rate (scales with Golem Kills) 0 -> \u221e",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Schematic #45 - Gloomie Lootie:+5% Drop Rate for each Colony of Gloomie Mushrooms defeated 10 -> \u221e",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Schematic #82 - Sanctum of LOOT:+20% Drop Rate for each Sanctum of Ancient Golems you've c 0 -> 1",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Cavern 13- Wisdom Monument:+0.0% Player Drop Rate 0 -> \u221e",
     "Statue Effect multis and Statue bonuses \u00b7 Zenith Spiral Statue: +20,288% Divinity Exp 312 -> \u221e",
     "Sources of Bonus Ballot Multi \u00b7 Villager Cosmos Majik - Voter Integrity: Get +6/30% Ballot Box bonus multiplier! This way  1 -> 5"
    ]
@@ -6148,8 +6127,8 @@
     "text": "Fighting AFK for Aethermoons (no candy)",
     "src": "idleon.wiki Wind Walker (fan wiki, flagged; no Griffy/Pulse)"
    },
-   "save_map": "WNone map 159.0",
-   "money": 2.5557571675462245e+34,
+   "save_map": "WNone map 312.0",
+   "money": 2.5568551671602337e+34,
    "jobs": [
     {
      "job": "Sneaking",
@@ -6224,7 +6203,7 @@
          "locked": "",
          "section": "Sneaking",
          "group": "Pristine Charm Odds and Collection",
-         "label": "Each regular Charm found today lowers this, from 0.1% down to 0% at 120 found (you're at 33/120, resets daily)",
+         "label": "Each regular Charm found today lowers this, from 0.1% down to 0% at 120 found (you're at 48/120, resets daily)",
          "cur": "15",
          "goal": "23",
          "score": 0,
@@ -6496,7 +6475,7 @@
          "section": "Compass",
          "group": "Level up the following Compass Upgrades",
          "label": "Elemental-0: Elemental Path",
-         "cur": "18",
+         "cur": "19",
          "goal": "20",
          "score": 133,
          "ready": false,
@@ -6507,14 +6486,14 @@
          "section": "Compass",
          "group": "Level up the following Compass Upgrades",
          "label": "Elemental-0: Elemental Path",
-         "cur": "18",
+         "cur": "19",
          "goal": "24",
          "score": 133,
          "ready": false,
          "infinite": false
         }
        ],
-       "more": 22
+       "more": 18
       },
       {
        "name": "Compass: Slay more Abominations",
@@ -6525,8 +6504,8 @@
          "section": "Compass",
          "group": "Slay more Abominations",
          "label": "Abominations Slain",
-         "cur": "21",
-         "goal": "25",
+         "cur": "25",
+         "goal": "28",
          "score": 133,
          "ready": false,
          "infinite": false
@@ -6536,8 +6515,8 @@
          "section": "Compass",
          "group": "Slay more Abominations",
          "label": "Abominations Slain",
-         "cur": "21",
-         "goal": "28",
+         "cur": "25",
+         "goal": "30",
          "score": 133,
          "ready": false,
          "infinite": false
@@ -6554,8 +6533,8 @@
          "section": "Compass",
          "group": "Collect more Medallions",
          "label": "Medallions Collected",
-         "cur": "42",
-         "goal": "50",
+         "cur": "54",
+         "goal": "57",
          "score": 133,
          "ready": false,
          "infinite": false
@@ -6565,8 +6544,8 @@
          "section": "Compass",
          "group": "Collect more Medallions",
          "label": "Medallions Collected",
-         "cur": "42",
-         "goal": "57",
+         "cur": "54",
+         "goal": "64",
          "score": 133,
          "ready": false,
          "infinite": false
@@ -6611,7 +6590,7 @@
          "locked": "",
          "section": "Compass",
          "group": "Abominations",
-         "label": "Pur... undefeated in W4Weakness: Wind",
+         "label": "Che... undefeated in W5Weakness: Grass",
          "cur": "0",
          "goal": "1",
          "score": 0,
@@ -6622,7 +6601,7 @@
          "locked": "",
          "section": "Compass",
          "group": "Abominations",
-         "label": "Gor... undefeated in W4Weakness: Wind",
+         "label": "Big... undefeated in W5Weakness: Fire",
          "cur": "0",
          "goal": "1",
          "score": 0,
@@ -6630,7 +6609,7 @@
          "infinite": false
         }
        ],
-       "more": 12
+       "more": 8
       },
       {
        "name": "Compass: Medallions",
@@ -6640,8 +6619,8 @@
          "locked": "",
          "section": "Compass",
          "group": "Medallions",
-         "label": "Total Medallions Collected: 42/132",
-         "cur": "42",
+         "label": "Total Medallions Collected: 54/132",
+         "cur": "54",
          "goal": "132",
          "score": 0,
          "ready": false,
@@ -6659,7 +6638,7 @@
          "infinite": false
         }
        ],
-       "more": 89
+       "more": 77
       },
       {
        "name": "Compass: tabbed",
@@ -6670,7 +6649,7 @@
          "section": "Compass",
          "group": "tabbed",
          "label": "Elemental-0: Elemental Path: Unlocks a new Elemental upgrade, right here in The Compass!(1 per level)",
-         "cur": "18",
+         "cur": "19",
          "goal": "24",
          "score": 0,
          "ready": false,
@@ -6688,7 +6667,7 @@
          "infinite": false
         }
        ],
-       "more": 149
+       "more": 148
       }
      ],
      "next": [
@@ -6697,7 +6676,7 @@
        "section": "Compass",
        "group": "Level up the following Compass Upgrades",
        "label": "Elemental-0: Elemental Path",
-       "cur": "18",
+       "cur": "19",
        "goal": "20",
        "score": 133,
        "ready": false,
@@ -6708,7 +6687,7 @@
        "section": "Compass",
        "group": "Level up the following Compass Upgrades",
        "label": "Elemental-0: Elemental Path",
-       "cur": "18",
+       "cur": "19",
        "goal": "24",
        "score": 133,
        "ready": false,
@@ -6719,7 +6698,7 @@
        "section": "Compass",
        "group": "Level up the following Compass Upgrades",
        "label": "Fighter-0: Fighter Path",
-       "cur": "24",
+       "cur": "26",
        "goal": "31",
        "score": 133,
        "ready": false,
@@ -6936,7 +6915,7 @@
    },
    "today": [
     {
-     "do": "BIGGEST NEED (Compass): Compass: Elemental-0: Elemental Path 18 -> 20",
+     "do": "BIGGEST NEED (Compass): Compass: Elemental-0: Elemental Path 19 -> 20",
      "done": "20",
      "src": "priority.py (biggest current need)"
     },
@@ -6958,7 +6937,7 @@
      "block": "Sneaking",
      "kind": "playbook",
      "steps": [
-      "TOP: use today's charm rolls (42 symbol, 87 pristine left). They don't carry over.",
+      "TOP: use today's charm rolls (27 symbol, 72 pristine left). They don't carry over.",
       "Autistachio is behind on floors (everyone else is on 7).",
       "Griffy: Sneaking contains many valuable account-progression bonuses.",
       "Griffy: Removing stamp penalties improves printer samples.",
@@ -6972,6 +6951,7 @@
      "block": "Breeding",
      "kind": "playbook",
      "steps": [
+      "TOP: spend Dead DNA on Grand Martial of Shinytown first (faster shiny levels; Pulse: faster shinies are priority one), then Breedability Mobs, Blooming Axe. Dead DNA comes from trashing pets (2 to 6 each, idleon.wiki), so trash every egg you don't keep.",
       "Eggs are full. Pulse: keep clicking them past full to level them.",
       "Quickest shiny goals: Walking Stick for base critters per trap, Choccie for drop rate, Mashed Potato for base efficiency for all skills.",
       "The Crucible (big cooking speed) opens through the Menagerie on Autisticles.",
@@ -6993,28 +6973,28 @@
      "block": "Compass",
      "kind": "playbook",
      "steps": [
-      "Next Compass tier needs: Elemental Path 18 -> 20, Abominations Slain 21 -> 25, Medallions Collected 42 -> 50.",
-      "Elemental Path's next level costs 5.64B stardust, you have 333B: buy it.",
-      "81 upgrades cost almost nothing right now, just buy them: Printer Sale I, Moondust Hoarding, Sneaky Sale II, Tempest Defence, Tempest Defence I, Tempest Defence II.",
-      "Exalted Stamps (19.5B) + Elemental Path (5.64B) = 25.1B stardust, you have 333B: buy both, no trade-off.",
-      "Kill Purple Flurp next (Mountainous Deugh). It's abomination #22 and it lets Tempest Form into the W3 town.",
-      "Print day: Moon of Print is 102 of 200, next level 187K stardust.",
+      "Next Compass tier needs: Elemental Path 19 -> 20.",
+      "Elemental Path's next level costs 16.4B stardust, you have 520B: buy it.",
+      "61 upgrades cost almost nothing right now, just buy them: Sneaky Sale II, Tempest Defence, Tempest Defence I, Tempest Defence II, Sneaky Sale I, Abomination Slayer XII.",
+      "Your call: Exalted Stamps (7.3T stardust) gives one more stamp exalt, but it delays Elemental Path by the same amount (you have 520B). Griffy uses moons for an extra exalt.",
+      "Kill Cheezer Deluxe next (Niagrilled Falls). It's abomination #26 and it lets Tempest Form into the W3 town.",
+      "Print day: Moon of Print is 200 of 200, next level 168M stardust.",
       "Griffy: farm every medallion and kill every abomination.",
       "Griffy: Farm all medallions to strengthen bonuses including Tempest damage and improve progression.",
       "Griffy: Eventually defeat all abominations for additional class XP as regular leveling slows.",
-      "Next goal: Elemental-0 18 -> 20",
+      "Next goal: Elemental-0 19 -> 20",
       "WHY: The elemental path unlocks major features such as elemental bows and rings.",
-      "Next goal: Abominations Slain 21 -> 25",
-      "Next goal: Medallions Collected 42 -> 50"
+      "Next goal: Abominations Slain 25 -> 28",
+      "Next goal: Medallions Collected 54 -> 57"
      ]
     },
     {
      "block": "Worship totems (waves)",
      "kind": "playbook",
      "steps": [
-      "Worship level 133, charge full in 24d 18h.",
+      "Worship level 133, charge full in 24d 10h.",
       "Runs the totems: spend charge on the prayer-unlock waves first, then the lowest totem.",
-      "Use charge from Autistronaut and Autistotle first, they fill up soonest.",
+      "Use charge from Autistronaut and Autistachio first, they fill up soonest.",
       "Griffy: get Voidinator early, Frozen as the last line, Kraken for small enemies. Pulse: Clash of Cans souls give the most worship EXP."
      ]
     },
@@ -7073,7 +7053,7 @@
      "block": "Every character: Worship",
      "kind": "every",
      "steps": [
-      "Worship level 133, charge full in 24d 18h.",
+      "Worship level 133, charge full in 24d 10h.",
       "Runs the totems: spend charge on the prayer-unlock waves first, then the lowest totem."
      ]
     },
@@ -7086,11 +7066,11 @@
     }
    ],
    "buffs_missing": [
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Breeding - Shiny Slime: +5/20% Drop Rate 5 -> 20",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Breeding - Shiny Xylobone: +10/20% Drop Rate 10 -> 20",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Breeding - Shiny Choccie: +5/20% Drop Rate 5 -> 20",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Breeding - Shiny Slime: +5/20% Drop Rate 5 -> 20",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Breeding - Shiny Xylobone: +10/20% Drop Rate 10 -> 20",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Breeding - Shiny Choccie: +5/20% Drop Rate 5 -> 20",
     "Statue Effect multis and Statue bonuses \u00b7 Zenith Egg Statue: +7,699% Breeding Exp 296 -> \u221e",
-    "Sources of Printer Output. Grand Total: 39.4 \u00b7 Compass: Nomadic-3: Moon of Print: 1.47x (23/100 days) 23 -> 100",
+    "Sources of Printer Output. Grand Total: 42.5 \u00b7 Compass: Nomadic-3: Moon of Print: 1.92x (23/100 days) 23 -> 100",
     "Sources of bonus talent levels beyond book le \u00b7 Rift: Sneaking Mastery: +0/5 (Mastery III) 2 -> 3",
     "Sources of Shiny Pet Level Rate \u00b7 Lamp Wish: World 4 Stuff: +232.3% 232.3 -> \u221e",
     "Sources of Shiny Pet Level Rate \u00b7 Breeding Upgrade - Grand Martial of Shinytown: +245% 49 -> 300",
@@ -7109,8 +7089,8 @@
     "text": "Maestro: AFK his worst-ranked skill (see finish)",
     "src": "zack"
    },
-   "save_map": "W7 map 306",
-   "money": 3.61380871153528e+32,
+   "save_map": "WNone map 306.0",
+   "money": 3.613817838094529e+32,
    "jobs": [
     {
      "job": "Storage",
@@ -7334,13 +7314,9 @@
       "Alchemy 115/142 (Autistocat)",
       "Worship 122/157 (Autistabish)",
       "Cooking 83/94 (Autistopher)",
-      "Breeding 97/99 (Autistacular)",
-      "Sailing 166/167 (Autiszemo)",
-      "Divinity 233/240 (Autistronaut)",
-      "Gaming 294/298 (Autistocat)",
-      "Summoning 132/133 (Autiszemo)",
-      "Spelunking 102/124 (Autistomatic)",
-      "Research 45/46 (Autiszemo)"
+      "Divinity 238/263 (Autistronaut)",
+      "Gaming 296/298 (Autiszemo)",
+      "Spelunking 102/124 (Autistomatic)"
      ]
     },
     {
@@ -7377,7 +7353,7 @@
          "infinite": false
         }
        ],
-       "more": 41
+       "more": 40
       },
       {
        "name": "Research: Observations",
@@ -7779,8 +7755,8 @@
          "locked": "",
          "section": "Greenstacks",
          "group": "Difficulty Group 12 Item recommendations",
-         "label": "Jelly Cube",
-         "cur": "44%",
+         "label": "Pirate Emblem I",
+         "cur": "46%",
          "goal": "100%",
          "score": 0,
          "ready": false,
@@ -7790,8 +7766,8 @@
          "locked": "",
          "section": "Greenstacks",
          "group": "Difficulty Group 12 Item recommendations",
-         "label": "Pirate Emblem I",
-         "cur": "33%",
+         "label": "Jelly Cube",
+         "cur": "44%",
          "goal": "100%",
          "score": 0,
          "ready": false,
@@ -7838,7 +7814,7 @@
          "section": "Greenstacks",
          "group": "Difficulty Group 14 Item recommendations",
          "label": "Boat Statue",
-         "cur": "4%",
+         "cur": "20%",
          "goal": "100%",
          "score": 0,
          "ready": false,
@@ -7849,7 +7825,7 @@
          "section": "Greenstacks",
          "group": "Difficulty Group 14 Item recommendations",
          "label": "Spiral Statue",
-         "cur": "1%",
+         "cur": "15%",
          "goal": "100%",
          "score": 0,
          "ready": false,
@@ -7924,7 +7900,7 @@
          "locked": "",
          "section": "Endangered Greenstacks",
          "group": "Still obtainable",
-         "label": "Claiming Cashe- Goldric: Only Winners have Portraits",
+         "label": "Loomi's Room Key- Loominadi: Rhyming is Key!",
          "cur": "0%",
          "goal": "100%",
          "score": 126,
@@ -7935,8 +7911,8 @@
          "locked": "",
          "section": "Endangered Greenstacks",
          "group": "Still obtainable",
-         "label": "Monster Rating- XxX_Cattleprod_XxX: Ok, NOW it's Peak Gaming!",
-         "cur": "6%",
+         "label": "Time Thingy- Funguy: Partycrastination",
+         "cur": "0%",
          "goal": "100%",
          "score": 126,
          "ready": false,
@@ -7951,7 +7927,7 @@
        "locked": "",
        "section": "Endangered Greenstacks",
        "group": "Still obtainable",
-       "label": "Claiming Cashe- Goldric: Only Winners have Portraits",
+       "label": "Loomi's Room Key- Loominadi: Rhyming is Key!",
        "cur": "0%",
        "goal": "100%",
        "score": 126,
@@ -7962,8 +7938,8 @@
        "locked": "",
        "section": "Endangered Greenstacks",
        "group": "Still obtainable",
-       "label": "Monster Rating- XxX_Cattleprod_XxX: Ok, NOW it's Peak Gaming!",
-       "cur": "6%",
+       "label": "Time Thingy- Funguy: Partycrastination",
+       "cur": "0%",
        "goal": "100%",
        "score": 126,
        "ready": false,
@@ -7973,7 +7949,7 @@
        "locked": "",
        "section": "Endangered Greenstacks",
        "group": "Still obtainable",
-       "label": "Loomi's Room Key- Loominadi: Rhyming is Key!",
+       "label": "Employment Statistics- TP Pete: The Rats are to Blame!",
        "cur": "0%",
        "goal": "100%",
        "score": 126,
@@ -8163,7 +8139,7 @@
          "group": "Meritocracy Bonuses",
          "label": "Multiplies your Total Damage dealt to monsters by 3x",
          "cur": "",
-         "goal": "22%",
+         "goal": "23%",
          "score": 0,
          "ready": false,
          "infinite": false
@@ -8174,7 +8150,7 @@
          "group": "Meritocracy Bonuses",
          "label": "The Bonus Ballo... ugh, THAT guy... the Bonus Ballot's stuff is like 2x more or whatever...",
          "cur": "",
-         "goal": "45%",
+         "goal": "44%",
          "score": 0,
          "ready": false,
          "infinite": false
@@ -8254,7 +8230,7 @@
     "Weekly True: not confirmed for week of ?"
    ],
    "move": {
-    "text": "Greenstacks: Claiming Cashe- Goldric: Only Winners have Portraits 0% -> 100%",
+    "text": "Greenstacks: Loomi's Room Key- Loominadi: Rhyming is Key! 0% -> 100%",
     "src": "rinse (Griffy-weighted AutoReview)"
    },
    "quick": [],
@@ -8330,12 +8306,12 @@
     "first": null,
     "priority": "Spelunking",
     "priority_jobs": [],
-    "rinse1": "Greenstacks: Claiming Cashe- Goldric: Only Winners have Portraits 0% -> 100% (score 126)",
+    "rinse1": "Greenstacks: Loomi's Room Key- Loominadi: Rhyming is Key! 0% -> 100% (score 126)",
     "flag": ""
    },
    "today": [
     {
-     "do": "Greenstacks: Claiming Cashe- Goldric: Only Winners have Portraits 0% -> 100%",
+     "do": "Greenstacks: Loomi's Room Key- Loominadi: Rhyming is Key! 0% -> 100%",
      "done": "goal reached or next step",
      "src": "rinse (Griffy-weighted AutoReview)"
     },
@@ -8397,7 +8373,7 @@
      "block": "Research",
      "kind": "playbook",
      "steps": [
-      "Research is level 46, next level in 19% of the level left.",
+      "Research is level 47, next level in 82% of the level left.",
       "Level 50 unlocks Posty Note: adds another shape to your research grid.",
       "Use today's 3 observation rolls (22 found).",
       "Griffy: Mass Research and Spelunking Research are good investments.",
@@ -8411,7 +8387,7 @@
      "block": "Greenstacks",
      "kind": "playbook",
      "steps": [
-      "Close to a greenstack, don't spend these: Equinox Mirror (81%), Hot Dog (77%), Armor Upgrade Stone I (77%), Potent Mana Potion (75%). Other cards will warn you before using them.",
+      "Close to a greenstack, don't spend these: Equinox Mirror (81%), Hot Dog (78%), Armor Upgrade Stone I (77%), Potent Mana Potion (75%). Other cards will warn you before using them.",
       "Buy the daily vendor items that are closest to a greenstack: Potent Speed Potion, Potent Strength Potion, Potent EXP Potion, Potent Life Potion, Average Life Potion.",
       "8 quest items still need greenstacks while you can still get them.",
       "Your call on the free exalt: Pulse says the vendor shop stamp, AutoReview says Summoner Stone.",
@@ -8420,7 +8396,7 @@
       "Greenstacks: Next goal: Collect 250 Greenstacks 209 -> 250",
       "Greenstacks: Next goal: Potent Speed Potion (W4 Town) 72% -> 100%",
       "Greenstacks: Next goal: Potent Strength Potion (W4 Town) 71% -> 100%",
-      "Endangered Greenstacks: Next goal: Claiming Cashe- Goldric: Only Winners have Portraits 0% -> 100%"
+      "Endangered Greenstacks: Next goal: Loomi's Room Key- Loominadi: Rhyming is Key! 0% -> 100%"
      ]
     },
     {
@@ -8442,7 +8418,7 @@
       "Bonus Ballot: Griffy: Players pursuing red or purple sigils should vote only for S tier options.",
       "Bonus Ballot: Next goal: Equinox: Voter Rights: +0/44% Ballot Bonus 0 -> 44",
       "Meritocracy: Griffy: Once sufficiently progressed in World 7 Meritocracy largely determines the week's activity priorities.",
-      "Meritocracy: Next goal: Multiplies your Total Damage dealt to monsters by 3x  -> 22%"
+      "Meritocracy: Next goal: Multiplies your Total Damage dealt to monsters by 3x  -> 23%"
      ]
     },
     {
@@ -8486,7 +8462,7 @@
      "block": "Every character: Worship",
      "kind": "every",
      "steps": [
-      "Worship level 122, charge full in 19d 12h."
+      "Worship level 122, charge full in 19d 4h."
      ]
     },
     {
@@ -8498,10 +8474,10 @@
     }
    ],
    "buffs_missing": [
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Research - Divine Design (N4):Arctis nods in approval... all Research Grid bonuses are 1.0 0 -> 1",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Research - Glimbo Insider Trading Secrets (I4):+0/1% Drop Rate TRUE Multi per 100 Glimbo T 0 -> 1",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Tome - Drop Rate Multi: 1x Drop Rate MULTIRequires Singed Tome from the Event Shop 0 -> 1",
-    "Sources of Printer Output. Grand Total: 39.4 \u00b7 Event Shop: Supreme Wiring:1.00x (0/50 days) 0 -> 50",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Research - Divine Design (N4):Arctis nods in approval... all Research Grid bonuses are 1.0 0 -> 1",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Research - Glimbo Insider Trading Secrets (I4):+0/1% Drop Rate TRUE Multi per 100 Glimbo T 0 -> 1",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Tome - Drop Rate Multi: 1x Drop Rate MULTIRequires Singed Tome from the Event Shop 0 -> 1",
+    "Sources of Printer Output. Grand Total: 42.5 \u00b7 Event Shop: Supreme Wiring:1.00x (0/50 days) 0 -> 50",
     "Sources of daily Corals \u00b7 Event Shop - Coolral: Boosts daily gain for the Coral Reef in W7 by 1.30x 0 -> 1"
    ]
   },
@@ -8515,7 +8491,7 @@
     "src": "GAP"
    },
    "save_map": "WNone map 317.0",
-   "money": 5.43713479233217e+34,
+   "money": 6.694443092556297e+34,
    "jobs": [
     {
      "job": "Construction #2",
@@ -8831,10 +8807,8 @@
     },
     {
      "block": "Spelunking",
-     "kind": "playbook",
+     "kind": "rinse",
      "steps": [
-      "TOP: Spelunking is the biggest thing holding the account back. The next caves unlock: +30 Max LV for Cooking Meals; Sigils can be upgraded a 4th time to Ethereal; Get a brand new Shape for your Research Grid; Palette Colours now give 1.50x bonuses, and Palette Luck is .",
-      "Amber buys in sourced order (you have 1.97e+03QQ amber): Overpow Technique 1 -> 2: 106B amber (can buy). Griffy (Apr 2026): POW upgrades first | Depthing the POW 242 -> 243: 5.36QQ amber (can buy). Griffy (Apr 2026): POW upgrades first | Discovering the POW 337 -> 338: 5.25QQ amber (can buy). Griffy (Apr 2026): POW upgrades first; Toolbox optimizer top POW buy | Amber on the Brain 302 -> 303: 1.1QQ amber (can buy). Griffy: useful early upgrade",
       "Griffy: Work on older upgrades while waiting for spelunking stamina and other World Seven time gates.",
       "Griffy: With ample stamina run the first spelunking map deeply using stamina potions and rotate three-character groups for snail mail.",
       "Next goal: Lunarheim:+30 Max LV for Cooking Meals! +1 Super Talent PTS! +2 Gallery Slots! 0 -> 1",
@@ -8885,12 +8859,12 @@
      "block": "Every character: Worship",
      "kind": "every",
      "steps": [
-      "Worship level 87, charge full in 20d 1h."
+      "Worship level 87, charge full in 19d 16h."
      ]
     }
    ],
    "buffs_missing": [
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Spelunking - Golden Hardhat:+0/500% Drop Rate. For all characters, all the time, except fo 0 -> 500",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Spelunking - Golden Hardhat:+0/500% Drop Rate. For all characters, all the time, except fo 0 -> 500",
     "Remaining sources of max plate levels \u00b7 Spelunking:Defeat the Boss of the Lunarheim Cave 0 -> 1"
    ]
   },
@@ -8935,7 +8909,7 @@
          "locked": "",
          "section": "Cards",
          "group": "Sources of Card Drop Chance",
-         "label": "Stamps - Card Stamp: +260% Card Drop Rate",
+         "label": "Stamps - Card Stamp: +655.2% Card Drop Rate",
          "cur": "260",
          "goal": "330",
          "score": 0,
@@ -9131,16 +9105,16 @@
        "more": 28
       },
       {
-       "name": "Cards: Hyperion Nebula: Collect 13 more cards for Majestic (85/98)",
+       "name": "Cards: Hyperion Nebula: Collect 12 more cards for Majestic (86/98)",
        "state": "open",
        "items": [
         {
          "locked": "",
          "section": "Cards",
-         "group": "Hyperion Nebula: Collect 13 more cards for Majestic (85/98)",
-         "label": "Biggole Wurm:+60/84 Base AGI",
-         "cur": "588",
-         "goal": "Ruby",
+         "group": "Hyperion Nebula: Collect 12 more cards for Majestic (86/98)",
+         "label": "Clammie:+9/10.5% Multikill per tier",
+         "cur": "43,062",
+         "goal": "Majestic",
          "score": 0,
          "ready": false,
          "infinite": false
@@ -9148,9 +9122,9 @@
         {
          "locked": "",
          "section": "Cards",
-         "group": "Hyperion Nebula: Collect 13 more cards for Majestic (85/98)",
-         "label": "Clammie:+9/10.5% Multikill per tier",
-         "cur": "43,442",
+         "group": "Hyperion Nebula: Collect 12 more cards for Majestic (86/98)",
+         "label": "Flombeige:+9/10.5% Critical Chance (Passive)",
+         "cur": "143K",
          "goal": "Majestic",
          "score": 0,
          "ready": false,
@@ -9218,13 +9192,13 @@
        "more": 11
       },
       {
-       "name": "Cards: Shimmerfin Deep: Collect 24 more cards for Bronze (26/50)",
+       "name": "Cards: Shimmerfin Deep: Collect 23 more cards for Bronze (27/50)",
        "state": "open",
        "items": [
         {
          "locked": "",
          "section": "Cards",
-         "group": "Shimmerfin Deep: Collect 24 more cards for Bronze (26/50)",
+         "group": "Shimmerfin Deep: Collect 23 more cards for Bronze (27/50)",
          "label": "Eamsy Earl:+3/21% Class EXP Multi",
          "cur": "2,624",
          "goal": "Bronze",
@@ -9235,9 +9209,9 @@
         {
          "locked": "",
          "section": "Cards",
-         "group": "Shimmerfin Deep: Collect 24 more cards for Bronze (26/50)",
-         "label": "Doodlefish:+3/21% Total Damage Multi",
-         "cur": "2,927",
+         "group": "Shimmerfin Deep: Collect 23 more cards for Bronze (27/50)",
+         "label": "Shellslug:+3/21% Spelunking AFK Gain",
+         "cur": "6,136",
          "goal": "Bronze",
          "score": 0,
          "ready": false,
@@ -9339,7 +9313,7 @@
        "locked": "",
        "section": "Cards",
        "group": "Sources of Card Drop Chance",
-       "label": "Stamps - Card Stamp: +260% Card Drop Rate",
+       "label": "Stamps - Card Stamp: +655.2% Card Drop Rate",
        "cur": "260",
        "goal": "330",
        "score": 0,
@@ -9413,7 +9387,7 @@
     "PLAN: Elite Class Swap Token -> Bubonic Conjuror -> Arcane Cultist"
    ],
    "move": {
-    "text": "Cards: Stamps - Card Stamp: +260% Card Drop Rate 260 -> 330",
+    "text": "Cards: Stamps - Card Stamp: +655.2% Card Drop Rate 260 -> 330",
     "src": "rinse (Griffy-weighted AutoReview)"
    },
    "quick": [],
@@ -9475,12 +9449,12 @@
     "first": null,
     "priority": "Spelunking",
     "priority_jobs": [],
-    "rinse1": "Cards: Stamps - Card Stamp: +260% Card Drop Rate 260 -> 330 (score 0)",
+    "rinse1": "Cards: Stamps - Card Stamp: +655.2% Card Drop Rate 260 -> 330 (score 0)",
     "flag": ""
    },
    "today": [
     {
-     "do": "Cards: Stamps - Card Stamp: +260% Card Drop Rate 260 -> 330",
+     "do": "Cards: Stamps - Card Stamp: +655.2% Card Drop Rate 260 -> 330",
      "done": "goal reached or next step",
      "src": "rinse (Griffy-weighted AutoReview)"
     }
@@ -9506,7 +9480,7 @@
      "steps": [
       "Griffy: Food nonconsumption currently helps health food and preserves skilling food during sampling but becomes irrelevant later.",
       "Griffy: Chaotic Troll is one of the strongest skill-efficiency cards.",
-      "Lever on Autistopher: Stamps - Card Stamp: +260% Card Drop Rate",
+      "Lever on Autistopher: Stamps - Card Stamp: +655.2% Card Drop Rate",
       "Next goal: Rat:+6/7% Critical Chance 133K -> Majestic",
       "Next goal: Bandit Bob:+5/7% Money from Monsters 175 -> Ruby"
      ]
@@ -9566,17 +9540,17 @@
      "block": "Every character: Worship",
      "kind": "every",
      "steps": [
-      "Worship level 84, charge full in 14d 15h.",
+      "Worship level 84, charge full in 14d 5h.",
       "Charges much faster than the rest, probably from mage worship talents (my read)."
      ]
     }
    ],
    "buffs_missing": [
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Bosses n Nightmares- Domeo Magmus card:+6/10.5% Total Drop Rate (Passive) 4 -> 7",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Smolderin' Plateau- Ancient Golem card:+12/28% Total Drop Rate (Passive) 3 -> 7",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Smolderin' Plateau- Crystal Glunko card:+0/42% Total Drop Rate (Passive) 0 -> 7",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Events- IdleOn 4th Anniversary card:+0/14% Drop Rate (Passive) 0 -> 7",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Events- Luckulyte card:+0/21% Drop Rate (Passive) 0 -> 7",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Bosses n Nightmares- Domeo Magmus card:+6/10.5% Total Drop Rate (Passive) 4 -> 7",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Smolderin' Plateau- Ancient Golem card:+12/28% Total Drop Rate (Passive) 3 -> 7",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Smolderin' Plateau- Crystal Glunko card:+0/42% Total Drop Rate (Passive) 0 -> 7",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Events- IdleOn 4th Anniversary card:+0/14% Drop Rate (Passive) 0 -> 7",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Events- Luckulyte card:+0/21% Drop Rate (Passive) 0 -> 7",
     "Sources of Card Drop Chance \u00b7 Guild Bonus - C2 Card Spotter:+15.9% Card Drop Rate 18 -> 50",
     "Sources of Card Drop Chance \u00b7 Events- Egggulyte card:+0/7% Card Drop Chance 0 -> 7",
     "Sources of Forge Ore Capacity \u00b7 Hard Resources- Godshard Ore card:+150/210% Forge Cap and SPD (Passive) 5 -> 7",
@@ -9596,7 +9570,7 @@
     "park_rule": "Super CHOWs with Autistopher"
    },
    "save_map": "WNone map 302.0",
-   "money": 6.3537941619082e+32,
+   "money": 8.898771720418533e+32,
    "jobs": [
     {
      "job": "Super CHOWs (cooking speed 1.1x each, count only on him)",
@@ -9635,13 +9609,13 @@
        "more": 15
       },
       {
-       "name": "Death Note: Complete 13 more Super CHOWs with Autistopher (40/53)",
+       "name": "Death Note: Complete 12 more Super CHOWs with Autistopher (41/53)",
        "state": "open",
        "items": [
         {
          "locked": "",
          "section": "Death Note",
-         "group": "Complete 13 more Super CHOWs with Autistopher (40/53)",
+         "group": "Complete 12 more Super CHOWs with Autistopher (41/53)",
          "label": "Red Mushroom in Birch Enclave (100M remaining)",
          "cur": "0%",
          "goal": "100%",
@@ -9652,7 +9626,7 @@
         {
          "locked": "",
          "section": "Death Note",
-         "group": "Complete 13 more Super CHOWs with Autistopher (40/53)",
+         "group": "Complete 12 more Super CHOWs with Autistopher (41/53)",
          "label": "Baby Boa in Winding Willows (100M remaining)",
          "cur": "0%",
          "goal": "100%",
@@ -9661,7 +9635,7 @@
          "infinite": false
         }
        ],
-       "more": 68
+       "more": 67
       },
       {
        "name": "Death Note: Complete 57 more WOWs with Autistopher (23/80)",
@@ -9726,7 +9700,7 @@
       {
        "locked": "",
        "section": "Death Note",
-       "group": "Complete 13 more Super CHOWs with Autistopher (40/53)",
+       "group": "Complete 12 more Super CHOWs with Autistopher (41/53)",
        "label": "Red Mushroom in Birch Enclave (100M remaining)",
        "cur": "0%",
        "goal": "100%",
@@ -9737,7 +9711,7 @@
       {
        "locked": "",
        "section": "Death Note",
-       "group": "Complete 13 more Super CHOWs with Autistopher (40/53)",
+       "group": "Complete 12 more Super CHOWs with Autistopher (41/53)",
        "label": "Baby Boa in Winding Willows (100M remaining)",
        "cur": "0%",
        "goal": "100%",
@@ -9748,7 +9722,7 @@
       {
        "locked": "",
        "section": "Death Note",
-       "group": "Complete 13 more Super CHOWs with Autistopher (40/53)",
+       "group": "Complete 12 more Super CHOWs with Autistopher (41/53)",
        "label": "Glublin in Forest Outskirts (100M remaining)",
        "cur": "0%",
        "goal": "100%",
@@ -9784,7 +9758,7 @@
          "section": "Stamps",
          "group": "Improve your total stamp levels",
          "label": "Total Stamp Levels",
-         "cur": "10207",
+         "cur": "10250",
          "goal": "11000",
          "score": 145,
          "ready": false,
@@ -9795,7 +9769,7 @@
          "section": "Stamps",
          "group": "Improve your total stamp levels",
          "label": "Total Stamp Levels",
-         "cur": "10207",
+         "cur": "10250",
          "goal": "13000",
          "score": 145,
          "ready": false,
@@ -9841,7 +9815,7 @@
          "locked": "",
          "section": "Stamps",
          "group": "Sources of Carry Capacity",
-         "label": "Lil' Mining Baggy Stamp: +550 Mining Carry Cap",
+         "label": "Lil' Mining Baggy Stamp: +1386 Mining Carry Cap",
          "cur": "220",
          "goal": "310",
          "score": 0,
@@ -9907,7 +9881,7 @@
          "infinite": false
         }
        ],
-       "more": 19
+       "more": 15
       }
      ],
      "next": [
@@ -9916,7 +9890,7 @@
        "section": "Stamps",
        "group": "Improve your total stamp levels",
        "label": "Total Stamp Levels",
-       "cur": "10207",
+       "cur": "10250",
        "goal": "11000",
        "score": 145,
        "ready": false,
@@ -9927,7 +9901,7 @@
        "section": "Stamps",
        "group": "Improve your total stamp levels",
        "label": "Total Stamp Levels",
-       "cur": "10207",
+       "cur": "10250",
        "goal": "13000",
        "score": 145,
        "ready": false,
@@ -9971,8 +9945,8 @@
          "locked": "",
          "section": "Upgrade Vault",
          "group": "Progression Tiers",
-         "label": "Wicked Smart: +1,276% Class EXP Gain. Leveling up gives you Talent Pts!(3.1 per level after Vault Mastery 1)",
-         "cur": "417",
+         "label": "Wicked Smart: +1,319% Class EXP Gain. Leveling up gives you Talent Pts!(3.1 per level after Vault Mastery 1)",
+         "cur": "431",
          "goal": "497",
          "score": 129,
          "ready": false,
@@ -9982,8 +9956,8 @@
          "locked": "",
          "section": "Upgrade Vault",
          "group": "Progression Tiers",
-         "label": "Kitchen Dream-mare: 31.51x meal cooking speed Go on lad, turn that kitchen around!(9 per level after Vault Mastery 2)",
-         "cur": "339",
+         "label": "Kitchen Dream-mare: 31.60x meal cooking speed Go on lad, turn that kitchen around!(9 per level after Vault Mastery 2)",
+         "cur": "340",
          "goal": "438",
          "score": 129,
          "ready": false,
@@ -10000,8 +9974,8 @@
          "locked": "",
          "section": "Upgrade Vault",
          "group": "Vault Upgrades",
-         "label": "Wicked Smart: +1,276% Class EXP Gain. Leveling up gives you Talent Pts!(3.1 per level after Vault Mastery 1)",
-         "cur": "417",
+         "label": "Wicked Smart: +1,319% Class EXP Gain. Leveling up gives you Talent Pts!(3.1 per level after Vault Mastery 1)",
+         "cur": "431",
          "goal": "584",
          "score": 129,
          "ready": false,
@@ -10011,8 +9985,8 @@
          "locked": "",
          "section": "Upgrade Vault",
          "group": "Vault Upgrades",
-         "label": "Kitchen Dream-mare: 31.51x meal cooking speed Go on lad, turn that kitchen around!(9 per level after Vault Mastery 2)",
-         "cur": "339",
+         "label": "Kitchen Dream-mare: 31.60x meal cooking speed Go on lad, turn that kitchen around!(9 per level after Vault Mastery 2)",
+         "cur": "340",
          "goal": "532",
          "score": 129,
          "ready": false,
@@ -10027,8 +10001,8 @@
        "locked": "",
        "section": "Upgrade Vault",
        "group": "Progression Tiers",
-       "label": "Wicked Smart: +1,276% Class EXP Gain. Leveling up gives you Talent Pts!(3.1 per level after Vault Mastery 1)",
-       "cur": "417",
+       "label": "Wicked Smart: +1,319% Class EXP Gain. Leveling up gives you Talent Pts!(3.1 per level after Vault Mastery 1)",
+       "cur": "431",
        "goal": "497",
        "score": 129,
        "ready": false,
@@ -10038,8 +10012,8 @@
        "locked": "",
        "section": "Upgrade Vault",
        "group": "Progression Tiers",
-       "label": "Kitchen Dream-mare: 31.51x meal cooking speed Go on lad, turn that kitchen around!(9 per level after Vault Mastery 2)",
-       "cur": "339",
+       "label": "Kitchen Dream-mare: 31.60x meal cooking speed Go on lad, turn that kitchen around!(9 per level after Vault Mastery 2)",
+       "cur": "340",
        "goal": "438",
        "score": 129,
        "ready": false,
@@ -10575,7 +10549,7 @@
    ],
    "flags": [],
    "move": {
-    "text": "Stamps: Total Stamp Levels 10207 -> 11000",
+    "text": "Stamps: Total Stamp Levels 10250 -> 11000",
     "src": "rinse (Griffy-weighted AutoReview)"
    },
    "quick": [],
@@ -10640,12 +10614,12 @@
     "first": null,
     "priority": "Spelunking",
     "priority_jobs": [],
-    "rinse1": "Stamps: Total Stamp Levels 10207 -> 11000 (score 145)",
+    "rinse1": "Stamps: Total Stamp Levels 10250 -> 11000 (score 145)",
     "flag": ""
    },
    "today": [
     {
-     "do": "Stamps: Total Stamp Levels 10207 -> 11000",
+     "do": "Stamps: Total Stamp Levels 10250 -> 11000",
      "done": "goal reached or next step",
      "src": "rinse (Griffy-weighted AutoReview)"
     },
@@ -10667,7 +10641,7 @@
      "block": "Super CHOWs (cooking speed 1.1x each, count only on him)",
      "kind": "playbook",
      "steps": [
-      "TOP (Death Note tier 18/23 -> next): AutoReview: Complete 13 more Super CHOWs with Autistopher (40/53). Next: Red Mushroom in Birch Enclave (100M remaining), Baby Boa in Winding Willows (100M remaining), Glublin in Forest Outskirts (100M remaining), Wode Board in Encroaching Forest Villa (100M remaining), Wood Mushroom in Where the Branches End (100M remaining), Slime in Jungle Perimeter (100M remaining)...",
+      "TOP (Death Note tier 18/23 -> next): AutoReview: Complete 12 more Super CHOWs with Autistopher (41/53). Next: Red Mushroom in Birch Enclave (100M remaining), Baby Boa in Winding Willows (100M remaining), Glublin in Forest Outskirts (100M remaining), Wode Board in Encroaching Forest Villa (100M remaining), Wood Mushroom in Where the Branches End (100M remaining), Slime in Jungle Perimeter (100M remaining)...",
       "AutoReview: All kills for Autistopher without a filter. Have fun. Next: Rift Monsters in The Rift, Nutto in The Roots, Poops in The Office, Boops in Meel's Crypt, Green Mushroom in Mummy Memorial, Dedotated Ram in Equinox Valley...",
       "Griffy: Continue building Death Note.",
       "Griffy: World 1 Eclipse Skulls would strongly help Blood Berserker progression.",
@@ -10680,13 +10654,12 @@
      "block": "Stamps",
      "kind": "playbook",
      "steps": [
-      "TOP: you have an unused stamp exalt. AutoReview's order: Summoner Stone Stamp, Golden Sixes Stamp, Drippy Drop Stamp.",
       "Raise the max level on Ladle, Bugsack, Bag o Heads, Golden Apple, you have the materials.",
       "Max-level raises still short: Multitool (24.9B more Dust Mote), Potion (750 more Icing Ironbite), Matty Bag (203 more Cramped Material Pouch).",
       "If a stamp material is also used by another system, the card flags it. The Envelope Pile sigil makes max-level raises a lot cheaper.",
       "Griffy: Capitalist Stamp is a rare drop from World 6 monsters.",
       "Griffy: Farm Sand Castle materials rapidly on Elemental Sorcerer or print them for stamp upgrades.",
-      "Next goal: Total Stamp Levels 10207 -> 11000",
+      "Next goal: Total Stamp Levels 10250 -> 11000",
       "HOW: A bingo tile needed 3500 total stamp level or he'd be banned; he has 3690 stamps and survives.",
       "HOW: Bingo square: 15000 total stamp levels.",
       "Next goal: Skill 160 -> 180",
@@ -10697,24 +10670,24 @@
      "block": "Upgrade Vault",
      "kind": "playbook",
      "steps": [
-      "Buy Wicked Smart first: 417 -> 497. Autistastic has the coins for about 11 levels.",
-      "Then Kitchen Dream-mare 339 -> 438.",
-      "Then Teh TOM 267 -> 352.",
+      "Buy Wicked Smart first: 431 -> 497. Autistastic has the coins for about 0 levels.",
+      "Then Kitchen Dream-mare 340 -> 438.",
+      "Then Teh TOM 268 -> 352.",
       "Then Cooking Knowledge 443 -> 500.",
       "Then Go Go Bubba the Seal 251 -> 345.",
       "Then Mega Bits 250 -> 300.",
       "Buy on Autistastic, he has the most coins. Each level count assumes all his coins go to that one upgrade.",
       "Griffy: Additional money is valuable for vault progression.",
       "Griffy: Use the vault route to teleport to Doggy.",
-      "Next goal: Wicked Smart 417 -> 497",
-      "Next goal: Kitchen Dream-mare 339 -> 532"
+      "Next goal: Wicked Smart 431 -> 497",
+      "Next goal: Kitchen Dream-mare 340 -> 532"
      ]
     },
     {
      "block": "Equinox",
      "kind": "playbook",
      "steps": [
-      "TOP: spend the Equinox bar. It refills in about 98 minutes, so spend it every time you're on.",
+      "TOP: spend the Equinox bar (it is full). It refills in about 98 minutes, so spend it every time you're on.",
       "Faster bar: Defeat the Caustic Glaciaxus (0 / 1) gives +25% fill; Get 2000 kills in a single Killroy run (1517 / 2000) gives +35% fill.",
       "Locked: Nonstop Studies, Hmm... (unlocks: Nightmare 1 (unlock with Research: Equinox Nightmares); Complete all 76 possible Dreams; Nonstop Studies (Recommended)).",
       "AutoReview wants: Equinox Symbols 0 -> 23, Metal Detector 0 -> 20, Slow Roast Wiz 11 -> 25, Faux Jewels 1 -> 35, Matching Scims 37 -> 57, Voter Rights 0 -> 44, Laboratory Fuse 0 -> 10, Food Lust 0 -> 28.",
@@ -10730,7 +10703,7 @@
      "block": "Salt Lick",
      "kind": "playbook",
      "steps": [
-      "TOP: buy Salt Lick levels: Refinery Speed +2, Total Damage dealt. +4, Cooking Mastery EXP gain, a feature unlo +5.",
+      "TOP: buy Salt Lick levels: Refinery Speed +2, Total Damage dealt. +3, Cooking Mastery EXP gain, a feature unlo +5.",
       "Still to max: Refinery Speed 80/100, Total Damage dealt. 195/250, Cooking Mastery EXP gain, a feature unlo 37/100.",
       "Griffy: Prioritize Salt Lick upgrades over the library building here.",
       "Griffy: Upgrade red salts first; limit explosive and blue and green salts levels; aim for perpetual motion",
@@ -10771,7 +10744,7 @@
      "block": "Tome (account-wide)",
      "kind": "playbook",
      "steps": [
-      "Tome is at 38,878 points, 8,914 short of the next bracket. Every other card raises it."
+      "Tome is at 38,969 points, 8,823 short of the next bracket. Every other card raises it."
      ]
     },
     {
@@ -10783,7 +10756,8 @@
      "block": "Levers for other jobs",
      "kind": "lever",
      "steps": [
-      "Stamps - Card Stamp: +260% Card Drop Rate 260 -> 330 (toward Autistronaut Cards)"
+      "Hydrogen - Stamp Decreaser: Every day you log in, the resource cost to upgrade a 50 -> 64 (toward Autistastic Construction)",
+      "Stamps - Card Stamp: +655.2% Card Drop Rate 260 -> 330 (toward Autistronaut Cards)"
      ]
     },
     {
@@ -10820,7 +10794,7 @@
      "block": "Every character: Worship",
      "kind": "every",
      "steps": [
-      "Worship level 74, charge full in 20d 4h."
+      "Worship level 74, charge full in 19d 19h."
      ]
     },
     {
@@ -10834,13 +10808,13 @@
    "buffs_missing": [
     "Sources of Crystal Spawn Chance \u00b7 Stamps - Crystallin: +217% Spawn Chance 180 -> 270",
     "Sources of Crystal Spawn Chance \u00b7 Level 185/332 booked Cmon Out Crystals talent (Jman only) 185 -> 332",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Owl - Drop Rate:+862.5% Drop Rate 11 -> \u221e",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Stamps - Golden Sixes Stamp: +26.5% Drop RateNote: Can be increased by Exalting the stamp 90 -> 210",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Equinox: Faux Jewels: +5/175% Drop Rate 1 -> 35",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Grey Tome Book: 1.75x higher bonuses from the Tome(1 per level: Not scaled by Writhing  75 -> 150",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Equinox - Nightmare 34: 1/1.05x Drop Rate MULTI 0 -> 1",
-    "Sources of Card Drop Chance \u00b7 Stamps - Card Stamp: +260% Card Drop Rate 260 -> 330",
-    "Sources of Carry Capacity \u00b7 Lil' Mining Baggy Stamp: +550 Mining Carry Cap 220 -> 310",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Owl - Drop Rate:+862.5% Drop Rate 11 -> \u221e",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Stamps - Golden Sixes Stamp: +75.6% Drop RateNote: Can be further increased by Exalted Sta 120 -> 210",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Equinox: Faux Jewels: +5/175% Drop Rate 1 -> 35",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Grey Tome Book: 1.75x higher bonuses from the Tome(1 per level: Not scaled by Writhing  75 -> 150",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Equinox - Nightmare 34: 1/1.05x Drop Rate MULTI 0 -> 1",
+    "Sources of Card Drop Chance \u00b7 Stamps - Card Stamp: +655.2% Card Drop Rate 260 -> 330",
+    "Sources of Carry Capacity \u00b7 Lil' Mining Baggy Stamp: +1386 Mining Carry Cap 220 -> 310",
     "Sources of Carry Capacity \u00b7 Choppin' Bag Stamp: +1386 Choppin Carry Cap 220 -> 330",
     "Sources of Carry Capacity \u00b7 Matty Bag Stamp: +1323 Material Carry Cap 210 -> 410",
     "Sources of Carry Capacity \u00b7 Bag o Heads Stamp: +300% Fish Carry Cap 120 -> 224",
@@ -10865,7 +10839,7 @@
     "text": "Divinity (Divinity slippers)",
     "src": "zack"
    },
-   "save_map": "W5 map 216",
+   "save_map": "WNone map 216.0",
    "money": 3.40311020321539e+31,
    "jobs": [
     {
@@ -11159,7 +11133,7 @@
          "section": "Coral Reef",
          "group": "Sources of daily Corals",
          "label": "Clam Work: +0% Daily Corals past level 5",
-         "cur": "2",
+         "cur": "3",
          "goal": "6",
          "score": 0,
          "ready": false,
@@ -11364,7 +11338,7 @@
      "kind": "playbook",
      "steps": [
       "TOP: spend coral on all 4 Reef upgrades (1,468 of your 1,444).",
-      "Dancing Coral bonuses start when Woodular Shrine reaches 201 (now 248) and Isaccian Shrine reaches 201 (now 239) and Crystal Shrine reaches 201 (now 262) and Pantheon Shrine reaches 201 (now 210) and Clover Shrine reaches 201 (now 210) and Summereading Shrine reaches 201 (now 187) and Crescent Shrine reaches 201 (now 102) and Undead Shrine reaches 201 (now 74) and Primordial Shrine reaches 201 (now 70). Autistastic levels the shrines.",
+      "Dancing Coral bonuses start when Woodular Shrine reaches 201 (now 249) and Isaccian Shrine reaches 201 (now 241) and Crystal Shrine reaches 201 (now 264) and Pantheon Shrine reaches 201 (now 210) and Clover Shrine reaches 201 (now 210) and Summereading Shrine reaches 201 (now 210) and Crescent Shrine reaches 201 (now 204) and Undead Shrine reaches 201 (now 74) and Primordial Shrine reaches 201 (now 70). Autistastic levels the shrines.",
       "Coral Reef: Pulse: End gamers sweat Divinity week because of talent levels, class EXP and coral income downstream",
       "Coral Reef: Pulse: A divinity ballot week is on now; pre-stack characters' divinity so you have points for the new coral kid upgrades.",
       "Coral Reef: Next goal: Unlock Carnation Coral: Instantly gives Shells for the Luminous Menagerie! 0 -> 13",
@@ -11411,7 +11385,7 @@
      "block": "Every character: Worship",
      "kind": "every",
      "steps": [
-      "Worship level 70, charge full in 19d 19h.",
+      "Worship level 70, charge full in 19d 10h.",
       "Lowest worship level on the account, sit at a totem for a few hours to catch up (my read)."
      ]
     },
@@ -11424,32 +11398,32 @@
     }
    ],
    "buffs_missing": [
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Cape Vine - Lovely Balloon+250% Drop RateNot deposited 0 -> 1",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Gallery - Deadbones Nametag25% Drop Rate Multi35% Drop Rate 0 -> 5",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Gallery - Treasure Nametag25% Drop Rate 0 -> 5",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Gallery - Aethermoon Nametag15.65% Drop RateLevel Multi: 1x 1 -> 5",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Gallery - 3rd Anniversary IdleOn Nametag3% Drop Rate 0 -> 5",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Cape Vine - Lovely Balloon+250% Drop RateNot deposited 0 -> 1",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Gallery - Deadbones Nametag25% Drop Rate Multi35% Drop Rate 0 -> 5",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Gallery - Treasure Nametag25% Drop Rate 0 -> 5",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Gallery - Aethermoon Nametag15.65% Drop RateLevel Multi: 1x 1 -> 5",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Gallery - 3rd Anniversary IdleOn Nametag3% Drop Rate 0 -> 5",
     "Sources of daily Corals \u00b7 You now generate 0% more Daily Coral for the Coral Reef back in W7 town! 0 -> \u221e",
-    "Sources of daily Corals \u00b7 Clam Work: +0% Daily Corals past level 5 2 -> 6",
+    "Sources of daily Corals \u00b7 Clam Work: +0% Daily Corals past level 5 3 -> 6",
     "Sources of daily Corals \u00b7 Killroy - Daily Coral: Permanently boosts daily coral gain by +0%0 purchase 0% -> 100%"
    ]
   }
  ],
  "account": {
   "money": {
-   "total": 1.0164463008652841e+36,
-   "bank": 0.0,
+   "total": 4.8193825153479575e+35,
+   "bank": 0,
    "per_char": {
-    "Autiszemo": 5.22990745940792e+33,
-    "Autistocat": 6.61007231061735e+33,
-    "Autisticles": 9.5432967842727e+34,
-    "Autistastic": 7.33970317700315e+35,
-    "Autistabish": 3.70721318704673e+33,
-    "Autistacular": 2.5557571675462245e+34,
-    "Autistotle": 3.61380871153528e+32,
-    "Autistomatic": 5.43713479233217e+34,
+    "Autiszemo": 2.861258621140616e+34,
+    "Autistocat": 2.252793161862655e+34,
+    "Autisticles": 1.1457816499347555e+35,
+    "Autistastic": 1.2817783932533191e+35,
+    "Autistabish": 3.7073453538972174e+33,
+    "Autistacular": 2.5568551671602337e+34,
+    "Autistotle": 3.613817838094529e+32,
+    "Autistomatic": 6.694443092556297e+34,
     "Autistronaut": 9.05361113770096e+34,
-    "Autistopher": 6.3537941619082e+32,
+    "Autistopher": 8.898771720418533e+32,
     "Autistachio": 3.40311020321539e+31
    },
    "holder": "Autistastic"
@@ -11495,7 +11469,7 @@
      "target": 100,
      "coins": 5881240195196,
      "material": "Golden Nomwich",
-     "owned": 3524396,
+     "owned": 3565768,
      "next_raise": 445773.00044028956,
      "total_mat": 10506509.91819525
     },
@@ -11577,9 +11551,9 @@
      "total_mat": 183679.3107411254
     }
    ],
-   "stamp": "20261205T1917",
-   "vs": "20261205T0355",
-   "hours": 15.367793311079343,
+   "stamp": "20261206T0346",
+   "vs": "20261205T1917",
+   "hours": 8.478698888818423,
    "watch": [
     {
      "item": "Tangled Cords",
@@ -11590,57 +11564,44 @@
     },
     {
      "item": "Void Bar",
-     "owned": 42573012,
-     "rate_hr": -23987.829126660014,
+     "owned": 42420692,
+     "rate_hr": -17965.02057655064,
      "owner": "Autistastic",
      "why": "ran out before (Zack); construction/printer use",
-     "runout_days": 73.94898015296096
+     "runout_days": 98.38724235253319
     },
     {
      "item": "Copper Bar",
      "owned": 60594652,
-     "rate_hr": 1607.2574311754079,
+     "rate_hr": 0.0,
      "owner": "Autistocat",
      "why": "Barium Mixture 12 -> 13 needs 1B Copper Bars (Toolbox map finding)",
      "target": 1000000000,
      "shortage": 939405348,
-     "eta_days": 24353.21731340513
+     "eta_days": null,
+     "flag": "no net income: change producer"
     }
    ],
    "runout": [
     {
-     "item": "OJ Juice",
-     "owned": 2762,
-     "rate_hr": -568.331433355709,
-     "runout_days": 0.20249334557095425
-    },
-    {
-     "item": "Worker Bee",
-     "owned": 325509315,
-     "rate_hr": -7409420.252802886,
-     "runout_days": 1.8304924895938166
-    },
-    {
-     "item": "Dung Beat",
-     "owned": 1330881,
-     "rate_hr": -10398.174725892171,
-     "runout_days": 5.332991266430374
+     "item": "Gold Bar",
+     "owned": 12399116,
+     "rate_hr": -347812.79989658506,
+     "runout_days": 1.48536751231393
     }
    ]
   },
   "buffs": {
-   "newly_owned": [
-    "Account wide sources of Drop Rate (+6653.6%): Obstruction 15 - Gold Bangle:1.05x Drop Rate"
-   ],
+   "newly_owned": [],
    "account_missing": [
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Guild Bonus - Gold Charm:+13.7% Total Drop Rate 26 -> 50",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Codex - Drop Rate Friend Bonus: +22.5/75% Drop RateFrom IdleOnLech (1844) 22.5 -> 75",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Skull of Major Droprate: +225.0% Drop Rate bonus for all characters, always!(1.5 per leve 150 -> 999999",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Plutus the Prosperous: Not built (1/50)1.00x Drop Rate 0 -> 1",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Obols - Family Obols: +108/228% Drop RateNote: Includes Rare and Hyper Obols, each rerolle 108 -> 228",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Companions - Lucky Slug:+15% Drop Rate 0 -> 1",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Companions - Glunko The Massive:3x Total Damage, 5x Class EXP gain, 1.5x Drop Rate 0 -> 1",
-    "Account wide sources of Drop Rate (+6653.6%) \u00b7 Siege Breaker Talent - Archlord of the Pirates: 1.2/1.20782x Drop Rate MULTILevel 432/ 0.01M -> 1.00M",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Guild Bonus - Gold Charm:+13.7% Total Drop Rate 26 -> 50",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Codex - Drop Rate Friend Bonus: +22.5/75% Drop RateFrom IdleOnLech (1844) 22.5 -> 75",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Skull of Major Droprate: +225.0% Drop Rate bonus for all characters, always!(1.5 per leve 150 -> 999999",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Plutus the Prosperous: Not built (1/50)1.00x Drop Rate 0 -> 1",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Obols - Family Obols: +108/228% Drop RateNote: Includes Rare and Hyper Obols, each rerolle 108 -> 228",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Companions - Lucky Slug:+15% Drop Rate 0 -> 1",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Companions - Glunko The Massive:3x Total Damage, 5x Class EXP gain, 1.5x Drop Rate 0 -> 1",
+    "Account wide sources of Drop Rate (+6703.2%) \u00b7 Siege Breaker Talent - Archlord of the Pirates: 1.2/1.20794x Drop Rate MULTILevel 432/ 0.01M -> 1.00M",
     "Sources of Carry Capacity \u00b7 Guild Bonus - Rucksack:+18.5% Total Carry Cap 18 -> 50",
     "Sources of bonus talent levels beyond book le \u00b7 ES Family Bonus: +14.Next increase at Class Level: 1008 -> 1118"
    ],
@@ -11652,7 +11613,7 @@
      "missing": 3
     },
     {
-     "stat": "Account wide sources of Drop Rate (+6653.6%)",
+     "stat": "Account wide sources of Drop Rate (+6703.2%)",
      "section": "Drop Rate",
      "owned": 37,
      "missing": 42
@@ -11718,7 +11679,7 @@
      "missing": 13
     },
     {
-     "stat": "Sources of Printer Output. Grand Total: 39.4 - 236.270x",
+     "stat": "Sources of Printer Output. Grand Total: 42.5 - 255.203x",
      "section": "Sampling",
      "owned": 9,
      "missing": 5
@@ -11801,8 +11762,8 @@
    "richest": "Autistastic",
    "vault": [
     {
-     "buy_richest": 24,
-     "buy_cost": 6.204541244507397e+35,
+     "buy_richest": 16,
+     "buy_cost": 1.2220934796338626e+35,
      "i": 68,
      "name": "Mega Bits",
      "level": 250,
@@ -11822,8 +11783,8 @@
      "max_ok": []
     },
     {
-     "buy_richest": 23,
-     "buy_cost": 6.830804789149245e+35,
+     "buy_richest": 15,
+     "buy_cost": 1.256173214680535e+35,
      "i": 65,
      "name": "Go Go Bubba the Seal",
      "level": 251,
@@ -11843,8 +11804,8 @@
      "max_ok": []
     },
     {
-     "buy_richest": 21,
-     "buy_cost": 6.656724594929265e+35,
+     "buy_richest": 13,
+     "buy_cost": 1.2736883679561148e+35,
      "i": 81,
      "name": "Finders Keepers",
      "level": 200,
@@ -11864,29 +11825,8 @@
      "max_ok": []
     },
     {
-     "buy_richest": 19,
-     "buy_cost": 6.4173454383557224e+35,
-     "i": 57,
-     "name": "Teh TOM",
-     "level": 267,
-     "max": 500,
-     "next": 2.3459000499351948e+33,
-     "to_max": 3.567823903280544e+56,
-     "next_ok": [
-      "Autiszemo",
-      "Autistocat",
-      "Autisticles",
-      "Autistastic",
-      "Autistabish",
-      "Autistacular",
-      "Autistomatic",
-      "Autistronaut"
-     ],
-     "max_ok": []
-    },
-    {
-     "buy_richest": 27,
-     "buy_cost": 6.4655408309322694e+35,
+     "buy_richest": 15,
+     "buy_cost": 1.1885354867840897e+35,
      "i": 60,
      "name": "Cooking Knowledge",
      "level": 443,
@@ -11906,8 +11846,29 @@
      "max_ok": []
     },
     {
-     "buy_richest": 5,
-     "buy_cost": 5.454926155396336e+35,
+     "buy_richest": 11,
+     "buy_cost": 1.2481986334706216e+35,
+     "i": 57,
+     "name": "Teh TOM",
+     "level": 268,
+     "max": 500,
+     "next": 2.9323750886008516e+33,
+     "to_max": 3.567823903280544e+56,
+     "next_ok": [
+      "Autiszemo",
+      "Autistocat",
+      "Autisticles",
+      "Autistastic",
+      "Autistabish",
+      "Autistacular",
+      "Autistomatic",
+      "Autistronaut"
+     ],
+     "max_ok": []
+    },
+    {
+     "buy_richest": 3,
+     "buy_cost": 5.02785055814465e+34,
      "i": 89,
      "name": "Vault Mastery III",
      "level": 21,
@@ -11927,8 +11888,8 @@
      "max_ok": []
     },
     {
-     "buy_richest": 18,
-     "buy_cost": 6.281683402573065e+35,
+     "buy_richest": 10,
+     "buy_cost": 1.073619023461086e+35,
      "i": 78,
      "name": "Croppius Evolvius",
      "level": 212,
@@ -11948,8 +11909,8 @@
      "max_ok": []
     },
     {
-     "buy_richest": 20,
-     "buy_cost": 6.960714145525266e+35,
+     "buy_richest": 11,
+     "buy_cost": 1.1987373239288574e+35,
      "i": 87,
      "name": "Rest of the Essentials",
      "level": 161,
@@ -11968,14 +11929,14 @@
      "max_ok": []
     },
     {
-     "buy_richest": 18,
-     "buy_cost": 6.224595459786893e+35,
+     "buy_richest": 9,
+     "buy_cost": 1.2126264527675059e+35,
      "i": 54,
      "name": "Kitchen Dream-mare",
-     "level": 339,
+     "level": 340,
      "max": 500,
-     "next": 4.85853439041963e+33,
-     "to_max": 1.3603748420354686e+47,
+     "next": 5.830241501710044e+33,
+     "to_max": 1.36037484203542e+47,
      "next_ok": [
       "Autiszemo",
       "Autistocat",
@@ -11988,8 +11949,8 @@
      "max_ok": []
     },
     {
-     "buy_richest": 5,
-     "buy_cost": 5.865978109926067e+35,
+     "buy_richest": 3,
+     "buy_cost": 8.875776771566116e+34,
      "i": 85,
      "name": "Bigger Better Beans",
      "level": 38,
@@ -11997,6 +11958,8 @@
      "next": 9.103360791349862e+33,
      "to_max": 3.6172898857989076e+38,
      "next_ok": [
+      "Autiszemo",
+      "Autistocat",
       "Autisticles",
       "Autistastic",
       "Autistacular",
@@ -12006,8 +11969,8 @@
      "max_ok": []
     },
     {
-     "buy_richest": 8,
-     "buy_cost": 5.1959541381082904e+35,
+     "buy_richest": 4,
+     "buy_cost": 8.570646001003351e+34,
      "i": 80,
      "name": "Raw Damage",
      "level": 105,
@@ -12015,6 +11978,8 @@
      "next": 1.0548487385850268e+34,
      "to_max": 7.590449767795103e+103,
      "next_ok": [
+      "Autiszemo",
+      "Autistocat",
       "Autisticles",
       "Autistastic",
       "Autistacular",
@@ -12024,26 +11989,8 @@
      "max_ok": []
     },
     {
-     "buy_richest": 11,
-     "buy_cost": 6.589870070570313e+35,
-     "i": 3,
-     "name": "Wicked Smart",
-     "level": 417,
-     "max": 500,
-     "next": 2.0183465300365049e+34,
-     "to_max": 4.438570238394539e+41,
-     "next_ok": [
-      "Autisticles",
-      "Autistastic",
-      "Autistacular",
-      "Autistomatic",
-      "Autistronaut"
-     ],
-     "max_ok": []
-    },
-    {
-     "buy_richest": 3,
-     "buy_cost": 7.155717392706496e+35,
+     "buy_richest": 1,
+     "buy_cost": 3.407484472717379e+34,
      "i": 86,
      "name": "24 Karat Foods",
      "level": 24,
@@ -12059,34 +12006,40 @@
      "max_ok": []
     },
     {
-     "buy_richest": 1,
-     "buy_cost": 2.0943372888083762e+35,
+     "buy_richest": 0,
+     "buy_cost": 0.0,
      "i": 73,
      "name": "Smarter Villagers",
      "level": 45,
      "max": 50,
      "next": 2.0943372888083762e+35,
      "to_max": 3.0113299120023365e+37,
-     "next_ok": [
-      "Autistastic"
-     ],
+     "next_ok": [],
      "max_ok": []
     },
     {
-     "buy_richest": 1,
-     "buy_cost": 3.206616784842307e+35,
+     "buy_richest": 0,
+     "buy_cost": 0.0,
+     "i": 3,
+     "name": "Wicked Smart",
+     "level": 431,
+     "max": 500,
+     "next": 2.6753726863109028e+35,
+     "to_max": 4.438558036645881e+41,
+     "next_ok": [],
+     "max_ok": []
+    },
+    {
+     "buy_richest": 0,
+     "buy_cost": 0.0,
      "i": 74,
      "name": "Super Slab",
      "level": 19,
      "max": 20,
      "next": 3.206616784842307e+35,
      "to_max": 3.206616784842307e+35,
-     "next_ok": [
-      "Autistastic"
-     ],
-     "max_ok": [
-      "Autistastic"
-     ]
+     "next_ok": [],
+     "max_ok": []
     }
    ],
    "advice_fish": [
@@ -12171,6 +12124,7 @@
      "bonus_now": 0.0,
      "max_bonus": 25.0,
      "next_ok": [
+      "Autisticles",
       "Autistastic"
      ]
     },
@@ -12232,6 +12186,8 @@
      "name": "Storage Chest 30",
      "price": 7e+33,
      "ok": [
+      "Autiszemo",
+      "Autistocat",
       "Autisticles",
       "Autistastic",
       "Autistacular",
@@ -12243,9 +12199,7 @@
     {
      "name": "Loot Luggage",
      "price": 2.5e+35,
-     "ok": [
-      "Autistastic"
-     ],
+     "ok": [],
      "check": false
     }
    ],
@@ -12542,7 +12496,7 @@
    {
     "job": "Prayers",
     "shared": [
-     "Print day: Royal Sampler only comes off by clearing samples, so it waits for print day. Pulse uses statue week; Gold Relic is at 3 of 140 days.",
+     "Print day: Royal Sampler only comes off by clearing samples, so it waits for print day. Pulse uses statue week; Gold Relic is at 0 of 140 days.",
      "Griffy before print day: book talents first, and the Royal Sampler EXP hit is smaller than it looks.",
      "Set each character's prayers to what they're doing today, the cards show each one."
     ],
@@ -12606,7 +12560,7 @@
      "Drop Rate: Skull of Major Droprate: +225.0% Drop Rate bonus for all characters, always!(1.5 per level after Writhing Gri (150 -> 999999)",
      "Drop Rate: Plutus the Prosperous: Not built (1/50)1.00x Drop Rate (0 -> 1)",
      "Drop Rate: Owl - Drop Rate:+862.5% Drop Rate (11 -> \u221e)",
-     "Drop Rate: Stamps - Golden Sixes Stamp: +26.5% Drop RateNote: Can be increased by Exalting the stamp (90 -> 210)",
+     "Drop Rate: Stamps - Golden Sixes Stamp: +75.6% Drop RateNote: Can be further increased by Exalted Stamp bonuses (120 -> 210)",
      "Drop Rate: Obols - Family Obols: +108/228% Drop RateNote: Includes Rare and Hyper Obols, each rerolled with +1% DR (108 -> 228)",
      "Drop Rate: Alchemy Bubbles - Droppin Loads: +29.7/39.6% Drop RateNext breakpoint: 80% value at level 280 (202 -> 6930)",
      "Drop Rate: Sigils - Level 2 Trove: +120/1200% (2 -> 5)"
@@ -12666,7 +12620,7 @@
     },
     {
      "who": "Autistocat",
-     "do": "Alchemy Bubbles: Level Warriors Rule toward 950 (score 76.7)",
+     "do": "Alchemy Bubbles: Level Warriors Rule toward 950 (score 76.6)",
      "src": "Griffy 2026-09-21; Nocturne 2023-08-28 (older)",
      "need": 1,
      "section": "Bubbles"
