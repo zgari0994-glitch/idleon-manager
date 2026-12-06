@@ -3,10 +3,10 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 89, 2026-12-05 (Zack typed "Thread 82"; 82 already used, logged as 89). Runner head 340c342, manager head = this commit, corgan head 17adcff, Toolbox c375088. Latest save 20261205T1917 (live pull, Zack).
-- Done: item 51 Cards (run-cards.mjs, in the pull; monsterDrops fetched raw from Toolbox main at run time).
+Thread 90, 2026-12-05 (Zack typed "Thread 83"; 83 already used, logged as 90). Runner head 6b88cfa, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
+- Done: item 53 Traps (run-traps.mjs, in the pull, ~40s).
 - Half done: none.
-- Next: queue item 53, Tier C Traps.
+- Next: queue item 54, Tier C Lab (tracked only) + batch pass on one pull.
 - Open [?]: none. Tabled: brother Research guard.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
@@ -65,7 +65,7 @@ One numbered list, each item DONE or TODO. Every thread takes the first TODO, wo
 50. DONE (T85, runner 05a1e26, manager this commit): Refinery. Toolbox refinery.ts numbers added to tb_parse extras (_zack.web.refinery), run-refinery.mjs -> refinery.json per salt: rank vs max safe rank (rank up / hold / over-ranked), hours to rank-up, hours until first mat dry, printer-covered mats, stall/fill flags; raw, no pick. His save 20261205T1917: 7 unlocked salts all hold, 0 flagged, 0 mismatches vs Toolbox. <1s.
 51. DONE (T88-89, runner 340c342): Cards (run-cards.mjs, in the pull after AFK; per unmaxed card: stars, cards to next star (Toolbox account.cards), base chance (Toolbox monsterDrops card row, joined by Cards+cardIndex), every character that can AFK it ranked by expected cards/hr from corgan's own AFK run (his drop tables x drop rate x card multi x reward kills; this replaced the hand join), hours to next star; card multi per char beside it; no pick). His save 20261205T1917: 275 cards, 51 maxed, 66 AFK-able, 158 no AFK source (bosses, resources, dungeons, events, unreached W7 maps; 35 have no Toolbox drop row), 9 name quirks (Spelunking/Bug aliases). Card multi ~10.2x (Naut 8.0x). Fastest: Tyson, Cheese Nub, Biggole Wurm, Sand Giant, Moonmoon all under 10 min on Tastic. Equip side = stat engine. <1s.
 52. DONE (T87, runner b9cfb5d): Summoning battles (swap adapter summoning_battles in run-upgrades.mjs: each unbeaten battle's win pushed alone into his summonData[1], every descriptor re-scored, popped; list/difficulty/bonus from Toolbox allBattles, next_in_colour flag, army damage/health + endless beside; no battle sim exists in Toolbox or corgan, so no win odds). His save: 198 wins, all colours done except Teal (W7) 9 of 18, endless 100, 0 mismatches. Movers: Maple and her Nostalgic Spearfish (next Teal, difficulty 400) damage ~+21-45% per character, Lazlo and his Killer Kelpos same, Kai and his Bluesteel Koi ~+17%; 6 battles no stat effect (artifact find, crop evo, farming EXP, cooking speed, gaming bits). ~22s alone. In the pull.
-53. TODO: Tier C Traps (best trap/critter loop, Toolbox + corgan trapping).
+53. DONE (T90, runner 6b88cfa): Traps (run-traps.mjs, in the pull after cards; corgan trapping.js as his prisma evaluator calls it: per character with a trap box, every critter x every box duration his set allows, new placement collected with Collect All, Compounder days reset to 0; ranked by critters/hr, EXP/hr, shiny/hr, best per duration; each critter's best option kept; saved traps (raw key PldTraps_) beside it; no pick). His save 20261205T1917: 11/11 chars scored, 3,872 options, 0 errors; all 88 saved traps mid-run (~34h left on 40h boxes). Top critters/hr = Froge 20 min Royal Traps on all 11, top EXP/hr = Tuttle 8h; ~40s, ~140 KB.
 54. TODO: Tier C Lab (tracked only, Zack: no help needed) + batch pass on one pull for everything built since item 14.
 
 ## How to build
