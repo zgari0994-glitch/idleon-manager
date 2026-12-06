@@ -19,6 +19,7 @@ import { getMaps, getOptimizedTesseractUpgrades, TESSERACT_UPGRADE_CATEGORIES } 
 import { getOptimizedSpelunkingPowerUpgrades, getOptimizedSpelunkingAmberGainUpgrades } from '@parsers/world-7/spelunking';
 import { getJadeUpgCost } from '@parsers/world-6/sneaking';
 import { getEventShopRotation } from '@parsers/misc';
+import { getRefineryCycleTimes, getSaltsBalance, getSaltMatsTimeLeft, getPrinterCoveredMats, calcTimeToRankUp } from '@parsers/world-3/refinery';
 
 // ---- Zack 2026-11-28: numbers the website computes in its pages (pending "website-only" gaps)
 const safe = (fn, fb = null) => { try { return fn(); } catch (e) { return { error: String(e).slice(0, 120) }; } };
@@ -58,6 +59,15 @@ const websiteExtras = (account, characters) => {
   out.ninjaUpgradeCosts = safe(() => (account?.sneaking?.upgrades || []).map((u, i) => ({ index: i, name: u.name, level: u.level, unlocked: u.isUnlocked,
     cost: safe(() => getJadeUpgCost(account, characters, i, u.level)) })));
   out.eventShop = safe(() => getEventShopRotation(account));
+  // Queue item 50 (Thread 85): Toolbox's own refinery flow numbers (salt balance, mats time left, printer cover, hours to rank-up). Raw, no pick.
+  out.refinery = safe(() => { const ct = getRefineryCycleTimes(account, characters); const now = Date.now();
+    const salts = account?.refinery?.salts ?? [];
+    return { cycleTimes: { combustionTime: ct?.combustionTime, synthesisTime: ct?.synthesisTime, polymerizeTime: ct?.polymerizeTime },
+      balance: safe(() => getSaltsBalance(account, characters, ct).map(({ maxSafeRankBreakdown, ...b }) => b)),
+      matsTimeLeft: safe(() => getSaltMatsTimeLeft(account, characters, ct)),
+      printerCovered: safe(() => getPrinterCoveredMats(account, characters, ct)),
+      rankUp: salts.map((s, i) => safe(() => { const r = calcTimeToRankUp(account, characters, now, { squiresCycles: 0 }, false, s.rank, s.powerCap, s.refined, i);
+        return { index: i, rawName: s.rawName, hoursLeft: (r.timeLeft - now) / 3.6e6, hoursFull: (r.totalTime - now) / 3.6e6, ready: r.ready }; })) }; });
   return out;
 };
 
