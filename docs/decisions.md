@@ -217,3 +217,8 @@ Full dated history of Zack's IdleOn decisions, copied verbatim from Claude's mem
 - forge_now beside it: slots, speed %, ore cap, refill, slots holding ore (Toolbox list).
 - His save 20261205T1917: all 6 maxed, cost_to_max_all 0, 0 rows, no stat moved. 16/16 slots, 700% speed, 178M ore cap, refill on; 0 of 16 slots had ore at save time (fact only, no card change). Forge alone ~8s.
 
+
+## 2026-12-05 Thread 65: queue item 28 Bribes adapter (runner 7c95090)
+- Adapter `bribes` in run-upgrades.mjs, account-wide, coins. Status = his bribeStatusData (save BribeStatus, 1 = bought); rows = unbought bribes from Toolbox bribes (same index), level 0 -> 1 re-scored through his getBribeBonus. Bought = maxed; save vs Toolbox mismatch listed (0).
+- Entry 41 (The Art of the Flail, effect BribeExpansion, price 99,999,999) is the game's 'no more bribes yet' filler: listed in locked as placeholder, cost null.
+- His save 20261205T1917: 40 of 41 bought, 0 real rows. ~6s.
