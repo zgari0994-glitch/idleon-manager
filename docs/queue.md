@@ -3,10 +3,10 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 70, 2026-12-05. Runner head 6daeadf, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
-- Done: queue item 34 (Gallery adapter, ~100s, in the pull). Engine now ~6.8 min alone (OK per Zack T69); whole pull still well under the 60 min limit.
-- Half done: none.
-- Next: queue item 35, Menagerie adapter (goes straight into the pull).
+Thread 71, 2026-12-05. Runner head 55ab9f1, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
+- Done: queue items 35 (Menagerie, ~7s) and 36 (Zenith Market, ~18s), both in the pull. Engine ~7.2 min alone (OK per Zack T69).
+- Half done: none. Seen in local runs: descriptor error skill-exp/Alchemy "Saved Alchemy job is missing or invalid" (his code, save has no Alchemy job; check at batch pass item 54).
+- Next: queue item 37, Legend Talents adapter (goes straight into the pull).
 - Open [?]: none. Tabled: brother Research guard.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
@@ -47,8 +47,8 @@ One numbered list, each item DONE or TODO. Every thread takes the first TODO, wo
 32. DONE (T68, runner 9d0cab3): Cape Vine (account-wide swap adapter like hat rack: each eligible cape not on his vine, spelunkData[54], put on alone and re-scored; Toolbox capeVine rows; cost null, drops/crafts/events; in_storage flag; golden slot contents beside it, no reorder tested). His save: 15 of 23 on the vine (multi 1.15), 8 rows all unacquired, 0 in storage, save matches Toolbox; golden slot holds Radiant Amarok Backstabber (10% defence). ~14s. In the pull from runner 124a987 (Zack OK T69).
 33. DONE (T69, runner 51d715a): Tome adapter, info only (tome_lines: qty, points/max, next 10% step qty via corgan's tomePCT on Toolbox x1-x3, next colour tier; 0 mismatches vs Toolbox; ~1s). In the pull from runner 124a987 (Zack OK T69).
 34. DONE (T70, runner 6daeadf): Gallery (account-wide swap adapter: nametag +1 level from spelunkData[17], trophy not on a podium put alone on the first empty podium from spelunkData[16]; cost null, raw gain ranked; no podium reorder tested). His save: 48 rows (37 nametag, 11 trophy), 15 maxed, 0 mismatches; 15 podiums, 2 empty; Club Member + Original Gamer in gallery inventory. ~100s. In the pull.
-35. TODO: Menagerie adapter.
-36. TODO: Zenith Market adapter.
+35. DONE (T71, runner 679948d): Menagerie (account-wide; his menagerieData[3] boost +1, [2] unowned unlock 0->1; Toolbox Lumi cost, gain per Lumi; locked = rank / not visible). His save: rank 7, 11.2k Lumi, ~307/hr; 6 boost rows, all 7 visible unlocks owned, 37 locked, 0 mismatches; 0 rows move a stat (cost list). ~7s. In the pull.
+36. DONE (T71, runner 55ab9f1): Zenith Market (account-wide; his spelunkData[45][i] +1, max = ZenithMarket[i][3]; Toolbox next cost in clusters, gain per cluster; no unlock gate in Toolbox rows, all listed = my read). His save: 11 clusters, 12 rows, 0 maxed, 0 mismatches; TRUE ZEN (coins ~+1%, class EXP ~+0.05%) and SUPER DUPERS (drop rate ~+0.01%) move stats, 8 no stat effect; TRUE ZEN (10) + LAMP BOOST (6) affordable. ~18s. In the pull.
 37. TODO: Legend Talents adapter.
 38. TODO: Emperor adapter.
 39. TODO: Beanstalk adapter.
