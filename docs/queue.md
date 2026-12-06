@@ -42,7 +42,7 @@ One numbered list, each item DONE or TODO. Every thread takes the first TODO, wo
 27. DONE (T65, runner 25f2b84): Forge (account-wide; Toolbox forge.upgrades rows, level checked vs his ForgeLV, next coin cost; forge state beside it). His save: all 6 upgrades maxed (16 slots, 700% speed, 178M ore cap), 0 rows; 0 of 16 slots hold ore at save time. ~8s.
 28. DONE (T65, runner 7c95090): Bribes (account-wide one-time buys; his bribeStatusData 0->1 re-scored through getBribeBonus; Toolbox name/effect/price/state beside it). His save: 40 of 41 bought; the 41st is the game's 'no more bribes' filler, flagged placeholder in locked. 0 rows. ~6s.
 29. DONE (T66, runner c97262b): Hat Rack (account-wide swap adapter: each premium hat not on his rack, S.spelunkData[46], put on alone and re-scored; his premhat UQ + base stats x hatrack multi, +1% multi per hat; cost null, gem shop / event hats, raw gain ranked; in_storage flag = hat in a chest/inventory). His save: 42 of 93 racked (multi 1.52), 51 rows, 0 in storage, save matches Toolbox. Top: Time Traveler Top Hat (credited kills ~+45%), Warlock Hat (class EXP ~+18%, damage ~+19%), Festive Beast Mask (coins ~+23%), Fanned Blossomage (drop rate ~+2%). ~92s alone on 2 cores.
-30. TODO: Obols BIS: check stat engine item 15 already covers it (personal board); if so mark DONE with no build, family board flagged.
+30. DONE (T67, no build): Obols BIS already covered by stat engine item 15 (T51, runner 1a7d74d): personal board swaps from shared obol inventory, on demand. Family board NOT swapped (shared by all 11, my read), flagged.
 31. TODO: Equinox adapter.
 32. TODO: Cape Vine adapter.
 33. TODO: Tome adapter (points per line, not purchasable: show current vs next threshold per line, my read).
