@@ -1,11 +1,11 @@
 {
  "account": "zack",
- "snapshot": "20261205T1917",
- "save_utc": "2026-12-05T19:17:56.343000+00:00",
+ "snapshot": "20261206T0346",
+ "save_utc": "2026-12-06T03:46:39.659000+00:00",
  "corgan_commit": "17adcff64e3e2422cb865a38a61555d13921651f",
  "corgan_fallback": false,
- "ran_utc": "2026-12-05T19:28:46.438Z",
- "seconds": 0.454,
+ "ran_utc": "2026-12-06T03:58:16.752Z",
+ "seconds": 0.586,
  "map_rule": "current map per character (page default)",
  "characters": [
   {
@@ -16,13 +16,13 @@
    "map_name": "Pirate Upper Deck",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 608.768,
+    "total_x": 612.455,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 608.768,
+     "val": 612.455,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
@@ -672,7 +672,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2751.7,
+       "val": 2801.33,
        "fmt": "+",
        "children": [
         {
@@ -1556,24 +1556,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 220.824,
+         "val": 221.325,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 38897,
+           "val": 38985,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 308,
+           "val": 309,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 110.412,
+           "val": 110.663,
            "fmt": "raw"
           },
           {
@@ -1770,6 +1770,126 @@
          ]
         },
         {
+         "name": "Stamp: Golden Sixes",
+         "val": 75.6,
+         "fmt": "+",
+         "note": "stamp A38",
+         "children": [
+          {
+           "name": "Stamp Level",
+           "val": 120,
+           "fmt": "raw"
+          },
+          {
+           "name": "Formula Result",
+           "val": 12,
+           "fmt": "raw",
+           "note": "decay(20,80,120)"
+          },
+          {
+           "name": "Exalted ×",
+           "val": 2.52,
+           "fmt": "x",
+           "children": [
+            {
+             "name": "StampDoubler",
+             "val": 152,
+             "fmt": "raw",
+             "children": [
+              {
+               "name": "Base Doubler",
+               "val": 100,
+               "fmt": "raw"
+              },
+              {
+               "name": "Emperor Set",
+               "val": 20,
+               "fmt": "+"
+              },
+              {
+               "name": "Legend: Wowa Woowa",
+               "val": 15,
+               "fmt": "+"
+              },
+              {
+               "name": "Atom: Aluminium - Stamp Supercharger",
+               "val": 9,
+               "fmt": "+"
+              },
+              {
+               "name": "Spelunk[4][3]",
+               "val": 4,
+               "fmt": "+"
+              },
+              {
+               "name": "Compass: Abomination Slayer XVII",
+               "val": 3,
+               "fmt": "+",
+               "children": [
+                {
+                 "name": "Compass Level",
+                 "val": 3,
+                 "fmt": "raw"
+                }
+               ]
+              },
+              {
+               "name": "Sushi: Salt Shaker",
+               "val": 1,
+               "fmt": "+"
+              },
+              {
+               "name": "Pristine: Jellypick",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Event: Plant Evo (×20)",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Palette: Honey Yellow",
+               "val": 0,
+               "fmt": "+",
+               "note": "palette 23",
+               "children": [
+                {
+                 "name": "Palette Level",
+                 "val": 0,
+                 "fmt": "raw"
+                }
+               ]
+              },
+              {
+               "name": "Exotic: Exalted Eldou",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Jelly Reward 50",
+               "val": 0,
+               "fmt": "+"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "name": "Certified Stamp Book ×",
+           "val": 2,
+           "fmt": "x",
+           "note": "Lab node 7"
+          },
+          {
+           "name": "Liquorice Rolle ×",
+           "val": 1.25,
+           "fmt": "x",
+           "note": "Pristine 17"
+          }
+         ]
+        },
+        {
          "name": "Talent: Boss Battle Spillover",
          "val": 57.0652,
          "fmt": "+",
@@ -1884,132 +2004,6 @@
            "name": "Base Value",
            "val": 29.7059,
            "fmt": "raw"
-          }
-         ]
-        },
-        {
-         "name": "Stamp: Golden Sixes",
-         "val": 26.4706,
-         "fmt": "+",
-         "note": "stamp A38",
-         "children": [
-          {
-           "name": "Stamp Level",
-           "val": 90,
-           "fmt": "raw"
-          },
-          {
-           "name": "Formula Result",
-           "val": 10.5882,
-           "fmt": "raw",
-           "note": "decay(20,80,90)"
-          },
-          {
-           "name": "Certified Stamp Book ×",
-           "val": 2,
-           "fmt": "x",
-           "note": "Lab node 7"
-          },
-          {
-           "name": "Liquorice Rolle ×",
-           "val": 1.25,
-           "fmt": "x",
-           "note": "Pristine 17"
-          },
-          {
-           "name": "Exalted",
-           "val": 0,
-           "fmt": "raw",
-           "note": "inactive",
-           "children": [
-            {
-             "name": "StampDoubler (if exalted)",
-             "val": 152,
-             "fmt": "raw",
-             "children": [
-              {
-               "name": "Base Doubler",
-               "val": 100,
-               "fmt": "raw"
-              },
-              {
-               "name": "Emperor Set",
-               "val": 20,
-               "fmt": "+"
-              },
-              {
-               "name": "Legend: Wowa Woowa",
-               "val": 15,
-               "fmt": "+"
-              },
-              {
-               "name": "Atom: Aluminium - Stamp Supercharger",
-               "val": 9,
-               "fmt": "+"
-              },
-              {
-               "name": "Spelunk[4][3]",
-               "val": 4,
-               "fmt": "+"
-              },
-              {
-               "name": "Compass: Abomination Slayer XVII",
-               "val": 3,
-               "fmt": "+",
-               "children": [
-                {
-                 "name": "Compass Level",
-                 "val": 3,
-                 "fmt": "raw"
-                }
-               ]
-              },
-              {
-               "name": "Sushi: Salt Shaker",
-               "val": 1,
-               "fmt": "+"
-              },
-              {
-               "name": "Pristine: Jellypick",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Event: Plant Evo (×20)",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Palette: Honey Yellow",
-               "val": 0,
-               "fmt": "+",
-               "note": "palette 23",
-               "children": [
-                {
-                 "name": "Palette Level",
-                 "val": 0,
-                 "fmt": "raw"
-                }
-               ]
-              },
-              {
-               "name": "Exotic: Exalted Eldou",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Jelly Reward 50",
-               "val": 0,
-               "fmt": "+"
-              }
-             ]
-            },
-            {
-             "name": "Not exalted (Compass[4] missing key \"_37\")",
-             "val": 0,
-             "fmt": "raw"
-            }
-           ]
           }
          ]
         },
@@ -2169,13 +2163,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 80.9827,
+       "val": 81.479,
        "fmt": "x",
-       "note": "(1.10 + 7888.1/100 + 1)"
+       "note": "(1.10 + 7937.7/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 7.51726,
+       "val": 7.51673,
        "fmt": "x",
        "children": [
         {
@@ -2490,12 +2484,12 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.1844,
+         "val": 1.18451,
          "fmt": "x",
          "children": [
           {
            "name": "Plunderous Kills",
-           "val": 13978,
+           "val": 14059,
            "fmt": "raw"
           },
           {
@@ -2606,8 +2600,8 @@
            ]
           },
           {
-           "name": "log₁₀(13978)",
-           "val": 4.14544,
+           "name": "log₁₀(14059)",
+           "val": 4.14795,
            "fmt": "raw"
           }
          ]
@@ -2631,7 +2625,7 @@
            "children": [
             {
              "name": "Unique Sushi Found",
-             "val": 25,
+             "val": 26,
              "fmt": "raw"
             },
             {
@@ -4056,7 +4050,7 @@
                    "children": [
                     {
                      "name": "Unique Sushi Found",
-                     "val": 25,
+                     "val": 26,
                      "fmt": "raw"
                     },
                     {
@@ -4199,7 +4193,7 @@
             },
             {
              "name": "Family Bonus: All Stats",
-             "val": 4.17203,
+             "val": 4.17355,
              "fmt": "raw"
             },
             {
@@ -4312,47 +4306,47 @@
     }
    },
    "damage": {
-    "max": 5.35095e+24,
-    "min": 2.55667e+24,
+    "max": 5.37579e+24,
+    "min": 2.56854e+24,
     "mastery_pct": 47.7798,
     "mastery_cap_pct": 80,
-    "base": 564179,
-    "pct_mult": 2897520,
+    "base": 564184,
+    "pct_mult": 2897650,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 5.35095e+24,
+     "val": 5.37579e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 5.35095e+24,
+       "val": 5.37579e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 2.55667e+24,
+       "val": 2.56854e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 3273310000000,
+       "val": 3288330000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 2897520,
+       "val": 2897650,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 2432660,
+       "val": 2432810,
        "fmt": "raw",
-       "note": "raw=603261"
+       "note": "raw=603299"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 564179,
+       "val": 564184,
        "fmt": "raw"
       },
       {
@@ -4395,13 +4389,13 @@
    "map_name": "Pirate Upper Deck",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 606.8,
+    "total_x": 610.537,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 606.8,
+     "val": 610.537,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
@@ -5051,7 +5045,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2611.09,
+       "val": 2660.72,
        "fmt": "+",
        "children": [
         {
@@ -5971,24 +5965,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 220.824,
+         "val": 221.325,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 38897,
+           "val": 38985,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 308,
+           "val": 309,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 110.412,
+           "val": 110.663,
            "fmt": "raw"
           },
           {
@@ -6158,6 +6152,126 @@
          ]
         },
         {
+         "name": "Stamp: Golden Sixes",
+         "val": 75.6,
+         "fmt": "+",
+         "note": "stamp A38",
+         "children": [
+          {
+           "name": "Stamp Level",
+           "val": 120,
+           "fmt": "raw"
+          },
+          {
+           "name": "Formula Result",
+           "val": 12,
+           "fmt": "raw",
+           "note": "decay(20,80,120)"
+          },
+          {
+           "name": "Exalted ×",
+           "val": 2.52,
+           "fmt": "x",
+           "children": [
+            {
+             "name": "StampDoubler",
+             "val": 152,
+             "fmt": "raw",
+             "children": [
+              {
+               "name": "Base Doubler",
+               "val": 100,
+               "fmt": "raw"
+              },
+              {
+               "name": "Emperor Set",
+               "val": 20,
+               "fmt": "+"
+              },
+              {
+               "name": "Legend: Wowa Woowa",
+               "val": 15,
+               "fmt": "+"
+              },
+              {
+               "name": "Atom: Aluminium - Stamp Supercharger",
+               "val": 9,
+               "fmt": "+"
+              },
+              {
+               "name": "Spelunk[4][3]",
+               "val": 4,
+               "fmt": "+"
+              },
+              {
+               "name": "Compass: Abomination Slayer XVII",
+               "val": 3,
+               "fmt": "+",
+               "children": [
+                {
+                 "name": "Compass Level",
+                 "val": 3,
+                 "fmt": "raw"
+                }
+               ]
+              },
+              {
+               "name": "Sushi: Salt Shaker",
+               "val": 1,
+               "fmt": "+"
+              },
+              {
+               "name": "Pristine: Jellypick",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Event: Plant Evo (×20)",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Palette: Honey Yellow",
+               "val": 0,
+               "fmt": "+",
+               "note": "palette 23",
+               "children": [
+                {
+                 "name": "Palette Level",
+                 "val": 0,
+                 "fmt": "raw"
+                }
+               ]
+              },
+              {
+               "name": "Exotic: Exalted Eldou",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Jelly Reward 50",
+               "val": 0,
+               "fmt": "+"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "name": "Certified Stamp Book ×",
+           "val": 2,
+           "fmt": "x",
+           "note": "Lab node 7"
+          },
+          {
+           "name": "Liquorice Rolle ×",
+           "val": 1.25,
+           "fmt": "x",
+           "note": "Pristine 17"
+          }
+         ]
+        },
+        {
          "name": "Companion: Santa Snake",
          "val": 50,
          "fmt": "+",
@@ -6240,132 +6354,6 @@
            "name": "Base Value",
            "val": 29.7059,
            "fmt": "raw"
-          }
-         ]
-        },
-        {
-         "name": "Stamp: Golden Sixes",
-         "val": 26.4706,
-         "fmt": "+",
-         "note": "stamp A38",
-         "children": [
-          {
-           "name": "Stamp Level",
-           "val": 90,
-           "fmt": "raw"
-          },
-          {
-           "name": "Formula Result",
-           "val": 10.5882,
-           "fmt": "raw",
-           "note": "decay(20,80,90)"
-          },
-          {
-           "name": "Certified Stamp Book ×",
-           "val": 2,
-           "fmt": "x",
-           "note": "Lab node 7"
-          },
-          {
-           "name": "Liquorice Rolle ×",
-           "val": 1.25,
-           "fmt": "x",
-           "note": "Pristine 17"
-          },
-          {
-           "name": "Exalted",
-           "val": 0,
-           "fmt": "raw",
-           "note": "inactive",
-           "children": [
-            {
-             "name": "StampDoubler (if exalted)",
-             "val": 152,
-             "fmt": "raw",
-             "children": [
-              {
-               "name": "Base Doubler",
-               "val": 100,
-               "fmt": "raw"
-              },
-              {
-               "name": "Emperor Set",
-               "val": 20,
-               "fmt": "+"
-              },
-              {
-               "name": "Legend: Wowa Woowa",
-               "val": 15,
-               "fmt": "+"
-              },
-              {
-               "name": "Atom: Aluminium - Stamp Supercharger",
-               "val": 9,
-               "fmt": "+"
-              },
-              {
-               "name": "Spelunk[4][3]",
-               "val": 4,
-               "fmt": "+"
-              },
-              {
-               "name": "Compass: Abomination Slayer XVII",
-               "val": 3,
-               "fmt": "+",
-               "children": [
-                {
-                 "name": "Compass Level",
-                 "val": 3,
-                 "fmt": "raw"
-                }
-               ]
-              },
-              {
-               "name": "Sushi: Salt Shaker",
-               "val": 1,
-               "fmt": "+"
-              },
-              {
-               "name": "Pristine: Jellypick",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Event: Plant Evo (×20)",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Palette: Honey Yellow",
-               "val": 0,
-               "fmt": "+",
-               "note": "palette 23",
-               "children": [
-                {
-                 "name": "Palette Level",
-                 "val": 0,
-                 "fmt": "raw"
-                }
-               ]
-              },
-              {
-               "name": "Exotic: Exalted Eldou",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Jelly Reward 50",
-               "val": 0,
-               "fmt": "+"
-              }
-             ]
-            },
-            {
-             "name": "Not exalted (Compass[4] missing key \"_37\")",
-             "val": 0,
-             "fmt": "raw"
-            }
-           ]
           }
          ]
         },
@@ -6557,13 +6545,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 79.5757,
+       "val": 80.072,
        "fmt": "x",
-       "note": "(1.10 + 7747.5/100 + 1)"
+       "note": "(1.10 + 7797.1/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 7.62544,
+       "val": 7.62485,
        "fmt": "x",
        "children": [
         {
@@ -6884,12 +6872,12 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.1844,
+         "val": 1.18451,
          "fmt": "x",
          "children": [
           {
            "name": "Plunderous Kills",
-           "val": 13978,
+           "val": 14059,
            "fmt": "raw"
           },
           {
@@ -7000,8 +6988,8 @@
            ]
           },
           {
-           "name": "log₁₀(13978)",
-           "val": 4.14544,
+           "name": "log₁₀(14059)",
+           "val": 4.14795,
            "fmt": "raw"
           }
          ]
@@ -7025,7 +7013,7 @@
            "children": [
             {
              "name": "Unique Sushi Found",
-             "val": 25,
+             "val": 26,
              "fmt": "raw"
             },
             {
@@ -8208,7 +8196,7 @@
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 1638.48,
+             "val": 1638.49,
              "fmt": "raw"
             },
             {
@@ -8456,7 +8444,7 @@
                    "children": [
                     {
                      "name": "Unique Sushi Found",
-                     "val": 25,
+                     "val": 26,
                      "fmt": "raw"
                     },
                     {
@@ -8581,7 +8569,7 @@
             },
             {
              "name": "Family Bonus: All Stats",
-             "val": 5.44161,
+             "val": 5.44359,
              "fmt": "raw"
             },
             {
@@ -8712,29 +8700,29 @@
     }
    },
    "damage": {
-    "max": 1.97433e+24,
-    "min": 9.4333e+23,
+    "max": 1.9838e+24,
+    "min": 9.47855e+23,
     "mastery_pct": 47.7798,
     "mastery_cap_pct": 80,
     "base": 406677,
-    "pct_mult": 2155040,
+    "pct_mult": 2155110,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.97433e+24,
+     "val": 1.9838e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.97433e+24,
+       "val": 1.9838e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 9.4333e+23,
+       "val": 9.47855e+23,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 2252760000000,
+       "val": 2263490000000,
        "fmt": "x",
        "note": "after softcaps"
       },
@@ -8746,7 +8734,7 @@
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 2155040,
+       "val": 2155110,
        "fmt": "x",
        "note": "after softcaps"
       },
@@ -8791,17 +8779,17 @@
    "idx": 2,
    "name": "Autisticles",
    "class": "SIEGE BREAKER",
-   "map": 317,
-   "map_name": "Pirate Upper Deck",
+   "map": 208,
+   "map_name": "OJ Bay",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 602.414,
+    "total_x": 606.101,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 602.414,
+     "val": 606.101,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
@@ -9451,7 +9439,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2666.16,
+       "val": 2715.8,
        "fmt": "+",
        "children": [
         {
@@ -10335,24 +10323,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 220.824,
+         "val": 221.325,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 38897,
+           "val": 38985,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 308,
+           "val": 309,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 110.412,
+           "val": 110.663,
            "fmt": "raw"
           },
           {
@@ -10518,6 +10506,126 @@
            "name": "Owned",
            "val": 1,
            "fmt": "raw"
+          }
+         ]
+        },
+        {
+         "name": "Stamp: Golden Sixes",
+         "val": 75.6,
+         "fmt": "+",
+         "note": "stamp A38",
+         "children": [
+          {
+           "name": "Stamp Level",
+           "val": 120,
+           "fmt": "raw"
+          },
+          {
+           "name": "Formula Result",
+           "val": 12,
+           "fmt": "raw",
+           "note": "decay(20,80,120)"
+          },
+          {
+           "name": "Exalted ×",
+           "val": 2.52,
+           "fmt": "x",
+           "children": [
+            {
+             "name": "StampDoubler",
+             "val": 152,
+             "fmt": "raw",
+             "children": [
+              {
+               "name": "Base Doubler",
+               "val": 100,
+               "fmt": "raw"
+              },
+              {
+               "name": "Emperor Set",
+               "val": 20,
+               "fmt": "+"
+              },
+              {
+               "name": "Legend: Wowa Woowa",
+               "val": 15,
+               "fmt": "+"
+              },
+              {
+               "name": "Atom: Aluminium - Stamp Supercharger",
+               "val": 9,
+               "fmt": "+"
+              },
+              {
+               "name": "Spelunk[4][3]",
+               "val": 4,
+               "fmt": "+"
+              },
+              {
+               "name": "Compass: Abomination Slayer XVII",
+               "val": 3,
+               "fmt": "+",
+               "children": [
+                {
+                 "name": "Compass Level",
+                 "val": 3,
+                 "fmt": "raw"
+                }
+               ]
+              },
+              {
+               "name": "Sushi: Salt Shaker",
+               "val": 1,
+               "fmt": "+"
+              },
+              {
+               "name": "Pristine: Jellypick",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Event: Plant Evo (×20)",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Palette: Honey Yellow",
+               "val": 0,
+               "fmt": "+",
+               "note": "palette 23",
+               "children": [
+                {
+                 "name": "Palette Level",
+                 "val": 0,
+                 "fmt": "raw"
+                }
+               ]
+              },
+              {
+               "name": "Exotic: Exalted Eldou",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Jelly Reward 50",
+               "val": 0,
+               "fmt": "+"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "name": "Certified Stamp Book ×",
+           "val": 2,
+           "fmt": "x",
+           "note": "Lab node 7"
+          },
+          {
+           "name": "Liquorice Rolle ×",
+           "val": 1.25,
+           "fmt": "x",
+           "note": "Pristine 17"
           }
          ]
         },
@@ -10723,132 +10831,6 @@
          ]
         },
         {
-         "name": "Stamp: Golden Sixes",
-         "val": 26.4706,
-         "fmt": "+",
-         "note": "stamp A38",
-         "children": [
-          {
-           "name": "Stamp Level",
-           "val": 90,
-           "fmt": "raw"
-          },
-          {
-           "name": "Formula Result",
-           "val": 10.5882,
-           "fmt": "raw",
-           "note": "decay(20,80,90)"
-          },
-          {
-           "name": "Certified Stamp Book ×",
-           "val": 2,
-           "fmt": "x",
-           "note": "Lab node 7"
-          },
-          {
-           "name": "Liquorice Rolle ×",
-           "val": 1.25,
-           "fmt": "x",
-           "note": "Pristine 17"
-          },
-          {
-           "name": "Exalted",
-           "val": 0,
-           "fmt": "raw",
-           "note": "inactive",
-           "children": [
-            {
-             "name": "StampDoubler (if exalted)",
-             "val": 152,
-             "fmt": "raw",
-             "children": [
-              {
-               "name": "Base Doubler",
-               "val": 100,
-               "fmt": "raw"
-              },
-              {
-               "name": "Emperor Set",
-               "val": 20,
-               "fmt": "+"
-              },
-              {
-               "name": "Legend: Wowa Woowa",
-               "val": 15,
-               "fmt": "+"
-              },
-              {
-               "name": "Atom: Aluminium - Stamp Supercharger",
-               "val": 9,
-               "fmt": "+"
-              },
-              {
-               "name": "Spelunk[4][3]",
-               "val": 4,
-               "fmt": "+"
-              },
-              {
-               "name": "Compass: Abomination Slayer XVII",
-               "val": 3,
-               "fmt": "+",
-               "children": [
-                {
-                 "name": "Compass Level",
-                 "val": 3,
-                 "fmt": "raw"
-                }
-               ]
-              },
-              {
-               "name": "Sushi: Salt Shaker",
-               "val": 1,
-               "fmt": "+"
-              },
-              {
-               "name": "Pristine: Jellypick",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Event: Plant Evo (×20)",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Palette: Honey Yellow",
-               "val": 0,
-               "fmt": "+",
-               "note": "palette 23",
-               "children": [
-                {
-                 "name": "Palette Level",
-                 "val": 0,
-                 "fmt": "raw"
-                }
-               ]
-              },
-              {
-               "name": "Exotic: Exalted Eldou",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Jelly Reward 50",
-               "val": 0,
-               "fmt": "+"
-              }
-             ]
-            },
-            {
-             "name": "Not exalted (Compass[4] missing key \"_37\")",
-             "val": 0,
-             "fmt": "raw"
-            }
-           ]
-          }
-         ]
-        },
-        {
          "name": "Breeding: Drop Rate",
          "val": 20,
          "fmt": "+",
@@ -11028,13 +11010,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 80.1216,
+       "val": 80.6179,
        "fmt": "x",
-       "note": "(1.10 + 7801.9/100 + 1)"
+       "note": "(1.10 + 7851.6/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 7.51875,
+       "val": 7.51819,
        "fmt": "x",
        "children": [
         {
@@ -11349,12 +11331,12 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.18429,
+         "val": 1.1844,
          "fmt": "x",
          "children": [
           {
            "name": "Plunderous Kills",
-           "val": 13978,
+           "val": 14059,
            "fmt": "raw"
           },
           {
@@ -11465,8 +11447,8 @@
            ]
           },
           {
-           "name": "log₁₀(13978)",
-           "val": 4.14544,
+           "name": "log₁₀(14059)",
+           "val": 4.14795,
            "fmt": "raw"
           }
          ]
@@ -11490,7 +11472,7 @@
            "children": [
             {
              "name": "Unique Sushi Found",
-             "val": 25,
+             "val": 26,
              "fmt": "raw"
             },
             {
@@ -12926,7 +12908,7 @@
                    "children": [
                     {
                      "name": "Unique Sushi Found",
-                     "val": 25,
+                     "val": 26,
                      "fmt": "raw"
                     },
                     {
@@ -13069,7 +13051,7 @@
             },
             {
              "name": "Family Bonus: All Stats",
-             "val": 4.17203,
+             "val": 4.17355,
              "fmt": "raw"
             },
             {
@@ -13182,35 +13164,35 @@
     }
    },
    "damage": {
-    "max": 1.98999e+24,
-    "min": 1.40879e+24,
+    "max": 1.99907e+24,
+    "min": 1.41522e+24,
     "mastery_pct": 70.7936,
     "mastery_cap_pct": 80,
     "base": 350564,
-    "pct_mult": 3790990,
+    "pct_mult": 3791150,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.98999e+24,
+     "val": 1.99907e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.98999e+24,
+       "val": 1.99907e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 1.40879e+24,
+       "val": 1.41522e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 1497380000000,
+       "val": 1504150000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 3790990,
+       "val": 3791150,
        "fmt": "x",
        "note": "after softcaps"
       },
@@ -13261,17 +13243,17 @@
    "idx": 3,
    "name": "Autistastic",
    "class": "ROYAL GUARDIAN",
-   "map": 320,
-   "map_name": "Where the Kelp Meets Trench",
+   "map": 203,
+   "map_name": "The Killer Roundabout",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1041.11,
+    "total_x": 1049.61,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1041.11,
+     "val": 1049.61,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
@@ -13492,7 +13474,7 @@
           },
           {
            "name": "GFood Multi",
-           "val": 79.7012,
+           "val": 79.7013,
            "fmt": "x",
            "children": [
             {
@@ -13742,17 +13724,17 @@
             },
             {
              "name": "Family: Gold Food",
-             "val": 1.3618,
+             "val": 1.36187,
              "fmt": "raw",
              "children": [
               {
                "name": "Char Level",
-               "val": 976,
+               "val": 978,
                "fmt": "raw"
               },
               {
                "name": "Effective Lv",
-               "val": 947,
+               "val": 949,
                "fmt": "raw",
                "note": "lv - 29"
               },
@@ -14238,7 +14220,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3392.28,
+       "val": 3441.91,
        "fmt": "+",
        "children": [
         {
@@ -15206,7 +15188,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 50979,
+             "val": 106355,
              "fmt": "raw"
             },
             {
@@ -15239,7 +15221,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 34909500,
+             "val": 34919300,
              "fmt": "raw"
             },
             {
@@ -15420,24 +15402,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 220.824,
+         "val": 221.325,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 38897,
+           "val": 38985,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 308,
+           "val": 309,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 110.412,
+           "val": 110.663,
            "fmt": "raw"
           },
           {
@@ -15607,6 +15589,126 @@
          ]
         },
         {
+         "name": "Stamp: Golden Sixes",
+         "val": 75.6,
+         "fmt": "+",
+         "note": "stamp A38",
+         "children": [
+          {
+           "name": "Stamp Level",
+           "val": 120,
+           "fmt": "raw"
+          },
+          {
+           "name": "Formula Result",
+           "val": 12,
+           "fmt": "raw",
+           "note": "decay(20,80,120)"
+          },
+          {
+           "name": "Exalted ×",
+           "val": 2.52,
+           "fmt": "x",
+           "children": [
+            {
+             "name": "StampDoubler",
+             "val": 152,
+             "fmt": "raw",
+             "children": [
+              {
+               "name": "Base Doubler",
+               "val": 100,
+               "fmt": "raw"
+              },
+              {
+               "name": "Emperor Set",
+               "val": 20,
+               "fmt": "+"
+              },
+              {
+               "name": "Legend: Wowa Woowa",
+               "val": 15,
+               "fmt": "+"
+              },
+              {
+               "name": "Atom: Aluminium - Stamp Supercharger",
+               "val": 9,
+               "fmt": "+"
+              },
+              {
+               "name": "Spelunk[4][3]",
+               "val": 4,
+               "fmt": "+"
+              },
+              {
+               "name": "Compass: Abomination Slayer XVII",
+               "val": 3,
+               "fmt": "+",
+               "children": [
+                {
+                 "name": "Compass Level",
+                 "val": 3,
+                 "fmt": "raw"
+                }
+               ]
+              },
+              {
+               "name": "Sushi: Salt Shaker",
+               "val": 1,
+               "fmt": "+"
+              },
+              {
+               "name": "Pristine: Jellypick",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Event: Plant Evo (×20)",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Palette: Honey Yellow",
+               "val": 0,
+               "fmt": "+",
+               "note": "palette 23",
+               "children": [
+                {
+                 "name": "Palette Level",
+                 "val": 0,
+                 "fmt": "raw"
+                }
+               ]
+              },
+              {
+               "name": "Exotic: Exalted Eldou",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Jelly Reward 50",
+               "val": 0,
+               "fmt": "+"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "name": "Certified Stamp Book ×",
+           "val": 2,
+           "fmt": "x",
+           "note": "Lab node 7"
+          },
+          {
+           "name": "Liquorice Rolle ×",
+           "val": 1.25,
+           "fmt": "x",
+           "note": "Pristine 17"
+          }
+         ]
+        },
+        {
          "name": "Talent: Boss Battle Spillover",
          "val": 57.0652,
          "fmt": "+",
@@ -15721,132 +15823,6 @@
            "name": "Base Value",
            "val": 29.7059,
            "fmt": "raw"
-          }
-         ]
-        },
-        {
-         "name": "Stamp: Golden Sixes",
-         "val": 26.4706,
-         "fmt": "+",
-         "note": "stamp A38",
-         "children": [
-          {
-           "name": "Stamp Level",
-           "val": 90,
-           "fmt": "raw"
-          },
-          {
-           "name": "Formula Result",
-           "val": 10.5882,
-           "fmt": "raw",
-           "note": "decay(20,80,90)"
-          },
-          {
-           "name": "Certified Stamp Book ×",
-           "val": 2,
-           "fmt": "x",
-           "note": "Lab node 7"
-          },
-          {
-           "name": "Liquorice Rolle ×",
-           "val": 1.25,
-           "fmt": "x",
-           "note": "Pristine 17"
-          },
-          {
-           "name": "Exalted",
-           "val": 0,
-           "fmt": "raw",
-           "note": "inactive",
-           "children": [
-            {
-             "name": "StampDoubler (if exalted)",
-             "val": 152,
-             "fmt": "raw",
-             "children": [
-              {
-               "name": "Base Doubler",
-               "val": 100,
-               "fmt": "raw"
-              },
-              {
-               "name": "Emperor Set",
-               "val": 20,
-               "fmt": "+"
-              },
-              {
-               "name": "Legend: Wowa Woowa",
-               "val": 15,
-               "fmt": "+"
-              },
-              {
-               "name": "Atom: Aluminium - Stamp Supercharger",
-               "val": 9,
-               "fmt": "+"
-              },
-              {
-               "name": "Spelunk[4][3]",
-               "val": 4,
-               "fmt": "+"
-              },
-              {
-               "name": "Compass: Abomination Slayer XVII",
-               "val": 3,
-               "fmt": "+",
-               "children": [
-                {
-                 "name": "Compass Level",
-                 "val": 3,
-                 "fmt": "raw"
-                }
-               ]
-              },
-              {
-               "name": "Sushi: Salt Shaker",
-               "val": 1,
-               "fmt": "+"
-              },
-              {
-               "name": "Pristine: Jellypick",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Event: Plant Evo (×20)",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Palette: Honey Yellow",
-               "val": 0,
-               "fmt": "+",
-               "note": "palette 23",
-               "children": [
-                {
-                 "name": "Palette Level",
-                 "val": 0,
-                 "fmt": "raw"
-                }
-               ]
-              },
-              {
-               "name": "Exotic: Exalted Eldou",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Jelly Reward 50",
-               "val": 0,
-               "fmt": "+"
-              }
-             ]
-            },
-            {
-             "name": "Not exalted (Compass[4] missing key \"_37\")",
-             "val": 0,
-             "fmt": "raw"
-            }
-           ]
           }
          ]
         },
@@ -16037,13 +16013,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 90.0475,
+       "val": 90.5438,
        "fmt": "x",
-       "note": "(1.10 + 8794.4/100 + 1)"
+       "note": "(1.10 + 8844.1/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.5618,
+       "val": 11.5923,
        "fmt": "x",
        "children": [
         {
@@ -16263,7 +16239,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 6.6602,
+         "val": 6.69018,
          "fmt": "+"
         },
         {
@@ -16385,12 +16361,12 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.18462,
+         "val": 1.18473,
          "fmt": "x",
          "children": [
           {
            "name": "Plunderous Kills",
-           "val": 13978,
+           "val": 14059,
            "fmt": "raw"
           },
           {
@@ -16501,8 +16477,8 @@
            ]
           },
           {
-           "name": "log₁₀(13978)",
-           "val": 4.14544,
+           "name": "log₁₀(14059)",
+           "val": 4.14795,
            "fmt": "raw"
           }
          ]
@@ -16526,7 +16502,7 @@
            "children": [
             {
              "name": "Unique Sushi Found",
-             "val": 25,
+             "val": 26,
              "fmt": "raw"
             },
             {
@@ -16593,28 +16569,28 @@
         },
         {
          "name": "Arcane Map Bonus",
-         "val": 0,
+         "val": 0.239,
          "fmt": "+",
          "note": "arcane map",
          "children": [
+          {
+           "name": "Map Kills",
+           "val": 239,
+           "fmt": "raw"
+          },
           {
            "name": "Cap",
            "val": 44.3826,
            "fmt": "raw"
           },
           {
-           "name": "Map Kills",
-           "val": 0,
-           "fmt": "raw"
-          },
-          {
            "name": "Raw Bonus",
-           "val": 0,
+           "val": 0.239,
            "fmt": "+"
           },
           {
            "name": "Capped Bonus",
-           "val": 0,
+           "val": 0.239,
            "fmt": "+"
           }
          ]
@@ -17704,7 +17680,7 @@
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 1971.58,
+             "val": 1971.59,
              "fmt": "raw"
             },
             {
@@ -17952,7 +17928,7 @@
                    "children": [
                     {
                      "name": "Unique Sushi Found",
-                     "val": 25,
+                     "val": 26,
                      "fmt": "raw"
                     },
                     {
@@ -18095,7 +18071,7 @@
             },
             {
              "name": "Family Bonus: All Stats",
-             "val": 4.17203,
+             "val": 4.17355,
              "fmt": "raw"
             },
             {
@@ -18208,47 +18184,47 @@
     }
    },
    "damage": {
-    "max": 1.07167e+24,
-    "min": 6.83367e+23,
+    "max": 1.07662e+24,
+    "min": 6.86519e+23,
     "mastery_pct": 63.7664,
     "mastery_cap_pct": 80,
-    "base": 444211,
-    "pct_mult": 2283690,
+    "base": 444213,
+    "pct_mult": 2283840,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.07167e+24,
+     "val": 1.07662e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.07167e+24,
+       "val": 1.07662e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 6.83367e+23,
+       "val": 6.86519e+23,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 1056420000000,
+       "val": 1061210000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 2900470,
+       "val": 2900630,
        "fmt": "raw",
-       "note": "raw=720611"
+       "note": "raw=720650"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 2283690,
+       "val": 2283840,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 444211,
+       "val": 444213,
        "fmt": "raw"
       },
       {
@@ -18291,13 +18267,13 @@
    "map_name": "Encroaching Forest Villas",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 643.122,
+    "total_x": 646.814,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 643.122,
+     "val": 646.814,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
@@ -18947,7 +18923,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3218.83,
+       "val": 3268.46,
        "fmt": "+",
        "children": [
         {
@@ -19873,7 +19849,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 50979,
+             "val": 106355,
              "fmt": "raw"
             },
             {
@@ -19906,7 +19882,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 34909500,
+             "val": 34919300,
              "fmt": "raw"
             },
             {
@@ -20087,24 +20063,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 220.824,
+         "val": 221.325,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 38897,
+           "val": 38985,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 308,
+           "val": 309,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 110.412,
+           "val": 110.663,
            "fmt": "raw"
           },
           {
@@ -20274,6 +20250,126 @@
          ]
         },
         {
+         "name": "Stamp: Golden Sixes",
+         "val": 75.6,
+         "fmt": "+",
+         "note": "stamp A38",
+         "children": [
+          {
+           "name": "Stamp Level",
+           "val": 120,
+           "fmt": "raw"
+          },
+          {
+           "name": "Formula Result",
+           "val": 12,
+           "fmt": "raw",
+           "note": "decay(20,80,120)"
+          },
+          {
+           "name": "Exalted ×",
+           "val": 2.52,
+           "fmt": "x",
+           "children": [
+            {
+             "name": "StampDoubler",
+             "val": 152,
+             "fmt": "raw",
+             "children": [
+              {
+               "name": "Base Doubler",
+               "val": 100,
+               "fmt": "raw"
+              },
+              {
+               "name": "Emperor Set",
+               "val": 20,
+               "fmt": "+"
+              },
+              {
+               "name": "Legend: Wowa Woowa",
+               "val": 15,
+               "fmt": "+"
+              },
+              {
+               "name": "Atom: Aluminium - Stamp Supercharger",
+               "val": 9,
+               "fmt": "+"
+              },
+              {
+               "name": "Spelunk[4][3]",
+               "val": 4,
+               "fmt": "+"
+              },
+              {
+               "name": "Compass: Abomination Slayer XVII",
+               "val": 3,
+               "fmt": "+",
+               "children": [
+                {
+                 "name": "Compass Level",
+                 "val": 3,
+                 "fmt": "raw"
+                }
+               ]
+              },
+              {
+               "name": "Sushi: Salt Shaker",
+               "val": 1,
+               "fmt": "+"
+              },
+              {
+               "name": "Pristine: Jellypick",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Event: Plant Evo (×20)",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Palette: Honey Yellow",
+               "val": 0,
+               "fmt": "+",
+               "note": "palette 23",
+               "children": [
+                {
+                 "name": "Palette Level",
+                 "val": 0,
+                 "fmt": "raw"
+                }
+               ]
+              },
+              {
+               "name": "Exotic: Exalted Eldou",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Jelly Reward 50",
+               "val": 0,
+               "fmt": "+"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "name": "Certified Stamp Book ×",
+           "val": 2,
+           "fmt": "x",
+           "note": "Lab node 7"
+          },
+          {
+           "name": "Liquorice Rolle ×",
+           "val": 1.25,
+           "fmt": "x",
+           "note": "Pristine 17"
+          }
+         ]
+        },
+        {
          "name": "Talent: Boss Battle Spillover",
          "val": 57.0652,
          "fmt": "+",
@@ -20388,132 +20484,6 @@
            "name": "Base Value",
            "val": 29.7059,
            "fmt": "raw"
-          }
-         ]
-        },
-        {
-         "name": "Stamp: Golden Sixes",
-         "val": 26.4706,
-         "fmt": "+",
-         "note": "stamp A38",
-         "children": [
-          {
-           "name": "Stamp Level",
-           "val": 90,
-           "fmt": "raw"
-          },
-          {
-           "name": "Formula Result",
-           "val": 10.5882,
-           "fmt": "raw",
-           "note": "decay(20,80,90)"
-          },
-          {
-           "name": "Certified Stamp Book ×",
-           "val": 2,
-           "fmt": "x",
-           "note": "Lab node 7"
-          },
-          {
-           "name": "Liquorice Rolle ×",
-           "val": 1.25,
-           "fmt": "x",
-           "note": "Pristine 17"
-          },
-          {
-           "name": "Exalted",
-           "val": 0,
-           "fmt": "raw",
-           "note": "inactive",
-           "children": [
-            {
-             "name": "StampDoubler (if exalted)",
-             "val": 152,
-             "fmt": "raw",
-             "children": [
-              {
-               "name": "Base Doubler",
-               "val": 100,
-               "fmt": "raw"
-              },
-              {
-               "name": "Emperor Set",
-               "val": 20,
-               "fmt": "+"
-              },
-              {
-               "name": "Legend: Wowa Woowa",
-               "val": 15,
-               "fmt": "+"
-              },
-              {
-               "name": "Atom: Aluminium - Stamp Supercharger",
-               "val": 9,
-               "fmt": "+"
-              },
-              {
-               "name": "Spelunk[4][3]",
-               "val": 4,
-               "fmt": "+"
-              },
-              {
-               "name": "Compass: Abomination Slayer XVII",
-               "val": 3,
-               "fmt": "+",
-               "children": [
-                {
-                 "name": "Compass Level",
-                 "val": 3,
-                 "fmt": "raw"
-                }
-               ]
-              },
-              {
-               "name": "Sushi: Salt Shaker",
-               "val": 1,
-               "fmt": "+"
-              },
-              {
-               "name": "Pristine: Jellypick",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Event: Plant Evo (×20)",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Palette: Honey Yellow",
-               "val": 0,
-               "fmt": "+",
-               "note": "palette 23",
-               "children": [
-                {
-                 "name": "Palette Level",
-                 "val": 0,
-                 "fmt": "raw"
-                }
-               ]
-              },
-              {
-               "name": "Exotic: Exalted Eldou",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Jelly Reward 50",
-               "val": 0,
-               "fmt": "+"
-              }
-             ]
-            },
-            {
-             "name": "Not exalted (Compass[4] missing key \"_37\")",
-             "val": 0,
-             "fmt": "raw"
-            }
-           ]
           }
          ]
         },
@@ -20682,13 +20652,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 85.6459,
+       "val": 86.1422,
        "fmt": "x",
-       "note": "(1.10 + 8354.6/100 + 1)"
+       "note": "(1.10 + 8404.2/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 7.50908,
+       "val": 7.50868,
        "fmt": "x",
        "children": [
         {
@@ -21003,12 +20973,12 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.18429,
+         "val": 1.1844,
          "fmt": "x",
          "children": [
           {
            "name": "Plunderous Kills",
-           "val": 13978,
+           "val": 14059,
            "fmt": "raw"
           },
           {
@@ -21119,8 +21089,8 @@
            ]
           },
           {
-           "name": "log₁₀(13978)",
-           "val": 4.14544,
+           "name": "log₁₀(14059)",
+           "val": 4.14795,
            "fmt": "raw"
           }
          ]
@@ -21144,7 +21114,7 @@
            "children": [
             {
              "name": "Unique Sushi Found",
-             "val": 25,
+             "val": 26,
              "fmt": "raw"
             },
             {
@@ -22557,7 +22527,7 @@
                    "children": [
                     {
                      "name": "Unique Sushi Found",
-                     "val": 25,
+                     "val": 26,
                      "fmt": "raw"
                     },
                     {
@@ -22700,7 +22670,7 @@
             },
             {
              "name": "Family Bonus: All Stats",
-             "val": 4.17203,
+             "val": 4.17355,
              "fmt": "raw"
             },
             {
@@ -22813,29 +22783,29 @@
     }
    },
    "damage": {
-    "max": 1.46447e+24,
-    "min": 6.99721e+23,
+    "max": 1.4776e+24,
+    "min": 7.05993e+23,
     "mastery_pct": 47.7798,
     "mastery_cap_pct": 80,
-    "base": 429898,
-    "pct_mult": 2067070,
+    "base": 431629,
+    "pct_mult": 2067220,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.46447e+24,
+     "val": 1.4776e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.46447e+24,
+       "val": 1.4776e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 6.99721e+23,
+       "val": 7.05993e+23,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 1648010000000,
+       "val": 1655990000000,
        "fmt": "x",
        "note": "after softcaps"
       },
@@ -22847,13 +22817,13 @@
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 2067070,
+       "val": 2067220,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 429898,
+       "val": 431629,
        "fmt": "raw"
       },
       {
@@ -22892,17 +22862,17 @@
    "idx": 5,
    "name": "Autistacular",
    "class": "WIND WALKER",
-   "map": 159,
-   "map_name": "Standstill Plains",
+   "map": 312,
+   "map_name": "Coralcave Perimeter",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 604.889,
+    "total_x": 609.319,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 604.889,
+     "val": 609.319,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
@@ -23552,12 +23522,12 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2686.76,
+       "val": 2758.52,
        "fmt": "+",
        "children": [
         {
          "name": "Combined Item Sources: DROP RATE",
-         "val": 1133.93,
+         "val": 1153.93,
          "fmt": "+",
          "children": [
           {
@@ -23724,6 +23694,50 @@
                ]
               }
              ]
+            }
+           ]
+          },
+          {
+           "name": "Equipment Bonuses",
+           "val": 235,
+           "fmt": "+",
+           "note": "equipment 2",
+           "children": [
+            {
+             "name": "Evergreen Robe",
+             "val": 75,
+             "fmt": "+",
+             "note": "R0 saveData15"
+            },
+            {
+             "name": "Emperor Sokutai Ho",
+             "val": 40,
+             "fmt": "+",
+             "note": "R0 saveData2"
+            },
+            {
+             "name": "Emperor Geta",
+             "val": 40,
+             "fmt": "+",
+             "note": "R0 saveData6"
+            },
+            {
+             "name": "Emperor Zubon",
+             "val": 35,
+             "fmt": "+",
+             "note": "R0 saveData4"
+            },
+            {
+             "name": "Emperor Kabuto",
+             "val": 25,
+             "fmt": "+",
+             "note": "R0 saveData0"
+            },
+            {
+             "name": "Doublestring Godshooter",
+             "val": 20,
+             "fmt": "+",
+             "note": "R0 saveData1"
             }
            ]
           },
@@ -23986,44 +24000,6 @@
                "note": "slot 17"
               }
              ]
-            }
-           ]
-          },
-          {
-           "name": "Equipment Bonuses",
-           "val": 215,
-           "fmt": "+",
-           "note": "equipment 2",
-           "children": [
-            {
-             "name": "Evergreen Robe",
-             "val": 75,
-             "fmt": "+",
-             "note": "R0 saveData15"
-            },
-            {
-             "name": "Emperor Sokutai Ho",
-             "val": 40,
-             "fmt": "+",
-             "note": "R0 saveData2"
-            },
-            {
-             "name": "Emperor Geta",
-             "val": 40,
-             "fmt": "+",
-             "note": "R0 saveData6"
-            },
-            {
-             "name": "Emperor Zubon",
-             "val": 35,
-             "fmt": "+",
-             "note": "R0 saveData4"
-            },
-            {
-             "name": "Emperor Kabuto",
-             "val": 25,
-             "fmt": "+",
-             "note": "R0 saveData0"
             }
            ]
           },
@@ -24436,24 +24412,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 220.824,
+         "val": 221.325,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 38897,
+           "val": 38985,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 308,
+           "val": 309,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 110.412,
+           "val": 110.663,
            "fmt": "raw"
           },
           {
@@ -24623,23 +24599,143 @@
          ]
         },
         {
+         "name": "Stamp: Golden Sixes",
+         "val": 75.6,
+         "fmt": "+",
+         "note": "stamp A38",
+         "children": [
+          {
+           "name": "Stamp Level",
+           "val": 120,
+           "fmt": "raw"
+          },
+          {
+           "name": "Formula Result",
+           "val": 12,
+           "fmt": "raw",
+           "note": "decay(20,80,120)"
+          },
+          {
+           "name": "Exalted ×",
+           "val": 2.52,
+           "fmt": "x",
+           "children": [
+            {
+             "name": "StampDoubler",
+             "val": 152,
+             "fmt": "raw",
+             "children": [
+              {
+               "name": "Base Doubler",
+               "val": 100,
+               "fmt": "raw"
+              },
+              {
+               "name": "Emperor Set",
+               "val": 20,
+               "fmt": "+"
+              },
+              {
+               "name": "Legend: Wowa Woowa",
+               "val": 15,
+               "fmt": "+"
+              },
+              {
+               "name": "Atom: Aluminium - Stamp Supercharger",
+               "val": 9,
+               "fmt": "+"
+              },
+              {
+               "name": "Spelunk[4][3]",
+               "val": 4,
+               "fmt": "+"
+              },
+              {
+               "name": "Compass: Abomination Slayer XVII",
+               "val": 3,
+               "fmt": "+",
+               "children": [
+                {
+                 "name": "Compass Level",
+                 "val": 3,
+                 "fmt": "raw"
+                }
+               ]
+              },
+              {
+               "name": "Sushi: Salt Shaker",
+               "val": 1,
+               "fmt": "+"
+              },
+              {
+               "name": "Pristine: Jellypick",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Event: Plant Evo (×20)",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Palette: Honey Yellow",
+               "val": 0,
+               "fmt": "+",
+               "note": "palette 23",
+               "children": [
+                {
+                 "name": "Palette Level",
+                 "val": 0,
+                 "fmt": "raw"
+                }
+               ]
+              },
+              {
+               "name": "Exotic: Exalted Eldou",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Jelly Reward 50",
+               "val": 0,
+               "fmt": "+"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "name": "Certified Stamp Book ×",
+           "val": 2,
+           "fmt": "x",
+           "note": "Lab node 7"
+          },
+          {
+           "name": "Liquorice Rolle ×",
+           "val": 1.25,
+           "fmt": "x",
+           "note": "Pristine 17"
+          }
+         ]
+        },
+        {
          "name": "Talent: Boss Battle Spillover",
-         "val": 51.0355,
+         "val": 53.1609,
          "fmt": "+",
          "children": [
           {
            "name": "Base Level",
-           "val": 69,
+           "val": 74,
            "fmt": "raw"
           },
           {
            "name": "Effective Level",
-           "val": 69,
+           "val": 74,
            "fmt": "raw"
           },
           {
            "name": "Per Skull",
-           "val": 10.2071,
+           "val": 10.6322,
            "fmt": "raw"
           },
           {
@@ -24815,132 +24911,6 @@
            "name": "Base Value",
            "val": 29.7059,
            "fmt": "raw"
-          }
-         ]
-        },
-        {
-         "name": "Stamp: Golden Sixes",
-         "val": 26.4706,
-         "fmt": "+",
-         "note": "stamp A38",
-         "children": [
-          {
-           "name": "Stamp Level",
-           "val": 90,
-           "fmt": "raw"
-          },
-          {
-           "name": "Formula Result",
-           "val": 10.5882,
-           "fmt": "raw",
-           "note": "decay(20,80,90)"
-          },
-          {
-           "name": "Certified Stamp Book ×",
-           "val": 2,
-           "fmt": "x",
-           "note": "Lab node 7"
-          },
-          {
-           "name": "Liquorice Rolle ×",
-           "val": 1.25,
-           "fmt": "x",
-           "note": "Pristine 17"
-          },
-          {
-           "name": "Exalted",
-           "val": 0,
-           "fmt": "raw",
-           "note": "inactive",
-           "children": [
-            {
-             "name": "StampDoubler (if exalted)",
-             "val": 152,
-             "fmt": "raw",
-             "children": [
-              {
-               "name": "Base Doubler",
-               "val": 100,
-               "fmt": "raw"
-              },
-              {
-               "name": "Emperor Set",
-               "val": 20,
-               "fmt": "+"
-              },
-              {
-               "name": "Legend: Wowa Woowa",
-               "val": 15,
-               "fmt": "+"
-              },
-              {
-               "name": "Atom: Aluminium - Stamp Supercharger",
-               "val": 9,
-               "fmt": "+"
-              },
-              {
-               "name": "Spelunk[4][3]",
-               "val": 4,
-               "fmt": "+"
-              },
-              {
-               "name": "Compass: Abomination Slayer XVII",
-               "val": 3,
-               "fmt": "+",
-               "children": [
-                {
-                 "name": "Compass Level",
-                 "val": 3,
-                 "fmt": "raw"
-                }
-               ]
-              },
-              {
-               "name": "Sushi: Salt Shaker",
-               "val": 1,
-               "fmt": "+"
-              },
-              {
-               "name": "Pristine: Jellypick",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Event: Plant Evo (×20)",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Palette: Honey Yellow",
-               "val": 0,
-               "fmt": "+",
-               "note": "palette 23",
-               "children": [
-                {
-                 "name": "Palette Level",
-                 "val": 0,
-                 "fmt": "raw"
-                }
-               ]
-              },
-              {
-               "name": "Exotic: Exalted Eldou",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Jelly Reward 50",
-               "val": 0,
-               "fmt": "+"
-              }
-             ]
-            },
-            {
-             "name": "Not exalted (Compass[4] missing key \"_37\")",
-             "val": 0,
-             "fmt": "raw"
-            }
-           ]
           }
          ]
         },
@@ -25129,13 +25099,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 80.3325,
+       "val": 81.0502,
        "fmt": "x",
-       "note": "(1.10 + 7823.1/100 + 1)"
+       "note": "(1.10 + 7894.9/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 7.52981,
+       "val": 7.5178,
        "fmt": "x",
        "children": [
         {
@@ -25450,12 +25420,12 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.1844,
+         "val": 1.18451,
          "fmt": "x",
          "children": [
           {
            "name": "Plunderous Kills",
-           "val": 13978,
+           "val": 14059,
            "fmt": "raw"
           },
           {
@@ -25566,8 +25536,8 @@
            ]
           },
           {
-           "name": "log₁₀(13978)",
-           "val": 4.14544,
+           "name": "log₁₀(14059)",
+           "val": 4.14795,
            "fmt": "raw"
           }
          ]
@@ -25591,7 +25561,7 @@
            "children": [
             {
              "name": "Unique Sushi Found",
-             "val": 25,
+             "val": 26,
              "fmt": "raw"
             },
             {
@@ -25658,28 +25628,28 @@
         },
         {
          "name": "Arcane Map Bonus",
-         "val": 0.145,
+         "val": 0,
          "fmt": "+",
          "note": "arcane map",
          "children": [
-          {
-           "name": "Map Kills",
-           "val": 145,
-           "fmt": "raw"
-          },
           {
            "name": "Cap",
            "val": 44.2586,
            "fmt": "raw"
           },
           {
+           "name": "Map Kills",
+           "val": 0,
+           "fmt": "raw"
+          },
+          {
            "name": "Raw Bonus",
-           "val": 0.145,
+           "val": 0,
            "fmt": "+"
           },
           {
            "name": "Capped Bonus",
-           "val": 0.145,
+           "val": 0,
            "fmt": "+"
           }
          ]
@@ -25763,18 +25733,18 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10111,
+       "val": 1.10128,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.786509,
+       "val": 0.786626,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 164317,
+         "val": 166189,
          "fmt": "full"
         },
         {
@@ -26028,7 +25998,7 @@
         },
         {
          "name": "Equipment and Obol Stats",
-         "val": 1569.35,
+         "val": 1619.35,
          "fmt": "raw",
          "children": [
           {
@@ -26369,7 +26339,7 @@
           },
           {
            "name": "Equipment Base LUK",
-           "val": 387,
+           "val": 437,
            "fmt": "raw",
            "children": [
             {
@@ -26395,6 +26365,12 @@
              "val": 65,
              "fmt": "raw",
              "note": "base=65 stone=0"
+            },
+            {
+             "name": "R0S5 EquipmentRings36",
+             "val": 50,
+             "fmt": "raw",
+             "note": "base=50 stone=0"
             },
             {
              "name": "R0S3 EquipmentPendant30",
@@ -26781,7 +26757,7 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 23.7376,
+         "val": 23.8376,
          "fmt": "x",
          "children": [
           {
@@ -26791,7 +26767,7 @@
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 1571.62,
+             "val": 1571.63,
              "fmt": "raw"
             },
             {
@@ -27039,7 +27015,7 @@
                    "children": [
                     {
                      "name": "Unique Sushi Found",
-                     "val": 25,
+                     "val": 26,
                      "fmt": "raw"
                     },
                     {
@@ -27182,7 +27158,7 @@
             },
             {
              "name": "Family Bonus: All Stats",
-             "val": 4.17203,
+             "val": 4.17355,
              "fmt": "raw"
             },
             {
@@ -27224,13 +27200,13 @@
            ]
           },
           {
-           "name": "Combined Item Sources: LUK",
-           "val": 22.703,
+           "name": "Combined Item Sources: ALL STATS",
+           "val": 25.365,
            "fmt": "raw"
           },
           {
-           "name": "Combined Item Sources: ALL STATS",
-           "val": 15.365,
+           "name": "Combined Item Sources: LUK",
+           "val": 22.703,
            "fmt": "raw"
           },
           {
@@ -27271,9 +27247,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.786509,
+         "val": 0.786626,
          "fmt": "raw",
-         "note": "(164317-1000)/(164317+2500)*0.5+0.297"
+         "note": "(166189-1000)/(166189+2500)*0.5+0.297"
         }
        ]
       },
@@ -27295,47 +27271,47 @@
     }
    },
    "damage": {
-    "max": 1.1548e+24,
-    "min": 8.17525e+23,
+    "max": 1.60806e+24,
+    "min": 1.1384e+24,
     "mastery_pct": 70.7936,
     "mastery_cap_pct": 80,
-    "base": 318187,
-    "pct_mult": 2983480,
+    "base": 388841,
+    "pct_mult": 3025800,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.1548e+24,
+     "val": 1.60806e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.1548e+24,
+       "val": 1.60806e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 8.17525e+23,
+       "val": 1.1384e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 1216470000000,
+       "val": 1366750000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 2983480,
+       "val": 3025800,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (AGI)",
-       "val": 992649,
+       "val": 1061450,
        "fmt": "raw",
-       "note": "raw=479007"
+       "note": "raw=512205"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 318187,
+       "val": 388841,
        "fmt": "raw"
       },
       {
@@ -27378,13 +27354,13 @@
    "map_name": "The Clamworks",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 596.515,
+    "total_x": 600.196,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 596.515,
+     "val": 600.196,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
@@ -28034,7 +28010,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2604.93,
+       "val": 2654.56,
        "fmt": "+",
        "children": [
         {
@@ -28924,24 +28900,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 220.824,
+         "val": 221.325,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 38897,
+           "val": 38985,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 308,
+           "val": 309,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 110.412,
+           "val": 110.663,
            "fmt": "raw"
           },
           {
@@ -29111,6 +29087,126 @@
          ]
         },
         {
+         "name": "Stamp: Golden Sixes",
+         "val": 75.6,
+         "fmt": "+",
+         "note": "stamp A38",
+         "children": [
+          {
+           "name": "Stamp Level",
+           "val": 120,
+           "fmt": "raw"
+          },
+          {
+           "name": "Formula Result",
+           "val": 12,
+           "fmt": "raw",
+           "note": "decay(20,80,120)"
+          },
+          {
+           "name": "Exalted ×",
+           "val": 2.52,
+           "fmt": "x",
+           "children": [
+            {
+             "name": "StampDoubler",
+             "val": 152,
+             "fmt": "raw",
+             "children": [
+              {
+               "name": "Base Doubler",
+               "val": 100,
+               "fmt": "raw"
+              },
+              {
+               "name": "Emperor Set",
+               "val": 20,
+               "fmt": "+"
+              },
+              {
+               "name": "Legend: Wowa Woowa",
+               "val": 15,
+               "fmt": "+"
+              },
+              {
+               "name": "Atom: Aluminium - Stamp Supercharger",
+               "val": 9,
+               "fmt": "+"
+              },
+              {
+               "name": "Spelunk[4][3]",
+               "val": 4,
+               "fmt": "+"
+              },
+              {
+               "name": "Compass: Abomination Slayer XVII",
+               "val": 3,
+               "fmt": "+",
+               "children": [
+                {
+                 "name": "Compass Level",
+                 "val": 3,
+                 "fmt": "raw"
+                }
+               ]
+              },
+              {
+               "name": "Sushi: Salt Shaker",
+               "val": 1,
+               "fmt": "+"
+              },
+              {
+               "name": "Pristine: Jellypick",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Event: Plant Evo (×20)",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Palette: Honey Yellow",
+               "val": 0,
+               "fmt": "+",
+               "note": "palette 23",
+               "children": [
+                {
+                 "name": "Palette Level",
+                 "val": 0,
+                 "fmt": "raw"
+                }
+               ]
+              },
+              {
+               "name": "Exotic: Exalted Eldou",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Jelly Reward 50",
+               "val": 0,
+               "fmt": "+"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "name": "Certified Stamp Book ×",
+           "val": 2,
+           "fmt": "x",
+           "note": "Lab node 7"
+          },
+          {
+           "name": "Liquorice Rolle ×",
+           "val": 1.25,
+           "fmt": "x",
+           "note": "Pristine 17"
+          }
+         ]
+        },
+        {
          "name": "Talent: Curse Of Mr Looty Booty",
          "val": 53.2936,
          "fmt": "+",
@@ -29254,132 +29350,6 @@
            "name": "Base Value",
            "val": 29.7059,
            "fmt": "raw"
-          }
-         ]
-        },
-        {
-         "name": "Stamp: Golden Sixes",
-         "val": 26.4706,
-         "fmt": "+",
-         "note": "stamp A38",
-         "children": [
-          {
-           "name": "Stamp Level",
-           "val": 90,
-           "fmt": "raw"
-          },
-          {
-           "name": "Formula Result",
-           "val": 10.5882,
-           "fmt": "raw",
-           "note": "decay(20,80,90)"
-          },
-          {
-           "name": "Certified Stamp Book ×",
-           "val": 2,
-           "fmt": "x",
-           "note": "Lab node 7"
-          },
-          {
-           "name": "Liquorice Rolle ×",
-           "val": 1.25,
-           "fmt": "x",
-           "note": "Pristine 17"
-          },
-          {
-           "name": "Exalted",
-           "val": 0,
-           "fmt": "raw",
-           "note": "inactive",
-           "children": [
-            {
-             "name": "StampDoubler (if exalted)",
-             "val": 152,
-             "fmt": "raw",
-             "children": [
-              {
-               "name": "Base Doubler",
-               "val": 100,
-               "fmt": "raw"
-              },
-              {
-               "name": "Emperor Set",
-               "val": 20,
-               "fmt": "+"
-              },
-              {
-               "name": "Legend: Wowa Woowa",
-               "val": 15,
-               "fmt": "+"
-              },
-              {
-               "name": "Atom: Aluminium - Stamp Supercharger",
-               "val": 9,
-               "fmt": "+"
-              },
-              {
-               "name": "Spelunk[4][3]",
-               "val": 4,
-               "fmt": "+"
-              },
-              {
-               "name": "Compass: Abomination Slayer XVII",
-               "val": 3,
-               "fmt": "+",
-               "children": [
-                {
-                 "name": "Compass Level",
-                 "val": 3,
-                 "fmt": "raw"
-                }
-               ]
-              },
-              {
-               "name": "Sushi: Salt Shaker",
-               "val": 1,
-               "fmt": "+"
-              },
-              {
-               "name": "Pristine: Jellypick",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Event: Plant Evo (×20)",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Palette: Honey Yellow",
-               "val": 0,
-               "fmt": "+",
-               "note": "palette 23",
-               "children": [
-                {
-                 "name": "Palette Level",
-                 "val": 0,
-                 "fmt": "raw"
-                }
-               ]
-              },
-              {
-               "name": "Exotic: Exalted Eldou",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Jelly Reward 50",
-               "val": 0,
-               "fmt": "+"
-              }
-             ]
-            },
-            {
-             "name": "Not exalted (Compass[4] missing key \"_37\")",
-             "val": 0,
-             "fmt": "raw"
-            }
-           ]
           }
          ]
         },
@@ -29572,13 +29542,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 79.4248,
+       "val": 79.9211,
        "fmt": "x",
-       "note": "(1.11 + 7731.9/100 + 1)"
+       "note": "(1.11 + 7781.6/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 7.51044,
+       "val": 7.50986,
        "fmt": "x",
        "children": [
         {
@@ -29893,12 +29863,12 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.18269,
+         "val": 1.1828,
          "fmt": "x",
          "children": [
           {
            "name": "Plunderous Kills",
-           "val": 13978,
+           "val": 14059,
            "fmt": "raw"
           },
           {
@@ -29992,8 +29962,8 @@
            ]
           },
           {
-           "name": "log₁₀(13978)",
-           "val": 4.14544,
+           "name": "log₁₀(14059)",
+           "val": 4.14795,
            "fmt": "raw"
           }
          ]
@@ -30017,7 +29987,7 @@
            "children": [
             {
              "name": "Unique Sushi Found",
-             "val": 25,
+             "val": 26,
              "fmt": "raw"
             },
             {
@@ -31436,7 +31406,7 @@
                    "children": [
                     {
                      "name": "Unique Sushi Found",
-                     "val": 25,
+                     "val": 26,
                      "fmt": "raw"
                     },
                     {
@@ -31579,7 +31549,7 @@
             },
             {
              "name": "Family Bonus: All Stats",
-             "val": 4.17203,
+             "val": 4.17355,
              "fmt": "raw"
             },
             {
@@ -31692,35 +31662,35 @@
     }
    },
    "damage": {
-    "max": 6.07623e+22,
-    "min": 2.90321e+22,
+    "max": 6.16086e+22,
+    "min": 2.94364e+22,
     "mastery_pct": 47.7798,
     "mastery_cap_pct": 80,
     "base": 97040.4,
-    "pct_mult": 1066250,
+    "pct_mult": 1066600,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 6.07623e+22,
+     "val": 6.16086e+22,
      "children": [
       {
        "name": "Max Damage",
-       "val": 6.07623e+22,
+       "val": 6.16086e+22,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 2.90321e+22,
+       "val": 2.94364e+22,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 587252000000,
+       "val": 595235000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 1066250,
+       "val": 1066600,
        "fmt": "x",
        "note": "after softcaps"
       },
@@ -31775,13 +31745,13 @@
    "map_name": "Pirate Upper Deck",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 641.546,
+    "total_x": 645.293,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 641.546,
+     "val": 645.293,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
@@ -32431,7 +32401,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3063.76,
+       "val": 3113.39,
        "fmt": "+",
        "children": [
         {
@@ -33351,7 +33321,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 50979,
+             "val": 106355,
              "fmt": "raw"
             },
             {
@@ -33384,7 +33354,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 34909500,
+             "val": 34919300,
              "fmt": "raw"
             },
             {
@@ -33565,24 +33535,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 220.824,
+         "val": 221.325,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 38897,
+           "val": 38985,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 308,
+           "val": 309,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 110.412,
+           "val": 110.663,
            "fmt": "raw"
           },
           {
@@ -33752,123 +33722,29 @@
          ]
         },
         {
-         "name": "Companion: Santa Snake",
-         "val": 50,
-         "fmt": "+",
-         "children": [
-          {
-           "name": "Bonus",
-           "val": 50,
-           "fmt": "+"
-          },
-          {
-           "name": "Owned",
-           "val": 1,
-           "fmt": "raw"
-          },
-          {
-           "name": "Pet+",
-           "val": 1,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
-         "name": "Post Office: Non Predatory Loot Box",
-         "val": 33.3333,
-         "fmt": "+",
-         "note": "post office 11,0",
-         "children": [
-          {
-           "name": "Points Invested",
-           "val": 400,
-           "fmt": "raw"
-          },
-          {
-           "name": "Formula Result",
-           "val": 33.3333,
-           "fmt": "raw",
-           "note": "decay(50,200,400)"
-          }
-         ]
-        },
-        {
-         "name": "Active Star Signs: Drop Rate",
-         "val": 33.1282,
-         "fmt": "+",
-         "children": [
-          {
-           "name": "Sign 76",
-           "val": 12,
-           "fmt": "raw"
-          },
-          {
-           "name": "Sign 14",
-           "val": 5,
-           "fmt": "raw"
-          },
-          {
-           "name": "Seraph Multi",
-           "val": 1.94872,
-           "fmt": "x"
-          }
-         ]
-        },
-        {
-         "name": "Bubble: Droppin Loads",
-         "val": 29.7059,
-         "fmt": "+",
-         "note": "bubble DROPPIN_LOADS",
-         "children": [
-          {
-           "name": "Bubble Level",
-           "val": 202,
-           "fmt": "raw"
-          },
-          {
-           "name": "Base Value",
-           "val": 29.7059,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Stamp: Golden Sixes",
-         "val": 26.4706,
+         "val": 75.6,
          "fmt": "+",
          "note": "stamp A38",
          "children": [
           {
            "name": "Stamp Level",
-           "val": 90,
+           "val": 120,
            "fmt": "raw"
           },
           {
            "name": "Formula Result",
-           "val": 10.5882,
+           "val": 12,
            "fmt": "raw",
-           "note": "decay(20,80,90)"
+           "note": "decay(20,80,120)"
           },
           {
-           "name": "Certified Stamp Book ×",
-           "val": 2,
+           "name": "Exalted ×",
+           "val": 2.52,
            "fmt": "x",
-           "note": "Lab node 7"
-          },
-          {
-           "name": "Liquorice Rolle ×",
-           "val": 1.25,
-           "fmt": "x",
-           "note": "Pristine 17"
-          },
-          {
-           "name": "Exalted",
-           "val": 0,
-           "fmt": "raw",
-           "note": "inactive",
            "children": [
             {
-             "name": "StampDoubler (if exalted)",
+             "name": "StampDoubler",
              "val": 152,
              "fmt": "raw",
              "children": [
@@ -33948,13 +33824,101 @@
                "fmt": "+"
               }
              ]
-            },
-            {
-             "name": "Not exalted (Compass[4] missing key \"_37\")",
-             "val": 0,
-             "fmt": "raw"
             }
            ]
+          },
+          {
+           "name": "Certified Stamp Book ×",
+           "val": 2,
+           "fmt": "x",
+           "note": "Lab node 7"
+          },
+          {
+           "name": "Liquorice Rolle ×",
+           "val": 1.25,
+           "fmt": "x",
+           "note": "Pristine 17"
+          }
+         ]
+        },
+        {
+         "name": "Companion: Santa Snake",
+         "val": 50,
+         "fmt": "+",
+         "children": [
+          {
+           "name": "Bonus",
+           "val": 50,
+           "fmt": "+"
+          },
+          {
+           "name": "Owned",
+           "val": 1,
+           "fmt": "raw"
+          },
+          {
+           "name": "Pet+",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
+         "name": "Post Office: Non Predatory Loot Box",
+         "val": 33.3333,
+         "fmt": "+",
+         "note": "post office 11,0",
+         "children": [
+          {
+           "name": "Points Invested",
+           "val": 400,
+           "fmt": "raw"
+          },
+          {
+           "name": "Formula Result",
+           "val": 33.3333,
+           "fmt": "raw",
+           "note": "decay(50,200,400)"
+          }
+         ]
+        },
+        {
+         "name": "Active Star Signs: Drop Rate",
+         "val": 33.1282,
+         "fmt": "+",
+         "children": [
+          {
+           "name": "Sign 76",
+           "val": 12,
+           "fmt": "raw"
+          },
+          {
+           "name": "Sign 14",
+           "val": 5,
+           "fmt": "raw"
+          },
+          {
+           "name": "Seraph Multi",
+           "val": 1.94872,
+           "fmt": "x"
+          }
+         ]
+        },
+        {
+         "name": "Bubble: Droppin Loads",
+         "val": 29.7059,
+         "fmt": "+",
+         "note": "bubble DROPPIN_LOADS",
+         "children": [
+          {
+           "name": "Bubble Level",
+           "val": 202,
+           "fmt": "raw"
+          },
+          {
+           "name": "Base Value",
+           "val": 29.7059,
+           "fmt": "raw"
           }
          ]
         },
@@ -34132,13 +34096,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 84.1016,
+       "val": 84.5979,
        "fmt": "x",
-       "note": "(1.10 + 8200.1/100 + 1)"
+       "note": "(1.10 + 8249.8/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 7.62822,
+       "val": 7.62777,
        "fmt": "x",
        "children": [
         {
@@ -34453,12 +34417,12 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.1844,
+         "val": 1.18451,
          "fmt": "x",
          "children": [
           {
            "name": "Plunderous Kills",
-           "val": 13978,
+           "val": 14059,
            "fmt": "raw"
           },
           {
@@ -34569,8 +34533,8 @@
            ]
           },
           {
-           "name": "log₁₀(13978)",
-           "val": 4.14544,
+           "name": "log₁₀(14059)",
+           "val": 4.14795,
            "fmt": "raw"
           }
          ]
@@ -34594,7 +34558,7 @@
            "children": [
             {
              "name": "Unique Sushi Found",
-             "val": 25,
+             "val": 26,
              "fmt": "raw"
             },
             {
@@ -35753,7 +35717,7 @@
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 1608.9,
+             "val": 1608.91,
              "fmt": "raw"
             },
             {
@@ -36001,7 +35965,7 @@
                    "children": [
                     {
                      "name": "Unique Sushi Found",
-                     "val": 25,
+                     "val": 26,
                      "fmt": "raw"
                     },
                     {
@@ -36144,7 +36108,7 @@
             },
             {
              "name": "Family Bonus: All Stats",
-             "val": 4.17203,
+             "val": 4.17355,
              "fmt": "raw"
             },
             {
@@ -36257,35 +36221,35 @@
     }
    },
    "damage": {
-    "max": 7.02353e+23,
-    "min": 4.47271e+23,
+    "max": 7.05707e+23,
+    "min": 4.49407e+23,
     "mastery_pct": 63.6819,
     "mastery_cap_pct": 80,
     "base": 457321,
-    "pct_mult": 2061420,
+    "pct_mult": 2061480,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 7.02353e+23,
+     "val": 7.05707e+23,
      "children": [
       {
        "name": "Max Damage",
-       "val": 7.02353e+23,
+       "val": 7.05707e+23,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 4.47271e+23,
+       "val": 4.49407e+23,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 745018000000,
+       "val": 748556000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 2061420,
+       "val": 2061480,
        "fmt": "x",
        "note": "after softcaps"
       },
@@ -36340,17 +36304,17 @@
    "map_name": "Magma Rivertown",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 594.147,
+    "total_x": 597.934,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 594.147,
+     "val": 597.934,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 5138.78,
+       "val": 5139.38,
        "fmt": "+",
        "children": [
         {
@@ -36373,7 +36337,7 @@
         },
         {
          "name": "Farming: Rank 9",
-         "val": 917.023,
+         "val": 917.619,
          "fmt": "+",
          "note": "farm rank9",
          "children": [
@@ -36389,13 +36353,13 @@
           },
           {
            "name": "Talent: Dank Ranks Bonus",
-           "val": 2.23664,
+           "val": 2.2381,
            "fmt": "x",
-           "note": "decayMulti(2,200,324)",
+           "note": "decayMulti(2,200,325)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 324,
+             "val": 325,
              "fmt": "raw"
             },
             {
@@ -36405,7 +36369,7 @@
             },
             {
              "name": "Bonus Level",
-             "val": 111,
+             "val": 112,
              "fmt": "+"
             },
             {
@@ -36996,7 +36960,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2546.64,
+       "val": 2596.27,
        "fmt": "+",
        "children": [
         {
@@ -37880,24 +37844,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 220.824,
+         "val": 221.325,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 38897,
+           "val": 38985,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 308,
+           "val": 309,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 110.412,
+           "val": 110.663,
            "fmt": "raw"
           },
           {
@@ -38067,123 +38031,29 @@
          ]
         },
         {
-         "name": "Companion: Santa Snake",
-         "val": 50,
-         "fmt": "+",
-         "children": [
-          {
-           "name": "Bonus",
-           "val": 50,
-           "fmt": "+"
-          },
-          {
-           "name": "Owned",
-           "val": 1,
-           "fmt": "raw"
-          },
-          {
-           "name": "Pet+",
-           "val": 1,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
-         "name": "Post Office: Non Predatory Loot Box",
-         "val": 33.3333,
-         "fmt": "+",
-         "note": "post office 11,0",
-         "children": [
-          {
-           "name": "Points Invested",
-           "val": 400,
-           "fmt": "raw"
-          },
-          {
-           "name": "Formula Result",
-           "val": 33.3333,
-           "fmt": "raw",
-           "note": "decay(50,200,400)"
-          }
-         ]
-        },
-        {
-         "name": "Active Star Signs: Drop Rate",
-         "val": 33.1282,
-         "fmt": "+",
-         "children": [
-          {
-           "name": "Sign 76",
-           "val": 12,
-           "fmt": "raw"
-          },
-          {
-           "name": "Sign 14",
-           "val": 5,
-           "fmt": "raw"
-          },
-          {
-           "name": "Seraph Multi",
-           "val": 1.94872,
-           "fmt": "x"
-          }
-         ]
-        },
-        {
-         "name": "Bubble: Droppin Loads",
-         "val": 29.7059,
-         "fmt": "+",
-         "note": "bubble DROPPIN_LOADS",
-         "children": [
-          {
-           "name": "Bubble Level",
-           "val": 202,
-           "fmt": "raw"
-          },
-          {
-           "name": "Base Value",
-           "val": 29.7059,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Stamp: Golden Sixes",
-         "val": 26.4706,
+         "val": 75.6,
          "fmt": "+",
          "note": "stamp A38",
          "children": [
           {
            "name": "Stamp Level",
-           "val": 90,
+           "val": 120,
            "fmt": "raw"
           },
           {
            "name": "Formula Result",
-           "val": 10.5882,
+           "val": 12,
            "fmt": "raw",
-           "note": "decay(20,80,90)"
+           "note": "decay(20,80,120)"
           },
           {
-           "name": "Certified Stamp Book ×",
-           "val": 2,
+           "name": "Exalted ×",
+           "val": 2.52,
            "fmt": "x",
-           "note": "Lab node 7"
-          },
-          {
-           "name": "Liquorice Rolle ×",
-           "val": 1.25,
-           "fmt": "x",
-           "note": "Pristine 17"
-          },
-          {
-           "name": "Exalted",
-           "val": 0,
-           "fmt": "raw",
-           "note": "inactive",
            "children": [
             {
-             "name": "StampDoubler (if exalted)",
+             "name": "StampDoubler",
              "val": 152,
              "fmt": "raw",
              "children": [
@@ -38263,13 +38133,101 @@
                "fmt": "+"
               }
              ]
-            },
-            {
-             "name": "Not exalted (Compass[4] missing key \"_37\")",
-             "val": 0,
-             "fmt": "raw"
             }
            ]
+          },
+          {
+           "name": "Certified Stamp Book ×",
+           "val": 2,
+           "fmt": "x",
+           "note": "Lab node 7"
+          },
+          {
+           "name": "Liquorice Rolle ×",
+           "val": 1.25,
+           "fmt": "x",
+           "note": "Pristine 17"
+          }
+         ]
+        },
+        {
+         "name": "Companion: Santa Snake",
+         "val": 50,
+         "fmt": "+",
+         "children": [
+          {
+           "name": "Bonus",
+           "val": 50,
+           "fmt": "+"
+          },
+          {
+           "name": "Owned",
+           "val": 1,
+           "fmt": "raw"
+          },
+          {
+           "name": "Pet+",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
+         "name": "Post Office: Non Predatory Loot Box",
+         "val": 33.3333,
+         "fmt": "+",
+         "note": "post office 11,0",
+         "children": [
+          {
+           "name": "Points Invested",
+           "val": 400,
+           "fmt": "raw"
+          },
+          {
+           "name": "Formula Result",
+           "val": 33.3333,
+           "fmt": "raw",
+           "note": "decay(50,200,400)"
+          }
+         ]
+        },
+        {
+         "name": "Active Star Signs: Drop Rate",
+         "val": 33.1282,
+         "fmt": "+",
+         "children": [
+          {
+           "name": "Sign 76",
+           "val": 12,
+           "fmt": "raw"
+          },
+          {
+           "name": "Sign 14",
+           "val": 5,
+           "fmt": "raw"
+          },
+          {
+           "name": "Seraph Multi",
+           "val": 1.94872,
+           "fmt": "x"
+          }
+         ]
+        },
+        {
+         "name": "Bubble: Droppin Loads",
+         "val": 29.7059,
+         "fmt": "+",
+         "note": "bubble DROPPIN_LOADS",
+         "children": [
+          {
+           "name": "Bubble Level",
+           "val": 202,
+           "fmt": "raw"
+          },
+          {
+           "name": "Base Value",
+           "val": 29.7059,
+           "fmt": "raw"
           }
          ]
         },
@@ -38466,13 +38424,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 78.9535,
+       "val": 79.4558,
        "fmt": "x",
-       "note": "(1.10 + 7685.4/100 + 1)"
+       "note": "(1.10 + 7735.6/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 7.52528,
+       "val": 7.52536,
        "fmt": "x",
        "children": [
         {
@@ -38787,23 +38745,23 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.18484,
+         "val": 1.18506,
          "fmt": "x",
          "children": [
           {
            "name": "Plunderous Kills",
-           "val": 13978,
+           "val": 14059,
            "fmt": "raw"
           },
           {
            "name": "Talent Value",
-           "val": 4.4589,
+           "val": 4.46154,
            "fmt": "raw",
-           "note": "decay(6,150,434)",
+           "note": "decay(6,150,435)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 434,
+             "val": 435,
              "fmt": "raw"
             },
             {
@@ -38813,7 +38771,7 @@
             },
             {
              "name": "Bonus Levels",
-             "val": 211,
+             "val": 212,
              "fmt": "+",
              "children": [
               {
@@ -38868,7 +38826,7 @@
               },
               {
                "name": "Divinity Minor 2 (Arctis)",
-               "val": 17,
+               "val": 18,
                "fmt": "raw"
               },
               {
@@ -38903,8 +38861,8 @@
            ]
           },
           {
-           "name": "log₁₀(13978)",
-           "val": 4.14544,
+           "name": "log₁₀(14059)",
+           "val": 4.14795,
            "fmt": "raw"
           }
          ]
@@ -38928,7 +38886,7 @@
            "children": [
             {
              "name": "Unique Sushi Found",
-             "val": 25,
+             "val": 26,
              "fmt": "raw"
             },
             {
@@ -39089,12 +39047,12 @@
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.785229,
+       "val": 0.785232,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 146168,
+         "val": 146210,
          "fmt": "full"
         },
         {
@@ -39989,7 +39947,7 @@
         },
         {
          "name": "Flat Base",
-         "val": 1480,
+         "val": 1481,
          "fmt": "raw",
          "children": [
           {
@@ -40019,7 +39977,7 @@
           },
           {
            "name": "Talent: Lucky Clover",
-           "val": 337,
+           "val": 338,
            "fmt": "raw"
           },
           {
@@ -40066,22 +40024,22 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 23.7496,
+         "val": 23.7526,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 2229.1,
+           "val": 2229.4,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 1571.65,
+             "val": 1571.66,
              "fmt": "raw"
             },
             {
              "name": "Farming Rank 19",
-             "val": 458.511,
+             "val": 458.81,
              "fmt": "raw",
              "children": [
               {
@@ -40096,13 +40054,13 @@
               },
               {
                "name": "Talent: Dank Ranks Bonus",
-               "val": 2.23664,
+               "val": 2.2381,
                "fmt": "x",
-               "note": "decayMulti(2,200,324)",
+               "note": "decayMulti(2,200,325)",
                "children": [
                 {
                  "name": "Effective Level",
-                 "val": 324,
+                 "val": 325,
                  "fmt": "raw"
                 },
                 {
@@ -40112,7 +40070,7 @@
                 },
                 {
                  "name": "Bonus Level",
-                 "val": 111,
+                 "val": 112,
                  "fmt": "+"
                 },
                 {
@@ -40324,7 +40282,7 @@
                    "children": [
                     {
                      "name": "Unique Sushi Found",
-                     "val": 25,
+                     "val": 26,
                      "fmt": "raw"
                     },
                     {
@@ -40467,7 +40425,7 @@
             },
             {
              "name": "Family Bonus: All Stats",
-             "val": 4.17203,
+             "val": 4.17355,
              "fmt": "raw"
             },
             {
@@ -40556,9 +40514,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.785229,
+         "val": 0.785232,
          "fmt": "raw",
-         "note": "(146168-1000)/(146168+2500)*0.5+0.297"
+         "note": "(146210-1000)/(146210+2500)*0.5+0.297"
         }
        ]
       },
@@ -40580,47 +40538,47 @@
     }
    },
    "damage": {
-    "max": 7.45758e+22,
-    "min": 3.56321e+22,
+    "max": 7.53035e+22,
+    "min": 3.59799e+22,
     "mastery_pct": 47.7798,
     "mastery_cap_pct": 80,
-    "base": 130712,
-    "pct_mult": 721552,
+    "base": 130741,
+    "pct_mult": 723831,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 7.45758e+22,
+     "val": 7.53035e+22,
      "children": [
       {
        "name": "Max Damage",
-       "val": 7.45758e+22,
+       "val": 7.53035e+22,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 3.56321e+22,
+       "val": 3.59799e+22,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 790706000000,
+       "val": 795733000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (WIS)",
-       "val": 890985,
+       "val": 892352,
        "fmt": "raw",
-       "note": "raw=540225"
+       "note": "raw=541054"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 721552,
+       "val": 723831,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 130712,
+       "val": 130741,
        "fmt": "raw"
       },
       {
@@ -40663,13 +40621,13 @@
    "map_name": "Doodle Reef",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 597.99,
+    "total_x": 601.677,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 597.99,
+     "val": 601.677,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
@@ -41319,7 +41277,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2603.7,
+       "val": 2653.33,
        "fmt": "+",
        "children": [
         {
@@ -42203,24 +42161,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 220.824,
+         "val": 221.325,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 38897,
+           "val": 38985,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 308,
+           "val": 309,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 110.412,
+           "val": 110.663,
            "fmt": "raw"
           },
           {
@@ -42390,6 +42348,126 @@
          ]
         },
         {
+         "name": "Stamp: Golden Sixes",
+         "val": 75.6,
+         "fmt": "+",
+         "note": "stamp A38",
+         "children": [
+          {
+           "name": "Stamp Level",
+           "val": 120,
+           "fmt": "raw"
+          },
+          {
+           "name": "Formula Result",
+           "val": 12,
+           "fmt": "raw",
+           "note": "decay(20,80,120)"
+          },
+          {
+           "name": "Exalted ×",
+           "val": 2.52,
+           "fmt": "x",
+           "children": [
+            {
+             "name": "StampDoubler",
+             "val": 152,
+             "fmt": "raw",
+             "children": [
+              {
+               "name": "Base Doubler",
+               "val": 100,
+               "fmt": "raw"
+              },
+              {
+               "name": "Emperor Set",
+               "val": 20,
+               "fmt": "+"
+              },
+              {
+               "name": "Legend: Wowa Woowa",
+               "val": 15,
+               "fmt": "+"
+              },
+              {
+               "name": "Atom: Aluminium - Stamp Supercharger",
+               "val": 9,
+               "fmt": "+"
+              },
+              {
+               "name": "Spelunk[4][3]",
+               "val": 4,
+               "fmt": "+"
+              },
+              {
+               "name": "Compass: Abomination Slayer XVII",
+               "val": 3,
+               "fmt": "+",
+               "children": [
+                {
+                 "name": "Compass Level",
+                 "val": 3,
+                 "fmt": "raw"
+                }
+               ]
+              },
+              {
+               "name": "Sushi: Salt Shaker",
+               "val": 1,
+               "fmt": "+"
+              },
+              {
+               "name": "Pristine: Jellypick",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Event: Plant Evo (×20)",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Palette: Honey Yellow",
+               "val": 0,
+               "fmt": "+",
+               "note": "palette 23",
+               "children": [
+                {
+                 "name": "Palette Level",
+                 "val": 0,
+                 "fmt": "raw"
+                }
+               ]
+              },
+              {
+               "name": "Exotic: Exalted Eldou",
+               "val": 0,
+               "fmt": "+"
+              },
+              {
+               "name": "Jelly Reward 50",
+               "val": 0,
+               "fmt": "+"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "name": "Certified Stamp Book ×",
+           "val": 2,
+           "fmt": "x",
+           "note": "Lab node 7"
+          },
+          {
+           "name": "Liquorice Rolle ×",
+           "val": 1.25,
+           "fmt": "x",
+           "note": "Pristine 17"
+          }
+         ]
+        },
+        {
          "name": "Talent: Boss Battle Spillover",
          "val": 57.0652,
          "fmt": "+",
@@ -42499,132 +42577,6 @@
            "name": "Base Value",
            "val": 29.7059,
            "fmt": "raw"
-          }
-         ]
-        },
-        {
-         "name": "Stamp: Golden Sixes",
-         "val": 26.4706,
-         "fmt": "+",
-         "note": "stamp A38",
-         "children": [
-          {
-           "name": "Stamp Level",
-           "val": 90,
-           "fmt": "raw"
-          },
-          {
-           "name": "Formula Result",
-           "val": 10.5882,
-           "fmt": "raw",
-           "note": "decay(20,80,90)"
-          },
-          {
-           "name": "Certified Stamp Book ×",
-           "val": 2,
-           "fmt": "x",
-           "note": "Lab node 7"
-          },
-          {
-           "name": "Liquorice Rolle ×",
-           "val": 1.25,
-           "fmt": "x",
-           "note": "Pristine 17"
-          },
-          {
-           "name": "Exalted",
-           "val": 0,
-           "fmt": "raw",
-           "note": "inactive",
-           "children": [
-            {
-             "name": "StampDoubler (if exalted)",
-             "val": 152,
-             "fmt": "raw",
-             "children": [
-              {
-               "name": "Base Doubler",
-               "val": 100,
-               "fmt": "raw"
-              },
-              {
-               "name": "Emperor Set",
-               "val": 20,
-               "fmt": "+"
-              },
-              {
-               "name": "Legend: Wowa Woowa",
-               "val": 15,
-               "fmt": "+"
-              },
-              {
-               "name": "Atom: Aluminium - Stamp Supercharger",
-               "val": 9,
-               "fmt": "+"
-              },
-              {
-               "name": "Spelunk[4][3]",
-               "val": 4,
-               "fmt": "+"
-              },
-              {
-               "name": "Compass: Abomination Slayer XVII",
-               "val": 3,
-               "fmt": "+",
-               "children": [
-                {
-                 "name": "Compass Level",
-                 "val": 3,
-                 "fmt": "raw"
-                }
-               ]
-              },
-              {
-               "name": "Sushi: Salt Shaker",
-               "val": 1,
-               "fmt": "+"
-              },
-              {
-               "name": "Pristine: Jellypick",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Event: Plant Evo (×20)",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Palette: Honey Yellow",
-               "val": 0,
-               "fmt": "+",
-               "note": "palette 23",
-               "children": [
-                {
-                 "name": "Palette Level",
-                 "val": 0,
-                 "fmt": "raw"
-                }
-               ]
-              },
-              {
-               "name": "Exotic: Exalted Eldou",
-               "val": 0,
-               "fmt": "+"
-              },
-              {
-               "name": "Jelly Reward 50",
-               "val": 0,
-               "fmt": "+"
-              }
-             ]
-            },
-            {
-             "name": "Not exalted (Compass[4] missing key \"_37\")",
-             "val": 0,
-             "fmt": "raw"
-            }
-           ]
           }
          ]
         },
@@ -42817,13 +42769,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 79.5014,
+       "val": 79.9977,
        "fmt": "x",
-       "note": "(1.09 + 7740.7/100 + 1)"
+       "note": "(1.09 + 7790.3/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 7.52176,
+       "val": 7.52118,
        "fmt": "x",
        "children": [
         {
@@ -43138,12 +43090,12 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.18451,
+         "val": 1.18462,
          "fmt": "x",
          "children": [
           {
            "name": "Plunderous Kills",
-           "val": 13978,
+           "val": 14059,
            "fmt": "raw"
           },
           {
@@ -43254,8 +43206,8 @@
            ]
           },
           {
-           "name": "log₁₀(13978)",
-           "val": 4.14544,
+           "name": "log₁₀(14059)",
+           "val": 4.14795,
            "fmt": "raw"
           }
          ]
@@ -43279,7 +43231,7 @@
            "children": [
             {
              "name": "Unique Sushi Found",
-             "val": 25,
+             "val": 26,
              "fmt": "raw"
             },
             {
@@ -44438,7 +44390,7 @@
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 909.634,
+             "val": 909.635,
              "fmt": "raw"
             },
             {
@@ -44686,7 +44638,7 @@
                    "children": [
                     {
                      "name": "Unique Sushi Found",
-                     "val": 25,
+                     "val": 26,
                      "fmt": "raw"
                     },
                     {
@@ -44829,7 +44781,7 @@
             },
             {
              "name": "Family Bonus: All Stats",
-             "val": 4.17203,
+             "val": 4.17355,
              "fmt": "raw"
             },
             {
@@ -44942,35 +44894,35 @@
     }
    },
    "damage": {
-    "max": 4.41366e+23,
-    "min": 2.10884e+23,
+    "max": 4.43596e+23,
+    "min": 2.11949e+23,
     "mastery_pct": 47.7798,
     "mastery_cap_pct": 80,
     "base": 347780,
-    "pct_mult": 1754060,
+    "pct_mult": 1754160,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 4.41366e+23,
+     "val": 4.43596e+23,
      "children": [
       {
        "name": "Max Damage",
-       "val": 4.41366e+23,
+       "val": 4.43596e+23,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 2.10884e+23,
+       "val": 2.11949e+23,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 723520000000,
+       "val": 727133000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 1754060,
+       "val": 1754160,
        "fmt": "x",
        "note": "after softcaps"
       },
@@ -45025,13 +44977,13 @@
    "map_name": "The Hole",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 624.703,
+    "total_x": 628.384,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 624.703,
+     "val": 628.384,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
@@ -45681,7 +45633,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3000.89,
+       "val": 3050.52,
        "fmt": "+",
        "children": [
         {
@@ -46577,7 +46529,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 50979,
+             "val": 106355,
              "fmt": "raw"
             },
             {
@@ -46610,7 +46562,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 34909500,
+             "val": 34919300,
              "fmt": "raw"
             },
             {
@@ -46791,24 +46743,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 220.824,
+         "val": 221.325,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 38897,
+           "val": 38985,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 308,
+           "val": 309,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 110.412,
+           "val": 110.663,
            "fmt": "raw"
           },
           {
@@ -46978,123 +46930,29 @@
          ]
         },
         {
-         "name": "Active Star Signs: Drop Rate",
-         "val": 66.2564,
-         "fmt": "+",
-         "children": [
-          {
-           "name": "Sign 76",
-           "val": 12,
-           "fmt": "raw"
-          },
-          {
-           "name": "Sign 14",
-           "val": 5,
-           "fmt": "raw"
-          },
-          {
-           "name": "Seraph Multi",
-           "val": 3.89743,
-           "fmt": "x"
-          }
-         ]
-        },
-        {
-         "name": "Companion: Santa Snake",
-         "val": 50,
-         "fmt": "+",
-         "children": [
-          {
-           "name": "Bonus",
-           "val": 50,
-           "fmt": "+"
-          },
-          {
-           "name": "Owned",
-           "val": 1,
-           "fmt": "raw"
-          },
-          {
-           "name": "Pet+",
-           "val": 1,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
-         "name": "Post Office: Non Predatory Loot Box",
-         "val": 33.3333,
-         "fmt": "+",
-         "note": "post office 11,0",
-         "children": [
-          {
-           "name": "Points Invested",
-           "val": 400,
-           "fmt": "raw"
-          },
-          {
-           "name": "Formula Result",
-           "val": 33.3333,
-           "fmt": "raw",
-           "note": "decay(50,200,400)"
-          }
-         ]
-        },
-        {
-         "name": "Bubble: Droppin Loads",
-         "val": 29.7059,
-         "fmt": "+",
-         "note": "bubble DROPPIN_LOADS",
-         "children": [
-          {
-           "name": "Bubble Level",
-           "val": 202,
-           "fmt": "raw"
-          },
-          {
-           "name": "Base Value",
-           "val": 29.7059,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Stamp: Golden Sixes",
-         "val": 26.4706,
+         "val": 75.6,
          "fmt": "+",
          "note": "stamp A38",
          "children": [
           {
            "name": "Stamp Level",
-           "val": 90,
+           "val": 120,
            "fmt": "raw"
           },
           {
            "name": "Formula Result",
-           "val": 10.5882,
+           "val": 12,
            "fmt": "raw",
-           "note": "decay(20,80,90)"
+           "note": "decay(20,80,120)"
           },
           {
-           "name": "Certified Stamp Book ×",
-           "val": 2,
+           "name": "Exalted ×",
+           "val": 2.52,
            "fmt": "x",
-           "note": "Lab node 7"
-          },
-          {
-           "name": "Liquorice Rolle ×",
-           "val": 1.25,
-           "fmt": "x",
-           "note": "Pristine 17"
-          },
-          {
-           "name": "Exalted",
-           "val": 0,
-           "fmt": "raw",
-           "note": "inactive",
            "children": [
             {
-             "name": "StampDoubler (if exalted)",
+             "name": "StampDoubler",
              "val": 152,
              "fmt": "raw",
              "children": [
@@ -47174,13 +47032,101 @@
                "fmt": "+"
               }
              ]
-            },
-            {
-             "name": "Not exalted (Compass[4] missing key \"_37\")",
-             "val": 0,
-             "fmt": "raw"
             }
            ]
+          },
+          {
+           "name": "Certified Stamp Book ×",
+           "val": 2,
+           "fmt": "x",
+           "note": "Lab node 7"
+          },
+          {
+           "name": "Liquorice Rolle ×",
+           "val": 1.25,
+           "fmt": "x",
+           "note": "Pristine 17"
+          }
+         ]
+        },
+        {
+         "name": "Active Star Signs: Drop Rate",
+         "val": 66.2564,
+         "fmt": "+",
+         "children": [
+          {
+           "name": "Sign 76",
+           "val": 12,
+           "fmt": "raw"
+          },
+          {
+           "name": "Sign 14",
+           "val": 5,
+           "fmt": "raw"
+          },
+          {
+           "name": "Seraph Multi",
+           "val": 3.89743,
+           "fmt": "x"
+          }
+         ]
+        },
+        {
+         "name": "Companion: Santa Snake",
+         "val": 50,
+         "fmt": "+",
+         "children": [
+          {
+           "name": "Bonus",
+           "val": 50,
+           "fmt": "+"
+          },
+          {
+           "name": "Owned",
+           "val": 1,
+           "fmt": "raw"
+          },
+          {
+           "name": "Pet+",
+           "val": 1,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
+         "name": "Post Office: Non Predatory Loot Box",
+         "val": 33.3333,
+         "fmt": "+",
+         "note": "post office 11,0",
+         "children": [
+          {
+           "name": "Points Invested",
+           "val": 400,
+           "fmt": "raw"
+          },
+          {
+           "name": "Formula Result",
+           "val": 33.3333,
+           "fmt": "raw",
+           "note": "decay(50,200,400)"
+          }
+         ]
+        },
+        {
+         "name": "Bubble: Droppin Loads",
+         "val": 29.7059,
+         "fmt": "+",
+         "note": "bubble DROPPIN_LOADS",
+         "children": [
+          {
+           "name": "Bubble Level",
+           "val": 202,
+           "fmt": "raw"
+          },
+          {
+           "name": "Base Value",
+           "val": 29.7059,
+           "fmt": "raw"
           }
          ]
         },
@@ -47374,13 +47320,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 83.3356,
+       "val": 83.8319,
        "fmt": "x",
-       "note": "(1.10 + 8124.0/100 + 1)"
+       "note": "(1.10 + 8173.6/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 7.49624,
+       "val": 7.49576,
        "fmt": "x",
        "children": [
         {
@@ -47695,12 +47641,12 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.18198,
+         "val": 1.18209,
          "fmt": "x",
          "children": [
           {
            "name": "Plunderous Kills",
-           "val": 13978,
+           "val": 14059,
            "fmt": "raw"
           },
           {
@@ -47794,8 +47740,8 @@
            ]
           },
           {
-           "name": "log₁₀(13978)",
-           "val": 4.14544,
+           "name": "log₁₀(14059)",
+           "val": 4.14795,
            "fmt": "raw"
           }
          ]
@@ -47819,7 +47765,7 @@
            "children": [
             {
              "name": "Unique Sushi Found",
-             "val": 25,
+             "val": 26,
              "fmt": "raw"
             },
             {
@@ -48979,7 +48925,7 @@
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 893.724,
+             "val": 893.725,
              "fmt": "raw"
             },
             {
@@ -49227,7 +49173,7 @@
                    "children": [
                     {
                      "name": "Unique Sushi Found",
-                     "val": 25,
+                     "val": 26,
                      "fmt": "raw"
                     },
                     {
@@ -49370,7 +49316,7 @@
             },
             {
              "name": "Family Bonus: All Stats",
-             "val": 4.17203,
+             "val": 4.17355,
              "fmt": "raw"
             },
             {
@@ -49483,35 +49429,35 @@
     }
    },
    "damage": {
-    "max": 1.62691e+22,
-    "min": 7.77333e+21,
+    "max": 1.6514e+22,
+    "min": 7.89037e+21,
     "mastery_pct": 47.7798,
     "mastery_cap_pct": 80,
     "base": 83440.7,
-    "pct_mult": 541313,
+    "pct_mult": 541314,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.62691e+22,
+     "val": 1.6514e+22,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.62691e+22,
+       "val": 1.6514e+22,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 7.77333e+21,
+       "val": 7.89037e+21,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 360194000000,
+       "val": 365617000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 541313,
+       "val": 541314,
        "fmt": "x",
        "note": "after softcaps"
       },

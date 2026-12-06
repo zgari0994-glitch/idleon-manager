@@ -1,19 +1,19 @@
 {
  "account": "zack",
- "snapshot": "20261205T1917",
- "save_utc": "2026-12-05T19:17:56.343000+00:00",
+ "snapshot": "20261206T0346",
+ "save_utc": "2026-12-06T03:46:39.659000+00:00",
  "corgan_commit": "17adcff64e3e2422cb865a38a61555d13921651f",
  "corgan_fallback": false,
- "ran_utc": "2026-12-05T19:24:54.885Z",
+ "ran_utc": "2026-12-06T03:52:53.546Z",
  "unlocked": true,
  "partial": false,
- "seconds": 1.239,
- "points": 6568320000,
+ "seconds": 1.746,
+ "points": 10563400000,
  "rank": 14,
- "total_levels": 2397,
+ "total_levels": 2435,
  "singularity_unlocked": true,
- "claim_point_rate_hr": 215510000,
- "claim_exp_rate_hr": 698418,
+ "claim_point_rate_hr": 6034290000,
+ "claim_exp_rate_hr": 698626,
  "parked_rates": [
   {
    "ci": 0,
@@ -34,7 +34,7 @@
   {
    "ci": 2,
    "name": "Autisticles",
-   "activity": "w7b3",
+   "activity": "w5b3",
    "style": 5,
    "points_hr": 0,
    "exp_hr": 201856
@@ -42,7 +42,7 @@
   {
    "ci": 3,
    "name": "Autistastic",
-   "activity": "w7b6",
+   "activity": "w5a3",
    "style": 5,
    "points_hr": 0,
    "exp_hr": 201972
@@ -58,7 +58,7 @@
   {
    "ci": 5,
    "name": "Autistacular",
-   "activity": "w4b5",
+   "activity": "w7a12",
    "style": 5,
    "points_hr": 0,
    "exp_hr": 201895
@@ -84,8 +84,8 @@
    "name": "Autistronaut",
    "activity": "Divinity",
    "style": 7,
-   "points_hr": 215510000,
-   "exp_hr": 698418
+   "points_hr": 6034290000,
+   "exp_hr": 698626
   },
   {
    "ci": 9,
@@ -98,17 +98,17 @@
   {
    "ci": 10,
    "name": "Autistachio",
-   "activity": "Wisdom_Monument",
+   "activity": "Bravery_Monument",
    "style": 1,
-   "points_hr": 28734700,
+   "points_hr": 804572000,
    "exp_hr": 134916
   }
  ],
- "spirals_now": 208,
+ "spirals_now": 3,
  "reserve": {
   "available": true,
-  "points": 6337320000,
-  "spirals": 208
+  "points": 178134000,
+  "spirals": 3
  },
  "upgrades": [
   {
@@ -119,7 +119,7 @@
    "level": 40,
    "cost": 452593000,
    "unlocked": true,
-   "safe": false,
+   "safe": true,
    "claim_point_gain_pct": 0,
    "claim_exp_gain_pct": 2,
    "class_factor_gain_pct": 0,
@@ -139,7 +139,7 @@
      "name": "Autistronaut",
      "points_gain_hr": 0,
      "points_gain_pct": 0,
-     "exp_gain_hr": 13968.4,
+     "exp_gain_hr": 13972.5,
      "exp_gain_pct": 2
     },
     "per_char": [
@@ -212,7 +212,7 @@
       "name": "Autistronaut",
       "points_gain_hr": 0,
       "points_gain_pct": 0,
-      "exp_gain_hr": 13968.4,
+      "exp_gain_hr": 13972.5,
       "exp_gain_pct": 2
      },
      {
@@ -365,7 +365,7 @@
    "level": 1,
    "cost": 396000000,
    "unlocked": true,
-   "safe": false,
+   "safe": true,
    "claim_point_gain_pct": 0,
    "claim_exp_gain_pct": 0,
    "class_factor_gain_pct": 2.86,
@@ -488,9 +488,9 @@
    "level": 0,
    "cost": 2160000000,
    "unlocked": true,
-   "safe": false,
+   "safe": true,
    "claim_point_gain_pct": 0,
-   "claim_exp_gain_pct": 0.03,
+   "claim_exp_gain_pct": 0,
    "class_factor_gain_pct": 0,
    "effect_before": 0,
    "effect_after": 1,
@@ -504,11 +504,11 @@
      "exp_gain_pct": 0.02
     },
     "best_exp": {
-     "ci": 8,
-     "name": "Autistronaut",
+     "ci": 1,
+     "name": "Autistocat",
      "points_gain_hr": 0,
-     "points_gain_pct": 0,
-     "exp_gain_hr": 208.468,
+     "points_gain_pct": null,
+     "exp_gain_hr": 63.1663,
      "exp_gain_pct": 0.03
     },
     "per_char": [
@@ -565,8 +565,8 @@
       "name": "Autistotle",
       "points_gain_hr": 0,
       "points_gain_pct": null,
-      "exp_gain_hr": 0,
-      "exp_gain_pct": 0
+      "exp_gain_hr": 41.1023,
+      "exp_gain_pct": 0.02
      },
      {
       "ci": 7,
@@ -581,8 +581,8 @@
       "name": "Autistronaut",
       "points_gain_hr": 0,
       "points_gain_pct": 0,
-      "exp_gain_hr": 208.468,
-      "exp_gain_pct": 0.03
+      "exp_gain_hr": 0,
+      "exp_gain_pct": 0
      },
      {
       "ci": 9,
@@ -621,7 +621,7 @@
     "best_points": {
      "ci": 8,
      "name": "Autistronaut",
-     "points_gain_hr": 163788000,
+     "points_gain_hr": 4586060000,
      "points_gain_pct": 76,
      "exp_gain_hr": 0,
      "exp_gain_pct": 0
@@ -702,7 +702,7 @@
      {
       "ci": 8,
       "name": "Autistronaut",
-      "points_gain_hr": 163788000,
+      "points_gain_hr": 4586060000,
       "points_gain_pct": 76,
       "exp_gain_hr": 0,
       "exp_gain_pct": 0
@@ -718,7 +718,7 @@
      {
       "ci": 10,
       "name": "Autistachio",
-      "points_gain_hr": 21838400,
+      "points_gain_hr": 611475000,
       "points_gain_pct": 76,
       "exp_gain_hr": 0,
       "exp_gain_pct": 0
@@ -854,22 +854,22 @@
    "index": 6,
    "name": "Spiral: Transmute Unlock",
    "currency": "spirals",
-   "level": 0,
-   "cost": 1,
+   "level": 27,
+   "cost": 27.1093,
    "unlocked": true,
    "safe": null,
-   "claim_point_gain_pct": 100,
+   "claim_point_gain_pct": 3.57,
    "claim_exp_gain_pct": 0,
    "class_factor_gain_pct": null,
-   "effect_before": 0,
-   "effect_after": 100,
-   "affordable": true,
+   "effect_before": 2700,
+   "effect_after": 2800,
+   "affordable": false,
    "if_parked": {
     "best_points": {
      "ci": 8,
      "name": "Autistronaut",
      "points_gain_hr": 215510000,
-     "points_gain_pct": 100,
+     "points_gain_pct": 3.57,
      "exp_gain_hr": 0,
      "exp_gain_pct": 0
     },
@@ -950,7 +950,7 @@
       "ci": 8,
       "name": "Autistronaut",
       "points_gain_hr": 215510000,
-      "points_gain_pct": 100,
+      "points_gain_pct": 3.57,
       "exp_gain_hr": 0,
       "exp_gain_pct": 0
      },
@@ -966,7 +966,7 @@
       "ci": 10,
       "name": "Autistachio",
       "points_gain_hr": 28734700,
-      "points_gain_pct": 100,
+      "points_gain_pct": 3.57,
       "exp_gain_hr": 0,
       "exp_gain_pct": 0
      }
@@ -1067,7 +1067,7 @@
   "level": 14,
   "cost": 28294800000,
   "unlocked": true,
-  "safe": false,
+  "safe": true,
   "claim_point_gain_pct": 14.25,
   "claim_exp_gain_pct": 0.11,
   "class_factor_gain_pct": 0.77,
@@ -1079,31 +1079,32 @@
    "target": 15,
    "paidEstimate": 37434700000,
    "expectedSpend": 28294800000,
-   "expectedAttempts": 3.36397,
+   "expectedAttempts": 2.57598,
    "stages": [
     {
      "rank": 14,
      "paidEstimate": 37434700000,
-     "expectedAttempts": 3.36397
+     "expectedAttempts": 2.57598
     }
    ]
   },
   "offers": [
    {
     "slot": 0,
-    "tier": 0,
-    "cost": 374347000,
-    "chance": 0.01,
-    "affordable": false,
+    "tier": 1,
+    "cost": 1871730000,
+    "chance": 0.05,
+    "affordable": true,
     "expectedPaidToSuccess": 37434700000,
-    "paidRemaining": null,
-    "paidSpirals": null
+    "paidRemaining": 8691630000,
+    "paidSpirals": 3,
+    "recommended": true
    },
    {
     "slot": 1,
-    "tier": 3,
-    "cost": 9358670000,
-    "chance": 0.25,
+    "tier": 4,
+    "cost": 18717300000,
+    "chance": 0.5,
     "affordable": false,
     "expectedPaidToSuccess": 37434700000,
     "paidRemaining": null,
@@ -1163,8 +1164,8 @@
   {
    "ci": 8,
    "name": "Autistronaut",
-   "points_hr": 215510000,
-   "exp_hr": 698418
+   "points_hr": 6034290000,
+   "exp_hr": 698626
   },
   {
    "ci": 9,
@@ -1175,7 +1176,7 @@
   {
    "ci": 10,
    "name": "Autistachio",
-   "points_hr": 28734700,
+   "points_hr": 804572000,
    "exp_hr": 134916
   }
  ],
