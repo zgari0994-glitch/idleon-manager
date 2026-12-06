@@ -3,10 +3,10 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 91, 2026-12-05 (Zack typed "Thread 84"; 84 already used, logged as 91). Runner head 6b88cfa, corgan head 17adcff. Latest save 20261205T1917.
-- Done: item 54 Lab part (existing model/lab.py, no build).
-- Half done: item 54 batch pass, needs one live pull from Zack (PLAN 2.10: no pulls unless he says pull).
-- Next: queue item 54 batch pass on the next pull.
+Thread 92, 2026-12-06 (Zack typed "Thread 85"; 85 already used, logged as 92). Latest save 20261206T0346 (live). Runner cogs run 47605236094 green, 47m37s.
+- Done: item 54 batch pass runs part (all steps green, 33 results files, 30 stamped on 0346).
+- Half done: item 54 rest (upgrade-engine output + skill-exp/Alchemy descriptor error not checked yet).
+- Next: queue item 54 rest, then 55, 56.
 - Open [?]: none. Tabled: brother Research guard.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
@@ -66,7 +66,9 @@ One numbered list, each item DONE or TODO. Every thread takes the first TODO, wo
 51. DONE (T88-89, runner 340c342): Cards (run-cards.mjs, in the pull after AFK; per unmaxed card: stars, cards to next star (Toolbox account.cards), base chance (Toolbox monsterDrops card row, joined by Cards+cardIndex), every character that can AFK it ranked by expected cards/hr from corgan's own AFK run (his drop tables x drop rate x card multi x reward kills; this replaced the hand join), hours to next star; card multi per char beside it; no pick). His save 20261205T1917: 275 cards, 51 maxed, 66 AFK-able, 158 no AFK source (bosses, resources, dungeons, events, unreached W7 maps; 35 have no Toolbox drop row), 9 name quirks (Spelunking/Bug aliases). Card multi ~10.2x (Naut 8.0x). Fastest: Tyson, Cheese Nub, Biggole Wurm, Sand Giant, Moonmoon all under 10 min on Tastic. Equip side = stat engine. <1s.
 52. DONE (T87, runner b9cfb5d): Summoning battles (swap adapter summoning_battles in run-upgrades.mjs: each unbeaten battle's win pushed alone into his summonData[1], every descriptor re-scored, popped; list/difficulty/bonus from Toolbox allBattles, next_in_colour flag, army damage/health + endless beside; no battle sim exists in Toolbox or corgan, so no win odds). His save: 198 wins, all colours done except Teal (W7) 9 of 18, endless 100, 0 mismatches. Movers: Maple and her Nostalgic Spearfish (next Teal, difficulty 400) damage ~+21-45% per character, Lazlo and his Killer Kelpos same, Kai and his Bluesteel Koi ~+17%; 6 battles no stat effect (artifact find, crop evo, farming EXP, cooking speed, gaming bits). ~22s alone. In the pull.
 53. DONE (T90, runner 6b88cfa): Traps (run-traps.mjs, in the pull after cards; corgan trapping.js as his prisma evaluator calls it: per character with a trap box, every critter x every box duration his set allows, new placement collected with Collect All, Compounder days reset to 0; ranked by critters/hr, EXP/hr, shiny/hr, best per duration; each critter's best option kept; saved traps (raw key PldTraps_) beside it; no pick). His save 20261205T1917: 11/11 chars scored, 3,872 options, 0 errors; all 88 saved traps mid-run (~34h left on 40h boxes). Top critters/hr = Froge 20 min Royal Traps on all 11, top EXP/hr = Tuttle 8h; ~40s, ~140 KB.
-54. HALF (T91): Lab DONE, no new build: already tracked by model/lab.py (Cat block: bonuses/jewels on, souped up, chip rotation), Zack: no help needed. TODO: batch pass on one pull for everything built since item 14 (items 15-53 + local descriptor error skill-exp/Alchemy), waiting on Zack's live pull.
+54. HALF (T91): Lab DONE, no new build: already tracked by model/lab.py (Cat block: bonuses/jewels on, souped up, chip rotation), Zack: no help needed. TODO: batch pass on one pull for everything built since item 14 (items 15-53 + local descriptor error skill-exp/Alchemy), waiting on Zack's live pull. T92 runs part DONE on live 20261206T0346: chain green 47m37s (was 31m22s), all 33 results files written; known rows only (Cglunko Cove locked, Prisma "bubble is not Prisma-ed"). Still TODO: check upgrade-engine output (items 17-45, 49, 52) and the skill-exp/Alchemy descriptor error on this save.
+55. TODO (T92): deathnote.json, printer.json, refinery.json carry ran_utc but no save_utc, so PLAN 5.2 (show only when matching latest save) can't check them. Add save_utc in run-deathnote/run-printer/run-refinery.
+56. TODO (T92): chain time 47m37s vs 60 min job limit. Prisma 15m10s (was ~8m), upgrade-order engine 15m (was ~7m). Find why both doubled; keep the chain under the limit (PLAN pull budget: tell Zack before adding >5 min).
 
 ## How to build
 - Lean startup (usage, A: Zack T56): read PLAN.md + this file only. No memory reads, no project_search. Clone only the repos the item needs (adapters: manager + runner + corgan at state/last-good.txt).
