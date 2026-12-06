@@ -249,3 +249,4 @@ Full dated history of Zack's IdleOn decisions, copied verbatim from Claude's mem
 
 - 2026-12-05 Thread 75: queue item 40 Gaming adapter DONE (runner a4f056a): superbits (bits, gain/cost) + palette colours (RNG harvest, cost null); 0 Toolbox mismatches; ~40s in the pull.
 - 2026-12-05 (Thread 76): Queue 41 Summoning upgrades adapter DONE (runner 16bea98). summonData[0] +1 re-scored; cost null (no next-cost source), essence owned beside it. 56 open / 26 maxed / 0 mismatches; only Whims of the Tide moves a stat (damage). In the pull.
+- 2026-12-05 (Thread 77): Queue 42 Islands adapter DONE (runner 8fc1125). Trash/Rando/Shimmer shop levels + Fractal hour thresholds from olaData (Toolbox OPT names), Toolbox costs beside it, cost null (mixed currencies). 21 rows / 6 maxed / 0 mismatches; Shimmer rows move stats. In the pull.
