@@ -13,6 +13,7 @@ on:
   workflow_dispatch:
     inputs:
       source: {description: 'paste = last phone upload, live = read the cloud save directly', type: choice, options: [paste, live], default: paste}
+      systems: {description: 'force these runner systems on this pull (comma list or all); blank = only what is due', default: ''}
 permissions:
   contents: write
 concurrency:
@@ -121,9 +122,17 @@ jobs:
 
       - name: Ping private cog runner
         continue-on-error: true
-        env: {T: "${{ secrets.RUNNER_DISPATCH_TOKEN }}"}
+        # T97 queue 57: every pull pings; the runner's due.py decides what runs (daily / weekly / forced). systems = zack.html
+        # tick-boxes (systems= line in live-request.txt, live requests only) or the dispatch input; blank on a normal pull.
+        env:
+          T: ${{ secrets.RUNNER_DISPATCH_TOKEN }}
+          IN_SYS: ${{ inputs.systems }}
+          LIVE_REQ: ${{ github.event.head_commit.message == 'zack live request' }}
         run: |
-          curl -fsS -X POST -H "Authorization: Bearer $T" -H "Accept: application/vnd.github+json" https://api.github.com/repos/zgari0994-glitch/idleon-runner/dispatches -d "{\"event_type\":\"cogs\",\"client_payload\":{\"account\":\"zack\",\"sha\":\"$(git rev-parse HEAD)\"}}" && echo "Cog runner pinged (zack)" >> "$GITHUB_STEP_SUMMARY"
+          SYS="$IN_SYS"
+          [ -z "$SYS" ] && [ "$LIVE_REQ" = true ] && SYS=$(sed -n 's/^systems=//p' inbox/zack/live-request.txt 2>/dev/null | head -1)
+          SYS=$(printf %s "$SYS" | tr -cd 'a-z,')
+          curl -fsS -X POST -H "Authorization: Bearer $T" -H "Accept: application/vnd.github+json" https://api.github.com/repos/zgari0994-glitch/idleon-runner/dispatches -d "{\"event_type\":\"cogs\",\"client_payload\":{\"account\":\"zack\",\"sha\":\"$(git rev-parse HEAD)\",\"systems\":\"$SYS\"}}" && echo "Cog runner pinged (zack, forced: ${SYS:-none})" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Fail loudly if the cards page did not publish
         if: steps.publish.outcome != 'success'

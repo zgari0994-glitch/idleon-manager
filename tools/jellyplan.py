@@ -3,6 +3,7 @@ Objectives as corgan ships them (Zack, Thread 7): planJellyUpgradePurchases 'cle
 Guard only: layout gain under the worth-it bar (model/cogbar.py WORTH_IT_PCT) says 'fine, no changes'."""
 import json, pathlib, sys
 R = pathlib.Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(R / 'tools'))
 sys.path.insert(0, str(R / 'model'))
 
 
@@ -16,12 +17,12 @@ def mv(m):
     return m if isinstance(m, str) else json.dumps(m, separators=(',', ':'))
 
 
-def text(root=R):
+def _text(root=R):
     save = (root / 'snapshots' / 'LATEST').read_text().strip()
     f = root / 'results' / 'corgan' / 'jelly.json'
     j = json.loads(f.read_text()) if f.exists() else {}
-    if j.get('snapshot') != save:
-        return f'Jelly plan: pending (corgan runner has not finished for save {save})'
+    if not j.get('snapshot'):
+        return 'Jelly plan: pending (no results yet)'
     if j.get('unlocked') is False:
         return 'Jelly: not unlocked'
     from cogbar import WORTH_IT_PCT
@@ -42,5 +43,9 @@ def text(root=R):
     out += [f"    {s['step']}. {s['name']}: {num(s['cost'])}" for s in j.get('next_steps') or []] or [f"    (none from corgan; stopReason {p.get('stopReason')})"]
     return '\n'.join(out)
 
+
+def text(root=R):
+    import resultage
+    return resultage.wrap(_text(root), root, 'jelly.json')
 
 if __name__ == '__main__': print(text())

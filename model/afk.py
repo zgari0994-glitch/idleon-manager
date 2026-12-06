@@ -195,15 +195,16 @@ def coralkid_finish(root=None):
     save = (R / 'snapshots' / 'LATEST').read_text().strip()
     f = R / 'results' / 'corgan' / 'coralkid.json'
     j = json.loads(f.read_text()) if f.exists() else {}
-    if j.get('snapshot') != save: return (f'Coral Kid finish: pending (corgan runner has not finished for save {save})', False, False)
-    if j.get('error'): return (f"Coral Kid finish: corgan error on this save ({j['error'][:60]})", False, False)
-    if j.get('unlocked') is False: return ('Coral Kid not unlocked', False, False)
+    if not j.get('snapshot'): return ('Coral Kid finish: pending (no results yet)', False, False)
+    import resultage; _old = resultage.note(j['snapshot'], save)  # T97 PLAN 5.2: older result shown with its age
+    if j.get('error'): return ((f"Coral Kid finish: corgan error on this save ({j['error'][:60]})") + _old, False, False)
+    if j.get('unlocked') is False: return (('Coral Kid not unlocked') + _old, False, False)
     best, key = CK.best_task(j)
-    if best: return (CK.buy_line(best) + " on Bish's card", True, True)
+    if best: return ((CK.buy_line(best) + " on Bish's card") + _old, True, True)
     rows = [u for u in j.get('upgrades') or [] if u.get('unlocked') and u['currency'] == 'points' and u.get('cost')]
-    if not rows: return ('corgan: no points upgrade open (bank for God Rank)', False, True)
+    if not rows: return (('corgan: no points upgrade open (bank for God Rank)') + _old, False, True)
     t = max(rows, key=key); pts = j.get('points') or 0
-    return (f"bank for {t['name']} lv {t['level'] + 1}: {CK.num(pts)} / {CK.num(t['cost'])} pts ({pts / t['cost']:.0%}, corgan not SAFE yet)", False, True)
+    return ((f"bank for {t['name']} lv {t['level'] + 1}: {CK.num(pts)} / {CK.num(t['cost'])} pts ({pts / t['cost']:.0%}, corgan not SAFE yet)") + _old, False, True)
 
 
 def skill_ranks(name):

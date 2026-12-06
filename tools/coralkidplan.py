@@ -5,6 +5,7 @@ Shows his numbers as-is: banked points, rank-up odds, each upgrade's cost, effec
 divinityActivity = 1), spiral upgrades shown only when his transmute spiral count covers the cost."""
 import json, pathlib
 R = pathlib.Path(__file__).resolve().parents[1]
+import sys; sys.path.insert(0, str(R / 'tools'))
 
 
 # Thread 19: runner label map (private) had wrong names for #0, #6, #10, #11. Label by index, but only when the
@@ -71,12 +72,12 @@ def best_task(j):
     return max(rows, key=key, default=None), key
 
 
-def text(root=R):
+def _text(root=R):
     save = (root / 'snapshots' / 'LATEST').read_text().strip()
     f = root / 'results' / 'corgan' / 'coralkid.json'
     j = json.loads(f.read_text()) if f.exists() else {}
-    if j.get('snapshot') != save:
-        return f'Coral Kid plan: pending (corgan runner has not finished for save {save})'
+    if not j.get('snapshot'):
+        return 'Coral Kid plan: pending (no results yet)'
     if j.get('error'):
         return f"Coral Kid plan: corgan error on this save ({j['error']})"
     if j.get('unlocked') is False:
@@ -106,5 +107,9 @@ def text(root=R):
     if locked: out.append(f"- Still locked: {', '.join(locked)} (total levels {j.get('total_levels')})")
     return '\n'.join(out)
 
+
+def text(root=R):
+    import resultage
+    return resultage.wrap(_text(root), root, 'coralkid.json')
 
 if __name__ == '__main__': print(text())

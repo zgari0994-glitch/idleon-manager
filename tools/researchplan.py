@@ -4,6 +4,7 @@ Guard only: gain under the worth-it bar (model/cogbar.py WORTH_IT_PCT) says 'fin
 Gain = his hour-0 re-optimized Research EXP/hr vs the save's current EXP/hr (both his numbers)."""
 import json, pathlib, sys
 R = pathlib.Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(R / 'tools'))
 sys.path.insert(0, str(R / 'model'))
 
 
@@ -17,12 +18,12 @@ def mv(m):
     return m if isinstance(m, str) else json.dumps(m, separators=(',', ':'))
 
 
-def text(root=R):
+def _text(root=R):
     save = (root / 'snapshots' / 'LATEST').read_text().strip()
     f = root / 'results' / 'corgan' / 'research.json'
     j = json.loads(f.read_text()) if f.exists() else {}
-    if j.get('snapshot') != save:
-        return f'Research plan: pending (corgan runner has not finished for save {save})'
+    if not j.get('snapshot'):
+        return 'Research plan: pending (no results yet)'
     if j.get('unlocked') is False:
         return 'Research: not unlocked'
     if j.get('error'):
@@ -42,5 +43,9 @@ def text(root=R):
     if sm: out += ['- Shape moves:'] + [f"    shape {m['shape']}: ({m['from']['x']:.0f},{m['from']['y']:.0f}) -> ({m['to']['x']:.0f},{m['to']['y']:.0f}) rot {m['to'].get('rot', 0)}" if m.get('from') else f"    shape {m['shape']}: place at ({m['to']['x']:.0f},{m['to']['y']:.0f}) rot {m['to'].get('rot', 0)}" for m in sm]
     return '\n'.join(out)
 
+
+def text(root=R):
+    import resultage
+    return resultage.wrap(_text(root), root, 'research.json')
 
 if __name__ == '__main__': print(text())

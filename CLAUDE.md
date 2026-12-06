@@ -18,6 +18,7 @@ Built in zack-pull by model/checklist.py. GLOBAL section = jobs anyone can do (t
 - Repo blocked? Read ONLY https://idleon-brother.pages.dev/cards.html and give its save age. Never answer from Project docs (legacy, weeks old).
 - Bigger work: ask Zack first with a call estimate. Answer follow-ups from what's loaded. Recommend a fresh thread at ~15 calls or 20 turns.
 - Never pull or re-run the pipeline unless Zack says "pull" or "after work". No scheduled tasks.
+- "update <system>" (PLAN 5.7, T97) = rerun that runner system on the latest save, no pull, 1 call: `gh workflow run cogs.yml -R zgari0994-glitch/idleon-runner -f account=zack -f systems=<x>` (comma list or all; names in idleon-runner due.py ALL). Results show their save and age (PLAN 5.2), never pending for age.
 
 ## Data
 - Pull = Live pull button on idleon-brother.pages.dev/zack.html (default): zack-pull reads the cloud save + real votes straight from Firebase (tools/fetch_live.py, read-only) -> snapshot + cards page. Fallback: paste Toolbox Copy raw data on the same page. Run goes red if the cards page didn't publish. PC pull thread is last resort (docs/pipeline.md).

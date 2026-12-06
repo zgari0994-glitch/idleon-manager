@@ -3,16 +3,19 @@ Raw output: every goal corgan runs, own numbers, no pick. Guard: a goal under th
 import json, pathlib, sys
 R = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(R / 'model'))
+sys.path.insert(0, str(R / 'tools'))
 
 
 def text():
     save = (R / 'snapshots' / 'LATEST').read_text().strip()
     f = R / 'results' / 'corgan' / 'cogs.json'
     j = json.loads(f.read_text()) if f.exists() else {}
-    if j.get('snapshot') != save:
-        return f'Cog plan: pending (corgan runner has not finished for save {save})'
+    if not j.get('snapshot'):
+        return 'Cog plan: pending (no results yet)'
+    from resultage import note
+    old = note(j['snapshot'], save)
     from cogbar import gain, WORTH_IT_PCT
-    out = [f"Cog board (corgan {j['corgan_commit'][:7]}{', FALLBACK commit' if j.get('corgan_fallback') else ''}, save {save}, best of {j.get('runs', 1)} runs, worth-it bar {WORTH_IT_PCT}% per goal):"]
+    out = [f"Cog board (corgan {j['corgan_commit'][:7]}{', FALLBACK commit' if j.get('corgan_fallback') else ''}, save {j['snapshot']}{old}, best of {j.get('runs', 1)} runs, worth-it bar {WORTH_IT_PCT}% per goal):"]
     if any('error' in r for r in j['goals'].values()):  # Thread 9: crash inside corgan's optimizer (brother board), reported to corgan later
         return 'Cog plan: corgan error on this board'
     for g, r in j['goals'].items():
