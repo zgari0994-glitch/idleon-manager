@@ -3,10 +3,10 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 72, 2026-12-05. Runner head 021dd8c, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
-- Done: queue item 37 (Legend Talents, ~18s), in the pull. Engine ~7.5 min alone (OK per Zack T69).
-- Half done: none. Setup note: runner is private, clone it after add_repo (git clone --depth 1), not gh repo clone (GraphQL blocked).
-- Next: queue item 38, Emperor adapter (goes straight into the pull).
+Thread 73, 2026-12-05. Runner head 394ef48, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
+- Done: queue item 38 (Emperor, ~22s), in the pull. Engine ~7.9 min alone.
+- Half done: none. Setup note: runner is private, clone it after add_repo (git clone --depth 1), not gh repo clone (GraphQL blocked). Snapshot path = snapshots/<contents of snapshots/LATEST>.
+- Next: queue item 39, Beanstalk adapter (goes straight into the pull).
 - Open [?]: none. Tabled: brother Research guard.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
@@ -50,7 +50,7 @@ One numbered list, each item DONE or TODO. Every thread takes the first TODO, wo
 35. DONE (T71, runner 679948d): Menagerie (account-wide; his menagerieData[3] boost +1, [2] unowned unlock 0->1; Toolbox Lumi cost, gain per Lumi; locked = rank / not visible). His save: rank 7, 11.2k Lumi, ~307/hr; 6 boost rows, all 7 visible unlocks owned, 37 locked, 0 mismatches; 0 rows move a stat (cost list). ~7s. In the pull.
 36. DONE (T71, runner 55ab9f1): Zenith Market (account-wide; his spelunkData[45][i] +1, max = ZenithMarket[i][3]; Toolbox next cost in clusters, gain per cluster; no unlock gate in Toolbox rows, all listed = my read). His save: 11 clusters, 12 rows, 0 maxed, 0 mismatches; TRUE ZEN (coins ~+1%, class EXP ~+0.05%) and SUPER DUPERS (drop rate ~+0.01%) move stats, 8 no stat effect; TRUE ZEN (10) + LAMP BOOST (6) affordable. ~18s. In the pull.
 37. DONE (T72, runner 021dd8c): Legend Talents (account-wide; his spelunkData[18][originalIndex] +1 (legendPTSbonus); Toolbox legendTalents rows, max with fever raises; cost 1 Legend Point per level (levels sum 80 = points spent), raw gain ranked; no unlock gate in Toolbox rows, all under max listed = my read). His save: 81 points, 80 spent, 1 left, 119 max spendable; 14 rows, 28 maxed, 0 mismatches; Midusian Appetite tops most stats (class EXP ~+4.5%, damage ~+10%, coins ~+5%), 11 rows no stat effect. ~18s. In the pull.
-38. TODO: Emperor adapter.
+38. DONE (T73, runner 394ef48): Emperor (account-wide swap adapter; wins = his olaData[369], win r gives type EmperorBon[2][r % 48]; one row per bonus type = that type's next win alone (per-win value scaled (c+1)/c, so only that type rises; type never won = win count raised, flagged cumulative); win order fixed, so cost null, raw gain ranked; wins_away / at_win / attempts / next fights' boss HP beside it). His save: 86 wins, 5 attempts (11 max), 12 rows, per-type counts = Toolbox (0 mismatches); only Summoning Winner Bonuses (42 wins away; damage ~+0.4-0.8%, class EXP ~+0.2%) and Drop Rate (9 away; drop rate ~+0.13%) move stats, 10 no stat effect (stealth, bones, dust, farming cost, opals, equinox, tachyons, bits, 2x W7). Next win (87) = Gaming bits. ~22s. In the pull.
 39. TODO: Beanstalk adapter.
 40. TODO: Gaming adapter.
 41. TODO: Summoning upgrades adapter.
