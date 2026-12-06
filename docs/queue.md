@@ -3,10 +3,10 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 77, 2026-12-05. Runner head 8fc1125, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
-- Done: queue item 42 (Islands, ~18s), in the pull.
-- Half done: none. Setup note: runner is private, clone it after add_repo (git clone --depth 1), not gh repo clone (GraphQL blocked). Snapshot path = idleon-manager snapshots/<contents of snapshots/LATEST>. corgan = git clone github.com/corgan/idleon-research-optimizer, checkout state/last-good.txt. Toolbox source = git clone --depth 1 github.com/Morta1/IdleonToolbox (parsers/accountOptions.ts has olaData index names).
-- Next: queue item 43 (Tesseract adapter, goes straight into the pull).
+Thread 78, 2026-12-05. Runner head bbcaf38, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
+- Done: queue item 43 (Tesseract, ~7s), in the pull.
+- Half done: none. Setup note: runner is private, clone it after add_repo (git clone --depth 1), not gh repo clone (GraphQL blocked). Snapshot path = idleon-manager snapshots/<contents of snapshots/LATEST>. corgan = git clone github.com/corgan/idleon-research-optimizer, checkout state/last-good.txt. Toolbox source = git clone --depth 1 github.com/Morta1/IdleonToolbox (parsers/class-specific/ has tesseract/grimoire/compass; genericUpgradeOptimizer.ts covers all three).
+- Next: queue item 44 (Grimoire adapter, goes straight into the pull).
 - Open [?]: none. Tabled: brother Research guard.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
@@ -55,7 +55,7 @@ One numbered list, each item DONE or TODO. Every thread takes the first TODO, wo
 40. DONE (T75, runner a4f056a): Gaming adapter (superbits from gamingData[12] letters N2L[originalIndex], cost bits, gain/cost ranked; palette colours = spelunkData[9] levels, cost null, level-up is a harvest chance). His save: 0 mismatches vs Toolbox, 50 rows (37 unbought superbits + found palette colours), 21 locked colours, 35 superbits owned; bits 1.0e63, cheapest unbought Peripheral Vision 6e63. Top stat movers: Timmy Talented (class EXP ~+0.5%), Prayers Begone (Tachio coins). ~40s. In the pull.
 41. DONE (T76, runner 16bea98): Summoning upgrades (account-wide; his summonData[0][originalIndex] +1, Toolbox summoning.upgrades rows by colour; next cost in neither source (cost reductions not parsed) = null, raw gain ranked, colour essence owned beside it; locked = level 0 + idReq upgrade at 0, my read). His save: 82 upgrades, 56 open, 26 maxed, 0 locked, 0 mismatches; summoning LV 1456, 12,547 total levels. Only Whims of the Tide moves a stat (damage ~+0.3%, Tachio ~+0.7%); 55 no stat effect (summoning battle stats, essence gen). ~8s. In the pull.
 42. DONE (T77, runner 8fc1125): Islands (account-wide; levels from his olaData by Toolbox OPT names: Trash shop garbage/bottle gain 163/164, Rando loot/double boss 166/167, Shimmer shop 174-180, Fractal hours 184 vs 8 thresholds; Toolbox shop costs, mixed currencies so cost null, next cost + currency + owned beside it, raw gain ranked; one-time trash/rando buys have no save index, gain 0; Rando currency not in Toolbox = my read). His save: 6 of 6 islands, 21 rows, 6 maxed, 0 mismatches; garbage 200 (+11/day), shimmer 3, Fractal 44h (next 200h). Shimmer moves stats (Class EXP ~+0.02% class EXP, Base STR/WIS coins ~+0.05-0.07%, damage ~+0.01-0.05%), 14 no stat effect. ~18s. In the pull.
-43. TODO: Tesseract adapter.
+43. DONE (T78, runner bbcaf38): Tesseract (account-wide; his arcaneData[index] +1 (corgan arcaneUpgBonus); Toolbox tesseract.upgrades rows, max x4 (999999 = no cap), unlock gate x6 vs total levels bought; next cost = Toolbox parser cost (masterclass + Massivon cuts), each row its own tachyon colour (x3), so cost null, raw gain ranked, next_cost/owned/affordable beside it). His save: 2532 levels bought, 32 open (24 affordable now), 6 maxed, 25 locked (next unlock Arcanist Accuracy IV at 2600), 0 mismatches vs Toolbox; 0 rows move a stat in his descriptors (Arcanist form stats live in his combat sim, which the stat engine item 15 covers on demand = my read), so it shows as a cost list. ~7s. In the pull.
 44. TODO: Grimoire adapter.
 45. TODO: Compass adapter.
 46. TODO: 3D Printer best sample method (not upgrade order: rank sample options per character from the save; Toolbox printer logic cross-check).
