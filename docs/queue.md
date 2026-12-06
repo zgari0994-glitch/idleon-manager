@@ -4,10 +4,10 @@ Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules;
 
 ## Last handoff
 Thread 94, 2026-12-06. Latest save 20261206T0346 (live).
-- Done: item 56 timing. Every adapter alone on 0346, char 0, corgan 17adcff, local 2 cores: all 31 finish, none hangs, total ~207s per character. Biggest: breeding 20s, bubbles 19s, stamps 17s, hat_rack 17s, gallery 15s, vials 11s, arcade 9s, compass 7s. Stamps on 1917 = same speed (15s, same 1493 resolves), so no save or corgan slowdown: the engine just outgrew the 900s timeout as adapters were added after T69 (~5.2 min then). Full run ~11 chars x ~200s / 2 cores = ~15-19 min.
-- Half done: item 56 fix designed, waiting on Zack's go (engine to its own parallel job + killed-engine warning/partial write). Prisma doubling not looked at yet.
-- Next: queue item 56 (build the approved fix, then Prisma 15m), then 54 rest, then 55.
-- Open [?]: Zack's go on the 56 fix (Actions minutes on private runner). Tabled: brother Research guard.
+- Done: item 56 engine part (runner 88ff0b0). No slow adapter: ~207s per character across 31 adapters, engine outgrew timeout 900 after T69. Engine moved to its own `engine` job in cogs.yml, parallel to the chain (timeout-minutes 50, UP_DEADLINE 2400, latest corgan then last good on failure, pushes upgrades.json itself with rebase retry). Kill now visible: parts rewritten per system, killed run publishes finished systems with partial + missing_systems and a ::warning::. Local tests OK (normal + kill at 25s). Not yet seen on a real pull. Step times on run 47605236094: Prisma 910s, engine 900s (killed), Worship 191, Minehead 162, Vman 152, Statues 135, AFK 128, cogs 113, rest <45s each.
+- Half done: 56 rest = Prisma 15m (timeout 1500, finishes), plus run-cadence idea (not every system every pull) waiting on Zack's go.
+- Next: queue item 56 (Prisma: time it, find why ~8m -> 15m), then 54 rest (needs next pull: check upgrades.json + engine job time), then 55.
+- Open [?]: Zack's go on run cadence (which heavy steps run every pull vs once a day). Tabled: brother Research guard.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.
