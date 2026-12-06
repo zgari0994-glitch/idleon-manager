@@ -3,10 +3,10 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 86, 2026-12-05. Runner head 05a1e26, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
-- Done: queue item 51 scouted. Toolbox card-search = equip presets per stat (already covered by stat engine item 15, card + card-set swaps). No farming calculator in Toolbox or corgan; no per-monster base card drop chance in either source (DataMissing). Proposed scope sent to Zack (see item 51).
-- Half done: item 51, waiting on Zack's OK on scope.
-- Next: queue item 52 (work it while 51 waits).
+Thread 87, 2026-12-05. Runner head b9cfb5d, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
+- Done: queue item 52 (Summoning battles swap adapter, ~22s, in the pull; engine ~6.9 -> ~7.3 min).
+- Half done: item 51 still waiting on Zack's OK on scope (asked again T87).
+- Next: queue item 53 (Traps).
 - Open [?]: item 51 scope. Tabled: brother Research guard.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
@@ -64,7 +64,7 @@ One numbered list, each item DONE or TODO. Every thread takes the first TODO, wo
 49. DONE (T83, runner 8c55540): Breeding adapter (account-wide; shiny = his breedingData[22+w][pet] EXP set just past the next threshold floor((1+L^1.6)*1.7^L), re-scored through corgan's shiny bonus; cost = shiny EXP still needed, ranked by gain per EXP (shiny speed multi is the same for every pet, so order holds; days not shown, Toolbox computes the multi on its page only, my read); breedability +1 (Toolbox goal) = egg odds, no stat effect, cost list; on-fence copies beside each row). His save: 68 pets W1-W4, 0 mismatches vs Toolbox, 508 shiny / 161 breedability levels, max shiny 20. Fence: 26 Green Mushroom (shiny L18, 409k EXP to L19, Faster Shiny rate). Top movers: Sheepie L5 (meal bonuses; ~90 EXP to L6, moves class EXP/damage/coins ~+0.4-1%), Choccie (drop rate). Faster-Shiny-rate pets speed every pet's shiny but feed no descriptor, so the engine can't rank them (my read). ~99s alone on 2 cores, engine ~5.2 -> ~6.9 min (under the 5 min add bar). In the pull.
 50. DONE (T85, runner 05a1e26, manager this commit): Refinery. Toolbox refinery.ts numbers added to tb_parse extras (_zack.web.refinery), run-refinery.mjs -> refinery.json per salt: rank vs max safe rank (rank up / hold / over-ranked), hours to rank-up, hours until first mat dry, printer-covered mats, stall/fill flags; raw, no pick. His save 20261205T1917: 7 unlocked salts all hold, 0 flagged, 0 mismatches vs Toolbox. <1s.
 51. TODO [?] (T86 scouted, waiting on Zack): Tier C Cards (best character + location per card, Toolbox cards/cardMath + corgan cards). Proposed: per unmaxed card = stars, cards to next star (Toolbox), where it drops, characters ranked by drop rate x kills/hr there (corgan drop-rate + AFK runner); no time-to-next-star (base card chance in no source); equip side stays in stat engine.
-52. TODO: Tier C Summoning battle plan (Toolbox + corgan summoning).
+52. DONE (T87, runner b9cfb5d): Summoning battles (swap adapter summoning_battles in run-upgrades.mjs: each unbeaten battle's win pushed alone into his summonData[1], every descriptor re-scored, popped; list/difficulty/bonus from Toolbox allBattles, next_in_colour flag, army damage/health + endless beside; no battle sim exists in Toolbox or corgan, so no win odds). His save: 198 wins, all colours done except Teal (W7) 9 of 18, endless 100, 0 mismatches. Movers: Maple and her Nostalgic Spearfish (next Teal, difficulty 400) damage ~+21-45% per character, Lazlo and his Killer Kelpos same, Kai and his Bluesteel Koi ~+17%; 6 battles no stat effect (artifact find, crop evo, farming EXP, cooking speed, gaming bits). ~22s alone. In the pull.
 53. TODO: Tier C Traps (best trap/critter loop, Toolbox + corgan trapping).
 54. TODO: Tier C Lab (tracked only, Zack: no help needed) + batch pass on one pull for everything built since item 14.
 
