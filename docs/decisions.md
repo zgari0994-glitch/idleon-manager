@@ -211,3 +211,9 @@ Full dated history of Zack's IdleOn decisions, copied verbatim from Claude's mem
 - Per character beside it: anvil_now (speed, EXP multi, capacity, next point coin + material price = his coinCost/materialCost), unspent points, bought counts, toolbox_points_match.
 - His save: coin 600 / material 700 bought on all 11 (my read: likely the caps, not checked). EXP point ~+0.9-1.1% EXP multi (multi ~43-54, soft-capped above 20), Speed ~+0.06-0.08%, Capacity ~+0.2-0.3%. Unspent: Cat 5, Ticles 60, Tastic 2, Bish 7, Tacular 56, Totle 1, Matic 14, Naut 3, Tachio 5; Topher -426 (flagged, no guess why). Values unverified vs in-game (PLAN 3.5).
 - One descriptor error in the run is his code (skill-exp/Alchemy "Saved Alchemy job is missing"), untouched. ~5s alone.
+
+## 2026-12-05 Thread 65: queue item 27 Forge adapter (runner 25f2b84)
+- Adapter `forge` in run-upgrades.mjs, account-wide, currency coins. Levels = his forgeLvData (save ForgeLV) [slot, ore cap, speed, EXP, bar bonanza, card chance]; rows, max and next cost from Toolbox forge.upgrades (same order), save vs Toolbox level mismatch listed (0 on 20261205T1917). +1 re-score through the engine as usual.
+- forge_now beside it: slots, speed %, ore cap, refill, slots holding ore (Toolbox list).
+- His save 20261205T1917: all 6 maxed, cost_to_max_all 0, 0 rows, no stat moved. 16/16 slots, 700% speed, 178M ore cap, refill on; 0 of 16 slots had ore at save time (fact only, no card change). Forge alone ~8s.
+
