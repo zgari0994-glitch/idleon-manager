@@ -271,3 +271,4 @@ Full dated history of Zack's IdleOn decisions, copied verbatim from Claude's mem
 - 2026-12-05 (T87): Zack approved item 51 Cards scope ("Approve as you see fit"): Thread 86 scope + base card drop chance from the game's monster data (sourced), DataMissing if not found.
 
 - 2026-12-05 Thread 88: queue 51 dig done. Base card drop chance per monster = Toolbox monsterDrops.json effectiveChance (game data via Toolbox parser, sourced). Adapter next thread.
+- 2026-12-05 Thread 89: queue item 51 Cards DONE (runner 340c342). run-cards.mjs joins Toolbox account.cards (stars, nextLevelReq) + Toolbox monsterDrops card rows (base chance, key Cards+cardIndex) + corgan AFK expected card drops per char/map (already includes drop rate and card multi) -> cards to next star, chars ranked by cards/hr, hours to next star, no pick. Fetches monsterDrops.json raw from Toolbox main in the pull. 275 cards, 51 maxed, 66 AFK-able, 158 no AFK source, 9 name quirks.
