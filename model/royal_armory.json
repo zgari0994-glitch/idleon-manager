@@ -1,11 +1,11 @@
 {
  "next_unlock": [
   {
-   "name": "Guard Profession",
-   "at": 340,
-   "cost": 173233.59418189785,
+   "name": "Great Guards",
+   "at": 380,
+   "cost": 44640.1318007478,
    "res": "RGres12",
-   "have": 371198.77710693324
+   "have": 382029.656976531
   }
  ],
  "ar_tier": "",
@@ -13,7 +13,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Total Armory Upgrade Levels: 323",
+   "label": "Total Armory Upgrade Levels: 353",
    "cur": "",
    "goal": "",
    "completed": true
@@ -38,8 +38,8 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Solo Militia Status: Active kills now count towards clearing monsters to build outposts! @ Also, each kill has a 212% chance to count as extra!",
-   "cur": "53",
+   "label": "Solo Militia Status: Active kills now count towards clearing monsters to build outposts! @ Also, each kill has a 264% chance to count as extra!",
+   "cur": "66",
    "goal": "1000",
    "res": "royal-armory-resource-0"
   },
@@ -64,15 +64,15 @@
    "group": "Armory Upgrades",
    "tab": "Upgrades",
    "label": "Royal Marble: Mobs in maps with outposts have a 1 in $ chance to drop special Marble items, which are used to unlock the Royal Statues!",
-   "cur": "5",
+   "cur": "6",
    "goal": "50",
    "res": "royal-armory-resource-0"
   },
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Resource Replenish: All 'Empty' resources get refilled every day. @ Also, +84% Collection Rate for all Outposts.",
-   "cur": "84",
+   "label": "Resource Replenish: All 'Empty' resources get refilled every day. @ Also, +94% Collection Rate for all Outposts.",
+   "cur": "94",
    "goal": "1000",
    "res": "royal-armory-resource-1"
   },
@@ -123,7 +123,7 @@
    "group": "Armory Upgrades",
    "tab": "Upgrades",
    "label": "Tremendous Traders: Each Trader Unit now gives $ EXP/hr toward their Outpost's Trading Rank.",
-   "cur": "8",
+   "cur": "9",
    "goal": "999999",
    "res": "royal-armory-resource-4"
   },
@@ -191,7 +191,7 @@
    "group": "Armory Upgrades",
    "tab": "Upgrades",
    "label": "Mighty Militia: Each Militia Unit now clears away $ Monsters/hr in Uncontrolled Maps.",
-   "cur": "13",
+   "cur": "16",
    "goal": "999999",
    "res": "royal-armory-resource-5"
   },
@@ -215,8 +215,8 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Yumyum Outpost PTS: All of your Outposts in World 2 get +2 PTS to spend on upgrades!",
-   "cur": "2",
+   "label": "Yumyum Outpost PTS: All of your Outposts in World 2 get +3 PTS to spend on upgrades!",
+   "cur": "3",
    "goal": "999999",
    "res": "royal-armory-resource-11"
   },
@@ -231,15 +231,16 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Guard Profession: Unlocks the Guard profession, who boost their Outpost's connection range! Swap professions via 'Upgrade Outposts' button.Requires 17 more Upgrade Levels to unlock",
-   "cur": "0",
-   "goal": "1",
+   "label": "Guard Profession: Unlocks the Guard profession, who boost their Outpost's connection range! Swap professions via 'Upgrade Outposts' button.",
+   "cur": "",
+   "goal": "\u2714",
+   "completed": true,
    "res": "royal-armory-resource-12"
   },
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Great Guards: Each Guard Unit now increases the connection range of their Outpost by +$pxRequires 57 more Upgrade Levels to unlock",
+   "label": "Great Guards: Each Guard Unit now increases the connection range of their Outpost by +$pxRequires 27 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "10",
    "res": "royal-armory-resource-12"
@@ -247,7 +248,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Kingdom Sovereignty: Recruits new Movable Unit every time you buy this upgrade! @ Next Unit: $Requires 77 more Upgrade Levels to unlock",
+   "label": "Kingdom Sovereignty: Recruits new Movable Unit every time you buy this upgrade! @ Next Unit: $Requires 47 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "36",
    "res": "royal-armory-resource-10"
@@ -255,7 +256,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Command Rank: Each Command Rank of an Outpost adds a permanent stationary unit, and boosts the outpost's Collection Rate by +0%Requires 97 more Upgrade Levels to unlock",
+   "label": "Command Rank: Each Command Rank of an Outpost adds a permanent stationary unit, and boosts the outpost's Collection Rate by +0%Requires 67 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "5",
    "res": "royal-armory-resource-13"
@@ -263,7 +264,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Charismatic Commanders: Each Commander Unit now gives $ EXP/hr toward their Outpost's Command Rank.Requires 127 more Upgrade Levels to unlock",
+   "label": "Charismatic Commanders: Each Commander Unit now gives $ EXP/hr toward their Outpost's Command Rank.Requires 97 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "999999",
    "res": "royal-armory-resource-13"
@@ -271,7 +272,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Global Decree - OL: Each Outpost LV (OL) gives all outposts +0% Collection Rate. @ Total Bonus:+$%Requires 157 more Upgrade Levels to unlock",
+   "label": "Global Decree - OL: Each Outpost LV (OL) gives all outposts +0% Collection Rate. @ Total Bonus:+$%Requires 127 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "100",
    "res": "royal-armory-resource-14"
@@ -279,7 +280,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Super Talent Unban: You can now 'Make Super' your Royal Guardian talents.Requires 197 more Upgrade Levels to unlock",
+   "label": "Super Talent Unban: You can now 'Make Super' your Royal Guardian talents.Requires 167 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "1",
    "res": "royal-armory-resource-13"
@@ -287,7 +288,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Parchment Surplus: Boosts the drop rate of Parchments of Enchantment by +0%Requires 237 more Upgrade Levels to unlock",
+   "label": "Parchment Surplus: Boosts the drop rate of Parchments of Enchantment by +0%Requires 207 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "999999",
    "res": "royal-armory-resource-14"
@@ -295,7 +296,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Weekly Skull Stipend: Start each week with 0 Killroy Skulls over in W2 town!Requires 267 more Upgrade Levels to unlock",
+   "label": "Weekly Skull Stipend: Start each week with 0 Killroy Skulls over in W2 town!Requires 237 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "100",
    "res": "royal-armory-resource-15"
@@ -303,7 +304,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Support Camps: You can modify 0 Outposts per World into Support Camps. Connects to other outposts, givin' $Requires 307 more Upgrade Levels to unlock",
+   "label": "Support Camps: You can modify 0 Outposts per World into Support Camps. Connects to other outposts, givin' $Requires 277 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "3",
    "res": "royal-armory-resource-14"
@@ -311,7 +312,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Super Support: Support Camps give 1.00x higher boosts to their connected Outposts!Requires 337 more Upgrade Levels to unlock",
+   "label": "Super Support: Support Camps give 1.00x higher boosts to their connected Outposts!Requires 307 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "100",
    "res": "royal-armory-resource-15"
@@ -319,7 +320,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Kingdom Expansion 3: Allows you to expand the kingdom into World 3, allowing you to build Outposts and collect Resources!Requires 387 more Upgrade Levels to unlock",
+   "label": "Kingdom Expansion 3: Allows you to expand the kingdom into World 3, allowing you to build Outposts and collect Resources!Requires 357 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "1",
    "res": "royal-armory-resource-15"
@@ -327,7 +328,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Frostbite Tundra Militia: Recruits a new Militia unit in World 3, which clear away monsters at a rate of $/hr so you can build more outposts!Requires 427 more Upgrade Levels to unlock",
+   "label": "Frostbite Tundra Militia: Recruits a new Militia unit in World 3, which clear away monsters at a rate of $/hr so you can build more outposts!Requires 397 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "10",
    "res": "royal-armory-resource-20"
@@ -335,7 +336,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Global Decree - RG: Each Resource Grade (RG) gives all outposts +0% Collection Rate. @ Total Bonus:+$%Requires 477 more Upgrade Levels to unlock",
+   "label": "Global Decree - RG: Each Resource Grade (RG) gives all outposts +0% Collection Rate. @ Total Bonus:+$%Requires 447 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "999999",
    "res": "royal-armory-resource-20"
@@ -343,7 +344,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Tundra Outpost PTS: All of your Outposts in World 3 get +0 PTS to spend on upgrades!Requires 527 more Upgrade Levels to unlock",
+   "label": "Tundra Outpost PTS: All of your Outposts in World 3 get +0 PTS to spend on upgrades!Requires 497 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "999999",
    "res": "royal-armory-resource-20"
@@ -351,7 +352,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Experiential Triumph: Every 100 Class LVs of your Royal Guardian over 1000 gives all outposts +0% Collection Rate. Total Bonus:+$%Requires 577 more Upgrade Levels to unlock",
+   "label": "Experiential Triumph: Every 100 Class LVs of your Royal Guardian over 1000 gives all outposts +0% Collection Rate. Total Bonus:+$%Requires 547 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "100",
    "res": "royal-armory-resource-21"
@@ -359,7 +360,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Anti-Rodent Power Move II: Boosts the total damage you deal within the Royal Castle by +0%Requires 627 more Upgrade Levels to unlock",
+   "label": "Anti-Rodent Power Move II: Boosts the total damage you deal within the Royal Castle by +0%Requires 597 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "999999",
    "res": "royal-armory-resource-22"
@@ -367,7 +368,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Surveyor Profession: Unlocks the Surveyor profession, who level up their Outpost's Intel Rank! Swap professions via 'Upgrade Outposts' button.Requires 677 more Upgrade Levels to unlock",
+   "label": "Surveyor Profession: Unlocks the Surveyor profession, who level up their Outpost's Intel Rank! Swap professions via 'Upgrade Outposts' button.Requires 647 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "1",
    "res": "royal-armory-resource-21"
@@ -375,7 +376,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Intel Rank: Each Intel Rank of an Outpost boosts the EXP gain of all its Ranks by +0%Requires 777 more Upgrade Levels to unlock",
+   "label": "Intel Rank: Each Intel Rank of an Outpost boosts the EXP gain of all its Ranks by +0%Requires 747 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "5",
    "res": "royal-armory-resource-21"
@@ -383,7 +384,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Super Surveyors: Each Surveyor Unit now gives $ EXP/hr toward their Outpost's Intel Rank.Requires 877 more Upgrade Levels to unlock",
+   "label": "Super Surveyors: Each Surveyor Unit now gives $ EXP/hr toward their Outpost's Intel Rank.Requires 847 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "999999",
    "res": "royal-armory-resource-22"
@@ -391,7 +392,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Farmer Joe: Joe will tend to your Equinox Valley, giving +0% Equinox Bar Fill rate and spending full bars on the upgrade of your choice!Requires 977 more Upgrade Levels to unlock",
+   "label": "Farmer Joe: Joe will tend to your Equinox Valley, giving +0% Equinox Bar Fill rate and spending full bars on the upgrade of your choice!Requires 947 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "100",
    "res": "royal-armory-resource-22"
@@ -399,7 +400,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Savage Strongholds: You can now modify 0 Outpost per World into Savage Strongholds! They remove $x more resources, but you don't keep any!Requires 1027 more Upgrade Levels to unlock",
+   "label": "Savage Strongholds: You can now modify 0 Outpost per World into Savage Strongholds! They remove $x more resources, but you don't keep any!Requires 997 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "3",
    "res": "royal-armory-resource-22"
@@ -407,7 +408,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Super Savagery: Savage Strongholds remove 1.00x more resources than before!Requires 1077 more Upgrade Levels to unlock",
+   "label": "Super Savagery: Savage Strongholds remove 1.00x more resources than before!Requires 1047 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "100",
    "res": "royal-armory-resource-23"
@@ -415,7 +416,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Royal Talent Points III: +0 Talent PTS for the Royal Guardian class.Requires 1127 more Upgrade Levels to unlock",
+   "label": "Royal Talent Points III: +0 Talent PTS for the Royal Guardian class.Requires 1097 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "200",
    "res": "royal-armory-resource-23"
@@ -423,7 +424,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Military Rank: Each Military Rank of an Outpost boosts its connection range by +0pxRequires 1177 more Upgrade Levels to unlock",
+   "label": "Military Rank: Each Military Rank of an Outpost boosts its connection range by +0pxRequires 1147 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "5",
    "res": "royal-armory-resource-24"
@@ -431,7 +432,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Kingsman Knights: Each Knight Unit now gives $ EXP/hr toward their Outpost's Military Rank.Requires 1227 more Upgrade Levels to unlock",
+   "label": "Kingsman Knights: Each Knight Unit now gives $ EXP/hr toward their Outpost's Military Rank.Requires 1197 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "999999",
    "res": "royal-armory-resource-24"
@@ -439,7 +440,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Peacetime Milita: Militia Units now also give $ EXP/hr to their Outpost's highest Rank, giving them a use beyond clearing new maps!Requires 1277 more Upgrade Levels to unlock",
+   "label": "Peacetime Milita: Militia Units now also give $ EXP/hr to their Outpost's highest Rank, giving them a use beyond clearing new maps!Requires 1247 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "1",
    "res": "royal-armory-resource-24"
@@ -447,7 +448,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Rat Breeding Protocol I: Verminous Rats, found in the cellar dungeon of the Royal Castle, respawn +0% faster.Requires 1327 more Upgrade Levels to unlock",
+   "label": "Rat Breeding Protocol I: Verminous Rats, found in the cellar dungeon of the Royal Castle, respawn +0% faster.Requires 1297 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "10",
    "res": "royal-armory-resource-25"
@@ -455,7 +456,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Parchment Doubleprint: Whenever you pick up Parchments of Enchantment, there is a $% chance to get DOUBLE! So like, two of them!Requires 1377 more Upgrade Levels to unlock",
+   "label": "Parchment Doubleprint: Whenever you pick up Parchments of Enchantment, there is a $% chance to get DOUBLE! So like, two of them!Requires 1347 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "100",
    "res": "royal-armory-resource-26"
@@ -463,7 +464,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Kingdom Expansion 4: Allows you to expand the kingdom into World 4, allowing you to build Outposts and collect Resources!Requires 1427 more Upgrade Levels to unlock",
+   "label": "Kingdom Expansion 4: Allows you to expand the kingdom into World 4, allowing you to build Outposts and collect Resources!Requires 1397 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "1",
    "res": "royal-armory-resource-26"
@@ -471,7 +472,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Hyperion Nebula Militia: Recruits a new Militia unit in World 4, which clear away monsters at a rate of $/hr so you can build more outposts!Requires 1477 more Upgrade Levels to unlock",
+   "label": "Hyperion Nebula Militia: Recruits a new Militia unit in World 4, which clear away monsters at a rate of $/hr so you can build more outposts!Requires 1447 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "10",
    "res": "royal-armory-resource-30"
@@ -479,7 +480,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Hyperion Outpost PTS: All of your Outposts in World 4 get +0 PTS to spend on upgrades!Requires 1527 more Upgrade Levels to unlock",
+   "label": "Hyperion Outpost PTS: All of your Outposts in World 4 get +0 PTS to spend on upgrades!Requires 1497 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "999999",
    "res": "royal-armory-resource-30"
@@ -487,7 +488,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Purity Rank: Achieving a PURITY Rank of 1 means that Outpost and Map are Purified. Click the \u819b button to see Purified Bonuses.Requires 1577 more Upgrade Levels to unlock",
+   "label": "Purity Rank: Achieving a PURITY Rank of 1 means that Outpost and Map are Purified. Click the \u819b button to see Purified Bonuses.Requires 1547 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "1",
    "res": "royal-armory-resource-31"
@@ -495,7 +496,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Passionate Priests: Each Priest Unit now gives $ EXP/hr toward their Outpost's Purity Rank.Requires 1627 more Upgrade Levels to unlock",
+   "label": "Passionate Priests: Each Priest Unit now gives $ EXP/hr toward their Outpost's Purity Rank.Requires 1597 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "999999",
    "res": "royal-armory-resource-31"
@@ -503,7 +504,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "State-Wide Propoganda: Boost EXP/hr of your chosen Rank Type by 1.00x, which can be freely changed with the arrows above.Requires 1677 more Upgrade Levels to unlock",
+   "label": "State-Wide Propoganda: Boost EXP/hr of your chosen Rank Type by 1.00x, which can be freely changed with the arrows above.Requires 1647 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "100",
    "res": "royal-armory-resource-32"
@@ -511,7 +512,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Tip-Top 'sources: +0% Collection Rate for every POW 10 'Top of List' Resources you own. Total Bonus:+$%Requires 1727 more Upgrade Levels to unlock",
+   "label": "Tip-Top 'sources: +0% Collection Rate for every POW 10 'Top of List' Resources you own. Total Bonus:+$%Requires 1697 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "10",
    "res": "royal-armory-resource-33"
@@ -519,7 +520,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Royal Talent Points IV: +0 Talent PTS for the Royal Guardian class.Requires 1777 more Upgrade Levels to unlock",
+   "label": "Royal Talent Points IV: +0 Talent PTS for the Royal Guardian class.Requires 1747 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "200",
    "res": "royal-armory-resource-32"
@@ -527,7 +528,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Parchment Recycling: When using Parchments of Enchantment to upgrade Royal Statues, there is a $% chance they are not used up. Free Usage!Requires 1827 more Upgrade Levels to unlock",
+   "label": "Parchment Recycling: When using Parchments of Enchantment to upgrade Royal Statues, there is a $% chance they are not used up. Free Usage!Requires 1797 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "50",
    "res": "royal-armory-resource-33"
@@ -535,7 +536,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Perfect Purification: All your Purified Maps now get a $x bonus to Collection Rate, instead of the standard 2x bonus.Requires 1927 more Upgrade Levels to unlock",
+   "label": "Perfect Purification: All your Purified Maps now get a $x bonus to Collection Rate, instead of the standard 2x bonus.Requires 1897 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "300",
    "res": "royal-armory-resource-34"
@@ -543,7 +544,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Global Decree - PM: Each Purified Map (PM) gives all outposts +0% Collection Rate. @ Total Bonus:+$%Requires 1977 more Upgrade Levels to unlock",
+   "label": "Global Decree - PM: Each Purified Map (PM) gives all outposts +0% Collection Rate. @ Total Bonus:+$%Requires 1947 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "40",
    "res": "royal-armory-resource-35"
@@ -551,7 +552,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Ribbonic Guardian: There's a 0% chance for each of the Ribbons you earn each day is +1 Tier higher!Requires 2077 more Upgrade Levels to unlock",
+   "label": "Ribbonic Guardian: There's a 0% chance for each of the Ribbons you earn each day is +1 Tier higher!Requires 2047 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "20",
    "res": "royal-armory-resource-35"
@@ -559,7 +560,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Orblet Pittance: Adds a new 0% chance for the Orb of Verisimilitude to drop a 3rd orblet every 1000 kills!Requires 2177 more Upgrade Levels to unlock",
+   "label": "Orblet Pittance: Adds a new 0% chance for the Orb of Verisimilitude to drop a 3rd orblet every 1000 kills!Requires 2147 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "100",
    "res": "royal-armory-resource-36"
@@ -567,7 +568,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Royal Reverence: All Royal Statues give 1.00x higher bonuses!Requires 2277 more Upgrade Levels to unlock",
+   "label": "Royal Reverence: All Royal Statues give 1.00x higher bonuses!Requires 2247 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "20",
    "res": "royal-armory-resource-36"
@@ -575,7 +576,7 @@
   {
    "group": "Armory Upgrades",
    "tab": "Upgrades",
-   "label": "Talent Reattainment: Your 'All Talent LVs' bonuses now apply to Royal Guardian talents, but only up to +0 LVs.Requires 2377 more Upgrade Levels to unlock",
+   "label": "Talent Reattainment: Your 'All Talent LVs' bonuses now apply to Royal Guardian talents, but only up to +0 LVs.Requires 2347 more Upgrade Levels to unlock",
    "cur": "0",
    "goal": "300",
    "res": "royal-armory-resource-37"
@@ -880,30 +881,30 @@
   {
    "group": "Lil' Orblet Shop",
    "tab": "default",
-   "label": "Hydration: +5% Resource Collection for all Outposts",
-   "cur": "1",
+   "label": "Hydration: +75% Resource Collection for all Outposts",
+   "cur": "15",
    "goal": "200"
   },
   {
    "group": "Lil' Orblet Shop",
    "tab": "default",
-   "label": "Talented: +5 Talent Points for Royal Guardians",
-   "cur": "5",
+   "label": "Talented: +10 Talent Points for Royal Guardians",
+   "cur": "10",
    "goal": "100"
   },
   {
    "group": "Lil' Orblet Shop",
    "tab": "default",
-   "label": "Full Clear: +1% extra kills for Clearing Mobs in order to build new outposts!",
-   "cur": "1",
+   "label": "Full Clear: +9% extra kills for Clearing Mobs in order to build new outposts!",
+   "cur": "9",
    "goal": "50"
   },
   {
    "group": "Lil' Orblet Shop",
    "tab": "default",
-   "label": "Outposts Glorified: 0/30",
+   "label": "Outposts Glorified: 0/31",
    "cur": "0",
-   "goal": "30"
+   "goal": "31"
   },
   {
    "group": "Lil' Orblet Shop",
@@ -943,23 +944,23 @@
  ],
  "toolbox": true,
  "tabs": [],
- "armory_levels": 323,
- "next_shelf": 340,
+ "armory_levels": 353,
+ "next_shelf": 380,
  "upgrades": [
   {
    "name": "Resource Grades",
    "lv": 1,
    "max": 1,
-   "cost": 61824.293371415086,
+   "cost": 12364.858674283016,
    "res": 10,
    "open": true,
-   "have": 303226.7046448979
+   "have": 392947.452598847
   },
   {
    "name": "Perfect Purification",
    "lv": 0,
    "max": 300,
-   "cost": 1527120483.8514524,
+   "cost": 305424096.77029043,
    "res": 34,
    "open": false,
    "have": 0
@@ -968,16 +969,16 @@
    "name": "Kingdom Expansion 2",
    "lv": 1,
    "max": 1,
-   "cost": 21307.443094522197,
+   "cost": 4261.488618904439,
    "res": 5,
    "open": true,
-   "have": 309690.85958088655
+   "have": 102334.044050361
   },
   {
    "name": "Kingdom Expansion 3",
    "lv": 0,
    "max": 1,
-   "cost": 2639439.871697556,
+   "cost": 527887.9743395114,
    "res": 15,
    "open": false,
    "have": 0
@@ -986,7 +987,7 @@
    "name": "Kingdom Expansion 4",
    "lv": 0,
    "max": 1,
-   "cost": 94576593.52698898,
+   "cost": 18915318.705397796,
    "res": 26,
    "open": false,
    "have": 0
@@ -1031,25 +1032,25 @@
    "name": "Blunder Outpost PTS",
    "lv": 15,
    "max": 999999,
-   "cost": 148820.74690213916,
+   "cost": 29764.149380427833,
    "res": 0,
    "open": true,
-   "have": 312917.848158723
+   "have": 28168.2119247542
   },
   {
    "name": "Yumyum Outpost PTS",
-   "lv": 2,
+   "lv": 3,
    "max": 999999,
-   "cost": 249530.81193193299,
+   "cost": 77354.55169889923,
    "res": 11,
    "open": true,
-   "have": 51818.7462972634
+   "have": 1912.58391087681
   },
   {
    "name": "Tundra Outpost PTS",
    "lv": 0,
    "max": 999999,
-   "cost": 5444912.79986462,
+   "cost": 1088982.559972924,
    "res": 20,
    "open": false,
    "have": 0
@@ -1058,7 +1059,7 @@
    "name": "Hyperion Outpost PTS",
    "lv": 0,
    "max": 999999,
-   "cost": 301495491.3451195,
+   "cost": 60299098.269023895,
    "res": 30,
    "open": false,
    "have": 0
@@ -1103,7 +1104,7 @@
    "name": "Peacetime Milita",
    "lv": 0,
    "max": 1,
-   "cost": 93757424.01137555,
+   "cost": 18751484.802275114,
    "res": 24,
    "open": false,
    "have": 0
@@ -1112,7 +1113,7 @@
    "name": "Global Decree - RG",
    "lv": 0,
    "max": 999999,
-   "cost": 4280173.388619549,
+   "cost": 856034.6777239097,
    "res": 20,
    "open": false,
    "have": 0
@@ -1121,52 +1122,52 @@
    "name": "Wonderful Workers",
    "lv": 8,
    "max": 999999,
-   "cost": 2322866.547981974,
+   "cost": 464573.30959639495,
    "res": 3,
    "open": true,
-   "have": 235809.388281108
+   "have": 364725.874096834
   },
   {
    "name": "Tremendous Traders",
-   "lv": 8,
+   "lv": 9,
    "max": 999999,
-   "cost": 1968045.5533978648,
+   "cost": 826579.1324271032,
    "res": 4,
    "open": true,
-   "have": 635549.449329833
+   "have": 340472.244916989
   },
   {
    "name": "Great Guards",
    "lv": 0,
    "max": 10,
-   "cost": 223200.659003739,
+   "cost": 44640.1318007478,
    "res": 12,
    "open": false,
-   "have": 371198.77710693324
+   "have": 382029.656976531
   },
   {
    "name": "Super Surveyors",
    "lv": 0,
    "max": 999999,
-   "cost": 17977902.779527504,
+   "cost": 3595580.555905501,
    "res": 22,
    "open": false,
    "have": 0
   },
   {
    "name": "Mighty Militia",
-   "lv": 13,
+   "lv": 16,
    "max": 999999,
-   "cost": 508753.1882950212,
+   "cost": 175825.1018747593,
    "res": 5,
    "open": true,
-   "have": 309690.85958088655
+   "have": 102334.044050361
   },
   {
    "name": "Charismatic Commanders",
    "lv": 0,
    "max": 999999,
-   "cost": 473555.1919120831,
+   "cost": 94711.0383824166,
    "res": 13,
    "open": false,
    "have": 10179.9514039016
@@ -1175,7 +1176,7 @@
    "name": "Kingsman Knights",
    "lv": 0,
    "max": 999999,
-   "cost": 74145499.73392726,
+   "cost": 14829099.946785454,
    "res": 24,
    "open": false,
    "have": 0
@@ -1184,7 +1185,7 @@
    "name": "Passionate Priests",
    "lv": 0,
    "max": 999999,
-   "cost": 319973578.2690952,
+   "cost": 63994715.65381904,
    "res": 31,
    "open": false,
    "have": 0
@@ -1193,25 +1194,25 @@
    "name": "Trader Profession",
    "lv": 1,
    "max": 1,
-   "cost": 2846.9034490254094,
+   "cost": 569.3806898050819,
    "res": 1,
    "open": true,
-   "have": 48386.675062364
+   "have": 4548.24429567855
   },
   {
    "name": "Guard Profession",
-   "lv": 0,
+   "lv": 1,
    "max": 1,
-   "cost": 173233.59418189785,
+   "cost": 34646.71883637957,
    "res": 12,
-   "open": false,
-   "have": 371198.77710693324
+   "open": true,
+   "have": 382029.656976531
   },
   {
    "name": "Surveyor Profession",
    "lv": 0,
    "max": 1,
-   "cost": 11167871.22683583,
+   "cost": 2233574.2453671657,
    "res": 21,
    "open": false,
    "have": 0
@@ -1223,7 +1224,7 @@
    "cost": 0,
    "res": 0,
    "open": true,
-   "have": 312917.848158723
+   "have": 28168.2119247542
   },
   {
    "name": "Upgrade Outposts Tool",
@@ -1232,22 +1233,22 @@
    "cost": 0,
    "res": 0,
    "open": true,
-   "have": 312917.848158723
+   "have": 28168.2119247542
   },
   {
    "name": "Move Units Tool",
    "lv": 1,
    "max": 1,
-   "cost": 463.52853438975967,
+   "cost": 92.70570687795194,
    "res": 2,
    "open": true,
-   "have": 43218.7098360204
+   "have": 75536.4700176871
   },
   {
    "name": "Rat Breeding Protocol I",
    "lv": 0,
    "max": 10,
-   "cost": 118512291.15732479,
+   "cost": 23702458.231464956,
    "res": 25,
    "open": false,
    "have": 0
@@ -1265,16 +1266,16 @@
    "name": "Anti-Rodent Power Move I",
    "lv": 35,
    "max": 999999,
-   "cost": 818782.9184705754,
+   "cost": 163756.58369411505,
    "res": 2,
    "open": true,
-   "have": 43218.7098360204
+   "have": 75536.4700176871
   },
   {
    "name": "Anti-Rodent Power Move II",
    "lv": 0,
    "max": 999999,
-   "cost": 8794931.149408802,
+   "cost": 1758986.2298817604,
    "res": 22,
    "open": false,
    "have": 0
@@ -1283,16 +1284,16 @@
    "name": "Parchment of Enchantment",
    "lv": 1,
    "max": 1,
-   "cost": 535.285420143616,
+   "cost": 107.0570840287232,
    "res": 2,
    "open": true,
-   "have": 43218.7098360204
+   "have": 75536.4700176871
   },
   {
    "name": "Parchment Surplus",
    "lv": 0,
    "max": 999999,
-   "cost": 994400.9875577154,
+   "cost": 198880.19751154308,
    "res": 14,
    "open": false,
    "have": 0
@@ -1301,7 +1302,7 @@
    "name": "Parchment Doubleprint",
    "lv": 0,
    "max": 100,
-   "cost": 149749066.91027442,
+   "cost": 29949813.382054884,
    "res": 26,
    "open": false,
    "have": 0
@@ -1310,25 +1311,25 @@
    "name": "Parchment Recycling",
    "lv": 0,
    "max": 50,
-   "cost": 1212184802.8137164,
+   "cost": 242436960.56274328,
    "res": 33,
    "open": false,
    "have": 0
   },
   {
    "name": "Royal Marble",
-   "lv": 5,
+   "lv": 6,
    "max": 50,
-   "cost": 1994677.69245696,
+   "cost": 2393613.230948352,
    "res": 0,
    "open": true,
-   "have": 312917.848158723
+   "have": 28168.2119247542
   },
   {
    "name": "Support Camps",
    "lv": 0,
    "max": 3,
-   "cost": 811397.0423775845,
+   "cost": 162279.40847551692,
    "res": 14,
    "open": false,
    "have": 0
@@ -1337,7 +1338,7 @@
    "name": "Super Support",
    "lv": 0,
    "max": 100,
-   "cost": 2070422.6033939938,
+   "cost": 414084.5206787988,
    "res": 15,
    "open": false,
    "have": 0
@@ -1346,7 +1347,7 @@
    "name": "Savage Strongholds",
    "lv": 0,
    "max": 3,
-   "cost": 19254941.20213975,
+   "cost": 3850988.2404279495,
    "res": 22,
    "open": false,
    "have": 0
@@ -1355,7 +1356,7 @@
    "name": "Royal Reverence",
    "lv": 0,
    "max": 20,
-   "cost": 191875545.63704684,
+   "cost": 38375109.12740937,
    "res": 36,
    "open": false,
    "have": 0
@@ -1364,25 +1365,25 @@
    "name": "Royal Talent Points I",
    "lv": 79,
    "max": 200,
-   "cost": 193472.266931092,
+   "cost": 38694.4533862184,
    "res": 0,
    "open": true,
-   "have": 312917.848158723
+   "have": 28168.2119247542
   },
   {
    "name": "Royal Talent Points II",
    "lv": 5,
    "max": 200,
-   "cost": 216787.7249606,
+   "cost": 43357.54499212,
    "res": 11,
    "open": true,
-   "have": 51818.7462972634
+   "have": 1912.58391087681
   },
   {
    "name": "Royal Talent Points III",
    "lv": 0,
    "max": 200,
-   "cost": 46315587.64992908,
+   "cost": 9263117.529985813,
    "res": 23,
    "open": false,
    "have": 0
@@ -1391,7 +1392,7 @@
    "name": "Royal Talent Points IV",
    "lv": 0,
    "max": 200,
-   "cost": 961952280.9095758,
+   "cost": 192390456.1819152,
    "res": 32,
    "open": false,
    "have": 0
@@ -1400,7 +1401,7 @@
    "name": "Global Decree - OL",
    "lv": 0,
    "max": 100,
-   "cost": 404697.707250272,
+   "cost": 80939.54145005438,
    "res": 14,
    "open": false,
    "have": 0
@@ -1409,7 +1410,7 @@
    "name": "Global Decree - PM",
    "lv": 0,
    "max": 40,
-   "cost": 961701723.5726159,
+   "cost": 192340344.7145232,
    "res": 35,
    "open": false,
    "have": 0
@@ -1418,7 +1419,7 @@
    "name": "Experiential Triumph",
    "lv": 0,
    "max": 100,
-   "cost": 6922189.141322839,
+   "cost": 1384437.8282645678,
    "res": 21,
    "open": false,
    "have": 0
@@ -1427,7 +1428,7 @@
    "name": "Tip-Top 'sources",
    "lv": 0,
    "max": 10,
-   "cost": 763174332.6235901,
+   "cost": 152634866.52471802,
    "res": 33,
    "open": false,
    "have": 0
@@ -1445,7 +1446,7 @@
    "name": "Talent Reattainment",
    "lv": 0,
    "max": 300,
-   "cost": 4828905743.80762,
+   "cost": 965781148.7615238,
    "res": 37,
    "open": false,
    "have": 0
@@ -1454,7 +1455,7 @@
    "name": "Super Talent Unban",
    "lv": 0,
    "max": 1,
-   "cost": 518224.6719246621,
+   "cost": 103644.9343849324,
    "res": 13,
    "open": false,
    "have": 10179.9514039016
@@ -1463,25 +1464,25 @@
    "name": "Greater Education",
    "lv": 1,
    "max": 1,
-   "cost": 36485.31592283476,
+   "cost": 7297.063184566951,
    "res": 10,
    "open": true,
-   "have": 303226.7046448979
+   "have": 392947.452598847
   },
   {
    "name": "Solo Militia Status",
-   "lv": 53,
+   "lv": 66,
    "max": 1000,
-   "cost": 32579.181488676353,
+   "cost": 44866.68933766307,
    "res": 0,
    "open": true,
-   "have": 312917.848158723
+   "have": 28168.2119247542
   },
   {
    "name": "Orblet Pittance",
    "lv": 0,
    "max": 100,
-   "cost": 1524493145.092971,
+   "cost": 304898629.01859426,
    "res": 36,
    "open": false,
    "have": 0
@@ -1490,25 +1491,25 @@
    "name": "Blunder Hills Militia",
    "lv": 3,
    "max": 10,
-   "cost": 870524.2028972509,
+   "cost": 174104.8405794502,
    "res": 2,
    "open": true,
-   "have": 43218.7098360204
+   "have": 75536.4700176871
   },
   {
    "name": "Yumyum Desert Militia",
    "lv": 2,
    "max": 10,
-   "cost": 11168974.262092272,
+   "cost": 2233794.8524184544,
    "res": 10,
    "open": true,
-   "have": 303226.7046448979
+   "have": 392947.452598847
   },
   {
    "name": "Frostbite Tundra Militia",
    "lv": 0,
    "max": 10,
-   "cost": 3362329.086831336,
+   "cost": 672465.8173662672,
    "res": 20,
    "open": false,
    "have": 0
@@ -1517,7 +1518,7 @@
    "name": "Hyperion Nebula Militia",
    "lv": 0,
    "max": 10,
-   "cost": 238845738.61262745,
+   "cost": 47769147.722525485,
    "res": 30,
    "open": false,
    "have": 0
@@ -1562,43 +1563,43 @@
    "name": "Kingdom Sovereignty",
    "lv": 0,
    "max": 36,
-   "cost": 71793.41497879666,
+   "cost": 14358.682995759329,
    "res": 10,
    "open": false,
-   "have": 303226.7046448979
+   "have": 392947.452598847
   },
   {
    "name": "Super Savagery",
    "lv": 0,
    "max": 100,
-   "cost": 36582735.49941298,
+   "cost": 7316547.099882597,
    "res": 23,
    "open": false,
    "have": 0
   },
   {
    "name": "Resource Replenish",
-   "lv": 84,
+   "lv": 94,
    "max": 1000,
-   "cost": 22583.70511485668,
+   "cost": 7357.295182863256,
    "res": 1,
    "open": true,
-   "have": 48386.675062364
+   "have": 4548.24429567855
   },
   {
    "name": "Trading Rank",
    "lv": 1,
    "max": 6,
-   "cost": 38631942651.680664,
+   "cost": 7726388530.336131,
    "res": 2,
    "open": true,
-   "have": 43218.7098360204
+   "have": 75536.4700176871
   },
   {
    "name": "Intel Rank",
    "lv": 0,
    "max": 5,
-   "cost": 14173234.507221883,
+   "cost": 2834646.901444377,
    "res": 21,
    "open": false,
    "have": 0
@@ -1607,7 +1608,7 @@
    "name": "Command Rank",
    "lv": 0,
    "max": 5,
-   "cost": 368997.34330551367,
+   "cost": 73799.46866110273,
    "res": 13,
    "open": false,
    "have": 10179.9514039016
@@ -1616,7 +1617,7 @@
    "name": "Military Rank",
    "lv": 0,
    "max": 5,
-   "cost": 58613043.26792671,
+   "cost": 11722608.65358534,
    "res": 24,
    "open": false,
    "have": 0
@@ -1625,7 +1626,7 @@
    "name": "Purity Rank",
    "lv": 0,
    "max": 1,
-   "cost": 380459610.84512043,
+   "cost": 76091922.16902408,
    "res": 31,
    "open": false,
    "have": 0
@@ -1634,7 +1635,7 @@
    "name": "Farmer Joe",
    "lv": 0,
    "max": 100,
-   "cost": 22792433.514923837,
+   "cost": 4558486.702984767,
    "res": 22,
    "open": false,
    "have": 0
@@ -1643,7 +1644,7 @@
    "name": "State-Wide Propoganda",
    "lv": 0,
    "max": 100,
-   "cost": 605307013.5255771,
+   "cost": 121061402.70511542,
    "res": 32,
    "open": false,
    "have": 0
@@ -1652,34 +1653,34 @@
    "name": "Statue Flair",
    "lv": 1,
    "max": 1,
-   "cost": 751.0899632120422,
+   "cost": 150.21799264240846,
    "res": 1,
    "open": true,
-   "have": 48386.675062364
+   "have": 4548.24429567855
   },
   {
    "name": "Compounding Outposting",
    "lv": 1,
    "max": 1,
-   "cost": 137760.27403945575,
+   "cost": 27552.054807891145,
    "res": 4,
    "open": true,
-   "have": 635549.449329833
+   "have": 340472.244916989
   },
   {
    "name": "Prismatic Guardian",
    "lv": 0,
    "max": 100,
-   "cost": 134247.303959006,
+   "cost": 26849.460791801204,
    "res": 11,
    "open": true,
-   "have": 51818.7462972634
+   "have": 1912.58391087681
   },
   {
    "name": "Weekly Skull Stipend",
    "lv": 0,
    "max": 100,
-   "cost": 1270881.0658160937,
+   "cost": 254176.21316321872,
    "res": 15,
    "open": false,
    "have": 0
@@ -1688,13 +1689,13 @@
    "name": "Ribbonic Guardian",
    "lv": 0,
    "max": 20,
-   "cost": 1210970046.4750907,
+   "cost": 242194009.29501814,
    "res": 35,
    "open": false,
    "have": 0
   }
  ],
- "orblets": 535,
+ "orblets": 3,
  "deployments": [
   [
    "Clearing",
@@ -1713,14 +1714,14 @@
   ],
   [
    "Clearing",
-   "Slamabam Straightaway",
+   "The Ring",
    false
   ],
   [
    "Clearing",
-   "Slamabam Straightaway",
+   "The Ring",
    false
   ]
  ],
- "snapshot": "20261206T0346"
+ "snapshot": "20261206T1857"
 }

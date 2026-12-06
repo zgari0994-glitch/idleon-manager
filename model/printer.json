@@ -1,5 +1,5 @@
 {
- "snapshot": "20261206T0346",
+ "snapshot": "20261206T1857",
  "per_char": {
   "Autiszemo": {
    "samples": [
@@ -348,21 +348,21 @@
    "frac": 0.76
   },
   {
-   "label": "Compass: Nomadic-3: Moon of Print: 1.92x (23/100 days)",
-   "cur": "23",
+   "label": "Compass: Nomadic-3: Moon of Print: 1.96x (24/100 days)",
+   "cur": "24",
    "goal": "100",
-   "frac": 0.23
+   "frac": 0.24
+  },
+  {
+   "label": "Sailing: Level 6 Gold Relic:1.07x (1/140 days)",
+   "cur": "1",
+   "goal": "140",
+   "frac": 0.01
   },
   {
    "label": "Arcade Bonus 5: +0/8.04% Sample Size",
    "cur": "0",
    "goal": "101",
-   "frac": 0.0
-  },
-  {
-   "label": "Sailing: Level 6 Gold Relic:1.00x (0/140 days)",
-   "cur": "0",
-   "goal": "140",
    "frac": 0.0
   },
   {
@@ -379,7 +379,15 @@
   }
  ],
  "needs": {
-  "Gold Bar": "runs out in 1.5 days",
+  "Health Statue": "runs out in 0.0 days",
+  "Lumberbob Statue": "runs out in 0.0 days",
+  "Mining Statue": "runs out in 0.0 days",
+  "Beholder Statue": "runs out in 0.0 days",
+  "Speed Statue": "runs out in 0.0 days",
+  "Feasty Statue": "runs out in 0.0 days",
+  "Power Statue": "runs out in 0.0 days",
+  "Bullseye Statue": "runs out in 0.1 days",
+  "Sundried Glass": "runs out in 0.2 days",
   "Tangled Cords": "Dream of Ironfish 68 -> 70 (exact cost: check bubble cost)",
   "Void Bar": "ran out before (Zack); construction/printer use",
   "Copper Bar": "Barium Mixture 12 -> 13 needs 1B Copper Bars (Toolbox map finding)",
@@ -392,9 +400,9 @@
  },
  "swaps": [],
  "gold_relic": [
-  0,
+  1,
   140,
-  1.0
+  1.07
  ],
  "x1": {
   "Supreme Wiring (event shop)": [
@@ -406,7 +414,7 @@
    20
   ],
   "Moon of Print (compass)": [
-   23,
+   24,
    100
   ]
  },
