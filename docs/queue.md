@@ -3,10 +3,11 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 66, 2026-12-05. Runner head c97262b, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
-- Done: queue item 29 (Hat Rack adapter). Engine now ~196s + ~92s hat rack (2 cores) = ~4.8 min; under the 5 min add bar but headroom is nearly gone, tell Zack before the next slow adapter.
+Thread 67, 2026-12-05. Runner head 45eeb9c, manager head = this commit, corgan head 17adcff. Latest save 20261205T1917 (live pull, Zack).
+- Done: queue item 30 (Obols BIS, no build: stat engine T51 covers personal board, family board flagged), item 31 (Equinox adapter, +~12s).
+- Engine now ~4.8 min + ~12s = ~5.0 min, at the 5 min add bar: Zack told in Thread 67 reply; next adapters that add real time need his OK first (rule in memory).
 - Half done: none.
-- Next: queue item 30, Obols BIS check vs stat engine.
+- Next: queue item 32, Cape Vine adapter.
 - Open [?]: none. Tabled: brother Research guard.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
@@ -43,7 +44,7 @@ One numbered list, each item DONE or TODO. Every thread takes the first TODO, wo
 28. DONE (T65, runner 7c95090): Bribes (account-wide one-time buys; his bribeStatusData 0->1 re-scored through getBribeBonus; Toolbox name/effect/price/state beside it). His save: 40 of 41 bought; the 41st is the game's 'no more bribes' filler, flagged placeholder in locked. 0 rows. ~6s.
 29. DONE (T66, runner c97262b): Hat Rack (account-wide swap adapter: each premium hat not on his rack, S.spelunkData[46], put on alone and re-scored; his premhat UQ + base stats x hatrack multi, +1% multi per hat; cost null, gem shop / event hats, raw gain ranked; in_storage flag = hat in a chest/inventory). His save: 42 of 93 racked (multi 1.52), 51 rows, 0 in storage, save matches Toolbox. Top: Time Traveler Top Hat (credited kills ~+45%), Warlock Hat (class EXP ~+18%, damage ~+19%), Festive Beast Mask (coins ~+23%), Fanned Blossomage (drop rate ~+2%). ~92s alone on 2 cores.
 30. DONE (T67, no build): Obols BIS already covered by stat engine item 15 (T51, runner 1a7d74d): personal board swaps from shared obol inventory, on demand. Family board NOT swapped (shared by all 11, my read), flagged.
-31. TODO: Equinox adapter.
+31. DONE (T67, runner 45eeb9c): Equinox (account-wide; his dreamData[i+2] from save/data.js, not saveData; Toolbox equinox rows with cloud-raised max; cost = 1 full bar per level, raw gain ranked; bar now/required/rate/hours to full + open clouds beside it). His save: 72 levels, 31 clouds, save matches Toolbox; 7 open, 5 maxed, 2 locked (Nonstop Studies, Hmm...); Equinox Symbols tops most stats (~+1% HP, ~+0.5% Catching eff), Faux Jewels drop rate ~+0.06%; 4 move no stat (Slow Roast Wiz, Lab Fuse, Metal Detector, Food Lust). ~12s on 2 cores.
 32. TODO: Cape Vine adapter.
 33. TODO: Tome adapter (points per line, not purchasable: show current vs next threshold per line, my read).
 34. TODO: Gallery adapter.
