@@ -1,10 +1,10 @@
-# Data check 20261129T1453
-Save age: 8.6h
-Toolbox source: a7a52ffc39  |  compared with: 20261129T0258
+# Data check 20261207T1553
+Save age: 0.1h
+Toolbox source: c68d4a0dbb  |  compared with: 20261206T2114
 Systems: 108 OK, 1 missing, 1 not in parser
 
 ## FAILS
-- basketball: account.highscores.minigameHighscores[name=hoops]: 'minigameHighscores[name=hoops]' not in the parsed save (20261129T1453)
+- basketball: account.highscores.minigameHighscores[name=hoops]: 'minigameHighscores[name=hoops]' not in the parsed save (20261207T1553)
 
 ## Warnings
 - world_bosses: not in Toolbox's parser
@@ -24,7 +24,7 @@ Systems: 108 OK, 1 missing, 1 not in parser
 | atom_collider | OK | 7 entries |
 | autoloot | OK | 1 entries |
 | ballot | OK | 8 entries |
-| basketball | MISSING | account.highscores.minigameHighscores[name=hoops]: 'minigameHighscores[name=hoops]' not in the parsed save (20261129T1453) |
+| basketball | MISSING | account.highscores.minigameHighscores[name=hoops]: 'minigameHighscores[name=hoops]' not in the parsed save (20261207T1553) |
 | beanstalk | OK | 35 entries |
 | breeding | OK | 26 entries |
 | bribes | OK | 41 entries |
@@ -34,11 +34,11 @@ Systems: 108 OK, 1 missing, 1 not in parser
 | caverns | OK | 19 entries |
 | clam_work | OK | 15 entries |
 | class_kill_talents | OK | 11 entries |
-| cog_board | OK | 17 entries |
+| cog_board | OK | 18 entries |
 | colo_scores | OK | 2 entries |
-| companions | OK | 4 entries |
+| companions | OK | 8 entries |
 | compass | OK | 14 entries |
-| construction_buildings | OK | 17 entries |
+| construction_buildings | OK | 18 entries |
 | cooking | OK | 7 entries |
 | coral_reef | OK | 9 entries |
 | crystal_spawn_chance | OK | 11 entries |
@@ -86,7 +86,7 @@ Systems: 108 OK, 1 missing, 1 not in parser
 | obols | OK | 3 entries |
 | owl | OK | 9 entries |
 | palette | OK | 38 entries |
-| poppy | OK | 23 entries |
+| poppy | OK | 24 entries |
 | post_office | OK | 6 entries |
 | prayers | OK | 19 entries |
 | printer | OK | 11 entries |
@@ -96,7 +96,7 @@ Systems: 108 OK, 1 missing, 1 not in parser
 | reset_counters | OK | 701 entries |
 | rift | OK | 4 entries |
 | royal_armory | OK | 17 entries |
-| sailing | OK | 15 entries |
+| sailing | OK | 16 entries |
 | saltlick | OK | 11 entries |
 | shrines | OK | 9 entries |
 | slab | OK | 10 entries |
@@ -117,7 +117,7 @@ Systems: 108 OK, 1 missing, 1 not in parser
 | trapping | OK | 11 entries |
 | trophies | OK | 13 entries |
 | vault | OK | 4 entries |
-| weekly_boss | OK | 69 entries |
+| weekly_boss | OK | 89 entries |
 | world_bosses | NOT IN PARSER | use AutoReview / raw save |
 | world_progress | OK | 7 entries |
 | worship | OK | 8 entries |

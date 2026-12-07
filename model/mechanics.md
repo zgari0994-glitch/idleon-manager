@@ -1,4 +1,4 @@
-# Mechanics layer · game save 2026-12-06 04:14 PM ET
+# Mechanics layer · game save 2026-12-07 10:53 AM ET
 
 Rule-changers and account-wide buffs you own. Facts from the save; sources for missing items added separately.
 
@@ -65,8 +65,8 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Owned: Lava Supporter Pack, New Year Pack, Easter Bundle, Totally Chill Pack, Summer Bundle, Giftmas Bundle, Auto-Loot Pack, Outta This World Pack, Super Hot Fire Pack, Riftwalker Pack, Bloomin' Pet Pack, Island Explorer Pack, Equinox Pack, Calm Serenity Pack, Sacred Methods Pack, Timeless Pack, Ancient Echos Pack, Deathbringer Pack, Windwalker Pack, Arcane Cultist Pack, Fallen Spirits Pet Pack, Storage Ram Pack, Blazing Star Anniversary Pack, Midnight Tide Anniversary Pack, Lush Emerald Anniversary Pack, Eternal Hunter Pack, Gilded Treasure, Lil' Squirrel Pack, Ocean Raider Pack, Piggy Pal, Autumn Breeze Pack, Chonky Seal Pack, Giftmas Bunny Pack, Giftmas Hedgehog Pack, Giftmas Panda Pack, Santa's Little Helper Pack, Crystal Glunko Pack, Armadillo Pack
 - Not owned: Starter Pack, Dungeon Bundle, Eggscellent Pack, Gem Motherlode Pack, Valenslime Day Pack, The Robot Pack, Glimbo Pack, Heavy Armor Pack, Vanillie Pack, Potluck Pack, Eggroll Pack, Wicker Spirit Anniversary Pack, Time Traveler Pack, Beeg Egg Pack, Spooker Pack, Boaring Pack, Coralcave Guardian Pack, Daydreamer Pack, Gelatinous Pack, Alpha Omega Pack, Imperial Power Pack, Pack of Magnificence, Halloween Pack, Cathie's Big Day Pack
 
-## Gem shop upgrades owned (64)
-- Parallel Villagers 5/5; Resource Boost 10/10; Conjuror Pts 12/12; Item Backpack Space 6/6; Storage Chest Space 12/12; Carry Capacity 10/10; Food Slot 2/2; More Storage Space 10/10; Card Presets 5/5; Daily Minigame Plays 1/4; Subclass Swap Token 1/2; Complete Class Redo 1/1; Ancient Card Pack 3/100000; Eternal Card Pack 3/100000; Extra Card Slot 4/4; 4 Star Cardifier 9/100000; Biggy Arcade Balls 2/100000; Tier 3 Keychain 2/100000; Legion Commander Hat 10/1; Cosmic Time Candy 1/20; World 6 Kills Ring 1/2; Legend Tier Ribbon 5/10; Infinity Hammer 1/1; Brimstone Forge Slot 16/16; Ivory Bubble Cauldrons 4/4; Bleach Liquid Cauldrons 4/4; Obol Storage Space 2/12; Sigil Supercharge 10/10; Crystal 3D Printer 1/1; More Sample Spaces 6/6; Burning Bad Books 4/4; Zen Cogs 8/8; Cog Inventory Space 10/20; Tower Building Slots 4/4; Fluorescent Flaggies 6/6; Royal Egg Cap 5/5; Richelin Kitchen 10/10; Souped Up Tube 5/5; Mob Storage 3/12; Fenceyard Space 6/6; New Meal 5/100000; Davey Jones Training 8/8; Chest Sluggo 12/12; Divinity Sparkie 8/8; Golden Sprinkler 4/4; Lava Sprouts 6/6; Snehebatu Link 1/1; Plot Of Land 12/12; Shroom Familiar 6/6; Novelty Jade Coins 7/7; Instagrow Generator 8/8; King Of All Winners 5/5; Gallery Showcases 6/6; More Coral 10/10; Legend Talent Pts 5/5; Super Auto Mode 4/4; Bling Bags 8/8; Professional Papers 10/10; Parallel Villagers The Explorer 1/1; Parallel Villagers The Engineer 1/1; Parallel Villagers The Conjuror 1/1; Parallel Villagers The Measurer 1/1; Parallel Villagers The Librarian 1/1; Dragonic Liquid Cauldron 1/4
+## Gem shop upgrades owned (65)
+- Parallel Villagers 5/5; Resource Boost 10/10; Conjuror Pts 12/12; Item Backpack Space 6/6; Storage Chest Space 12/12; Carry Capacity 10/10; Food Slot 2/2; More Storage Space 10/10; Card Presets 5/5; Daily Minigame Plays 1/4; Subclass Swap Token 1/2; Complete Class Redo 1/1; Ancient Card Pack 3/100000; Eternal Card Pack 3/100000; Extra Card Slot 4/4; 4 Star Cardifier 10/100000; Biggy Arcade Balls 2/100000; Tier 3 Keychain 2/100000; Legion Commander Hat 10/1; Cosmic Time Candy 1/20; World 6 Kills Ring 1/2; Legend Tier Ribbon 5/10; Infinity Hammer 1/1; Brimstone Forge Slot 16/16; Ivory Bubble Cauldrons 4/4; Bleach Liquid Cauldrons 4/4; Obol Storage Space 2/12; Sigil Supercharge 10/10; Crystal 3D Printer 1/1; More Sample Spaces 6/6; Burning Bad Books 4/4; Zen Cogs 8/8; Cog Inventory Space 10/20; Tower Building Slots 4/4; Fluorescent Flaggies 6/6; Royal Egg Cap 5/5; Richelin Kitchen 10/10; Mainframe Jewel 2/2; Souped Up Tube 5/5; Mob Storage 3/12; Fenceyard Space 6/6; New Meal 5/100000; Davey Jones Training 8/8; Chest Sluggo 12/12; Divinity Sparkie 8/8; Golden Sprinkler 4/4; Lava Sprouts 6/6; Snehebatu Link 1/1; Plot Of Land 12/12; Shroom Familiar 6/6; Novelty Jade Coins 7/7; Instagrow Generator 8/8; King Of All Winners 5/5; Gallery Showcases 6/6; More Coral 10/10; Legend Talent Pts 5/5; Super Auto Mode 4/4; Bling Bags 8/8; Professional Papers 10/10; Parallel Villagers The Explorer 1/1; Parallel Villagers The Engineer 1/1; Parallel Villagers The Conjuror 1/1; Parallel Villagers The Measurer 1/1; Parallel Villagers The Librarian 1/1; Dragonic Liquid Cauldron 1/4
 
 ## Event shop (16 owned)
 - Equinox Enhancement: Get 1.5x faster Bar Fill Rate in Equinox Valley in World 3
@@ -127,6 +127,7 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Menagerie Missionary: Unlocks +| more Missions for the Luminous Menagerie, so you can claim more shells and rank up!<br>Also, +{% hourly Lumi Gains
 - Lil' Baby Menagerie: Adds a baby menagerie jellyfish here in town for quick access to the Luminous Menagerie!<br>Also boosts hourly Lumi Gains by }x
 - Glimbo BOGO Offer: Some of Glimbo's trades give +| additional LVs! This works retroactively. Also, }x Coin gain
+- Day 'N' Nite: Increases the Max LV of all Day and Night Market upgrades by +{
 - Glimbo Linguistics: You can now speak to Glimbo, and make trades with him! Also boosts coins dropped by monsters by }x!
 - Masterclass Research: Reduces the cost of all OG Masterclass upgrades (DB, WW, AC) by {% every day, FOREVER! Total Reduction:-&%
 - Spelunking Research: Boosts Spelunking POW by +{% every day, FOREVER!<br>Total Boost:^x POW
@@ -158,11 +159,11 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 
 ## Kill-count talents
 - Archlord of the Pirates (Drop Rate and Class EXP): 14920 kills, value 18.59. Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day
-- King of the Remembered (Printer Output): 3572500 kills, value 23.91. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
-- Wormhole Emperor (Damage): 632961 kills, value 6.12. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
+- King of the Remembered (Printer Output): 3631832 kills, value 23.85. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
+- Wormhole Emperor (Damage): 739175 kills, value 6.19. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
 
 ## Family bonuses (top level of each class, account-wide)
-- Journeyman 905; Maestro 905; Voidwalker 905; Warrior 997; Barbarian 988; Squire 997; Blood Berserker 988; Death Bringer 988; Divine Knight 997; Royal Guardian 997; Archer 1015; Bowman 993; Hunter 1015; Siege Breaker 993; Wind Walker 1015; Beast Master 1015; Mage 1008; Wizard 1008; Shaman 984; Elemental Sorcerer 1008; Bubonic Conjuror 984; Arcane Cultist 984
+- Journeyman 905; Maestro 905; Voidwalker 905; Warrior 1000; Barbarian 988; Squire 1000; Blood Berserker 988; Death Bringer 988; Divine Knight 1000; Royal Guardian 1000; Archer 1015; Bowman 994; Hunter 1015; Siege Breaker 994; Wind Walker 1015; Beast Master 1015; Mage 1008; Wizard 1008; Shaman 984; Elemental Sorcerer 1008; Bubonic Conjuror 984; Arcane Cultist 984
 
 ## Divinity blessings
 - Snehebatu None; Arctis None; Nobisect None; Harriep None; Goharut None; Omniphau None; Purrmep None; Flutterbis None; Kattlekruk None; Bagur None

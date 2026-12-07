@@ -257,7 +257,7 @@
  },
  "Autistomatic": {
   "class": "Royal Guardian",
-  "points": 5,
+  "points": 6,
   "presets": [
    {
     "preset": 1,
@@ -270,8 +270,9 @@
      "Charred Skulls",
      "Mega Mongorang"
     ],
-    "open": 0,
-    "picks": []
+    "open": 1,
+    "picks": [],
+    "skipped": []
    },
    {
     "preset": 2,
@@ -284,8 +285,9 @@
      "Tool Proficiency",
      "Brute Efficiency"
     ],
-    "open": 0,
-    "picks": []
+    "open": 1,
+    "picks": [],
+    "skipped": []
    }
   ]
  },
@@ -351,7 +353,7 @@
    {
     "preset": 2,
     "role": "skill",
-    "skill_share": 0.21,
+    "skill_share": 0.2,
     "have": [
      "Apocalypse Chow",
      "Waiting To Cool",

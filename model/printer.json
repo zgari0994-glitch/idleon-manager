@@ -1,5 +1,5 @@
 {
- "snapshot": "20261206T2114",
+ "snapshot": "20261207T1553",
  "per_char": {
   "Autiszemo": {
    "samples": [
@@ -348,21 +348,21 @@
    "frac": 0.76
   },
   {
-   "label": "Compass: Nomadic-3: Moon of Print: 1.96x (24/100 days)",
-   "cur": "24",
+   "label": "Compass: Nomadic-3: Moon of Print: 2.00x (25/100 days)",
+   "cur": "25",
    "goal": "100",
-   "frac": 0.24
+   "frac": 0.25
+  },
+  {
+   "label": "Sailing: Level 6 Gold Relic:1.07x (1/140 days)",
+   "cur": "1",
+   "goal": "140",
+   "frac": 0.01
   },
   {
    "label": "Arcade Bonus 5: +0/8.04% Sample Size",
    "cur": "0",
    "goal": "101",
-   "frac": 0.0
-  },
-  {
-   "label": "Sailing: Level 6 Gold Relic:1.00x (0/140 days)",
-   "cur": "0",
-   "goal": "140",
    "frac": 0.0
   },
   {
@@ -379,29 +379,24 @@
   }
  ],
  "needs": {
-  "Crimson String": "runs out in 0.0 days",
-  "Oceanman Statue": "runs out in 0.0 days",
-  "Ol Reliable Statue": "runs out in 0.0 days",
-  "Thicc Skin Statue": "runs out in 0.0 days",
-  "Anvil Statue": "runs out in 0.0 days",
-  "Cauldron Statue": "runs out in 0.0 days",
-  "Exp Book Statue": "runs out in 0.0 days",
-  "Forest Fibres": "runs out in 3.2 days",
+  "Dreadlo Ore": "runs out in 0.0 days",
+  "Dreadlo Bar": "runs out in 0.5 days",
+  "Blobfish": "runs out in 3.2 days",
   "Tangled Cords": "Dream of Ironfish 68 -> 70 (exact cost: check bubble cost)",
   "Void Bar": "ran out before (Zack); construction/printer use",
   "Copper Bar": "Barium Mixture 12 -> 13 needs 1B Copper Bars (Toolbox map finding)",
   "Icing Ironbite": "Potion Stamp next max raise needs 2.92e+05 (have 2.91e+05)",
   "Jungle Logs": "Lil' Mining Baggy Stamp next max raise needs 1.93e+09 (have 1.05e+09)",
+  "Glass Shard": "Mason Jar Stamp next max raise needs 1.84e+05 (have 3.72e+04)",
   "Carrot Cube": "Choppin' Bag Stamp next max raise needs 1.93e+09 (have 2.49e+08)",
-  "Glass Shard": "Mason Jar Stamp next max raise needs 1.16e+05 (have 1.37e+04)",
   "Dust Mote": "Multitool Stamp next max raise needs 2.57e+10 (have 8.18e+08)",
   "Cramped Material Pouch": "Matty Bag Stamp next max raise needs 203 (have 0)"
  },
  "swaps": [],
  "gold_relic": [
-  0,
+  1,
   140,
-  1.0
+  1.07
  ],
  "x1": {
   "Supreme Wiring (event shop)": [
@@ -413,7 +408,7 @@
    20
   ],
   "Moon of Print (compass)": [
-   24,
+   25,
    100
   ]
  },
