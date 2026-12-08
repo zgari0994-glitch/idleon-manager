@@ -1,4 +1,4 @@
-# Brief, save 20261208T1509 (0.1 h old at build)
+# Brief, save 20261208T1509 (0.6 h old at build)
 
 Main goal: Spelunking: lore boss 7/10 in cave 7 (boss at depth 70; cave 7 not entered yet; next unbroken object there needs POW 20,000,000,000,000,000 (you have 1… (score 54, my read: scorer top need)
 Next needs: Compass 42, Bubbles 41, Sigils 41
