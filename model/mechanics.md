@@ -1,4 +1,4 @@
-# Mechanics layer · game save 2026-12-07 10:53 AM ET
+# Mechanics layer · game save 2026-12-08 10:09 AM ET
 
 Rule-changers and account-wide buffs you own. Facts from the save; sources for missing items added separately.
 
@@ -158,18 +158,18 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Smart Eye: Raises the minimum possible Roll by +1 for each failed Roll, up to +$. This resets back to 0 upon a successful Roll. Also +{% Research EXP Gain.
 
 ## Kill-count talents
-- Archlord of the Pirates (Drop Rate and Class EXP): 14920 kills, value 18.59. Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day
-- King of the Remembered (Printer Output): 3631832 kills, value 23.85. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
-- Wormhole Emperor (Damage): 739175 kills, value 6.19. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
+- Archlord of the Pirates (Drop Rate and Class EXP): 15704 kills, value 18.71. Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day
+- King of the Remembered (Printer Output): 3635683 kills, value 23.95. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
+- Wormhole Emperor (Damage): 783523 kills, value 6.22. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
 
 ## Family bonuses (top level of each class, account-wide)
-- Journeyman 905; Maestro 905; Voidwalker 905; Warrior 1000; Barbarian 988; Squire 1000; Blood Berserker 988; Death Bringer 988; Divine Knight 1000; Royal Guardian 1000; Archer 1015; Bowman 994; Hunter 1015; Siege Breaker 994; Wind Walker 1015; Beast Master 1015; Mage 1008; Wizard 1008; Shaman 984; Elemental Sorcerer 1008; Bubonic Conjuror 984; Arcane Cultist 984
+- Journeyman 972; Maestro 972; Voidwalker 972; Warrior 1003; Barbarian 1003; Squire 1001; Blood Berserker 1003; Death Bringer 1003; Divine Knight 1001; Royal Guardian 1001; Archer 1015; Bowman 998; Hunter 1015; Siege Breaker 998; Wind Walker 1015; Beast Master 1015; Mage 1008; Wizard 1008; Shaman 985; Elemental Sorcerer 1008; Bubonic Conjuror 985; Arcane Cultist 985
 
 ## Divinity blessings
 - Snehebatu None; Arctis None; Nobisect None; Harriep None; Goharut None; Omniphau None; Purrmep None; Flutterbis None; Kattlekruk None; Bagur None
 
-## Achievements: 221 done, 47 open
-- Open: Hitting the Mark, Minecart Maniac, Spike Minigame Master, Minecart Master, Choppin' to the Beat, Two-Time Savior, Seriousleaf-ast!, Golden Fly, Wassup Yo!, Fishing Finesse, Catching Coronation, A Fish Too Far, Threadin' the Needle, Two Desserts!, WAAAAAAAHH!, Fish Aint Biting, Wazzzzam!, Just Passing By, Good Times Roll, Giant Slayer, There Can Be Only 1, Knock on Wood, Sepia Vision, A Most Nice Sale, Kingpin Defeated, Capitalist Win, Matrix Wickermen, Lv. 5 Nothing, I LOVE These Mobs, Hunned Times a Day, Space Party!!!, The True Pirate, The True Emperor, Maple Logger, No Krakens? ):, POiNG Champion, Chemical Collector, Perfect Trade Deal, Legendary Flag, Legendary Wormhole, Sneaky Stealing, Hug from Timmy, That's MY Crown, Leet Lanterns, Legumulucky, Yellow Belt, Penta Defence
+## Achievements: 223 done, 45 open
+- Open: Hitting the Mark, Minecart Maniac, Spike Minigame Master, Minecart Master, Choppin' to the Beat, Two-Time Savior, Seriousleaf-ast!, Golden Fly, Wassup Yo!, Fishing Finesse, Catching Coronation, A Fish Too Far, Threadin' the Needle, Two Desserts!, WAAAAAAAHH!, Fish Aint Biting, Wazzzzam!, Just Passing By, Good Times Roll, Giant Slayer, There Can Be Only 1, Knock on Wood, Sepia Vision, A Most Nice Sale, Kingpin Defeated, Capitalist Win, Matrix Wickermen, Lv. 5 Nothing, I LOVE These Mobs, Hunned Times a Day, Space Party!!!, The True Pirate, The True Emperor, No Krakens? ):, POiNG Champion, Chemical Collector, Perfect Trade Deal, Legendary Flag, Legendary Wormhole, Sneaky Stealing, Hug from Timmy, That's MY Crown, Legumulucky, Yellow Belt, Penta Defence
 
 ## Cosmetics with stats
 - Hats on rack: 42

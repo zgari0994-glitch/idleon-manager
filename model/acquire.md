@@ -107,7 +107,7 @@ kind: in-game = obtainable by playing; paid = gem shop/bundle; event = limited-t
 - **Witch Hat (Halloween 2026)** [event] 1% Class Exp Multi · Halloween Treat, Halloween Grave
 - **Yellow Beanie** [event] 2% Bonus Kills · Summer Cooler, Summer Spirit
 
-## Achievements open (47)
+## Achievements open (45)
 - **Hitting the Mark**: Chop 15 yellow sections in a row during the Choppin' Minigame → +5% Chopping EXP for all characters
 - **Minecart Maniac**: Slam on a yellow ore vein in the Mining Minigame, which gives 3 points! → +5% Mining EXP Bonus for all characters
 - **Spike Minigame Master**: Get a score of 13 in the spike minigame. Remember to say 'If u love me let me go' → 20 Gem , 4 HR Time Candy (Score means winning at least 13 Gems, not getting to round 13.)
@@ -141,7 +141,6 @@ kind: in-game = obtainable by playing; paid = gem shop/bundle; event = limited-t
 - **Space Party!!!**: Dance with at least 5 other people while you're all in World 4 town! → +2% Arcade balls/hr (Type '/dance' in chat to do a little jig.)
 - **The True Pirate**: Reach a total of 1 million Plunderous Kills. This one is the true challenge of the three. → +15 Tab 4 Talent Pts, +1% Total Dmg
 - **The True Emperor**: Reach a total of 1 million Wormhole Kills. → +12 Tab 4 Talent Pts
-- **Maple Logger**: Have a stack of exactly 200,000 Maple Logs in your Storage Chest. → +1% Damage for all characters
 - **No Krakens? ):**: Reach Wave 50 of Citric Conflict tower defence without placing a single Kraken Towers. Not even one. → +25% Class EXP
 - **POiNG Champion**: Get a POiNG score of 25,000 or more! My personal highscore is 38,323 at the time of coding this! → +10 'Tab 4' Talent Pts
 - **Chemical Collector**: Harvest a total of 1000 Chemical-type Plants in Gaming. → +3% Damage for all characters
@@ -151,7 +150,6 @@ kind: in-game = obtainable by playing; paid = gem shop/bundle; event = limited-t
 - **Sneaky Stealing**: Walk to a uh... weird location? Well it's not that weird, but it's just like, what ya doin' back there? → +25% Shop Capacity for all Town Shops (Walk to the left of the W5 Shop mole.)
 - **Hug from Timmy**: The lil' fella REALLY likes icecream! → 10% Monument AFK (Complete Little Timmy's four Ice Cream Justice encounters.)
 - **That's MY Crown**: Have a stack of exactly 100000000 Royal Headpiece in your Storage Chest. → " >30px|link= Dharma Mesa BG
-- **Leet Lanterns**: Oh yea that's a good number. Sure it's no 69420 but it's vintage! → +4% Damage for all characters (Have a stack of exactly 1337 Dark Lantern in your storage)
 - **Legumulucky**: Make a crop trade with the Legumulyte worth exactly 777 magic beans. → +2% Damage for all characters
 - **Yellow Belt**: Find a +50 Yellow Belt Sneaking Charm. Yes exactly +50. → +10% Sneaking EXP gain
 - **Penta Defence**: Reach Wave 50 in Breezy Battle without placing more than 5 Towers in total. → " >30px|link= Lullaby Airways BG
