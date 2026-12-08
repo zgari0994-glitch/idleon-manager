@@ -16,6 +16,7 @@
   .tabs{position:fixed;left:0;right:0;bottom:0;display:flex;background:#141018;border-top:1px solid #3a3242;padding-bottom:env(safe-area-inset-bottom);z-index:9}
 .tabs a{flex:1;text-align:center;padding:12px 0;color:#bbb;text-decoration:none;font:600 15px system-ui,sans-serif}.tabs a.on{color:#c9a227}
 body{padding-bottom:70px}
+  input,textarea,select{font-size:16px !important}
 </style>
 </head>
 <body>
@@ -40,6 +41,7 @@ body{padding-bottom:70px}
 <script>
 const $ = id => document.getElementById(id);
 try { $('pc').value = localStorage.getItem('zpc') || ''; } catch (e) {}
+$('pc').addEventListener('input', () => { try { localStorage.setItem('zpc', $('pc').value); } catch (e) {} });
 $('go').onclick = async () => {
   const msg = $('msg'), s = $('raw').value.trim();
   let j;
