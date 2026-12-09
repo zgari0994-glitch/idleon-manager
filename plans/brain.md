@@ -28,13 +28,13 @@ Not read yet (adapters to build): cogs, jelly, research, sneak, killroy, cooking
 - T2 Zenith Market: level LAMP BOOST 1 -> 2 (+0.023% Laboratory EXP on Zemo, costs 6 Zenith Clusters, you have 9) [save 44.2h older]
 
 ## Zemo
-- T2 Emperor: fight 7 Showdown attempts (7 of 11 banked) [save 44.2h older]
 - T2 Grimoire: level Grey Tome Book 75 -> 76 (+0.06% max-hp on Topher, +0.051% accuracy on Tachio, +0.049% Fishing efficiency on Topher, costs 9.62B Ribcage bones, you have 622B) [save 44.2h older]
 - T2 Grimoire: level Superior Crop Research 74 -> 75 (+0.6% coins on Zemo, +0.13% damage on Tachio, +0.031% drop rate on Naut, costs 35.6B Femur bones, you have 1.09T) [save 44.2h older]
 - T2 Grimoire: level Skull of Major Experience 315 -> 316 (+0.048% class EXP on Tacular, +0.048% monster EXP on Tacular, costs 396M Ribcage bones, you have 622B) [save 44.2h older]
 - Park AFK: W7 Where the Kelp Meets Trench, switch in ~8h (best class EXP: 1.89e+24/hr (my read on the metric); most kills instead: W1 Froggy Fields (15.7B credited per 8h))
 
 ## Cat
+- T2 Emperor: fight 7 Showdown attempts (7 of 11 banked) [save 44.2h older]
 - Park AFK: W7 Jellofish Fields, switch in ~8h (best class EXP: 1.42e+24/hr (my read on the metric); most kills instead: W1 Froggy Fields (108B credited per 8h))
 
 ## Ticles

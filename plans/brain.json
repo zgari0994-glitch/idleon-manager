@@ -366,18 +366,6 @@
    "actions": [
     {
      "who": "Zemo",
-     "system": "Emperor",
-     "text": "Emperor: fight 7 Showdown attempts",
-     "why": "7 of 11 banked",
-     "tier": 2,
-     "rank": -1,
-     "src": "upgrades.json:emperor",
-     "save_utc": "2026-12-06T18:57:57.313000+00:00",
-     "need": 0,
-     "age_h": 44.2
-    },
-    {
-     "who": "Zemo",
      "system": "Grimoire",
      "text": "Grimoire: level Grey Tome Book 75 -> 76",
      "why": "+0.06% max-hp on Topher, +0.051% accuracy on Tachio, +0.049% Fishing efficiency on Topher, costs 9.62B Ribcage bones, you have 622B",
@@ -429,7 +417,20 @@
    }
   },
   "Cat": {
-   "actions": [],
+   "actions": [
+    {
+     "who": "Cat",
+     "system": "Emperor",
+     "text": "Emperor: fight 7 Showdown attempts",
+     "why": "7 of 11 banked",
+     "tier": 2,
+     "rank": -1,
+     "src": "upgrades.json:emperor",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "need": 0,
+     "age_h": 44.2
+    }
+   ],
    "park": {
     "text": "Park AFK: W7 Jellofish Fields",
     "why": "best class EXP: 1.42e+24/hr (my read on the metric); most kills instead: W1 Froggy Fields (108B credited per 8h)",

@@ -36,7 +36,7 @@ except Exception:
 # Owners (PLAN 7.6, A: Zack). Account-wide systems not listed here go to Global (anyone can do them).
 OWNER = {'bubbles': 'Cat', 'vials': 'Cat', 'sigils': 'Cat', 'tesseract': 'Cat',
          'compass': 'Tacular', 'breeding': 'Tacular',
-         'grimoire': 'Zemo', 'emperor': 'Zemo'}
+         'grimoire': 'Zemo', 'emperor': 'Cat'}   # Emperor Zemo -> Cat, A: Zack T105
 NICE = {'stamps': 'Stamps', 'bubbles': 'Bubbles', 'vials': 'Vials', 'post_office': 'Post Office', 'prayers': 'Prayers',
         'star_signs': 'Star Signs', 'arcade': 'Arcade', 'salt_lick': 'Salt Lick', 'sigils': 'Sigils',
         'atom_collider': 'Atom Collider', 'anvil': 'Anvil', 'forge': 'Forge', 'bribes': 'Bribes', 'hat_rack': 'Hat Rack',
