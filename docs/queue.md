@@ -6,6 +6,7 @@ Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules;
 Thread 105, 2026-12-09. Latest save 20261208T1509 (live). upgrades.json + afk.json still from 20261206T1857 (44h older) until the next daily run.
 - Done: nothing closed.
 - Half done: item 60 v1 = model/brain.py (framework, tiering, goals 7.3 wiring, exclusive currency pools, owners, AFK park + switch time) with adapters for upgrades.json (34 systems), afk.json, equinox/emperor/islands timers. Output plans/brain.json + brain.md (29 actions). Not in the pull yet. Remaining: 33 result-file adapters listed in brain.py ADAPTERS_TODO.
+- T105 decisions: Emperor owner Zemo -> Cat (PLAN 7.6). Upgrade lines need best gain >= 0.1% (MIN_GAIN, A: Zack). Park metric REJECTED (not class EXP): Zack: "The players afk spot should be the spot that the best task that character can complete to advance the account further in the game" (e.g. W7 map push one day, active plunder kills for drop rate -> W7 statues zenith -> next spelunking boss -> 4th sigil tier the next). park() is a placeholder until the needs-chain design is approved.
 - Next: queue item 60 (remaining adapters, start with cogs, jelly, cooking, farming, sailing).
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]

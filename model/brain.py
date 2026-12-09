@@ -48,6 +48,7 @@ NICE = {'stamps': 'Stamps', 'bubbles': 'Bubbles', 'vials': 'Vials', 'post_office
 STAT = {'credited-kills-per-hour': 'kills', 'drop-rate': 'drop rate', 'class-exp-per-hour': 'class EXP',
         'monster-exp': 'monster EXP', 'coin-multi': 'coins', 'crit-damage': 'crit damage', 'multikill-total': 'multikill',
         'skill-exp': 'EXP', 'skill-efficiency': 'efficiency', 'skill-afk': 'AFK gains'}
+MIN_GAIN = 0.1   # % : upgrade lines show only when the best gain is at least 0.1% (A: Zack T105)
 ADAPTERS_TODO = ['cogs', 'jelly', 'research', 'sneak', 'killroy', 'cooking', 'farming', 'sailing', 'vman', 'spelunk',
                  'royal', 'dropdmg', 'fountain', 'jar', 'statues', 'clamworks', 'cglunko', 'opal', 'prisma', 'monument',
                  'glimbo', 'minehead', 'fishing', 'coinmulti', 'pickle', 'traps', 'refinery', 'deathnote', 'printer',
@@ -123,7 +124,7 @@ def adapt_upgrades(latest_utc):
         for ch in s.get('characters') or []:
             nick = FULL.get(ch.get('name'), ch.get('name'))
             for st in ch.get('stats') or []:
-                lst = [x for x in _ranked_lists(st) if (x.get('gain_pct') or 0) > 0]
+                lst = [x for x in _ranked_lists(st) if (x.get('gain_pct') or 0) >= MIN_GAIN]
                 if per_char: lst = [x for x in lst if rows.get(x['key'], {}).get('char') in (None, ch.get('idx'))]
                 if not lst: continue
                 top = lst[0]
