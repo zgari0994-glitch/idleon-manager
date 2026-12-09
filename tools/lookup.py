@@ -34,6 +34,33 @@ if FULL:
 path = None
 if '--path' in args:
     i = args.index('--path'); path = args[i + 1]; del args[i:i + 2]
+if args and args[0] == 'levers':  # queue 60b (Thread 107): lever map Part 1, results/corgan/levers.json from the runner
+    import json as _j
+    _lf = ROOT / 'results' / 'corgan' / 'levers.json'
+    if not _lf.exists(): print('levers.json not in results yet (lands on the next pull after runner 35da8bf)'); sys.exit(1)
+    _L = _j.load(open(_lf)); _st = _L['stats']
+    if len(args) < 2 or args[1] not in _st:
+        print('usage: lookup.py levers <stat> [char] [--off]. stats:', ' '.join(sorted(_st))); sys.exit(2)
+    _f = lambda v: '-' if v is None else (f'{v:.3g}' if abs(v) >= 1e6 else f'{round(v, 2):g}')
+    _s = _st[args[1]]; _ch = _L['chars']; _off = '--off' in args
+    _c = next((a for a in args[2:] if a != '--off'), None)
+    _ci = next((i for i, n in enumerate(_ch) if _c and _c.lower() in n.lower()), None)
+    print(f"{_s['name']} | save {_L.get('snapshot')} | engine {_L['engine']} | {_s['terms_total']} terms, {_s['off_count']} off somewhere")
+    print('total:', ', '.join(f"{n} {_f(v)}" for n, v in zip(_ch, _s['totals']) if _ci is None or n == _ch[_ci]))
+    _by = {}
+    for t in _s['terms']:
+        v = t['vals'][_ci] if _ci is not None else None
+        if _off and not (t['off_on'] if _ci is None else v == 0): continue
+        _by.setdefault(f"{t['system'] or '?'} ({t['world'] or '?'})", []).append(t)
+    _out = []
+    for k in sorted(_by):
+        _out.append(k)
+        for t in _by[k]:
+            v = _f(t['vals'][_ci]) if _ci is not None else ('acct ' + _f(t['vals'][0]) if t['scope'] == 'account' else 'per char')
+            off = ' OFF' if (_ci is not None and t['vals'][_ci] == 0) else (f" off on {len(t['off_on'])}" if _ci is None and t['off_on'] else '')
+            _out.append(f"  {t['term']} = {v}{off}")
+    txt = '\n'.join(_out); print(txt if FULL or len(txt) <= BUDGET else txt[:BUDGET] + '\n... cut (use --full or --off)')
+    sys.exit(0)
 if args and args[0] == '--terms':
     system, terms = None, args[1].lower().split()
 else:
