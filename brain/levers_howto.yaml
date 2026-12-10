@@ -1,0 +1,89 @@
+# Lever map how-to text per system (queue 60b Part 1, Thread 113).
+# Keys = lever system labels from idleon-runner run-levers.mjs SYS. Order = weakest sources first
+# (no brain doc, then partial without Griffy, partial with Griffy, sourced). Fill howto top-down:
+# Griffy first, then Pulse = Nocturne, Toolbox / wiki, 2023 sheet; anything unsourced tagged my_read.
+# Each howto line: {how: plain text, source: 'Griffy YYYY-MM-DD <video id> <time>' | my_read}. Empty = not written yet.
+systems:
+  "Cosmo upgrades": {world: W7, brain_doc: null, coverage: none, griffy_in_doc: false, howto: []}
+  "Equipment sets": {world: all, brain_doc: null, coverage: none, griffy_in_doc: false, howto: []}
+  "Gear (equips/tools/obols)": {world: all, brain_doc: null, coverage: none, griffy_in_doc: false, howto: []}
+  "Golden food": {world: all, brain_doc: null, coverage: none, griffy_in_doc: false, howto: []}
+  "Hole": {world: W5, brain_doc: null, coverage: none, griffy_in_doc: false, howto: []}
+  "Opal": {world: W7, brain_doc: null, coverage: none, griffy_in_doc: false, howto: []}
+  "Prisma": {world: W7, brain_doc: null, coverage: none, griffy_in_doc: false, howto: []}
+  "Sigils": {world: W2, brain_doc: null, coverage: none, griffy_in_doc: false, howto: []}
+  "Voting": {world: all, brain_doc: null, coverage: none, griffy_in_doc: false, howto: []}
+  "Achievements": {world: all, brain_doc: achievements, coverage: partial, griffy_in_doc: true, howto: []}
+  "Alchemy bubbles": {world: W2, brain_doc: alchemy_bubbles, coverage: partial, griffy_in_doc: true, howto: []}
+  "Alchemy vials": {world: W2, brain_doc: alchemy_vials, coverage: partial, griffy_in_doc: true, howto: []}
+  "Anvil": {world: W1, brain_doc: anvil, coverage: partial, griffy_in_doc: true, howto: []}
+  "Cape vine": {world: W7, brain_doc: cape_vine, coverage: partial, griffy_in_doc: true, howto: []}
+  "Cards": {world: all, brain_doc: cards, coverage: partial, griffy_in_doc: true, howto: []}
+  "Clamworks": {world: W7, brain_doc: clam_work, coverage: partial, griffy_in_doc: true, howto: []}
+  "Companions": {world: all, brain_doc: companions, coverage: partial, griffy_in_doc: true, howto: []}
+  "Cooking": {world: W4, brain_doc: cooking, coverage: partial, griffy_in_doc: true, howto: []}
+  "Cooking meals": {world: W4, brain_doc: cooking, coverage: partial, griffy_in_doc: true, howto: []}
+  "Coral Kid": {world: W7, brain_doc: divinity_coral_kid, coverage: partial, griffy_in_doc: true, howto: []}
+  "Deathnote": {world: W3, brain_doc: death_note, coverage: partial, griffy_in_doc: true, howto: []}
+  "Divinity": {world: W5, brain_doc: divinity, coverage: partial, griffy_in_doc: true, howto: []}
+  "Equinox": {world: W3, brain_doc: equinox, coverage: partial, griffy_in_doc: true, howto: []}
+  "Event shop": {world: all, brain_doc: event_points_shop, coverage: partial, griffy_in_doc: true, howto: []}
+  "Family bonus": {world: all, brain_doc: family_bonuses, coverage: partial, griffy_in_doc: true, howto: []}
+  "Farming": {world: W6, brain_doc: farming, coverage: partial, griffy_in_doc: true, howto: []}
+  "Farming exotic market": {world: W6, brain_doc: farming, coverage: partial, griffy_in_doc: true, howto: []}
+  "Gallery": {world: W7, brain_doc: gallery, coverage: partial, griffy_in_doc: true, howto: []}
+  "Gaming": {world: W5, brain_doc: gaming, coverage: partial, griffy_in_doc: true, howto: []}
+  "Gaming palette": {world: W5, brain_doc: gaming, coverage: partial, griffy_in_doc: true, howto: []}
+  "Gaming superbits": {world: W5, brain_doc: gaming, coverage: partial, griffy_in_doc: true, howto: []}
+  "Gem shop": {world: all, brain_doc: gemshop, coverage: partial, griffy_in_doc: true, howto: []}
+  "Hat rack": {world: W7, brain_doc: hat_rack, coverage: partial, griffy_in_doc: true, howto: []}
+  "Jelly Operator": {world: W7, brain_doc: jelly_operator, coverage: partial, griffy_in_doc: true, howto: []}
+  "Killroy": {world: W2, brain_doc: killroy, coverage: partial, griffy_in_doc: true, howto: []}
+  "Lab": {world: W4, brain_doc: lab_mainframe, coverage: partial, griffy_in_doc: true, howto: []}
+  "Lab chips": {world: W4, brain_doc: lab_chips, coverage: partial, griffy_in_doc: true, howto: []}
+  "Lab jewels": {world: W4, brain_doc: lab_jewels, coverage: partial, griffy_in_doc: true, howto: []}
+  "Lab mainframe": {world: W4, brain_doc: lab_mainframe, coverage: partial, griffy_in_doc: true, howto: []}
+  "Menagerie": {world: W7, brain_doc: menagerie, coverage: partial, griffy_in_doc: true, howto: []}
+  "Merit shop": {world: all, brain_doc: merits, coverage: partial, griffy_in_doc: true, howto: []}
+  "Meritocracy": {world: W7, brain_doc: meritocracy, coverage: partial, griffy_in_doc: true, howto: []}
+  "Prayers": {world: W3, brain_doc: prayers, coverage: partial, griffy_in_doc: true, howto: []}
+  "Sailing": {world: W5, brain_doc: sailing, coverage: partial, griffy_in_doc: true, howto: []}
+  "Sailing artifacts": {world: W5, brain_doc: sailing, coverage: partial, griffy_in_doc: true, howto: []}
+  "Salt Lick": {world: W3, brain_doc: saltlick, coverage: partial, griffy_in_doc: true, howto: []}
+  "Spelunking": {world: W7, brain_doc: spelunk, coverage: partial, griffy_in_doc: true, howto: []}
+  "Stamps": {world: W1, brain_doc: stamps, coverage: partial, griffy_in_doc: true, howto: []}
+  "Statues": {world: all, brain_doc: statues, coverage: partial, griffy_in_doc: true, howto: []}
+  "Summoning": {world: W6, brain_doc: summoning, coverage: partial, griffy_in_doc: true, howto: []}
+  "Summoning win bonus": {world: W6, brain_doc: summoning, coverage: partial, griffy_in_doc: true, howto: []}
+  "Talents": {world: all, brain_doc: talents, coverage: partial, griffy_in_doc: true, howto: []}
+  "Worship": {world: W3, brain_doc: worship, coverage: partial, griffy_in_doc: true, howto: []}
+  "Zenith market": {world: W7, brain_doc: zenith_market, coverage: partial, griffy_in_doc: true, howto: []}
+  "Arcade": {world: W2, brain_doc: arcade, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Atom Collider": {world: W3, brain_doc: atom_collider, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Beanstalk": {world: W6, brain_doc: beanstalk, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Breeding": {world: W4, brain_doc: breeding, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Bribes": {world: W1, brain_doc: bribes, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Compass": {world: all, brain_doc: compass, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Dungeons": {world: all, brain_doc: dungeons, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Emperor": {world: W6, brain_doc: emperor, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Forge": {world: W1, brain_doc: forge_upgrades, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Grimoire": {world: all, brain_doc: grimoire, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Guild": {world: all, brain_doc: guild_bonuses, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Islands": {world: W2, brain_doc: islands, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Legend talents": {world: W7, brain_doc: legend_talents, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Obols": {world: all, brain_doc: obols, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Owl": {world: W1, brain_doc: owl, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Post Office": {world: all, brain_doc: post_office, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Refinery": {world: W3, brain_doc: refinery, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Research": {world: W7, brain_doc: research, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Rift": {world: W4, brain_doc: rift, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Shrines": {world: W3, brain_doc: shrines, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Slab": {world: W5, brain_doc: slab, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Sneaking": {world: W6, brain_doc: sneaking, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Sneaking charms": {world: W6, brain_doc: sneaking, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Sneaking jade emporium": {world: W6, brain_doc: sneaking, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Star Signs": {world: all, brain_doc: star_signs, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Tesseract": {world: all, brain_doc: tesseract, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Tome": {world: all, brain_doc: tome, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Vault (Summoning)": {world: W6, brain_doc: vault, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Weekly boss": {world: all, brain_doc: weekly_boss, coverage: sourced, griffy_in_doc: true, howto: []}
