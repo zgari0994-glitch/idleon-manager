@@ -26,9 +26,10 @@ body{padding-bottom:70px}
   <li>On <a href="https://idleontoolbox.com" target="_blank" rel="noopener">Idleon Toolbox</a> (signed in): Account menu (top right) &rarr; <b>Copy raw data</b>.</li>
   <li>Paste below and hit Update.</li>
 </ol>
-<label>Passcode</label>
-<input id="pc" type="password" autocomplete="current-password">
-<label style="font-size:14px"><input type="checkbox" style="width:auto;margin-right:6px" onchange="pc.type=this.checked?'text':'password'">Show passcode</label>
+<p id="pcsaved" style="display:none;font-size:14px">Passcode saved. <a href="#" id="pcchange">Change</a></p>
+<div id="pcwrap"><label>Passcode</label>
+<input id="pc" type="text" name="zpc-nofill" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" inputmode="text" data-lpignore="true" data-1p-ignore style="-webkit-text-security:disc">
+<label style="font-size:14px"><input type="checkbox" style="width:auto;margin-right:6px" onchange="pc.style.webkitTextSecurity=this.checked?'none':'disc'">Show passcode</label></div>
 <label>Raw data</label>
 <textarea id="raw" placeholder="Paste here"></textarea>
 <p><button id="go">Update</button></p>
@@ -41,6 +42,17 @@ body{padding-bottom:70px}
 <script>
 const $ = id => document.getElementById(id);
 try { $('pc').value = localStorage.getItem('zpc') || ''; } catch (e) {}
+(function(){
+  const unstick=()=>{ try{ if(document.activeElement&&document.activeElement.blur) document.activeElement.blur(); }catch(e){} window.scrollTo(0,window.scrollY); };
+  if($('pc').value){ $('pcwrap').style.display='none'; $('pcsaved').style.display='block'; }
+  $('pcchange').onclick=e=>{ e.preventDefault(); $('pcwrap').style.display='block'; $('pcsaved').style.display='none'; };
+  unstick(); window.addEventListener('pageshow',unstick);
+  document.addEventListener('visibilitychange',()=>{ if(!document.hidden) unstick(); });
+  const tabs=()=>document.querySelector('.tabs');
+  document.addEventListener('focusin',e=>{ if(/^(INPUT|TEXTAREA)$/.test(e.target.tagName)&&e.target.type!=='checkbox'){ const t=tabs(); if(t) t.style.display='none'; } });
+  document.addEventListener('focusout',()=>{ setTimeout(()=>{ const t=tabs(); if(t) t.style.display=''; window.scrollTo(0,window.scrollY); },50); });
+  document.addEventListener('keydown',e=>{ if(e.key==='Enter'&&e.target&&e.target.id==='pc'){ e.preventDefault(); e.target.blur(); } });
+})();
 $('pc').addEventListener('input', () => { try { localStorage.setItem('zpc', $('pc').value); } catch (e) {} });
 $('go').onclick = async () => {
   const msg = $('msg'), s = $('raw').value.trim();
