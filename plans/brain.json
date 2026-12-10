@@ -12,6 +12,92 @@
   ],
   "why": "its next 4 caves unlock things other systems are waiting on (Teal Summoning, +30 meal levels, Ethereal Sigils)"
  },
+ "chain": {
+  "goal": "Spelunking",
+  "node": "spelunk",
+  "score": 54,
+  "why": "its next 4 caves unlock things other systems are waiting on (Teal Summoning, +30 meal levels, Ethereal Sigils)",
+  "howto": [
+   {
+    "how": "All characters on the final cavern (after the Pit of Pages fix)",
+    "source": "Pulse 2026-11-01 7EkdEAkWYng 00:05:39"
+   },
+   {
+    "how": "Setup = Spelunking optimizer (T30); full Optimize not run",
+    "source": "my_read"
+   }
+  ],
+  "open_levers": null,
+  "steps": [
+   {
+    "from": "world_progress",
+    "to": "spelunk",
+    "kind": "gates",
+    "at": "later W7 maps",
+    "what": "Spelunking progression",
+    "source": "Griffy 2026-04-23 kD7KZ5zX6Ss 00:26:02",
+    "depth": 1,
+    "serves": "spelunk",
+    "my_read": false,
+    "howto": []
+   },
+   {
+    "from": "advice_fish",
+    "to": "spelunk",
+    "kind": "boosts",
+    "what": "Advice on Being Tired when affordable",
+    "source": "Griffy 2026-08-29 IbKDBxBJRzQ 00:20:09 (order my_read)",
+    "depth": 1,
+    "serves": "spelunk",
+    "my_read": true,
+    "howto": []
+   },
+   {
+    "from": "dancing_coral",
+    "to": "spelunk",
+    "kind": "boosts",
+    "what": "+5% Spelunking POW per Isaccian shrine level above 200, +3% amber per Crystal shrine level above 200",
+    "source": "my_read",
+    "depth": 1,
+    "serves": "spelunk",
+    "my_read": true,
+    "howto": []
+   },
+   {
+    "from": "sushi_station",
+    "to": "spelunk",
+    "kind": "boosts",
+    "what": "triple Spelunking POW bonus",
+    "source": "my_read",
+    "depth": 1,
+    "serves": "spelunk",
+    "my_read": true,
+    "howto": []
+   },
+   {
+    "from": "research",
+    "to": "sushi_station",
+    "kind": "gates",
+    "at": "Research level 52 (Heat of the East Wind)",
+    "what": "Griffy high-tier sushi strategy (tier 54, Perfectos)",
+    "source": "Griffy 2026-04-01",
+    "depth": 2,
+    "serves": "sushi_station",
+    "my_read": false,
+    "howto": [
+     {
+      "how": "Grid points by Pulse tiers: Optical Monocle, then Kaleidoscope to max (S)",
+      "source": "Pulse 2026-09-02"
+     },
+     {
+      "how": "Then Better Button 1 and Tiny Cogs (A)",
+      "source": "Pulse 2026-09-22"
+     }
+    ]
+   }
+  ]
+ },
+ "levers_json": false,
  "active_goals": [],
  "adapters_todo": [
   "cogs",
@@ -248,7 +334,11 @@
      "age_h": 44.2
     }
    ],
-   "park": null
+   "park": null,
+   "before_claim": [
+    "ballot: bank AFK 24h before a kills-per-kill week",
+    "shrines: place new shrines before large AFK claims (XP lost otherwise)"
+   ]
   },
   "Zemo": {
    "actions": [
@@ -268,9 +358,13 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Where the Kelp Meets Trench",
-    "why": "best class EXP: 1.89e+24/hr (my read on the metric); most kills instead: W1 Froggy Fields (15.7B credited per 8h)",
+    "text": "Park AFK: W7 Coralcave Perimeter",
+    "why": "241M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
     "switch_hours": 8,
+    "before_claim": [
+     "ballot: bank AFK 24h before a kills-per-kill week",
+     "shrines: place new shrines before large AFK claims (XP lost otherwise)"
+    ],
     "src": "afk.json",
     "save_utc": "2026-12-06T18:57:57.313000+00:00",
     "age_h": 44.2
@@ -287,14 +381,19 @@
      "rank": -1,
      "src": "upgrades.json:emperor",
      "save_utc": "2026-12-06T18:57:57.313000+00:00",
-     "need": 0,
+     "need": 42,
+     "serves": "feeds compass: Emperor dust bonus",
      "age_h": 44.2
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Jellofish Fields",
-    "why": "best class EXP: 1.42e+24/hr (my read on the metric); most kills instead: W1 Froggy Fields (108B credited per 8h)",
+    "text": "Park AFK: W7 Coralcave Perimeter",
+    "why": "2.17B credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
     "switch_hours": 8,
+    "before_claim": [
+     "ballot: bank AFK 24h before a kills-per-kill week",
+     "shrines: place new shrines before large AFK claims (XP lost otherwise)"
+    ],
     "src": "afk.json",
     "save_utc": "2026-12-06T18:57:57.313000+00:00",
     "age_h": 44.2
@@ -303,9 +402,13 @@
   "Ticles": {
    "actions": [],
    "park": {
-    "text": "Park AFK: W7 Where the Kelp Meets Trench",
-    "why": "best class EXP: 1.35e+24/hr (my read on the metric); most kills instead: W1 Froggy Fields (9.64B credited per 8h)",
+    "text": "Park AFK: W7 Coralcave Perimeter",
+    "why": "147M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
     "switch_hours": 8,
+    "before_claim": [
+     "ballot: bank AFK 24h before a kills-per-kill week",
+     "shrines: place new shrines before large AFK claims (XP lost otherwise)"
+    ],
     "src": "afk.json",
     "save_utc": "2026-12-06T18:57:57.313000+00:00",
     "age_h": 44.2
@@ -314,9 +417,13 @@
   "Tastic": {
    "actions": [],
    "park": {
-    "text": "Park AFK: W7 Where the Kelp Meets Trench",
-    "why": "best class EXP: 1.42e+24/hr (my read on the metric); most kills instead: W1 Froggy Fields (37.5B credited per 8h)",
+    "text": "Park AFK: W7 Coralcave Perimeter",
+    "why": "692M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
     "switch_hours": 8,
+    "before_claim": [
+     "ballot: bank AFK 24h before a kills-per-kill week",
+     "shrines: place new shrines before large AFK claims (XP lost otherwise)"
+    ],
     "src": "afk.json",
     "save_utc": "2026-12-06T18:57:57.313000+00:00",
     "age_h": 44.2
@@ -325,9 +432,13 @@
   "Bish": {
    "actions": [],
    "park": {
-    "text": "Park AFK: W7 Where the Kelp Meets Trench",
-    "why": "best class EXP: 1.36e+24/hr (my read on the metric); most kills instead: W1 Froggy Fields (32.7B credited per 8h)",
+    "text": "Park AFK: W7 Coralcave Perimeter",
+    "why": "697M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
     "switch_hours": 8,
+    "before_claim": [
+     "ballot: bank AFK 24h before a kills-per-kill week",
+     "shrines: place new shrines before large AFK claims (XP lost otherwise)"
+    ],
     "src": "afk.json",
     "save_utc": "2026-12-06T18:57:57.313000+00:00",
     "age_h": 44.2
@@ -351,9 +462,13 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Where the Kelp Meets Trench",
-    "why": "best class EXP: 2.31e+24/hr (my read on the metric); most kills instead: W1 Froggy Fields (38.5B credited per 8h)",
+    "text": "Park AFK: W7 Coralcave Perimeter",
+    "why": "812M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
     "switch_hours": 8,
+    "before_claim": [
+     "ballot: bank AFK 24h before a kills-per-kill week",
+     "shrines: place new shrines before large AFK claims (XP lost otherwise)"
+    ],
     "src": "afk.json",
     "save_utc": "2026-12-06T18:57:57.313000+00:00",
     "age_h": 44.2
@@ -362,9 +477,13 @@
   "Totle": {
    "actions": [],
    "park": {
-    "text": "Park AFK: W7 Jellofish Fields",
-    "why": "best class EXP: 7.48e+23/hr (my read on the metric); most kills instead: W1 Froggy Fields (8.8B credited per 8h)",
+    "text": "Park AFK: W7 Coralcave Perimeter",
+    "why": "277M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
     "switch_hours": 8,
+    "before_claim": [
+     "ballot: bank AFK 24h before a kills-per-kill week",
+     "shrines: place new shrines before large AFK claims (XP lost otherwise)"
+    ],
     "src": "afk.json",
     "save_utc": "2026-12-06T18:57:57.313000+00:00",
     "age_h": 44.2
@@ -373,9 +492,13 @@
   "Matic": {
    "actions": [],
    "park": {
-    "text": "Park AFK: W7 Where the Kelp Meets Trench",
-    "why": "best class EXP: 1.29e+24/hr (my read on the metric); most kills instead: W1 Froggy Fields (8.07B credited per 8h)",
+    "text": "Park AFK: W7 Coralcave Perimeter",
+    "why": "139M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
     "switch_hours": 8,
+    "before_claim": [
+     "ballot: bank AFK 24h before a kills-per-kill week",
+     "shrines: place new shrines before large AFK claims (XP lost otherwise)"
+    ],
     "src": "afk.json",
     "save_utc": "2026-12-06T18:57:57.313000+00:00",
     "age_h": 44.2
@@ -384,9 +507,13 @@
   "Naut": {
    "actions": [],
    "park": {
-    "text": "Park AFK: W7 Jellofish Fields",
-    "why": "best class EXP: 3.49e+23/hr (my read on the metric); most kills instead: W1 Froggy Fields (22.4B credited per 8h)",
+    "text": "Park AFK: W7 Balloon Bay",
+    "why": "495M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
     "switch_hours": 8,
+    "before_claim": [
+     "ballot: bank AFK 24h before a kills-per-kill week",
+     "shrines: place new shrines before large AFK claims (XP lost otherwise)"
+    ],
     "src": "afk.json",
     "save_utc": "2026-12-06T18:57:57.313000+00:00",
     "age_h": 44.2
@@ -395,9 +522,13 @@
   "Topher": {
    "actions": [],
    "park": {
-    "text": "Park AFK: W7 Where the Kelp Meets Trench",
-    "why": "best class EXP: 1.31e+24/hr (my read on the metric); most kills instead: W1 Froggy Fields (21.6B credited per 8h)",
+    "text": "Park AFK: W7 Coralcave Perimeter",
+    "why": "416M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
     "switch_hours": 8,
+    "before_claim": [
+     "ballot: bank AFK 24h before a kills-per-kill week",
+     "shrines: place new shrines before large AFK claims (XP lost otherwise)"
+    ],
     "src": "afk.json",
     "save_utc": "2026-12-06T18:57:57.313000+00:00",
     "age_h": 44.2
@@ -406,9 +537,13 @@
   "Tachio": {
    "actions": [],
    "park": {
-    "text": "Park AFK: W7 Puffpuff Overpass",
-    "why": "best class EXP: 4.31e+22/hr (my read on the metric); most kills instead: W1 Froggy Fields (21.8B credited per 8h)",
+    "text": "Park AFK: W7 Balloon Bay",
+    "why": "502M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
     "switch_hours": 8,
+    "before_claim": [
+     "ballot: bank AFK 24h before a kills-per-kill week",
+     "shrines: place new shrines before large AFK claims (XP lost otherwise)"
+    ],
     "src": "afk.json",
     "save_utc": "2026-12-06T18:57:57.313000+00:00",
     "age_h": 44.2

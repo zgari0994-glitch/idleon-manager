@@ -11,8 +11,11 @@ Order (draft tiering, my read, approved as the queue text):
   Inside a tier: systems on the main-goal need list first (model/priority.json score, code), then the system's own rank.
 Exclusive resources: one currency pool per system; rows that top any stat are taken best-first and the pool is
   reduced by each cost when the owned amount is known, so the same coins are never spent twice. No blended score.
-AFK park: from results/corgan/afk.json (pick none = Layer 2). Metric = class EXP/hr among maps with full survivability,
-  not partial (my read: the only rate every character shares); best credited-kills map shown beside it when different.
+AFK park: from results/corgan/afk.json. Never class EXP (A: Zack T105): most credited kills among maps with full
+  survivability, tied to the main-goal chain's kill step when it has one (T120).
+Chain (60b hookup, T120): main goal + what gates / feeds / boosts it (brain/needs_graph.yaml, 2 steps up), with
+  lever how-to (brain/levers_howto.yaml) and open levers (levers.json when present). A system that feeds a bigger
+  need takes that need's score (my read), tagged on the line.
   Switch time = the sim's claim window (hours until the AFK claim fills).
 Adapters done in v1: upgrades.json (34 systems), afk.json, equinox/emperor/islands timers. Remaining result files are
   listed in ADAPTERS_TODO and named on the output so nothing is silently skipped.
@@ -99,6 +102,91 @@ def active_goals():
     return [x for x in g if x.get('active')]
 
 
+# ---------------- needs graph + lever how-to (queue 60b brain hookup, T120) ----------------
+# Node names = brain/systems slugs (needs_graph.yaml). Brain systems, priority sections and how-to labels map to them
+# by name; ALIAS covers the ones whose names differ. Unmapped = no chain info, never guessed.
+ALIAS = {'bubbles': 'alchemy_bubbles', 'alchemy_bubbles': 'alchemy_bubbles', 'vials': 'alchemy_vials',
+         'sigils': 'alchemy_p2w', 'spelunking': 'spelunk', 'deathnote': 'death_note', 'salt_lick': 'saltlick',
+         'forge': 'forge_upgrades', 'cooking_meals': 'meals', 'coral_kid': 'divinity_coral_kid', 'gem_shop': 'gemshop',
+         'vault_summoning': 'vault', 'lab_mainframe': 'lab_bonuses', 'lab': 'lab_bonuses'}
+KIND_ORDER = {'gates': 0, 'feeds': 1, 'boosts': 2, 'timing': 3}
+CHAIN_DEPTH = 2          # main goal + 2 steps upstream (my read: deeper links are too weak to rank on)
+KILL_NODES = {'combat', 'death_note', 'world_progress', 'world_bosses', 'weekly_boss'}
+
+
+def node(name):
+    import re
+    k = re.sub(r'[^a-z0-9]+', '_', re.sub(r'^the ', '', str(name).lower().strip())).strip('_')
+    return ALIAS.get(k, k)
+
+
+def graph():
+    try: return (yaml.safe_load(open(ROOT / 'brain' / 'needs_graph.yaml')) or {}).get('links') or []
+    except Exception: return []
+
+
+def howto():
+    """node -> how-to lines (lever map Part 1)."""
+    try: h = (yaml.safe_load(open(ROOT / 'brain' / 'levers_howto.yaml')) or {}).get('systems') or {}
+    except Exception: return {}
+    out = {}
+    for lab, v in h.items():
+        for x in (v or {}).get('howto') or []:
+            if 'GAP' not in x.get('how', ''): out.setdefault(node(lab), []).append(x)
+    return out
+
+
+def open_levers():
+    """node -> count of lever terms with an upgrade row that is not maxed (levers.json, runner). None = file absent."""
+    try:
+        import levers as _L
+        lv = _L.load()
+    except Exception:
+        return None
+    out = {}
+    for st in (lv.get('stats') or {}).values():
+        for t in (st.get('terms') if isinstance(st, dict) else None) or []:
+            u = t.get('upgrade')
+            if u and not u.get('maxed'): out[node(t.get('system'))] = out.get(node(t.get('system')), 0) + 1
+    return out
+
+
+def upstream(links, start, depth):
+    """Links into `start`, walked `depth` steps up. Each step: link + depth + the node it serves."""
+    seen, steps, frontier = {start}, [], [start]
+    for d in range(1, depth + 1):
+        nxt = []
+        for n in frontier:
+            for l in sorted((l for l in links if l['to'] == n), key=lambda l: KIND_ORDER.get(l['kind'], 9)):
+                steps.append({**l, 'depth': d, 'serves': n, 'my_read': 'my_read' in str(l.get('source'))})
+                if l['from'] not in seen: seen.add(l['from']); nxt.append(l['from'])
+        frontier = nxt
+    return steps
+
+
+def chain(top, links, how, lev):
+    """Main-goal chain: the goal, then whatever gates / feeds / boosts it (needs graph), each with how-to + open levers."""
+    if not top: return None
+    g = node(top['section'])
+    steps = upstream(links, g, CHAIN_DEPTH)
+    for s in steps:
+        s['howto'] = how.get(s['from'], [])[:2]
+        if lev is not None: s['open_levers'] = lev.get(s['from'], 0)
+    return {'goal': top['section'], 'node': g, 'score': top.get('score', 0), 'why': top.get('why'),
+            'howto': how.get(g, [])[:2], 'open_levers': None if lev is None else lev.get(g, 0), 'steps': steps}
+
+
+def inherited(need, links):
+    """Node -> (score, system it serves, link) : a system that gates / feeds / boosts a need-list system takes that
+    system's need score when higher than its own (my read: same mechanism as Vision 1.4, B takes A's target)."""
+    out = {}
+    for sec, sc in need.items():
+        for s in upstream(links, node(sec), CHAIN_DEPTH):
+            if s['kind'] == 'timing': continue
+            if sc > out.get(s['from'], (0,))[0]: out[s['from']] = (sc, sec, s)
+    return out
+
+
 def act(who, system, text, why, tier, rank, src, save_utc, **kw):
     return {'who': who, 'system': system, 'text': text, 'why': why, 'tier': tier, 'rank': rank, 'src': src,
             'save_utc': save_utc, **kw}
@@ -176,20 +264,36 @@ def adapt_upgrades(latest_utc):
     return out, []
 
 
-def park(latest_utc):
+def park(latest_utc, ch_info=None, links=()):
+    """AFK park (A: Zack T105): never class EXP; park = the character's step in the main-goal chain. AFK results only
+    rate maps, so the map pick = most credited kills (feeds Death Note / drop rate / map pushes); the chain link that
+    makes kills the need is named when the chain has one. Timing links into combat (shrines, ballot) are shown before
+    the claim. Non-combat chain steps (e.g. Spelunking) are actions, not parks, until their adapters exist."""
     a = load('afk')
     if not a: return {}
+    kill_step, kill_node = None, None
+    if ch_info:
+        if ch_info['node'] in KILL_NODES: kill_step, kill_node = f"main goal {ch_info['goal']}", ch_info['node']
+        else:
+            k = next((s for s in ch_info['steps'] if s['from'] in KILL_NODES), None)
+            if k: kill_step, kill_node = f"{k['from']} {k['kind']} {k['serves']}" + (f" at {k['at']}" if k.get('at') else ''), k['from']
+    before = [f"{l['from']}: {l['what']}" for l in links if l['to'] == 'combat' and l['kind'] == 'timing']
     out = {}
     for ch in a['characters']:
         nick = FULL.get(ch['name'], ch['name'])
         ok = [m for m in ch['maps'] if (m.get('survivability') or 0) >= 100 and not m.get('partial')]
         if not ok: out[nick] = {'text': 'Park: no safe AFK map in the sim', 'why': '', 'src': 'afk.json'}; continue
-        e = max(ok, key=lambda m: m.get('exp_per_hr') or 0)
-        k = max(ok, key=lambda m: m.get('kill_credit') or 0)
-        why = f"best class EXP: {short(e['exp_per_hr'])}/hr (my read on the metric)"
-        if k is not e: why += f"; most kills instead: W{k['world']} {k['map']} ({short(k['kill_credit'])} credited per {k['claim_hours']}h)"
-        out[nick] = {'text': f"Park AFK: W{e['world']} {e['map']}", 'why': why, 'switch_hours': e.get('claim_hours'),
-                     'src': 'afk.json', 'save_utc': a['save_utc'], 'age_h': age(a['save_utc'], latest_utc)}
+        # Death Note step = raw kill count; map push / no kill step = highest world it clears safely, most kills there
+        # (my read: W1 kills don't move later-world progress)
+        if kill_node == 'death_note':
+            k = max(ok, key=lambda m: m.get('kill_credit') or 0)
+        else:
+            k = max(ok, key=lambda m: (m.get('world') or 0, m.get('kill_credit') or 0))
+        why = f"{short(k['kill_credit'])} credited kills per {k['claim_hours']}h"
+        why += f"; chain: {kill_step}, highest world it clears safely" if kill_step and kill_node != 'death_note' else (
+            f"; chain: {kill_step}" if kill_step else "; no kill step in the main-goal chain: highest safe world (my read)")
+        out[nick] = {'text': f"Park AFK: W{k['world']} {k['map']}", 'why': why, 'switch_hours': k.get('claim_hours'),
+                     'before_claim': before, 'src': 'afk.json', 'save_utc': a['save_utc'], 'age_h': age(a['save_utc'], latest_utc)}
     return out
 
 
@@ -199,19 +303,30 @@ def build():
     snap, latest_utc = latest_save()
     need, top = needs()
     acts, missing = adapt_upgrades(latest_utc)
+    links, how, lev = graph(), howto(), open_levers()
+    ch_info = chain(top, links, how, lev)
+    inh = inherited(need, links)
+    chain_nodes = {ch_info['node']} | {x['from'] for x in ch_info['steps']} if ch_info else set()
     goals = active_goals()
     gsys = {g['system'].lower(): g for g in goals}
     for a in acts:                                    # goals 7.3: an active goal pulls its system's lines to tier 1
         g = gsys.get(a['system'].lower())
         if g and a['tier'] > 1: a['tier'] = 1; a['goal'] = g['id']
         a['need'] = need.get(a['system'].lower(), 0)
+        n = node(a['system']); i = inh.get(n)
+        if i and i[0] > a['need']:                    # 60b: gates / feeds / boosts a bigger need -> takes its score
+            a['need'] = i[0]; a['serves'] = f"{i[2]['kind']} {i[1]}: {i[2]['what']}" + (' (my read)' if i[2]['my_read'] else '')
+        if n in chain_nodes: a['chain'] = True
         a['age_h'] = age(a['save_utc'], latest_utc)
-    acts.sort(key=lambda a: (a['tier'], -a['need'], a['system'], a['rank']))
-    parks = park(latest_utc)
+    acts.sort(key=lambda a: (a['tier'], -a['need'], not a.get('chain'), a['system'], a['rank']))
+    parks = park(latest_utc, ch_info, links)
     cards = {}
     for nick in ['Global'] + ORDER:
         cards[nick] = {'actions': [a for a in acts if a['who'] == nick], 'park': parks.get(nick)}
-    return {'snapshot': snap, 'latest_utc': latest_utc, 'main_goal': top,
+    bc = next((p.get('before_claim') for p in parks.values() if p.get('before_claim')), None)
+    if bc: cards['Global']['before_claim'] = bc
+    return {'snapshot': snap, 'latest_utc': latest_utc, 'main_goal': top, 'chain': ch_info,
+            'levers_json': lev is not None,
             'active_goals': [g['id'] for g in goals],
             'adapters_todo': ADAPTERS_TODO + missing, 'cards': cards}
 
@@ -221,14 +336,27 @@ def md(b, only=None):
            f"Main goal: {b['main_goal']['section']} ({b['main_goal']['why']})" if b.get('main_goal') else 'Main goal: none',
            f"Active goals: {', '.join(b['active_goals']) or 'none'}",
            f"Not read yet (adapters to build): {', '.join(b['adapters_todo'])}", '']
+    c = b.get('chain')
+    if c and not only:
+        out.append(f"## Main-goal chain: {c['goal']}" + ('' if b.get('levers_json') else ' (levers.json not in repo: open-lever counts skipped)'))
+        for h in c['howto']: out.append(f"- how: {h['how']} [{h['source']}]")
+        for s in c['steps']:
+            lv = f", {s['open_levers']} open levers" if s.get('open_levers') else ''
+            out.append(f"- {'  ' * (s['depth'] - 1)}{s['from']} {s['kind']} {s['serves']}{(' at ' + str(s['at'])) if s.get('at') else ''}: "
+                       f"{s['what']} [{'my read' if s['my_read'] else s['source']}]{lv}")
+            for h in s.get('howto') or []: out.append(f"  {'  ' * (s['depth'] - 1)}- how: {h['how']} [{h['source']}]")
+        out.append('')
     for nick, c in b['cards'].items():
         if only and nick != only: continue
         out.append(f"## {nick}")
         for a in c['actions']:
             ag = f" [save {a['age_h']}h older]" if a.get('age_h') else ''
-            out.append(f"- T{a['tier']} {a['text']} ({a['why']}){ag}")
+            sv = f" [{a['serves']}]" if a.get('serves') else ''
+            out.append(f"- T{a['tier']} {a['text']} ({a['why']}){sv}{ag}")
+        for x in c.get('before_claim') or []: out.append(f"- Before claiming AFK (all): {x}")
         p = c.get('park')
-        if p: out.append(f"- {p['text']}, switch in ~{p.get('switch_hours')}h ({p['why']})")
+        if p:
+            out.append(f"- {p['text']}, switch in ~{p.get('switch_hours')}h ({p['why']})")
         out.append('')
     return '\n'.join(out)
 

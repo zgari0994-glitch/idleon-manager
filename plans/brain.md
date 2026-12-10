@@ -3,6 +3,17 @@ Main goal: Spelunking (its next 4 caves unlock things other systems are waiting 
 Active goals: none
 Not read yet (adapters to build): cogs, jelly, research, sneak, killroy, cooking, farming, sailing, vman, spelunk, royal, dropdmg, fountain, jar, statues, clamworks, cglunko, opal, prisma, monument, glimbo, minehead, fishing, coinmulti, pickle, traps, refinery, deathnote, printer, coralkid, worship, cards, statengine (on demand)
 
+## Main-goal chain: Spelunking (levers.json not in repo: open-lever counts skipped)
+- how: All characters on the final cavern (after the Pit of Pages fix) [Pulse 2026-11-01 7EkdEAkWYng 00:05:39]
+- how: Setup = Spelunking optimizer (T30); full Optimize not run [my_read]
+- world_progress gates spelunk at later W7 maps: Spelunking progression [Griffy 2026-04-23 kD7KZ5zX6Ss 00:26:02]
+- advice_fish boosts spelunk: Advice on Being Tired when affordable [my read]
+- dancing_coral boosts spelunk: +5% Spelunking POW per Isaccian shrine level above 200, +3% amber per Crystal shrine level above 200 [my read]
+- sushi_station boosts spelunk: triple Spelunking POW bonus [my read]
+-   research gates sushi_station at Research level 52 (Heat of the East Wind): Griffy high-tier sushi strategy (tier 54, Perfectos) [Griffy 2026-04-01]
+    - how: Grid points by Pulse tiers: Optical Monocle, then Kaleidoscope to max (S) [Pulse 2026-09-02]
+    - how: Then Better Button 1 and Tiny Cogs (A) [Pulse 2026-09-22]
+
 ## Global
 - T2 Stamps: level Multitool Stamp 180 -> 181 (+0.4% Laboratory efficiency on Tachio, +0.29% Trapping efficiency on Naut, +0.25% Catching efficiency on Naut, costs 1.22e+19 coins) [save 44.2h older]
 - T2 Stamps: level Maxo Slappo Stamp 98 -> 99 (+0.33% accuracy on Ticles, +0.13% max-hp on Ticles, costs 6.98e+18 coins) [save 44.2h older]
@@ -18,39 +29,41 @@ Not read yet (adapters to build): cogs, jelly, research, sneak, killroy, cooking
 - T2 Legend Talents: level Midusian Appetite 0 -> 1 (+13.1% max-hp on Tastic, +12.8% accuracy on Ticles, +12.4% damage on Totle, costs 1 Legend Points) [save 44.2h older]
 - T2 Legend Talents: level Reduced Jail Sentence 0 -> 1 (+150% Laboratory EXP on Zemo, costs 1 Legend Points) [save 44.2h older]
 - T2 Zenith Market: level TRUE ZEN 8 -> 9 (+4.85% accuracy on Tacular, +4.31% Mining efficiency on Topher, +3.28% Catching efficiency on Tachio, costs 10 Zenith Clusters, you have 19) [save 44.2h older]
+- Before claiming AFK (all): ballot: bank AFK 24h before a kills-per-kill week
+- Before claiming AFK (all): shrines: place new shrines before large AFK claims (XP lost otherwise)
 
 ## Zemo
 - T2 Grimoire: level Superior Crop Research 74 -> 75 (+0.6% coins on Zemo, +0.13% damage on Tachio, costs 35.6B Femur bones, you have 1.09T) [save 44.2h older]
-- Park AFK: W7 Where the Kelp Meets Trench, switch in ~8h (best class EXP: 1.89e+24/hr (my read on the metric); most kills instead: W1 Froggy Fields (15.7B credited per 8h))
+- Park AFK: W7 Coralcave Perimeter, switch in ~8h (241M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely)
 
 ## Cat
-- T2 Emperor: fight 7 Showdown attempts (7 of 11 banked) [save 44.2h older]
-- Park AFK: W7 Jellofish Fields, switch in ~8h (best class EXP: 1.42e+24/hr (my read on the metric); most kills instead: W1 Froggy Fields (108B credited per 8h))
+- T2 Emperor: fight 7 Showdown attempts (7 of 11 banked) [feeds compass: Emperor dust bonus] [save 44.2h older]
+- Park AFK: W7 Coralcave Perimeter, switch in ~8h (2.17B credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely)
 
 ## Ticles
-- Park AFK: W7 Where the Kelp Meets Trench, switch in ~8h (best class EXP: 1.35e+24/hr (my read on the metric); most kills instead: W1 Froggy Fields (9.64B credited per 8h))
+- Park AFK: W7 Coralcave Perimeter, switch in ~8h (147M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely)
 
 ## Tastic
-- Park AFK: W7 Where the Kelp Meets Trench, switch in ~8h (best class EXP: 1.42e+24/hr (my read on the metric); most kills instead: W1 Froggy Fields (37.5B credited per 8h))
+- Park AFK: W7 Coralcave Perimeter, switch in ~8h (692M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely)
 
 ## Bish
-- Park AFK: W7 Where the Kelp Meets Trench, switch in ~8h (best class EXP: 1.36e+24/hr (my read on the metric); most kills instead: W1 Froggy Fields (32.7B credited per 8h))
+- Park AFK: W7 Coralcave Perimeter, switch in ~8h (697M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely)
 
 ## Tacular
 - T2 Compass: level Abomination Slayer XVII 3 -> 4 (+0.28% Laboratory efficiency on Tachio, +0.21% Trapping efficiency on Naut, +0.19% Cooking efficiency on Naut, costs 1.15B Moondust, you have 1.61B) [save 44.2h older]
-- Park AFK: W7 Where the Kelp Meets Trench, switch in ~8h (best class EXP: 2.31e+24/hr (my read on the metric); most kills instead: W1 Froggy Fields (38.5B credited per 8h))
+- Park AFK: W7 Coralcave Perimeter, switch in ~8h (812M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely)
 
 ## Totle
-- Park AFK: W7 Jellofish Fields, switch in ~8h (best class EXP: 7.48e+23/hr (my read on the metric); most kills instead: W1 Froggy Fields (8.8B credited per 8h))
+- Park AFK: W7 Coralcave Perimeter, switch in ~8h (277M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely)
 
 ## Matic
-- Park AFK: W7 Where the Kelp Meets Trench, switch in ~8h (best class EXP: 1.29e+24/hr (my read on the metric); most kills instead: W1 Froggy Fields (8.07B credited per 8h))
+- Park AFK: W7 Coralcave Perimeter, switch in ~8h (139M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely)
 
 ## Naut
-- Park AFK: W7 Jellofish Fields, switch in ~8h (best class EXP: 3.49e+23/hr (my read on the metric); most kills instead: W1 Froggy Fields (22.4B credited per 8h))
+- Park AFK: W7 Balloon Bay, switch in ~8h (495M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely)
 
 ## Topher
-- Park AFK: W7 Where the Kelp Meets Trench, switch in ~8h (best class EXP: 1.31e+24/hr (my read on the metric); most kills instead: W1 Froggy Fields (21.6B credited per 8h))
+- Park AFK: W7 Coralcave Perimeter, switch in ~8h (416M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely)
 
 ## Tachio
-- Park AFK: W7 Puffpuff Overpass, switch in ~8h (best class EXP: 4.31e+22/hr (my read on the metric); most kills instead: W1 Froggy Fields (21.8B credited per 8h))
+- Park AFK: W7 Balloon Bay, switch in ~8h (502M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely)
