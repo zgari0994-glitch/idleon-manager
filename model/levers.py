@@ -69,8 +69,16 @@ def _cands(name):
     key = re.match(r"([A-Za-z]+[A-Z]\d+)\b", name)  # StampA28 Lv62 -> StampA28
     if key:
         c.append(key.group(1))
-    # Gallery Nametag4/Trophy20 NOT key-matched: runner gallery keys != Toolbox/corgan item IDs (Thread 110 check:
-    # Nametag13 Lv3 hit a level-1 tag). Needs the runner adapter to carry the Toolbox ID first.
+    # Gallery (Thread 111): runner keys tag_<ID>/trophy_<ID> already use the Toolbox ID (= save index, 0 mismatches).
+    # corgan labels nametags 1-based: NametagN = tag_<N-1> (9 of 9 owned tags' levels agree on the 12-08 save; tag_N
+    # put Nametag13 Lv3 on a level-1 tag). Trophies use the same number: TrophyN = trophy_N (Trophy3/7 slot0/1 = the two
+    # in gallery inventory). Level in the label must equal the row level, else no join (checked in _match).
+    g = re.match(r"Nametag(\d+)\b", name)
+    if g:
+        c.append("tag_%d" % (int(g.group(1)) - 1))
+    g = re.match(r"Trophy(\d+)\b", name)
+    if g:
+        c.append("trophy_" + g.group(1))
     return c
 
 # parent-path label words allowed per upgrades system (a parent only counts when its label names that system)
@@ -94,6 +102,9 @@ def _match(term, m, eff=None, sysk=None):
     for c in _cands(t):
         r = m.get(_norm(c))
         if r:
+            lv = re.search(r"\bLv(\d+)\b", t)
+            if r.get("category") == "nametag" and lv and r.get("level") is not None and int(lv.group(1)) != r.get("level"):
+                continue
             return r, "name"
     for n in (term.get("notes") or {}).values():
         g = re.search(r"(power|quicc|high-?iq|kazam) bubble (\d+)", str(n), re.I)
