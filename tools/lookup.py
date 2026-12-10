@@ -34,6 +34,14 @@ if FULL:
 path = None
 if '--path' in args:
     i = args.index('--path'); path = args[i + 1]; del args[i:i + 2]
+if args and args[0] == 'needs':  # queue 60b Part 2 (T119): links between systems the stat descriptors miss
+    import yaml as _y
+    _L = (_y.safe_load(open(ROOT / 'brain' / 'needs_graph.yaml')) or {}).get('links') or []
+    _q = '_'.join(args[1:]).lower()
+    _r = [l for l in _L if not _q or _q in l['from'] or _q in l['to']]
+    if not _r: print('no links for', _q, '| nodes:', ' '.join(sorted({l['from'] for l in _L} | {l['to'] for l in _L}))); sys.exit(1)
+    for l in _r: print(f"{l['from']} -> {l['to']} [{l['kind']}{', at ' + l['at'] if l.get('at') else ''}] {l['what']} ({l['source']})")
+    sys.exit(0)
 if args and args[0] == 'levers':  # queue 60b (Thread 107): lever map Part 1, results/corgan/levers.json from the runner
     import json as _j
     _lf = ROOT / 'results' / 'corgan' / 'levers.json'

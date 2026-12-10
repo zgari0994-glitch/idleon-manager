@@ -1,0 +1,78 @@
+# Needs graph (queue 60b Part 2, Thread 119). Links between systems that corgan's stat descriptors miss:
+# currencies/materials one system makes and another spends, unlock gates, and rate boosts that never show up
+# as a damage / drop rate / class EXP / coins / skill number. Stat links stay in the lever map (Part 1), not here.
+# Nodes = brain/systems/<slug>.md names. kind: feeds (A makes something B spends) | gates (B, or part of it, is
+# locked until A reaches the point in `at`) | boosts (A raises B's rate) | timing (do A in B's window).
+# source = creator + date (+ video id time) from the brain note; my_read = no source, Claude's read, labeled on cards.
+# Read by tools/lookup.py needs [system]; the brain (queue 60) uses it for chain steps and parks.
+links:
+  # --- currencies and materials ---
+  - {from: forge_upgrades, to: anvil, kind: feeds, what: "bars for anvil production", source: "Griffy 2025-01-02 6Xx0tTVFLBE 00:09:47"}
+  - {from: forge_upgrades, to: armor_sets, kind: feeds, what: "bars for new gear (Godshard and up)", source: "Griffy 2025-01-02 6Xx0tTVFLBE 00:09:47"}
+  - {from: forge_upgrades, to: alchemy_vials, kind: feeds, what: "bars for Godshard / Dreadlo vials; forge capacity is S tier", source: "Griffy 2025-01-02 6Xx0tTVFLBE 00:09:47"}
+  - {from: trapping, to: alchemy_vials, kind: feeds, what: "critters buy vial levels", source: "Griffy (brain/systems/trapping.md)"}
+  - {from: trapping, to: anvil, kind: feeds, what: "critters for anvil tab 4 (Penguins)", source: "Griffy (brain/systems/trapping.md)"}
+  - {from: refinery, to: saltlick, kind: feeds, what: "salts pay for Salt Lick levels", source: "Toolbox 2026-11-27"}
+  - {from: refinery, to: armor_sets, kind: feeds, what: "salts 8 and 9 for void-tier gear; cover the Orange deficit first", source: "Griffy 2026-10-04 N5yJ4-tZLbY 19:26"}
+  - {from: printer, to: refinery, kind: feeds, what: "print refinery monster drops (resample on Wind Walker)", source: "Griffy (brain/systems/printer.md)"}
+  - {from: printer, to: atom_collider, kind: feeds, what: "printer output feeds the Aluminium Stamp Supercharger 0 -> 50", source: "Griffy 2026-01-29"}
+  - {from: clam_work, to: greenstacks, kind: feeds, what: "print the Clam Work resource on an early worker class before running", source: "Pulse 2026-10-31 6JgdYbiEKus 00:05:07"}
+  - {from: colo_scores, to: beanstalk, kind: feeds, what: "W5 + W6 Colosseum runs drop golden food", source: "Griffy 2026-07-19 aUdMKlRf_v4 00:25:30"}
+  - {from: cooking, to: meals, kind: feeds, what: "kitchens level meals; spice on kitchen speed", source: "Toolbox + wiki (brain/systems/cooking.md)"}
+  - {from: meals, to: lab_jewels, kind: feeds, what: "Sticky Bun stock for a lab-wide jewel", source: "Toolbox (brain/systems/lab_jewels.md)"}
+  - {from: meals, to: cooking, kind: boosts, what: "shelf ribbons on Yumi Peachring (T20), then cauliflower T8-9", source: "Griffy (brain/systems/meals.md)"}
+  - {from: stamps, to: cooking, kind: boosts, what: "Ladle stamp toward 180 (ladles)", source: "Toolbox (brain/systems/stamps.md)"}
+  - {from: emperor, to: grimoire, kind: feeds, what: "Emperor bones bonus", source: "Griffy 2026-08-03 ypb7kpQov30 00:05:36 + Pulse 2026-10-31 6JgdYbiEKus 00:14:18"}
+  - {from: emperor, to: compass, kind: feeds, what: "Emperor dust bonus", source: "Griffy 2026-08-03 ypb7kpQov30 00:05:36 + Pulse 2026-10-31 6JgdYbiEKus 00:14:18"}
+  - {from: emperor, to: tesseract, kind: feeds, what: "Emperor tachyons bonus", source: "Griffy 2026-08-03 ypb7kpQov30 00:05:36 + Pulse 2026-10-31 6JgdYbiEKus 00:14:18"}
+  - {from: emperor, to: gaming, kind: feeds, what: "Emperor bits bonus (next win 87 = Gaming bits)", source: "Toolbox (queue 38)"}
+  - {from: killroy, to: sailing, kind: feeds, what: "weekly skulls toward the Skulls upgrade (16)", source: "AutoReview + Griffy (brain/systems/killroy.md)"}
+  - {from: glimbo, to: vault, kind: feeds, what: "cheap Glimbo trades raise vault max levels (skip reserved items)", source: "Pulse 2026-11-16 glvAam8Mol8 00:04:53"}
+  - {from: snail_mail, to: gaming, kind: feeds, what: "Snail Mail from Meadow runs (normal run, deepest, 3-4 characters)", source: "Pulse 2026-11-13 0DX3KPt_VlM 00:02:26"}
+  - {from: snail_mail, to: caverns, kind: feeds, what: "same Meadow run gives Blinding Lanterns for the Hole", source: "Pulse (brain/systems/snail_mail.md)"}
+  - {from: world_bosses, to: tome, kind: feeds, what: "daily world boss in a max party multiplies flobbers + dungeon drops, feeds Tome", source: "Pulse 2026-09-08 0xjp2t-iukY 00:14:19"}
+  - {from: npc_tokens, to: weekly_boss, kind: feeds, what: "Bellows quest 3 on characters that lack it", source: "Griffy (brain/systems/npc_tokens.md)"}
+  - {from: equinox, to: lab_bonuses, kind: feeds, what: "Laboratory Fuse when the dream bar fills", source: "AutoReview (brain/systems/equinox.md)"}
+  - {from: lab_jewels, to: lab_bonuses, kind: feeds, what: "2 lab-wide jewels (Sticky Bun, Bamboo Forest spice, Dark Lantern)", source: "Toolbox (brain/systems/lab_jewels.md)"}
+  - {from: caverns, to: divinity, kind: feeds, what: "Lamp W5 wishes give Divinity points (~50 is very good)", source: "Pulse 2026-11-12; Griffy 2026-10-04"}
+  - {from: caverns, to: death_note, kind: feeds, what: "Gambit push 535K -> 710K", source: "Toolbox 2026-11-28"}
+  - {from: gemshop, to: printer, kind: feeds, what: "next sample slot", source: "Griffy (brain/systems/gemshop.md)"}
+  - {from: gemshop, to: caverns, kind: feeds, what: "Conjuror points + opals (permanent multiplier)", source: "Pulse 2026-09-04 ofuB4YV8gkM 00:27:52"}
+  - {from: alchemy_p2w, to: alchemy_bubbles, kind: boosts, what: "90% Bargain Tag + Dense Water daily, spend most liquid each day", source: "Griffy 2026-11-07 __0_dvPFI_E 00:24:41"}
+  - {from: advice_fish, to: spelunk, kind: boosts, what: "Advice on Being Tired when affordable", source: "Griffy 2026-08-29 IbKDBxBJRzQ 00:20:09 (order my_read)"}
+  # --- unlock gates ---
+  - {from: anvil, to: armor_sets, kind: gates, at: "anvil tab 4", what: "Lustre + next tools", source: "Griffy 2026-10-28 C2oiRVIpmq8 01:11:34"}
+  - {from: worship, to: equinox, kind: gates, at: "Worship 500+", what: "Equinox dreams", source: "Griffy 2026-10-28 + Nocturne 2025-09-08"}
+  - {from: worship, to: menagerie, kind: gates, at: "waves 961 -> 1100 (Mission 6, shells)", what: "Menagerie rank 6 -> 7 needs 3 shells", source: "Toolbox 2026-11-27"}
+  - {from: worship, to: prayers, kind: gates, at: "Tower Defense waves (Goblin Gorefest wave 81 = Shiny Snitch)", what: "new prayers", source: "Griffy 2026-11-07"}
+  - {from: menagerie, to: breeding, kind: gates, at: "Luminous Menagerie (Ticles)", what: "Crucible rounds 0 -> 250", source: "Zack 2026-11-19; Pulse 2026-10-19"}
+  - {from: breeding, to: star_signs, kind: gates, at: "Rift unlock + shiny pets", what: "all reachable star signs infinite", source: "Griffy 2026-10-16 yxgmoZQ59mY 01:04:18"}
+  - {from: research, to: sushi_station, kind: gates, at: "Research level 52 (Heat of the East Wind)", what: "Griffy high-tier sushi strategy (tier 54, Perfectos)", source: "Griffy 2026-04-01"}
+  - {from: world_progress, to: the_button, kind: gates, at: "W7 map push", what: "The Button + Jelly Operator", source: "Toolbox/cards4 2026-11-28"}
+  - {from: research, to: the_button, kind: gates, at: "Totle Research level", what: "The Button + Jelly Operator", source: "Toolbox/cards4 2026-11-28"}
+  - {from: world_progress, to: spelunk, kind: gates, at: "later W7 maps", what: "Spelunking progression", source: "Griffy 2026-04-23 kD7KZ5zX6Ss 00:26:02"}
+  - {from: world_progress, to: glimbo, kind: gates, at: "later W7 maps (Litterfish)", what: "new Glimbo trades", source: "Griffy 2026-04-23 kD7KZ5zX6Ss 00:26:02"}
+  - {from: world_progress, to: research, kind: gates, at: "later W7 maps", what: "research mining", source: "Griffy 2026-04-23 kD7KZ5zX6Ss 00:26:02"}
+  - {from: slab, to: sailing, kind: gates, at: "40 easy Slab items", what: "Slab bonuses", source: "Griffy 2026-04-23 kD7KZ5zX6Ss 00:47:59"}
+  - {from: slab, to: sneaking, kind: gates, at: "40 easy Slab items", what: "Slab bonuses", source: "Griffy 2026-04-23 kD7KZ5zX6Ss 00:47:59"}
+  - {from: construction_buildings, to: library, kind: gates, at: "Talent Book Library in a build slot", what: "library checkouts", source: "Griffy 2026-10-28 C2oiRVIpmq8 01:02:26"}
+  - {from: construction_buildings, to: death_note, kind: gates, at: "Death Note building in a build slot", what: "Death Note", source: "Griffy 2026-10-28 C2oiRVIpmq8 01:02:26"}
+  - {from: construction_buildings, to: trapping, kind: gates, at: "Trapper Drone in a build slot", what: "drone traps", source: "Griffy 2026-10-28 C2oiRVIpmq8 01:02:26"}
+  # --- rate boosts and multipliers the descriptors don't carry ---
+  - {from: alchemy_bubbles, to: printer, kind: boosts, what: "big multi-resource bubbles drive prints; Warriors Rule toward 950", source: "Griffy 2026-10-16; Griffy 2026-09-21"}
+  - {from: saltlick, to: refinery, kind: boosts, what: "Explosive Salts = Refinery speed (Refinery is A tier, above cooking)", source: "Griffy 2026-01-29; Toolbox"}
+  - {from: saltlick, to: cooking, kind: boosts, what: "Nullo Salt = cooking mastery", source: "Toolbox 2026-11-27"}
+  - {from: poppy, to: ballot, kind: boosts, what: "pet Poppy doubles Ballot", source: "Griffy 2026-09-21 KHuU392EW-4 00:04:47"}
+  - {from: poppy, to: meritocracy, kind: boosts, what: "pet Poppy doubles Meritocracy", source: "Griffy 2026-09-21 KHuU392EW-4 00:04:47"}
+  - {from: bubba, to: construction_buildings, kind: boosts, what: "Bubba build rate bonus", source: "Toolbox (parser, brain/systems/bubba.md)"}
+  - {from: bubba, to: worship, kind: boosts, what: "Bubba soul gain bonus", source: "Toolbox (parser, brain/systems/bubba.md)"}
+  - {from: bubba, to: trapping, kind: boosts, what: "Bubba critter bonus", source: "Toolbox (parser, brain/systems/bubba.md)"}
+  - {from: bubba, to: atom_collider, kind: boosts, what: "Bubba atom cost cut", source: "Toolbox (parser, brain/systems/bubba.md)"}
+  - {from: dancing_coral, to: spelunk, kind: boosts, what: "+5% Spelunking POW per Isaccian shrine level above 200, +3% amber per Crystal shrine level above 200", source: my_read}
+  - {from: sushi_station, to: spelunk, kind: boosts, what: "triple Spelunking POW bonus", source: my_read}
+  - {from: spelunk, to: gallery, kind: feeds, what: "amber shop / cave progress opens gallery, hat rack and cape vine slots", source: my_read}
+  # --- timing windows ---
+  - {from: ballot, to: divinity_coral_kid, kind: timing, what: "pre-stack Div points before a divinity ballot week; altar early in the week", source: "Griffy / Pulse 2026-07-29 _maMoJLg6YE; Pulse 2026-11-07 pj3l9w3oOp8"}
+  - {from: ballot, to: combat, kind: timing, what: "bank AFK 24h before a kills-per-kill week", source: "Griffy / Pulse 2026-07-29 _maMoJLg6YE"}
+  - {from: ballot, to: owl, kind: timing, what: "feather/fish production week: vote it, push clickers that week", source: "Griffy 2026-01-29"}
+  - {from: shrines, to: combat, kind: timing, what: "place new shrines before large AFK claims (XP lost otherwise)", source: "Griffy 2026-09-21 KHuU392EW-4 01:15:28"}
