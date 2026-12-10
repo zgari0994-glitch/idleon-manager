@@ -100,9 +100,6 @@
  "levers_json": false,
  "active_goals": [],
  "adapters_todo": [
-  "research",
-  "sneak",
-  "killroy",
   "cooking",
   "farming",
   "sailing",
@@ -317,6 +314,18 @@
     },
     {
      "who": "Global",
+     "system": "Sneaking",
+     "text": "Sneaking: move ninja twin 11 to floor 7",
+     "why": "corgan best (1 farmers with support on Floor 7): twin 11 is on no floor, earns nothing",
+     "tier": 2,
+     "rank": 0,
+     "src": "sneak.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "need": 0,
+     "age_h": 44.2
+    },
+    {
+     "who": "Global",
      "system": "Zenith Market",
      "text": "Zenith Market: level TRUE ZEN 8 -> 9",
      "why": "+4.85% accuracy on Tacular, +4.31% Mining efficiency on Topher, +3.28% Catching efficiency on Tachio, costs 10 Zenith Clusters, you have 19",
@@ -327,6 +336,20 @@
      "key": "zenith_0",
      "n_stats": 22,
      "need": 0,
+     "age_h": 44.2
+    },
+    {
+     "who": "Global",
+     "system": "Research",
+     "text": "Research: move 2 shapes/lenses",
+     "why": "corgan +6.7% research exp/hr; level 47, 295K -> 314K exp/hr; next level in ~3.6h",
+     "tier": 3,
+     "rank": 1,
+     "src": "research.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "need": 54,
+     "serves": "gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)",
+     "chain": true,
      "age_h": 44.2
     },
     {

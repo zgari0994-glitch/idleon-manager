@@ -1,7 +1,7 @@
 # Layer 2 brain v1, save 20261208T1509
 Main goal: Spelunking (its next 4 caves unlock things other systems are waiting on (Teal Summoning, +30 meal levels, Ethereal Sigils))
 Active goals: none
-Not read yet (adapters to build): research, sneak, killroy, cooking, farming, sailing, vman, royal, dropdmg, fountain, jar, statues, clamworks, cglunko, opal, prisma, monument, glimbo, minehead, fishing, coinmulti, pickle, traps, deathnote, printer, coralkid, worship, cards, statengine (on demand)
+Not read yet (adapters to build): cooking, farming, sailing, vman, royal, dropdmg, fountain, jar, statues, clamworks, cglunko, opal, prisma, monument, glimbo, minehead, fishing, coinmulti, pickle, traps, deathnote, printer, coralkid, worship, cards, statengine (on demand)
 
 ## Main-goal chain: Spelunking (levers.json not in repo: open-lever counts skipped)
 - how: All characters on the final cavern (after the Pit of Pages fix) [Pulse 2026-11-01 7EkdEAkWYng 00:05:39]
@@ -28,7 +28,9 @@ Not read yet (adapters to build): research, sneak, killroy, cooking, farming, sa
 - T2 Atom Collider: level Helium - Talent Power Stacker (#1) 8 -> 9 (+4.73% Trapping efficiency on Tacular, +4.71% Worship efficiency on Naut, +4.33% Mining efficiency on Tastic, costs 339M particles, you have 4.89B) [save 44.2h older]
 - T2 Legend Talents: level Midusian Appetite 0 -> 1 (+13.1% max-hp on Tastic, +12.8% accuracy on Ticles, +12.4% damage on Totle, costs 1 Legend Points) [save 44.2h older]
 - T2 Legend Talents: level Reduced Jail Sentence 0 -> 1 (+150% Laboratory EXP on Zemo, costs 1 Legend Points) [save 44.2h older]
+- T2 Sneaking: move ninja twin 11 to floor 7 (corgan best (1 farmers with support on Floor 7): twin 11 is on no floor, earns nothing) [save 44.2h older]
 - T2 Zenith Market: level TRUE ZEN 8 -> 9 (+4.85% accuracy on Tacular, +4.31% Mining efficiency on Topher, +3.28% Catching efficiency on Tachio, costs 10 Zenith Clusters, you have 19) [save 44.2h older]
+- T3 Research: move 2 shapes/lenses (corgan +6.7% research exp/hr; level 47, 295K -> 314K exp/hr; next level in ~3.6h) [gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)] [save 44.2h older]
 - T3 Cogs: rearrange the board for conexp (21 moves) (corgan best of 3 runs +12.3% conexp; build -34.5%, con exp 12.3%, flaggy 0%; 21 moves, list on the cog card)
 - T3 Jelly: save for Cell Mutilation (198M bloodcells) (corgan step 1; 137M free now, ~0.4 days of his projected wait; boss 15 clear ~22 days out) [save 44.2h older]
 - Before claiming AFK (all): ballot: bank AFK 24h before a kills-per-kill week

@@ -52,7 +52,7 @@ STAT = {'credited-kills-per-hour': 'kills', 'drop-rate': 'drop rate', 'class-exp
         'monster-exp': 'monster EXP', 'coin-multi': 'coins', 'crit-damage': 'crit damage', 'multikill-total': 'multikill',
         'skill-exp': 'EXP', 'skill-efficiency': 'efficiency', 'skill-afk': 'AFK gains'}
 MIN_GAIN = 0.1   # % : upgrade lines show only when the best gain is at least 0.1% (A: Zack T105)
-ADAPTERS_TODO = ['research', 'sneak', 'killroy', 'cooking', 'farming', 'sailing', 'vman',
+ADAPTERS_TODO = ['cooking', 'farming', 'sailing', 'vman',
                  'royal', 'dropdmg', 'fountain', 'jar', 'statues', 'clamworks', 'cglunko', 'opal', 'prisma', 'monument',
                  'glimbo', 'minehead', 'fishing', 'coinmulti', 'pickle', 'traps', 'deathnote', 'printer',
                  'coralkid', 'worship', 'cards', 'statengine (on demand)']
@@ -365,6 +365,58 @@ def adapt_jelly(latest_utc):
     return out, []
 
 
+def adapt_research(latest_utc):
+    """research.json (T123). Global (Research is in the scope GLOBAL table). corgan as shipped (tournament off).
+    Grid points his sim can spend = tier 2 (free gain, nothing traded); shape/lens moves = tier 3, shown only when his
+    exp/hr gain clears the Thread 7 worth-it bar (cogbar). free_points (can't raise EXP) are not an action."""
+    d = load('research')
+    if not d or d.get('unlocked') is False: return [], ([] if d else ['research'])
+    try:
+        from cogbar import WORTH_IT_PCT as BAR
+    except Exception: BAR = 5
+    out, g = [], d.get('gain_pct') or 0
+    lv = f"level {d.get('research_level')}, {short(d.get('exp_hr_now'))} -> {short(d.get('exp_hr_opt'))} exp/hr"
+    if d.get('grid_points_to_spend') and d.get('grid_steps'):
+        out.append(act('Global', 'Research', f"Research: spend {d['grid_points_to_spend']} grid points ({len(d['grid_steps'])} steps)",
+                       f"corgan grid order; {lv}", 2, 0, 'research.json', d['save_utc']))
+    moves = len(d.get('shape_moves') or []) + len(d.get('lens_moves') or [])
+    if moves and g >= BAR:
+        up = next((e for e in d.get('later_events') or [] if e.get('event') == 'level-up'), None)
+        why = f"corgan +{g:.1f}% research exp/hr; {lv}" + (f"; next level in ~{up['hour']:.1f}h" if up else '')
+        out.append(act('Global', 'Research', f"Research: move {moves} shapes/lenses", why, 3, 1, 'research.json', d['save_utc']))
+    return out, []
+
+
+def adapt_sneak(latest_utc):
+    """sneak.json (T123). Global (Sneaking is in the scope GLOBAL table). corgan goal jade as shipped.
+    Floor moves = tier 2 (a twin off a floor earns nothing, his best puts it on one). Gear moves only when his sim
+    proved the gain (proven + gain_pct): on 20261206T1857 saved jade/hr reads 0 so the swap is unproven, no line
+    (PLAN status: Zack checks in game)."""
+    d = load('sneak')
+    if not d: return [], ['sneak']
+    out = []
+    for i, m in enumerate(d.get('floor_moves') or []):
+        t = m['twin'] + 1
+        why = (f"corgan best ({d.get('winner_label')}): twin {t} is "
+               + ('on no floor, earns nothing' if not m['from'] else f"on floor {m['from']}"))
+        out.append(act('Global', 'Sneaking', f"Sneaking: move ninja twin {t} to floor {m['to']}", why, 2, i,
+                       'sneak.json', d['save_utc']))
+    gm, gp = d.get('gear_moves') or [], d.get('gain_pct')
+    if gm and d.get('proven') and gp:
+        out.append(act('Global', 'Sneaking', f"Sneaking: gear swap ({len(gm)} changes)",
+                       f"corgan +{gp:.0f}% {d.get('goal')}/hr, proven", 3, 50, 'sneak.json', d['save_utc']))
+    return out, []
+
+
+def adapt_killroy(latest_utc):
+    """killroy.json (T123). corgan baseline this week, no pick (Layer 2). Nothing eligible / all used = no line.
+    A non-empty run is not parsed yet (shape unseen on a real save): listed as missing so it is never silently skipped."""
+    d = load('killroy')
+    if not d: return [], ['killroy']
+    if d.get('results'): return [], ['killroy (run results shape unseen)']
+    return [], []
+
+
 def park(latest_utc, ch_info=None, links=()):
     """AFK park (A: Zack T105): never class EXP; park = the character's step in the main-goal chain. AFK results only
     rate maps, so the map pick = most credited kills (feeds Death Note / drop rate / map pushes); the chain link that
@@ -404,7 +456,7 @@ def build():
     snap, latest_utc = latest_save()
     need, top = needs()
     acts, missing = adapt_upgrades(latest_utc)
-    for f in (adapt_spelunk, adapt_refinery, adapt_cogs, adapt_jelly):
+    for f in (adapt_spelunk, adapt_refinery, adapt_cogs, adapt_jelly, adapt_research, adapt_sneak, adapt_killroy):
         a2, m2 = f(latest_utc); acts += a2; missing += m2
     links, how, lev = graph(), howto(), open_levers()
     ch_info = chain(top, links, how, lev)
