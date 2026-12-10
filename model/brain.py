@@ -17,7 +17,7 @@ Chain (60b hookup, T120): main goal + what gates / feeds / boosts it (brain/need
   lever how-to (brain/levers_howto.yaml) and open levers (levers.json when present). A system that feeds a bigger
   need takes that need's score (my read), tagged on the line.
   Switch time = the sim's claim window (hours until the AFK claim fills).
-Adapters done in v1: upgrades.json (34 systems), afk.json, equinox/emperor/islands timers. Remaining result files are
+Adapters done in v1: upgrades.json (34 systems), afk.json, equinox/emperor/islands timers; T121: spelunk.json, refinery.json. Remaining result files are
   listed in ADAPTERS_TODO and named on the output so nothing is silently skipped.
 
 Output: plans/brain.json + plans/brain.md.  `python3 model/brain.py Zemo` = that character only (stdout).
@@ -52,9 +52,9 @@ STAT = {'credited-kills-per-hour': 'kills', 'drop-rate': 'drop rate', 'class-exp
         'monster-exp': 'monster EXP', 'coin-multi': 'coins', 'crit-damage': 'crit damage', 'multikill-total': 'multikill',
         'skill-exp': 'EXP', 'skill-efficiency': 'efficiency', 'skill-afk': 'AFK gains'}
 MIN_GAIN = 0.1   # % : upgrade lines show only when the best gain is at least 0.1% (A: Zack T105)
-ADAPTERS_TODO = ['cogs', 'jelly', 'research', 'sneak', 'killroy', 'cooking', 'farming', 'sailing', 'vman', 'spelunk',
+ADAPTERS_TODO = ['cogs', 'jelly', 'research', 'sneak', 'killroy', 'cooking', 'farming', 'sailing', 'vman',
                  'royal', 'dropdmg', 'fountain', 'jar', 'statues', 'clamworks', 'cglunko', 'opal', 'prisma', 'monument',
-                 'glimbo', 'minehead', 'fishing', 'coinmulti', 'pickle', 'traps', 'refinery', 'deathnote', 'printer',
+                 'glimbo', 'minehead', 'fishing', 'coinmulti', 'pickle', 'traps', 'deathnote', 'printer',
                  'coralkid', 'worship', 'cards', 'statengine (on demand)']
 
 
@@ -264,6 +264,52 @@ def adapt_upgrades(latest_utc):
     return out, []
 
 
+def adapt_spelunk(latest_utc):
+    """spelunk.json (T121). corgan's own cave compare on saved stamina, his party rule (first 3 by slot), no pick:
+    his winner = most new depths past the cave record (his compare metric, checked on 20261206T1857). Party all at full stamina = cap full (tier 0, regen wasted), else tier 3."""
+    d = load('spelunk')
+    if not d: return [], ['spelunk']
+    m = (d.get('modes') or {}).get('saved') or {}
+    w = (m.get('compare_caves') or {}).get('winner')
+    if not w: return [], ['spelunk']
+    chars = (d.get('inputs') or {}).get('characters') or []
+    party = [c for c in chars if c['id'] in (m.get('party') or [])]
+    names = [FULL.get(c['name'], c['name']) for c in party]
+    full = party and all(c['stamina'] >= c['max'] for c in party)
+    rows = sorted((r for r in m['compare_caves'].get('rows') or [] if r.get('label') != w.get('label')),
+                  key=lambda r: -(r.get('newDepths') or 0))
+    alt = rows[0] if rows else None
+    why = (f"sim avg depth {w['depth']:.0f} from {w['startDepth']} (record {w.get('recordDepth')}), "
+           f"{w.get('newDepths', 0):.0f} new depths, ~{short(w.get('amber'))} amber")
+    if alt: why += f"; next: {alt['label']} {alt.get('newDepths', 0):.0f} new depths"
+    why += ('; all 3 at full stamina, regen is wasted' if full else '') + f"; stamina refills in ~{w.get('recoveryHours', 0):.0f}h"
+    who = names[0] if names else 'Global'
+    return [act(who, 'Spelunking', f"Spelunking: dive W7 {w['label']} with {', '.join(names)}", why,
+                0 if full else 3, 0, 'spelunk.json', d['save_utc'], party=names)], []
+
+
+def adapt_refinery(latest_utc):
+    """refinery.json (T121, Global per Zack: refinery flow is a GLOBAL job). Rank-up ready or a stall/fill flag =
+    tier 0; over-ranked = tier 3 (drop rank). 'hold' salts are not actions (no info-only lines, PLAN 5.8)."""
+    d = load('refinery')
+    if not d: return [], ['refinery']
+    out = []
+    for r in d.get('salts') or []:
+        if not r.get('unlocked'): continue
+        nm = r['salt'].replace('_', ' ')
+        if r.get('rank_up_ready'):
+            out.append(act('Global', 'Refinery', f"Refinery: rank up {nm} ({r['rank']} -> {r['rank'] + 1})",
+                           f"ready, safe up to rank {r['max_safe_rank']}", 0, r['index'], 'refinery.json', d['save_utc']))
+        for f in r.get('flags') or []:
+            out.append(act('Global', 'Refinery', f"Refinery: {nm} {f}",
+                           f"first mat dry: {r.get('first_dry_mat')} in ~{r.get('hours_until_dry')}h" if r.get('first_dry_mat') else 'flagged by the refinery sim',
+                           0, r['index'], 'refinery.json', d['save_utc']))
+        if r.get('action') not in (None, 'hold', 'rank up') and not r.get('flags'):
+            out.append(act('Global', 'Refinery', f"Refinery: {nm} {r['action']}",
+                           f"rank {r['rank']}, safe max {r['max_safe_rank']}", 3, r['index'], 'refinery.json', d['save_utc']))
+    return out, []
+
+
 def park(latest_utc, ch_info=None, links=()):
     """AFK park (A: Zack T105): never class EXP; park = the character's step in the main-goal chain. AFK results only
     rate maps, so the map pick = most credited kills (feeds Death Note / drop rate / map pushes); the chain link that
@@ -303,6 +349,8 @@ def build():
     snap, latest_utc = latest_save()
     need, top = needs()
     acts, missing = adapt_upgrades(latest_utc)
+    for f in (adapt_spelunk, adapt_refinery):
+        a2, m2 = f(latest_utc); acts += a2; missing += m2
     links, how, lev = graph(), howto(), open_levers()
     ch_info = chain(top, links, how, lev)
     inh = inherited(need, links)

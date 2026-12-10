@@ -109,7 +109,6 @@
   "farming",
   "sailing",
   "vman",
-  "spelunk",
   "royal",
   "dropdmg",
   "fountain",
@@ -126,7 +125,6 @@
   "coinmulti",
   "pickle",
   "traps",
-  "refinery",
   "deathnote",
   "printer",
   "coralkid",
@@ -342,6 +340,24 @@
   },
   "Zemo": {
    "actions": [
+    {
+     "who": "Zemo",
+     "system": "Spelunking",
+     "text": "Spelunking: dive W7 Blushpit with Zemo, Cat, Ticles",
+     "why": "sim avg depth 93 from 50 (record 52), 41 new depths, ~3.42e+21 amber; next: Pebble Cove 34 new depths; all 3 at full stamina, regen is wasted; stamina refills in ~34h",
+     "tier": 0,
+     "rank": 0,
+     "src": "spelunk.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "party": [
+      "Zemo",
+      "Cat",
+      "Ticles"
+     ],
+     "need": 54,
+     "chain": true,
+     "age_h": 44.2
+    },
     {
      "who": "Zemo",
      "system": "Grimoire",

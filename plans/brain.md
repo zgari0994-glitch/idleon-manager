@@ -1,7 +1,7 @@
 # Layer 2 brain v1, save 20261208T1509
 Main goal: Spelunking (its next 4 caves unlock things other systems are waiting on (Teal Summoning, +30 meal levels, Ethereal Sigils))
 Active goals: none
-Not read yet (adapters to build): cogs, jelly, research, sneak, killroy, cooking, farming, sailing, vman, spelunk, royal, dropdmg, fountain, jar, statues, clamworks, cglunko, opal, prisma, monument, glimbo, minehead, fishing, coinmulti, pickle, traps, refinery, deathnote, printer, coralkid, worship, cards, statengine (on demand)
+Not read yet (adapters to build): cogs, jelly, research, sneak, killroy, cooking, farming, sailing, vman, royal, dropdmg, fountain, jar, statues, clamworks, cglunko, opal, prisma, monument, glimbo, minehead, fishing, coinmulti, pickle, traps, deathnote, printer, coralkid, worship, cards, statengine (on demand)
 
 ## Main-goal chain: Spelunking (levers.json not in repo: open-lever counts skipped)
 - how: All characters on the final cavern (after the Pit of Pages fix) [Pulse 2026-11-01 7EkdEAkWYng 00:05:39]
@@ -33,6 +33,7 @@ Not read yet (adapters to build): cogs, jelly, research, sneak, killroy, cooking
 - Before claiming AFK (all): shrines: place new shrines before large AFK claims (XP lost otherwise)
 
 ## Zemo
+- T0 Spelunking: dive W7 Blushpit with Zemo, Cat, Ticles (sim avg depth 93 from 50 (record 52), 41 new depths, ~3.42e+21 amber; next: Pebble Cove 34 new depths; all 3 at full stamina, regen is wasted; stamina refills in ~34h) [save 44.2h older]
 - T2 Grimoire: level Superior Crop Research 74 -> 75 (+0.6% coins on Zemo, +0.13% damage on Tachio, costs 35.6B Femur bones, you have 1.09T) [save 44.2h older]
 - Park AFK: W7 Coralcave Perimeter, switch in ~8h (241M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely)
 
