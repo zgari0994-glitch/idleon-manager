@@ -3,8 +3,9 @@
 levers.json (runner, corgan stat trees) lists every source term per stat x character.
 upgrades.json (runner upgrade-order job) lists each upgrade's level, max level and next cost.
 They run in separate jobs, so the join happens here on the manager side (my read).
-Match = lever system label -> upgrades system key, then normalized name after the
-"Label: " prefix (or the upgrade key, e.g. StampA28). No match = no upgrade info, never guessed.
+Match = lever system label -> upgrades system key, then (Thread 110) leaf name / key
+(StampA28), notes (kazam bubble 13), deepest named
+parent on the path (Level/Base pieces), then exact effect text. No match = no upgrade info, never guessed.
 """
 import gzip, json, os, re
 
@@ -46,22 +47,81 @@ def _index(upgrades):
         idx[sysk] = m
     return idx
 
-def _match(term, m):
-    t = term.get("term") or ""
-    cands = [t.split(":", 1)[1] if ":" in t else t]
-    key = re.match(r"([A-Za-z]+[A-Z]\d+)\b", t)  # StampA28 Lv62 -> StampA28
+_BUB = {"power": "power", "quicc": "quicc", "high-iq": "high-iq", "highiq": "high-iq", "kazam": "kazam"}
+
+def _effect_index(m):
+    """Effect text -> row, for vials/bubbles that corgan names by effect (Thread 110).
+    Key = normalized effect text before the first '.', placeholder stripped; only unique keys kept."""
+    out, dup = {}, set()
+    for r in {id(r): r for r in m.values()}.values():
+        e = (r.get("effect") or "").split(".")[0]
+        e = re.sub(r"[{}]|\+|%|\bx\b", " ", e)
+        k = re.sub(r"[^a-z0-9]", "", e.lower())
+        if not k:
+            continue
+        if k in out:
+            dup.add(k)
+        out[k] = r
+    return {k: v for k, v in out.items() if k not in dup}
+
+def _cands(name):
+    c = [name.split(":", 1)[1] if ":" in name else name]
+    key = re.match(r"([A-Za-z]+[A-Z]\d+)\b", name)  # StampA28 Lv62 -> StampA28
     if key:
-        cands.append(key.group(1))
-    for c in cands:
+        c.append(key.group(1))
+    # Gallery Nametag4/Trophy20 NOT key-matched: runner gallery keys != Toolbox/corgan item IDs (Thread 110 check:
+    # Nametag13 Lv3 hit a level-1 tag). Needs the runner adapter to carry the Toolbox ID first.
+    return c
+
+# parent-path label words allowed per upgrades system (a parent only counts when its label names that system)
+_LAB = {"bubbles": ("bubble",), "vials": ("vial",), "stamps": ("stamp",), "arcade": ("arcade",), "sigils": ("sigil",),
+        "grimoire": ("grimoire",), "compass": ("compass",), "tesseract": ("arcane", "tesseract"), "gallery": ("nametag", "trophy", "gallery"),
+        "breeding": ("breeding", "pet", "shiny"), "emperor": ("emperor",), "legend_talents": ("legend",), "atom_collider": ("atom",),
+        "salt_lick": ("salt lick",), "equinox": ("equinox",), "star_signs": ("star sign", "sign"), "prayers": ("prayer",),
+        "post_office": ("post office",), "summoning": ("summoning",), "zenith_market": ("zenith",), "menagerie": ("menagerie",),
+        "beanstalk": ("beanstalk", "golden food"), "gaming": ("superbit", "super bit", "palette", "gaming"), "owl": ("owl",),
+        "hat_rack": ("hat",), "cape_vine": ("cape",), "islands": ("shimmer", "island")}
+
+def _lab_ok(seg, sysk):
+    lab = seg.split(":", 1)[0].strip().lower()
+    return any(lab.startswith(w) for w in _LAB.get(sysk, ()))
+
+def _match(term, m, eff=None, sysk=None):
+    """Leaf name first, then its notes (kazam bubble 13 -> bubble_kazam_13), then the
+    deepest named parent on its path (formula pieces like Level/Base under 'Bubble: X'),
+    then effect text. Returns (row, via) or (None, None). Never fuzzy."""
+    t = term.get("term") or ""
+    for c in _cands(t):
         r = m.get(_norm(c))
         if r:
-            return r
-    return None
+            return r, "name"
+    for n in (term.get("notes") or {}).values():
+        g = re.search(r"(power|quicc|high-?iq|kazam) bubble (\d+)", str(n), re.I)
+        if g:
+            r = m.get(_norm("bubble_%s_%s" % (_BUB[g.group(1).lower()], g.group(2))))
+            if r:
+                return r, "note"
+        break
+    for seg in reversed([x.strip() for x in (term.get("path") or "").split(">")]):
+        if ":" not in seg or not _lab_ok(seg, sysk):
+            continue
+        for c in _cands(seg):
+            r = m.get(_norm(c))
+            if r:
+                return r, "parent"
+    if eff:
+        for seg in [t] + list(reversed([x.strip() for x in (term.get("path") or "").split(">")])):
+            if ":" in seg and _lab_ok(seg, sysk):
+                r = eff.get(_norm(seg.split(":", 1)[1]))
+                if r:
+                    return r, "effect"
+    return None, None
 
 def join(levers, upgrades):
     """Adds term['upgrade'] = {level, max_level, maxed, cost, cost_currency} where matched.
     Returns (matched, mappable) counts."""
     idx = _index(upgrades)
+    effs = {k: _effect_index(v) for k, v in idx.items()}
     hit = tot = 0
     for st in (levers.get("stats") or levers).values():
         if not (isinstance(st, dict) and "terms" in st):
@@ -71,13 +131,15 @@ def join(levers, upgrades):
             if not m:
                 continue
             tot += 1
-            r = _match(t, m)
+            sk = SYS.get(t.get("system"))
+            r, via = _match(t, m, effs.get(sk), sk)
             if r:
                 hit += 1
                 lv, mx = r.get("level"), r.get("max_level")
                 t["upgrade"] = {"level": lv, "max_level": mx,
                                 "maxed": bool(mx) and lv is not None and lv >= mx,
-                                "cost": r.get("cost"), "cost_currency": r.get("cost_currency")}
+                                "cost": r.get("cost"), "cost_currency": r.get("cost_currency"),
+                                "name": r.get("name"), "via": via}
     return hit, tot
 
 def load(account="zack"):
