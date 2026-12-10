@@ -1,7 +1,7 @@
 # Layer 2 brain v1, save 20261208T1509
 Main goal: Spelunking (its next 4 caves unlock things other systems are waiting on (Teal Summoning, +30 meal levels, Ethereal Sigils))
 Active goals: none
-Not read yet (adapters to build): prisma, minehead, fishing, coinmulti, pickle, traps, deathnote, printer, coralkid, worship, cards, statengine (on demand), cooking yellow points (goal pick = Zack)
+Not read yet (adapters to build): traps, deathnote, printer, coralkid, worship, cards, statengine (on demand), cooking yellow points (goal pick = Zack)
 
 ## Main-goal chain: Spelunking (levers.json not in repo: open-lever counts skipped)
 - how: All characters on the final cavern (after the Pit of Pages fix) [Pulse 2026-11-01 7EkdEAkWYng 00:05:39]
@@ -54,6 +54,7 @@ Not read yet (adapters to build): prisma, minehead, fishing, coinmulti, pickle, 
 
 ## Ticles
 - T2 Glimbo: trade Char Coral for Monster Tax x7 (288 owned covers 7 trades (next 18)) [save 44.2h older]
+- T2 Minehead: buy Bettah Numbahs to 32, Base Damage II to 19, Mega Damage I to 36, Base Damage I to 45, Golden Tiles to 2 (corgan path: avg damage 13.1K -> 19K vs Threadhead 38.2K HP, win 0.1% -> 3.0%; uses 5.46K of 5.47K) [save 44.2h older]
 - Park AFK: W7 Coralcave Perimeter, switch in ~8h (147M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely)
 
 ## Tastic

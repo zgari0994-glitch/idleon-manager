@@ -17,7 +17,7 @@ Chain (60b hookup, T120): main goal + what gates / feeds / boosts it (brain/need
   lever how-to (brain/levers_howto.yaml) and open levers (levers.json when present). A system that feeds a bigger
   need takes that need's score (my read), tagged on the line.
   Switch time = the sim's claim window (hours until the AFK claim fills).
-Adapters done in v1: upgrades.json (34 systems), afk.json, equinox/emperor/islands timers; T121: spelunk.json, refinery.json; T122: cogs.json, jelly.json; T123 research/sneak/killroy; T124 cooking/farming/sailing/vman; T125 royal/dropdmg/fountain/jar. Remaining result files are
+Adapters done in v1: upgrades.json (34 systems), afk.json, equinox/emperor/islands timers; T121: spelunk.json, refinery.json; T122: cogs.json, jelly.json; T123 research/sneak/killroy; T124 cooking/farming/sailing/vman; T125 royal/dropdmg/fountain/jar; T126 statues/clamworks/cglunko/opal/monument/glimbo; T127 prisma/minehead/fishing/coinmulti/pickle. Remaining result files are
   listed in ADAPTERS_TODO and named on the output so nothing is silently skipped.
 
 Output: plans/brain.json + plans/brain.md.  `python3 model/brain.py Zemo` = that character only (stdout).
@@ -52,8 +52,7 @@ STAT = {'credited-kills-per-hour': 'kills', 'drop-rate': 'drop rate', 'class-exp
         'monster-exp': 'monster EXP', 'coin-multi': 'coins', 'crit-damage': 'crit damage', 'multikill-total': 'multikill',
         'skill-exp': 'EXP', 'skill-efficiency': 'efficiency', 'skill-afk': 'AFK gains'}
 MIN_GAIN = 0.1   # % : upgrade lines show only when the best gain is at least 0.1% (A: Zack T105)
-ADAPTERS_TODO = ['prisma',
-                 'minehead', 'fishing', 'coinmulti', 'pickle', 'traps', 'deathnote', 'printer',
+ADAPTERS_TODO = ['traps', 'deathnote', 'printer',
                  'coralkid', 'worship', 'cards', 'statengine (on demand)']
 
 
@@ -685,6 +684,98 @@ def adapt_glimbo(latest_utc):
     return out, []
 
 
+PRISMA_COST = 10      # fragments per Prisma bubble (Griffy 2026-09-21 KHuU392EW-4 [00:25:17] "10 fragments, you get one prisma bubble")
+PRISMA_FIRST = 'Diamond Chef'   # Griffy's first Prisma pick, same video [00:25:40]
+PRISMA_STATS = {'damage': 'damage', 'afk-drop': 'drop rate', 'coin-multi': 'coins', 'crit-damage': 'crit damage',
+                'skill-exp': 'EXP', 'skill-efficiency': 'efficiency', 'skill-afk': 'AFK gains'}
+
+
+def adapt_prisma(latest_utc):
+    """prisma.json (T127). Cat (alchemy owner, PLAN 7.6). corgan prisma-calc ranks by Bubble order (no pick), so a line
+    only when fragments cover one Prisma (10 each, Griffy). Pick: Griffy's first (Diamond Chef) while it is still open;
+    else the open bubble that tops the most tracked stats in his changes (same rule as the upgrade adapter, no weights).
+    Under 10 fragments = no line (target info lives in the stat engine / lever map)."""
+    d = load('prisma')
+    if not d: return [], ['prisma']
+    n = int((d.get('fragments') or 0) // PRISMA_COST)
+    if n < 1: return [], []
+    ready = {r['id']: r for c in d.get('cauldrons') or [] for r in c.get('rows') or [] if r.get('status') == 'ready'}
+    first = next((r for r in ready.values() if r.get('name') == PRISMA_FIRST), None)
+    if first:
+        return [act(OWNER['bubbles'], 'Prisma', f"Prisma: make {first['name']} prismatic",
+                    f"Griffy's first Prisma pick; {short(d['fragments'])} fragments = {n} Prisma ({PRISMA_COST} each)",
+                    2, 0, 'prisma.json', d['save_utc'])], []
+    tops = {}
+    for c in d.get('cauldrons') or []:
+        for res in c.get('results') or []:
+            if res.get('status') != 'done' or res.get('id') not in ready: continue
+            for ch in res.get('changes') or []:
+                lab = PRISMA_STATS.get(ch['id'].split(':')[0])
+                if not lab or (ch.get('percent') or 0) < MIN_GAIN: continue
+                if lab in ('EXP', 'efficiency', 'AFK gains'): lab = f"{ch.get('name', '').split(' - ')[0]} {lab}"
+                if ch['percent'] > tops.get(lab, (0,))[0]: tops[lab] = (ch['percent'], res['id'])
+    by = {}
+    for lab, (g, rid) in tops.items(): by.setdefault(rid, []).append((g, lab))
+    if not by: return [], []
+    rid, gl = sorted(by.items(), key=lambda kv: (-len(kv[1]), -max(kv[1])[0]))[0]
+    gl.sort(reverse=True)
+    return [act(OWNER['bubbles'], 'Prisma', f"Prisma: make {ready[rid]['name']} prismatic",
+                f"tops {len(gl)} stats in corgan's calc: " + ', '.join(f"{pct(g)} {lab}" for g, lab in gl[:3])
+                + f"; {short(d['fragments'])} fragments = {n} Prisma", 2, 0, 'prisma.json', d['save_utc'])], []
+
+
+def adapt_minehead(latest_utc):
+    """minehead.json (T127). Ticles (W7 minigames, PLAN 7.6). corgan's upgrade path at his default play params (2.6:
+    defaults as shipped; his 'optimized' params are a play style, not ours to pick). Every path step is bought with
+    currency left >= 0, so the whole path is affordable now = tier 2, grouped by upgrade. Play advice = active, no line."""
+    d = load('minehead')
+    if not d: return [], ['minehead']
+    pa = ((d.get('path') or {}).get('default_params') or {})
+    steps = [s for s in pa.get('path') or [] if (s.get('currency_left') or 0) >= 0]
+    if not steps: return [], []
+    lv = {}
+    for s in steps: lv[s['name']] = s['new_level']
+    b, f, db = pa.get('baseline') or {}, pa.get('final_result') or {}, d.get('dashboard') or {}
+    return [act('Ticles', 'Minehead', 'Minehead: buy ' + ', '.join(f"{k} to {v}" for k, v in lv.items()),
+                f"corgan path: avg damage {short(b.get('avgDmg'))} -> {short(f.get('avgDmg'))} vs {db.get('boss')} "
+                f"{short(db.get('boss_hp'))} HP, win {(b.get('winRate') or 0) * 100:.1f}% -> {(f.get('winRate') or 0) * 100:.1f}%; "
+                f"uses {short(db.get('mine_currency', 0) - steps[-1]['currency_left'])} of {short(db.get('mine_currency'))}",
+                2, 0, 'minehead.json', d['save_utc'])], []
+
+
+def adapt_fishing(latest_utc):
+    """fishing.json (T127). Per character. corgan ranks every lure + line combo at his default objective (EXP). A toolkit
+    swap only matters on a character that is fishing: his saved_location (the character's saved fishing spot) set = fishing
+    (my read). Then his #1 combo vs the equipped one past the worth-it bar = tier 2 (swap is free). Nobody fishing = no line."""
+    d = load('fishing')
+    if not d: return [], ['fishing']
+    out = []
+    for c in d.get('characters') or []:
+        if not c.get('saved_location'): continue
+        rows = (c.get('ranking') or {}).get('rows') or []
+        sel = next((r for r in rows if r.get('selected')), None)
+        if not rows or not sel or rows[0] is sel or not sel.get('exp'): continue
+        gain = (rows[0]['exp'] / sel['exp'] - 1) * 100
+        if gain < _bar(): continue
+        out.append(act(FULL.get(c['name'], c['name']), 'Fishing', f"Fishing: equip {rows[0]['lure']} + {rows[0]['line']}",
+                       f"corgan #1 of {len(rows)} toolkits, +{gain:.0f}% fishing EXP vs your #{sel['rank']}", 2, 0,
+                       'fishing.json', d['save_utc']))
+    return out, []
+
+
+def adapt_coinmulti(latest_utc):
+    """coinmulti.json (T127). Breakdown only (A: Zack T34: ships like drop rate / damage), corgan has no ranking or pick.
+    Nothing to do before parking = no line. Coin levers show through the upgrade engine's coins stat."""
+    return [], ([] if load('coinmulti') else ['coinmulti'])
+
+
+def adapt_pickle(latest_utc):
+    """pickle.json (T127). corgan's Max Pickles per miniboss is advice for an active miniboss kill (hold up to max so each
+    held pickle counts as a Death Note kill), not a before-parking step, and his page reads no save (DPS = my read
+    stand-in). No line (my read). The W2 Bone Joe Pickle daily buy is not in any result file."""
+    return [], ([] if load('pickle') else ['pickle'])
+
+
 def park(latest_utc, ch_info=None, links=()):
     """AFK park (A: Zack T105): never class EXP; park = the character's step in the main-goal chain. AFK results only
     rate maps, so the map pick = most credited kills (feeds Death Note / drop rate / map pushes); the chain link that
@@ -727,7 +818,8 @@ def build():
     for f in (adapt_spelunk, adapt_refinery, adapt_cogs, adapt_jelly, adapt_research, adapt_sneak, adapt_killroy,
               adapt_cooking, adapt_farming, adapt_sailing, adapt_vman,
               adapt_royal, adapt_dropdmg, adapt_fountain, adapt_jar,
-              adapt_statues, adapt_clamworks, adapt_cglunko, adapt_opal, adapt_monument, adapt_glimbo):
+              adapt_statues, adapt_clamworks, adapt_cglunko, adapt_opal, adapt_monument, adapt_glimbo,
+              adapt_prisma, adapt_minehead, adapt_fishing, adapt_coinmulti, adapt_pickle):
         a2, m2 = f(latest_utc); acts += a2; missing += m2
     links, how, lev = graph(), howto(), open_levers()
     ch_info = chain(top, links, how, lev)
