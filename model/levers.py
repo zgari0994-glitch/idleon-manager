@@ -44,6 +44,8 @@ def _index(upgrades):
             for k in (r.get("name"), r.get("key")):
                 if k:
                     m.setdefault(_norm(k), r)
+            if sysk == "breeding" and str(r.get("key", "")).startswith("shiny_") and r.get("name"):
+                m["shiny" + _norm(r["name"])] = r   # Thread 112: pet name is shared by shiny_ and breed_ rows
         idx[sysk] = m
     return idx
 
@@ -120,6 +122,15 @@ def _match(term, m, eff=None, sysk=None):
             r = m.get(_norm(c))
             if r:
                 return r, "parent"
+    if sysk == "breeding":
+        # Thread 112: corgan puts shiny pieces (Shiny Lv, Bonus/Lv, Shiny EXP) under "Breeding: <stat> > <Pet>"; the pet
+        # segment has no ':' so the parent pass skips it. Pet after a Breeding: segment -> that pet's shiny_ row.
+        segs = [x.strip() for x in (term.get("path") or "").split(">")]
+        for i, seg in enumerate(segs[:-1]):
+            if seg.lower().startswith("breeding:") and ":" not in segs[i + 1]:
+                r = m.get("shiny" + _norm(segs[i + 1]))
+                if r:
+                    return r, "pet"
     if eff:
         for seg in [t] + list(reversed([x.strip() for x in (term.get("path") or "").split(">")])):
             if ":" in seg and _lab_ok(seg, sysk):
@@ -127,6 +138,17 @@ def _match(term, m, eff=None, sysk=None):
                 if r:
                     return r, "effect"
     return None, None
+
+# Thread 112: terms that are no single upgrade row (aggregates, multipliers, progress counters). Tagged so how-to text
+# covers them by system instead of reading as join gaps. Exact term or path-segment match only; reasons are my read.
+NO_ROW = {
+    "Summoning win bonus": "sum of summoning battle wins (each battle is a one-time win, no levels)",
+    "Islands": "Shimmer multiplier from island progress, not a shop row",
+    "Equinox": "account progress / cloud counters, not an Equinox upgrade level",
+    "Cape vine": "cape vine multiplier or a cape not in the upgrades rows (owned maxed rows are not indexed)",
+    "Gaming superbits": "superbit already bought or not in the upgrades rows (bought rows are not indexed)",
+    "Owl": "owl feathers are on the ignore list (PLAN 7.6)",
+}
 
 def join(levers, upgrades):
     """Adds term['upgrade'] = {level, max_level, maxed, cost, cost_currency} where matched.
@@ -151,6 +173,8 @@ def join(levers, upgrades):
                                 "maxed": bool(mx) and lv is not None and lv >= mx,
                                 "cost": r.get("cost"), "cost_currency": r.get("cost_currency"),
                                 "name": r.get("name"), "via": via}
+            elif t.get("system") in NO_ROW:
+                t["upgrade_none"] = NO_ROW[t["system"]]
     return hit, tot
 
 def load(account="zack"):

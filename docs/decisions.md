@@ -303,3 +303,5 @@ Full dated history of Zack's IdleOn decisions, copied verbatim from Claude's mem
 ## Thread 110 (2026-12-10): queue 60b join gaps
 levers.py match adds notes (bubble cauldron+index), label-checked parent path, exact unique effect text; term.upgrade gets name + via. 12-08 save: 214 -> ~384 of 1,337 mapped terms joined. Gallery key match tried and pulled: runner gallery keys don't align with corgan/Toolbox item IDs (Nametag13 Lv3 -> level-1 tag). Runner fix queued in handoff.
 - 2026-12-10 Thread 111: queue 60b gallery join. corgan NametagN = runner tag_<N-1> (1-based label; 9/9 owned levels agree), TrophyN = trophy_N; Lv in label must equal row level. Runner gallery adapter unchanged (keys already Toolbox ID). Thread 110 premise (runner keys wrong) was off by the 1-based label.
+
+- 2026-12-10 Thread 112: queue 60b corgan-internal names. No runner key output needed (terms are aggregates/multipliers/progress, not upgrade rows), tagged upgrade_none in model/levers.py. Breeding shiny join fixed: "Breeding: <stat> > <Pet>" -> shiny_ row by pet name. Join 524 -> 533 of 1337 on 20261208T1509 (upgrades.json from 20261206T1857).
