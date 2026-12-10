@@ -1,7 +1,7 @@
 # Layer 2 brain v1, save 20261208T1509
 Main goal: Spelunking (its next 4 caves unlock things other systems are waiting on (Teal Summoning, +30 meal levels, Ethereal Sigils))
 Active goals: none
-Not read yet (adapters to build): cooking, farming, sailing, vman, royal, dropdmg, fountain, jar, statues, clamworks, cglunko, opal, prisma, monument, glimbo, minehead, fishing, coinmulti, pickle, traps, deathnote, printer, coralkid, worship, cards, statengine (on demand)
+Not read yet (adapters to build): royal, dropdmg, fountain, jar, statues, clamworks, cglunko, opal, prisma, monument, glimbo, minehead, fishing, coinmulti, pickle, traps, deathnote, printer, coralkid, worship, cards, statengine (on demand), cooking yellow points (goal pick = Zack)
 
 ## Main-goal chain: Spelunking (levers.json not in repo: open-lever counts skipped)
 - how: All characters on the final cavern (after the Pit of Pages fix) [Pulse 2026-11-01 7EkdEAkWYng 00:05:39]
@@ -26,13 +26,16 @@ Not read yet (adapters to build): cooking, farming, sailing, vman, royal, dropdm
 - T2 Stamps: level Stat Wallstreet Stamp 70 -> 71 (+0.1% coins on Totle, costs 2.79e+26 coins) [save 44.2h older]
 - T2 Atom Collider: level Aluminium - Stamp Supercharger (#12) 9 -> 10 (+0.28% Laboratory efficiency on Tachio, +0.21% Trapping efficiency on Naut, +0.19% Cooking efficiency on Naut, costs 19.2M particles, you have 4.91B) [save 44.2h older]
 - T2 Atom Collider: level Helium - Talent Power Stacker (#1) 8 -> 9 (+4.73% Trapping efficiency on Tacular, +4.71% Worship efficiency on Naut, +4.33% Mining efficiency on Tastic, costs 339M particles, you have 4.89B) [save 44.2h older]
+- T2 Farming: spend 61 land rank points (Soil EXP Boost +23, Soil EXP Megaboost +21, Soil EXP Superboost +17) (corgan rankXp: +10.9% rank XP) [save 44.2h older]
 - T2 Legend Talents: level Midusian Appetite 0 -> 1 (+13.1% max-hp on Tastic, +12.8% accuracy on Ticles, +12.4% damage on Totle, costs 1 Legend Points) [save 44.2h older]
 - T2 Legend Talents: level Reduced Jail Sentence 0 -> 1 (+150% Laboratory EXP on Zemo, costs 1 Legend Points) [save 44.2h older]
+- T2 Sailing: buy 20 boat upgrades (cheapest first) (all affordable now across 18 currencies (27.4B gold bars); loot = more treasure, speed = more trips) [save 44.2h older]
 - T2 Sneaking: move ninja twin 11 to floor 7 (corgan best (1 farmers with support on Floor 7): twin 11 is on no floor, earns nothing) [save 44.2h older]
 - T2 Zenith Market: level TRUE ZEN 8 -> 9 (+4.85% accuracy on Tacular, +4.31% Mining efficiency on Topher, +3.28% Catching efficiency on Tachio, costs 10 Zenith Clusters, you have 19) [save 44.2h older]
 - T3 Research: move 2 shapes/lenses (corgan +6.7% research exp/hr; level 47, 295K -> 314K exp/hr; next level in ~3.6h) [gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)] [save 44.2h older]
 - T3 Cogs: rearrange the board for conexp (21 moves) (corgan best of 3 runs +12.3% conexp; build -34.5%, con exp 12.3%, flaggy 0%; 21 moves, list on the cog card)
 - T3 Jelly: save for Cell Mutilation (198M bloodcells) (corgan step 1; 137M free now, ~0.4 days of his projected wait; boss 15 clear ~22 days out) [save 44.2h older]
+- T3 Sailing: re-send the fleet (corgan's boat/captain/island plan, 19 captain swaps) (artifact finds x6.1, treasure 66.5M -> 162M/hr, all to island 16) [save 44.2h older]
 - Before claiming AFK (all): ballot: bank AFK 24h before a kills-per-kill week
 - Before claiming AFK (all): shrines: place new shrines before large AFK claims (XP lost otherwise)
 

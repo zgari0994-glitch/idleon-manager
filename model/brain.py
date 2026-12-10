@@ -17,7 +17,7 @@ Chain (60b hookup, T120): main goal + what gates / feeds / boosts it (brain/need
   lever how-to (brain/levers_howto.yaml) and open levers (levers.json when present). A system that feeds a bigger
   need takes that need's score (my read), tagged on the line.
   Switch time = the sim's claim window (hours until the AFK claim fills).
-Adapters done in v1: upgrades.json (34 systems), afk.json, equinox/emperor/islands timers; T121: spelunk.json, refinery.json; T122: cogs.json, jelly.json. Remaining result files are
+Adapters done in v1: upgrades.json (34 systems), afk.json, equinox/emperor/islands timers; T121: spelunk.json, refinery.json; T122: cogs.json, jelly.json; T123 research/sneak/killroy; T124 cooking/farming/sailing/vman. Remaining result files are
   listed in ADAPTERS_TODO and named on the output so nothing is silently skipped.
 
 Output: plans/brain.json + plans/brain.md.  `python3 model/brain.py Zemo` = that character only (stdout).
@@ -52,8 +52,7 @@ STAT = {'credited-kills-per-hour': 'kills', 'drop-rate': 'drop rate', 'class-exp
         'monster-exp': 'monster EXP', 'coin-multi': 'coins', 'crit-damage': 'crit damage', 'multikill-total': 'multikill',
         'skill-exp': 'EXP', 'skill-efficiency': 'efficiency', 'skill-afk': 'AFK gains'}
 MIN_GAIN = 0.1   # % : upgrade lines show only when the best gain is at least 0.1% (A: Zack T105)
-ADAPTERS_TODO = ['cooking', 'farming', 'sailing', 'vman',
-                 'royal', 'dropdmg', 'fountain', 'jar', 'statues', 'clamworks', 'cglunko', 'opal', 'prisma', 'monument',
+ADAPTERS_TODO = ['royal', 'dropdmg', 'fountain', 'jar', 'statues', 'clamworks', 'cglunko', 'opal', 'prisma', 'monument',
                  'glimbo', 'minehead', 'fishing', 'coinmulti', 'pickle', 'traps', 'deathnote', 'printer',
                  'coralkid', 'worship', 'cards', 'statengine (on demand)']
 
@@ -417,6 +416,126 @@ def adapt_killroy(latest_utc):
     return [], []
 
 
+def _bar():
+    try:
+        from cogbar import WORTH_IT_PCT as BAR
+    except Exception: BAR = 5
+    return BAR
+
+
+def adapt_cooking(latest_utc):
+    """cooking.json (T124). Global (Cooking is in the scope GLOBAL table). corgan as shipped (speed, ranks forecast).
+    NMLB meal off his floor rotation = tier 2 (free). Unspent mastery points with his optimal levels = tier 2.
+    Kitchen forecast = tier 3 only when proven and over the worth-it bar. Yellow meal points: 14 goals, no default
+    pick in his code and Claude picks no goals (PLAN 2.5), so not a line until Zack names the goal (listed missing)."""
+    d = load('cooking')
+    if not d: return [], ['cooking']
+    out, L = [], d.get('ladle') or {}
+    f = L.get('nmlb_floor') or {}
+    rot = (f.get('rotation') or [None])[0]
+    if rot and f.get('currentPick') is not None and f['currentPick'] != rot['meal']:
+        out.append(act('Global', 'Cooking', f"Cooking: set No Meal Left Behind to {rot['name']}",
+                       f"corgan floor rotation day 1 ({rot['from']} -> {rot['to']}), {short(rot['ladlesSaved'])} ladles saved",
+                       2, 0, 'cooking.json', d['save_utc']))
+    m = d.get('mastery') or {}
+    if m.get('pointsAvailable'):
+        ups = [x for x in (m.get('optimal') or {}).get('levels') or [] if x['optimal'] > x['current']]
+        if ups:
+            out.append(act('Global', 'Cooking', f"Cooking: spend {m['pointsAvailable']} mastery points ("
+                           + ', '.join(f"{x['upgrade'].split(' ')[0].title()} +{x['optimal'] - x['current']}" for x in ups) + ')',
+                           f"corgan optimal, {short(m.get('currentRate'))} -> {short(m['optimal'].get('rate'))} mastery/hr",
+                           2, 1, 'cooking.json', d['save_utc']))
+    kf = (L.get('kitchen_forecast') or {}).get('result') or {}
+    if kf.get('proven') and kf.get('improved') and (kf.get('gain') or 0) * 100 >= _bar():
+        out.append(act('Global', 'Cooking', 'Cooking: follow the kitchen forecast plan',
+                       f"corgan +{kf['gain'] * 100:.1f}% {kf.get('objective')}, proven", 3, 2, 'cooking.json', d['save_utc']))
+    return out, ['cooking yellow points (goal pick = Zack)']
+
+
+def adapt_farming(latest_utc):
+    """farming.json (T124). Global (scope table). corgan objective rankXp as shipped.
+    Unspent land rank points spent his way = tier 2. Market path steps (affordable, his order) = tier 2.
+    Bean trade only when it sets a new record = tier 2. Exotic buys left with the weekly reset under 24h = tier 0
+    (use it or lose it). Plot replant (his assignment) has no gain number vs the current plots, so no line (my read)."""
+    d = load('farming')
+    if not d: return [], ['farming']
+    out, su = [], d['save_utc']
+    lr = (d.get('land_rank') or {}).get('plan') or {}
+    if lr.get('pointsAvailable') and lr.get('changes'):
+        out.append(act('Global', 'Farming', f"Farming: spend {lr['pointsAvailable']} land rank points ("
+                       + ', '.join(f"{c['name']} +{c['delta']}" for c in lr['changes']) + ')',
+                       f"corgan {lr.get('objective')}: +{(lr.get('relativeGain') or 0) * 100:.1f}% rank XP", 2, 0, 'farming.json', su))
+    for mk in d.get('markets') or []:
+        seq = (mk.get('path') or {}).get('sequence') or []
+        if seq:
+            out.append(act('Global', 'Farming', f"Farming: {mk.get('page')} market, buy {len(seq)} upgrades in corgan's order",
+                           f"+{(mk['path'].get('relativeGain') or 0) * 100:.1f}% rank XP", 2, 1, 'farming.json', su))
+    b = d.get('beans') or {}
+    if b.get('newRecord'):
+        out.append(act('Global', 'Farming', 'Farming: trade crops for beans', f"new record ({short(b.get('beansAfterTrade'))} beans)",
+                       2, 2, 'farming.json', su))
+    ex = d.get('exotics') or {}
+    left, secs = (ex.get('limits') or {}).get('remaining') or 0, (ex.get('week') or {}).get('secondsRemaining')
+    if secs is not None:
+        secs -= (age(su, latest_utc) or 0) * 3600
+    if left and secs is not None and 0 < secs < 86400:
+        n = sum(1 for r in ex.get('rows') or [] if r.get('affordable') and r.get('purchaseAvailable'))
+        out.append(act('Global', 'Farming', f"Farming: use {left} exotic market buys before the weekly reset",
+                       f"resets in ~{secs / 3600:.0f}h; {n} affordable now", 0, 3, 'farming.json', su))
+    return out, []
+
+
+def adapt_sailing(latest_utc):
+    """sailing.json (T124). Global (Sailing is in the scope GLOBAL table). corgan goal artifact, optimized fleet as shipped.
+    Fleet reassignment = tier 3 when his fleet beats the current save's fleet by the worth-it bar (artifact finds/hr,
+    his goal). Boat upgrades: one pool per currency, each next level bought while the running cost fits the balance,
+    cheapest first (count, my read) = tier 2. Full chest pile = tier 0."""
+    d = load('sailing')
+    if not d: return [], ['sailing']
+    out, su = [], d['save_utc']
+    pile = (d.get('overview') or {}).get('pile') or {}
+    if pile.get('capacity') and (pile.get('current') or 0) >= pile['capacity']:
+        out.append(act('Global', 'Sailing', 'Sailing: collect the chest pile (full)', f"{pile['current']}/{pile['capacity']}",
+                       0, 0, 'sailing.json', su))
+    fo, fc = d.get('fleet') or [], {b['boatIdx']: b for b in d.get('fleet_current_save') or []}
+    a_new, a_cur = sum(b.get('artifactFindsPerHour') or 0 for b in fo), sum(b.get('artifactFindsPerHour') or 0 for b in fc.values())
+    t_new, t_cur = sum(b.get('treasurePerHour') or 0 for b in fo), sum(b.get('treasurePerHour') or 0 for b in fc.values())
+    if a_cur > 0 and (a_new / a_cur - 1) * 100 >= _bar():
+        moved = sum(1 for b in fo if b['boatIdx'] in fc and fc[b['boatIdx']]['captainIdx'] != b['captainIdx'])
+        isl = sorted({b['islandIdx'] for b in fo})
+        out.append(act('Global', 'Sailing', f"Sailing: re-send the fleet (corgan's boat/captain/island plan, {moved} captain swaps)",
+                       f"artifact finds x{a_new / a_cur:.1f}, treasure {short(t_cur)} -> {short(t_new)}/hr"
+                       + (f", all to island {isl[0]}" if len(isl) == 1 else f", islands {isl}"),
+                       3, 1, 'sailing.json', su))
+    pools, buys = {}, []
+    for x in sorted((x for x in d.get('ship_levels') or [] if x.get('next')), key=lambda x: x['next']['cost']):
+        n, cur = x['next'], (x['next'].get('currency') or {}).get('name') or n.get('type')
+        spent = pools.get(cur, 0)
+        if spent + n['cost'] <= (n.get('balance') or 0):
+            pools[cur] = spent + n['cost']; buys.append(x)
+    if buys:
+        out.append(act('Global', 'Sailing', f"Sailing: buy {len(buys)} boat upgrades (cheapest first)",
+                       f"all affordable now across {len(pools)} currencies"
+                       + (f" ({short(pools['Gold Bars'])} gold bars)" if 'Gold Bars' in pools else '') + '; loot = more treasure, speed = more trips',
+                       2, 2, 'sailing.json', su))
+    return out, []
+
+
+def adapt_vman(latest_utc):
+    """vman.json (T124). Void Trial: only eligible characters (Voidwalker / Virtuoso) are simulated; the line goes on that
+    character. Tier 3 only when his route beats the character's best score; otherwise no line."""
+    d = load('vman')
+    if not d: return [], ['vman']
+    out = []
+    for r in d.get('runs') or []:
+        res = r.get('result') or {}
+        if (res.get('score') or 0) > (res.get('highestScore') or 0):
+            who = FULL.get(r.get('name'), r.get('name'))
+            out.append(act(who, 'Void Trial', f"Void Trial: run corgan's route ({len(res.get('route') or [])} steps)",
+                           f"sim score {res['score']} vs best {res['highestScore']}", 3, 0, 'vman.json', d['save_utc']))
+    return out, []
+
+
 def park(latest_utc, ch_info=None, links=()):
     """AFK park (A: Zack T105): never class EXP; park = the character's step in the main-goal chain. AFK results only
     rate maps, so the map pick = most credited kills (feeds Death Note / drop rate / map pushes); the chain link that
@@ -456,7 +575,8 @@ def build():
     snap, latest_utc = latest_save()
     need, top = needs()
     acts, missing = adapt_upgrades(latest_utc)
-    for f in (adapt_spelunk, adapt_refinery, adapt_cogs, adapt_jelly, adapt_research, adapt_sneak, adapt_killroy):
+    for f in (adapt_spelunk, adapt_refinery, adapt_cogs, adapt_jelly, adapt_research, adapt_sneak, adapt_killroy,
+              adapt_cooking, adapt_farming, adapt_sailing, adapt_vman):
         a2, m2 = f(latest_utc); acts += a2; missing += m2
     links, how, lev = graph(), howto(), open_levers()
     ch_info = chain(top, links, how, lev)

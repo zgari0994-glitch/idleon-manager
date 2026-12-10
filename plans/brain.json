@@ -100,10 +100,6 @@
  "levers_json": false,
  "active_goals": [],
  "adapters_todo": [
-  "cooking",
-  "farming",
-  "sailing",
-  "vman",
   "royal",
   "dropdmg",
   "fountain",
@@ -125,7 +121,8 @@
   "coralkid",
   "worship",
   "cards",
-  "statengine (on demand)"
+  "statengine (on demand)",
+  "cooking yellow points (goal pick = Zack)"
  ],
  "cards": {
   "Global": {
@@ -286,6 +283,18 @@
     },
     {
      "who": "Global",
+     "system": "Farming",
+     "text": "Farming: spend 61 land rank points (Soil EXP Boost +23, Soil EXP Megaboost +21, Soil EXP Superboost +17)",
+     "why": "corgan rankXp: +10.9% rank XP",
+     "tier": 2,
+     "rank": 0,
+     "src": "farming.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "need": 0,
+     "age_h": 44.2
+    },
+    {
+     "who": "Global",
      "system": "Legend Talents",
      "text": "Legend Talents: level Midusian Appetite 0 -> 1",
      "why": "+13.1% max-hp on Tastic, +12.8% accuracy on Ticles, +12.4% damage on Totle, costs 1 Legend Points",
@@ -309,6 +318,18 @@
      "save_utc": "2026-12-06T18:57:57.313000+00:00",
      "key": "legend_15",
      "n_stats": 1,
+     "need": 0,
+     "age_h": 44.2
+    },
+    {
+     "who": "Global",
+     "system": "Sailing",
+     "text": "Sailing: buy 20 boat upgrades (cheapest first)",
+     "why": "all affordable now across 18 currencies (27.4B gold bars); loot = more treasure, speed = more trips",
+     "tier": 2,
+     "rank": 2,
+     "src": "sailing.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
      "need": 0,
      "age_h": 44.2
     },
@@ -372,6 +393,18 @@
      "tier": 3,
      "rank": 1,
      "src": "jelly.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "need": 0,
+     "age_h": 44.2
+    },
+    {
+     "who": "Global",
+     "system": "Sailing",
+     "text": "Sailing: re-send the fleet (corgan's boat/captain/island plan, 19 captain swaps)",
+     "why": "artifact finds x6.1, treasure 66.5M -> 162M/hr, all to island 16",
+     "tier": 3,
+     "rank": 1,
+     "src": "sailing.json",
      "save_utc": "2026-12-06T18:57:57.313000+00:00",
      "need": 0,
      "age_h": 44.2
