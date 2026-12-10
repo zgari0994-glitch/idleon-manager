@@ -118,15 +118,54 @@ systems:
     {how: "Plate cap 120 -> 180: Causticolumn +70, Lore ch6 +30, Supreme Head Chef +20, Papa Blob +10, Geustloaf +10, Menagerie 21 +10", source: "idleon.wiki 2026-11-30"},
     {how: "Past 150: cooking speed + Blue Jellyfish ladles", source: "Pulse 2026-10-16"},
     {how: "Older: push a meal to a power-of-ten breakpoint (Turkey)", source: "Griffy 2026-11-07 __0_dvPFI_E 00:14:08"}]}
-  "Coral Kid": {world: W7, brain_doc: divinity_coral_kid, coverage: partial, griffy_in_doc: true, howto: []}
-  "Deathnote": {world: W3, brain_doc: death_note, coverage: partial, griffy_in_doc: true, howto: []}
-  "Divinity": {world: W5, brain_doc: divinity, coverage: partial, griffy_in_doc: true, howto: []}
-  "Equinox": {world: W3, brain_doc: equinox, coverage: partial, griffy_in_doc: true, howto: []}
-  "Event shop": {world: all, brain_doc: event_points_shop, coverage: partial, griffy_in_doc: true, howto: []}
-  "Family bonus": {world: all, brain_doc: family_bonuses, coverage: partial, griffy_in_doc: true, howto: []}
-  "Farming": {world: W6, brain_doc: farming, coverage: partial, griffy_in_doc: true, howto: []}
-  "Farming exotic market": {world: W6, brain_doc: farming, coverage: partial, griffy_in_doc: true, howto: []}
-  "Gallery": {world: W7, brain_doc: gallery, coverage: partial, griffy_in_doc: true, howto: []}
+  "Coral Kid": {world: W7, brain_doc: divinity_coral_kid, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Keep a Div PTS stack for Coral Kid: characters on the altar early in the week, pre-stack in divinity ballot weeks", source: "Pulse 2026-11-07 pj3l9w3oOp8 00:04:04; Pulse 2026-10-14 NlppEKJNCZM 00:16:17"},
+    {how: "The first Coral Kid bonus is a true multiplier, check it first", source: "Pulse 2026-10-16 NEQ-qRLEfC4 00:07:18"},
+    {how: "Divinity beats Nugget on the ballot because Coral Kid makes divinity endgame relevant", source: "Griffy 2026-01-29 Rr5KiEflTWE 00:19:15"},
+    {how: "Singularity: Line 1 (Div PTS multi) and Line 2 (transmute base) about even, lean Line 2; skip Line 3 + 4 for now", source: "Pulse 2026-10-19 DiimMepKdIs"},
+    {how: "Transmute loop: 10-100h on the altar + lots of active kills, then spend ~90% of the claim (time part does not scale)", source: "Pulse 2026-11-07 pj3l9w3oOp8 00:32:57; Pulse 2026-10-19 DiimMepKdIs 00:08:42"},
+    {how: "GAP: buy order after the first bonus (Blessing max, volcano link, God Rank Class EXP, Minor Link)", source: "my_read"}]}
+  "Deathnote": {world: W3, brain_doc: death_note, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Keep leveling Death Note; multi-kill is the best mechanic for it", source: "Griffy 2026-07-26 RnnRamcdjQ0 00:17:19; Griffy 2025-11-14 4nwsLYYOjtI 00:28:10"},
+    {how: "100M kills = last bonus tier; the 250M cap gives nothing more", source: "Griffy (undated) u5UdasU9IuA 11:58:49"},
+    {how: "Eclipse skulls (1B kills, rift 20+) give multiplicative damage; slow without big multikill", source: "Griffy 2026-10-28"},
+    {how: "GAP: no creator mob order; closest-next list in deathnote.json ranks by kills only", source: "my_read"}]}
+  "Divinity": {world: W5, brain_doc: divinity, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Level gods with gaming bits while bits are abundant", source: "Pulse 2026-11-07 pj3l9w3oOp8 00:37:46"},
+    {how: "Goharut + the Hole Omniphau link while training; Doot uses Omniphau AFK procs", source: "Griffy 2026-07-19 aUdMKlRf_v4 00:18:27; Griffy 2026-09-21"},
+    {how: "Low offering + pray until the high offering is 100%", source: "Toolbox 2026-11-27"},
+    {how: "GAP: no creator target level per god (100 / 134 targets = my read)", source: "my_read"}]}
+  "Equinox": {world: W3, brain_doc: equinox, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Upgrade Dreams periodically: they raise the upgrade caps", source: "Griffy 2026-03-10 UGgnjvIRdms 00:30:12 / 00:33:16"},
+    {how: "Slow Roast Wiz + Liquidvestment are priority (Liquidvestment S tier)", source: "Griffy 2026-03-10 UGgnjvIRdms 00:32:46"},
+    {how: "Equinox Symbols = bonus talent levels (like Rift Slug)", source: "Griffy 2026-04-23 kD7KZ5zX6Ss 00:22:27"},
+    {how: "Leek Spirit gives x3.5 bar fill rate", source: "Griffy 2026-07-19"},
+    {how: "GAP: Voter Rights, Nonstop Studies, Lab Fuse, Metal Detector, Matching Scims; upgrade engine ranks them", source: "my_read"}]}
+  "Event shop": {world: all, brain_doc: event_points_shop, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Off-rotation shop: buy Glimmerwick Candles when offered (0.1% nametag)", source: "Griffy 2026-07-19"},
+    {how: "Finish each event's tiers (stars) while it runs", source: "Toolbox 2026-11-28"},
+    {how: "GAP: no Griffy/Pulse buy order beyond candles", source: "my_read"}]}
+  "Family bonus": {world: all, brain_doc: family_bonuses, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Keep every character leveling: talent points + family bonus", source: "Griffy 2026-10-04 N5yJ4-tZLbY 00:01:00"},
+    {how: "Family Guy only buffs the character using it", source: "Griffy 2026-10-04"},
+    {how: "Lowest family values now: Shaman, Voidwalker, Beast Master, Bubonic Conjuror, Royal Guardian (gain per level not in data)", source: "Toolbox 2026-11-28"}]}
+  "Farming": {world: W6, brain_doc: farming, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Crop discoveries first (OG unlock)", source: "Griffy 2026-11-07"},
+    {how: "Nutritious Soil is the main focus, above Stronger Vines", source: "Griffy 2026-11-07 __0_dvPFI_E 00:17:48"},
+    {how: "Rank Boost + More Beenz to 100 (Rank Boost = more land rank XP, production caps at 100x)", source: "Nocturne 2024-07-25 MgLk7zP1vh8 00:01:32 / 00:08:41 (older)"},
+    {how: "Spend land rank points every visit", source: "Toolbox 2026-11-27"}]}
+  "Farming exotic market": {world: W6, brain_doc: farming, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Exotic market + land rank talents are A tier", source: "Pulse (brain doc, undated)"},
+    {how: "Check the day market every day (Zack's card example)", source: "Zack PLAN 5.6"},
+    {how: "GAP: no creator buy order per exotic item", source: "my_read"}]}
+  "Gallery": {world: W7, brain_doc: gallery, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Gallery is the strongest mechanic; any gallery bonus multi is top priority", source: "Pulse 2026-08-29 Pxeb4iWgXr4 00:11:59"},
+    {how: "Ballin nametag (40% drop) first, then any second tag (true multi, multiplied by gallery)", source: "Griffy 2024-04-27 25bteJumfjg 00:13:55; Nocturne 2025-04-27 mpiBSlozwp0 00:04:21"},
+    {how: "Nine Dart Finish trophy (9% drop multi, x four-liner); play darts on web, less laggy", source: "Pulse 2026-09-15 r43UqKC2axI 00:18:08; Pulse 2026-09-12 3VlaPX_gLkA 00:18:10"},
+    {how: "Relic aquarium nametags: buy in the W7 store, hand them to Coral Cave Crab on an Arcane Cultist", source: "Pulse 2026-09-04 ofuB4YV8gkM 00:08:48"},
+    {how: "Bubba pet = +20% gallery bonus multi", source: "Pulse 2026-08-29 00:11:49"},
+    {how: "Bug: swap any gear/trophy after opening the game for full gallery bonuses", source: "Pulse 2026-08-26 COdTo4Ulrsc 00:09:47 (status after 08-27 unchecked)"},
+    {how: "GAP: podium upgrade order", source: "my_read"}]}
   "Gaming": {world: W5, brain_doc: gaming, coverage: partial, griffy_in_doc: true, howto: []}
   "Gaming palette": {world: W5, brain_doc: gaming, coverage: partial, griffy_in_doc: true, howto: []}
   "Gaming superbits": {world: W5, brain_doc: gaming, coverage: partial, griffy_in_doc: true, howto: []}
