@@ -4,7 +4,7 @@ Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules;
 
 ## Last handoff
 Thread 118, 2026-12-10. Latest save 20261208T1509 (live). No pull.
-- Done: 60b Part 1 how-to finished: last 19 labels filled (Guild..Weekly boss), 83 / 83 in brain/levers_howto.yaml, gaps tagged my_read. lookup.py levers now prints each system's how-to lines (creator + date tag) under its header. Not run live here: results/corgan/levers.json is not in the clone; check on the next pull.
+- Done: 60b Part 1 how-to finished: last 19 labels filled (Guild..Weekly boss), 83 / 83 in brain/levers_howto.yaml, gaps tagged my_read. lookup.py levers now prints each system's how-to lines (creator + date tag) under its header. Not run live here: results/corgan/levers.json is not in the clone; check on the next pull. Lever labels Bubba, Kangaroo, Salt lick (model/levers.py SYS) have no how-to entry yet: add them in Part 2.
 - Next: queue item 60b Part 2: needs_graph.yaml (only the links between systems the descriptors miss, each tagged by source), then brain hookup. Then back to 60.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
