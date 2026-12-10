@@ -337,3 +337,9 @@ levers.py match adds notes (bubble cauldron+index), label-checked parent path, e
 - goal_gaps(): per active goal, lines, moved_up, jumped = same-card non-goal lines that ranked ahead before the bump (lower tier, or same tier + higher need), biggest one named. Shown in brain.md under Active goals. % cost not computed: targets are Zack's words, his optimizers take no such input (PLAN 1.1, never guessed). Open item added.
 - Active goal with no lines this pull: note "goal has no effect" (e.g. smelting: no adapter).
 - Test with temp in-memory goals on 20261208T1509: sailing 2 Global lines moved up, 20 pushed back (biggest Stamps Multitool 180->181, need 54); spelunking 1 line already tier 0, 0 pushed back; smelting no effect. goals.yaml unchanged.
+
+## Thread 130 (2026-12-10): queue 61 card renderer
+- model/cards_new.py: brain.json -> plans/cards_new.html -> idleon-brother.pages.dev/cards-new.html. Order Zemo..Tachio, Global after cards, Active plan block last (PLAN 5.8).
+- Lines keep brain order (tier, then rank); tier numbers hidden. System shown as a small tag, prefix stripped from text. e-notation rounded to game suffixes up to QQQ, beyond that kept as e-number (my read on suffix names past QQQ: unknown, so not guessed).
+- Results older than the latest save carry "from a save Nh older" (PLAN 5.2).
+- Pipeline: brain.py + cards_new.py run after checklist.py in zack-pull and zack-rescore, non-fatal (old page must still ship until 62 review).

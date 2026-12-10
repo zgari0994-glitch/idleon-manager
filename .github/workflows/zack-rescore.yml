@@ -42,6 +42,8 @@ jobs:
         run: |
           pip install -q -r accounts/brother/requirements.txt rapidfuzz
           python3 model/checklist.py || { echo "::error::checklist cards failed"; exit 1; }
+          # new cards (queue 61, T130): Layer 2 brain -> cards-new.html beside cards.html; non-fatal so the old page still ships
+          { python3 model/brain.py && python3 model/cards_new.py; } || echo "::warning::new cards (brain/cards_new) failed"
       - name: Publish cards page
         if: env.GO == '1'
         env:

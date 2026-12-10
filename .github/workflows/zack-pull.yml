@@ -92,6 +92,8 @@ jobs:
           (cd "$AR" && PYTHONPATH=".:$REPO/model" python3 "$REPO/model/cards2.py") || { echo "::error::cards2 failed"; exit 1; }
           # checklist cards (step C 2026-11-29): the cards Zack reads, published to idleon-brother.pages.dev/cards.html
           python3 model/checklist.py || { echo "::error::checklist cards failed"; exit 1; }
+          # new cards (queue 61, T130): Layer 2 brain -> cards-new.html beside cards.html; non-fatal so the old page still ships
+          { python3 model/brain.py && python3 model/cards_new.py; } || echo "::warning::new cards (brain/cards_new) failed"
           test -f plans/checklist.html || { echo "::error::checklist.html missing"; exit 1; }
           python3 model/bossrespawns.py || echo "::warning::boss timers failed"   # Defecaus + Baba (Toolbox port)
 
