@@ -4,15 +4,64 @@
 # Griffy first, then Pulse = Nocturne, Toolbox / wiki, 2023 sheet; anything unsourced tagged my_read.
 # Each howto line: {how: plain text, source: 'Griffy YYYY-MM-DD <video id> <time>' | my_read}. Empty = not written yet.
 systems:
-  "Cosmo upgrades": {world: W7, brain_doc: null, coverage: none, griffy_in_doc: false, howto: []}
-  "Equipment sets": {world: all, brain_doc: null, coverage: none, griffy_in_doc: false, howto: []}
-  "Gear (equips/tools/obols)": {world: all, brain_doc: null, coverage: none, griffy_in_doc: false, howto: []}
-  "Golden food": {world: all, brain_doc: null, coverage: none, griffy_in_doc: false, howto: []}
-  "Hole": {world: W5, brain_doc: null, coverage: none, griffy_in_doc: false, howto: []}
-  "Opal": {world: W7, brain_doc: null, coverage: none, griffy_in_doc: false, howto: []}
-  "Prisma": {world: W7, brain_doc: null, coverage: none, griffy_in_doc: false, howto: []}
-  "Sigils": {world: W2, brain_doc: null, coverage: none, griffy_in_doc: false, howto: []}
-  "Voting": {world: all, brain_doc: null, coverage: none, griffy_in_doc: false, howto: []}
+  "Cosmo upgrades": {world: W5, brain_doc: caverns, coverage: partial, griffy_in_doc: false, howto: [
+    {how: "Cosmo levels come from Hole villager EXP, and opals set villager EXP: follow the Opal how-to", source: my_read},
+    {how: "Buy Conjuror points + opals in the gem shop (permanent multiplier)", source: "Pulse 2026-09-04 ofuB4YV8gkM 00:27:52"},
+    {how: "GAP: no creator order for which cosmo upgrade to raise first; corgan opal-calc output decides", source: my_read}]}
+  "Equipment sets": {world: all, brain_doc: armor_sets, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Get set bonuses running asap, even sets you don't wear", source: "Griffy 2026-11-07 __0_dvPFI_E 00:09:39"},
+    {how: "Set order (tentative): Troll > Magma > Kruk > Marble > Godshard > Emperor > Prehistoric", source: "Griffy 2026-10-28 C2oiRVIpmq8 01:04:18"},
+    {how: "Buy W6 upgrade stones immediately", source: "Griffy 2026-05-03"},
+    {how: "Full Emperor + Prehistoric on the Royal Guardian", source: "Pulse 2026-10-16 R2Tm1pY_1Ls 00:05:05"},
+    {how: "GAP: Secret and Godshard set priority", source: my_read}]}
+  "Gear (equips/tools/obols)": {world: all, brain_doc: obols, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Do the Glacial Guard random event every time (1/60 BiS drop-rate obol)", source: "Griffy 2026-10-28 C2oiRVIpmq8 01:13:39"},
+    {how: "Reroll bronze POP obols for +1% before upgrading; POP stops at silver", source: "Griffy 2026-10-16 yxgmoZQ59mY 00:01:41"},
+    {how: "Keep rare non-droppable obols; skip the Chizoar obol upgrade (expensive)", source: "Griffy 2026-11-07 __0_dvPFI_E 00:52:04 / 01:02:48"},
+    {how: "Clear useful gear sitting in inventories", source: "Griffy 2026-04-23 kD7KZ5zX6Ss 00:04:03"},
+    {how: "Unlock salts 8 and 9 for void-tier gear", source: "Griffy 2026-10-04"},
+    {how: "Money farmer BiS: Emerald Bling Pendant, Corsair outfit, Emerald Rumble chip, Golden Bread", source: "Pulse 2026-11-11 / 2026-09-18 / 2026-08-02"},
+    {how: "Per-character best in slot: stat engine on demand (queue 15)", source: my_read}]}
+  "Golden food": {world: all, brain_doc: beanstalk, coverage: sourced, griffy_in_doc: true, howto: [
+    {how: "Deposit every owned golden food at 10K in the beanstalk", source: "Griffy 2026-11-07 __0_dvPFI_E"},
+    {how: "Stack golden food on one character (the active farmer) and deposit at 10K", source: "Griffy 2026-11-07 __0_dvPFI_E 00:20:30"},
+    {how: "Ham, Cheese, Grilled Cheese, Hamsters, Dumplings to 100K first", source: "Griffy 2026-04-23"},
+    {how: "Then every golden food to 100K, then 1M", source: "Griffy 2026-11-07"},
+    {how: "Farm W5 + W6 Colosseums for golden food drops", source: "Griffy 2026-07-19 aUdMKlRf_v4 00:25:30"},
+    {how: "Golden Bread: W3 Colo efficient, W5 Colo fast", source: "Nocturne 2024-03-02 2sZ62Yvmod4"},
+    {how: "Secret armor set gives gold food", source: "Toolbox 2026-11-27"},
+    {how: "Paid: Autumn Breeze pack doubles statue drops + gold food (pack name per transcript, verify)", source: "Pulse 2026-09-09 qJbJAPXIlTo 00:13:46"}]}
+  "Hole": {world: W5, brain_doc: caverns, coverage: sourced, griffy_in_doc: true, howto: [
+    {how: "Bravery daily: take mining efficiency + reward multi; biggest mining-eff source", source: "Griffy 2026-01-29; Pulse 2026-09-08 + 2026-09-15"},
+    {how: "Don't let Bravery reward multi sit far above ~3 (diminishing)", source: "Griffy 2026-03-10"},
+    {how: "Bell: coins + daily Lamp pushes; reset after Triple Tap Tinkle", source: "Pulse 2026-11-12; Griffy 2026-10-28"},
+    {how: "Lamp: W5 wishes (Divinity pts) ~50 is very good; opal wish when it costs 1", source: "Pulse 2026-11-12; Griffy 2026-10-04"},
+    {how: "Harp strings before rupies; keep C notes toward schematics", source: "Griffy 2026-10-28"},
+    {how: "Drop all 12 blinding lanterns every day", source: "Pulse 2026-11-03"},
+    {how: "Fountain: study rate + Fountain EXP first, bucket a bit, treasure boost last", source: "Pulse 2026-11-12"},
+    {how: "Collectibles: reset levels toward the current goal", source: "Pulse 2026-11-16"},
+    {how: "Push Motherlode, Evertree, Fractal Fly, Trench Fish with the matching skill class", source: "Pulse 2026-10-31"},
+    {how: "Warning: Hole farming over-levels mining/catching characters", source: "Griffy 2026-10-28"}]}
+  "Opal": {world: W5, brain_doc: caverns, coverage: sourced, griffy_in_doc: true, howto: [
+    {how: "Explorer gets the most opals until all caverns are found, then most go to Studies", source: "Griffy 2024-11-09; Griffy 2026-01-29"},
+    {how: "Keep at least 1 opal in every villager", source: "Griffy 2026-10-28"},
+    {how: "Conjuror to the 10th-opal breakpoint, then Measurer; Measurer when schematic costs are far, Engineer when close", source: "Griffy 2026-10-28"},
+    {how: "Den: damage setup, 1,800 score for the next opal", source: "Griffy 2026-10-28"},
+    {how: "Invest in opals found (gem shop Conjuror + opal)", source: "Pulse 2026-09-04 ofuB4YV8gkM 00:27:52"},
+    {how: "Pure Opal Rhombol jewel (Studies PhD) is worth the farm", source: "Pulse 2026-10-28 PWk2JH4H7MU 00:07:12"}]}
+  "Prisma": {world: W2, brain_doc: null, coverage: partial, griffy_in_doc: false, howto: [
+    {how: "Prisma and exalted-stamp doublers are no-brainers", source: "Pulse 2026-11-12"},
+    {how: "Spelunking Bizarrio boss: each ethereal sigil adds +0.2% Prisma bubble multi", source: "Toolbox 2026-11-27"},
+    {how: "Prisma/exalted stamp talent is S tier", source: "Pulse 2026-09-25"},
+    {how: "GAP: which bubbles to make prisma first; corgan prisma-calc ranks them", source: my_read}]}
+  "Sigils": {world: W2, brain_doc: null, coverage: partial, griffy_in_doc: false, howto: [
+    {how: "Ethereal sigil tier comes from the Spelunking Bizarrio boss", source: "Toolbox 2026-11-27"},
+    {how: "Charge only fills while characters sit on a sigil in alchemy (now only Trove has any)", source: my_read},
+    {how: "GAP: no creator sigil order found in brain docs", source: my_read}]}
+  "Voting": {world: all, brain_doc: ballot, coverage: sourced, griffy_in_doc: false, howto: [
+    {how: "Read options with Griffy's tier: S kills per kill, nuggets, shrine XP; A top refinery; F guild points (pros/cons only, never a pick)", source: "Griffy 2026-01-29 Rr5KiEflTWE"},
+    {how: "Pre-stack for strong weeks: bank AFK 24h before kills-per-kill week, pre-stack divinity before divinity week", source: "Griffy 2026-07-29 _maMoJLg6YE 02:20:46; Pulse NlppEKJNCZM 00:16:17"},
+    {how: "Vote multi: Crystal Cuttlefish +40%, Mashed Potato +5% (both owned), Poppy companion x2 Ballot + Meritocracy (missing)", source: "Griffy 2026-09-21 8C9vFwK6bUg; KHuU392EW-4 00:04:47"}]}
   "Achievements": {world: all, brain_doc: achievements, coverage: partial, griffy_in_doc: true, howto: []}
   "Alchemy bubbles": {world: W2, brain_doc: alchemy_bubbles, coverage: partial, griffy_in_doc: true, howto: []}
   "Alchemy vials": {world: W2, brain_doc: alchemy_vials, coverage: partial, griffy_in_doc: true, howto: []}

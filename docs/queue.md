@@ -3,9 +3,9 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 113, 2026-12-10. Latest save 20261208T1509 (live). No pull.
-- Done: 60b how-to scaffold. brain/levers_howto.yaml = all 83 lever systems (run-levers.mjs SYS), each with world, matching brain/systems doc, coverage, Griffy-in-doc flag, empty howto list; ordered weakest first: 9 with no brain doc (Cosmo upgrades, Equipment sets, Gear, Golden food, Hole, Opal, Prisma, Sigils, Voting), then partial, then sourced.
-- Next: queue item 60b Part 1: fill howto top-down in brain/levers_howto.yaml (Griffy first; reuse the sourced lines already in brain/systems docs before any new research), then lookup.py levers shows howto, then needs_graph.yaml, then brain hookup. Then back to 60.
+Thread 114, 2026-12-10. Latest save 20261208T1509 (live). No pull.
+- Done: 60b how-to, first 9 (the no-brain-doc set) filled in brain/levers_howto.yaml from sourced lines already in brain/systems docs (caverns, armor_sets, obols, beanstalk, ballot, gaming, spelunk, stamps, gemshop, lab_jewels, colo_scores, inventory, refinery, money, zenith_market). Worlds fixed: Opal + Cosmo upgrades = W5 Hole villagers, Prisma + Sigils = W2 alchemy. Gaps tagged my_read: cosmo buy order, Secret/Godshard set order, prisma bubble order, sigil order.
+- Next: queue item 60b Part 1: keep filling howto top-down from "Achievements" (partial, Griffy in doc), reusing each system's brain doc lines first, then lookup.py levers shows howto, then needs_graph.yaml, then brain hookup. Then back to 60.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.

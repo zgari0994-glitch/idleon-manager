@@ -305,3 +305,4 @@ levers.py match adds notes (bubble cauldron+index), label-checked parent path, e
 - 2026-12-10 Thread 111: queue 60b gallery join. corgan NametagN = runner tag_<N-1> (1-based label; 9/9 owned levels agree), TrophyN = trophy_N; Lv in label must equal row level. Runner gallery adapter unchanged (keys already Toolbox ID). Thread 110 premise (runner keys wrong) was off by the 1-based label.
 
 - 2026-12-10 Thread 112: queue 60b corgan-internal names. No runner key output needed (terms are aggregates/multipliers/progress, not upgrade rows), tagged upgrade_none in model/levers.py. Breeding shiny join fixed: "Breeding: <stat> > <Pet>" -> shiny_ row by pet name. Join 524 -> 533 of 1337 on 20261208T1509 (upgrades.json from 20261206T1857).
+- 2026-12-10 (Thread 114, queue 60b Part 1): how-to lines for the 9 no-doc lever systems written from existing sourced brain-doc lines (no new research); Opal/Cosmo moved to W5, Prisma/Sigils to W2; 4 gaps tagged my_read.
