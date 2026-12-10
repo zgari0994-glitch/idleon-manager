@@ -3,9 +3,9 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 115, 2026-12-10. Latest save 20261208T1509 (live). No pull.
-- Done: 60b how-to, 19 more labels filled in brain/levers_howto.yaml from sourced brain-doc lines (Achievements, Alchemy bubbles + vials, Anvil, Cape vine, Cards, Clamworks, Companions, Cooking, Cooking meals, Coral Kid, Deathnote, Divinity, Equinox, Event shop, Family bonus, Farming, Farming exotic market, Gallery). 28 / 83 labels filled. Gaps tagged my_read per system.
-- Next: queue item 60b Part 1: keep filling howto top-down from "Gaming", reusing each system's brain doc lines first, then lookup.py levers shows howto, then needs_graph.yaml, then brain hookup. Then back to 60.
+Thread 116, 2026-12-10. Latest save 20261208T1509 (live). No pull.
+- Done: 60b how-to, 20 more labels filled in brain/levers_howto.yaml from sourced brain-doc lines (Gaming, Gaming palette, Gaming superbits, Gem shop, Hat rack, Jelly Operator, Killroy, Lab, Lab chips, Lab jewels, Lab mainframe, Menagerie, Merit shop, Meritocracy, Prayers, Sailing, Sailing artifacts, Salt Lick, Spelunking, Stamps). 48 / 83 labels filled. Gaps tagged my_read. Thin docs: spelunk, sailing, saltlick (1-2 dated creator lines each).
+- Next: queue item 60b Part 1: keep filling howto top-down from "Statues", reusing each system's brain doc lines first, then lookup.py levers shows howto, then needs_graph.yaml, then brain hookup. Then back to 60.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.

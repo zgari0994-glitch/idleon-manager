@@ -166,26 +166,109 @@ systems:
     {how: "Bubba pet = +20% gallery bonus multi", source: "Pulse 2026-08-29 00:11:49"},
     {how: "Bug: swap any gear/trophy after opening the game for full gallery bonuses", source: "Pulse 2026-08-26 COdTo4Ulrsc 00:09:47 (status after 08-27 unchecked)"},
     {how: "GAP: podium upgrade order", source: "my_read"}]}
-  "Gaming": {world: W5, brain_doc: gaming, coverage: partial, griffy_in_doc: true, howto: []}
-  "Gaming palette": {world: W5, brain_doc: gaming, coverage: partial, griffy_in_doc: true, howto: []}
-  "Gaming superbits": {world: W5, brain_doc: gaming, coverage: partial, griffy_in_doc: true, howto: []}
-  "Gem shop": {world: all, brain_doc: gemshop, coverage: partial, griffy_in_doc: true, howto: []}
-  "Hat rack": {world: W7, brain_doc: hat_rack, coverage: partial, griffy_in_doc: true, howto: []}
-  "Jelly Operator": {world: W7, brain_doc: jelly_operator, coverage: partial, griffy_in_doc: true, howto: []}
-  "Killroy": {world: W2, brain_doc: killroy, coverage: partial, griffy_in_doc: true, howto: []}
-  "Lab": {world: W4, brain_doc: lab_mainframe, coverage: partial, griffy_in_doc: true, howto: []}
-  "Lab chips": {world: W4, brain_doc: lab_chips, coverage: partial, griffy_in_doc: true, howto: []}
-  "Lab jewels": {world: W4, brain_doc: lab_jewels, coverage: partial, griffy_in_doc: true, howto: []}
-  "Lab mainframe": {world: W4, brain_doc: lab_mainframe, coverage: partial, griffy_in_doc: true, howto: []}
-  "Menagerie": {world: W7, brain_doc: menagerie, coverage: partial, griffy_in_doc: true, howto: []}
-  "Merit shop": {world: all, brain_doc: merits, coverage: partial, griffy_in_doc: true, howto: []}
-  "Meritocracy": {world: W7, brain_doc: meritocracy, coverage: partial, griffy_in_doc: true, howto: []}
-  "Prayers": {world: W3, brain_doc: prayers, coverage: partial, griffy_in_doc: true, howto: []}
-  "Sailing": {world: W5, brain_doc: sailing, coverage: partial, griffy_in_doc: true, howto: []}
-  "Sailing artifacts": {world: W5, brain_doc: sailing, coverage: partial, griffy_in_doc: true, howto: []}
-  "Salt Lick": {world: W3, brain_doc: saltlick, coverage: partial, griffy_in_doc: true, howto: []}
-  "Spelunking": {world: W7, brain_doc: spelunk, coverage: partial, griffy_in_doc: true, howto: []}
-  "Stamps": {world: W1, brain_doc: stamps, coverage: partial, griffy_in_doc: true, howto: []}
+  "Gaming": {world: W5, brain_doc: gaming, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Daily: log book, sprinkler, snail, mutate after harvest", source: "Griffy 2023-11-20 + 2026-02-06"},
+    {how: "Alternate Sprout Speed and Sprout Value buys; push sprout time toward ~0.1s", source: "Pulse 2026-11-07; Griffy 2026-10-16"},
+    {how: "Collect one plant, upgrade, then collect the rest; sprinkler after a full harvest", source: "Griffy 2026-09-21"},
+    {how: "Imports: Autumn Squirrel strong (nuts mostly into plant growth), Elegant Seashell good for bits; don't hard-focus Kitsune when others are much cheaper", source: "Griffy 2026-11-07"},
+    {how: "Nugget week: push nuggets, a main bit-income source", source: "Pulse 2026-11-11"},
+    {how: "Snail toward 25", source: "Griffy 2026-07-29 (25 = 2024 bingo square, older)"},
+    {how: "Meritocracy bits option when bits are behind", source: "Pulse 2026-11-05"},
+    {how: "GAP: no creator order between imports beyond cheapest-first", source: my_read}]}
+  "Gaming palette": {world: W5, brain_doc: gaming, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Pellet doublers: Prisma + exalted stamp doublers are no-brainers; a black star or two for the palette", source: "Pulse 2026-11-12"},
+    {how: "Palette colours level by harvest chance, so more harvests = more levels", source: my_read},
+    {how: "GAP: no creator order for which colour to chase", source: my_read}]}
+  "Gaming superbits": {world: W5, brain_doc: gaming, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Next Superbits matter while W7 Superbits are unfinished", source: "Griffy 2026-02-14"},
+    {how: "Zuper Bits node: +25% lumi gains, takes substantial time", source: "Pulse 2026-10-16; Griffy 2026-02-21"},
+    {how: "Once Superbits are unlocked, achievements become a major priority", source: "Griffy 2026-10-16"},
+    {how: "GAP: exact Superbits buy order not sourced; upgrade engine ranks by gain per bit cost", source: my_read}]}
+  "Gem shop": {world: all, brain_doc: gemshop, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Extra sample slot first", source: "Griffy 2026-10-28"},
+    {how: "Conjuror points = optional cavern acceleration", source: "Griffy 2026-03-10 UGgnjvIRdms 00:09:42"},
+    {how: "Invest in opals (straight tome score)", source: "Pulse 2026-09-04 ofuB4YV8gkM 00:27:52"},
+    {how: "Skip 6-star card offers (880 gems), too pricey for F2P", source: "Griffy 2026-10-28"},
+    {how: "GAP: Conjuror 1/3/6/12 and Opal 8/20 steps", source: my_read}]}
+  "Hat rack": {world: W7, brain_doc: hat_rack, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Rack every premium hat (+1% each); tournament hats don't go on the rack", source: "Griffy 2026-09-21 KHuU392EW-4 00:38:49; Pulse 2026-09-18 1r5m4CvmZ-0 00:03:34"},
+    {how: "Wild Boar companion +15% rack multi", source: "Griffy 2026-07-19 8C9vFwK6bUg 00:25:35"},
+    {how: "Sneaking hats once Sneaking is further along; deposited vanity ninja hats leave the drop table", source: "Griffy 2026-09-21; Pulse 2026-10-16"},
+    {how: "Minehead + Sushi Station also raise the multi (slow progress)", source: "Pulse 2026-11-12 6sAjlzBW2sk 00:18:27"},
+    {how: "GAP: which missing hat first = hat rack adapter ranking (queue 29)", source: my_read}]}
+  "Jelly Operator": {world: W7, brain_doc: jelly_operator, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Organelle boosts adjacent cell speed + DPS: keep cells together", source: "Pulse 2026-09-18 Clh4jktUs48 00:07:07"},
+    {how: "Cell Mutilation = best doubler by far; Cellular Warfare multiplies all cell damage", source: "Pulse 2026-10-16 wL0qRyP7GGU 00:02:33; Pulse 2026-09-18 1r5m4CvmZ-0 00:01:01"},
+    {how: "Meta board: 9 plasmids, 3 organelles, 2 mitochondria", source: "Pulse 2026-10-31 _wJJ9siUFLk 00:21:00"},
+    {how: "Viral Injection ~4th; Strongroid better for now", source: "Pulse 2026-10-21 WBhBkFer4bc 00:18:58"},
+    {how: "Board per boss = Jelly optimizer (clear/dps), rerun when a boss is beaten", source: my_read}]}
+  "Killroy": {world: W2, brain_doc: killroy, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "First runs on the warrior for the Skulls upgrade", source: "Griffy 2025-11-02 Sn28VbELcLw 00:13:15"},
+    {how: "Arcane Cultist best for Killroy: poisons + ghosts + screen coverage", source: "Griffy 2026-08-03"},
+    {how: "Masterclass Drops over more candy; bonuses: crop evo, artifact chance, masterclass", source: "Griffy 2026-07-29 _maMoJLg6YE 01:50:18; Griffy 2026-04-23 kD7KZ5zX6Ss 00:16:17"},
+    {how: "Skulls upgrade toward 16; Dungeon Credits + Pearls 1 level each", source: "AutoReview 2026-11-28 (fan)"},
+    {how: "GAP: no creator spend order for the permanent upgrades", source: my_read}]}
+  "Lab": {world: W4, brain_doc: lab_mainframe, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Lab = mainframe placement + chips + jewels: see those three how-tos", source: my_read},
+    {how: "Lab + account development beats pushing weakly", source: "Griffy 2026-10-16"},
+    {how: "Wild Boar pet line width = wider lab placement without Bubonic Conjuror; summoning range bonus adds range", source: "Griffy 2026-11-07 __0_dvPFI_E 00:14:31"}]}
+  "Lab chips": {world: W4, brain_doc: lab_chips, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Chocolatey Chip for statue/crystal farming", source: "Griffy 2026-11-07"},
+    {how: "Omega Nanochip + Omega Motherboard on every character; buy the weekly chip if spending", source: "Griffy 2026-04-23 kD7KZ5zX6Ss 00:07:05"},
+    {how: "Drop-rate chip: remove once drop rate passes 6x", source: "Griffy 2026-10-16"},
+    {how: "Conductive Nanochip fine for live gains; Grounded Nanochip (defence) basically useless, only for the extra chip", source: "Pulse 2026-09-23 sVgWWP15yak 00:04:07; Pulse 2026-09-03 Olbp48xYOWI 00:04:07"},
+    {how: "Check which missing chip is in rotation and stock its mats", source: "Griffy 2026-04-23"}]}
+  "Lab jewels": {world: W4, brain_doc: lab_jewels, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Pure Opal Rhombol: fantastic, hard to get, well worth the farm", source: "Pulse 2026-10-28 PWk2JH4H7MU 00:07:12"},
+    {how: "Jewel costs (spice, lanterns, buns) = game data; stock the mats for the next missing jewel", source: "Toolbox 2026-11-27"},
+    {how: "GAP: no creator order between the remaining jewels", source: my_read}]}
+  "Lab mainframe": {world: W4, brain_doc: lab_mainframe, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Lab + account development beats pushing weakly", source: "Griffy 2026-10-16"},
+    {how: "Wild Boar pet line width = wider lab placement without Bubonic Conjuror; summoning range bonus adds range", source: "Griffy 2026-11-07 __0_dvPFI_E 00:14:31"},
+    {how: "Line everyone to the end for more range", source: "Griffy Lt1hV8p84Oc 18:48:53 (undated)"},
+    {how: "GAP: connecting all 11 has no dated creator claim", source: my_read}]}
+  "Menagerie": {world: W7, brain_doc: menagerie, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Pink Jellyfish gives 7 shells; push coins for rank", source: "Pulse 2026-11-12 6sAjlzBW2sk 00:15:52"},
+    {how: "Push Worship TD best waves now while the roast buff is low", source: "Pulse 2026-11-12 6sAjlzBW2sk 00:17:56"},
+    {how: "Buy the next Black Star", source: "Pulse 2026-11-16"},
+    {how: "GAP: Lumi spend order between boosts; menagerie adapter lists costs only (queue 35)", source: my_read}]}
+  "Merit shop": {world: all, brain_doc: merits, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Tab 5 TP (100 for 20 points) = bottom A, S once all masterclasses are out; Tab 4 +3 TP/level low C", source: "Griffy 2025-04-29 2uttzGUkj6o 00:25:02-00:32:42 (pre-W7, older)"},
+    {how: "Boss armor recipe merits: troll -> croc -> godshard -> emperor", source: "Griffy 2025-04-29 00:37:16 (older)"},
+    {how: "GAP: no W7-era merit tier list", source: my_read}]}
+  "Meritocracy": {world: W7, brain_doc: meritocracy, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "One of the strongest bonuses; it decides how you play the week (some weeks = months of gains)", source: "Griffy 2026-07-19 8C9vFwK6bUg 00:14:36; Pulse 2026-08-29 00:09:07"},
+    {how: "Raise the multi: Poppy pet (2x ballot + meritocracy), Puffer Blob pet (+25%), W7 map push to Demon Blob", source: "Griffy 2026-07-19 00:38:47; 2026-09-21 KHuU392EW-4"},
+    {how: "Trap XP snapshots at set time and survives the week change: set traps on XP weeks", source: "Griffy 2026-01-29 Rr5KiEflTWE 00:12:43"},
+    {how: "Verify the bonus applies before time skips", source: "Pulse 2026-08-26 COdTo4Ulrsc 00:11:25"},
+    {how: "Option tiers", source: "Griffy 2026-02-14 Ks4F_wrmVRA (pros/cons only, never a vote pick)"}]}
+  "Prayers": {world: W3, brain_doc: prayers, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Prayers snapshot at placement: equip for the trap or skill start, then swap", source: "Griffy 2022-06-16 IDdtbGoXI1o 00:02:06 (older)"},
+    {how: "Trapper: Skilled Dimwit + Unending Energy while placing traps, then off; skillers: Skilled Dimwit (+ Royal Sampler for a bigger 3D print)", source: "Griffy 2022-06-16 IDdtbGoXI1o 00:04:30; 2022-04-06 TU3ZHFyVHlI 00:08:56 (older)"},
+    {how: "Shiny Snitch unlocks at Goblin Gorefest wave 81", source: "Griffy 2026-11-07"},
+    {how: "GAP: no newer creator prayer loadout per class", source: my_read}]}
+  "Sailing": {world: W5, brain_doc: sailing, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Prioritize sailing speed + artifact chance", source: "Griffy 2026-09-21 KHuU392EW-4 01:08:20"},
+    {how: "Daily: captain shop, trades, boat upgrades", source: "Griffy + Toolbox (brain doc, undated)"},
+    {how: "Sailing loot/route plan = Sailing optimizer output (T28-29)", source: my_read}]}
+  "Sailing artifacts": {world: W5, brain_doc: sailing, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "The More G7: +1.3x artifact find, first of four points S", source: "Pulse 2026-09-02 oRTdKQdYJv0 00:17:20"},
+    {how: "Research unlocks the Transcendent tier", source: "Griffy 2026-02-21 jvcxwsBebQI 00:01:31"},
+    {how: "Killroy Artifact Find upgrade raises artifact chance (see Killroy)", source: "Griffy 2026-04-23 kD7KZ5zX6Ss 00:16:17"},
+    {how: "GAP: no creator order per missing artifact (Fang of the Gods, Nomenclature, Me First Dollar, Bloodclot)", source: my_read}]}
+  "Salt Lick": {world: W3, brain_doc: saltlick, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Refinery Speed first: Refinery is A, above cooking", source: "Griffy 2026-01-29"},
+    {how: "Then the other open lines; salt lick adapter ranks raw gain with next cost beside it (queue 23)", source: my_read}]}
+  "Spelunking": {world: W7, brain_doc: spelunk, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "All characters on the final cavern (after the Pit of Pages fix)", source: "Pulse 2026-11-01 7EkdEAkWYng 00:05:39"},
+    {how: "Setup = Spelunking optimizer (T30); full Optimize not run", source: my_read},
+    {how: "GAP: spelunk brain doc has one dated creator line", source: my_read}]}
+  "Stamps": {world: W1, brain_doc: stamps, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Multitool: one of the strongest stamps, esp. exalted", source: "Griffy 2026-04-23 kD7KZ5zX6Ss 00:09:40; Griffy 2026-10-28 C2oiRVIpmq8 00:29:51"},
+    {how: "Exalt Crystalline Stamp", source: "Griffy 2026-10-28"},
+    {how: "Prisma/exalted stamp talent is S tier", source: "Pulse 2026-09-25"},
+    {how: "15K total stamp levels was a bingo square", source: "Griffy 2024-10-17 x4_MMA9sNO4 00:04:40 (older)"},
+    {how: "Rest of the order = upgrade engine (gain per cost, queue 17)", source: my_read}]}
   "Statues": {world: all, brain_doc: statues, coverage: partial, griffy_in_doc: true, howto: []}
   "Summoning": {world: W6, brain_doc: summoning, coverage: partial, griffy_in_doc: true, howto: []}
   "Summoning win bonus": {world: W6, brain_doc: summoning, coverage: partial, griffy_in_doc: true, howto: []}
