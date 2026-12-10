@@ -100,10 +100,6 @@
  "levers_json": false,
  "active_goals": [],
  "adapters_todo": [
-  "royal",
-  "dropdmg",
-  "fountain",
-  "jar",
   "statues",
   "clamworks",
   "cglunko",
@@ -295,6 +291,18 @@
     },
     {
      "who": "Global",
+     "system": "Fountain",
+     "text": "Fountain: buy Fountain Filling to 11",
+     "why": "corgan 24h sim, 1 affordable now; bronze 135 -> 188/hr over the day",
+     "tier": 2,
+     "rank": 0,
+     "src": "fountain.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "need": 0,
+     "age_h": 44.2
+    },
+    {
+     "who": "Global",
      "system": "Legend Talents",
      "text": "Legend Talents: level Midusian Appetite 0 -> 1",
      "why": "+13.1% max-hp on Tastic, +12.8% accuracy on Ticles, +12.4% damage on Totle, costs 1 Legend Points",
@@ -387,12 +395,36 @@
     },
     {
      "who": "Global",
+     "system": "Jar",
+     "text": "Jar: make 1 more Gilded (to 1)",
+     "why": "corgan next-tier pick, ~2 min on all slots, bonus 0 -> 5",
+     "tier": 3,
+     "rank": 1,
+     "src": "jar.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "need": 0,
+     "age_h": 44.2
+    },
+    {
+     "who": "Global",
      "system": "Jelly",
      "text": "Jelly: save for Cell Mutilation (198M bloodcells)",
      "why": "corgan step 1; 137M free now, ~0.4 days of his projected wait; boss 15 clear ~22 days out",
      "tier": 3,
      "rank": 1,
      "src": "jelly.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "need": 0,
+     "age_h": 44.2
+    },
+    {
+     "who": "Global",
+     "system": "Royal Guardian",
+     "text": "Royal Guardian: set corgan's layout (66 changes now)",
+     "why": "corgan drain-before-reset: 18 layout changes over ~16h to the reset, 2.48M currency, 294 rank exp/hr",
+     "tier": 3,
+     "rank": 0,
+     "src": "royal.json",
      "save_utc": "2026-12-06T18:57:57.313000+00:00",
      "need": 0,
      "age_h": 44.2

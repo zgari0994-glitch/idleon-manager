@@ -17,7 +17,7 @@ Chain (60b hookup, T120): main goal + what gates / feeds / boosts it (brain/need
   lever how-to (brain/levers_howto.yaml) and open levers (levers.json when present). A system that feeds a bigger
   need takes that need's score (my read), tagged on the line.
   Switch time = the sim's claim window (hours until the AFK claim fills).
-Adapters done in v1: upgrades.json (34 systems), afk.json, equinox/emperor/islands timers; T121: spelunk.json, refinery.json; T122: cogs.json, jelly.json; T123 research/sneak/killroy; T124 cooking/farming/sailing/vman. Remaining result files are
+Adapters done in v1: upgrades.json (34 systems), afk.json, equinox/emperor/islands timers; T121: spelunk.json, refinery.json; T122: cogs.json, jelly.json; T123 research/sneak/killroy; T124 cooking/farming/sailing/vman; T125 royal/dropdmg/fountain/jar. Remaining result files are
   listed in ADAPTERS_TODO and named on the output so nothing is silently skipped.
 
 Output: plans/brain.json + plans/brain.md.  `python3 model/brain.py Zemo` = that character only (stdout).
@@ -52,7 +52,7 @@ STAT = {'credited-kills-per-hour': 'kills', 'drop-rate': 'drop rate', 'class-exp
         'monster-exp': 'monster EXP', 'coin-multi': 'coins', 'crit-damage': 'crit damage', 'multikill-total': 'multikill',
         'skill-exp': 'EXP', 'skill-efficiency': 'efficiency', 'skill-afk': 'AFK gains'}
 MIN_GAIN = 0.1   # % : upgrade lines show only when the best gain is at least 0.1% (A: Zack T105)
-ADAPTERS_TODO = ['royal', 'dropdmg', 'fountain', 'jar', 'statues', 'clamworks', 'cglunko', 'opal', 'prisma', 'monument',
+ADAPTERS_TODO = ['statues', 'clamworks', 'cglunko', 'opal', 'prisma', 'monument',
                  'glimbo', 'minehead', 'fishing', 'coinmulti', 'pickle', 'traps', 'deathnote', 'printer',
                  'coralkid', 'worship', 'cards', 'statengine (on demand)']
 
@@ -536,6 +536,63 @@ def adapt_vman(latest_utc):
     return out, []
 
 
+def adapt_royal(latest_utc):
+    """royal.json (T125). Global. corgan's page subgoal as shipped (settings.subgoal, drain-before-reset on 1857); the other
+    7 goals are his alternatives, not picked (PLAN 2.5). His timeline's first layout change = tier 3 (no gain number vs the
+    current layout in his output, so no worth-it bar). Goal not available / no actions = no line."""
+    d = load('royal')
+    if not d: return [], ['royal']
+    sub = (d.get('settings') or {}).get('subgoal')
+    g = (d.get('goals') or {}).get(sub) or {}
+    t = [x for x in g.get('timelineActions') or [] if x.get('kind') == 'layout-change' and x.get('actions')]
+    if not g.get('available') or not t: return [], []
+    m = g.get('metrics') or {}
+    first = t[0]
+    why = (f"corgan {sub}: {m.get('layoutChanges', len(t))} layout changes over ~{g.get('elapsedHours', 0):.0f}h to the reset, "
+           f"{short(m.get('currencyCollected'))} currency, {short(m.get('rankExpPerHour'))} rank exp/hr")
+    return [act('Global', 'Royal Guardian', f"Royal Guardian: set corgan's layout ({len(first['actions'])} changes now)",
+                why, 3, 0, 'royal.json', d['save_utc'])], []
+
+
+def adapt_dropdmg(latest_utc):
+    """dropdmg.json (T125). Drop rate + damage breakdowns per character (PLAN 4 status: breakdowns). Info only, no
+    action in his output, so never a line (card rule 5.8: no info-only lines)."""
+    return [], ([] if load('dropdmg') else ['dropdmg'])
+
+
+def adapt_fountain(latest_utc):
+    """fountain.json (T125). Global. corgan goal currency as shipped. His planner/optimizer tabs list only what moves the
+    goal and is affordable; his 24h sim buys at time 0 = affordable now = tier 2 (one line, all time-0 buys)."""
+    d = load('fountain')
+    if not d: return [], ['fountain']
+    sim = d.get('simulation') or {}
+    now = [e for e in sim.get('events') or [] if e.get('type') == 'buy-upgrade' and (e.get('time') or 0) == 0]
+    if not now: return [], []
+    a, b = sum((sim.get('startCurrRates') or [0])[:1]), sum((sim.get('endCurrRates') or [0])[:1])
+    why = f"corgan 24h sim, {len(now)} affordable now" + (f"; bronze {short(a)} -> {short(b)}/hr over the day" if a and b else '')
+    return [act('Global', 'Fountain', 'Fountain: buy ' + ', '.join(f"{e['name']} to {e['newLv']}" for e in now),
+                why, 2, 0, 'fountain.json', d['save_utc'])], []
+
+
+def adapt_jar(latest_utc):
+    """jar.json (T125). Global. New jar type affordable = tier 2. corgan's next-tier recommendation = tier 3
+    (his pick of which rupie type to push to the next power of 10)."""
+    d = load('jar')
+    if not d: return [], ['jar']
+    out, o = [], d.get('overview') or {}
+    if o.get('can_afford_new_jar'):
+        out.append(act('Global', 'Jar', f"Jar: buy jar type {o.get('jar_types_owned', 0) + 1} ({short(o.get('new_jar_cost'))} {o.get('new_jar_currency_name')})",
+                       f"affordable now, {o.get('jar_types_owned')} of {o.get('total_jar_types')} owned", 2, 0, 'jar.json', d['save_utc']))
+    r = d.get('next_tier_recommendation') or {}
+    if r.get('name') and r.get('deficit'):
+        row = next((x for x in d.get('next_tier') or [] if x.get('name') == r['name']), {})
+        why = f"corgan next-tier pick, ~{r.get('hrs_all_slots', 0) * 60:.0f} min on all slots"
+        if row.get('nextBonus') is not None: why += f", bonus {short(row.get('curBonus'))} -> {short(row['nextBonus'])}"
+        out.append(act('Global', 'Jar', f"Jar: make {r['deficit']} more {r['name']} (to {r.get('next_pow10')})",
+                       why, 3, 1, 'jar.json', d['save_utc']))
+    return out, []
+
+
 def park(latest_utc, ch_info=None, links=()):
     """AFK park (A: Zack T105): never class EXP; park = the character's step in the main-goal chain. AFK results only
     rate maps, so the map pick = most credited kills (feeds Death Note / drop rate / map pushes); the chain link that
@@ -576,7 +633,8 @@ def build():
     need, top = needs()
     acts, missing = adapt_upgrades(latest_utc)
     for f in (adapt_spelunk, adapt_refinery, adapt_cogs, adapt_jelly, adapt_research, adapt_sneak, adapt_killroy,
-              adapt_cooking, adapt_farming, adapt_sailing, adapt_vman):
+              adapt_cooking, adapt_farming, adapt_sailing, adapt_vman,
+              adapt_royal, adapt_dropdmg, adapt_fountain, adapt_jar):
         a2, m2 = f(latest_utc); acts += a2; missing += m2
     links, how, lev = graph(), howto(), open_levers()
     ch_info = chain(top, links, how, lev)

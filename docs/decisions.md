@@ -314,3 +314,10 @@ levers.py match adds notes (bubble cauldron+index), label-checked parent path, e
 - 2026-12-10 Thread 123: queue 60 brain adapters research + sneak + killroy (model/brain.py). Research Global (scope table): grid_steps T2, shape/lens moves T3 only over cogbar WORTH_IT_PCT; free_points not an action. Sneak Global: floor_moves T2; gear_moves only if proven and gain_pct (1857 unproven, saved jade 0, no line). Killroy: empty results = no line; non-empty listed missing until shape seen. 20261208T1509 brain: 22 actions. 26 adapters left.
 
 - 2026-12-10 T124: queue 60 brain adapters cooking/farming/sailing/vman (tiers per model/brain.py docstrings; Sailing + Cooking + Farming Global per scope table like Sneaking T123; yellow meal points need Zack's goal pick, listed missing; farming replant no line without a gain number, my read).
+
+## 2026-12-10 Thread 125: queue 60 brain adapters royal, dropdmg, fountain, jar
+- royal.json: Global. Goal = corgan settings.subgoal as shipped (drain-before-reset); first timeline layout-change = T3 line with his layout-change count, hours to reset, currency, rank exp/hr. No bar (his output has no gain vs current layout). next-shelf armory buys not used (not his default goal; PLAN 2.5).
+- dropdmg.json: breakdowns only, no action, so no line (PLAN 5.8 no info-only lines).
+- fountain.json: Global. His 24h sim buy-upgrade events at time 0 = affordable now = T2 (one line). Planner/optimizer tabs empty on 1857 (nothing affordable moves currency goal).
+- jar.json: Global. can_afford_new_jar = T2; next_tier_recommendation = T3 with minutes on all slots and bonus step.
+
