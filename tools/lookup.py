@@ -54,9 +54,15 @@ if args and args[0] == 'levers':  # queue 60b (Thread 107): lever map Part 1, re
         v = t['vals'][_ci] if _ci is not None else None
         if _off and not (t['off_on'] if _ci is None else v == 0): continue
         _by.setdefault(f"{t['system'] or '?'} ({t['world'] or '?'})", []).append(t)
+    try:  # T118: how-to per system from brain/levers_howto.yaml (60b Part 1); src tag shortened to creator + date
+        import yaml as _y; _H = (_y.safe_load(open(ROOT / 'brain' / 'levers_howto.yaml')) or {}).get('systems') or {}
+    except Exception: _H = {}
+    _src = lambda x: 'my read' if x == 'my_read' else ' '.join(str(x).split()[:2])
     _out = []
     for k in sorted(_by):
         _out.append(k)
+        for h in (_H.get(_by[k][0].get('system')) or {}).get('howto') or []:
+            _out.append(f"  how: {h['how']} [{_src(h['source'])}]")
         for t in _by[k]:
             v = _f(t['vals'][_ci]) if _ci is not None else ('acct ' + _f(t['vals'][0]) if t['scope'] == 'account' else 'per char')
             off = ' OFF' if (_ci is not None and t['vals'][_ci] == 0) else (f" off on {len(t['off_on'])}" if _ci is None and t['off_on'] else '')
