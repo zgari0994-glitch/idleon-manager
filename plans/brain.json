@@ -100,8 +100,6 @@
  "levers_json": false,
  "active_goals": [],
  "adapters_todo": [
-  "cogs",
-  "jelly",
   "research",
   "sneak",
   "killroy",
@@ -328,6 +326,30 @@
      "save_utc": "2026-12-06T18:57:57.313000+00:00",
      "key": "zenith_0",
      "n_stats": 22,
+     "need": 0,
+     "age_h": 44.2
+    },
+    {
+     "who": "Global",
+     "system": "Cogs",
+     "text": "Cogs: rearrange the board for conexp (21 moves)",
+     "why": "corgan best of 3 runs +12.3% conexp; build -34.5%, con exp 12.3%, flaggy 0%; 21 moves, list on the cog card",
+     "tier": 3,
+     "rank": 0,
+     "src": "cogs.json",
+     "save_utc": "2026-12-08T15:09:21.692000+00:00",
+     "need": 0,
+     "age_h": -0.0
+    },
+    {
+     "who": "Global",
+     "system": "Jelly",
+     "text": "Jelly: save for Cell Mutilation (198M bloodcells)",
+     "why": "corgan step 1; 137M free now, ~0.4 days of his projected wait; boss 15 clear ~22 days out",
+     "tier": 3,
+     "rank": 1,
+     "src": "jelly.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
      "need": 0,
      "age_h": 44.2
     }

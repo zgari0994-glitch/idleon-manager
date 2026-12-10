@@ -17,7 +17,7 @@ Chain (60b hookup, T120): main goal + what gates / feeds / boosts it (brain/need
   lever how-to (brain/levers_howto.yaml) and open levers (levers.json when present). A system that feeds a bigger
   need takes that need's score (my read), tagged on the line.
   Switch time = the sim's claim window (hours until the AFK claim fills).
-Adapters done in v1: upgrades.json (34 systems), afk.json, equinox/emperor/islands timers; T121: spelunk.json, refinery.json. Remaining result files are
+Adapters done in v1: upgrades.json (34 systems), afk.json, equinox/emperor/islands timers; T121: spelunk.json, refinery.json; T122: cogs.json, jelly.json. Remaining result files are
   listed in ADAPTERS_TODO and named on the output so nothing is silently skipped.
 
 Output: plans/brain.json + plans/brain.md.  `python3 model/brain.py Zemo` = that character only (stdout).
@@ -52,7 +52,7 @@ STAT = {'credited-kills-per-hour': 'kills', 'drop-rate': 'drop rate', 'class-exp
         'monster-exp': 'monster EXP', 'coin-multi': 'coins', 'crit-damage': 'crit damage', 'multikill-total': 'multikill',
         'skill-exp': 'EXP', 'skill-efficiency': 'efficiency', 'skill-afk': 'AFK gains'}
 MIN_GAIN = 0.1   # % : upgrade lines show only when the best gain is at least 0.1% (A: Zack T105)
-ADAPTERS_TODO = ['cogs', 'jelly', 'research', 'sneak', 'killroy', 'cooking', 'farming', 'sailing', 'vman',
+ADAPTERS_TODO = ['research', 'sneak', 'killroy', 'cooking', 'farming', 'sailing', 'vman',
                  'royal', 'dropdmg', 'fountain', 'jar', 'statues', 'clamworks', 'cglunko', 'opal', 'prisma', 'monument',
                  'glimbo', 'minehead', 'fishing', 'coinmulti', 'pickle', 'traps', 'deathnote', 'printer',
                  'coralkid', 'worship', 'cards', 'statengine (on demand)']
@@ -310,6 +310,61 @@ def adapt_refinery(latest_utc):
     return out, []
 
 
+def adapt_cogs(latest_utc):
+    """cogs.json (T122). Global (cog board is account-wide). corgan's goals as he runs them, no pick; the Thread 7
+    guard only: a goal under the worth-it bar (model/cogbar.py) is not an action. One board, so goals over the bar each
+    get a line and the why says they compete for it (no Claude pick). Tier 3 = optimizer-planned rearrange."""
+    d = load('cogs')
+    if not d: return [], ['cogs']
+    try:
+        from cogbar import gain, WORTH_IT_PCT as BAR
+    except Exception: return [], ['cogs']
+    over = [(g, r, gain(g, r)) for g, r in (d.get('goals') or {}).items() if gain(g, r) >= BAR]
+    out = []
+    for i, (g, r, gp) in enumerate(sorted(over, key=lambda x: -x[2])):
+        c = r.get('change_pct') or {}
+        n = len(r.get('moves') or []) + len(r.get('tiny_moves') or [])
+        why = (f"corgan best of {d.get('runs')} runs +{gp:.1f}% {g}; build {c.get('build')}%, con exp {c.get('conexp')}%, "
+               f"flaggy {c.get('flaggy')}%; {n} moves, list on the cog card")
+        if len(over) > 1: why += f"; {len(over)} goals over the {BAR}% bar share one board"
+        out.append(act('Global', 'Cogs', f"Cogs: rearrange the board for {g} ({n} moves)", why, 3, i, 'cogs.json', d['save_utc']))
+    return out, []
+
+
+def adapt_jelly(latest_utc):
+    """jelly.json (T122). Global. corgan's plan order as shipped (objective clear). Bloodcells = one pool: steps in his
+    order are bought while the running cost fits what's owned (tier 2, his engine says each moves boss progress);
+    the first one that doesn't fit = tier 3 save-for line with his wait. Layout over the bar = tier 3 (his dps objective)."""
+    d = load('jelly')
+    if not d or d.get('unlocked') is False: return [], ([] if d else ['jelly'])
+    try:
+        from cogbar import WORTH_IT_PCT as BAR
+    except Exception: BAR = 5
+    out, have = [], (d.get('progress') or {}).get('bloodcells') or 0
+    plan = d.get('plan') or {}
+    seq = {x.get('step'): x for x in plan.get('sequence') or []}
+    spent = 0
+    for s in d.get('next_steps') or []:
+        c = s.get('cost') or 0
+        if spent + c <= have:
+            spent += c
+            out.append(act('Global', 'Jelly', f"Jelly: buy {s['name']} ({short(c)} bloodcells)",
+                           f"corgan step {s['step']} for boss {d.get('boss')}; {short(have - spent)} bloodcells left after",
+                           2, s['step'], 'jelly.json', d['save_utc']))
+            continue
+        w = (seq.get(s['step']) or {}).get('waitDays')
+        out.append(act('Global', 'Jelly', f"Jelly: save for {s['name']} ({short(c)} bloodcells)",
+                       f"corgan step {s['step']}; {short(have - spent)} free now" + (f", ~{w:.1f} days of his projected wait" if w else '')
+                       + (f"; boss {d.get('boss')} clear ~{plan['projectedClearDays']:.0f} days out" if plan.get('projectedClearDays') else ''),
+                       3, s['step'], 'jelly.json', d['save_utc']))
+        break
+    L = d.get('layout_plan') or {}
+    if (L.get('gain_pct') or 0) >= BAR and L.get('moves'):
+        out.append(act('Global', 'Jelly', f"Jelly: re-lay the board ({len(L['moves'])} moves)",
+                       f"corgan dps layout +{L['gain_pct']}%", 3, 99, 'jelly.json', d['save_utc']))
+    return out, []
+
+
 def park(latest_utc, ch_info=None, links=()):
     """AFK park (A: Zack T105): never class EXP; park = the character's step in the main-goal chain. AFK results only
     rate maps, so the map pick = most credited kills (feeds Death Note / drop rate / map pushes); the chain link that
@@ -349,7 +404,7 @@ def build():
     snap, latest_utc = latest_save()
     need, top = needs()
     acts, missing = adapt_upgrades(latest_utc)
-    for f in (adapt_spelunk, adapt_refinery):
+    for f in (adapt_spelunk, adapt_refinery, adapt_cogs, adapt_jelly):
         a2, m2 = f(latest_utc); acts += a2; missing += m2
     links, how, lev = graph(), howto(), open_levers()
     ch_info = chain(top, links, how, lev)
