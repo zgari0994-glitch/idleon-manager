@@ -4,7 +4,7 @@
 # the system's optimizer still finds the most efficient way to hit it, and the card/brief shows roughly
 # how much efficiency it costs vs the optimizer's own path (7.4); Zack decides keep or drop.
 # Old plans never override the optimizers (7.1).
-# Not wired into the pipeline yet: nothing reads this file until the temp-target step is built.
+# Read by model/brain.py (T129): an active goal puts its system's lines first and shows the ordering cost (7.4).
 # Fields: id, system, target (Zack's words), active, source.
 
 - id: sailing_boats_400_600

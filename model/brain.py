@@ -918,6 +918,31 @@ def park(latest_utc, ch_info=None, links=()):
 
 # ---------------- brain ----------------
 
+def goal_gaps(goals, acts):
+    """PLAN 7.3/7.4 (T129). Per active goal: its lines (now tier 1), and the efficiency gap code can count: same-card
+    lines the goal now sits ahead of that would have ranked first without it (higher tier, or same tier and higher need).
+    Goal targets are Zack's words, not numbers his optimizers take, so no % gap is computed (never guessed, PLAN 1.1).
+    An active goal whose system gave no lines this pull is shown, never silent."""
+    out = []
+    for g in goals:
+        mine = [a for a in acts if a.get('goal') == g['id']]
+        jumped = []
+        for a in mine:
+            ft = a.get('goal_from_tier')
+            if not ft: continue
+            for b in acts:
+                if b is a or b.get('goal') or b['who'] != a['who']: continue
+                if b['tier'] < ft or (b['tier'] == ft and b['need'] > a['need']):
+                    if b not in jumped: jumped.append(b)
+        top = max(jumped, key=lambda b: (-b['tier'], b['need']), default=None)
+        out.append({'id': g['id'], 'system': g['system'], 'lines': len(mine),
+                    'moved_up': sum(1 for a in mine if a.get('goal_from_tier')), 'jumped': len(jumped),
+                    'jumped_need': max((b['need'] for b in jumped), default=0),
+                    'jumped_top': f"{top['who']}: {top['text']}" if top else None,
+                    'note': None if mine else f"no {g['system']} lines this pull (no results file or nothing to do): goal has no effect"})
+    return out
+
+
 def build():
     snap, latest_utc = latest_save()
     need, top = needs()
@@ -935,17 +960,20 @@ def build():
     inh = inherited(need, links)
     chain_nodes = {ch_info['node']} | {x['from'] for x in ch_info['steps']} if ch_info else set()
     goals = active_goals()
-    gsys = {g['system'].lower(): g for g in goals}
+    gsys = {node(g['system']): g for g in goals}
     for a in acts:                                    # goals 7.3: an active goal pulls its system's lines to tier 1
-        g = gsys.get(a['system'].lower())
-        if g and a['tier'] > 1: a['tier'] = 1; a['goal'] = g['id']
         a['need'] = need.get(a['system'].lower(), 0)
+        g = gsys.get(node(a['system']))
+        if g:
+            a['goal'] = g['id']
+            if a['tier'] > 1: a['goal_from_tier'] = a['tier']; a['tier'] = 1
         n = node(a['system']); i = inh.get(n)
         if i and i[0] > a['need']:                    # 60b: gates / feeds / boosts a bigger need -> takes its score
             a['need'] = i[0]; a['serves'] = f"{i[2]['kind']} {i[1]}: {i[2]['what']}" + (' (my read)' if i[2]['my_read'] else '')
         if n in chain_nodes: a['chain'] = True
         a['age_h'] = age(a['save_utc'], latest_utc)
     acts.sort(key=lambda a: (a['tier'], -a['need'], not a.get('chain'), a['system'], a['rank']))
+    goal_info = goal_gaps(goals, acts)
     parks = park(latest_utc, ch_info, links)
     cards = {}
     for nick in ['Global'] + ORDER:
@@ -954,7 +982,7 @@ def build():
     if bc: cards['Global']['before_claim'] = bc
     return {'snapshot': snap, 'latest_utc': latest_utc, 'main_goal': top, 'chain': ch_info,
             'levers_json': lev is not None,
-            'active_goals': [g['id'] for g in goals],
+            'active_goals': [g['id'] for g in goals], 'goal_gaps': goal_info,
             'adapters_todo': ADAPTERS_TODO + missing, 'cards': cards}
 
 
@@ -962,6 +990,10 @@ def md(b, only=None):
     out = [f"# Layer 2 brain v1, save {b['snapshot']}",
            f"Main goal: {b['main_goal']['section']} ({b['main_goal']['why']})" if b.get('main_goal') else 'Main goal: none',
            f"Active goals: {', '.join(b['active_goals']) or 'none'}",
+           *[f"- goal {x['id']}: {x['note']}" if x['note'] else
+             f"- goal {x['id']}: {x['lines']} {x['system']} lines first ({x['moved_up']} moved up); efficiency gap: "
+             f"{x['jumped']} higher-ranked lines pushed back" + (f", biggest {x['jumped_top']} (need {x['jumped_need']})" if x['jumped'] else '')
+             + "; % cost not computed (target is not an optimizer input)" for x in b.get('goal_gaps') or []],
            f"Not read yet (adapters to build): {', '.join(b['adapters_todo'])}", '']
     c = b.get('chain')
     if c and not only:

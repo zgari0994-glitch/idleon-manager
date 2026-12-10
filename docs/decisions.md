@@ -331,3 +331,9 @@ levers.py match adds notes (bubble cauldron+index), label-checked parent path, e
 - worship.json: Bish (7.6). T2 only if soulsPerHourPlan/Now past _bar(); 1857 +2.7% = no line. Trial/character pick = his defaults.
 - deathnote.json, cards.json: no line, both are AFK map choices (park, Layer 2).
 
+## T129 (2026-12-10) queue 60 closed: goals 7.3/7.4 in brain.py
+- Found: active goals only bumped lines to tier 1 by raw lowercase system name; no 7.4 gap; an active goal with no lines did nothing silently.
+- Now: goal system matched through node() (spelunking -> spelunk etc.). Goal lines: tier 1, a['goal'], a['goal_from_tier'] kept.
+- goal_gaps(): per active goal, lines, moved_up, jumped = same-card non-goal lines that ranked ahead before the bump (lower tier, or same tier + higher need), biggest one named. Shown in brain.md under Active goals. % cost not computed: targets are Zack's words, his optimizers take no such input (PLAN 1.1, never guessed). Open item added.
+- Active goal with no lines this pull: note "goal has no effect" (e.g. smelting: no adapter).
+- Test with temp in-memory goals on 20261208T1509: sailing 2 Global lines moved up, 20 pushed back (biggest Stamps Multitool 180->181, need 54); spelunking 1 line already tier 0, 0 pushed back; smelting no effect. goals.yaml unchanged.
