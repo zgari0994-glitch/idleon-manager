@@ -269,22 +269,103 @@ systems:
     {how: "Prisma/exalted stamp talent is S tier", source: "Pulse 2026-09-25"},
     {how: "15K total stamp levels was a bingo square", source: "Griffy 2024-10-17 x4_MMA9sNO4 00:04:40 (older)"},
     {how: "Rest of the order = upgrade engine (gain per cost, queue 17)", source: my_read}]}
-  "Statues": {world: all, brain_doc: statues, coverage: partial, griffy_in_doc: true, howto: []}
-  "Summoning": {world: W6, brain_doc: summoning, coverage: partial, griffy_in_doc: true, howto: []}
-  "Summoning win bonus": {world: W6, brain_doc: summoning, coverage: partial, griffy_in_doc: true, howto: []}
-  "Talents": {world: all, brain_doc: talents, coverage: partial, griffy_in_doc: true, howto: []}
-  "Worship": {world: W3, brain_doc: worship, coverage: partial, griffy_in_doc: true, howto: []}
-  "Zenith market": {world: W7, brain_doc: zenith_market, coverage: partial, griffy_in_doc: true, howto: []}
-  "Arcade": {world: W2, brain_doc: arcade, coverage: sourced, griffy_in_doc: true, howto: []}
-  "Atom Collider": {world: W3, brain_doc: atom_collider, coverage: sourced, griffy_in_doc: true, howto: []}
-  "Beanstalk": {world: W6, brain_doc: beanstalk, coverage: sourced, griffy_in_doc: true, howto: []}
-  "Breeding": {world: W4, brain_doc: breeding, coverage: sourced, griffy_in_doc: true, howto: []}
-  "Bribes": {world: W1, brain_doc: bribes, coverage: sourced, griffy_in_doc: true, howto: []}
-  "Compass": {world: all, brain_doc: compass, coverage: sourced, griffy_in_doc: true, howto: []}
-  "Dungeons": {world: all, brain_doc: dungeons, coverage: sourced, griffy_in_doc: true, howto: []}
-  "Emperor": {world: W6, brain_doc: emperor, coverage: sourced, griffy_in_doc: true, howto: []}
-  "Forge": {world: W1, brain_doc: forge_upgrades, coverage: sourced, griffy_in_doc: true, howto: []}
-  "Grimoire": {world: all, brain_doc: grimoire, coverage: sourced, griffy_in_doc: true, howto: []}
+  "Statues": {world: all, brain_doc: statues, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Finish Monolith 3 on every character: the 100K statue quest pays 10,000 Kachow each", source: "Griffy 2023-08-24 a027FWpMQbc 00:06:53"},
+    {how: "Deposit 20K Kachow to Onyx it, hold the rest until deposit multipliers (Onyx count, Skinny 0 Cal) are up, then dump", source: "Griffy 2023-08-24 a027FWpMQbc 00:07:50"},
+    {how: "Level the Startue Exp bubble (171 -> 240) and the Onyx Lantern artifact (4 -> 7)", source: "Toolbox 2026-11-27"},
+    {how: "Push statues to 700-800 via the Double Ain't Nothing legend talent; late-game benchmark is 800-900", source: "Pulse 2026-09-25 / 2026-11-10"},
+    {how: "Vote the statue bonus in Meritocracy when it's on the ballot", source: "Pulse 2026-11-03 WlOf805X5uI 00:07:29"},
+    {how: "Start Marble statue progression once drop rate is 30x or more", source: "Griffy 2026-11-07"},
+    {how: "Golden food / statue drops: see Golden food how-to (Tastic farms statues)", source: my_read}]}
+  "Summoning": {world: W6, brain_doc: summoning, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Fight the battles you can win; hearts come back", source: "Nocturne 2024-06-02 nm8jjcf_LAM 00:26:44"},
+    {how: "Unlock the locked upgrades, Slime Splits first; stronger-unit upgrades are fine", source: "Griffy 2026-07-19 aUdMKlRf_v4 00:21:45"},
+    {how: "Buy essence upgrades that raise army damage and HP before the next Teal battle", source: my_read},
+    {how: "Push Endless past 100 (Griffy pushed from 357)", source: "Griffy 2026-07-29"},
+    {how: "GAP: full unlock order for the 11 locked upgrades", source: my_read}]}
+  "Summoning win bonus": {world: W6, brain_doc: summoning, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Each battle win gives a permanent winner bonus: win the next Teal battle (Maple 18.5x DMG, Mr. K 1.81x artifact find)", source: "AutoReview 2026-11-27 (rewards = game data)"},
+    {how: "Fight battles you can win, hearts come back", source: "Nocturne 2024-06-02 nm8jjcf_LAM 00:26:44"},
+    {how: "Emperor wins also raise Summoning winner bonuses: see Emperor how-to", source: my_read}]}
+  "Talents": {world: all, brain_doc: talents, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Multikill talent on the bar when going AFK, else no extra multikill per tier", source: "Griffy 2025-11-20 GFmPSIRIPX4 00:47:39"},
+    {how: "Get the extra-kill talent for portals + Death Note", source: "Griffy 2026-04-23 kD7KZ5zX6Ss 01:01:14"},
+    {how: "Stat-based kills-per-kill talent does nothing in W7 after the nerf", source: "Griffy 2025-11-28 fo2WwEKsty0 00:08:10"},
+    {how: "Raise max library talent levels via sailing speed, artifact chance, summoning, Rift Slug", source: "Griffy 2026-09-21 KHuU392EW-4 01:08:20"},
+    {how: "Library checkouts raise talent caps (book cap 299)", source: "Toolbox 2026-11-28"},
+    {how: "Spend unspent super talent points (Totle, Tachio)", source: "Toolbox 2026-11-28"},
+    {how: "Best talent respec per character: stat engine on demand (queue 15)", source: my_read}]}
+  "Worship": {world: W3, brain_doc: worship, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Push Breezy Battle to wave 14 (souls start dropping there) with the Nocturne setup", source: "Griffy 2026-10-28; Nocturne 2025-09-08 n4FfhencDKc"},
+    {how: "Push Citric Conflict as far as the setup allows: higher cleared wave = more souls", source: "Nocturne 2025-06-16 1yxTlQCYrug; Nocturne 2023-09-05 Zf-w8n2wt-w 00:22:34"},
+    {how: "Goblin Gorefest wave 81 (Shiny Snitch)", source: "Griffy 2026-11-07"},
+    {how: "Never forfeit the last wave: let the mobs kill the totem or you can lose progress", source: "Nocturne TD guides 2025"},
+    {how: "Everyone does their own worship charge; Bish owns souls", source: "Zack owner rule (PLAN 7.6)"},
+    {how: "GAP: Goblin Gorefest waves 10/25 only from a fan site, verify in game", source: my_read}]}
+  "Zenith market": {world: W7, brain_doc: zenith_market, coverage: partial, griffy_in_doc: true, howto: [
+    {how: "Buy the cheap levels first: Lamp Boost 6, True Zen 10, Double Cluster 15, Bubble Boost 15", source: "Pulse 2026-11-15 hSzyEAfqjMM 00:14:16"},
+    {how: "Super Dupers via the market, get as much as you can", source: "Griffy 2025-11-28 fo2WwEKsty0 00:01:04"},
+    {how: "Then Kruk Bubbles Lv3; order Super Dupers -> Kruk = my read", source: "Griffy 2026-02-14 Ks4F_wrmVRA"},
+    {how: "Push True Zen toward 250 (Pulse runs it very high)", source: "Pulse 2026-11-15"},
+    {how: "Clusters come from Zenith statues: see Statues how-to", source: my_read}]}
+  "Arcade": {world: W2, brain_doc: arcade, coverage: sourced, griffy_in_doc: true, howto: [
+    {how: "Spend balls on S tier only; Tab 1 talent points first", source: "Griffy 2025-01-02"},
+    {how: "Stop buying Base Damage (F tier)", source: "Griffy 2025-01-02"},
+    {how: "Spirit Reindeer companion doubles gold ball shop bonuses", source: "Toolbox 2026-11-27"},
+    {how: "First omega ball goes to an S tier bonus", source: "Pulse 2026-10-21"},
+    {how: "GAP: tier list is ~11 months old; replace when Pulse posts a new one", source: my_read}]}
+  "Atom Collider": {world: W3, brain_doc: atom_collider, coverage: sourced, griffy_in_doc: true, howto: [
+    {how: "Spend particles every day", source: "Griffy 2026-04-23"},
+    {how: "Boron first (alchemy upgrading), toward 50", source: "Griffy 2026-04-23"},
+    {how: "Aluminium Stamp Supercharger toward 50 (printer output feeds it)", source: "Griffy 2026-01-29"},
+    {how: "When Boron is out of reach, buy one level each of the cheap useful atoms, then save for Boron", source: my_read},
+    {how: "Neon cuts every atom cost: raise it before big buys", source: my_read}]}
+  "Beanstalk": {world: W6, brain_doc: beanstalk, coverage: sourced, griffy_in_doc: true, howto: [
+    {how: "Deposit every owned golden food at 10K", source: "Griffy 2026-11-07 __0_dvPFI_E"},
+    {how: "Ham, Cheese, Grilled Cheese, Hamsters, Dumplings to 100K first", source: "Griffy 2026-04-23"},
+    {how: "Then every golden food to 100K, then 1M", source: "Griffy 2026-11-07"},
+    {how: "Stack golden food on one character (the active farmer) and deposit at 10K", source: "Griffy 2026-11-07 __0_dvPFI_E 00:20:30"},
+    {how: "Only the first beanstalk food per effect counts (e.g. Sugar Cookie adds no drop rate on top of Cake)", source: "my_read (runner T74 code read)"},
+    {how: "Food sources: see Golden food how-to", source: my_read}]}
+  "Breeding": {world: W4, brain_doc: breeding, coverage: sourced, griffy_in_doc: true, howto: [
+    {how: "Daily: use eggs, claim spices, check meals, never sit egg-capped", source: "Griffy 2025-12-27"},
+    {how: "Faster-shiny-rate shinies to Lv 24-25 on every critter, then level critter by critter", source: "Pulse 2026-10-31"},
+    {how: "Meal-bonus shinies next: meals are the strongest shiny bonus; drop rate shiny is negligible", source: "Pulse 2026-10-19"},
+    {how: "Shiny pets for extra Infinite Star Signs", source: "Griffy 2026-10-16"},
+    {how: "Replace weak Fleeters, keep pushing Pet Arena", source: "Griffy 2026-10-16"},
+    {how: "Crucible to round 250: Rattler, Looter, Refiller, Burger front, Defender + Badom; fight to 130-150 then turn high performance off", source: "Pulse 2026-10-19"},
+    {how: "Wind Walker active on W4 breeding: Whale Wallop cuts breeding, egg and shiny timers", source: "Pulse 2026-11-09 / 2026-10-19"}]}
+  "Bribes": {world: W1, brain_doc: bribes, coverage: sourced, griffy_in_doc: true, howto: [
+    {how: "Buy each bribe as soon as it's affordable; the Art of the Bail comes from Trash Island expeditions", source: "Griffy 2026-10-28 C2oiRVIpmq8 00:03:25"},
+    {how: "His account: all real bribes bought (41st is the game's filler), nothing left to raise", source: "my_read (runner T65)"}]}
+  "Compass": {world: all, brain_doc: compass, coverage: sourced, griffy_in_doc: true, howto: [
+    {how: "Dust-gain upgrades before progressing", source: "Griffy 2026-11-07"},
+    {how: "Then damage + accuracy to reach Walking Sticks; defer the 62K-cost upgrade", source: "Griffy 2026-11-07"},
+    {how: "Short daytime Tempest session: spend dust on dust-gain first, then Tempest damage/accuracy", source: "Griffy 2026-11-07 __0_dvPFI_E 00:37:01"},
+    {how: "Moons -> another Exalted Stamp buy for the Crystalline Stamp", source: "Griffy 2026-11-07"},
+    {how: "Moon of Experience needs Cooldust; Abomination slayers open on that abomination's kill", source: "Toolbox (runner T79)"}]}
+  "Dungeons": {world: all, brain_doc: dungeons, coverage: sourced, griffy_in_doc: true, howto: [
+    {how: "Wait for a full group: more players = more flurbos", source: "Griffy 2025-12-08"},
+    {how: "Spend flurbos on weapon power, then class XP / accuracy; no Mega Crit gambling", source: "Griffy 2026-10-04"},
+    {how: "Happy Hour runs: Serrated Rex Rings for the characters", source: "Griffy 2026-09-27"},
+    {how: "Divine Knight for party dungeons (auto Shockwave Slash works there)", source: "Griffy 2026-08-03 / 2025-12-08"},
+    {how: "Keychains: -7 at 10% (ideal double-6 = 12%); Diamond Hunk chain BiS with a skill speed roll", source: "Pulse 2026-09-08"},
+    {how: "Vote flower bow dungeon drops on the ballot (world bosses drop flower bows)", source: "Pulse 2026-09-03"},
+    {how: "S-tier RNG items: Tax Ledger, Sneaky Cap, Super Soda (list is from 2022)", source: "Griffy 2022-09-24"}]}
+  "Emperor": {world: W6, brain_doc: emperor, coverage: sourced, griffy_in_doc: true, howto: [
+    {how: "Fight on Cat: stand on the small platform next to the boss and auto (skulls bounce)", source: "Griffy 2026-08-03 ypb7kpQov30 00:05:36; Pulse 2026-10-31 6JgdYbiEKus 00:14:18"},
+    {how: "Eat boost foods for the push (Cold Seekers, Midnight Cookies, Kebabs)", source: "Pulse 2026-10-31 6JgdYbiEKus 00:15:49"},
+    {how: "Big pushes in statue week with boost foods (Feasty + dragon statue multiply foods)", source: "Pulse 2026-11-16"},
+    {how: "Use every daily attempt; win order is fixed so the next win's bonus is known (runner Emperor results)", source: my_read}]}
+  "Forge": {world: W1, brain_doc: forge_upgrades, coverage: sourced, griffy_in_doc: true, howto: [
+    {how: "Keep forge capacity rising: S tier, new bars and Godshard/Dreadlo vials need more", source: "Griffy 2025-01-02 6Xx0tTVFLBE 00:09:47"},
+    {how: "Check every character's bar production in the forge", source: "Griffy GgGwaPlW90M 00:14:14"},
+    {how: "His account: all 6 forge upgrades maxed; capacity now comes from other sources (lever map)", source: "my_read (runner T65)"}]}
+  "Grimoire": {world: all, brain_doc: grimoire, coverage: sourced, griffy_in_doc: true, howto: [
+    {how: "Damage + accuracy first so AFK hits the target map", source: "Griffy 2026-10-16"},
+    {how: "Buy every affordable level, then farm bones toward the next unlock", source: "Griffy 2026-10-16 yxgmoZQ59mY 00:46:35"},
+    {how: "Charred Bones at peak gravestone count, just before expiry", source: "Griffy 2026-10-16 yxgmoZQ59mY 00:52:00"},
+    {how: "Next unlock and costs: runner Grimoire results (live)", source: my_read}]}
   "Guild": {world: all, brain_doc: guild_bonuses, coverage: sourced, griffy_in_doc: true, howto: []}
   "Islands": {world: W2, brain_doc: islands, coverage: sourced, griffy_in_doc: true, howto: []}
   "Legend talents": {world: W7, brain_doc: legend_talents, coverage: sourced, griffy_in_doc: true, howto: []}
