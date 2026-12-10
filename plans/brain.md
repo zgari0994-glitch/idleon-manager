@@ -1,7 +1,7 @@
 # Layer 2 brain v1, save 20261208T1509
 Main goal: Spelunking (its next 4 caves unlock things other systems are waiting on (Teal Summoning, +30 meal levels, Ethereal Sigils))
 Active goals: none
-Not read yet (adapters to build): statues, clamworks, cglunko, opal, prisma, monument, glimbo, minehead, fishing, coinmulti, pickle, traps, deathnote, printer, coralkid, worship, cards, statengine (on demand), cooking yellow points (goal pick = Zack)
+Not read yet (adapters to build): prisma, minehead, fishing, coinmulti, pickle, traps, deathnote, printer, coralkid, worship, cards, statengine (on demand), cooking yellow points (goal pick = Zack)
 
 ## Main-goal chain: Spelunking (levers.json not in repo: open-lever counts skipped)
 - how: All characters on the final cavern (after the Pit of Pages fix) [Pulse 2026-11-01 7EkdEAkWYng 00:05:39]
@@ -26,6 +26,7 @@ Not read yet (adapters to build): statues, clamworks, cglunko, opal, prisma, mon
 - T2 Stamps: level Stat Wallstreet Stamp 70 -> 71 (+0.1% coins on Totle, costs 2.79e+26 coins) [save 44.2h older]
 - T2 Atom Collider: level Aluminium - Stamp Supercharger (#12) 9 -> 10 (+0.28% Laboratory efficiency on Tachio, +0.21% Trapping efficiency on Naut, +0.19% Cooking efficiency on Naut, costs 19.2M particles, you have 4.91B) [save 44.2h older]
 - T2 Atom Collider: level Helium - Talent Power Stacker (#1) 8 -> 9 (+4.73% Trapping efficiency on Tacular, +4.71% Worship efficiency on Naut, +4.33% Mining efficiency on Tastic, costs 339M particles, you have 4.89B) [save 44.2h older]
+- T2 Clamworks: buy Lucky Day (117), Pearl Value (275) (corgan rank on Tastic (best pearls/hr): Lucky Day +26% pearls/kill, Pearl Value +11% pearls/kill; 859 pearls owned) [save 44.2h older]
 - T2 Farming: spend 61 land rank points (Soil EXP Boost +23, Soil EXP Megaboost +21, Soil EXP Superboost +17) (corgan rankXp: +10.9% rank XP) [save 44.2h older]
 - T2 Fountain: buy Fountain Filling to 11 (corgan 24h sim, 1 affordable now; bronze 135 -> 188/hr over the day) [save 44.2h older]
 - T2 Legend Talents: level Midusian Appetite 0 -> 1 (+13.1% max-hp on Tastic, +12.8% accuracy on Ticles, +12.4% damage on Totle, costs 1 Legend Points) [save 44.2h older]
@@ -52,6 +53,7 @@ Not read yet (adapters to build): statues, clamworks, cglunko, opal, prisma, mon
 - Park AFK: W7 Coralcave Perimeter, switch in ~8h (2.17B credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely)
 
 ## Ticles
+- T2 Glimbo: trade Char Coral for Monster Tax x7 (288 owned covers 7 trades (next 18)) [save 44.2h older]
 - Park AFK: W7 Coralcave Perimeter, switch in ~8h (147M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely)
 
 ## Tastic

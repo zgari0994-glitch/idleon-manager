@@ -321,3 +321,4 @@ levers.py match adds notes (bubble cauldron+index), label-checked parent path, e
 - fountain.json: Global. His 24h sim buy-upgrade events at time 0 = affordable now = T2 (one line). Planner/optimizer tabs empty on 1857 (nothing affordable moves currency goal).
 - jar.json: Global. can_afford_new_jar = T2; next_tier_recommendation = T3 with minutes on all slots and bonus step.
 
+- 2026-12-10 Thread 126, queue 60: brain adapters statues (info only, no owned count), clamworks (Global; buy down corgan rank on saved-best char while pearls cover it = T2; promotion T3 if affordable), cglunko (Cove locked = no line; open = his top DR pick T3, no balance in output), opal (Global T3 past worth-it bar; 1857 -0.2% = none), monument (in-the-moment helpers, no line), glimbo (Ticles T2, trades covered by stock, first material only). On 1857: Clamworks Lucky Day + Pearl Value; Glimbo Char Coral -> Monster Tax x7. 12 left.

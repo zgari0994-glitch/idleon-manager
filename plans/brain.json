@@ -100,13 +100,7 @@
  "levers_json": false,
  "active_goals": [],
  "adapters_todo": [
-  "statues",
-  "clamworks",
-  "cglunko",
-  "opal",
   "prisma",
-  "monument",
-  "glimbo",
   "minehead",
   "fishing",
   "coinmulti",
@@ -274,6 +268,18 @@
      "save_utc": "2026-12-06T18:57:57.313000+00:00",
      "key": "atom_1",
      "n_stats": 3,
+     "need": 0,
+     "age_h": 44.2
+    },
+    {
+     "who": "Global",
+     "system": "Clamworks",
+     "text": "Clamworks: buy Lucky Day (117), Pearl Value (275)",
+     "why": "corgan rank on Tastic (best pearls/hr): Lucky Day +26% pearls/kill, Pearl Value +11% pearls/kill; 859 pearls owned",
+     "tier": 2,
+     "rank": 0,
+     "src": "clamworks.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
      "need": 0,
      "age_h": 44.2
     },
@@ -526,7 +532,20 @@
    }
   },
   "Ticles": {
-   "actions": [],
+   "actions": [
+    {
+     "who": "Ticles",
+     "system": "Glimbo",
+     "text": "Glimbo: trade Char Coral for Monster Tax x7",
+     "why": "288 owned covers 7 trades (next 18)",
+     "tier": 2,
+     "rank": 0,
+     "src": "glimbo.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "need": 0,
+     "age_h": 44.2
+    }
+   ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
     "why": "147M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",

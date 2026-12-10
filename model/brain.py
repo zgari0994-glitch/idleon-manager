@@ -52,8 +52,8 @@ STAT = {'credited-kills-per-hour': 'kills', 'drop-rate': 'drop rate', 'class-exp
         'monster-exp': 'monster EXP', 'coin-multi': 'coins', 'crit-damage': 'crit damage', 'multikill-total': 'multikill',
         'skill-exp': 'EXP', 'skill-efficiency': 'efficiency', 'skill-afk': 'AFK gains'}
 MIN_GAIN = 0.1   # % : upgrade lines show only when the best gain is at least 0.1% (A: Zack T105)
-ADAPTERS_TODO = ['statues', 'clamworks', 'cglunko', 'opal', 'prisma', 'monument',
-                 'glimbo', 'minehead', 'fishing', 'coinmulti', 'pickle', 'traps', 'deathnote', 'printer',
+ADAPTERS_TODO = ['prisma',
+                 'minehead', 'fishing', 'coinmulti', 'pickle', 'traps', 'deathnote', 'printer',
                  'coralkid', 'worship', 'cards', 'statengine (on demand)']
 
 
@@ -593,6 +593,98 @@ def adapt_jar(latest_utc):
     return out, []
 
 
+def adapt_statues(latest_utc):
+    """statues.json (T126). corgan statue planner as shipped (target next level for all, sort game) + his farming tab on
+    the first accessible map (default). Statue levels are shared (all 11 planner rows equal on 1857); his output has the
+    statues needed per statue but not statues owned, so nothing is affordable/actionable from it = info only, no line
+    (card rule 5.8). Farming map rates = AFK park input, not a line. Ticles turn-in stays his owner job (PLAN 7.6)."""
+    return [], ([] if load('statues') else ['statues'])
+
+
+def adapt_clamworks(latest_utc):
+    """clamworks.json (T126). Global. Upgrades from the saved-best character (highest pearls/hr, queue item 2) in corgan's
+    own rank order (pearls-per-kill gain per pearl); buy down his list while the pearl balance covers it = tier 2.
+    Promotion affordable = tier 3 (chance roll). Utility upgrades (no pearls-per-kill gain) are not ranked by him: no line."""
+    d = load('clamworks')
+    if not d: return [], ['clamworks']
+    out, bal = [], (d.get('global') or {}).get('pearl_balance') or 0
+    bi = (d.get('best') or {}).get('charIdx')
+    ch = next((c for c in d.get('characters') or [] if c.get('charIdx') == bi), None)
+    buys = []
+    for u in sorted((ch or {}).get('upgrade_priority') or [], key=lambda u: u.get('rank', 99)):
+        c = u.get('next_cost')
+        if c is None or c > bal or not u.get('ppk_gain_pct'): break
+        bal -= c; buys.append(u)
+    if buys:
+        why = (f"corgan rank on {FULL.get(ch['name'], ch['name'])} (best pearls/hr): "
+               + ', '.join(f"{u['name'].title()} +{u['ppk_gain_pct']:.0f}% pearls/kill" for u in buys)
+               + f"; {short(d['global']['pearl_balance'])} pearls owned")
+        out.append(act('Global', 'Clamworks', 'Clamworks: buy ' + ', '.join(f"{u['name'].title()} ({short(u['next_cost'])})" for u in buys),
+                       why, 2, 0, 'clamworks.json', d['save_utc']))
+    pr = d.get('promotion') or {}
+    if pr.get('can_afford'):
+        out.append(act('Global', 'Clamworks', f"Clamworks: try promotion ({short(pr.get('next_cost'))} pearls)",
+                       f"{(pr.get('next_chance') or 0) * 100:.0f}% chance, ~{pr.get('expected_attempts')} tries expected",
+                       3, 1, 'clamworks.json', d['save_utc']))
+    return out, []
+
+
+def adapt_cglunko(latest_utc):
+    """cglunko.json (T126). Global. Cove locked on every character (his map check) = no line; his output has no unlock
+    path, so no target line is invented. Once open: his top-ranked upgrade (drop-rate efficiency) = tier 3; currency
+    balance is not in his output, so no affordable check (my read)."""
+    d = load('cglunko')
+    if not d: return [], ['cglunko']
+    if not any(c.get('can_reach') for c in d.get('cove_access') or []): return [], []
+    top = (d.get('upgrade_priority') or [None])[0]
+    if not top: return [], []
+    name = next((u['name'] for u in d.get('upgrades') or [] if u.get('idx') == top.get('idx')), f"upgrade {top.get('idx')}")
+    return [act('Global', 'Cglunko', f"Cove: level {name} ({short(top.get('nextCost'))})",
+                f"corgan's top drop-rate pick, +{top.get('drGain', 0):.2g}% Cove drop rate", 3, 0, 'cglunko.json', d['save_utc'])], []
+
+
+def adapt_opal(latest_utc):
+    """opal.json (T126). Global. corgan's Optimize at page defaults (All Villagers total EXP). His reshuffle shows as a
+    tier 3 line only when it beats the current spread by the worth-it bar (same bar as cogs); below it = no line."""
+    d = load('opal')
+    if not d: return [], ['opal']
+    o = d.get('optimizer') or {}
+    imp = o.get('improvement_pct') or 0
+    if imp < _bar(): return [], []
+    ch = [r for r in o.get('rows') or [] if r.get('change')]
+    return [act('Global', 'Opal', 'Opal: move opals to ' + ', '.join(f"{r['name']} {r['optimized']}" for r in ch),
+                f"corgan optimizer +{imp:.1f}% villager EXP/hr ({short(o.get('current_exp_hr'))} -> {short(o.get('optimized_exp_hr'))})",
+                3, 0, 'opal.json', d['save_utc'])], []
+
+
+def adapt_monument(latest_utc):
+    """monument.json (T126). corgan's Bravery odds and Justice case advice are in-the-moment helpers for active play
+    (his recommendation depends on the case on screen), and the per-character AFK training is a breakdown. Nothing to
+    do before parking = no line (card rule 5.8; my read)."""
+    return [], ([] if load('monument') else ['monument'])
+
+
+def adapt_glimbo(latest_utc):
+    """glimbo.json (T126). Ticles (W7 minigames, PLAN 7.6). His acquisition run covers the first material only
+    (Run until affordable, queue item 9), so only trades with a stock number are judged: trades whose cumulative cost
+    fits the stock = tier 2. Other trades have no stock in his output = no line (my read)."""
+    d = load('glimbo')
+    if not d: return [], ['glimbo']
+    tr = {t['index']: t for t in d.get('trades') or []}
+    out = []
+    for a in d.get('acquisition') or []:
+        r = next((x for x in a.get('rows') or [] if not x.get('error')), None)
+        t = tr.get((r or {}).get('index'))
+        if not r or not t or r.get('shortfall'): continue
+        stock = (r.get('stock') or {}).get('total') or 0
+        n = sum(1 for x in t.get('rows') or [] if (x.get('cumulative') or 0) <= stock)
+        if n:
+            out.append(act('Ticles', 'Glimbo', f"Glimbo: trade {t['material_name']} for {t['upgrade_name']} x{n}",
+                           f"{short(stock)} owned covers {n} trades (next {short(t.get('next_quote'))})", 2, 0,
+                           'glimbo.json', d['save_utc']))
+    return out, []
+
+
 def park(latest_utc, ch_info=None, links=()):
     """AFK park (A: Zack T105): never class EXP; park = the character's step in the main-goal chain. AFK results only
     rate maps, so the map pick = most credited kills (feeds Death Note / drop rate / map pushes); the chain link that
@@ -634,7 +726,8 @@ def build():
     acts, missing = adapt_upgrades(latest_utc)
     for f in (adapt_spelunk, adapt_refinery, adapt_cogs, adapt_jelly, adapt_research, adapt_sneak, adapt_killroy,
               adapt_cooking, adapt_farming, adapt_sailing, adapt_vman,
-              adapt_royal, adapt_dropdmg, adapt_fountain, adapt_jar):
+              adapt_royal, adapt_dropdmg, adapt_fountain, adapt_jar,
+              adapt_statues, adapt_clamworks, adapt_cglunko, adapt_opal, adapt_monument, adapt_glimbo):
         a2, m2 = f(latest_utc); acts += a2; missing += m2
     links, how, lev = graph(), howto(), open_levers()
     ch_info = chain(top, links, how, lev)
