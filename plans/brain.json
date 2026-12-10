@@ -100,12 +100,6 @@
  "levers_json": false,
  "active_goals": [],
  "adapters_todo": [
-  "traps",
-  "deathnote",
-  "printer",
-  "coralkid",
-  "worship",
-  "cards",
   "statengine (on demand)",
   "cooking yellow points (goal pick = Zack)"
  ],
@@ -304,6 +298,18 @@
     },
     {
      "who": "Global",
+     "system": "God Rank",
+     "text": "God Rank: make offering slot 1 (tier 1, 1.87B offerings, 5% chance)",
+     "why": "corgan's recommended offer; rank 14 -> 15, ~2.6 attempts expected; rank up = +14.2% claim points",
+     "tier": 2,
+     "rank": 0,
+     "src": "coralkid.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "need": 0,
+     "age_h": 44.2
+    },
+    {
+     "who": "Global",
      "system": "Legend Talents",
      "text": "Legend Talents: level Midusian Appetite 0 -> 1",
      "why": "+13.1% max-hp on Tastic, +12.8% accuracy on Ticles, +12.4% damage on Totle, costs 1 Legend Points",
@@ -396,6 +402,18 @@
     },
     {
      "who": "Global",
+     "system": "Coral Kid",
+     "text": "Coral Kid: buy Volcano Link 40->41, Class EXP 1->2",
+     "why": "affordable from points above corgan's spiral reserve (4.44B kept); each moves claim points/EXP",
+     "tier": 3,
+     "rank": 0,
+     "src": "coralkid.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "need": 0,
+     "age_h": 44.2
+    },
+    {
+     "who": "Global",
      "system": "Jar",
      "text": "Jar: make 1 more Gilded (to 1)",
      "why": "corgan next-tier pick, ~2 min on all slots, bonus 0 -> 5",
@@ -482,6 +500,18 @@
      "n_stats": 2,
      "need": 0,
      "age_h": 44.2
+    },
+    {
+     "who": "Zemo",
+     "system": "Traps",
+     "text": "Traps: collect 8 of 8 and re-place (if not already)",
+     "why": "timers from the 20261206T1857 save; corgan #1 EXP/hr: Tuttle Natural Traps 8h (567M/hr per trap), #1 critters/hr: Froge Royal Traps 20m (8.83M/hr per trap)",
+     "tier": 2,
+     "rank": 0,
+     "src": "traps.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "need": 0,
+     "age_h": 44.2
     }
    ],
    "park": {
@@ -510,6 +540,18 @@
      "save_utc": "2026-12-06T18:57:57.313000+00:00",
      "need": 42,
      "serves": "feeds compass: Emperor dust bonus",
+     "age_h": 44.2
+    },
+    {
+     "who": "Cat",
+     "system": "Traps",
+     "text": "Traps: collect 8 of 8 and re-place (if not already)",
+     "why": "timers from the 20261206T1857 save; corgan #1 EXP/hr: Tuttle Natural Traps 8h (566M/hr per trap), #1 critters/hr: Froge Royal Traps 20m (8.8M/hr per trap)",
+     "tier": 2,
+     "rank": 0,
+     "src": "traps.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "need": 0,
      "age_h": 44.2
     }
    ],
@@ -551,6 +593,18 @@
      "save_utc": "2026-12-06T18:57:57.313000+00:00",
      "need": 0,
      "age_h": 44.2
+    },
+    {
+     "who": "Ticles",
+     "system": "Traps",
+     "text": "Traps: collect 8 of 8 and re-place (if not already)",
+     "why": "timers from the 20261206T1857 save; corgan #1 EXP/hr: Tuttle Natural Traps 8h (584M/hr per trap), #1 critters/hr: Froge Royal Traps 20m (9.17M/hr per trap)",
+     "tier": 2,
+     "rank": 0,
+     "src": "traps.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "need": 0,
+     "age_h": 44.2
     }
    ],
    "park": {
@@ -567,7 +621,20 @@
    }
   },
   "Tastic": {
-   "actions": [],
+   "actions": [
+    {
+     "who": "Tastic",
+     "system": "Traps",
+     "text": "Traps: collect 8 of 8 and re-place (if not already)",
+     "why": "timers from the 20261206T1857 save; corgan #1 EXP/hr: Tuttle Natural Traps 8h (568M/hr per trap), #1 critters/hr: Froge Royal Traps 20m (8.84M/hr per trap)",
+     "tier": 2,
+     "rank": 0,
+     "src": "traps.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "need": 0,
+     "age_h": 44.2
+    }
+   ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
     "why": "692M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
@@ -582,7 +649,20 @@
    }
   },
   "Bish": {
-   "actions": [],
+   "actions": [
+    {
+     "who": "Bish",
+     "system": "Traps",
+     "text": "Traps: collect 8 of 8 and re-place (if not already)",
+     "why": "timers from the 20261206T1857 save; corgan #1 EXP/hr: Tuttle Natural Traps 8h (564M/hr per trap), #1 critters/hr: Froge Royal Traps 20m (8.79M/hr per trap)",
+     "tier": 2,
+     "rank": 0,
+     "src": "traps.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "need": 0,
+     "age_h": 44.2
+    }
+   ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
     "why": "697M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
@@ -611,6 +691,18 @@
      "n_stats": 6,
      "need": 42,
      "age_h": 44.2
+    },
+    {
+     "who": "Tacular",
+     "system": "Traps",
+     "text": "Traps: collect 8 of 8 and re-place (if not already)",
+     "why": "timers from the 20261206T1857 save; corgan #1 EXP/hr: Tuttle Natural Traps 8h (613M/hr per trap), #1 critters/hr: Froge Royal Traps 20m (24.8M/hr per trap)",
+     "tier": 2,
+     "rank": 0,
+     "src": "traps.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "need": 0,
+     "age_h": 44.2
     }
    ],
    "park": {
@@ -627,7 +719,20 @@
    }
   },
   "Totle": {
-   "actions": [],
+   "actions": [
+    {
+     "who": "Totle",
+     "system": "Traps",
+     "text": "Traps: collect 8 of 8 and re-place (if not already)",
+     "why": "timers from the 20261206T1857 save; corgan #1 EXP/hr: Tuttle Natural Traps 8h (658M/hr per trap), #1 critters/hr: Froge Royal Traps 20m (6.25M/hr per trap)",
+     "tier": 2,
+     "rank": 0,
+     "src": "traps.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "need": 0,
+     "age_h": 44.2
+    }
+   ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
     "why": "277M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
@@ -642,7 +747,20 @@
    }
   },
   "Matic": {
-   "actions": [],
+   "actions": [
+    {
+     "who": "Matic",
+     "system": "Traps",
+     "text": "Traps: collect 8 of 8 and re-place (if not already)",
+     "why": "timers from the 20261206T1857 save; corgan #1 EXP/hr: Tuttle Natural Traps 8h (555M/hr per trap), #1 critters/hr: Froge Royal Traps 20m (8.6M/hr per trap)",
+     "tier": 2,
+     "rank": 0,
+     "src": "traps.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "need": 0,
+     "age_h": 44.2
+    }
+   ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
     "why": "139M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
@@ -657,7 +775,20 @@
    }
   },
   "Naut": {
-   "actions": [],
+   "actions": [
+    {
+     "who": "Naut",
+     "system": "Traps",
+     "text": "Traps: collect 8 of 8 and re-place (if not already)",
+     "why": "timers from the 20261206T1857 save; corgan #1 EXP/hr: Tuttle Natural Traps 8h (556M/hr per trap), #1 critters/hr: Froge Royal Traps 20m (11.2M/hr per trap)",
+     "tier": 2,
+     "rank": 0,
+     "src": "traps.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "need": 0,
+     "age_h": 44.2
+    }
+   ],
    "park": {
     "text": "Park AFK: W7 Balloon Bay",
     "why": "495M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
@@ -672,7 +803,20 @@
    }
   },
   "Topher": {
-   "actions": [],
+   "actions": [
+    {
+     "who": "Topher",
+     "system": "Traps",
+     "text": "Traps: collect 8 of 8 and re-place (if not already)",
+     "why": "timers from the 20261206T1857 save; corgan #1 EXP/hr: Tuttle Natural Traps 8h (570M/hr per trap), #1 critters/hr: Froge Royal Traps 20m (11M/hr per trap)",
+     "tier": 2,
+     "rank": 0,
+     "src": "traps.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "need": 0,
+     "age_h": 44.2
+    }
+   ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
     "why": "416M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
@@ -687,7 +831,33 @@
    }
   },
   "Tachio": {
-   "actions": [],
+   "actions": [
+    {
+     "who": "Tachio",
+     "system": "Traps",
+     "text": "Traps: collect 8 of 8 and re-place (if not already)",
+     "why": "timers from the 20261206T1857 save; corgan #1 EXP/hr: Tuttle Natural Traps 8h (588M/hr per trap), #1 critters/hr: Froge Royal Traps 20m (6.78M/hr per trap)",
+     "tier": 2,
+     "rank": 0,
+     "src": "traps.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "need": 0,
+     "age_h": 44.2
+    },
+    {
+     "who": "Tachio",
+     "system": "Printer",
+     "text": "Printer: raise sample size to the 90% cap (now 88.4%)",
+     "why": "1.6 points short; sources at 0 on this character: Talent: Printer Sampling, Combined Item Sources: SAMPLE SIZE, Talent: Super Samples, Arcade: Sample Size",
+     "tier": 3,
+     "rank": 0,
+     "src": "printer.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "need": 21,
+     "serves": "feeds salt lick: print refinery monster drops (resample on Wind Walker)",
+     "age_h": 44.2
+    }
+   ],
    "park": {
     "text": "Park AFK: W7 Balloon Bay",
     "why": "502M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",

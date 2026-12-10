@@ -323,3 +323,11 @@ levers.py match adds notes (bubble cauldron+index), label-checked parent path, e
 
 - 2026-12-10 Thread 126, queue 60: brain adapters statues (info only, no owned count), clamworks (Global; buy down corgan rank on saved-best char while pearls cover it = T2; promotion T3 if affordable), cglunko (Cove locked = no line; open = his top DR pick T3, no balance in output), opal (Global T3 past worth-it bar; 1857 -0.2% = none), monument (in-the-moment helpers, no line), glimbo (Ticles T2, trades covered by stock, first material only). On 1857: Clamworks Lucky Day + Pearl Value; Glimbo Char Coral -> Monster Tax x7. 12 left.
 - 2026-12-10 (Thread 127, queue 60): brain adapters prisma (Cat T2 when fragments >= 10, Griffy 2026-09-21 KHuU392EW-4 [00:25:17]; pick = Griffy's first Diamond Chef while open, else open bubble topping the most tracked stats in corgan's changes, no weights; 1857: 1 fragment, no line), minehead (Ticles T2, corgan path at his default params, 2.6; optimized params = play style, not picked; play advice = active, no line), fishing (per char T2 lure+line swap from corgan's EXP rank past the worth-it bar, only when saved_location set = fishing, my read; 1857 none), coinmulti (breakdown, Zack T34, no line), pickle (active miniboss advice, no line, my read). 7 adapters left.
+
+## 2026-12-10 Thread 128: queue 60 brain adapters traps, deathnote, printer, coralkid, worship, cards
+- traps.json: per char T2 when any saved trap's hours_left <= hours from its save to the latest save (my read; "if not already"). His output is raw with no objective, so the why names #1 EXP/hr and #1 critters/hr, no placement picked (2.5).
+- printer.json: T3 per char with capped false; names his inactive_sources. Sample choice not in his output = no line.
+- coralkid.json: Global. T2 offering_plan offer with recommended + affordable. T3 safe, affordable, non-zero-gain point upgrades out of points minus reserve.points (reserve = spiral keep, my read), his list order.
+- worship.json: Bish (7.6). T2 only if soulsPerHourPlan/Now past _bar(); 1857 +2.7% = no line. Trial/character pick = his defaults.
+- deathnote.json, cards.json: no line, both are AFK map choices (park, Layer 2).
+

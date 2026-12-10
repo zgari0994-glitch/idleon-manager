@@ -52,8 +52,7 @@ STAT = {'credited-kills-per-hour': 'kills', 'drop-rate': 'drop rate', 'class-exp
         'monster-exp': 'monster EXP', 'coin-multi': 'coins', 'crit-damage': 'crit damage', 'multikill-total': 'multikill',
         'skill-exp': 'EXP', 'skill-efficiency': 'efficiency', 'skill-afk': 'AFK gains'}
 MIN_GAIN = 0.1   # % : upgrade lines show only when the best gain is at least 0.1% (A: Zack T105)
-ADAPTERS_TODO = ['traps', 'deathnote', 'printer',
-                 'coralkid', 'worship', 'cards', 'statengine (on demand)']
+ADAPTERS_TODO = ['statengine (on demand)']
 
 
 def short(n):
@@ -776,6 +775,114 @@ def adapt_pickle(latest_utc):
     return [], ([] if load('pickle') else ['pickle'])
 
 
+def adapt_traps(latest_utc):
+    """traps.json (T128). Per character (each places its own traps). A trap is collectable once its saved hours_left has
+    run out by the latest save (save_utc + hours_left <= latest save; my read: assumes not collected in between, so the
+    line says 'if not already'). Then collect + re-place = tier 2. corgan's run is raw with no objective pick (2.5), so
+    the why names his #1 for both EXP/hr and critters/hr and no placement is chosen. Nothing ready = no line."""
+    d = load('traps')
+    if not d: return [], ['traps']
+    out = []
+    try:
+        sv = datetime.fromisoformat(d['save_utc'].replace('Z', '+00:00'))
+        lt = datetime.fromisoformat(latest_utc.replace('Z', '+00:00'))
+    except Exception:
+        return [], []
+    for c in d.get('chars') or []:
+        if c.get('error'): continue
+        tr = c.get('saved_traps') or []
+        ready = [t for t in tr if t.get('ready') or (t.get('hours_left') is not None and
+                 (lt - sv).total_seconds() / 3600 >= t['hours_left'])]
+        if not ready: continue
+        be = ((c.get('best') or {}).get('exp_per_hr') or [None])[0] or {}
+        bc = ((c.get('best') or {}).get('critters_per_hr') or [None])[0] or {}
+        hrs = lambda h: f"{h * 60:.0f}m" if (h or 0) < 1 else f"{h:g}h"
+        out.append(act(FULL.get(c['name'], c['name']), 'Traps',
+                       f"Traps: collect {len(ready)} of {len(tr)} and re-place (if not already)",
+                       f"timers from the {d['snapshot']} save; corgan #1 EXP/hr: {be.get('critter')} {be.get('box_set')} "
+                       f"{hrs(be.get('hours'))} ({short(be.get('exp_per_hr'))}/hr per trap), #1 critters/hr: {bc.get('critter')} "
+                       f"{bc.get('box_set')} {hrs(bc.get('hours'))} ({short(bc.get('critters_per_hr'))}/hr per trap)",
+                       2, 0, 'traps.json', d['save_utc']))
+    return out, []
+
+
+def adapt_deathnote(latest_utc):
+    """deathnote.json (T128). Raw rank list, no pick. Mob ranks grow from where characters AFK (park = Layer 2 map pick)
+    and miniboss kills from boss timers (bossrespawns.py), so nothing here is a before-parking step = no line (my read).
+    Feeds park/boss logic later, not cards directly."""
+    return [], ([] if load('deathnote') else ['deathnote'])
+
+
+def adapt_printer(latest_utc):
+    """printer.json (T128). Per character. Sample size caps at 90%. A character below the cap = tier 3 line naming the
+    sources sitting at 0 on it (his inactive_sources); no source is picked for him (2.5). Capped = no line. Which samples
+    to take is not in his output, so no sample line."""
+    d = load('printer')
+    if not d: return [], ['printer']
+    out = []
+    for c in d.get('chars') or []:
+        if c.get('capped') or c.get('sample_size_pct') is None: continue
+        out.append(act(FULL.get(c['name'], c['name']), 'Printer',
+                       f"Printer: raise sample size to the 90% cap (now {c['sample_size_pct']:.1f}%)",
+                       f"{-c.get('headroom_pct', 0):.1f} points short; sources at 0 on this character: "
+                       + ', '.join(c.get('inactive_sources') or []), 3, 0, 'printer.json', d['save_utc']))
+    return out, []
+
+
+def adapt_coralkid(latest_utc):
+    """coralkid.json (T128). Global (not in OWNER). Two lines, both his output, no objective picked (2.5):
+    1) his offering_plan offer flagged recommended + affordable = tier 2 (God Rank attempt).
+    2) Coral upgrades: safe + affordable out of points above his reserve (reserve = points kept for spirals; my read)
+       with any non-zero gain = one tier 3 line, his list order, no ranking added."""
+    d = load('coralkid')
+    if not d: return [], ['coralkid']
+    if not d.get('unlocked'): return [], []
+    out = []
+    op = d.get('offering_plan') or {}
+    rec = next((o for o in op.get('offers') or [] if o.get('recommended') and o.get('affordable')), None)
+    if rec:
+        ru, est = d.get('rank_up') or {}, op.get('rankEstimate') or {}
+        out.append(act('Global', 'God Rank', f"God Rank: make offering slot {rec['slot'] + 1} (tier {rec['tier']}, "
+                       f"{short(rec['cost'])} offerings, {rec['chance'] * 100:.0f}% chance)",
+                       f"corgan's recommended offer; rank {ru.get('level')} -> {est.get('target')}, ~{est.get('expectedAttempts', 0):.1f} "
+                       f"attempts expected; rank up = +{ru.get('claim_point_gain_pct', 0):.1f}% claim points", 2, 0,
+                       'coralkid.json', d['save_utc']))
+    rs = d.get('reserve') or {}
+    left = (d.get('points') or 0) - ((rs.get('points') or 0) if rs.get('available') else 0)
+    buys = []
+    for u in d.get('upgrades') or []:
+        if not (u.get('unlocked') and u.get('safe') and u.get('currency') == 'points' and u.get('cost') is not None): continue
+        g = max(u.get('claim_point_gain_pct') or 0, u.get('claim_exp_gain_pct') or 0, u.get('class_factor_gain_pct') or 0)
+        if g <= 0 or u['cost'] > left: continue
+        left -= u['cost']; buys.append(f"{u['name']} {u['level']}->{u['level'] + 1}")
+    if buys:
+        out.append(act('Global', 'Coral Kid', 'Coral Kid: buy ' + ', '.join(buys),
+                       f"affordable from points above corgan's spiral reserve ({short(rs.get('points'))} kept); each moves claim points/EXP",
+                       3, 0, 'coralkid.json', d['save_utc']))
+    return out, []
+
+
+def adapt_worship(latest_utc):
+    """worship.json (T128). Bish owns worship (PLAN 7.6). corgan's optimizer at his defaults (character + trial as shipped).
+    Line only when his plan's souls/hr beats the current run by the worth-it bar = tier 2. Trial pick = Layer 2, not here."""
+    d = load('worship')
+    if not d: return [], ['worship']
+    o, df = d.get('optimizer') or {}, d.get('defaults') or {}
+    now, plan = o.get('soulsPerHourNow'), o.get('soulsPerHourPlan')
+    if not (o.get('ok') and now and plan): return [], []
+    gain = (plan / now - 1) * 100
+    if gain < _bar(): return [], []
+    return [act('Bish', 'Worship', f"Worship: run corgan's '{o.get('label')}' plan on {df.get('trial_name')}",
+                f"souls {short(now)} -> {short(plan)}/hr (+{gain:.0f}%), best wave {o.get('meanBestWave')}", 2, 0,
+                'worship.json', d['save_utc'])], []
+
+
+def adapt_cards(latest_utc):
+    """cards.json (T128). His rows = which character farms which card fastest on which AFK map. That is an AFK map choice
+    (park = Layer 2), not a before-parking step = no line here (my read). Feeds park later."""
+    return [], ([] if load('cards') else ['cards'])
+
+
 def park(latest_utc, ch_info=None, links=()):
     """AFK park (A: Zack T105): never class EXP; park = the character's step in the main-goal chain. AFK results only
     rate maps, so the map pick = most credited kills (feeds Death Note / drop rate / map pushes); the chain link that
@@ -819,7 +926,9 @@ def build():
               adapt_cooking, adapt_farming, adapt_sailing, adapt_vman,
               adapt_royal, adapt_dropdmg, adapt_fountain, adapt_jar,
               adapt_statues, adapt_clamworks, adapt_cglunko, adapt_opal, adapt_monument, adapt_glimbo,
-              adapt_prisma, adapt_minehead, adapt_fishing, adapt_coinmulti, adapt_pickle):
+              adapt_prisma, adapt_minehead, adapt_fishing, adapt_coinmulti, adapt_pickle,
+              adapt_traps, adapt_deathnote, adapt_printer,
+              adapt_coralkid, adapt_worship, adapt_cards):
         a2, m2 = f(latest_utc); acts += a2; missing += m2
     links, how, lev = graph(), howto(), open_levers()
     ch_info = chain(top, links, how, lev)
