@@ -1,8 +1,5 @@
-# Buff sources · save 20261211T0037 vs 20261208T1509
-25 stats, 227 sources owned, 184 missing
-
-## Newly unlocked since last save
-- Account wide sources of Drop Rate (+7654.5%): Research - Divine Design (N4):Arctis nods in approval... all Research Grid bonus
+# Buff sources · save 20261211T2328 vs 20261211T0037
+25 stats, 226 sources owned, 185 missing
 
 ## Active: Sources of Crystal Spawn Chance  (12 owned / 3 missing)
 - [x] Chocolatey Chip for more Crystal Mobs
@@ -21,7 +18,7 @@
 - [x] Best Crystal Spawn Chance on Non-Jman: 6.9368% (1 in 14.42)
 - [x] Best Crystal Spawn Chance on Jman: 23.8354% (1 in 4.20)
 
-## Drop Rate: Account wide sources of Drop Rate (+7654.5%)  (38 owned / 41 missing)
+## Drop Rate: Account wide sources of Drop Rate (+7659.5%)  (37 owned / 42 missing)
 - [ ] Bosses n Nightmares- Domeo Magmus card:+6/10.5% Total Drop Rate (Passive) 4 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Ancient Golem card:+12/28% Total Drop Rate (Passive) 3 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Crystal Glunko card:+0/42% Total Drop Rate (Passive) 0 -> 7 · Autistronaut
@@ -40,7 +37,7 @@
 - [ ] Alchemy Bubbles - Droppin Loads: +30.38/39.6% Drop RateNext breakpoint: 80% value at level 280 221 -> 6930 · Autistocat
 - [ ] Sigils - Level 3 Trove: +180/1200% 3 -> 5 · Autistocat
 - [x] Weekly Ballot - Drop Rate: +0.0/92.34%(Buff is Inactive)
-- [ ] Equinox: Faux Jewels: +90/180% Drop Rate 18 -> 36 · Autistopher
+- [ ] Equinox: Faux Jewels: +95/180% Drop Rate 19 -> 36 · Autistopher
 - [x] Armor Set - Efaunt Set: +25.0% Drop Rate
 - [x] Hat Rack - Drop Rate: +177.84%42 hats, 1.52x multi
 - [x] Hat Rack - Drop Rate Multi: +3.04%42 hats, 1.52x multi
@@ -48,7 +45,7 @@
 - [ ] Breeding - Shiny Xylobone: +10/20% Drop Rate 10 -> 20 · Autistacular
 - [ ] Breeding - Shiny Choccie: +5/20% Drop Rate 5 -> 20 · Autistacular
 - [ ] Grey Tome Book: 1.81x higher bonuses from the Tome(1.00 per level: Not scaled by Writhing Grimoire) 81 -> 150 · Autistopher
-- [x] Tome- Red Pages:+233.6% Drop Rate40,021 Total Tome PointsIncreases every 100 points over 8000
+- [x] Tome- Red Pages:+233.6% Drop Rate40,067 Total Tome PointsIncreases every 100 points over 8000
 - [x] Cape Vine - Chains of the Gilded Vaultguard+11.5% Drop Rate MultiPlain Vine: 0.29x
 - [ ] Cape Vine - Lovely Balloon+250% Drop RateNot deposited 0 -> 1 · Autistachio
 - [x] Cape Vine - Molten Cloak+8.62% Drop RatePlain Vine: 0.29x
@@ -60,7 +57,7 @@
 - [x] Achievements - Big Big Hampter: +4/4% Drop Rate
 - [x] Achievements - Summoning GM: +6/6% Drop Rate
 - [ ] Farming Crop Depot - Highlighter:+629.32/746.1% DR 294 -> 330 · Autiszemo
-- [x] Land Ranks - Seed of Loot:Increases the Drop Rate of all characters by +1,138.45%
+- [ ] Land Ranks - Seed of Loot:Increases the Drop Rate of all characters by +1,138.45/1361.67% 51 -> 61 · Autiszemo
 - [ ] Exotic Market - POMMELION SEED:+0/25% Drop Rate 0 -> ∞ · Autiszemo
 - [x] Summoning Bonus:+458.98% Drop Rate
 - [ ] Emperor Showdown:+31% Drop Rate 3 -> ∞ · Autistocat
@@ -246,7 +243,7 @@
 - [ ] Sample It bubble: +9.49/10% 151 -> 200 · Autistocat
 - [x] Salt Lick bonus: +10/10%
 - [x] W3 merit: +5/5%
-- [x] Maestro Family Bonus: 5.44/4.5% at Class Level 1003
+- [x] Maestro Family Bonus: 5.44/4.5% at Class Level 1007
 - [x] Stamps - Amplestample Stamp: +7.43% Sample Size
 - [x] Stamps - Stample Stamp: +6.67% Sample Size
 - [x] Lab Bonus - Certified Stamp Book: 2/2x(Already applied to Stamps above)
@@ -271,17 +268,17 @@
 - [ ] Autistopher: Prayer not needed. You may remove if desired. 👍 98.1% -> 90% · Autiszemo
 - [ ] Autistachio: Prayer not needed, not worn. 👍 98.1% -> 90% · Autiszemo
 
-## Sampling: Sources of Printer Output. Grand Total: 60.168 - 361.009x  (9 owned / 5 missing)
+## Sampling: Sources of Printer Output. Grand Total: 64.656 - 387.936x  (9 owned / 5 missing)
 - [x] Blue Dot before your sample = Only 2x from Lab is active
 - [x] Yellow Star = Only 3x from Harriep is active
 - [x] Purple Swirl = 6x total from Lab and Harriep
 - [x] Lab Bonus: Wired In: 2x (Thanks Doot!)
 - [x] Divinity: Harriep Major Link bonus: 3x (Thanks Doot!)
 - [x] DK's King of the Remembered: 1.240xNot max booked!Not max leveled in any preset!
-- [ ] Sailing: Level 6 Gold Relic:1.28x (4/140 days) 4 -> 140 · Autisticles
+- [ ] Sailing: Level 6 Gold Relic:1.35x (5/140 days) 5 -> 140 · Autisticles
 - [ ] Event Shop: Supreme Wiring:1.00x (0/50 days) 0 -> 50 · Autistotle
 - [x] Companions - Biggole Mole:3d Printer samples grow +1%/day for 100 days
-- [ ] Compass: Nomadic-3: Moon of Print: 2.12x (28/100 days) 28 -> 100 · Autistacular
+- [ ] Compass: Nomadic-3: Moon of Print: 2.16x (29/100 days) 29 -> 100 · Autistacular
 - [ ] Legend Talent: Yet Another Printer Multi (Lv 0/2):1.00x (0/20 days) 0 -> 20 · Autisticles
 - [x] Weekly Ballot - 1.000/1.486x(Buff is Inactive)
 - [ ] Rift: Skill Mastery: base 7%Additional 1% per Skill at 750: 17/18% 24% -> 25% · Autiszemo
@@ -299,7 +296,7 @@
 ## Library: Sources of bonus talent levels beyond book levels  (37 owned / 4 missing)
 - [x] Set bonus: Kattlekruk Set: +5/5
 - [x] Companion: Rift Slug: +25/25
-- [ ] ES Family Bonus: +14.Next increase at Class Level: 1015 -> 1118 · account
+- [ ] ES Family Bonus: +14.Next increase at Class Level: 1018 -> 1118 · account
 - [ ] Equinox: Equinox Symbols: +0/24 0 -> 24 · Autistopher
 - [x] W5 Achievement: Maroon Warship: +1/1
 - [ ] Rift: Sneaking Mastery: +0/5 (Mastery III) 2 -> 3 · Autistacular
@@ -423,8 +420,8 @@
 - [x] Legend Talent - Davey Jones Returns: 1.6x bonus to all the same stats that 'Davey Jones Training' gives, check
 
 ## Farming: Sources of Magic Bean Bonus  (3 owned / 7 missing)
-- [x] Magic Beans Bonus: 8.449x
-- [ ] More Beenz:+228/1120% magic beans gained when trading in crops 114 -> 560 · Autiszemo
+- [x] Magic Beans Bonus: 8.861x
+- [ ] More Beenz:+244/1120% magic beans gained when trading in crops 122 -> 560 · Autiszemo
 - [x] Jade Emporium - Deal Sweetening:Earn +25% more Magic Beans from the mysterious Legumulyte bean merchant found 
 - [x] W6 Achievement: Crop Flooding: +5/5%
 - [ ] Upgrade Vault - Bigger Better Beans: Get +80.00% more Magic Beans to spend at the Night Market!(2.00 per level 40 -> 50 · Autiszemo

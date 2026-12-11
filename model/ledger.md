@@ -1,36 +1,12 @@
-# Material ledger · save 20261211T0037 vs 20261208T1509 (57.5 h)
+# Material ledger · save 20261211T2328 vs 20261211T0037 (22.9 h)
 
 ## Watchlist
 - Tangled Cords: 13,246,102, +0/hr · Autistocat: Dream of Ironfish 68 -> 70 (exact cost: check bubble cost)
-- Void Bar: 39,999,252, -23,902/hr, RUNS OUT 69.7 d · Autistastic: ran out before (Zack); construction/printer use
+- Void Bar: 39,236,372, -33,363/hr, RUNS OUT 49.0 d · Autistastic: ran out before (Zack); construction/printer use
 - Copper Bar: 60,594,652 / target 1,000,000,000, short 939,405,348, +0/hr · no net income: change producer · Autistocat: Barium Mixture 12 -> 13 needs 1B Copper Bars (Toolbox map finding)
 
 ## Falling, out within 7 days
-- Egg Statue: 0 at -61,933/hr -> 0.0 d
-- Beholder Statue: 0 at -44,384/hr -> 0.0 d
-- Seesaw Statue: 0 at -2/hr -> 0.0 d
-- Pecunia Statue: 0 at -49,249/hr -> 0.0 d
-- Bullseye Statue: 0 at -27,608/hr -> 0.0 d
-- Twosoul Statue: 0 at -0/hr -> 0.0 d
-- Box Statue: 0 at -24/hr -> 0.0 d
-- Essence Statue: 0 at -37/hr -> 0.0 d
-- Mutton Statue: 0 at -40,632/hr -> 0.0 d
-- EhExPee Statue: 0 at -188/hr -> 0.0 d
-- Cauldron Statue: 0 at -176,462/hr -> 0.0 d
-- Health Statue: 0 at -167,193/hr -> 0.0 d
-- Stealth Statue: 0 at -54/hr -> 0.0 d
-- Exp Book Statue: 0 at -82,261/hr -> 0.0 d
-- Oceanman Statue: 0 at -363,838/hr -> 0.0 d
-- Compost Statue: 0 at -118/hr -> 0.0 d
-- Ol Reliable Statue: 0 at -362,850/hr -> 0.0 d
-- Anvil Statue: 0 at -150,617/hr -> 0.0 d
-- Thicc Skin Statue: 24 at -363,929/hr -> 0.0 d
-- Feasty Statue: 12 at -52,213/hr -> 0.0 d
-- Speed Statue: 24 at -70,318/hr -> 0.0 d
-- Mining Statue: 24 at -44,371/hr -> 0.0 d
-- Power Statue: 24 at -32,694/hr -> 0.0 d
-- Lumberbob Statue: 60 at -44,369/hr -> 0.0 d
-- Dandielogs: 43,064,140 at -3,215,855/hr -> 0.6 d
+- Frigid Soul: 1,731,192 at -33,363/hr -> 2.2 d
 
 ## Stamp material needs (AutoReview targets; vial cap applied, sigil/atom reducers not)
 - Bag o Heads Stamp 120 (max 120) -> 224: next raise 33,368,016 Butterfly (own 1,049,997,500) READY · to target 1,771,693,458,572

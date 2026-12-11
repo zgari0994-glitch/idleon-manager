@@ -1,4 +1,4 @@
-# Mechanics layer · game save 2026-12-10 07:37 PM ET
+# Mechanics layer · game save 2026-12-11 06:28 PM ET
 
 Rule-changers and account-wide buffs you own. Facts from the save; sources for missing items added separately.
 
@@ -91,8 +91,8 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 ## Legend talents (29 leveled)
 - Coral Restoration 2/2: +{% more Daily Coral gained each and every day!
 - Greatest Drop Party Ever 5/5: +{% Drop Rate for all players! This bonus is additive, not a multiplier.
-- Double Aint Enough 4/4: ''2x Statue and Gold Food drops'' now drop in bundles of $x instead!
-- Extended Database 4/4: +{ Max LV for 5th column of Farming Land Rank Database
+- Double Aint Enough 5/5: ''2x Statue and Gold Food drops'' now drop in bundles of $x instead!
+- Extended Database 5/5: +{ Max LV for 5th column of Farming Land Rank Database
 - Familiar Firesale 2/2: Whenever you buy a Summoning Familiar, there's a {% chance for the cost to not go up at all... almost like it's free!)
 - Super Duper Talents 5/5: Super Talent PTS give +{ more LVs to talents than they normally do
 - Buy One Get One Free 2/2: Get }x more LVs when buying Exotic Market upgrades
@@ -100,10 +100,10 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Picasso Gaming 5/5: All the bonuses from your Gaming Palette colours are }x higher
 - Davey Jones Returns 4/4: }x bonus to all the same stats that 'Davey Jones Training' gives, check it in W5 Gemshop. Also, -{% Minimum Travel Time
 - Opa Opal Style 3/3: Villagers at the Hole in World 5 gain }x more EXP
-- Blue Ribbon Certification 5/5: Get +{ more Ribbons every day for your Ribbon Shelf in Cooking
+- Blue Ribbon Certification 6/6: Get +{ more Ribbons every day for your Ribbon Shelf in Cooking
 - Recycled Particle Upgrades 1/1: {% of Unspent 'Alternate Particle Upgrades' each day are spent equally across the 1st bubbles of each colour, for free!
 - Thanatos's Teachings 3/3: +{% extra kills, for opening portals and Deathnote. This bonus is additive, not a multiplier.
-- Cog Lover 3/3: You can claim +{ more Jeweled Cogs every day, if you have them unlocked...
+- Cog Lover 4/4: You can claim +{ more Jeweled Cogs every day, if you have them unlocked...
 - Skillium Fancyson 4/4: }x higher EXP gain for all skills, except Research and W7 Skill 3!
 - Flopping a Full House 5/5: Actively equipped cards give }x higher bonuses, and this stacks with Lab chips!
 - Democracy FTW 1/1: The Bonus Ballot gives a +{% higher bonus for the winning bonus of the week
@@ -163,11 +163,11 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 
 ## Kill-count talents
 - Archlord of the Pirates (Drop Rate and Class EXP): 15704 kills, value 18.71. Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day
-- King of the Remembered (Printer Output): 3766126 kills, value 24.01. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
+- King of the Remembered (Printer Output): 3766130 kills, value 24.01. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
 - Wormhole Emperor (Damage): 784595 kills, value 6.22. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
 
 ## Family bonuses (top level of each class, account-wide)
-- Journeyman 1003; Maestro 1003; Voidwalker 1003; Warrior 1028; Barbarian 1028; Squire 1012; Blood Berserker 1028; Death Bringer 1028; Divine Knight 1012; Royal Guardian 1012; Archer 1026; Bowman 1004; Hunter 1026; Siege Breaker 1004; Wind Walker 1026; Beast Master 1026; Mage 1015; Wizard 1015; Shaman 985; Elemental Sorcerer 1015; Bubonic Conjuror 985; Arcane Cultist 985
+- Journeyman 1007; Maestro 1007; Voidwalker 1007; Warrior 1032; Barbarian 1032; Squire 1014; Blood Berserker 1032; Death Bringer 1032; Divine Knight 1014; Royal Guardian 1014; Archer 1029; Bowman 1004; Hunter 1029; Siege Breaker 1004; Wind Walker 1029; Beast Master 1029; Mage 1018; Wizard 1018; Shaman 985; Elemental Sorcerer 1018; Bubonic Conjuror 985; Arcane Cultist 985
 
 ## Divinity blessings
 - Snehebatu None; Arctis None; Nobisect None; Harriep None; Goharut None; Omniphau None; Purrmep None; Flutterbis None; Kattlekruk None; Bagur None
