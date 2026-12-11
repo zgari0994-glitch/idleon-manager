@@ -3,10 +3,10 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 141, 2026-12-11. Latest save 20261211T0037 (live). No pull, no build.
-- Done: nothing built; queue confirmed empty.
-- Half done: 62. Zack read all 11 on cards-new.html: "look good at first glance". He is using cards-new.html day to day for a couple days to find what he likes, dislikes, and what is missing. cards.html stays as fallback; no swap yet.
-- Next: 62 waits on Zack's notes from that trial (each becomes a queue item) or his "swap".
+Thread 141, 2026-12-11. Latest save 20261211T0037 (live). No pull; rescore dispatched after push.
+- Done: 66 DONE (pull link + own shortcut for cards-new, Active plan computed only).
+- Half done: 62. Zack's first read OK; he uses cards-new.html for a couple days (new home-screen shortcut from that page). cards.html stays as fallback; no swap yet.
+- Next: 62 waits on Zack's trial notes (each becomes a queue item) or his "swap". On swap: zack.html back to /cards.html (2 spots, T141 comment).
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.
 
@@ -78,6 +78,7 @@ One numbered list, each item DONE or TODO. Every thread takes the first TODO, wo
 63. DONE (T132, runner b80787b, manager b6f367a): silent stale results. run job uses bash pipefail; new step lists due systems with no /tmp/<sys>.json, writes results/corgan/run-status.json (ok/failed) and the run ends red if any failed. brain marks lines from failed systems (failed_on), cards_new names them on the page and per card. Stamping was already file-gated (T96), so crashed systems were retried daily; they just kept crashing until the T104 fix.
 64. DONE (T134, manager see log): timing_line gates on the save (shrine placed=false; Kill per Kill leads + week ends <24h, Toolbox formula). Was: ballot / shrine reminders only when they apply (kills-per-kill vote within 24h from live votes; a new shrine to place). Spelunking stays on Tastic, final (A: Zack T131).
 65. DONE (T137-140, see decisions.md T137-T140: vials, EXP-only switch + counts, refinery stall, ballot flags, critter bubbles, critter crafts) (T132, A: Zack T132 "I approve the plan"): Trapping = one planned system, all on Tacular's card. Remove every 'collect traps' line (W3 automation collects). Tacular sets every character's traps from the W3 tab (who, which critter, trap type, duration), so all 11 are planned separately but every line lives on Tacular. Order from sources (Griffy first) + corgan's trap sim on the live save: finish non-shiny critters needed for vials, then each character's trapping level to the best trap quality, then shinies (incl. shiny tortoise). Watch the ballot: a shiny/trapping vote bonus week moves shinies up and gets flagged ahead of time.
+66. DONE (T141, A: Zack "Go"): cards-new.html gets a Pull link (zack.html) and its own manifest (manifest-new.webmanifest, start /cards-new.html, in site_build.sh); zack.html returns to /cards-new.html during the trial. Active plan block = computed only: main goal + score + why, the card lines on the main-goal system with who (brain marks a['main']), creator-sourced chain/how-to lines with source; my-read lines and dev notes no longer print (Zack: "the active plan has got to be hand written").
 
 ## How to build
 - Lean startup (usage, A: Zack T56): read PLAN.md + this file only. No memory reads, no project_search. Clone only the repos the item needs (adapters: manager + runner + corgan at state/last-good.txt).

@@ -1004,6 +1004,7 @@ def build():
         if i and i[0] > a['need']:                    # 60b: gates / feeds / boosts a bigger need -> takes its score
             a['need'] = i[0]; a['serves'] = f"{i[2]['kind']} {i[1]}: {i[2]['what']}" + (' (my read)' if i[2]['my_read'] else '')
         if n in chain_nodes: a['chain'] = True
+        if ch_info and n == ch_info['node']: a['main'] = True   # T141 queue 66: plan block lists computed lines on the main goal
         a['age_h'] = age(a['save_utc'], latest_utc)
     acts.sort(key=lambda a: (a['tier'], -a['need'], not a.get('chain'), a['system'], a['rank']))
     goal_info = goal_gaps(goals, acts)

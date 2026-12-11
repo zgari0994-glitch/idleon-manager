@@ -61,27 +61,34 @@ def card(nick, c, n):
 
 
 def plan_block(b):
+    """T141 queue 66 (A: Zack "Go"): computed only. Main goal + score + why from the scorer, the card lines on the
+    main-goal system (with who), and creator-sourced chain lines with their source. No my-read text, no dev notes."""
     mg, ch = b.get('main_goal') or {}, b.get('chain') or {}
-    out = [f'<section class="card plan"><h2>Active plan</h2>']
-    if mg: out.append(f'<p><b>Main goal: {E(mg.get("section"))}</b>. {E(mg.get("why", ""))}.</p>')
-    hs = ch.get('howto') or []
-    if hs: out.append('<ul>' + ''.join(f'<li>{E(h["how"])} <span class="src">{E("my read" if h["source"] == "my_read" else h["source"])}</span></li>' for h in hs) + '</ul>')
-    st = ch.get('steps') or []
-    if st:
-        out.append('<p class="sub">What feeds it</p><ul>')
+    out = ['<section class="card plan"><h2>Active plan</h2>']
+    if not mg:
+        return out[0] + '<p class="none">No main goal on this save.</p></section>'
+    out.append(f'<p><b>Main goal: {E(mg.get("section"))}</b> (score {E(mg.get("score", "?"))}). {E(mg.get("why", ""))}.</p>')
+    lines = [(n, a) for n, c in (b.get('cards') or {}).items() for a in (c.get('actions') or []) if a.get('main')]
+    if lines:
+        out.append('<p class="sub">Lines on the cards for it</p><ol>')
+        for n, a in lines:
+            out.append(line(dict(a, text=f"{n}: " + a['text'].removeprefix((a.get('system') or '') + ':').strip())))
+        out.append('</ol>')
+    else:
+        out.append('<p class="none">No card line on this system this pull.</p>')
+    src = lambda x: x and 'my_read' not in str(x) and 'my read' not in str(x)
+    hs = [h for h in ch.get('howto') or [] if src(h.get('source'))]
+    st = [s for s in ch.get('steps') or [] if not s.get('my_read') and src(s.get('source'))]
+    if hs or st:
+        out.append('<p class="sub">Creator guidance</p><ul>')
+        out += [f'<li>{E(h["how"])} <span class="src">{E(h["source"])}</span></li>' for h in hs]
         for s in st:
             at = f" at {s['at']}" if s.get('at') else ''
-            out.append(f'<li style="margin-left:{(s["depth"] - 1) * 14}px">{E(s["from"].replace("_", " "))} {E(s["kind"])} '
-                       f'{E(s["serves"].replace("_", " "))}{E(at)}: {E(s["what"])} '
-                       f'<span class="src">{E("my read" if s.get("my_read") else s.get("source", ""))}</span></li>')
+            out.append(f'<li>{E(s["from"].replace("_", " "))} {E(s["kind"])} {E(s["serves"].replace("_", " "))}{E(at)}: '
+                       f'{E(s["what"])} <span class="src">{E(s["source"])}</span></li>')
         out.append('</ul>')
-    gg = b.get('goal_gaps') or []
-    for g in gg:
-        out.append(f'<p>Goal {E(g["id"])}: ' + (E(g['note']) if g.get('note') else
-                   f'{g["lines"]} lines moved first, {g["jumped"]} higher-ranked lines pushed back') + '</p>')
     out.append('</section>')
     return ''.join(out)
-
 
 CSS = """
 body{font:15px/1.4 -apple-system,system-ui,sans-serif;margin:0;background:#111;color:#eee}
@@ -130,9 +137,9 @@ def render(b):
                      + '</ol></section>')
     parts.append(f'<div id="Plan">{plan_block(b)}</div>')
     return (f'<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<title>IdleOn cards (new)</title><style>{CSS}</style></head><body><header><b>IdleOn cards</b> '
+            f'<title>IdleOn cards (new)</title><link rel="manifest" href="/manifest-new.webmanifest"><link rel="apple-touch-icon" href="/icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><style>{CSS}</style></head><body><header><b>IdleOn cards</b> '
             f'<span class="s">save {E(b.get("snapshot"))}, {age} at build. Main goal: {E((b.get("main_goal") or {}).get("section", "none"))}</span>'
-            f'<nav>{nav}</nav></header>'
+            f'<nav><a href="/zack.html" style="color:#fc6;border-color:#664">Pull</a>{nav}</nav></header>'
             + (f'<div class="card age"><b>Optimizers failed on save {E(b["failed"]["save"])}:</b> {E(", ".join(b["failed"]["systems"]))}. '
                f'Their lines show older results.</div>' if b.get('failed') else '') + f'<main>{"".join(parts)}</main></body></html>')
 

@@ -69,7 +69,7 @@ $('go').onclick = async () => {
   const t = await r.text();
   if (r.ok) { try { localStorage.setItem('zpc', $('pc').value); } catch (e) {} $('raw').value = '';
     try { localStorage.setItem('zup', new Date().toISOString()); } catch (e) {}
-    location.href = '/cards.html'; }
+    location.href = '/cards-new.html'  /* T141 queue 66: trial, back to /cards.html on swap */; }
   else msg.textContent = 'Upload failed: ' + t;
 };
 $('live').onclick = async () => {
@@ -81,6 +81,6 @@ $('live').onclick = async () => {
   else msg.textContent = 'Live pull failed: ' + t;
 };
 </script>
-<nav class="tabs"><a href="/zack.html" class=on>Upload</a><a href="/cards.html">Cards</a></nav>
+<nav class="tabs"><a href="/zack.html" class=on>Upload</a><a href="/cards-new.html">Cards</a></nav>
 </body>
 </html>

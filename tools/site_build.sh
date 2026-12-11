@@ -7,7 +7,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 OUT=$(mktemp -d)
 cp accounts/brother/dashboard/index.html accounts/brother/site/upload.html accounts/brother/site/zack.html \
-   accounts/brother/site/manifest.webmanifest accounts/brother/site/icon-*.png "$OUT/"
+   accounts/brother/site/manifest.webmanifest accounts/brother/site/manifest-new.webmanifest accounts/brother/site/icon-*.png "$OUT/"
 [ -f plans/checklist.html ] && cp plans/checklist.html "$OUT/cards.html" || echo "::warning::no plans/checklist.html yet"
 [ -f plans/cards_new.html ] && cp plans/cards_new.html "$OUT/cards-new.html" || echo "::warning::no plans/cards_new.html yet"   # queue 61 new cards
 cd accounts/brother/site   # wrangler picks up ./functions (the upload endpoints) from here
