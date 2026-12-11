@@ -1,10 +1,10 @@
 {
  "account": "zack",
- "snapshot": "20261206T1857",
- "save_utc": "2026-12-06T18:57:57.313000+00:00",
+ "snapshot": "20261211T0037",
+ "save_utc": "2026-12-11T00:37:00.689001+00:00",
  "corgan_commit": "17adcff64e3e2422cb865a38a61555d13921651f",
  "corgan_fallback": false,
- "ran_utc": "2026-12-06T19:07:27.395Z",
+ "ran_utc": "2026-12-11T00:48:24.771Z",
  "config": {
   "target_hours": 24,
   "extendInsightLA": true,
@@ -12,13 +12,13 @@
   "includeTournament": false
  },
  "unlocked": true,
- "seconds": 1.293,
- "research_level": 47,
- "exp_hr_now": 294732,
- "exp_hr_opt": 314443,
- "gain_pct": 6.69,
- "final_level_24h": 48,
- "final_exp_24h": 7354580,
+ "seconds": 1.046,
+ "research_level": 50,
+ "exp_hr_now": 664995,
+ "exp_hr_opt": 837477,
+ "gain_pct": 25.94,
+ "final_level_24h": 51,
+ "final_exp_24h": 12826200,
  "insight_la_extension": 0,
  "included_tournament": false,
  "free_points": 0,
@@ -37,8 +37,8 @@
     "unk": 0
    },
    "to": {
-    "x": 355,
-    "y": 74,
+    "x": 298,
+    "y": 128,
     "rot": 0
    }
   },
@@ -51,24 +51,38 @@
     "unk": 0
    },
    "to": {
-    "x": 329,
-    "y": 128,
+    "x": 334,
+    "y": 193,
+    "rot": 0
+   }
+  },
+  {
+   "shape": 2,
+   "from": {
+    "x": 262.492,
+    "y": 153.136,
+    "rot": 0,
+    "unk": 0
+   },
+   "to": {
+    "x": 358,
+    "y": 97,
     "rot": 0
    }
   }
  ],
  "later_events": [
   {
-   "hour": 3.63222,
+   "hour": 8.89388,
    "event": "level-up",
-   "level": 48,
-   "exp_hr": 361089
+   "level": 51,
+   "exp_hr": 849073
   },
   {
    "hour": 24,
    "event": "end",
-   "level": 48,
-   "exp_hr": 361089
+   "level": 51,
+   "exp_hr": 849073
   }
  ]
 }

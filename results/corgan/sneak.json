@@ -1,18 +1,18 @@
 {
  "account": "zack",
- "snapshot": "20261206T1857",
- "save_utc": "2026-12-06T18:57:57.313000+00:00",
+ "snapshot": "20261211T0037",
+ "save_utc": "2026-12-11T00:37:00.689001+00:00",
  "corgan_commit": "17adcff64e3e2422cb865a38a61555d13921651f",
  "corgan_fallback": false,
- "ran_utc": "2026-12-06T19:07:32.997Z",
+ "ran_utc": "2026-12-11T00:48:28.831Z",
  "goal": "jade",
  "evaluated": 256,
  "proven": false,
- "seconds": 5.301,
- "saved_jade_hr": 0,
- "best_jade_hr": 1.01438e+43,
- "gain_pct": null,
- "winner_label": "1 farmers with support on Floor 7",
+ "seconds": 6.563,
+ "saved_jade_hr": 5.3976e+46,
+ "best_jade_hr": 1.36543e+49,
+ "gain_pct": 25196.9,
+ "winner_label": "Whole-loadout & mixed-floor beam refinement",
  "twin_index": "0-based",
  "move_gains": [
   {
@@ -30,24 +30,39 @@
     9,
     10
    ],
-   "merged": true,
-   "gain_pct": null,
+   "gain_pct": 6223.54,
    "changes": [
+    {
+     "twin": 0,
+     "slot": 0,
+     "from": "Leather Gloves",
+     "from_level": 527,
+     "to": "Chainmail Gloves",
+     "to_level": 516
+    },
     {
      "twin": 0,
      "slot": 1,
      "from": "Lotus Flower",
      "from_level": 286,
      "to": "Lotus Flower",
-     "to_level": 278
+     "to_level": 341
     },
     {
      "twin": 0,
      "slot": 2,
-     "from": "Silk Veil",
-     "from_level": 429,
-     "to": "Silk Veil",
-     "to_level": 677
+     "from": "Rosaries",
+     "from_level": 1025,
+     "to": "Rosaries",
+     "to_level": 1011
+    },
+    {
+     "twin": 1,
+     "slot": 0,
+     "from": "Chainmail Gloves",
+     "from_level": 516,
+     "to": "Chainmail Gloves",
+     "to_level": 463
     },
     {
      "twin": 1,
@@ -60,10 +75,18 @@
     {
      "twin": 1,
      "slot": 2,
-     "from": "Silk Veil",
-     "from_level": 493,
-     "to": "Silk Veil",
-     "to_level": 664
+     "from": "Rosaries",
+     "from_level": 1011,
+     "to": "Rosaries",
+     "to_level": 1015
+    },
+    {
+     "twin": 2,
+     "slot": 0,
+     "from": "Chainmail Gloves",
+     "from_level": 463,
+     "to": "Thundergloves",
+     "to_level": 20
     },
     {
      "twin": 2,
@@ -71,39 +94,71 @@
      "from": "Lotus Flower",
      "from_level": 326,
      "to": "Lotus Flower",
-     "to_level": 335
+     "to_level": 323
     },
     {
      "twin": 2,
      "slot": 2,
-     "from": "Silk Veil",
-     "from_level": 664,
+     "from": "Rosaries",
+     "from_level": 1015,
      "to": "Rosaries",
-     "to_level": 73
+     "to_level": 1079
+    },
+    {
+     "twin": 3,
+     "slot": 0,
+     "from": "Chainmail Gloves",
+     "from_level": 441,
+     "to": "Leather Gloves",
+     "to_level": 462
+    },
+    {
+     "twin": 3,
+     "slot": 1,
+     "from": "Lotus Flower",
+     "from_level": 299,
+     "to": "Lotus Flower",
+     "to_level": 278
     },
     {
      "twin": 3,
      "slot": 2,
-     "from": "Silk Veil",
-     "from_level": 488,
+     "from": "Rosaries",
+     "from_level": 1127,
      "to": "Silk Veil",
-     "to_level": 493
+     "to_level": 664
+    },
+    {
+     "twin": 4,
+     "slot": 0,
+     "from": "Thundergloves",
+     "from_level": 20,
+     "to": "Chainmail Gloves",
+     "to_level": 519
     },
     {
      "twin": 4,
      "slot": 1,
      "from": "Lotus Flower",
      "from_level": 323,
-     "to": "Silk Veil",
-     "to_level": 488
+     "to": "Lotus Flower",
+     "to_level": 335
     },
     {
      "twin": 4,
      "slot": 2,
      "from": "Rosaries",
-     "from_level": 71,
-     "to": "Silk Veil",
-     "to_level": 488
+     "from_level": 1079,
+     "to": "Rosaries",
+     "to_level": 1131
+    },
+    {
+     "twin": 5,
+     "slot": 0,
+     "from": "Thundergloves",
+     "from_level": 562,
+     "to": "Leather Gloves",
+     "to_level": 465
     },
     {
      "twin": 5,
@@ -111,15 +166,39 @@
      "from": "Lotus Flower",
      "from_level": 335,
      "to": "Lotus Flower",
-     "to_level": 319
+     "to_level": 343
     },
     {
      "twin": 5,
      "slot": 2,
      "from": "Rosaries",
-     "from_level": 73,
-     "to": "Silk Veil",
-     "to_level": 648
+     "from_level": 1131,
+     "to": "Rosaries",
+     "to_level": 1092
+    },
+    {
+     "twin": 6,
+     "slot": 0,
+     "from": "Chainmail Gloves",
+     "from_level": 519,
+     "to": "Thundergloves",
+     "to_level": 562
+    },
+    {
+     "twin": 6,
+     "slot": 1,
+     "from": "Lotus Flower",
+     "from_level": 326,
+     "to": "Black Belt",
+     "to_level": 85
+    },
+    {
+     "twin": 7,
+     "slot": 0,
+     "from": "Leather Gloves",
+     "from_level": 465,
+     "to": "Leather Gloves",
+     "to_level": 516
     },
     {
      "twin": 7,
@@ -127,15 +206,23 @@
      "from": "Lotus Flower",
      "from_level": 343,
      "to": "Lotus Flower",
-     "to_level": 286
+     "to_level": 319
     },
     {
      "twin": 7,
      "slot": 2,
-     "from": "Silk Veil",
-     "from_level": 488,
-     "to": "Silk Veil",
-     "to_level": 429
+     "from": "Rosaries",
+     "from_level": 1092,
+     "to": "Rosaries",
+     "to_level": 1060
+    },
+    {
+     "twin": 8,
+     "slot": 0,
+     "from": "Leather Gloves",
+     "from_level": 516,
+     "to": "Leather Gloves",
+     "to_level": 479
     },
     {
      "twin": 8,
@@ -148,10 +235,18 @@
     {
      "twin": 8,
      "slot": 2,
-     "from": "Silk Veil",
-     "from_level": 648,
-     "to": "Silk Veil",
-     "to_level": 463
+     "from": "Rosaries",
+     "from_level": 1060,
+     "to": "Rosaries",
+     "to_level": 1005
+    },
+    {
+     "twin": 9,
+     "slot": 0,
+     "from": "Leather Gloves",
+     "from_level": 479,
+     "to": "Chainmail Gloves",
+     "to_level": 441
     },
     {
      "twin": 9,
@@ -159,15 +254,23 @@
      "from": "Lotus Flower",
      "from_level": 301,
      "to": "Lotus Flower",
-     "to_level": 323
+     "to_level": 299
     },
     {
      "twin": 9,
      "slot": 2,
-     "from": "Silk Veil",
-     "from_level": 463,
+     "from": "Rosaries",
+     "from_level": 1005,
      "to": "Rosaries",
-     "to_level": 71
+     "to_level": 1127
+    },
+    {
+     "twin": 10,
+     "slot": 0,
+     "from": "Leather Gloves",
+     "from_level": 462,
+     "to": "Leather Gloves",
+     "to_level": 527
     },
     {
      "twin": 10,
@@ -175,31 +278,15 @@
      "from": "Lotus Flower",
      "from_level": 278,
      "to": "Lotus Flower",
-     "to_level": 341
+     "to_level": 286
     },
     {
      "twin": 10,
      "slot": 2,
      "from": "Silk Veil",
-     "from_level": 677,
-     "to": "Lotus Flower",
-     "to_level": 343
-    },
-    {
-     "twin": 6,
-     "slot": 0,
-     "from": "Ignited Nunchaku",
-     "from_level": 581,
-     "to": "Thundergloves",
-     "to_level": 20
-    },
-    {
-     "twin": 6,
-     "slot": 1,
-     "from": "Lotus Flower",
-     "from_level": 326,
-     "to": "Black Belt",
-     "to_level": 85
+     "from_level": 664,
+     "to": "Rosaries",
+     "to_level": 1025
     }
    ]
   },
@@ -207,34 +294,170 @@
    "kind": "floor",
    "twin": 10,
    "from": 0,
-   "to": 7,
-   "gain_pct": null
+   "to": 11,
+   "gain_pct": 0.54
+  },
+  {
+   "kind": "floor",
+   "twin": 5,
+   "from": 10,
+   "to": 11,
+   "gain_pct": 0.43
+  },
+  {
+   "kind": "floor",
+   "twin": 1,
+   "from": 10,
+   "to": 11,
+   "gain_pct": 0.4
+  },
+  {
+   "kind": "floor",
+   "twin": 2,
+   "from": 10,
+   "to": 11,
+   "gain_pct": 0.4
+  },
+  {
+   "kind": "floor",
+   "twin": 4,
+   "from": 10,
+   "to": 11,
+   "gain_pct": 0.4
+  },
+  {
+   "kind": "floor",
+   "twin": 7,
+   "from": 10,
+   "to": 11,
+   "gain_pct": 0.4
+  },
+  {
+   "kind": "floor",
+   "twin": 8,
+   "from": 10,
+   "to": 11,
+   "gain_pct": 0.4
+  },
+  {
+   "kind": "floor",
+   "twin": 0,
+   "from": 10,
+   "to": 11,
+   "gain_pct": 0.39
+  },
+  {
+   "kind": "floor",
+   "twin": 9,
+   "from": 10,
+   "to": 11,
+   "gain_pct": 0.39
+  },
+  {
+   "kind": "floor",
+   "twin": 3,
+   "from": 10,
+   "to": 11,
+   "gain_pct": 0.35
+  },
+  {
+   "kind": "floor",
+   "twin": 6,
+   "from": 10,
+   "to": 11,
+   "gain_pct": -62.35
   }
  ],
  "move_gains_error": null,
  "floor_moves": [
   {
+   "twin": 0,
+   "from": 10,
+   "to": 11
+  },
+  {
+   "twin": 1,
+   "from": 10,
+   "to": 11
+  },
+  {
+   "twin": 2,
+   "from": 10,
+   "to": 11
+  },
+  {
+   "twin": 3,
+   "from": 10,
+   "to": 11
+  },
+  {
+   "twin": 4,
+   "from": 10,
+   "to": 11
+  },
+  {
+   "twin": 5,
+   "from": 10,
+   "to": 11
+  },
+  {
+   "twin": 6,
+   "from": 10,
+   "to": 11
+  },
+  {
+   "twin": 7,
+   "from": 10,
+   "to": 11
+  },
+  {
+   "twin": 8,
+   "from": 10,
+   "to": 11
+  },
+  {
+   "twin": 9,
+   "from": 10,
+   "to": 11
+  },
+  {
    "twin": 10,
    "from": 0,
-   "to": 7
+   "to": 11
   }
  ],
  "gear_moves": [
   {
    "twin": 0,
+   "slot": 0,
+   "key": "NjGl1",
+   "name": "Chainmail Gloves",
+   "level": 516,
+   "from": "Leather Gloves"
+  },
+  {
+   "twin": 0,
    "slot": 1,
    "key": "NjTr16",
    "name": "Lotus Flower",
-   "level": 278,
+   "level": 341,
    "from": "Lotus Flower"
   },
   {
    "twin": 0,
    "slot": 2,
-   "key": "NjTr4",
-   "name": "Silk Veil",
-   "level": 677,
-   "from": "Silk Veil"
+   "key": "NjTr17",
+   "name": "Rosaries",
+   "level": 1011,
+   "from": "Rosaries"
+  },
+  {
+   "twin": 1,
+   "slot": 0,
+   "key": "NjGl1",
+   "name": "Chainmail Gloves",
+   "level": 463,
+   "from": "Chainmail Gloves"
   },
   {
    "twin": 1,
@@ -247,17 +470,25 @@
   {
    "twin": 1,
    "slot": 2,
-   "key": "NjTr4",
-   "name": "Silk Veil",
-   "level": 664,
-   "from": "Silk Veil"
+   "key": "NjTr17",
+   "name": "Rosaries",
+   "level": 1015,
+   "from": "Rosaries"
+  },
+  {
+   "twin": 2,
+   "slot": 0,
+   "key": "NjGl2",
+   "name": "Thundergloves",
+   "level": 20,
+   "from": "Chainmail Gloves"
   },
   {
    "twin": 2,
    "slot": 1,
    "key": "NjTr16",
    "name": "Lotus Flower",
-   "level": 335,
+   "level": 323,
    "from": "Lotus Flower"
   },
   {
@@ -265,47 +496,79 @@
    "slot": 2,
    "key": "NjTr17",
    "name": "Rosaries",
-   "level": 73,
-   "from": "Silk Veil"
+   "level": 1079,
+   "from": "Rosaries"
+  },
+  {
+   "twin": 3,
+   "slot": 0,
+   "key": "NjGl0",
+   "name": "Leather Gloves",
+   "level": 462,
+   "from": "Chainmail Gloves"
+  },
+  {
+   "twin": 3,
+   "slot": 1,
+   "key": "NjTr16",
+   "name": "Lotus Flower",
+   "level": 278,
+   "from": "Lotus Flower"
   },
   {
    "twin": 3,
    "slot": 2,
    "key": "NjTr4",
    "name": "Silk Veil",
-   "level": 493,
-   "from": "Silk Veil"
+   "level": 664,
+   "from": "Rosaries"
+  },
+  {
+   "twin": 4,
+   "slot": 0,
+   "key": "NjGl1",
+   "name": "Chainmail Gloves",
+   "level": 519,
+   "from": "Thundergloves"
   },
   {
    "twin": 4,
    "slot": 1,
-   "key": "NjTr4",
-   "name": "Silk Veil",
-   "level": 488,
+   "key": "NjTr16",
+   "name": "Lotus Flower",
+   "level": 335,
    "from": "Lotus Flower"
   },
   {
    "twin": 4,
    "slot": 2,
-   "key": "NjTr4",
-   "name": "Silk Veil",
-   "level": 488,
+   "key": "NjTr17",
+   "name": "Rosaries",
+   "level": 1131,
    "from": "Rosaries"
+  },
+  {
+   "twin": 5,
+   "slot": 0,
+   "key": "NjGl0",
+   "name": "Leather Gloves",
+   "level": 465,
+   "from": "Thundergloves"
   },
   {
    "twin": 5,
    "slot": 1,
    "key": "NjTr16",
    "name": "Lotus Flower",
-   "level": 319,
+   "level": 343,
    "from": "Lotus Flower"
   },
   {
    "twin": 5,
    "slot": 2,
-   "key": "NjTr4",
-   "name": "Silk Veil",
-   "level": 648,
+   "key": "NjTr17",
+   "name": "Rosaries",
+   "level": 1092,
    "from": "Rosaries"
   },
   {
@@ -313,8 +576,8 @@
    "slot": 0,
    "key": "NjGl2",
    "name": "Thundergloves",
-   "level": 20,
-   "from": "Ignited Nunchaku"
+   "level": 562,
+   "from": "Chainmail Gloves"
   },
   {
    "twin": 6,
@@ -326,19 +589,35 @@
   },
   {
    "twin": 7,
+   "slot": 0,
+   "key": "NjGl0",
+   "name": "Leather Gloves",
+   "level": 516,
+   "from": "Leather Gloves"
+  },
+  {
+   "twin": 7,
    "slot": 1,
    "key": "NjTr16",
    "name": "Lotus Flower",
-   "level": 286,
+   "level": 319,
    "from": "Lotus Flower"
   },
   {
    "twin": 7,
    "slot": 2,
-   "key": "NjTr4",
-   "name": "Silk Veil",
-   "level": 429,
-   "from": "Silk Veil"
+   "key": "NjTr17",
+   "name": "Rosaries",
+   "level": 1060,
+   "from": "Rosaries"
+  },
+  {
+   "twin": 8,
+   "slot": 0,
+   "key": "NjGl0",
+   "name": "Leather Gloves",
+   "level": 479,
+   "from": "Leather Gloves"
   },
   {
    "twin": 8,
@@ -351,17 +630,25 @@
   {
    "twin": 8,
    "slot": 2,
-   "key": "NjTr4",
-   "name": "Silk Veil",
-   "level": 463,
-   "from": "Silk Veil"
+   "key": "NjTr17",
+   "name": "Rosaries",
+   "level": 1005,
+   "from": "Rosaries"
+  },
+  {
+   "twin": 9,
+   "slot": 0,
+   "key": "NjGl1",
+   "name": "Chainmail Gloves",
+   "level": 441,
+   "from": "Leather Gloves"
   },
   {
    "twin": 9,
    "slot": 1,
    "key": "NjTr16",
    "name": "Lotus Flower",
-   "level": 323,
+   "level": 299,
    "from": "Lotus Flower"
   },
   {
@@ -369,47 +656,55 @@
    "slot": 2,
    "key": "NjTr17",
    "name": "Rosaries",
-   "level": 71,
-   "from": "Silk Veil"
+   "level": 1127,
+   "from": "Rosaries"
+  },
+  {
+   "twin": 10,
+   "slot": 0,
+   "key": "NjGl0",
+   "name": "Leather Gloves",
+   "level": 527,
+   "from": "Leather Gloves"
   },
   {
    "twin": 10,
    "slot": 1,
    "key": "NjTr16",
    "name": "Lotus Flower",
-   "level": 341,
+   "level": 286,
    "from": "Lotus Flower"
   },
   {
    "twin": 10,
    "slot": 2,
-   "key": "NjTr16",
-   "name": "Lotus Flower",
-   "level": 343,
+   "key": "NjTr17",
+   "name": "Rosaries",
+   "level": 1025,
    "from": "Silk Veil"
   }
  ],
  "saved": {
   "floors": [
-   7,
-   7,
-   7,
-   7,
-   7,
-   7,
-   7,
-   7,
-   7,
-   7,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
    0
   ],
   "slots": [
    {
     "twin": 0,
     "slot": 0,
-    "key": "NjWep7",
-    "name": "Ignited Nunchaku",
-    "level": 556
+    "key": "NjGl0",
+    "name": "Leather Gloves",
+    "level": 527
    },
    {
     "twin": 0,
@@ -421,16 +716,16 @@
    {
     "twin": 0,
     "slot": 2,
-    "key": "NjTr4",
-    "name": "Silk Veil",
-    "level": 429
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1025
    },
    {
     "twin": 1,
     "slot": 0,
-    "key": "NjWep7",
-    "name": "Ignited Nunchaku",
-    "level": 578
+    "key": "NjGl1",
+    "name": "Chainmail Gloves",
+    "level": 516
    },
    {
     "twin": 1,
@@ -442,16 +737,16 @@
    {
     "twin": 1,
     "slot": 2,
-    "key": "NjTr4",
-    "name": "Silk Veil",
-    "level": 493
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1011
    },
    {
     "twin": 2,
     "slot": 0,
-    "key": "NjWep7",
-    "name": "Ignited Nunchaku",
-    "level": 572
+    "key": "NjGl1",
+    "name": "Chainmail Gloves",
+    "level": 463
    },
    {
     "twin": 2,
@@ -463,16 +758,16 @@
    {
     "twin": 2,
     "slot": 2,
-    "key": "NjTr4",
-    "name": "Silk Veil",
-    "level": 664
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1015
    },
    {
     "twin": 3,
     "slot": 0,
-    "key": "NjWep7",
-    "name": "Ignited Nunchaku",
-    "level": 579
+    "key": "NjGl1",
+    "name": "Chainmail Gloves",
+    "level": 441
    },
    {
     "twin": 3,
@@ -484,16 +779,16 @@
    {
     "twin": 3,
     "slot": 2,
-    "key": "NjTr4",
-    "name": "Silk Veil",
-    "level": 488
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1127
    },
    {
     "twin": 4,
     "slot": 0,
-    "key": "NjWep7",
-    "name": "Ignited Nunchaku",
-    "level": 566
+    "key": "NjGl2",
+    "name": "Thundergloves",
+    "level": 20
    },
    {
     "twin": 4,
@@ -507,14 +802,14 @@
     "slot": 2,
     "key": "NjTr17",
     "name": "Rosaries",
-    "level": 71
+    "level": 1079
    },
    {
     "twin": 5,
     "slot": 0,
-    "key": "NjWep7",
-    "name": "Ignited Nunchaku",
-    "level": 573
+    "key": "NjGl2",
+    "name": "Thundergloves",
+    "level": 562
    },
    {
     "twin": 5,
@@ -528,14 +823,14 @@
     "slot": 2,
     "key": "NjTr17",
     "name": "Rosaries",
-    "level": 73
+    "level": 1131
    },
    {
     "twin": 6,
     "slot": 0,
-    "key": "NjWep7",
-    "name": "Ignited Nunchaku",
-    "level": 581
+    "key": "NjGl1",
+    "name": "Chainmail Gloves",
+    "level": 519
    },
    {
     "twin": 6,
@@ -554,9 +849,9 @@
    {
     "twin": 7,
     "slot": 0,
-    "key": "NjWep7",
-    "name": "Ignited Nunchaku",
-    "level": 559
+    "key": "NjGl0",
+    "name": "Leather Gloves",
+    "level": 465
    },
    {
     "twin": 7,
@@ -568,16 +863,16 @@
    {
     "twin": 7,
     "slot": 2,
-    "key": "NjTr4",
-    "name": "Silk Veil",
-    "level": 488
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1092
    },
    {
     "twin": 8,
     "slot": 0,
-    "key": "NjWep7",
-    "name": "Ignited Nunchaku",
-    "level": 565
+    "key": "NjGl0",
+    "name": "Leather Gloves",
+    "level": 516
    },
    {
     "twin": 8,
@@ -589,16 +884,16 @@
    {
     "twin": 8,
     "slot": 2,
-    "key": "NjTr4",
-    "name": "Silk Veil",
-    "level": 648
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1060
    },
    {
     "twin": 9,
     "slot": 0,
-    "key": "NjWep7",
-    "name": "Ignited Nunchaku",
-    "level": 563
+    "key": "NjGl0",
+    "name": "Leather Gloves",
+    "level": 479
    },
    {
     "twin": 9,
@@ -610,16 +905,16 @@
    {
     "twin": 9,
     "slot": 2,
-    "key": "NjTr4",
-    "name": "Silk Veil",
-    "level": 463
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1005
    },
    {
     "twin": 10,
     "slot": 0,
-    "key": "NjWep7",
-    "name": "Ignited Nunchaku",
-    "level": 555
+    "key": "NjGl0",
+    "name": "Leather Gloves",
+    "level": 462
    },
    {
     "twin": 10,
@@ -633,52 +928,52 @@
     "slot": 2,
     "key": "NjTr4",
     "name": "Silk Veil",
-    "level": 677
+    "level": 664
    }
   ]
  },
  "best": {
   "floors": [
-   7,
-   7,
-   7,
-   7,
-   7,
-   7,
-   7,
-   7,
-   7,
-   7,
-   7
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11
   ],
   "slots": [
    {
     "twin": 0,
     "slot": 0,
-    "key": "NjWep7",
-    "name": "Ignited Nunchaku",
-    "level": 556
+    "key": "NjGl1",
+    "name": "Chainmail Gloves",
+    "level": 516
    },
    {
     "twin": 0,
     "slot": 1,
     "key": "NjTr16",
     "name": "Lotus Flower",
-    "level": 278
+    "level": 341
    },
    {
     "twin": 0,
     "slot": 2,
-    "key": "NjTr4",
-    "name": "Silk Veil",
-    "level": 677
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1011
    },
    {
     "twin": 1,
     "slot": 0,
-    "key": "NjWep7",
-    "name": "Ignited Nunchaku",
-    "level": 578
+    "key": "NjGl1",
+    "name": "Chainmail Gloves",
+    "level": 463
    },
    {
     "twin": 1,
@@ -690,100 +985,100 @@
    {
     "twin": 1,
     "slot": 2,
-    "key": "NjTr4",
-    "name": "Silk Veil",
-    "level": 664
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1015
    },
    {
     "twin": 2,
     "slot": 0,
-    "key": "NjWep7",
-    "name": "Ignited Nunchaku",
-    "level": 572
+    "key": "NjGl2",
+    "name": "Thundergloves",
+    "level": 20
    },
    {
     "twin": 2,
     "slot": 1,
     "key": "NjTr16",
     "name": "Lotus Flower",
-    "level": 335
+    "level": 323
    },
    {
     "twin": 2,
     "slot": 2,
     "key": "NjTr17",
     "name": "Rosaries",
-    "level": 73
+    "level": 1079
    },
    {
     "twin": 3,
     "slot": 0,
-    "key": "NjWep7",
-    "name": "Ignited Nunchaku",
-    "level": 579
+    "key": "NjGl0",
+    "name": "Leather Gloves",
+    "level": 462
    },
    {
     "twin": 3,
     "slot": 1,
     "key": "NjTr16",
     "name": "Lotus Flower",
-    "level": 299
+    "level": 278
    },
    {
     "twin": 3,
     "slot": 2,
     "key": "NjTr4",
     "name": "Silk Veil",
-    "level": 493
+    "level": 664
    },
    {
     "twin": 4,
     "slot": 0,
-    "key": "NjWep7",
-    "name": "Ignited Nunchaku",
-    "level": 566
+    "key": "NjGl1",
+    "name": "Chainmail Gloves",
+    "level": 519
    },
    {
     "twin": 4,
     "slot": 1,
-    "key": "NjTr4",
-    "name": "Silk Veil",
-    "level": 488
+    "key": "NjTr16",
+    "name": "Lotus Flower",
+    "level": 335
    },
    {
     "twin": 4,
     "slot": 2,
-    "key": "NjTr4",
-    "name": "Silk Veil",
-    "level": 488
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1131
    },
    {
     "twin": 5,
     "slot": 0,
-    "key": "NjWep7",
-    "name": "Ignited Nunchaku",
-    "level": 573
+    "key": "NjGl0",
+    "name": "Leather Gloves",
+    "level": 465
    },
    {
     "twin": 5,
     "slot": 1,
     "key": "NjTr16",
     "name": "Lotus Flower",
-    "level": 319
+    "level": 343
    },
    {
     "twin": 5,
     "slot": 2,
-    "key": "NjTr4",
-    "name": "Silk Veil",
-    "level": 648
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1092
    },
    {
     "twin": 6,
     "slot": 0,
     "key": "NjGl2",
     "name": "Thundergloves",
-    "level": 20
+    "level": 562
    },
    {
     "twin": 6,
@@ -802,30 +1097,30 @@
    {
     "twin": 7,
     "slot": 0,
-    "key": "NjWep7",
-    "name": "Ignited Nunchaku",
-    "level": 559
+    "key": "NjGl0",
+    "name": "Leather Gloves",
+    "level": 516
    },
    {
     "twin": 7,
     "slot": 1,
     "key": "NjTr16",
     "name": "Lotus Flower",
-    "level": 286
+    "level": 319
    },
    {
     "twin": 7,
     "slot": 2,
-    "key": "NjTr4",
-    "name": "Silk Veil",
-    "level": 429
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1060
    },
    {
     "twin": 8,
     "slot": 0,
-    "key": "NjWep7",
-    "name": "Ignited Nunchaku",
-    "level": 565
+    "key": "NjGl0",
+    "name": "Leather Gloves",
+    "level": 479
    },
    {
     "twin": 8,
@@ -837,141 +1132,141 @@
    {
     "twin": 8,
     "slot": 2,
-    "key": "NjTr4",
-    "name": "Silk Veil",
-    "level": 463
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1005
    },
    {
     "twin": 9,
     "slot": 0,
-    "key": "NjWep7",
-    "name": "Ignited Nunchaku",
-    "level": 563
+    "key": "NjGl1",
+    "name": "Chainmail Gloves",
+    "level": 441
    },
    {
     "twin": 9,
     "slot": 1,
     "key": "NjTr16",
     "name": "Lotus Flower",
-    "level": 323
+    "level": 299
    },
    {
     "twin": 9,
     "slot": 2,
     "key": "NjTr17",
     "name": "Rosaries",
-    "level": 71
+    "level": 1127
    },
    {
     "twin": 10,
     "slot": 0,
-    "key": "NjWep7",
-    "name": "Ignited Nunchaku",
-    "level": 555
+    "key": "NjGl0",
+    "name": "Leather Gloves",
+    "level": 527
    },
    {
     "twin": 10,
     "slot": 1,
     "key": "NjTr16",
     "name": "Lotus Flower",
-    "level": 341
+    "level": 286
    },
    {
     "twin": 10,
     "slot": 2,
-    "key": "NjTr16",
-    "name": "Lotus Flower",
-    "level": 343
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1025
    }
   ],
   "twins": [
    {
     "idx": 0,
-    "floor": 7,
-    "mode": "door",
+    "floor": 11,
+    "mode": "normal",
     "hitChance": 1,
-    "hitsPerHour": 8.11861,
-    "expRecipient": null
+    "hitsPerHour": 8.84311,
+    "expRecipient": 0
    },
    {
     "idx": 1,
-    "floor": 7,
-    "mode": "door",
+    "floor": 11,
+    "mode": "normal",
     "hitChance": 1,
-    "hitsPerHour": 8.11861,
-    "expRecipient": null
+    "hitsPerHour": 8.83913,
+    "expRecipient": 1
    },
    {
     "idx": 2,
-    "floor": 7,
-    "mode": "door",
+    "floor": 11,
+    "mode": "normal",
     "hitChance": 1,
-    "hitsPerHour": 8.11861,
-    "expRecipient": null
+    "hitsPerHour": 8.68088,
+    "expRecipient": 2
    },
    {
     "idx": 3,
-    "floor": 7,
-    "mode": "door",
+    "floor": 11,
+    "mode": "normal",
     "hitChance": 1,
-    "hitsPerHour": 8.11861,
-    "expRecipient": null
+    "hitsPerHour": 8.651,
+    "expRecipient": 3
    },
    {
     "idx": 4,
-    "floor": 7,
-    "mode": "door",
+    "floor": 11,
+    "mode": "normal",
     "hitChance": 1,
-    "hitsPerHour": 8.11861,
-    "expRecipient": null
+    "hitsPerHour": 8.84331,
+    "expRecipient": 4
    },
    {
     "idx": 5,
-    "floor": 7,
-    "mode": "door",
+    "floor": 11,
+    "mode": "normal",
     "hitChance": 1,
-    "hitsPerHour": 8.11861,
-    "expRecipient": null
+    "hitsPerHour": 8.65118,
+    "expRecipient": 5
    },
    {
     "idx": 6,
-    "floor": 7,
+    "floor": 11,
     "mode": "normal",
     "hitChance": 1,
-    "hitsPerHour": 8.61861,
+    "hitsPerHour": 9.13104,
     "expRecipient": 6
    },
    {
     "idx": 7,
-    "floor": 7,
-    "mode": "door",
+    "floor": 11,
+    "mode": "normal",
     "hitChance": 1,
-    "hitsPerHour": 8.11861,
-    "expRecipient": null
+    "hitsPerHour": 8.6539,
+    "expRecipient": 7
    },
    {
     "idx": 8,
-    "floor": 7,
-    "mode": "door",
+    "floor": 11,
+    "mode": "normal",
     "hitChance": 1,
-    "hitsPerHour": 8.11861,
-    "expRecipient": null
+    "hitsPerHour": 8.65198,
+    "expRecipient": 8
    },
    {
     "idx": 9,
-    "floor": 7,
-    "mode": "door",
+    "floor": 11,
+    "mode": "normal",
     "hitChance": 1,
-    "hitsPerHour": 8.11861,
-    "expRecipient": null
+    "hitsPerHour": 8.83722,
+    "expRecipient": 9
    },
    {
     "idx": 10,
-    "floor": 7,
-    "mode": "door",
-    "hitChance": 0.958441,
-    "hitsPerHour": 7.65497,
-    "expRecipient": null
+    "floor": 11,
+    "mode": "normal",
+    "hitChance": 1,
+    "hitsPerHour": 8.65442,
+    "expRecipient": 10
    }
   ]
  }
