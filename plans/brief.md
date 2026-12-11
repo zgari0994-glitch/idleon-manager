@@ -1,8 +1,8 @@
-# Brief, save 20261211T0037 (0.1 h old at build)
+# Brief, save 20261211T0037 (0.4 h old at build)
 
 Main goal: Spelunking: lore boss 7/10 in cave 7 (boss at depth 70; cave 7 not entered yet; next unbroken object there needs POW 2,000,000,000,000,000,000,000 (you… (score 54, my read: scorer top need)
 Next needs: Compass 42, Bubbles 41, Sigils 41
-Timers: Defecaus up; Baba up
+Timers: Defecaus up; Baba back Fri 5:57 PM ET
 
 ## Global (75): anyone, on whoever you're on, by world
 - **W1** (6): G.01 Statue turn-ins (farmed by others): push Level 31… | G.02 Statues: ES (Box, Seesaw): no plan for this one y… | G.03 Statues: DK crystals: no plan for this one yet | G.04 Cards: lever on Autistopher: Stamps - Card Stamp:… | G.05 Stamps: raise the max level on Ladle, Bugsack, Ba… | G.06 Stamps by group (Combat / Skills / Misc)
@@ -19,9 +19,9 @@ Timers: Defecaus up; Baba up
 - Zemo (17 lines): Kill the daily Boops wave in Meel's Crypt (one wave a… | Grimoire + Wraith Form (bones): push Total Grimoire Up… | Death Note: lowest mob per world (Zemo bursts small ki… || Park AFK: W7 Spelunking cave 2 (Decaying Crevasse)
 - Cat (15 lines): Tesseract: push Total Tesseract Upgrades to 4000 (now… | Tesseract: tachyon per map + Toolbox upgrade optimizer… || Park AFK: W7 Spelunking cave 2 (Decaying Crevasse)
 - Ticles (11 lines): Ready to claim (18): do these before AFK | Buy the missing bag Loot Luggage: 1 slots (Vendor) || Park AFK: W7 Spelunking cave 2 (Decaying Crevasse)
-- Tastic (15 lines): Weekly boss: stored rotation is stale (fetched 2026-11… || Park AFK: W7 Spelunking cave 4 (One Way Opening)
+- Tastic (15 lines): Do the weekly boss today: SWR Containment (2026-12-10… || Park AFK: W7 Spelunking cave 4 (One Way Opening)
 - Bish (14 lines): Active play setup: autistabish- Kill 1M Crabcakes for… || Park AFK: W7 Spelunking cave 3 (Buried Church)
-- Tacular (16 lines): Compass: kill Cheezer Deluxe next (Niagrilled Falls) | Compass: Elemental Path's next level costs 13.6B stard… || Park AFK: Fighting AFK (no candy) on a Stardust map, your pick (per-map AFK dust rates aren't in the data)
+- Tacular (16 lines): Compass: kill Cheezer Deluxe next (Niagrilled Falls) | Compass: Elemental Path's next level costs 13.6B stard… || Park AFK: W6 Yolkrock Basin (Royal Egg), Fighting AFK, no candy. Use Aethermoons while standing here
 - Totle (18 lines): Buy the Bone Joe Pickle from the W2 town shop (daily r… | Spend the unspent super talent point (7 unspent) | Unblocks other characters (do these first): autisticle… || Park AFK: W7 Spelunking cave 3 (Buried Church)
 - Matic (16 lines): Active play setup: autistomatic- Kill 1M Crabcakes for… || Park AFK: W7 Spelunking cave 4 (One Way Opening)
 - Naut (10 lines): Active play setup: autistronaut- Kill 1M Crabcakes for… || Park AFK: W7 Spelunking cave 2 (Decaying Crevasse)
