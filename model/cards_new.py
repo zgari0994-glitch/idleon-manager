@@ -137,7 +137,7 @@ def render(b):
                      + '</ol></section>')
     parts.append(f'<div id="Plan">{plan_block(b)}</div>')
     return (f'<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<title>IdleOn cards (new)</title><link rel="manifest" href="/manifest-new.webmanifest"><link rel="apple-touch-icon" href="/icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><style>{CSS}</style></head><body><header><b>IdleOn cards</b> '
+            f'<title>IdleOn cards (new)</title><link rel="manifest" href="/manifest-new.webmanifest"><link rel="apple-touch-icon" href="/icon-180.png"><style>{CSS}</style></head><body><header><b>IdleOn cards</b> '
             f'<span class="s">save {E(b.get("snapshot"))}, {age} at build. Main goal: {E((b.get("main_goal") or {}).get("section", "none"))}</span>'
             f'<nav><a href="/zack.html" style="color:#fc6;border-color:#664">Pull</a>{nav}</nav></header>'
             + (f'<div class="card age"><b>Optimizers failed on save {E(b["failed"]["save"])}:</b> {E(", ".join(b["failed"]["systems"]))}. '
