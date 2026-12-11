@@ -348,3 +348,12 @@ levers.py match adds notes (bubble cauldron+index), label-checked parent path, e
 - brain.py timing_line(): before-claim reminders are checks, not standing lines (Zack T133 memory: no rules that just say check). Shrines: any account.shrines placed False -> named. Ballot: KPK_VOTE=5 (Toolbox voteBallot bonuses[5], VoteBon5 'x Kill per Kill'); serverVars.voteCategories[0] = running bonus, [1:] = ballot, votePercent aligned to [1:] (Toolbox voteBallot.ts); hours left = (604800 - (GlobalTime + 197860) % 604800)/3600 (Toolbox vote-ballot.jsx). Shown only if KPK on ballot, leading, <=24h left. Carried serverVars -> 'check in game' line. Any read error -> 'couldn't check' line, never silent.
 - adapt_coralkid: claim_point_gain_pct None crashed brain.py; now 'claim point gain not in results'.
 - Save 0037: both reminders hidden. Synthetic test (KPK leading, 18h left) shows the line.
+
+
+## T135 (2026-12-10) queue 65 research (no code)
+- Critter vials (Toolbox alchemy vials with a Critter itemReq; max 13): Crab Juice 13 and Bloat Draft 13 maxed. Not maxed: Poison Tincture 6 (Critter1A shiny Poison Froge, 67,446 held), Bubonic Burp 12 (Mousey 119.4M), Bunny Brew 8 (Bunny 377.7k), Goosey Glug 8 (Honker 39.8k), Turtle Tisane 12 (Tuttle 647.9M). Save 20261211T0037.
+- Vial cost table: Toolbox parsers/world-2/alchemy.ts:1070 vialCostsArray = [0,100,1E3,2500,1E4,5E4,1E5,5E5,1000001,5E6,25E6,1E8,1E9,5E10]. Not used in parsers/ or components/ of the shallow checkout, so whether index = current level or next level is unconfirmed. Must be confirmed (game source or a vial in game) before any "need N more" line; until then DataMissing per 2.14.
+- Shiny critters already feed a vial (Poison Tincture uses shiny Froge), so "shinies last" has one vial exception to place by need, not order.
+- Current traps: all 11 on Tuttle Royal 40h except Tachio (Froge). Totle's saved box is Prehistoric Traps but corgan traps.json options list Royal only (11 options per char = 1 per critter): check his trapping.js box pick before trusting Totle's rates.
+- To remove: brain.py adapt_traps (per-character collect lines; W3 automation collects, A: Zack T132). Old cards2.trap_line + plans/trapping.md (11-20 plan) are old-page only.
+- Ballot: trapping/shiny vote bonus index not found yet; Toolbox parsers/world-2/voteBallot.ts builds bonuses from game data (icon VoteBon{index}); read lines 60-160 next.
