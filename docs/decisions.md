@@ -371,3 +371,8 @@ levers.py match adds notes (bubble cauldron+index), label-checked parent path, e
 - Runner 64efa57 run-traps.mjs: by_critter table per character (best box set per critter x box duration by critters/hr), compact rows [hours, box type, critters/hr, exp/hr, shiny/hr]. Fixes the T135 gap (40h rates were Froge-only). Rerun traps only on 0037 (no pull), run 48694742866 green.
 - 0037 sample, 40h Royal Tuttle per trap-hour: ~150k-450k critters/hr (Tacular 451k, Ticles 359k), shiny ~0.0066/hr on most, Tacular ~3/hr, Tachio ~0.16/hr. Per-trap rates: multiply by traps placed (note in file).
 - Open: 20-min rows give shiny_expected 1 per trap for Critter1-7 (3/hr), far above 40h rates; likely a floor in his rareExpected for short traps (my read). Confirm before using short-trap shiny rates.
+
+## T137 (2026-12-10) queue 65 build, part 1
+- model/trapplan.py: critter vial gaps (VIAL_COST[L], T135) x account trap count x traps.json by_critter rates; a trap pays only at box end, so lines are whole boxes ("put N traps on X") or hours in whole boxes; shiny vials tier 3. Order: vials (non-shiny first, then by time), trapping level to Royal (48), shinies note. brain.adapt_traps returns these on Tacular; per-character collect lines removed (A: Zack T132).
+- Shiny cap confirmed in corgan js/stats/systems/w3/trapping.js trappingCollection: rareChance = min(1, chance), rareExpected = rareChance x rareQuantity. His traps all hit the cap, so shinies scale with collections/hr, not box length.
+- Live 0037: Bunny 622k short (1 trap, one 40h box), Honker 960k (1 trap), Mousey 881M (17 traps), Tuttle 352M (40 traps), shiny Froge 32.6k (45 days at 40h, ~9h with 20-min boxes re-placed by hand).

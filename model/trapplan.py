@@ -1,0 +1,165 @@
+"""Trapping plan (queue 65, A: Zack T132 "I approve the plan"). All lines go on Tacular's card: he sets every character's
+traps from the W3 tab. No 'collect traps' lines (W3 automation collects, A: Zack T132).
+
+Inputs: results/corgan/traps.json by_critter (corgan trapping.js, best box per critter x duration, rates per ONE trap)
++ live vial levels and critter counts from the parsed save (model/data.py).
+
+Vial cost (confirmed T135, Toolbox vials.jsx): level L -> L+1 costs VIAL_COST[L] of the vial's critter.
+Shinies (confirmed T137, corgan trapping.js trappingCollection): shiny chance per trap is capped at 1 (Math.min(1, chance)),
+times rareQuantity. On this account every trap already hits the cap, so a trap gives ~1 shiny per collection whatever its
+length: shiny/hr comes from collecting more often, not from longer boxes. The 20-min row's 3/hr is real, not a rounding bug.
+
+Order (approved): non-shiny critter vial gaps first, then trapping level to the best trap quality, then shinies.
+Within vials: ranked by hours to the next level at the account's live trap count (Zack T135: weigh time, not only value).
+Not built yet (still queue 65): bubble / refinery / craft critter sinks, ballot shiny-week flag.
+"""
+import json
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+VIAL_COST = [0, 100, 1e3, 2500, 1e4, 5e4, 1e5, 5e5, 1000001, 5e6, 25e6, 1e8, 1e9, 5e10]
+VIAL_MAX = 13
+ROYAL_LEVEL = 48       # Royal Traps = best placeable trap type (Toolbox shared-data traps 0-6); trapping level to equip
+OWNER = 'Tacular'
+
+
+def _rnd(n):
+    n = float(n)
+    for div, s in ((1e9, 'B'), (1e6, 'M'), (1e3, 'k')):
+        if abs(n) >= div: return f"{n / div:.3g}{s}"
+    return f"{n:.0f}"
+
+
+def _dur(h):
+    if h is None: return '?'
+    if h >= 24 * 365: return f"{h / 24 / 365:.1f} years"
+    if h >= 48: return f"{h / 24:.0f} days"
+    if h >= 1: return f"{h:.0f}h"
+    return f"{h * 60:.0f} min"
+
+
+def _box(h):
+    return f"{h * 60:.0f}-min" if h < 1 else f"{h:g}h"
+
+
+def plan(d=None, traps=None):
+    """Returns {'lines': [...], 'missing': [...], 'notes': [...]}; each line = dict(text, why, tier, kind)."""
+    from model import data as _data
+    d = d or _data.load()
+    traps = traps or json.loads((ROOT / 'results/corgan/traps.json').read_text())
+    chars = [c for c in traps.get('chars') or [] if not c.get('error')]
+    missing = [] if chars else ['traps']
+    lines, notes = [], []
+
+    names = {}
+    for c in chars:
+        for o in c.get('options') or []: names[o['key']] = o['critter']
+
+    # traps each character has out now, and the box length he mostly uses (= set-and-forget length)
+    placed = {c['name']: len(c.get('saved_traps') or []) for c in chars}
+    lens = Counter(t.get('box_hours') for c in chars for t in c.get('saved_traps') or [] if t.get('box_hours'))
+    usual = lens.most_common(1)[0][0] if lens else 40
+
+    def row(c, key, hours):
+        rows = (c.get('by_critter') or {}).get(key) or []
+        return next((r for r in rows if abs(r[0] - hours) < 0.02), None)
+
+    def acct_rate(key, hours, col):
+        tot, who = 0.0, []
+        for c in chars:
+            r = row(c, key, hours)
+            if r and r[col] and placed.get(c['name']):
+                tot += r[col] * placed[c['name']]; who.append(c['name'])
+        return tot, who
+
+    def fastest(key, col):
+        hs = sorted({r[0] for c in chars for r in (c.get('by_critter') or {}).get(key) or []})
+        best = max(((acct_rate(key, h, col)[0], h) for h in hs), default=(0, None))
+        return best
+
+    # ---- 1. critter vial gaps ----
+    try:
+        vials = d.get('account.alchemy.vials')
+    except Exception as e:
+        vials = []; missing.append(f'vials: {e}')
+    gaps = []
+    for v in vials:
+        req = ((v.get('itemReq') or [{}])[0]).get('rawName') or ''
+        lv = v.get('level') or 0
+        if not req.startswith('Critter') or lv >= VIAL_MAX or lv <= 0: continue
+        shiny = req.endswith('A')
+        key = req[:-1] if shiny else req
+        need = VIAL_COST[lv]
+        have = d.item_count(req)
+        short = max(0, need - have)
+        col = 4 if shiny else 2
+        r_usual, _ = acct_rate(key, usual, col)
+        r_fast, h_fast = fastest(key, col)
+        crit = ('shiny ' if shiny else '') + names.get(key, key)
+        vname = (v.get('name') or '').replace('_', ' ').title()
+        gaps.append(dict(vial=vname, lv=lv, crit=crit, key=key, shiny=shiny, need=need, have=have, short=short,
+                         h_usual=(short / r_usual) if r_usual else None, h_fast=(short / r_fast) if r_fast else None,
+                         fast_box=h_fast))
+    ready = [g for g in gaps if g['short'] == 0]
+    for g in ready:
+        lines.append(dict(kind='vial', tier=1,
+                          text=f"Level {g['vial']} {g['lv']} -> {g['lv'] + 1} now (W2 alchemy)",
+                          why=f"you hold {_rnd(g['have'])} {g['crit']}, it needs {_rnd(g['need'])}"))
+    todo = sorted((g for g in gaps if g['short'] > 0), key=lambda g: (g['shiny'], g['h_usual'] or 9e99))
+    for g in todo:
+        if g['h_usual'] is None:
+            notes.append(f"{g['vial']}: no trap rate for {g['crit']} in traps.json"); continue
+        fast = (f"; {_box(g['fast_box'])} boxes on every trap: {_dur(g['h_fast'])}"
+                if g['fast_box'] and g['fast_box'] != usual and g['h_fast'] and g['h_fast'] < g['h_usual'] * 0.8 else '')
+        # a trap pays only when its box ends: whole boxes, never less than one box length
+        n_all = sum(placed.values())
+        per_box = (g['short'] / g['h_usual']) * usual / n_all  # one trap, one box
+        boxes = -(-g['short'] // (per_box * n_all))
+        if boxes <= 1:
+            nt = int(-(-g['short'] // per_box))
+            text = f"Put {nt} trap{'s' * (nt > 1)} on {g['crit']} ({_box(usual)}) for {g['vial']} {g['lv']} -> {g['lv'] + 1}"
+            why = f"needs {_rnd(g['short'])} more, one {_box(usual)} box of {nt} covers it"
+            tier = 2
+        else:
+            hrs = boxes * usual
+            if g['fast_box'] and g['fast_box'] < usual and g['h_fast']:
+                fb = g['fast_box']; hf = max(fb, -(-g['h_fast'] // fb) * fb)
+                fast = f"; {_box(fb)} boxes: {_dur(hf)} (re-placed by hand)" if hf < hrs * 0.8 else ''
+            else:
+                fast = ''
+            text = f"Traps for {g['vial']} {g['lv']} -> {g['lv'] + 1}: {_rnd(g['short'])} more {g['crit']}"
+            why = f"all {n_all} traps on it at {_box(usual)}: {_dur(hrs)}{fast}"
+            tier = 3 if g['shiny'] or hrs > 24 * 90 else 2
+        lines.append(dict(kind='vial', tier=tier, text=text, why=why))
+
+    # ---- 2. trapping level to the best trap quality ----
+    low = [c for c in chars if (c.get('trapping_level') or 0) < ROYAL_LEVEL]
+    for c in low:
+        lines.append(dict(kind='level', tier=2,
+                          text=f"{c['name']}: EXP traps until trapping {ROYAL_LEVEL} (now {c['trapping_level']})",
+                          why="Royal Traps unlock there, the best critter box"))
+    # EXP-only traps on a character already past the bar -> switch line
+    for c in chars:
+        st = c.get('saved_traps') or []
+        if (c.get('trapping_level') or 0) >= ROYAL_LEVEL and st and all(not t.get('key') or t.get('critters') == 0
+                                                                       or t.get('exp_only') for t in st):
+            lines.append(dict(kind='switch', tier=2,
+                              text=f"{c['name']}: switch EXP-only traps to critter traps",
+                              why=f"trapping {c['trapping_level']} is past Royal Traps ({ROYAL_LEVEL}), EXP traps add no critters"))
+
+    # ---- 3. shinies: what drives the rate ----
+    notes.append("Shinies: every trap already hits the shiny cap (1 per collection), so shiny/hr = collections/hr; "
+                 "short boxes win for shinies, long boxes for critters")
+    return dict(lines=lines, missing=missing, notes=notes, usual_box=usual, placed=placed,
+                save_utc=traps.get('save_utc'), snapshot=traps.get('snapshot'))
+
+
+if __name__ == '__main__':
+    import sys
+    sys.path.insert(0, str(ROOT))
+    p = plan()
+    print('usual box', p['usual_box'], 'placed', p['placed'])
+    for l in p['lines']: print(f"[t{l['tier']} {l['kind']}] {l['text']} | {l['why']}")
+    for n in p['notes']: print('note:', n)
+    print('missing', p['missing'])

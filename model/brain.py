@@ -782,32 +782,18 @@ def adapt_pickle(latest_utc):
 
 
 def adapt_traps(latest_utc):
-    """traps.json (T128). Per character (each places its own traps). A trap is collectable once its saved hours_left has
-    run out by the latest save (save_utc + hours_left <= latest save; my read: assumes not collected in between, so the
-    line says 'if not already'). Then collect + re-place = tier 2. corgan's run is raw with no objective pick (2.5), so
-    the why names his #1 for both EXP/hr and critters/hr and no placement is chosen. Nothing ready = no line."""
+    """Trapping plan (queue 65, T137): model/trapplan.py. Every line on Tacular (he sets all 11 characters' traps from the
+    W3 tab, A: Zack T132). No collect lines (W3 automation collects, A: Zack T132)."""
     d = load('traps')
     if not d: return [], ['traps']
-    out = []
     try:
-        sv = datetime.fromisoformat(d['save_utc'].replace('Z', '+00:00'))
-        lt = datetime.fromisoformat(latest_utc.replace('Z', '+00:00'))
-    except Exception:
-        return [], []
-    for c in d.get('chars') or []:
-        if c.get('error'): continue
-        tr = c.get('saved_traps') or []
-        ready = [t for t in tr if t.get('ready') or (t.get('hours_left') is not None and
-                 (lt - sv).total_seconds() / 3600 >= t['hours_left'])]
-        if not ready: continue
-        be = ((c.get('best') or {}).get('exp_per_hr') or [None])[0] or {}
-        bc = ((c.get('best') or {}).get('critters_per_hr') or [None])[0] or {}
-        hrs = lambda h: f"{h * 60:.0f}m" if (h or 0) < 1 else f"{h:g}h"
-        out.append(act(FULL.get(c['name'], c['name']), 'Traps',
-                       f"Traps: collect {len(ready)} of {len(tr)} and re-place (if not already)",
-                       f"timers ran out by this pull (timers from the {d['snapshot']} save)",
-                       2, 0, 'traps.json', d['save_utc']))
-    return out, []
+        from model import trapplan
+        p = trapplan.plan(traps=d)
+    except Exception as e:
+        return [], [f'trapplan: {e}']
+    who = FULL.get('Tacular', 'Tacular')
+    out = [act(who, 'Traps', l['text'], l['why'], l['tier'], 0, 'traps.json', d['save_utc']) for l in p['lines']]
+    return out, p['missing']
 
 
 def adapt_deathnote(latest_utc):
