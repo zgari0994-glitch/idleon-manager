@@ -1,7 +1,7 @@
 # Layer 2 brain v1, save 20261211T0037
 Main goal: Spelunking (its next 4 caves unlock things other systems are waiting on (Teal Summoning, +30 meal levels, Ethereal Sigils))
 Active goals: none
-Not read yet (adapters to build): statengine (on demand), cooking yellow points (goal pick = Zack)
+Not read yet (adapters to build): statengine (on demand), cooking yellow points (goal pick = Zack), trapplan: No module named 'model'
 
 ## Main-goal chain: Spelunking
 - how: All characters on the final cavern (after the Pit of Pages fix) [Pulse 2026-11-01 7EkdEAkWYng 00:05:39]
