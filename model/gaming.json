@@ -3,33 +3,28 @@
   20,
   20
  ],
- "bits": "9.7168482184707507e+63",
+ "bits": 1.986917399365848e+64,
  "since": [
   [
    "Dirty Shovel",
-   "32h"
+   "16h"
   ],
   [
    "Autumn Squirrel",
-   "32h"
+   "2d"
   ]
  ],
- "acorns": 67,
+ "acorns": 101,
  "shop": [],
  "snail": [
   17,
   30,
-  10,
-  0.5043969408405026,
-  0.1761941310046847
+  42,
+  0.6484168330986603,
+  0.11881748047398683
  ],
- "superbits_owned": 36,
+ "superbits_owned": 37,
  "superbits_next": [
-  [
-   "Colourful Luck",
-   6e+64,
-   "+1% Palette Luck per Total Colour LVs.        Total Bonus: +{% Luck"
-  ],
   [
    "Lucky Snail",
    6e+65,
@@ -44,6 +39,11 @@
    "MSA Research",
    1e+68,
    "MSA now gives +0.3% Research EXP per 10 Waves over 300"
+  ],
+  [
+   "Prayers Begone",
+   2e+69,
+   "If no Prayers equipped, get 2/5th bonus of all prayers, and no curses"
   ]
  ],
  "ar": [
@@ -57,7 +57,7 @@
   {
    "group": "Snail Ranks",
    "tab": "General",
-   "label": "Envelopes owned: 15",
+   "label": "Envelopes owned: 0",
    "cur": "",
    "goal": "",
    "completed": true
@@ -82,22 +82,21 @@
    "group": "Snail Ranks",
    "tab": "Current Rank 17 Info",
    "label": "Step 2: Choose a safety level. 90.0% safety = 12 unspent mail",
-   "cur": "",
-   "goal": "\u2714",
-   "completed": true
+   "cur": "0",
+   "goal": "12"
   },
   {
    "group": "Snail Ranks",
    "tab": "Current Rank 17 Info",
    "label": "Step 2: Choose a safety level. 95.0% safety = 18 unspent mail",
-   "cur": "15",
+   "cur": "0",
    "goal": "18"
   },
   {
    "group": "Snail Ranks",
    "tab": "Current Rank 17 Info",
    "label": "Step 2: Choose a safety level. 99.0% safety = 33 unspent mail",
-   "cur": "15",
+   "cur": "0",
    "goal": "33"
   },
   {
@@ -230,5 +229,5 @@
    "res": "snail-envelope"
   }
  ],
- "snapshot": "20261208T1509"
+ "snapshot": "20261211T0037"
 }

@@ -1,33 +1,9 @@
 {
- "snapshot": "20261208T1509",
+ "snapshot": "20261211T0037",
  "cap": 150,
  "cap_parts": {},
  "cap_missing": [],
  "meals_open": [
-  {
-   "name": "Tasty Treat",
-   "lv": 75,
-   "bonus": "+{% Polymer Refinery Spd",
-   "next_h": null,
-   "next": null,
-   "ladles": null,
-   "short": 6.465964900829189e+55,
-   "work": 6.465964900829189e+116,
-   "cost": 6.465964905329981e+55,
-   "walled": false
-  },
-  {
-   "name": "Divorce Cake",
-   "lv": 76,
-   "bonus": "+{% Mine Currency gain",
-   "next_h": null,
-   "next": null,
-   "ladles": null,
-   "short": 7.052993092052135e+56,
-   "work": 7.052993092052135e+122,
-   "cost": 7.052993092052143e+56,
-   "walled": false
-  },
   {
    "name": "Cookies",
    "lv": 77,
@@ -35,9 +11,21 @@
    "next_h": null,
    "next": null,
    "ladles": null,
-   "short": 7.265337587551531e+57,
-   "work": 6.458013274822806e+111,
+   "short": 0,
+   "work": 0.0,
    "cost": 7.786660818823786e+57,
+   "walled": false
+  },
+  {
+   "name": "Tasty Treat",
+   "lv": 78,
+   "bonus": "+{% Polymer Refinery Spd",
+   "next_h": null,
+   "next": null,
+   "ladles": null,
+   "short": 0,
+   "work": 0.0,
+   "cost": 8.699753909411485e+58,
    "walled": false
   },
   {
@@ -47,9 +35,21 @@
    "next_h": null,
    "next": null,
    "ladles": null,
-   "short": 8.699753909411478e+58,
-   "work": 8.699753909411478e+122,
+   "short": 0,
+   "work": 0.0,
    "cost": 8.699753909411485e+58,
+   "walled": false
+  },
+  {
+   "name": "Divorce Cake",
+   "lv": 79,
+   "bonus": "+{% Mine Currency gain",
+   "next_h": null,
+   "next": null,
+   "ladles": null,
+   "short": 0,
+   "work": 0.0,
+   "cost": 9.835175617492828e+59,
    "walled": false
   },
   {
@@ -59,8 +59,8 @@
    "next_h": null,
    "next": null,
    "ladles": null,
-   "short": 3.1016911407611176e+66,
-   "work": 3.1016911407611173e+125,
+   "short": 0,
+   "work": 0.0,
    "cost": 3.1944520975631316e+67,
    "walled": false
   },
@@ -71,8 +71,8 @@
    "next_h": null,
    "next": null,
    "ladles": null,
-   "short": 4.140096603932554e+78,
-   "work": 2.070048301966277e+127,
+   "short": 0,
+   "work": 0.0,
    "cost": 4.272051212309026e+78,
    "walled": false
   },
@@ -83,8 +83,8 @@
    "next_h": null,
    "next": null,
    "ladles": null,
-   "short": 6.722425839523804e+82,
-   "work": 1.680606459880951e+126,
+   "short": 0,
+   "work": 0.0,
    "cost": 1.5941435277363114e+83,
    "walled": false
   },
@@ -903,17 +903,17 @@
    "speed": [
     419,
     null,
-    3948.331276636326
+    3688.8254873375204
    ],
    "fire": [
     433,
     null,
-    5418.643171486848
+    5062.4760122526195
    ],
    "luck": [
     333,
     null,
-    546.0095096387529
+    510.17944799399515
    ],
    "speed_ok": true
   },
@@ -926,17 +926,17 @@
    "speed": [
     411,
     null,
-    3292.9906286943033
+    3076.5683001403236
    ],
    "fire": [
     423,
     null,
-    4322.667130918042
+    4038.551721974898
    ],
    "luck": [
     160,
     null,
-    8.115943779745132
+    7.64812679714258
    ],
    "speed_ok": true
   },
@@ -949,40 +949,40 @@
    "speed": [
     387,
     null,
-    1904.9315012993352
+    1779.7630742306626
    ],
    "fire": [
     404,
     null,
-    2809.1440278611594
+    2624.5307837870982
    ],
    "luck": [
     168,
     null,
-    9.877359232799673
+    9.293743125321656
    ],
    "speed_ok": true
   },
   {
    "k": 4,
    "meal": "Tasty Treat",
-   "meal_lv": 75,
+   "meal_lv": 78,
    "spice": "Beach Docks",
    "rate": null,
    "speed": [
     378,
     null,
-    1550.0798624274082
+    1448.240122052573
    ],
    "fire": [
     392,
     null,
-    2136.41741085987
+    1996.0306173906838
    ],
    "luck": [
-    36,
+    38,
     null,
-    1.0991920466306144
+    1.1030157873297741
    ],
    "speed_ok": true
   },
@@ -995,17 +995,17 @@
    "speed": [
     367,
     null,
-    1202.9315788023125
+    1123.9140904839662
    ],
    "fire": [
     379,
     null,
-    1585.6281047709876
+    1481.4513488175114
    ],
    "luck": [
     106,
     null,
-    2.4133619513532234
+    2.3204445894581855
    ],
    "speed_ok": true
   },
@@ -1018,17 +1018,17 @@
    "speed": [
     359,
     null,
-    999.9036740570544
+    934.2336635606094
    ],
    "fire": [
     369,
     null,
-    1259.7151500225857
+    1176.964591324274
    ],
    "luck": [
     75,
     null,
-    1.4656538010235018
+    1.435040749139606
    ],
    "speed_ok": true
   },
@@ -1041,63 +1041,63 @@
    "speed": [
     340,
     null,
-    643.246880051591
+    601.024230911662
    ],
    "fire": [
     352,
     null,
-    850.4312946223201
+    794.587910037201
    ],
    "luck": [
     59,
     null,
-    1.2385067203323197
+    1.222826791191523
    ],
    "speed_ok": true
   },
   {
    "k": 8,
    "meal": "Divorce Cake",
-   "meal_lv": 76,
+   "meal_lv": 79,
    "spice": "Nebulon Mantle",
    "rate": null,
    "speed": [
     326,
     null,
-    463.5525855247297
+    433.1434140145329
    ],
    "fire": [
     332,
     null,
-    533.5625025116278
+    498.5507330705296
    ],
    "luck": [
-    37,
+    38,
     null,
-    1.103838943834726
+    1.1030157873297741
    ],
    "speed_ok": true
   },
   {
    "k": 9,
    "meal": "Divorce Cake",
-   "meal_lv": 76,
+   "meal_lv": 79,
    "spice": "Shores of Eternity",
    "rate": null,
    "speed": [
     317,
     null,
-    374.96528765197496
+    350.3800298306001
    ],
    "fire": [
     325,
     null,
-    452.6340150962003
+    422.9426531739245
    ],
    "luck": [
-    37,
+    38,
     null,
-    1.103838943834726
+    1.1030157873297741
    ],
    "speed_ok": true
   },
@@ -1110,17 +1110,17 @@
    "speed": [
     294,
     null,
-    217.4360870543201
+    203.2071273680082
    ],
    "fire": [
     302,
     null,
-    263.0344864228136
+    245.80779287795247
    ],
    "luck": [
-    30,
+    32,
     null,
-    1.0694173828168454
+    1.0732331535933108
    ],
    "speed_ok": true
   }
@@ -1128,10 +1128,10 @@
  "spice_claims": null,
  "mastery": {
   "lv": 7,
-  "rate": 300.3672915916439,
+  "rate": 508.3138780781667,
   "ttl": null
  },
- "divorce_cake": 76,
+ "divorce_cake": 79,
  "ribbons": [
   4,
   19
@@ -1140,20 +1140,20 @@
  "speed_x1": [],
  "causticolumn": [
   "Causticolumn Omnipotent->Transcendent",
-  2653
+  1615
  ],
  "wall": null,
  "kitchen_targets": [
-  "Cookies 77",
-  "Tasty Treat 75",
-  "Divorce Cake 76",
-  "Giga Chip 78",
-  "Singing Seed 86",
-  "Tempura Shrimp 100",
-  "Woahtermelon 96",
   "Turkey of Thank 111",
   "Egg 111",
-  "Salad 111"
+  "Salad 111",
+  "Pie 111",
+  "Frenk Fries 111",
+  "Spaghetti 111",
+  "Corn 111",
+  "Garlic Bread 111",
+  "Garlicles Bread 111",
+  "Pizza 111"
  ],
  "walled_kitchens": []
 }

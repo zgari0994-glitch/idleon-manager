@@ -1,8 +1,8 @@
-# Mechanics layer · game save 2026-12-08 10:09 AM ET
+# Mechanics layer · game save 2026-12-10 07:37 PM ET
 
 Rule-changers and account-wide buffs you own. Facts from the save; sources for missing items added separately.
 
-## Companions (56 owned, 120 missing)
+## Companions (57 owned, 119 missing)
 - King Doot (upgraded): All Divinities count as Active, and 1.25x Divinity PTS gain
 - Rift Slug: +25 Lv for all Talents
 - Dedotated Ram (upgraded): Use Storage Chest from anywhere, and +30% Carry Capacity
@@ -14,7 +14,7 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Sandy Pot: +15 Base All Stats (STR/AGI/WIS/LUK)
 - Bloque: +20% All Skill EXP
 - Frog (upgraded): +15% Total Damage
-- Ancient Golem: 10x Total Damage
+- Ancient Golem (upgraded): 15x Total Damage
 - Samurai Guardian: 3x Villager EXP and +25 Opals
 - Rift Jocund: 2x Kills for Opening Portals and Deathnote
 - Leek Spirit: 3.50x faster Equinox Bar Fill Rate
@@ -54,12 +54,13 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Santa Snake (upgraded): +50% Class EXP, +50% Drop Rate, 1.01x Class EXP, and 1.01x Drop Rate
 - Santas Little Helper: 3x bonuses from Orion, Poppy, and Bubba (and all future Clickers)
 - Koi Fish: 100x Gaming Bits gained (World 5 feature)
+- Pirate Deckhand: Multiplies ALL Research Grid bonuses by 1.15x (World 7 feature)
 - Cryosnake: All Upgrade Vault upgrades are 50% cheaper!
 - Mama Troll: +100% Drop Rate and 1.50x Drop Rate Multi
 - Mantaray: All bonuses from The Button in W7 are 1.50x bigger
 - Crystal Glunko: 1.50x Damage, 1.40x Class EXP, 1.30x Drop Rate, and 1.20x extra Kills
 - Armadillo: +100% additive Crystal Monster Spawn chance
-- Missing: Glunko Supreme, Wild Boar, Jellofish, Neonscale, Pirate Deckhand, Magni Pufferfin, Dreadnaught Captain, Bubba Supreme, Nutto, Biggie Hours, Baba Yaga, Walking Stick, Carrotman, Demon Hound, Gloomie Mushroom, Crabcake, Mr Blueberry, Crystal Carrot, Crystal Crabal, Crystal Cattle, Crystal Candalight, Demon Genie, Eldritch Croaker, Lava Slimer, King Frog, Ghost, Glublin, Mamooth, Mimic, Moonmoon, Red Mushroom, Wood Mushroom, Pincermin, Wode Board, Crescent Spud, Rat, Rift Spooker, Rift Hivemind, Floofie, Sand Castle, Sand Giant, Dig Doug, Xylobone, Bloodbone, Glunko The Massive, Snelbie, Shell Snake, Snowman, Bop Box, Tyson, Beefie, Catherine, TV, Donut, Soda Can, Gelatinous Cuboid, Choccie, Clammie, Octodar, Flombeige, Stilted Seeker, Suggma, Maccie, Mister Brightside, Cheese Nub, Stiltmole, Citringe, Lampar, Fire Spirit, Crawler, Tremor Wurm, Sprout Spirit, Ricecake, River Spirit, Baby Troll, Woodlin Spirit, Bamboo Spirit, Lantern Spirit, Ceramic Spirit, Skydoggie Spirit, Royal Egg, Minichief Spirit, Doodlefish, Noble Clam, Demonblub, Coralcave Crab, Coralcave Guardian, Trench Fish, Boomy Mine, Pirate Underling, Eggroll, Kelpfish, Glowfish, Ancientfish, Bronze Champion Ram, Silver Champion Ram, Gold Champion Ram, Rift Stalker, Glimbo, Vanillie, Valenslime, Mechanical Mouse, Lucky Slug, Potluck, Poppy, Wickerlight Spirit, Smoke Devil, Bronze Champion Troll, Silver Champion Troll, Gold Champion Troll, Abacus Frog, Bin Goosey, Magician Grub, Imperial Ogre, Pipsqueak, Verminous, Bronze Champion Earl, Silver Champion Earl, Gold Champion Earl, Guppy
+- Missing: Glunko Supreme, Wild Boar, Jellofish, Neonscale, Magni Pufferfin, Dreadnaught Captain, Bubba Supreme, Nutto, Biggie Hours, Baba Yaga, Walking Stick, Carrotman, Demon Hound, Gloomie Mushroom, Crabcake, Mr Blueberry, Crystal Carrot, Crystal Crabal, Crystal Cattle, Crystal Candalight, Demon Genie, Eldritch Croaker, Lava Slimer, King Frog, Ghost, Glublin, Mamooth, Mimic, Moonmoon, Red Mushroom, Wood Mushroom, Pincermin, Wode Board, Crescent Spud, Rat, Rift Spooker, Rift Hivemind, Floofie, Sand Castle, Sand Giant, Dig Doug, Xylobone, Bloodbone, Glunko The Massive, Snelbie, Shell Snake, Snowman, Bop Box, Tyson, Beefie, Catherine, TV, Donut, Soda Can, Gelatinous Cuboid, Choccie, Clammie, Octodar, Flombeige, Stilted Seeker, Suggma, Maccie, Mister Brightside, Cheese Nub, Stiltmole, Citringe, Lampar, Fire Spirit, Crawler, Tremor Wurm, Sprout Spirit, Ricecake, River Spirit, Baby Troll, Woodlin Spirit, Bamboo Spirit, Lantern Spirit, Ceramic Spirit, Skydoggie Spirit, Royal Egg, Minichief Spirit, Doodlefish, Noble Clam, Demonblub, Coralcave Crab, Coralcave Guardian, Trench Fish, Boomy Mine, Pirate Underling, Eggroll, Kelpfish, Glowfish, Ancientfish, Bronze Champion Ram, Silver Champion Ram, Gold Champion Ram, Rift Stalker, Glimbo, Vanillie, Valenslime, Mechanical Mouse, Lucky Slug, Potluck, Poppy, Wickerlight Spirit, Smoke Devil, Bronze Champion Troll, Silver Champion Troll, Gold Champion Troll, Abacus Frog, Bin Goosey, Magician Grub, Imperial Ogre, Pipsqueak, Verminous, Bronze Champion Earl, Silver Champion Earl, Gold Champion Earl, Guppy
 
 ## Packs (38 owned)
 - Owned: Lava Supporter Pack, New Year Pack, Easter Bundle, Totally Chill Pack, Summer Bundle, Giftmas Bundle, Auto-Loot Pack, Outta This World Pack, Super Hot Fire Pack, Riftwalker Pack, Bloomin' Pet Pack, Island Explorer Pack, Equinox Pack, Calm Serenity Pack, Sacred Methods Pack, Timeless Pack, Ancient Echos Pack, Deathbringer Pack, Windwalker Pack, Arcane Cultist Pack, Fallen Spirits Pet Pack, Storage Ram Pack, Blazing Star Anniversary Pack, Midnight Tide Anniversary Pack, Lush Emerald Anniversary Pack, Eternal Hunter Pack, Gilded Treasure, Lil' Squirrel Pack, Ocean Raider Pack, Piggy Pal, Autumn Breeze Pack, Chonky Seal Pack, Giftmas Bunny Pack, Giftmas Hedgehog Pack, Giftmas Panda Pack, Santa's Little Helper Pack, Crystal Glunko Pack, Armadillo Pack
@@ -90,8 +91,8 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 ## Legend talents (29 leveled)
 - Coral Restoration 2/2: +{% more Daily Coral gained each and every day!
 - Greatest Drop Party Ever 5/5: +{% Drop Rate for all players! This bonus is additive, not a multiplier.
-- Double Aint Enough 3/3: ''2x Statue and Gold Food drops'' now drop in bundles of $x instead!
-- Extended Database 3/3: +{ Max LV for 5th column of Farming Land Rank Database
+- Double Aint Enough 4/4: ''2x Statue and Gold Food drops'' now drop in bundles of $x instead!
+- Extended Database 4/4: +{ Max LV for 5th column of Farming Land Rank Database
 - Familiar Firesale 2/2: Whenever you buy a Summoning Familiar, there's a {% chance for the cost to not go up at all... almost like it's free!)
 - Super Duper Talents 5/5: Super Talent PTS give +{ more LVs to talents than they normally do
 - Buy One Get One Free 2/2: Get }x more LVs when buying Exotic Market upgrades
@@ -99,10 +100,10 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Picasso Gaming 5/5: All the bonuses from your Gaming Palette colours are }x higher
 - Davey Jones Returns 4/4: }x bonus to all the same stats that 'Davey Jones Training' gives, check it in W5 Gemshop. Also, -{% Minimum Travel Time
 - Opa Opal Style 3/3: Villagers at the Hole in World 5 gain }x more EXP
-- Blue Ribbon Certification 4/4: Get +{ more Ribbons every day for your Ribbon Shelf in Cooking
+- Blue Ribbon Certification 5/5: Get +{ more Ribbons every day for your Ribbon Shelf in Cooking
 - Recycled Particle Upgrades 1/1: {% of Unspent 'Alternate Particle Upgrades' each day are spent equally across the 1st bubbles of each colour, for free!
 - Thanatos's Teachings 3/3: +{% extra kills, for opening portals and Deathnote. This bonus is additive, not a multiplier.
-- Cog Lover 2/2: You can claim +{ more Jeweled Cogs every day, if you have them unlocked...
+- Cog Lover 3/3: You can claim +{ more Jeweled Cogs every day, if you have them unlocked...
 - Skillium Fancyson 4/4: }x higher EXP gain for all skills, except Research and W7 Skill 3!
 - Flopping a Full House 5/5: Actively equipped cards give }x higher bonuses, and this stacks with Lab chips!
 - Democracy FTW 1/1: The Bonus Ballot gives a +{% higher bonus for the winning bonus of the week
@@ -128,11 +129,14 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Lil' Baby Menagerie: Adds a baby menagerie jellyfish here in town for quick access to the Luminous Menagerie!<br>Also boosts hourly Lumi Gains by }x
 - Glimbo BOGO Offer: Some of Glimbo's trades give +| additional LVs! This works retroactively. Also, }x Coin gain
 - Day 'N' Nite: Increases the Max LV of all Day and Night Market upgrades by +{
+- Well Dressed: The first MISC Bonus on your Attire Equipment (i.e. Clothing) gives }x more bonus!
+- Divine Design: <. Also, +{% Drop Rate.
 - Glimbo Linguistics: You can now speak to Glimbo, and make trades with him! Also boosts coins dropped by monsters by }x!
 - Masterclass Research: Reduces the cost of all OG Masterclass upgrades (DB, WW, AC) by {% every day, FOREVER! Total Reduction:-&%
 - Spelunking Research: Boosts Spelunking POW by +{% every day, FOREVER!<br>Total Boost:^x POW
 - Eclectic Sigils: Sigils can be upgraded a 5th time to Eclectic!<br>NOTE:You must defeat Lore Boss 7 in Spelunking first!
 - Mr Minehead Linguistics: You can now speak to Mr Minehead and play his Depth Charge game! Also, +{ base Minehead Currency/hr
+- Legendary Yellow Fever: Raises the Max LV of certain Yellow Legend Talents by +|. Also, }x Class EXP gain!
 - Legendary Red Fever: Raises the Max LV of certain Red Legend Talents by +|.<br>Also, }x Class EXP gain!
 - Revival of the Undead Battalion: Your Sailing Boats turn into the Undead Battalion at LV 400+ These boats find 3x more Treasure, are 3x faster, and have 3x higher Artifact Find Chance!
 - The Maw: Unlocks a new island in Sailing, THE MAW!<br>Also, }x Artifact Find Chance. You'll need it.
@@ -159,22 +163,22 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 
 ## Kill-count talents
 - Archlord of the Pirates (Drop Rate and Class EXP): 15704 kills, value 18.71. Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day
-- King of the Remembered (Printer Output): 3635683 kills, value 23.95. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
-- Wormhole Emperor (Damage): 783523 kills, value 6.22. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
+- King of the Remembered (Printer Output): 3766126 kills, value 24.01. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
+- Wormhole Emperor (Damage): 784595 kills, value 6.22. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
 
 ## Family bonuses (top level of each class, account-wide)
-- Journeyman 972; Maestro 972; Voidwalker 972; Warrior 1003; Barbarian 1003; Squire 1001; Blood Berserker 1003; Death Bringer 1003; Divine Knight 1001; Royal Guardian 1001; Archer 1015; Bowman 998; Hunter 1015; Siege Breaker 998; Wind Walker 1015; Beast Master 1015; Mage 1008; Wizard 1008; Shaman 985; Elemental Sorcerer 1008; Bubonic Conjuror 985; Arcane Cultist 985
+- Journeyman 1003; Maestro 1003; Voidwalker 1003; Warrior 1028; Barbarian 1028; Squire 1012; Blood Berserker 1028; Death Bringer 1028; Divine Knight 1012; Royal Guardian 1012; Archer 1026; Bowman 1004; Hunter 1026; Siege Breaker 1004; Wind Walker 1026; Beast Master 1026; Mage 1015; Wizard 1015; Shaman 985; Elemental Sorcerer 1015; Bubonic Conjuror 985; Arcane Cultist 985
 
 ## Divinity blessings
 - Snehebatu None; Arctis None; Nobisect None; Harriep None; Goharut None; Omniphau None; Purrmep None; Flutterbis None; Kattlekruk None; Bagur None
 
-## Achievements: 223 done, 45 open
-- Open: Hitting the Mark, Minecart Maniac, Spike Minigame Master, Minecart Master, Choppin' to the Beat, Two-Time Savior, Seriousleaf-ast!, Golden Fly, Wassup Yo!, Fishing Finesse, Catching Coronation, A Fish Too Far, Threadin' the Needle, Two Desserts!, WAAAAAAAHH!, Fish Aint Biting, Wazzzzam!, Just Passing By, Good Times Roll, Giant Slayer, There Can Be Only 1, Knock on Wood, Sepia Vision, A Most Nice Sale, Kingpin Defeated, Capitalist Win, Matrix Wickermen, Lv. 5 Nothing, I LOVE These Mobs, Hunned Times a Day, Space Party!!!, The True Pirate, The True Emperor, No Krakens? ):, POiNG Champion, Chemical Collector, Perfect Trade Deal, Legendary Flag, Legendary Wormhole, Sneaky Stealing, Hug from Timmy, That's MY Crown, Legumulucky, Yellow Belt, Penta Defence
+## Achievements: 225 done, 43 open
+- Open: Hitting the Mark, Minecart Maniac, Spike Minigame Master, Minecart Master, Choppin' to the Beat, Two-Time Savior, Seriousleaf-ast!, Golden Fly, Wassup Yo!, Fishing Finesse, Catching Coronation, A Fish Too Far, Threadin' the Needle, Two Desserts!, WAAAAAAAHH!, Fish Aint Biting, Wazzzzam!, Just Passing By, Good Times Roll, Giant Slayer, There Can Be Only 1, Knock on Wood, Sepia Vision, A Most Nice Sale, Kingpin Defeated, Capitalist Win, Matrix Wickermen, Lv. 5 Nothing, I LOVE These Mobs, Hunned Times a Day, Space Party!!!, The True Pirate, The True Emperor, No Krakens? ):, POiNG Champion, Chemical Collector, Perfect Trade Deal, Legendary Flag, Hug from Timmy, That's MY Crown, Legumulucky, Yellow Belt, Penta Defence
 
 ## Cosmetics with stats
 - Hats on rack: 42
 - Capes on vine: 15; missing: Easter Egg Backpack, Giant Rose, Giant Violet, Giant Starflower, Dragonroll Mantlepiece, Beeg Egg, Bladed Rucksack, Lovely Balloon
-- Gallery multi 1.62x
-- Trophies missing: Ultra Unboxer, Megalodon, Idle Skiller, Master of Nothing, Nebula Royal, Baller, Heroic Spirit, Nine Dart Finish, Luckiest Lad
+- Gallery multi 1.63x
+- Trophies missing: Ultra Unboxer, Megalodon, Idle Skiller, Master of Nothing, Baller, Nine Dart Finish, Luckiest Lad
 - Nametags missing: Spring Flowers Nametag, Trash Tuna Nametag, Summer Shovel Nametag, 3rd Anniversary IdleOn Nametag, Lovely Day Nametag, Spectacular 4th Year Nametag, 4th Anniversary IdleOn Nametag, Deadbones Nametag, Treasure Nametag, Tome Expert Nametag, Tome Elite Nametag, Tome Pro Nametag, Tome Master Nametag, Reliquarium Nametag, Sweet Chocolate Nametag, Pot of Gold Nametag, Emerald Nametag, 5th Anniversary IdleOn Nametag, Wonderful 5th Year Nametag, Grand Egg Nametag, All That Glitters Nametag, Singed Nametag, Spooky Scary Nametag
 - How to get each missing one (pack vs in-game): source pass pending (wiki).
