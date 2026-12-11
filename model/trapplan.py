@@ -11,7 +11,7 @@ length: shiny/hr comes from collecting more often, not from longer boxes. The 20
 
 Order (approved): non-shiny critter vial gaps first, then trapping level to the best trap quality, then shinies.
 Within vials: ranked by hours to the next level at the account's live trap count (Zack T135: weigh time, not only value).
-Not built yet (still queue 65): bubble / refinery / craft critter sinks, ballot shiny-week flag.
+EXP-only switch reads trap mode from the save (T138). Not built yet (still queue 65): bubble / refinery / craft critter sinks, ballot shiny-week flag.
 """
 import json
 from collections import Counter
@@ -139,7 +139,20 @@ def plan(d=None, traps=None):
         lines.append(dict(kind='level', tier=2,
                           text=f"{c['name']}: EXP traps until trapping {ROYAL_LEVEL} (now {c['trapping_level']})",
                           why="Royal Traps unlock there, the best critter box"))
-    # EXP-only traps on a character already past the bar -> switch line
+    # EXP-only traps on a character already past the bar -> switch line.
+    # Trap mode read from the save (Toolbox parsers/world-3/traps.ts: trapType = box 0 Cardboard..6 Royal, trapData =
+    # shared-data traps row for that box + length; quantity 0 = EXP-only row, e.g. box 3 all rows). T138, no runner change.
+    try:
+        live = d.get('account.traps') or []
+    except Exception as e:
+        live = []; missing.append(f'save traps: {e}')
+    for c in chars:
+        ci = c.get('ci')
+        lt = live[ci] if isinstance(ci, int) and ci < len(live) else []
+        for t, s in zip(c.get('saved_traps') or [], lt or []):
+            td = s.get('trapData') or {}
+            t['box_type'] = s.get('trapType')
+            if td: t['exp_only'] = td.get('quantity') == 0
     for c in chars:
         st = c.get('saved_traps') or []
         if (c.get('trapping_level') or 0) >= ROYAL_LEVEL and st and all(not t.get('key') or t.get('critters') == 0

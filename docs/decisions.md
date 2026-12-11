@@ -376,3 +376,6 @@ levers.py match adds notes (bubble cauldron+index), label-checked parent path, e
 - model/trapplan.py: critter vial gaps (VIAL_COST[L], T135) x account trap count x traps.json by_critter rates; a trap pays only at box end, so lines are whole boxes ("put N traps on X") or hours in whole boxes; shiny vials tier 3. Order: vials (non-shiny first, then by time), trapping level to Royal (48), shinies note. brain.adapt_traps returns these on Tacular; per-character collect lines removed (A: Zack T132).
 - Shiny cap confirmed in corgan js/stats/systems/w3/trapping.js trappingCollection: rareChance = min(1, chance), rareExpected = rareChance x rareQuantity. His traps all hit the cap, so shinies scale with collections/hr, not box length.
 - Live 0037: Bunny 622k short (1 trap, one 40h box), Honker 960k (1 trap), Mousey 881M (17 traps), Tuttle 352M (40 traps), shiny Froge 32.6k (45 days at 40h, ~9h with 20-min boxes re-placed by hand).
+
+## T138 2026-12-10 (queue 65, part)
+- model/trapplan.py: saved trap mode from the save (account.traps trapType + trapData.quantity==0 = EXP-only), merged into saved_traps as box_type/exp_only; switch line now live (Totle box 3, 20h, trapping 109). No runner change: the planned run-traps.mjs edit was not needed.
