@@ -1,0 +1,2339 @@
+{
+ "source": "Morta1/IdleonToolbox data/website-data/crafts.json (GPL), critter-using recipes only, nested sub-crafts kept when they use critters",
+ "fetched": "2026-12-10 T140",
+ "recipes": {
+  "TrapBoxSet2": {
+   "name": "Silkskin Traps",
+   "critters": [
+    {
+     "raw": "Critter1A",
+     "qty": 1
+    }
+   ]
+  },
+  "MaxCapBagTr1": {
+   "name": "Small Critter Pouch",
+   "critters": [
+    {
+     "raw": "Critter1",
+     "qty": 200
+    }
+   ]
+  },
+  "TrapBoxSet3": {
+   "name": "Wooden Traps",
+   "critters": [
+    {
+     "raw": "Critter2A",
+     "qty": 2
+    }
+   ]
+  },
+  "MaxCapBagTr3": {
+   "name": "Sizable Critter Pouch",
+   "critters": [
+    {
+     "raw": "Critter2",
+     "qty": 1000
+    }
+   ]
+  },
+  "EquipmentHats53": {
+   "name": "Dementia Helmet",
+   "critters": [
+    {
+     "raw": "Critter1",
+     "qty": 5000
+    }
+   ]
+  },
+  "EquipmentShoes5": {
+   "name": "Dementia Boots",
+   "critters": [
+    {
+     "raw": "Critter1A",
+     "qty": 3
+    }
+   ]
+  },
+  "MaxCapBagFi5": {
+   "name": "Big Fish Pouch",
+   "critters": [
+    {
+     "raw": "Critter3A",
+     "qty": 4
+    }
+   ]
+  },
+  "TrapBoxSet4": {
+   "name": "Natural Traps",
+   "critters": [
+    {
+     "raw": "Critter4A",
+     "qty": 5
+    },
+    {
+     "sub": "TrapBoxSet3",
+     "name": "Wooden_Traps",
+     "qty": 1,
+     "mats": [
+      {
+       "raw": "Critter2A",
+       "qty": 2
+      }
+     ]
+    }
+   ]
+  },
+  "MaxCapBagTr4": {
+   "name": "Big Critter Pouch",
+   "critters": [
+    {
+     "raw": "Critter4",
+     "qty": 15000
+    }
+   ]
+  },
+  "EquipmentHats54": {
+   "name": "Void Imperium Helmet",
+   "critters": [
+    {
+     "sub": "EquipmentHats53",
+     "name": "Dementia_Helmet",
+     "qty": 1,
+     "mats": [
+      {
+       "raw": "Critter1",
+       "qty": 5000
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentShoes22": {
+   "name": "Void Imperium Kicks",
+   "critters": [
+    {
+     "sub": "EquipmentShoes5",
+     "name": "Dementia_Boots",
+     "qty": 1,
+     "mats": [
+      {
+       "raw": "Critter1A",
+       "qty": 3
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentPunching5": {
+   "name": "Eclectic Ordeal",
+   "critters": [
+    {
+     "raw": "Critter5A",
+     "qty": 50
+    }
+   ]
+  },
+  "EquipmentSword3": {
+   "name": "Deuscythe",
+   "critters": [
+    {
+     "raw": "Critter6A",
+     "qty": 15
+    }
+   ]
+  },
+  "FishingRod7": {
+   "name": "Void Imperium Rod",
+   "critters": [
+    {
+     "raw": "Critter5A",
+     "qty": 3
+    }
+   ]
+  },
+  "TrapBoxSet5": {
+   "name": "Steel Traps",
+   "critters": [
+    {
+     "raw": "Critter6A",
+     "qty": 6
+    },
+    {
+     "sub": "TrapBoxSet4",
+     "name": "Natural_Traps",
+     "qty": 1,
+     "mats": [
+      {
+       "raw": "Critter4A",
+       "qty": 5
+      },
+      {
+       "sub": "TrapBoxSet3",
+       "name": "Wooden_Traps",
+       "qty": 1,
+       "mats": [
+        {
+         "raw": "Critter2A",
+         "qty": 2
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "MaxCapBagTr5": {
+   "name": "Large Critter Pouch",
+   "critters": [
+    {
+     "raw": "Critter6",
+     "qty": 30000
+    }
+   ]
+  },
+  "MaxCapBagF6": {
+   "name": "Large Food Pouch",
+   "critters": [
+    {
+     "sub": "FoodTrapping1",
+     "name": "Critter_Numnums",
+     "qty": 30,
+     "mats": [
+      {
+       "raw": "Critter2",
+       "qty": 3000
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentSmithingTabs4": {
+   "name": "Anvil Tab 4",
+   "critters": [
+    {
+     "raw": "Critter6A",
+     "qty": 10
+    }
+   ]
+  },
+  "EquipmentHats61": {
+   "name": "Mark of Member",
+   "critters": [
+    {
+     "sub": "EquipmentHats54",
+     "name": "Void_Imperium_Helmet",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentHats53",
+       "name": "Dementia_Helmet",
+       "qty": 1,
+       "mats": [
+        {
+         "raw": "Critter1",
+         "qty": 5000
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentHats58": {
+   "name": "Murmillo Helm",
+   "critters": [
+    {
+     "sub": "EquipmentHats54",
+     "name": "Void_Imperium_Helmet",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentHats53",
+       "name": "Dementia_Helmet",
+       "qty": 1,
+       "mats": [
+        {
+         "raw": "Critter1",
+         "qty": 5000
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentHats59": {
+   "name": "Conquistador Plume",
+   "critters": [
+    {
+     "sub": "EquipmentHats54",
+     "name": "Void_Imperium_Helmet",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentHats53",
+       "name": "Dementia_Helmet",
+       "qty": 1,
+       "mats": [
+        {
+         "raw": "Critter1",
+         "qty": 5000
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentHats60": {
+   "name": "Adornment of the High Priest",
+   "critters": [
+    {
+     "sub": "EquipmentHats54",
+     "name": "Void_Imperium_Helmet",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentHats53",
+       "name": "Dementia_Helmet",
+       "qty": 1,
+       "mats": [
+        {
+         "raw": "Critter1",
+         "qty": 5000
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "FoodTrapping1": {
+   "name": "Critter Numnums",
+   "critters": [
+    {
+     "raw": "Critter2",
+     "qty": 100
+    }
+   ]
+  },
+  "EquipmentHats66": {
+   "name": "Honker Hat",
+   "critters": [
+    {
+     "raw": "Critter9",
+     "qty": 1000000
+    },
+    {
+     "raw": "Critter9A",
+     "qty": 1
+    }
+   ]
+  },
+  "BadgeI2": {
+   "name": "Tundra Skills Completion Token",
+   "critters": [
+    {
+     "raw": "Critter8A",
+     "qty": 4
+    }
+   ]
+  },
+  "BadgeI3": {
+   "name": "Tundra Misc Completion Token",
+   "critters": [
+    {
+     "sub": "EquipmentHats68",
+     "name": "Chizoar_Helmet",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentHats54",
+       "name": "Void_Imperium_Helmet",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentHats53",
+         "name": "Dementia_Helmet",
+         "qty": 1,
+         "mats": [
+          {
+           "raw": "Critter1",
+           "qty": 5000
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentHats68": {
+   "name": "Chizoar Helmet",
+   "critters": [
+    {
+     "sub": "EquipmentHats54",
+     "name": "Void_Imperium_Helmet",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentHats53",
+       "name": "Dementia_Helmet",
+       "qty": 1,
+       "mats": [
+        {
+         "raw": "Critter1",
+         "qty": 5000
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentShoes23": {
+   "name": "Chizoar Walkers",
+   "critters": [
+    {
+     "sub": "EquipmentShoes22",
+     "name": "Void_Imperium_Kicks",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentShoes5",
+       "name": "Dementia_Boots",
+       "qty": 1,
+       "mats": [
+        {
+         "raw": "Critter1A",
+         "qty": 3
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentHats70": {
+   "name": "Lustre Veil",
+   "critters": [
+    {
+     "sub": "EquipmentHats54",
+     "name": "Void_Imperium_Helmet",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentHats53",
+       "name": "Dementia_Helmet",
+       "qty": 1,
+       "mats": [
+        {
+         "raw": "Critter1",
+         "qty": 5000
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentShoes24": {
+   "name": "Lustre Shieldshoe",
+   "critters": [
+    {
+     "sub": "EquipmentShoes22",
+     "name": "Void_Imperium_Kicks",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentShoes5",
+       "name": "Dementia_Boots",
+       "qty": 1,
+       "mats": [
+        {
+         "raw": "Critter1A",
+         "qty": 3
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentPunching6": {
+   "name": "Knuckle Sabers",
+   "critters": [
+    {
+     "sub": "EquipmentPunching5",
+     "name": "Eclectic_Ordeal",
+     "qty": 1,
+     "mats": [
+      {
+       "raw": "Critter5A",
+       "qty": 50
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentSword4": {
+   "name": "Slimsharp Fin",
+   "critters": [
+    {
+     "sub": "EquipmentSword3",
+     "name": "Deuscythe",
+     "qty": 1,
+     "mats": [
+      {
+       "raw": "Critter6A",
+       "qty": 15
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentWands8": {
+   "name": "Skullslip Hallow",
+   "critters": [
+    {
+     "raw": "Critter7",
+     "qty": 50000
+    }
+   ]
+  },
+  "FishingRod8": {
+   "name": "Lustre Rod",
+   "critters": [
+    {
+     "sub": "FishingRod7",
+     "name": "Void_Imperium_Rod",
+     "qty": 1,
+     "mats": [
+      {
+       "raw": "Critter5A",
+       "qty": 3
+      }
+     ]
+    }
+   ]
+  },
+  "TrapBoxSet6": {
+   "name": "Meaty Traps",
+   "critters": [
+    {
+     "raw": "Critter8A",
+     "qty": 10
+    },
+    {
+     "sub": "TrapBoxSet5",
+     "name": "Steel_Traps",
+     "qty": 1,
+     "mats": [
+      {
+       "raw": "Critter6A",
+       "qty": 6
+      },
+      {
+       "sub": "TrapBoxSet4",
+       "name": "Natural_Traps",
+       "qty": 1,
+       "mats": [
+        {
+         "raw": "Critter4A",
+         "qty": 5
+        },
+        {
+         "sub": "TrapBoxSet3",
+         "name": "Wooden_Traps",
+         "qty": 1,
+         "mats": [
+          {
+           "raw": "Critter2A",
+           "qty": 2
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "MaxCapBagTr6": {
+   "name": "Massive Critter Pouch",
+   "critters": [
+    {
+     "raw": "Critter9",
+     "qty": 100000
+    }
+   ]
+  },
+  "EquipmentShoes26": {
+   "name": "Rough Rockers",
+   "critters": [
+    {
+     "sub": "EquipmentShoes24",
+     "name": "Lustre_Shieldshoe",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentShoes22",
+       "name": "Void_Imperium_Kicks",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentShoes5",
+         "name": "Dementia_Boots",
+         "qty": 1,
+         "mats": [
+          {
+           "raw": "Critter1A",
+           "qty": 3
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentShoes27": {
+   "name": "Fiberous Footings",
+   "critters": [
+    {
+     "sub": "EquipmentShoes24",
+     "name": "Lustre_Shieldshoe",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentShoes22",
+       "name": "Void_Imperium_Kicks",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentShoes5",
+         "name": "Dementia_Boots",
+         "qty": 1,
+         "mats": [
+          {
+           "raw": "Critter1A",
+           "qty": 3
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentShoes28": {
+   "name": "Deep Sea Galoshes",
+   "critters": [
+    {
+     "sub": "EquipmentShoes24",
+     "name": "Lustre_Shieldshoe",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentShoes22",
+       "name": "Void_Imperium_Kicks",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentShoes5",
+         "name": "Dementia_Boots",
+         "qty": 1,
+         "mats": [
+          {
+           "raw": "Critter1A",
+           "qty": 3
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentShoes29": {
+   "name": "Spaggy Westerados",
+   "critters": [
+    {
+     "sub": "EquipmentShoes24",
+     "name": "Lustre_Shieldshoe",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentShoes22",
+       "name": "Void_Imperium_Kicks",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentShoes5",
+         "name": "Dementia_Boots",
+         "qty": 1,
+         "mats": [
+          {
+           "raw": "Critter1A",
+           "qty": 3
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentShoes31": {
+   "name": "Chef Hat Shoes",
+   "critters": [
+    {
+     "sub": "EquipmentShoes24",
+     "name": "Lustre_Shieldshoe",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentShoes22",
+       "name": "Void_Imperium_Kicks",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentShoes5",
+         "name": "Dementia_Boots",
+         "qty": 1,
+         "mats": [
+          {
+           "raw": "Critter1A",
+           "qty": 3
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentShoes33": {
+   "name": "Sheek Scrubs",
+   "critters": [
+    {
+     "sub": "EquipmentShoes24",
+     "name": "Lustre_Shieldshoe",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentShoes22",
+       "name": "Void_Imperium_Kicks",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentShoes5",
+         "name": "Dementia_Boots",
+         "qty": 1,
+         "mats": [
+          {
+           "raw": "Critter1A",
+           "qty": 3
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentHats71": {
+   "name": "Diabolical Headcase",
+   "critters": [
+    {
+     "sub": "EquipmentHats70",
+     "name": "Lustre_Veil",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentHats54",
+       "name": "Void_Imperium_Helmet",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentHats53",
+         "name": "Dementia_Helmet",
+         "qty": 1,
+         "mats": [
+          {
+           "raw": "Critter1",
+           "qty": 5000
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "raw": "Critter10",
+     "qty": 600000
+    }
+   ]
+  },
+  "EquipmentShoes25": {
+   "name": "Diabolical Toe Tips",
+   "critters": [
+    {
+     "sub": "EquipmentShoes24",
+     "name": "Lustre_Shieldshoe",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentShoes22",
+       "name": "Void_Imperium_Kicks",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentShoes5",
+         "name": "Dementia_Boots",
+         "qty": 1,
+         "mats": [
+          {
+           "raw": "Critter1A",
+           "qty": 3
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentPunching7": {
+   "name": "Diabolical Gauntlet",
+   "critters": [
+    {
+     "sub": "EquipmentPunching6",
+     "name": "Knuckle_Sabers",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentPunching5",
+       "name": "Eclectic_Ordeal",
+       "qty": 1,
+       "mats": [
+        {
+         "raw": "Critter5A",
+         "qty": 50
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentSword5": {
+   "name": "Diabolical Flesh Ripper",
+   "critters": [
+    {
+     "sub": "EquipmentSword4",
+     "name": "Slimsharp_Fin",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentSword3",
+       "name": "Deuscythe",
+       "qty": 1,
+       "mats": [
+        {
+         "raw": "Critter6A",
+         "qty": 15
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentBows10": {
+   "name": "Diabolical Continuit",
+   "critters": [
+    {
+     "raw": "Critter10A",
+     "qty": 10
+    }
+   ]
+  },
+  "EquipmentWands9": {
+   "name": "Diabolical Opticule",
+   "critters": [
+    {
+     "sub": "EquipmentWands8",
+     "name": "Skullslip_Hallow",
+     "qty": 1,
+     "mats": [
+      {
+       "raw": "Critter7",
+       "qty": 50000
+      }
+     ]
+    }
+   ]
+  },
+  "FishingRod9": {
+   "name": "Starfire Rod",
+   "critters": [
+    {
+     "sub": "FishingRod8",
+     "name": "Lustre_Rod",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "FishingRod7",
+       "name": "Void_Imperium_Rod",
+       "qty": 1,
+       "mats": [
+        {
+         "raw": "Critter5A",
+         "qty": 3
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "TrapBoxSet7": {
+   "name": "Royal Traps",
+   "critters": [
+    {
+     "raw": "Critter10",
+     "qty": 100000
+    },
+    {
+     "sub": "TrapBoxSet6",
+     "name": "Meaty_Traps",
+     "qty": 1,
+     "mats": [
+      {
+       "raw": "Critter8A",
+       "qty": 10
+      },
+      {
+       "sub": "TrapBoxSet5",
+       "name": "Steel_Traps",
+       "qty": 1,
+       "mats": [
+        {
+         "raw": "Critter6A",
+         "qty": 6
+        },
+        {
+         "sub": "TrapBoxSet4",
+         "name": "Natural_Traps",
+         "qty": 1,
+         "mats": [
+          {
+           "raw": "Critter4A",
+           "qty": 5
+          },
+          {
+           "sub": "TrapBoxSet3",
+           "name": "Wooden_Traps",
+           "qty": 1,
+           "mats": [
+            {
+             "raw": "Critter2A",
+             "qty": 2
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "MaxCapBagTr7": {
+   "name": "Volumetric Critta Pouch",
+   "critters": [
+    {
+     "raw": "Critter10",
+     "qty": 100000
+    }
+   ]
+  },
+  "EquipmentPunching8": {
+   "name": "Molten Core Knucklers",
+   "critters": [
+    {
+     "sub": "EquipmentPunching7",
+     "name": "Diabolical_Gauntlet",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentPunching6",
+       "name": "Knuckle_Sabers",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentPunching5",
+         "name": "Eclectic_Ordeal",
+         "qty": 1,
+         "mats": [
+          {
+           "raw": "Critter5A",
+           "qty": 50
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentSword6": {
+   "name": "Magma Maul",
+   "critters": [
+    {
+     "sub": "EquipmentSword5",
+     "name": "Diabolical_Flesh_Ripper",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentSword4",
+       "name": "Slimsharp_Fin",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentSword3",
+         "name": "Deuscythe",
+         "qty": 1,
+         "mats": [
+          {
+           "raw": "Critter6A",
+           "qty": 15
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentBows11": {
+   "name": "Sediment Core Grunkler",
+   "critters": [
+    {
+     "sub": "EquipmentBows10",
+     "name": "Diabolical_Continuit",
+     "qty": 1,
+     "mats": [
+      {
+       "raw": "Critter10A",
+       "qty": 10
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentWands10": {
+   "name": "Cattle Core Soothsayer Staff",
+   "critters": [
+    {
+     "sub": "EquipmentWands9",
+     "name": "Diabolical_Opticule",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentWands8",
+       "name": "Skullslip_Hallow",
+       "qty": 1,
+       "mats": [
+        {
+         "raw": "Critter7",
+         "qty": 50000
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "FishingRod10": {
+   "name": "Dreadlo Rod",
+   "critters": [
+    {
+     "sub": "FishingRod9",
+     "name": "Starfire_Rod",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "FishingRod8",
+       "name": "Lustre_Rod",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "FishingRod7",
+         "name": "Void_Imperium_Rod",
+         "qty": 1,
+         "mats": [
+          {
+           "raw": "Critter5A",
+           "qty": 3
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "TrapBoxSet8": {
+   "name": "Egalitarian Traps",
+   "critters": [
+    {
+     "sub": "TrapBoxSet7",
+     "name": "Royal_Traps",
+     "qty": 1,
+     "mats": [
+      {
+       "raw": "Critter10",
+       "qty": 100000
+      },
+      {
+       "sub": "TrapBoxSet6",
+       "name": "Meaty_Traps",
+       "qty": 1,
+       "mats": [
+        {
+         "raw": "Critter8A",
+         "qty": 10
+        },
+        {
+         "sub": "TrapBoxSet5",
+         "name": "Steel_Traps",
+         "qty": 1,
+         "mats": [
+          {
+           "raw": "Critter6A",
+           "qty": 6
+          },
+          {
+           "sub": "TrapBoxSet4",
+           "name": "Natural_Traps",
+           "qty": 1,
+           "mats": [
+            {
+             "raw": "Critter4A",
+             "qty": 5
+            },
+            {
+             "sub": "TrapBoxSet3",
+             "name": "Wooden_Traps",
+             "qty": 1,
+             "mats": [
+              {
+               "raw": "Critter2A",
+               "qty": 2
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "raw": "Critter10A",
+     "qty": 100
+    }
+   ]
+  },
+  "MaxCapBagTr8": {
+   "name": "Colossal Critta Pouch",
+   "critters": [
+    {
+     "raw": "Critter10",
+     "qty": 900000
+    }
+   ]
+  },
+  "EquipmentPunching9": {
+   "name": "Crackled Skull Destroyer",
+   "critters": [
+    {
+     "sub": "EquipmentPunching8",
+     "name": "Molten_Core_Knucklers",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentPunching7",
+       "name": "Diabolical_Gauntlet",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentPunching6",
+         "name": "Knuckle_Sabers",
+         "qty": 1,
+         "mats": [
+          {
+           "sub": "EquipmentPunching5",
+           "name": "Eclectic_Ordeal",
+           "qty": 1,
+           "mats": [
+            {
+             "raw": "Critter5A",
+             "qty": 50
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentSword7": {
+   "name": "Skull Lance",
+   "critters": [
+    {
+     "sub": "EquipmentSword6",
+     "name": "Magma_Maul",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentSword5",
+       "name": "Diabolical_Flesh_Ripper",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentSword4",
+         "name": "Slimsharp_Fin",
+         "qty": 1,
+         "mats": [
+          {
+           "sub": "EquipmentSword3",
+           "name": "Deuscythe",
+           "qty": 1,
+           "mats": [
+            {
+             "raw": "Critter6A",
+             "qty": 15
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentBows12": {
+   "name": "Spine Tingler Sniper",
+   "critters": [
+    {
+     "sub": "EquipmentBows11",
+     "name": "Sediment_Core_Grunkler",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentBows10",
+       "name": "Diabolical_Continuit",
+       "qty": 1,
+       "mats": [
+        {
+         "raw": "Critter10A",
+         "qty": 10
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentWands11": {
+   "name": "Staff of the Undead Plague",
+   "critters": [
+    {
+     "sub": "EquipmentWands10",
+     "name": "Cattle_Core_Soothsayer_Staff",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentWands9",
+       "name": "Diabolical_Opticule",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentWands8",
+         "name": "Skullslip_Hallow",
+         "qty": 1,
+         "mats": [
+          {
+           "raw": "Critter7",
+           "qty": 50000
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentShoes39": {
+   "name": "Divvy Slippers",
+   "critters": [
+    {
+     "sub": "EquipmentShoes33",
+     "name": "Sheek_Scrubs",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentShoes24",
+       "name": "Lustre_Shieldshoe",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentShoes22",
+         "name": "Void_Imperium_Kicks",
+         "qty": 1,
+         "mats": [
+          {
+           "sub": "EquipmentShoes5",
+           "name": "Dementia_Boots",
+           "qty": 1,
+           "mats": [
+            {
+             "raw": "Critter1A",
+             "qty": 3
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sub": "EquipmentShoes31",
+     "name": "Chef_Hat_Shoes",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentShoes24",
+       "name": "Lustre_Shieldshoe",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentShoes22",
+         "name": "Void_Imperium_Kicks",
+         "qty": 1,
+         "mats": [
+          {
+           "sub": "EquipmentShoes5",
+           "name": "Dementia_Boots",
+           "qty": 1,
+           "mats": [
+            {
+             "raw": "Critter1A",
+             "qty": 3
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentPunching10": {
+   "name": "Pentastud Slapper",
+   "critters": [
+    {
+     "sub": "EquipmentPunching9",
+     "name": "Crackled_Skull_Destroyer",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentPunching8",
+       "name": "Molten_Core_Knucklers",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentPunching7",
+         "name": "Diabolical_Gauntlet",
+         "qty": 1,
+         "mats": [
+          {
+           "sub": "EquipmentPunching6",
+           "name": "Knuckle_Sabers",
+           "qty": 1,
+           "mats": [
+            {
+             "sub": "EquipmentPunching5",
+             "name": "Eclectic_Ordeal",
+             "qty": 1,
+             "mats": [
+              {
+               "raw": "Critter5A",
+               "qty": 50
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentSword8": {
+   "name": "Elegant Spear",
+   "critters": [
+    {
+     "sub": "EquipmentSword7",
+     "name": "Skull_Lance",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentSword6",
+       "name": "Magma_Maul",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentSword5",
+         "name": "Diabolical_Flesh_Ripper",
+         "qty": 1,
+         "mats": [
+          {
+           "sub": "EquipmentSword4",
+           "name": "Slimsharp_Fin",
+           "qty": 1,
+           "mats": [
+            {
+             "sub": "EquipmentSword3",
+             "name": "Deuscythe",
+             "qty": 1,
+             "mats": [
+              {
+               "raw": "Critter6A",
+               "qty": 15
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentBows13": {
+   "name": "Pristine Longbow",
+   "critters": [
+    {
+     "sub": "EquipmentBows12",
+     "name": "Spine_Tingler_Sniper",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentBows11",
+       "name": "Sediment_Core_Grunkler",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentBows10",
+         "name": "Diabolical_Continuit",
+         "qty": 1,
+         "mats": [
+          {
+           "raw": "Critter10A",
+           "qty": 10
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentWands12": {
+   "name": "Sparky Marble Staff",
+   "critters": [
+    {
+     "sub": "EquipmentWands11",
+     "name": "Staff_of_the_Undead_Plague",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentWands10",
+       "name": "Cattle_Core_Soothsayer_Staff",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentWands9",
+         "name": "Diabolical_Opticule",
+         "qty": 1,
+         "mats": [
+          {
+           "sub": "EquipmentWands8",
+           "name": "Skullslip_Hallow",
+           "qty": 1,
+           "mats": [
+            {
+             "raw": "Critter7",
+             "qty": 50000
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "FishingRod11": {
+   "name": "Marbiglass Rod",
+   "critters": [
+    {
+     "sub": "FishingRod10",
+     "name": "Dreadlo_Rod",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "FishingRod9",
+       "name": "Starfire_Rod",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "FishingRod8",
+         "name": "Lustre_Rod",
+         "qty": 1,
+         "mats": [
+          {
+           "sub": "FishingRod7",
+           "name": "Void_Imperium_Rod",
+           "qty": 1,
+           "mats": [
+            {
+             "raw": "Critter5A",
+             "qty": 3
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "TrapBoxSet9": {
+   "name": "Forbidden Traps",
+   "critters": [
+    {
+     "sub": "TrapBoxSet8",
+     "name": "Egalitarian_Traps",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "TrapBoxSet7",
+       "name": "Royal_Traps",
+       "qty": 1,
+       "mats": [
+        {
+         "raw": "Critter10",
+         "qty": 100000
+        },
+        {
+         "sub": "TrapBoxSet6",
+         "name": "Meaty_Traps",
+         "qty": 1,
+         "mats": [
+          {
+           "raw": "Critter8A",
+           "qty": 10
+          },
+          {
+           "sub": "TrapBoxSet5",
+           "name": "Steel_Traps",
+           "qty": 1,
+           "mats": [
+            {
+             "raw": "Critter6A",
+             "qty": 6
+            },
+            {
+             "sub": "TrapBoxSet4",
+             "name": "Natural_Traps",
+             "qty": 1,
+             "mats": [
+              {
+               "raw": "Critter4A",
+               "qty": 5
+              },
+              {
+               "sub": "TrapBoxSet3",
+               "name": "Wooden_Traps",
+               "qty": 1,
+               "mats": [
+                {
+                 "raw": "Critter2A",
+                 "qty": 2
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "raw": "Critter10A",
+       "qty": 100
+      }
+     ]
+    },
+    {
+     "raw": "Critter5A",
+     "qty": 1000
+    }
+   ]
+  },
+  "MaxCapBagTr9": {
+   "name": "Gargantuan Critta Pouch",
+   "critters": [
+    {
+     "raw": "Critter9",
+     "qty": 1500000
+    }
+   ]
+  },
+  "EquipmentPunching11": {
+   "name": "Mittens of the Gods",
+   "critters": [
+    {
+     "sub": "EquipmentPunching10",
+     "name": "Pentastud_Slapper",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentPunching9",
+       "name": "Crackled_Skull_Destroyer",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentPunching8",
+         "name": "Molten_Core_Knucklers",
+         "qty": 1,
+         "mats": [
+          {
+           "sub": "EquipmentPunching7",
+           "name": "Diabolical_Gauntlet",
+           "qty": 1,
+           "mats": [
+            {
+             "sub": "EquipmentPunching6",
+             "name": "Knuckle_Sabers",
+             "qty": 1,
+             "mats": [
+              {
+               "sub": "EquipmentPunching5",
+               "name": "Eclectic_Ordeal",
+               "qty": 1,
+               "mats": [
+                {
+                 "raw": "Critter5A",
+                 "qty": 50
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentSword9": {
+   "name": "Massive Godbreaker",
+   "critters": [
+    {
+     "sub": "EquipmentSword8",
+     "name": "Elegant_Spear",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentSword7",
+       "name": "Skull_Lance",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentSword6",
+         "name": "Magma_Maul",
+         "qty": 1,
+         "mats": [
+          {
+           "sub": "EquipmentSword5",
+           "name": "Diabolical_Flesh_Ripper",
+           "qty": 1,
+           "mats": [
+            {
+             "sub": "EquipmentSword4",
+             "name": "Slimsharp_Fin",
+             "qty": 1,
+             "mats": [
+              {
+               "sub": "EquipmentSword3",
+               "name": "Deuscythe",
+               "qty": 1,
+               "mats": [
+                {
+                 "raw": "Critter6A",
+                 "qty": 15
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentBows14": {
+   "name": "Doublestring Godshooter",
+   "critters": [
+    {
+     "sub": "EquipmentBows13",
+     "name": "Pristine_Longbow",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentBows12",
+       "name": "Spine_Tingler_Sniper",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentBows11",
+         "name": "Sediment_Core_Grunkler",
+         "qty": 1,
+         "mats": [
+          {
+           "sub": "EquipmentBows10",
+           "name": "Diabolical_Continuit",
+           "qty": 1,
+           "mats": [
+            {
+             "raw": "Critter10A",
+             "qty": 10
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentWands13": {
+   "name": "Magnifique Godcaster",
+   "critters": [
+    {
+     "sub": "EquipmentWands12",
+     "name": "Sparky_Marble_Staff",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentWands11",
+       "name": "Staff_of_the_Undead_Plague",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentWands10",
+         "name": "Cattle_Core_Soothsayer_Staff",
+         "qty": 1,
+         "mats": [
+          {
+           "sub": "EquipmentWands9",
+           "name": "Diabolical_Opticule",
+           "qty": 1,
+           "mats": [
+            {
+             "sub": "EquipmentWands8",
+             "name": "Skullslip_Hallow",
+             "qty": 1,
+             "mats": [
+              {
+               "raw": "Critter7",
+               "qty": 50000
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "FishingRod12": {
+   "name": "Angler of the Iliunne",
+   "critters": [
+    {
+     "sub": "FishingRod11",
+     "name": "Marbiglass_Rod",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "FishingRod10",
+       "name": "Dreadlo_Rod",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "FishingRod9",
+         "name": "Starfire_Rod",
+         "qty": 1,
+         "mats": [
+          {
+           "sub": "FishingRod8",
+           "name": "Lustre_Rod",
+           "qty": 1,
+           "mats": [
+            {
+             "sub": "FishingRod7",
+             "name": "Void_Imperium_Rod",
+             "qty": 1,
+             "mats": [
+              {
+               "raw": "Critter5A",
+               "qty": 3
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "TrapBoxSet10": {
+   "name": "Containment of the Zrgyios",
+   "critters": [
+    {
+     "sub": "TrapBoxSet9",
+     "name": "Forbidden_Traps",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "TrapBoxSet8",
+       "name": "Egalitarian_Traps",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "TrapBoxSet7",
+         "name": "Royal_Traps",
+         "qty": 1,
+         "mats": [
+          {
+           "raw": "Critter10",
+           "qty": 100000
+          },
+          {
+           "sub": "TrapBoxSet6",
+           "name": "Meaty_Traps",
+           "qty": 1,
+           "mats": [
+            {
+             "raw": "Critter8A",
+             "qty": 10
+            },
+            {
+             "sub": "TrapBoxSet5",
+             "name": "Steel_Traps",
+             "qty": 1,
+             "mats": [
+              {
+               "raw": "Critter6A",
+               "qty": 6
+              },
+              {
+               "sub": "TrapBoxSet4",
+               "name": "Natural_Traps",
+               "qty": 1,
+               "mats": [
+                {
+                 "raw": "Critter4A",
+                 "qty": 5
+                },
+                {
+                 "sub": "TrapBoxSet3",
+                 "name": "Wooden_Traps",
+                 "qty": 1,
+                 "mats": [
+                  {
+                   "raw": "Critter2A",
+                   "qty": 2
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "raw": "Critter10A",
+         "qty": 100
+        }
+       ]
+      },
+      {
+       "raw": "Critter5A",
+       "qty": 1000
+      }
+     ]
+    },
+    {
+     "raw": "Critter2A",
+     "qty": 25000
+    }
+   ]
+  },
+  "MaxCapBagTr10": {
+   "name": "Herculean Critta Pouch",
+   "critters": [
+    {
+     "raw": "Critter5",
+     "qty": 5555555
+    }
+   ]
+  },
+  "EquipmentPunching12": {
+   "name": "Talon of the Hawk",
+   "critters": [
+    {
+     "sub": "EquipmentPunching11",
+     "name": "Mittens_of_the_Gods",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentPunching10",
+       "name": "Pentastud_Slapper",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentPunching9",
+         "name": "Crackled_Skull_Destroyer",
+         "qty": 1,
+         "mats": [
+          {
+           "sub": "EquipmentPunching8",
+           "name": "Molten_Core_Knucklers",
+           "qty": 1,
+           "mats": [
+            {
+             "sub": "EquipmentPunching7",
+             "name": "Diabolical_Gauntlet",
+             "qty": 1,
+             "mats": [
+              {
+               "sub": "EquipmentPunching6",
+               "name": "Knuckle_Sabers",
+               "qty": 1,
+               "mats": [
+                {
+                 "sub": "EquipmentPunching5",
+                 "name": "Eclectic_Ordeal",
+                 "qty": 1,
+                 "mats": [
+                  {
+                   "raw": "Critter5A",
+                   "qty": 50
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentSword10": {
+   "name": "Sabertoothed Gorehacker",
+   "critters": [
+    {
+     "sub": "EquipmentSword9",
+     "name": "Massive_Godbreaker",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentSword8",
+       "name": "Elegant_Spear",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentSword7",
+         "name": "Skull_Lance",
+         "qty": 1,
+         "mats": [
+          {
+           "sub": "EquipmentSword6",
+           "name": "Magma_Maul",
+           "qty": 1,
+           "mats": [
+            {
+             "sub": "EquipmentSword5",
+             "name": "Diabolical_Flesh_Ripper",
+             "qty": 1,
+             "mats": [
+              {
+               "sub": "EquipmentSword4",
+               "name": "Slimsharp_Fin",
+               "qty": 1,
+               "mats": [
+                {
+                 "sub": "EquipmentSword3",
+                 "name": "Deuscythe",
+                 "qty": 1,
+                 "mats": [
+                  {
+                   "raw": "Critter6A",
+                   "qty": 15
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentBows15": {
+   "name": "Raptor Shardslinger",
+   "critters": [
+    {
+     "sub": "EquipmentBows14",
+     "name": "Doublestring_Godshooter",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentBows13",
+       "name": "Pristine_Longbow",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentBows12",
+         "name": "Spine_Tingler_Sniper",
+         "qty": 1,
+         "mats": [
+          {
+           "sub": "EquipmentBows11",
+           "name": "Sediment_Core_Grunkler",
+           "qty": 1,
+           "mats": [
+            {
+             "sub": "EquipmentBows10",
+             "name": "Diabolical_Continuit",
+             "qty": 1,
+             "mats": [
+              {
+               "raw": "Critter10A",
+               "qty": 10
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "EquipmentWands14": {
+   "name": "Beastly Orblauncher",
+   "critters": [
+    {
+     "sub": "EquipmentWands13",
+     "name": "Magnifique_Godcaster",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "EquipmentWands12",
+       "name": "Sparky_Marble_Staff",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "EquipmentWands11",
+         "name": "Staff_of_the_Undead_Plague",
+         "qty": 1,
+         "mats": [
+          {
+           "sub": "EquipmentWands10",
+           "name": "Cattle_Core_Soothsayer_Staff",
+           "qty": 1,
+           "mats": [
+            {
+             "sub": "EquipmentWands9",
+             "name": "Diabolical_Opticule",
+             "qty": 1,
+             "mats": [
+              {
+               "sub": "EquipmentWands8",
+               "name": "Skullslip_Hallow",
+               "qty": 1,
+               "mats": [
+                {
+                 "raw": "Critter7",
+                 "qty": 50000
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "FishingRod13": {
+   "name": "Prehistoric Rod",
+   "critters": [
+    {
+     "sub": "FishingRod12",
+     "name": "Angler_of_the_Iliunne",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "FishingRod11",
+       "name": "Marbiglass_Rod",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "FishingRod10",
+         "name": "Dreadlo_Rod",
+         "qty": 1,
+         "mats": [
+          {
+           "sub": "FishingRod9",
+           "name": "Starfire_Rod",
+           "qty": 1,
+           "mats": [
+            {
+             "sub": "FishingRod8",
+             "name": "Lustre_Rod",
+             "qty": 1,
+             "mats": [
+              {
+               "sub": "FishingRod7",
+               "name": "Void_Imperium_Rod",
+               "qty": 1,
+               "mats": [
+                {
+                 "raw": "Critter5A",
+                 "qty": 3
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "TrapBoxSet11": {
+   "name": "Prehistoric Traps",
+   "critters": [
+    {
+     "sub": "TrapBoxSet10",
+     "name": "Containment_of_the_Zrgyios",
+     "qty": 1,
+     "mats": [
+      {
+       "sub": "TrapBoxSet9",
+       "name": "Forbidden_Traps",
+       "qty": 1,
+       "mats": [
+        {
+         "sub": "TrapBoxSet8",
+         "name": "Egalitarian_Traps",
+         "qty": 1,
+         "mats": [
+          {
+           "sub": "TrapBoxSet7",
+           "name": "Royal_Traps",
+           "qty": 1,
+           "mats": [
+            {
+             "raw": "Critter10",
+             "qty": 100000
+            },
+            {
+             "sub": "TrapBoxSet6",
+             "name": "Meaty_Traps",
+             "qty": 1,
+             "mats": [
+              {
+               "raw": "Critter8A",
+               "qty": 10
+              },
+              {
+               "sub": "TrapBoxSet5",
+               "name": "Steel_Traps",
+               "qty": 1,
+               "mats": [
+                {
+                 "raw": "Critter6A",
+                 "qty": 6
+                },
+                {
+                 "sub": "TrapBoxSet4",
+                 "name": "Natural_Traps",
+                 "qty": 1,
+                 "mats": [
+                  {
+                   "raw": "Critter4A",
+                   "qty": 5
+                  },
+                  {
+                   "sub": "TrapBoxSet3",
+                   "name": "Wooden_Traps",
+                   "qty": 1,
+                   "mats": [
+                    {
+                     "raw": "Critter2A",
+                     "qty": 2
+                    }
+                   ]
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "raw": "Critter10A",
+           "qty": 100
+          }
+         ]
+        },
+        {
+         "raw": "Critter5A",
+         "qty": 1000
+        }
+       ]
+      },
+      {
+       "raw": "Critter2A",
+       "qty": 25000
+      }
+     ]
+    },
+    {
+     "raw": "Critter10A",
+     "qty": 1000
+    }
+   ]
+  },
+  "MaxCapBagTr11": {
+   "name": "Enormous Critta Pouch",
+   "critters": [
+    {
+     "raw": "Critter11",
+     "qty": 1500000
+    }
+   ]
+  }
+ }
+}

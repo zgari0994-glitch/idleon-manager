@@ -382,3 +382,8 @@ levers.py match adds notes (bubble cauldron+index), label-checked parent path, e
 
 ## T139 2026-12-10 (queue 65, part)
 - trapplan.py: EXP-only traps out of placed counts; refinery critter stall check from Toolbox hasMissingMats (line only when an active salt is short, cover in notes); ballot flags from Toolbox voteBallot.ts active flag (Meritocracy shiny critters = tier 1 vote line; Bonus Ballot trapping EXP only if a char is under trapping 48). None fire on 0037.
+
+## T140 2026-12-10 (queue 65 DONE)
+- trapplan.py section 6: critter-cost bubbles from results/corgan/upgrades.json bubbles rows (cost list per row, item CritterN). BUBBLE_BAR 1e8 (Zack T135: past ~100M No Bubble Left Behind / atoms cover it) -> note. Under the bar: stock (data.item_count) short -> tier 3 trapping line; affordable -> note (buying is Cat's alchemy).
+- trapplan.py section 7: critter crafts. sources/toolbox/crafts-critter.json = Toolbox data/website-data/crafts.json filtered to the 84 recipes using critters (nested sub-crafts kept when they use critters). Needed = rawName not obtained in account.looty slabItems; sub-crafts already obtained count as done (my read). Line only when critters short; else note.
+- 0037 result: lines Premigreen (Dung Beat 25.5M, hold 1.33M), Gargantuan Critta Pouch (Honker 1.5M, hold 39.8k). Notes: Brittley Spears, Buff Boi, Green Bargain, Call Me Pope, Big Game Hunter affordable; Yellow Bargain 228M + Petting the Rift 1B past bar; Herculean + Enormous Critta Pouch covered, not crafted.

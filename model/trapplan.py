@@ -12,7 +12,7 @@ length: shiny/hr comes from collecting more often, not from longer boxes. The 20
 Order (approved): non-shiny critter vial gaps first, then trapping level to the best trap quality, then shinies.
 Within vials: ranked by hours to the next level at the account's live trap count (Zack T135: weigh time, not only value).
 EXP-only switch reads trap mode from the save (T138); EXP-only traps excluded from counts, refinery stall check and
-ballot / Meritocracy trapping flags (T139). Not built yet (still queue 65): critter-cost bubbles, craft recipes.
+ballot / Meritocracy trapping flags (T139); critter-cost bubbles and critter crafts not on the Slab (T140).
 """
 import json
 from collections import Counter
@@ -23,6 +23,7 @@ VIAL_COST = [0, 100, 1e3, 2500, 1e4, 5e4, 1e5, 5e5, 1000001, 5e6, 25e6, 1e8, 1e9
 VIAL_MAX = 13
 ROYAL_LEVEL = 48       # Royal Traps = best placeable trap type (Toolbox shared-data traps 0-6); trapping level to equip
 OWNER = 'Tacular'
+BUBBLE_BAR = 1e8       # Zack T135: critter bubble levels past ~100M are covered by No Bubble Left Behind / atoms
 
 
 def _rnd(n):
@@ -208,8 +209,54 @@ def plan(d=None, traps=None):
                               text=f"W2 Bonus Ballot: trapping EXP (+{_rnd(b.get('bonus') or 0)}%) is up, vote it for {', '.join(low_lv)}",
                               why=f"they are under trapping {ROYAL_LEVEL} (Royal Traps)"))
 
-    # Not built yet (queue 65): critter-cost bubbles (cost formula not in the parsed save; Zack T135: past ~100M,
-    # No Bubble Left Behind / atoms cover it) and craft recipes.
+    # ---- 6. critter-cost bubbles (T140) ----
+    # Next-level cost from the upgrade engine (results/corgan/upgrades.json bubbles rows, his bubbleUpgradeCosts).
+    # Zack T135: past ~100M a level, No Bubble Left Behind / atom discounts cover it (his read) -> note only.
+    # Line only when under that bar and the stock is short (a trapping need); affordable = Cat's alchemy, note only.
+    def _crit(rn):
+        return ('shiny ' if rn.endswith('A') else '') + names.get(rn.rstrip('A'), rn)
+    try:
+        bub = json.loads((ROOT / 'results/corgan/upgrades.json').read_text())['systems']['bubbles']['rows']
+    except Exception as e:
+        bub = []; missing.append(f'bubbles: {e}')
+    for r in bub:
+        for m in r.get('cost') or []:
+            rn = str(m.get('item') or '')
+            if not rn.startswith('Critter'): continue
+            need, have = m.get('amount') or 0, d.item_count(rn)
+            nm = r['name'].title()
+            if need >= BUBBLE_BAR:
+                notes.append(f"Bubble {nm} {r['level']} -> {r['level'] + 1}: {_rnd(need)} {_crit(rn)}, past {_rnd(BUBBLE_BAR)} (No Bubble Left Behind / atoms)")
+            elif have < need:
+                lines.append(dict(kind='bubble', tier=3,
+                                  text=f"Traps on {_crit(rn)} for bubble {nm} {r['level']} -> {r['level'] + 1}",
+                                  why=f"needs {_rnd(need)}, you hold {_rnd(have)}"))
+            else:
+                notes.append(f"Bubble {nm} {r['level']} -> {r['level'] + 1}: {_rnd(need)} {_crit(rn)}, held {_rnd(have)} (affordable, alchemy)")
+
+    # ---- 7. critter crafts not on the Slab yet (T140) ----
+    # Recipes from sources/toolbox/crafts-critter.json (Toolbox crafts.json, critter-using only). Needed = item never
+    # obtained (Slab, account.looty slabItems obtained False); sub-crafts already obtained count as done (my read).
+    try:
+        rec = json.loads((ROOT / 'sources/toolbox/crafts-critter.json').read_text())['recipes']
+        got = {i.get('rawName') for i in d.get('account.looty').get('slabItems') or [] if i.get('obtained')}
+    except Exception as e:
+        rec, got = {}, set(); missing.append(f'crafts: {e}')
+    def _need(mats, mult, acc):
+        for m in mats:
+            if 'raw' in m: acc[m['raw']] = acc.get(m['raw'], 0) + m['qty'] * mult
+            elif m['sub'] not in got: _need(m['mats'], mult * m['qty'], acc)
+        return acc
+    for raw, rc in rec.items():
+        if raw in got: continue
+        acc = _need(rc['critters'], 1, {})
+        short = {k: v for k, v in acc.items() if d.item_count(k) < v}
+        if short:
+            lines.append(dict(kind='craft', tier=3,
+                              text=f"Traps on {', '.join(_crit(k) for k in short)} for {rc['name']} (anvil craft, not on your Slab yet)",
+                              why='needs ' + ', '.join(f"{_rnd(v)} {_crit(k)} (hold {_rnd(d.item_count(k))})" for k, v in short.items())))
+        elif acc:
+            notes.append(f"Craft {rc['name']}: critters covered, not on Slab yet")
 
     # ---- 3. shinies: what drives the rate ----
     notes.append("Shinies: every trap already hits the shiny cap (1 per collection), so shiny/hr = collections/hr; "
