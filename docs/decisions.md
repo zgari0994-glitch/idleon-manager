@@ -379,3 +379,6 @@ levers.py match adds notes (bubble cauldron+index), label-checked parent path, e
 
 ## T138 2026-12-10 (queue 65, part)
 - model/trapplan.py: saved trap mode from the save (account.traps trapType + trapData.quantity==0 = EXP-only), merged into saved_traps as box_type/exp_only; switch line now live (Totle box 3, 20h, trapping 109). No runner change: the planned run-traps.mjs edit was not needed.
+
+## T139 2026-12-10 (queue 65, part)
+- trapplan.py: EXP-only traps out of placed counts; refinery critter stall check from Toolbox hasMissingMats (line only when an active salt is short, cover in notes); ballot flags from Toolbox voteBallot.ts active flag (Meritocracy shiny critters = tier 1 vote line; Bonus Ballot trapping EXP only if a char is under trapping 48). None fire on 0037.

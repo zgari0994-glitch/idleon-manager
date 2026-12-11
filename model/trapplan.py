@@ -11,7 +11,8 @@ length: shiny/hr comes from collecting more often, not from longer boxes. The 20
 
 Order (approved): non-shiny critter vial gaps first, then trapping level to the best trap quality, then shinies.
 Within vials: ranked by hours to the next level at the account's live trap count (Zack T135: weigh time, not only value).
-EXP-only switch reads trap mode from the save (T138). Not built yet (still queue 65): bubble / refinery / craft critter sinks, ballot shiny-week flag.
+EXP-only switch reads trap mode from the save (T138); EXP-only traps excluded from counts, refinery stall check and
+ballot / Meritocracy trapping flags (T139). Not built yet (still queue 65): critter-cost bubbles, craft recipes.
 """
 import json
 from collections import Counter
@@ -56,9 +57,25 @@ def plan(d=None, traps=None):
     for c in chars:
         for o in c.get('options') or []: names[o['key']] = o['critter']
 
-    # traps each character has out now, and the box length he mostly uses (= set-and-forget length)
-    placed = {c['name']: len(c.get('saved_traps') or []) for c in chars}
-    lens = Counter(t.get('box_hours') for c in chars for t in c.get('saved_traps') or [] if t.get('box_hours'))
+    # Trap mode from the save (Toolbox parsers/world-3/traps.ts: trapType = box 0 Cardboard..6 Royal, trapData =
+    # shared-data traps row for that box + length; quantity 0 = EXP-only row). T138; T139: EXP-only traps catch no
+    # critters, so they are left out of every placed count.
+    try:
+        live = d.get('account.traps') or []
+    except Exception as e:
+        live = []; missing.append(f'save traps: {e}')
+    for c in chars:
+        ci = c.get('ci')
+        lt = live[ci] if isinstance(ci, int) and ci < len(live) else []
+        for t, s_ in zip(c.get('saved_traps') or [], lt or []):
+            td = s_.get('trapData') or {}
+            t['box_type'] = s_.get('trapType')
+            if td: t['exp_only'] = td.get('quantity') == 0
+
+    # critter traps each character has out now (EXP-only excluded), and the box length he mostly uses
+    placed = {c['name']: sum(1 for t in c.get('saved_traps') or [] if not t.get('exp_only')) for c in chars}
+    lens = Counter(t.get('box_hours') for c in chars for t in c.get('saved_traps') or []
+                   if t.get('box_hours') and not t.get('exp_only'))
     usual = lens.most_common(1)[0][0] if lens else 40
 
     def row(c, key, hours):
@@ -139,20 +156,7 @@ def plan(d=None, traps=None):
         lines.append(dict(kind='level', tier=2,
                           text=f"{c['name']}: EXP traps until trapping {ROYAL_LEVEL} (now {c['trapping_level']})",
                           why="Royal Traps unlock there, the best critter box"))
-    # EXP-only traps on a character already past the bar -> switch line.
-    # Trap mode read from the save (Toolbox parsers/world-3/traps.ts: trapType = box 0 Cardboard..6 Royal, trapData =
-    # shared-data traps row for that box + length; quantity 0 = EXP-only row, e.g. box 3 all rows). T138, no runner change.
-    try:
-        live = d.get('account.traps') or []
-    except Exception as e:
-        live = []; missing.append(f'save traps: {e}')
-    for c in chars:
-        ci = c.get('ci')
-        lt = live[ci] if isinstance(ci, int) and ci < len(live) else []
-        for t, s in zip(c.get('saved_traps') or [], lt or []):
-            td = s.get('trapData') or {}
-            t['box_type'] = s.get('trapType')
-            if td: t['exp_only'] = td.get('quantity') == 0
+    # EXP-only traps on a character already past the bar -> switch line (trap mode annotated above, T138).
     for c in chars:
         st = c.get('saved_traps') or []
         if (c.get('trapping_level') or 0) >= ROYAL_LEVEL and st and all(not t.get('key') or t.get('critters') == 0
@@ -160,6 +164,52 @@ def plan(d=None, traps=None):
             lines.append(dict(kind='switch', tier=2,
                               text=f"{c['name']}: switch EXP-only traps to critter traps",
                               why=f"trapping {c['trapping_level']} is past Royal Traps ({ROYAL_LEVEL}), EXP traps add no critters"))
+
+    # ---- 4. refinery critter sinks (T139) ----
+    # Toolbox parsers/world-3/refinery.ts hasMissingMats: a salt stalls when stock < floor(rank^1.5) x quantity per
+    # cycle (non-salt mats). Line only when an active salt is short; cover in cycles goes to notes.
+    try:
+        salts = d.get('account.refinery').get('salts') or []
+    except Exception as e:
+        salts = []; missing.append(f'refinery: {e}')
+    for sl in salts:
+        for m in sl.get('cost') or []:
+            rn = str(m.get('rawName') or '')
+            if not rn.startswith('Critter'): continue
+            per = int((sl.get('rank') or 0) ** 1.5) * (m.get('quantity') or 0)
+            have = m.get('totalAmount') or 0
+            salt = (sl.get('saltName') or '').replace('_', ' ')
+            crit = ('shiny ' if rn.endswith('A') else '') + names.get(rn.rstrip('A'), rn)
+            if sl.get('active') and per and have < per:
+                lines.append(dict(kind='refinery', tier=1,
+                                  text=f"Refinery stalled on {crit}: put traps on {crit} (W3 refinery, {salt})",
+                                  why=f"each cycle eats {_rnd(per)}, you hold {_rnd(have)}"))
+            elif per:
+                notes.append(f"Refinery {salt}: {_rnd(per)} {crit}/cycle at rank {sl.get('rank')}, "
+                             f"stock {_rnd(have)} = {_rnd(have // per)} cycles")
+
+    # ---- 5. ballot / Meritocracy weeks that move trapping (T139) ----
+    # Toolbox parsers/world-2/voteBallot.ts: active = on this week's ballot (index in voteCategories[1:] / voteCat2[1:]).
+    try:
+        vb = d.get('account.voteBallot') or {}
+    except Exception as e:
+        vb = {}; missing.append(f'ballot: {e}')
+    low_lv = [c['name'] for c in chars if (c.get('trapping_level') or 0) < ROYAL_LEVEL]
+    for b in vb.get('meritocracyBonuses') or []:
+        desc = (b.get('description') or '').lower()
+        if b.get('active') and 'shiny_critters' in desc:
+            lines.append(dict(kind='ballot', tier=1,
+                              text=f"W7 Meritocracy: vote shiny critters (+{_rnd(b.get('bonus') or 0)}%), then short boxes on shiny targets",
+                              why="rare shiny week; every trap already hits the shiny cap, so the multiplier is pure gain per collection"))
+    for b in vb.get('bonuses') or []:
+        desc = (b.get('0') or '').lower()
+        if b.get('active') and 'trapping_exp' in desc and low_lv:
+            lines.append(dict(kind='ballot', tier=2,
+                              text=f"W2 Bonus Ballot: trapping EXP (+{_rnd(b.get('bonus') or 0)}%) is up, vote it for {', '.join(low_lv)}",
+                              why=f"they are under trapping {ROYAL_LEVEL} (Royal Traps)"))
+
+    # Not built yet (queue 65): critter-cost bubbles (cost formula not in the parsed save; Zack T135: past ~100M,
+    # No Bubble Left Behind / atoms cover it) and craft recipes.
 
     # ---- 3. shinies: what drives the rate ----
     notes.append("Shinies: every trap already hits the shiny cap (1 per collection), so shiny/hr = collections/hr; "
