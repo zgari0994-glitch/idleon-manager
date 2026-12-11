@@ -167,12 +167,42 @@ def tier_line(p=None):
     return f"Compass AutoReview {p['ar_tier']} ({p['tier_tab']}); medallions {p['have']}; next abomination #{p['abom']['n'] if p['abom'] else '-'}"
 
 
+def dust_maps(dust, nick='Autistacular'):
+    """Rank this character's reachable non-candy FIGHTING AFK maps for one dust type: AFK sim kills (results/corgan/afk.json)
+    x the map mob's dustBaseQuantity (Toolbox compass medallions). Relative ranking only, same dust multipliers on every map = my read."""
+    a = json.load(open(ROOT / 'results' / 'corgan' / 'afk.json'))
+    c = next((x for x in a['characters'] if x['name'] == nick), None)
+    if not c: return [], a.get('snapshot')
+    t = json.load(gzip.open(sorted((ROOT / 'snapshots').glob('*/tb_parsed.json.gz'))[-1]))
+    C = t['account']['compass']; names = [d['name'] for d in C.get('dusts', [])]
+    med = {}
+    for m in C.get('medallions', []):
+        if str(m.get('mapIndex', '')).isdigit(): med.setdefault(int(m['mapIndex']), []).append(m)
+    rows = []
+    for mp in c['maps']:
+        if mp.get('partial') or (mp.get('survivability') or 0) < 100: continue
+        for m in med.get(mp['mapIdx'], []):
+            ty = int(m['dustType']) if str(m.get('dustType', '')).isdigit() else -1
+            if m.get('AFKtype') == 'FIGHTING' and 0 <= ty < len(names) and names[ty] == dust:
+                rows.append({'score': mp['reward_kills'] * float(m['dustBaseQuantity']), 'world': mp['world'], 'map': mp['map'], 'mob': m['Name'].replace('_', ' ')})
+    rows.sort(key=lambda r: -r['score'])
+    return rows, a.get('snapshot')
+
+
 def park_fields(p=None):
-    """Tacular's AFK park line while Compass is a top-10 need. Zack picks the map; per-map AFK rates aren't in the data."""
+    """Tacular's AFK park line while Compass is a top-10 need. Map = best map for the biggest-gap dust (dust_maps): moons bank on any
+    non-candy fighting AFK map, and each moon pays dust at the rate of the map he stands on when it's used, so one map does both."""
     p = p or plan()
     import score as S
     r = S.need_rank('Compass')
     d = p['worst_dust'] or 'Stardust'
-    return {'where': f"Fighting AFK (no candy) on a {d} map, your pick (per-map AFK dust rates aren't in the data)",
-            'why': f"Compass is the #{r} need and {d} is the biggest gap to {p['tier_tab']} (needs at least {p['gap_ratio'].get(d, 0):.1f}x your balance, next-level costs only, my read). {AETHER}",
-            'src': 'idleon.wiki Wind Walker (fan wiki, flagged) + save'}
+    rows, snap = dust_maps(d)
+    if rows:
+        b = rows[0]; x = f", {b['score'] / rows[1]['score']:.1f}x the next best ({rows[1]['map']})" if len(rows) > 1 and rows[1]['score'] else ''
+        where = f"W{b['world']} {b['map']} ({b['mob']}), Fighting AFK, no candy. Use Aethermoons while standing here"
+        best = f"Best {d} map he can hold: most AFK kills x {d} per kill{x} (AFK sim on save {snap}, my read). "
+    else:
+        where = f"Fighting AFK (no candy) on a {d} map: no {d} map ranked (AFK sim missing for him)"; best = ''
+    return {'where': where,
+            'why': (f"Compass is the #{r} need and {d} is the biggest gap to {p['tier_tab']} (needs at least {p['gap_ratio'].get(d, 0):.1f}x your balance, next-level costs only, my read). " if p['gap_ratio'].get(d, 0) >= 1 else f"Compass is the #{r} need; every next level toward {p['tier_tab']} is affordable now, {d} is the biggest spend (next-level costs only, my read). ") + f"{best}{AETHER}",
+            'src': 'idleon.wiki Wind Walker (fan wiki, flagged) + save + corgan AFK sim'}
