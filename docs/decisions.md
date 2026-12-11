@@ -366,3 +366,8 @@ levers.py match adds notes (bubble cauldron+index), label-checked parent path, e
 - (T135 cont.) Flag to build: character on an EXP-only trap (Natural) whose trapping level target is met -> line "switch to critter traps". Totle is on Natural 20h at trapping 109 now.
 - (T135 cont.) Other critter sinks: Toolbox crafts.json recipes use Critter1/1A/2/2A/3A/4/4A/5/5A/6/6A/7/8A/9/9A/10/10A/11. Check which of those crafts are still needed before calling trapping done.
 - (T135 cont., Zack) Critter sinks for the plan: vials, bubbles (critter-cost bubbles; past ~100M cost, No Bubble Left Behind / atom discounts cover it, his read), refinery (one character feeding critters), crafts. Not 'done': near-term trapping = finish vial gaps, then mostly shiny Tuttle + one character on refinery critters. Build checks each sink's live need before assigning traps.
+
+## T136 (2026-12-10) queue 65 data step
+- Runner 64efa57 run-traps.mjs: by_critter table per character (best box set per critter x box duration by critters/hr), compact rows [hours, box type, critters/hr, exp/hr, shiny/hr]. Fixes the T135 gap (40h rates were Froge-only). Rerun traps only on 0037 (no pull), run 48694742866 green.
+- 0037 sample, 40h Royal Tuttle per trap-hour: ~150k-450k critters/hr (Tacular 451k, Ticles 359k), shiny ~0.0066/hr on most, Tacular ~3/hr, Tachio ~0.16/hr. Per-trap rates: multiply by traps placed (note in file).
+- Open: 20-min rows give shiny_expected 1 per trap for Critter1-7 (3/hr), far above 40h rates; likely a floor in his rareExpected for short traps (my read). Confirm before using short-trap shiny rates.
