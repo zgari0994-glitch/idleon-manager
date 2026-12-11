@@ -39,7 +39,9 @@ def line(a):
 
 def oldtag(items):
     h = max((a.get('age_h') or 0 for a in items), default=0)
-    return f'<div class="age">some lines are from a save up to {h:.0f}h older than this pull</div>' if h >= 1 else ''
+    f = sorted({(a.get('src') or '').removesuffix('.json') for a in items if a.get('failed_on')})
+    t = f'<div class="age">{", ".join(f)} failed on this save: those lines are from an older save</div>' if f else ''  # T132 queue 63
+    return t + (f'<div class="age">some lines are from a save up to {h:.0f}h older than this pull</div>' if h >= 1 else '')
 
 
 def card(nick, c, n):
@@ -130,7 +132,9 @@ def render(b):
     return (f'<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<title>IdleOn cards (new)</title><style>{CSS}</style></head><body><header><b>IdleOn cards</b> '
             f'<span class="s">save {E(b.get("snapshot"))}, {age} at build. Main goal: {E((b.get("main_goal") or {}).get("section", "none"))}</span>'
-            f'<nav>{nav}</nav></header><main>{"".join(parts)}</main></body></html>')
+            f'<nav>{nav}</nav></header>'
+            + (f'<div class="card age"><b>Optimizers failed on save {E(b["failed"]["save"])}:</b> {E(", ".join(b["failed"]["systems"]))}. '
+               f'Their lines show older results.</div>' if b.get('failed') else '') + f'<main>{"".join(parts)}</main></body></html>')
 
 
 if __name__ == '__main__':

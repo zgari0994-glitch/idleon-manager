@@ -1023,6 +1023,7 @@ def md(b, only=None):
         out.append(f"## {nick}")
         for a in c['actions']:
             ag = f" [save {a['age_h']}h older]" if a.get('age_h') else ''
+            if a.get('failed_on'): ag += f" [optimizer failed on {a['failed_on']}]"
             sv = f" [{a['serves']}]" if a.get('serves') else ''
             out.append(f"- T{a['tier']} {a['text']} ({a['why']}){sv}{ag}")
         for x in c.get('before_claim') or []: out.append(f"- Before claiming AFK (all): {x}")
@@ -1033,8 +1034,22 @@ def md(b, only=None):
     return '\n'.join(out)
 
 
+def mark_failed(b):
+    """T132 queue 63: runner writes results/corgan/run-status.json each daily run. A system that was due on the latest
+    save but wrote nothing is listed as failed; its lines (old file) get failed_on, so the card says so instead of quietly
+    showing old numbers. Status from an older save = that run's own failures, still shown (results stay that old)."""
+    try: st = json.load(open(RES / 'run-status.json'))
+    except Exception: return b
+    bad = st.get('failed') or []
+    b['failed'] = {'save': st.get('snapshot'), 'systems': bad, 'run_utc': st.get('utc')} if bad else None
+    for c in (b.get('cards') or {}).values():
+        for a in (c.get('actions') or []) + ([c['park']] if c.get('park') else []):
+            if (a.get('src') or '').removesuffix('.json') in bad: a['failed_on'] = st.get('snapshot')
+    return b
+
+
 if __name__ == '__main__':
-    b = build()
+    b = mark_failed(build())
     if len(sys.argv) > 1: print(md(b, sys.argv[1])); sys.exit()
     json.dump(b, open(ROOT / 'plans' / 'brain.json', 'w'), indent=1, default=list)
     (ROOT / 'plans' / 'brain.md').write_text(md(b))
