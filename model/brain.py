@@ -849,7 +849,7 @@ def adapt_coralkid(latest_utc):
         out.append(act('Global', 'God Rank', f"God Rank: make offering slot {rec['slot'] + 1} (tier {rec['tier']}, "
                        f"{short(rec['cost'])} offerings, {rec['chance'] * 100:.0f}% chance)",
                        f"corgan's recommended offer; rank {ru.get('level')} -> {est.get('target')}, ~{est.get('expectedAttempts', 0):.1f} "
-                       f"attempts expected; rank up = +{ru.get('claim_point_gain_pct', 0):.1f}% claim points", 2, 0,
+                       f"attempts expected; rank up = " + (f"+{ru['claim_point_gain_pct']:.1f}% claim points" if ru.get('claim_point_gain_pct') is not None else "claim point gain not in results"), 2, 0,
                        'coralkid.json', d['save_utc']))
     rs = d.get('reserve') or {}
     left = (d.get('points') or 0) - ((rs.get('points') or 0) if rs.get('available') else 0)
@@ -896,6 +896,40 @@ def plain_step(k):
     return f"{STEP_NICE.get(k['from'], k['from'].replace('_', ' '))} {VERB.get(k['kind'], k['kind'])} {STEP_NICE.get(k['serves'], k['serves'].replace('_', ' '))}{at}"
 
 
+# Queue 64 (T134): timing reminders only when they apply, checked on the save, never a standing "check X" line.
+KPK_VOTE = 5            # Toolbox voteBallot bonuses[5] = VoteBon5 "x Kill per Kill" (Toolbox parser, T134)
+BALLOT_WEEK, BALLOT_OFFSET = 604800, 197860   # Toolbox pages/account/world-2/vote-ballot.jsx weekLeft(GlobalTime, offset)
+
+
+def timing_line(l):
+    """shrines: shown only when a shrine has placed False. ballot (kills-per-kill): shown only when Kill per Kill is on this
+    week's ballot, leads the live vote, and the ballot week ends within 24h of the save. Votes missing from the save
+    (carried) = say so, never guess."""
+    try:
+        root = str(Path(__file__).resolve().parent.parent)
+        if root not in sys.path: sys.path.insert(0, root)
+        from model import data as Dm
+        D = Dm.load()
+        if l['from'] == 'shrines':
+            off = [s['name'].replace('_', ' ') for s in D.get('account.shrines') if not s.get('placed')]
+            return f"shrines: place {', '.join(off)} before large AFK claims (XP lost otherwise)" if off else None
+        if l['from'] == 'ballot':
+            if Dm.carried(D.stamp).get('serverVars'):
+                return "ballot: this week's votes aren't in this save; check in game for a Kill per Kill vote before claiming"
+            sv = D.get('account.serverVars')
+            cats, pct = (sv.get('voteCategories') or [])[1:], sv.get('votePercent') or []
+            if KPK_VOTE not in cats: return None
+            i = cats.index(KPK_VOTE)
+            if (pct[i] if i < len(pct) else 0) < max(pct or [0]): return None
+            t = float(D.get('account.timeAway.GlobalTime'))
+            left_h = (BALLOT_WEEK - (t + BALLOT_OFFSET) % BALLOT_WEEK) / 3600
+            if left_h > 24: return None
+            return f"ballot: Kill per Kill leads the vote ({pct[i]}%) and the week ends in ~{left_h:.0f}h; bank AFK, claim after it starts"
+    except Exception as e:  # DataMissing or odd save: say it, never drop silently
+        return f"{l['from']}: couldn't check this save ({type(e).__name__})"
+    return f"{l['from']}: {l['what']}"
+
+
 def park(latest_utc, ch_info=None, links=()):
     """AFK park (A: Zack T105): never class EXP; park = the character's step in the main-goal chain. AFK results only
     rate maps, so the map pick = most credited kills (feeds Death Note / drop rate / map pushes); the chain link that
@@ -909,7 +943,7 @@ def park(latest_utc, ch_info=None, links=()):
         else:
             k = next((s for s in ch_info['steps'] if s['from'] in KILL_NODES), None)
             if k: kill_step, kill_node = plain_step(k), k['from']
-    before = [f"{l['from']}: {l['what']}" for l in links if l['to'] == 'combat' and l['kind'] == 'timing']
+    before = [t for t in (timing_line(l) for l in links if l['to'] == 'combat' and l['kind'] == 'timing') if t]
     out = {}
     for ch in a['characters']:
         nick = FULL.get(ch['name'], ch['name'])

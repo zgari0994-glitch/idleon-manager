@@ -343,3 +343,8 @@ levers.py match adds notes (bubble cauldron+index), label-checked parent path, e
 - Lines keep brain order (tier, then rank); tier numbers hidden. System shown as a small tag, prefix stripped from text. e-notation rounded to game suffixes up to QQQ, beyond that kept as e-number (my read on suffix names past QQQ: unknown, so not guessed).
 - Results older than the latest save carry "from a save Nh older" (PLAN 5.2).
 - Pipeline: brain.py + cards_new.py run after checklist.py in zack-pull and zack-rescore, non-fatal (old page must still ship until 62 review).
+
+## T134 (2026-12-10) queue 64
+- brain.py timing_line(): before-claim reminders are checks, not standing lines (Zack T133 memory: no rules that just say check). Shrines: any account.shrines placed False -> named. Ballot: KPK_VOTE=5 (Toolbox voteBallot bonuses[5], VoteBon5 'x Kill per Kill'); serverVars.voteCategories[0] = running bonus, [1:] = ballot, votePercent aligned to [1:] (Toolbox voteBallot.ts); hours left = (604800 - (GlobalTime + 197860) % 604800)/3600 (Toolbox vote-ballot.jsx). Shown only if KPK on ballot, leading, <=24h left. Carried serverVars -> 'check in game' line. Any read error -> 'couldn't check' line, never silent.
+- adapt_coralkid: claim_point_gain_pct None crashed brain.py; now 'claim point gain not in results'.
+- Save 0037: both reminders hidden. Synthetic test (KPK leading, 18h left) shows the line.
