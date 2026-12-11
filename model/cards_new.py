@@ -31,26 +31,31 @@ def line(a):
     sysname = a.get('system') or ''
     if sysname and text.startswith(sysname + ':'): text = text[len(sysname) + 1:].strip()
     text = text[:1].upper() + text[1:]
-    age = f'<span class="age">from a save {a["age_h"]:.0f}h older</span>' if a.get('age_h') else ''
+    age = ''  # T131: old-save tag once per card header
     goal = '<span class="goal">your goal</span>' if a.get('tier') == 1 and a.get('goal') else ''
     return (f'<li><div class="t"><span class="sys">{E(sysname)}</span>{E(plain(text))}{goal}</div>'
             f'<div class="why">{E(plain(a.get("why") or ""))} {age}</div></li>')
+
+
+def oldtag(items):
+    h = max((a.get('age_h') or 0 for a in items), default=0)
+    return f'<div class="age">some lines are from a save up to {h:.0f}h older than this pull</div>' if h >= 1 else ''
 
 
 def card(nick, c, n):
     acts = c.get('actions') or []
     body = ''.join(line(a) for a in acts) or '<li class="none"><div class="t">Nothing to do before parking.</div></li>'
     p = c.get('park') or {}
-    bc = c.get('before_claim') or p.get('before_claim') or []
+    bc = c.get('before_claim') or []  # T131: ballot/shrine reminders on Global only, not every card
     before = ''.join(f'<li class="pre"><div class="t">Before claiming AFK</div><div class="why">{E(x)}</div></li>' for x in bc)
     park = ''
     if p:
-        sw = f", switch in ~{p['switch_hours']}h" if p.get('switch_hours') else ''
+        sw = ', overnight'  # T131: claim_hours is the sim's claim length, not a switch estimate
         park = f'<div class="park"><b>{E(p["text"])}{E(sw)}</b><div class="why">{E(plain(p.get("why") or ""))}</div></div>'
     else:
         park = '<div class="park none">No park pick in this save.</div>'
     return (f'<section class="card" id="{E(nick)}"><h2><span class="n">{n}</span>{E(nick)}'
-            f'<span class="cnt">{len(acts)} to do</span></h2><ol>{body}{before}</ol>{park}</section>')
+            f'<span class="cnt">{len(acts)} to do</span></h2>{oldtag(acts + ([p] if p else []))}<ol>{body}{before}</ol>{park}</section>')
 
 
 def plan_block(b):
@@ -105,9 +110,22 @@ def render(b):
     nav = ''.join(f'<a href="#{n}">{n}</a>' for n in ORDER + ['Global', 'Plan'] if n in cards or n == 'Plan')
     parts = [card(n, cards[n], i + 1) for i, n in enumerate(ORDER) if n in cards]
     g = cards.get('Global')
+    if g:  # T131: all stamp lines over the 0.1% bar as one line, cheapest first
+        st = [a for a in g['actions'] if a.get('system') == 'Stamps']
+        if len(st) > 1:
+            def cst(a):
+                m = re.search(r'costs ([\d.]+(?:e[+-]?\d+)?)\s*(QQQ|QQ|Q|T|B|M|K)?\b', a.get('why') or '')
+                return float(m.group(1)) * {'K': 1e3, 'M': 1e6, 'B': 1e9, 'T': 1e12, 'Q': 1e15, 'QQ': 1e18, 'QQQ': 1e21}.get(m.group(2), 1) if m else 0
+            st.sort(key=cst)
+            one = dict(st[0], text='Level ' + ', '.join(re.sub(r'^Stamps: (L|l)evel ', '', a['text']) for a in st) + ' (cheapest first)',
+                       why='; '.join(re.sub(r',? ?costs .*', '', a.get('why') or '') + ' (' + plain(re.search(r'costs ([^,;]+?)(?: coins)', a.get('why') or '').group(1) if re.search(r'costs ([^,;]+?)(?: coins)', a.get('why') or '') else '?') + ')' for a in st))
+            i = g['actions'].index(min(st, key=lambda a: g['actions'].index(a)))
+            g = dict(g, actions=[x for x in g['actions'] if x not in st]); g['actions'].insert(i, one)
     if g:
         parts.append(f'<section class="card" id="Global"><h2>Global<span class="cnt">{len(g["actions"])} to do, any character</span></h2>'
-                     f'<ol>{"".join(line(a) for a in g["actions"])}</ol></section>')
+                     f'{oldtag(g["actions"])}<ol>{"".join(line(a) for a in g["actions"])}'
+                     + ''.join(f'<li class="pre"><div class="t">Before claiming AFK (all)</div><div class="why">{E(x)}</div></li>' for x in g.get('before_claim') or [])
+                     + '</ol></section>')
     parts.append(f'<div id="Plan">{plan_block(b)}</div>')
     return (f'<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<title>IdleOn cards (new)</title><style>{CSS}</style></head><body><header><b>IdleOn cards</b> '

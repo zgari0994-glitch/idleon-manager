@@ -313,27 +313,13 @@
      "who": "Global",
      "system": "Legend Talents",
      "text": "Legend Talents: level Midusian Appetite 0 -> 1",
-     "why": "+13.1% max-hp on Tastic, +12.8% accuracy on Ticles, +12.4% damage on Totle, costs 1 Legend Points",
+     "why": "+13.1% max-hp on Tastic, +12.8% accuracy on Ticles, +12.4% damage on Totle, costs 1 Legend Points, you have 1",
      "tier": 2,
      "rank": 0,
      "src": "upgrades.json:legend_talents",
      "save_utc": "2026-12-06T18:57:57.313000+00:00",
      "key": "legend_25",
      "n_stats": 31,
-     "need": 0,
-     "age_h": 101.7
-    },
-    {
-     "who": "Global",
-     "system": "Legend Talents",
-     "text": "Legend Talents: level Reduced Jail Sentence 0 -> 1",
-     "why": "+150% Laboratory EXP on Zemo, costs 1 Legend Points",
-     "tier": 2,
-     "rank": 1,
-     "src": "upgrades.json:legend_talents",
-     "save_utc": "2026-12-06T18:57:57.313000+00:00",
-     "key": "legend_15",
-     "n_stats": 1,
      "need": 0,
      "age_h": 101.7
     },
@@ -472,24 +458,6 @@
    "actions": [
     {
      "who": "Zemo",
-     "system": "Spelunking",
-     "text": "Spelunking: dive W7 Blushpit with Zemo, Cat, Ticles",
-     "why": "sim avg depth 93 from 50 (record 52), 41 new depths, ~3.42e+21 amber; next: Pebble Cove 34 new depths; all 3 at full stamina, regen is wasted; stamina refills in ~34h",
-     "tier": 0,
-     "rank": 0,
-     "src": "spelunk.json",
-     "save_utc": "2026-12-06T18:57:57.313000+00:00",
-     "party": [
-      "Zemo",
-      "Cat",
-      "Ticles"
-     ],
-     "need": 54,
-     "chain": true,
-     "age_h": 101.7
-    },
-    {
-     "who": "Zemo",
      "system": "Grimoire",
      "text": "Grimoire: level Superior Crop Research 74 -> 75",
      "why": "+0.6% coins on Zemo, +0.13% damage on Tachio, costs 35.6B Femur bones, you have 1.09T",
@@ -506,7 +474,7 @@
      "who": "Zemo",
      "system": "Traps",
      "text": "Traps: collect 8 of 8 and re-place (if not already)",
-     "why": "timers from the 20261206T1857 save; corgan #1 EXP/hr: Tuttle Natural Traps 8h (567M/hr per trap), #1 critters/hr: Froge Royal Traps 20m (8.83M/hr per trap)",
+     "why": "timers ran out by this pull (timers from the 20261206T1857 save)",
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
@@ -517,7 +485,7 @@
    ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "241M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
+    "why": "241M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
     "before_claim": [
      "ballot: bank AFK 24h before a kills-per-kill week",
@@ -547,7 +515,7 @@
      "who": "Cat",
      "system": "Traps",
      "text": "Traps: collect 8 of 8 and re-place (if not already)",
-     "why": "timers from the 20261206T1857 save; corgan #1 EXP/hr: Tuttle Natural Traps 8h (566M/hr per trap), #1 critters/hr: Froge Royal Traps 20m (8.8M/hr per trap)",
+     "why": "timers ran out by this pull (timers from the 20261206T1857 save)",
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
@@ -558,7 +526,7 @@
    ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "2.17B credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
+    "why": "2.17B credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
     "before_claim": [
      "ballot: bank AFK 24h before a kills-per-kill week",
@@ -599,7 +567,7 @@
      "who": "Ticles",
      "system": "Traps",
      "text": "Traps: collect 8 of 8 and re-place (if not already)",
-     "why": "timers from the 20261206T1857 save; corgan #1 EXP/hr: Tuttle Natural Traps 8h (584M/hr per trap), #1 critters/hr: Froge Royal Traps 20m (9.17M/hr per trap)",
+     "why": "timers ran out by this pull (timers from the 20261206T1857 save)",
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
@@ -610,7 +578,7 @@
    ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "147M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
+    "why": "147M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
     "before_claim": [
      "ballot: bank AFK 24h before a kills-per-kill week",
@@ -625,9 +593,27 @@
    "actions": [
     {
      "who": "Tastic",
+     "system": "Spelunking",
+     "text": "Spelunking: dive W7 Blushpit",
+     "why": "sim avg depth 93 from 50 (record 52), 41 new depths, ~3.42e+21 amber; next: Pebble Cove 34 new depths; stamina full, regen is wasted; stamina refills in ~34h",
+     "tier": 0,
+     "rank": 0,
+     "src": "spelunk.json",
+     "save_utc": "2026-12-06T18:57:57.313000+00:00",
+     "party": [
+      "Zemo",
+      "Cat",
+      "Ticles"
+     ],
+     "need": 54,
+     "chain": true,
+     "age_h": 101.7
+    },
+    {
+     "who": "Tastic",
      "system": "Traps",
      "text": "Traps: collect 8 of 8 and re-place (if not already)",
-     "why": "timers from the 20261206T1857 save; corgan #1 EXP/hr: Tuttle Natural Traps 8h (568M/hr per trap), #1 critters/hr: Froge Royal Traps 20m (8.84M/hr per trap)",
+     "why": "timers ran out by this pull (timers from the 20261206T1857 save)",
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
@@ -638,7 +624,7 @@
    ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "692M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
+    "why": "692M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
     "before_claim": [
      "ballot: bank AFK 24h before a kills-per-kill week",
@@ -655,7 +641,7 @@
      "who": "Bish",
      "system": "Traps",
      "text": "Traps: collect 8 of 8 and re-place (if not already)",
-     "why": "timers from the 20261206T1857 save; corgan #1 EXP/hr: Tuttle Natural Traps 8h (564M/hr per trap), #1 critters/hr: Froge Royal Traps 20m (8.79M/hr per trap)",
+     "why": "timers ran out by this pull (timers from the 20261206T1857 save)",
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
@@ -666,7 +652,7 @@
    ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "697M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
+    "why": "697M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
     "before_claim": [
      "ballot: bank AFK 24h before a kills-per-kill week",
@@ -697,7 +683,7 @@
      "who": "Tacular",
      "system": "Traps",
      "text": "Traps: collect 8 of 8 and re-place (if not already)",
-     "why": "timers from the 20261206T1857 save; corgan #1 EXP/hr: Tuttle Natural Traps 8h (613M/hr per trap), #1 critters/hr: Froge Royal Traps 20m (24.8M/hr per trap)",
+     "why": "timers ran out by this pull (timers from the 20261206T1857 save)",
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
@@ -708,7 +694,7 @@
    ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "812M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
+    "why": "812M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
     "before_claim": [
      "ballot: bank AFK 24h before a kills-per-kill week",
@@ -725,7 +711,7 @@
      "who": "Totle",
      "system": "Traps",
      "text": "Traps: collect 8 of 8 and re-place (if not already)",
-     "why": "timers from the 20261206T1857 save; corgan #1 EXP/hr: Tuttle Natural Traps 8h (658M/hr per trap), #1 critters/hr: Froge Royal Traps 20m (6.25M/hr per trap)",
+     "why": "timers ran out by this pull (timers from the 20261206T1857 save)",
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
@@ -736,7 +722,7 @@
    ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "277M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
+    "why": "277M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
     "before_claim": [
      "ballot: bank AFK 24h before a kills-per-kill week",
@@ -753,7 +739,7 @@
      "who": "Matic",
      "system": "Traps",
      "text": "Traps: collect 8 of 8 and re-place (if not already)",
-     "why": "timers from the 20261206T1857 save; corgan #1 EXP/hr: Tuttle Natural Traps 8h (555M/hr per trap), #1 critters/hr: Froge Royal Traps 20m (8.6M/hr per trap)",
+     "why": "timers ran out by this pull (timers from the 20261206T1857 save)",
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
@@ -764,7 +750,7 @@
    ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "139M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
+    "why": "139M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
     "before_claim": [
      "ballot: bank AFK 24h before a kills-per-kill week",
@@ -781,7 +767,7 @@
      "who": "Naut",
      "system": "Traps",
      "text": "Traps: collect 8 of 8 and re-place (if not already)",
-     "why": "timers from the 20261206T1857 save; corgan #1 EXP/hr: Tuttle Natural Traps 8h (556M/hr per trap), #1 critters/hr: Froge Royal Traps 20m (11.2M/hr per trap)",
+     "why": "timers ran out by this pull (timers from the 20261206T1857 save)",
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
@@ -792,7 +778,7 @@
    ],
    "park": {
     "text": "Park AFK: W7 Balloon Bay",
-    "why": "495M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
+    "why": "495M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
     "before_claim": [
      "ballot: bank AFK 24h before a kills-per-kill week",
@@ -809,7 +795,7 @@
      "who": "Topher",
      "system": "Traps",
      "text": "Traps: collect 8 of 8 and re-place (if not already)",
-     "why": "timers from the 20261206T1857 save; corgan #1 EXP/hr: Tuttle Natural Traps 8h (570M/hr per trap), #1 critters/hr: Froge Royal Traps 20m (11M/hr per trap)",
+     "why": "timers ran out by this pull (timers from the 20261206T1857 save)",
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
@@ -820,7 +806,7 @@
    ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "416M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
+    "why": "416M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
     "before_claim": [
      "ballot: bank AFK 24h before a kills-per-kill week",
@@ -837,7 +823,7 @@
      "who": "Tachio",
      "system": "Traps",
      "text": "Traps: collect 8 of 8 and re-place (if not already)",
-     "why": "timers from the 20261206T1857 save; corgan #1 EXP/hr: Tuttle Natural Traps 8h (588M/hr per trap), #1 critters/hr: Froge Royal Traps 20m (6.78M/hr per trap)",
+     "why": "timers ran out by this pull (timers from the 20261206T1857 save)",
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
@@ -861,7 +847,7 @@
    ],
    "park": {
     "text": "Park AFK: W7 Balloon Bay",
-    "why": "502M credited kills per 8h; chain: world_progress gates spelunk at later W7 maps, highest world it clears safely",
+    "why": "502M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
     "before_claim": [
      "ballot: bank AFK 24h before a kills-per-kill week",

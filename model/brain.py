@@ -233,6 +233,7 @@ def adapt_upgrades(latest_utc):
             if isinstance(s.get(k), (int, float)): pool[s.get('currency')] = s[k]
         for rank, (_, cost, key, cidx, t, r) in enumerate(sorted(cand, key=lambda c: (c[0], c[1]))):
             cur = r.get('cost_currency') or s.get('currency')
+            if cur not in pool and isinstance(s.get('points_left'), (int, float)): pool[cur] = s['points_left']  # T131: 1 point = 1 line
             owned = r.get('owned', pool.get(cur))
             spent = pool.get(cur, owned)
             if isinstance(cost, (int, float)) and cost and isinstance(spent, (int, float)):
@@ -261,6 +262,9 @@ def adapt_upgrades(latest_utc):
     return out, []
 
 
+SPELUNK_OWNER = 'Tastic'
+
+
 def adapt_spelunk(latest_utc):
     """spelunk.json (T121). corgan's own cave compare on saved stamina, his party rule (first 3 by slot), no pick:
     his winner = most new depths past the cave record (his compare metric, checked on 20261206T1857). Party all at full stamina = cap full (tier 0, regen wasted), else tier 3."""
@@ -279,9 +283,11 @@ def adapt_spelunk(latest_utc):
     why = (f"sim avg depth {w['depth']:.0f} from {w['startDepth']} (record {w.get('recordDepth')}), "
            f"{w.get('newDepths', 0):.0f} new depths, ~{short(w.get('amber'))} amber")
     if alt: why += f"; next: {alt['label']} {alt.get('newDepths', 0):.0f} new depths"
-    why += ('; all 3 at full stamina, regen is wasted' if full else '') + f"; stamina refills in ~{w.get('recoveryHours', 0):.0f}h"
-    who = names[0] if names else 'Global'
-    return [act(who, 'Spelunking', f"Spelunking: dive W7 {w['label']} with {', '.join(names)}", why,
+    why += ('; stamina full, regen is wasted' if full else '') + f"; stamina refills in ~{w.get('recoveryHours', 0):.0f}h"
+    # A: Zack T131: Spelunking shows only on its owner's card (best Spelunking buffs; Zack: 'probably Tastic').
+    # Per-character POW is not in spelunk.json yet, so owner = SPELUNK_OWNER until queue 63 reads it. corgan's sim
+    # numbers are for his 3-slot party rule (first 3 slots), not a solo dive (my read: depth/amber will differ).
+    return [act(SPELUNK_OWNER, 'Spelunking', f"Spelunking: dive W7 {w['label']}", why,
                 0 if full else 3, 0, 'spelunk.json', d['save_utc'], party=names)], []
 
 
@@ -799,9 +805,7 @@ def adapt_traps(latest_utc):
         hrs = lambda h: f"{h * 60:.0f}m" if (h or 0) < 1 else f"{h:g}h"
         out.append(act(FULL.get(c['name'], c['name']), 'Traps',
                        f"Traps: collect {len(ready)} of {len(tr)} and re-place (if not already)",
-                       f"timers from the {d['snapshot']} save; corgan #1 EXP/hr: {be.get('critter')} {be.get('box_set')} "
-                       f"{hrs(be.get('hours'))} ({short(be.get('exp_per_hr'))}/hr per trap), #1 critters/hr: {bc.get('critter')} "
-                       f"{bc.get('box_set')} {hrs(bc.get('hours'))} ({short(bc.get('critters_per_hr'))}/hr per trap)",
+                       f"timers ran out by this pull (timers from the {d['snapshot']} save)",
                        2, 0, 'traps.json', d['save_utc']))
     return out, []
 
@@ -883,6 +887,15 @@ def adapt_cards(latest_utc):
     return [], ([] if load('cards') else ['cards'])
 
 
+STEP_NICE = {'world_progress': 'map progress', 'spelunk': 'Spelunking caves', 'death_note': 'Death Note kills', 'combat': 'kills'}
+VERB = {'gates': 'opens', 'feeds': 'feeds', 'boosts': 'boosts'}
+
+
+def plain_step(k):
+    at = f" ({k['at']})" if k.get('at') else ''
+    return f"{STEP_NICE.get(k['from'], k['from'].replace('_', ' '))} {VERB.get(k['kind'], k['kind'])} {STEP_NICE.get(k['serves'], k['serves'].replace('_', ' '))}{at}"
+
+
 def park(latest_utc, ch_info=None, links=()):
     """AFK park (A: Zack T105): never class EXP; park = the character's step in the main-goal chain. AFK results only
     rate maps, so the map pick = most credited kills (feeds Death Note / drop rate / map pushes); the chain link that
@@ -895,7 +908,7 @@ def park(latest_utc, ch_info=None, links=()):
         if ch_info['node'] in KILL_NODES: kill_step, kill_node = f"main goal {ch_info['goal']}", ch_info['node']
         else:
             k = next((s for s in ch_info['steps'] if s['from'] in KILL_NODES), None)
-            if k: kill_step, kill_node = f"{k['from']} {k['kind']} {k['serves']}" + (f" at {k['at']}" if k.get('at') else ''), k['from']
+            if k: kill_step, kill_node = plain_step(k), k['from']
     before = [f"{l['from']}: {l['what']}" for l in links if l['to'] == 'combat' and l['kind'] == 'timing']
     out = {}
     for ch in a['characters']:
@@ -909,7 +922,7 @@ def park(latest_utc, ch_info=None, links=()):
         else:
             k = max(ok, key=lambda m: (m.get('world') or 0, m.get('kill_credit') or 0))
         why = f"{short(k['kill_credit'])} credited kills per {k['claim_hours']}h"
-        why += f"; chain: {kill_step}, highest world it clears safely" if kill_step and kill_node != 'death_note' else (
+        why += f"; {kill_step}, highest world it clears safely" if kill_step and kill_node != 'death_note' else (
             f"; chain: {kill_step}" if kill_step else "; no kill step in the main-goal chain: highest safe world (my read)")
         out[nick] = {'text': f"Park AFK: W{k['world']} {k['map']}", 'why': why, 'switch_hours': k.get('claim_hours'),
                      'before_claim': before, 'src': 'afk.json', 'save_utc': a['save_utc'], 'age_h': age(a['save_utc'], latest_utc)}
