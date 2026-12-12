@@ -3,12 +3,12 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 185, 2026-12-12. Latest save 20261211T2328 (live). No pull.
-- Done: nothing locked. Searched corgan's code for Killroy run-upgrade costs (Timer/Talent/Skulls/Respawn/Dungeon/Pearls): NOT there. js/stats/data/w2/killroy.js KILLROY_UPGRADES has name + effect only; killroy-planner.js has no cost; ui/killroy.js has no cost. So the run-upgrade skull cost is in none of save, Toolbox or corgan.
-- Facts found T185: run-upgrade levels = OptionsListAccount[106+id] (id 0 Time .. 5 Pearls; corgan sim also reads [114]); completed runs = ola[112]. Unlock (corgan killroyUpgradeChoices): id < round(3 + Dream[4]) AND completed runs >= (2*id)^min(id,2), i.e. runs needed Time 0, Talent 2, Skulls 16, Respawn 36, Dungeon 64, Pearls 100. Skull shop facts from T184 still stand (rows 0-9 consumables, rows 10-19 permanent, fixed prices).
-- Asked Zack (T185): next-level skull cost of each of the 6 run upgrades from the in-game Killroy screen (or a screenshot), or OK to try idleon.wiki for a cost formula (1-2 calls).
-- Half done: Killroy spend lines (redraft with all 20 shop rows + run upgrades once costs known, discuss, approval last). Islands trash spend HALF until Zack's numbers. Arcade, Killroy, Weekly Boss, Ballot, Star Signs, Obols locked, not merged into Spec.md.
-- Next: T186: Killroy spend lines: take Zack's run-upgrade costs (or wiki formula), redraft full spend text (all 20 shop rows + run upgrades), discuss with Zack, approval last.
+Thread 186, 2026-12-12. Latest save 20261211T2328 (live). No pull.
+- Done: Killroy spend lines LOCKED (A: Zack "Approve"), exact text + facts in Project doc claude/Spec-W2-wip.md Killroy section. Key correction: run upgrades are free (one pick per run from round(3 + Shades of K) offered, idleon.wiki), not a skull cost; T185 ask was a false premise. Skulls reset weekly to 2 x Weekly Skull Stipend level (idleon.wiki). All 20 shop rows + base costs recorded.
+- Zack T186: dice for flurbos (Emperor rings for all 11, account buffs, talent cards) and arcade balls are his call, not card lines; card shows optimizer pick order for permanent rows.
+- New gap: Dungeons / flurbos have no spec section; added to Spec-W2-wip W2 pick list as a new system to spec.
+- Half done: Islands trash spend (waits on Zack's in-game numbers, asked T177). Arcade, Killroy (+ spend), Weekly Boss, Ballot, Star Signs, Obols locked, not merged into Spec.md.
+- Next: T187: Dungeons / flurbos spec pass (pull save + Toolbox dungeon data, sources Griffy first, draft text, discuss, approval last).
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.
