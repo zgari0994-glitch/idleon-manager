@@ -3,13 +3,11 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 186, 2026-12-12. Latest save 20261211T2328 (live). No pull.
-- Done: Killroy spend lines LOCKED (A: Zack "Approve"), exact text + facts in Project doc claude/Spec-W2-wip.md Killroy section. Key correction: run upgrades are free (one pick per run from round(3 + Shades of K) offered, idleon.wiki), not a skull cost; T185 ask was a false premise. Skulls reset weekly to 2 x Weekly Skull Stipend level (idleon.wiki). All 20 shop rows + base costs recorded.
-- Zack T186: dice for flurbos (Emperor rings for all 11, account buffs, talent cards) and arcade balls are his call, not card lines; card shows optimizer pick order for permanent rows.
-- New gap: Dungeons / flurbos have no spec section; added to Spec-W2-wip W2 pick list as a new system to spec.
-- Half done: Islands trash spend (waits on Zack's in-game numbers, asked T177). Arcade, Killroy (+ spend), Weekly Boss, Ballot, Star Signs, Obols locked, not merged into Spec.md.
-- Next: T187: Dungeons / flurbos spec pass (pull save + Toolbox dungeon data, sources Griffy first, draft text, discuss, approval last).
-
+Thread 187, 2026-12-12. Latest save 20261211T2328 (live). No pull.
+- Done: Dungeons / flurbos spec APPROVED (A: Zack "I like all of that"). Text: anyone/Global section, lines only when actionable: (1) Flurbo shop open rows in Griffy order Defence -> Class EXP -> Skilling EXP (level, next cost, flurbos owned); (2) Emperor's Opal (Black Opal, Griffy BiS 2025-10-31, 10,000 flurbos, Class Lv 150 to equip, rings bought in sequence) owned X of 11, next character = whoever is pushing; Defence row finished before Opals, Class/Skilling EXP after; (3) dice, keychains, pendants, star talent books = his call, no lines; (4) dungeon ballot week via existing ballot x Meritocracy check; no rank, credit or Block Chance lines.
+- Facts: Defence 12/50: next 33, to max 6622; Class EXP 24/50: next 94, to max 5926; Skilling EXP 42/50: next 290, to max 2852 (Toolbox Upgrades.js calcUpgradeCost, isFlurbo). Save: 2,034 flurbos, 0 Opals, rings 0-3 owned. Flurbo income is run-driven, not passive: 1,639 (12-04) -> 2,034 (12-07), flat since; so no "est. days" line, show flurbos needed instead. Opal repeat-buy price unconfirmed (wiki silent).
+- Half done: Islands trash spend (waits on Zack's in-game numbers, asked T177). Arcade, Killroy (+ spend), Weekly Boss, Ballot, Star Signs, Obols, Dungeons locked, not merged into Spec.md (Dungeons text lives only here + decisions.md until merged).
+- Next: T188: next unspecced system on the Spec-W2-wip W2 pick list (spec pass: pull save + Toolbox data, sources Griffy first, draft, discuss, approval last).
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.
 
