@@ -4,7 +4,7 @@ Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules;
 
 ## Last handoff
 Thread 169, 2026-12-12. Latest save 20261211T2328 (live). No pull.
-- Done: Sigils merged into claude/Spec.md. New standing rule from Zack (exact): "we never add anything that can't be backed by data in decision making" (in claude/Spec-W2-wip.md, merge into Spec.md General input at T170 start).
+- Done: Sigils merged into claude/Spec.md. New standing rule from Zack (exact): "we never add anything that can't be backed by data in decision making" (in claude/Spec-W2-wip.md, merge into Spec.md General input at T170 start). CLARIFIED by Zack (supersedes the wip wording): nothing on a daily card may be a made-up hand-written rule; Zack and Claude can still add things outside the data in the spec. Purpose of the world-by-world review (Zack): find the moving parts he cares about and surface what the data hides (e.g. Liquidvestment).
 - Half done: W2 Liquids. Two lock proposals rejected (hand-written rules). Facts, Liquidvestment mechanic, Zack's answers and data gaps in claude/Spec-W2-wip.md. Nothing locked. 62 (Zack trialing cards-new.html).
 - Spec review progress: claude/Spec.md + claude/Spec-W2-wip.md. Read both whole before any review thread.
 - Next: T170: merge the new rule into Spec.md, then re-check the 7 flagged locks (list at top of Spec-W2-wip.md) one at a time with Zack: computed, Zack's call, or cut. Then Liquids from data only.
