@@ -3,10 +3,10 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 181, 2026-12-12. Latest save 20261211T2328 (live). No pull.
-- Done: W2 Bonus Ballot + Meritocracy spec LOCKED (A: Zack T181 "Approved"; votes weekly, one W2 Ballot vote + one W7 Meritocracy vote, so pros/cons cover both lists; 60%/24h hold threshold "It's fine"). Text + save facts in Spec-W2-wip.md. Build replaces batchc.py fact line + syscheck2.py hold mapping, folds in brain.py KPK line.
-- Half done: Killroy spend lines (next spec pass). Islands trash spend stays HALF until Zack's numbers. Arcade + Killroy + Weekly Boss + Ballot locked, not merged into Spec.md.
-- Next: T182: W2 Star Signs / Constellations spec review.
+Thread 181-182 (one chat), 2026-12-12. Latest save 20261211T2328 (live). No pull.
+- Done: T181 W2 Bonus Ballot + Meritocracy spec LOCKED (Zack "Approved"; pros/cons cover both weekly votes, W2 Ballot + W7 Meritocracy; 60%/24h hold "It's fine"). T182 W2 Star Signs + Constellations spec LOCKED (Zack "Approve"): no card lines while 49/49 constellations done and Infinite Star Signs (83) covers all 80 signs; block only; lines return only on data change; Glimmer of Beyond = game placeholder like bribe #41, excluded (filter it in the star sign adapter at build). Texts in Spec-W2-wip.md.
+- Half done: Killroy spend lines (next spec pass). Islands trash spend stays HALF until Zack's numbers. Arcade, Killroy, Weekly Boss, Ballot, Star Signs locked, not merged into Spec.md.
+- Next: T183: W2 Obols spec review (decide W2 vs account-wide; stat engine item 15 covers personal BIS, family board not swapped).
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.
