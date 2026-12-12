@@ -390,3 +390,5 @@ levers.py match adds notes (bubble cauldron+index), label-checked parent path, e
 
 ## T179 (2026-12-12): W2 Killroy spec LOCKED
 A: Zack "Approve". Locked text in docs/queue.md T179 handoff + Project doc claude/Spec-W2-wip.md. Save 20261211T2328: this week both open fights used (mage W1 Vegetable Patch 1214 vs family best 1296; warrior W2 The Mimic Hole 847 vs 1088; 3rd fight W4 Cocoa Tunnel locked); fights are account-wide per class family. Run upgrades Time 27, Talent points 3, Skulls 5; Respawns/Dungeon credits/Pearls open at 36/64/100 runs. AutoReview: Skulls to 18, only 1 level each in Dungeon credits and Pearls. Permanent upgrades: Masterclass drops 10, Artifact find 5, rest 0; Griffy 2026-07-29 buy masterclass drops over candy when candy is abundant. Zack: permanent upgrades cost Killroy skulls, ~+0.01 per purchase. corgan sim vs KRbest still unchecked.
+
+- 2026-12-12 T180: W2 Weekly Boss spec LOCKED (Zack "Approve"; kill-digit lines on each character that needs them, daily until done). Trophy run daily = sheet + guide, wiki unconfirmed. Build needs weeklyBossesRaw decoder. Text in Project doc claude/Spec-W2-wip.md.
