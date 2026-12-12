@@ -3,10 +3,10 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 176, 2026-12-12. Latest save 20261211T2328 (live). No pull.
-- Done: W2 Islands PARTLY LOCKED (Shimmer, Crystal, daily trash collect line; Zack "approve"/"approved"). Written to Project doc claude/Spec-W2-wip.md Islands section (NOT yet merged into Spec.md; merge when Islands finishes). Found trash source: bribe #27 Random Garbage (owned) = random event bosses drop Garbage Piles. Zack's trash goal = Filthy Damage book + 5 Trash Tuna nametags (7,950).
-- Half done: Islands trash SPEND route.
-- Next: T177: Islands trash spend route: look up Garbage Pile drops (which bosses, Zack: maybe world mini bosses like Baba Yaga; trash per pile; pile item in his storage), then route sim (Garbage Gain vs straight buys vs Filthy Damage held-trash value), lock, merge all of Islands into Spec.md. Details in Spec-W2-wip.md.
+Thread 177, 2026-12-12. Latest save 20261211T2328 (live). No pull.
+- Done: Garbage Pile source looked up. "Random event bosses" = the 5 Random Events (Meteorite, Mega Grumblo, Glacial Guild, Snake Swarm, Angry Frogs; idleon.wiki Random_Events): 21.3%/hr spawn, 1 per day on personal reset. Wiki: Rando Island boss kills do NOT count toward that daily limit, so Rando bosses may also drop piles (my read, unconfirmed). Not world mini bosses like Baba Yaga. No pile item in his save (grep garb/trash/rando on 20261211T2328 = 0). Toolbox models no trash-per-pile value (only OPT 163-165; 165 = Art of the Bail unlock).
+- Half done: Islands trash SPEND route. Blocked on in-game numbers from Zack (asked T177): trash per Garbage Pile, whether Rando Island bosses drop piles, his in-game trash/day.
+- Next: T178: with Zack's numbers, route sim (Garbage Gain vs straight buys vs Filthy Damage held-trash value), lock, merge all of Islands into Spec.md. If no numbers yet, mark Islands spend HALF and start W2 Arcade spec review.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.
