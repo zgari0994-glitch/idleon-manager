@@ -3,11 +3,11 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 168, 2026-12-12. Latest save 20261211T2328 (live). No pull.
-- Done: Vials merged into claude/Spec.md. Sigils LOCKED (Zack "Approved"; amends Bubbles item 4 with a sprint + seat comparison); lock text + facts in claude/Spec-W2-wip.md. Zack: all seats on liquids now for a ballot double liquid boost (carry to Liquids + Bonus Ballot).
-- Half done: Sigils merge into claude/Spec.md (MERGE TODO at top of Spec-W2-wip.md). 62 (Zack trialing cards-new.html).
+Thread 169, 2026-12-12. Latest save 20261211T2328 (live). No pull.
+- Done: Sigils merged into claude/Spec.md (Bubbles item 4 amended line, Account-wide list, NEXT set); claude/Spec-W2-wip.md cleared of Sigils.
+- Half done: W2 Liquids/Cauldron upgrades incl. P2W. Save facts, Toolbox formula (applyLiquidRates) and Claude's read are in claude/Spec-W2-wip.md; read posted to Zack: liquids all full, vote multiplies regen without brewers, each liquid brewer only ~+5% (Alchemy level only), so proposed pulling brewers off liquids this ballot week. Waiting on Zack: how Decant Cap/Rate levels are earned, whether the liquid ballot is still live, why he pushed liquids. 62 (Zack trialing cards-new.html).
 - Spec review progress: claude/Spec.md + claude/Spec-W2-wip.md. Read both whole before any review thread.
-- Next: T169: do the Sigils MERGE TODO, then W2 Liquids/Cauldron upgrades incl. P2W (Claude's read from save + sources, Zack corrects, verify, lock).
+- Next: T170: take Zack's Liquids corrections, verify (Decant leveling mechanic), lock Liquids/Cauldron upgrades, merge into Spec.md, then W2 Fishing.
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.
 
