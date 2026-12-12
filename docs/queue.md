@@ -3,11 +3,11 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 164, 2026-12-11. Latest save 20261211T2328 (live). No pull.
-- Done: Bubbles gaps 1-3 + Prisma decode, logged in Project doc claude/Spec-W2-wip.md (Verified T164): W6item = farm crops (FarmCrop), W7item = Spelunk list (Dmg of the Sun: 1 level affordable), Spice = breeding territory spices (walled), Spelunking1 = lore page item held 0 (why Dmg of the Moon is lv 1); Prisma'd = Cuz I Catch Em All, Lotto Skills, Diamond Chef, Larry, Slabi Strength, Severapurple; particle income ~5.4B/day net so Boron lv 46 (2.24B) is under half a day; Cost boost = ~0.3% cheaper bubbles per level; liquid boosts gaining ~+90 lv/day buy almost nothing; brew speed formula found (Toolbox getCharacterBrewSpeed).
-- Half done: Bubbles (not locked). 62 (Zack trialing cards-new.html).
+Thread 165, 2026-12-11. Latest save 20261211T2328 (live). No pull.
+- Done: brew speed for all 11 (Toolbox getCharacterBrewSpeed on the save): Cat 151k, others ~21k (Matic 16.7k); bubble cauldron multi 1,134x (Kazam 1,159x); all 11 on one boost = ~408M/hr = ~10 Cost levels/day = that colour ~2.7% cheaper per day. Liquids stay non-binding without brewers (my read). Logged in claude/Spec-W2-wip.md (Verified T165) + proposed Bubbles lock text.
+- Half done: Bubbles (proposal out, waiting on Zack). 62 (Zack trialing cards-new.html).
 - Spec review progress: claude/Spec.md + claude/Spec-W2-wip.md. Read both whole before any review thread.
-- Next: Bubbles (T165): run brew speed for all 11 vs 907M per Cost level (wip "To verify next thread" item 1), then propose locked text.
+- Next: Bubbles (T166): Zack's answer on the proposed lock text in Spec-W2-wip.md; on approval merge Bubbles + the Choppin edit into Spec.md, then Vials.
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.
 
