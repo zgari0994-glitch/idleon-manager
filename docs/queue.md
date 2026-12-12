@@ -3,11 +3,11 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 170, 2026-12-12. Latest save 20261211T2328 (live). No pull.
-- Done: 7-lock re-check items 1-5 approved by Zack and written to claude/Spec-W2-wip.md (exact texts): Owl (cut entirely), Kangaroo ("Check Poppy" daily, Zack's call, until AutoReview drops it as a need), Smithing (computed product order: bubbles to 100M/lv, greenstacks, then Refinery + gilded stamps; capped products never picked), Sigils (sprint/jade/my-read order cut; gain-per-hour seats; adapters for unscored), Stamps (discount set = sourced Phase 2 list, engine-ranked; easy levels at 5+ lv/min, Zack's bar). Verified: no source calls carry stamps S tier as a group.
-- Half done: Spec.md NOT yet rewritten (batched to save a full rewrite). 62 (Zack trialing cards-new.html).
+Thread 171, 2026-12-12. Latest save 20261211T2328 (live). No pull.
+- Done: 7-lock re-check finished. Locks 6 (Vials item 4: junk-vial rule cut, no-stat vials show computed +2% mastery value) and 7 (Colosseum: W5/W6 = Zack's call + Griffy; Upgrade Vault Duplicate Entries already owned; score shown via Tome line, no hand-written rule either way; golden food before score = Zack's call) approved by Zack, exact texts in claude/Spec-W2-wip.md. New: no hand-written "don't care about X" rules either (Zack T171).
+- Half done: Spec.md NOT yet rewritten. 62 (Zack trialing cards-new.html).
 - Spec review progress: claude/Spec.md + claude/Spec-W2-wip.md. Read both whole before any review thread.
-- Next: T171: re-check locks 6 (Vials junk-vial rule) and 7 (Colosseum W5/W6 my read) with Zack, then ONE Spec.md rewrite: new rule into General input + all 7 re-locks (texts in Spec-W2-wip.md). Then Liquids from data only.
+- Next: T172: ONE Spec.md full rewrite: new rule into General input + process line, all 7 re-locks (exact texts in Spec-W2-wip.md, incl. save-fact fixes for Colosseum). Then Liquids from data only.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.
