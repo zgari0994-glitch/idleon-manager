@@ -3,11 +3,11 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 158, 2026-12-11. Latest save 20261211T2328 (live). No pull.
-- Done: Spec review W1 finished. Colosseum LOCKED T158 (Zack "Approve"); all 11 W1 systems locked in Project doc claude/Spec.md. Nothing built (whole spec first, then all at once).
-- Half done: 62 (Zack trialing cards-new.html).
-- Spec review progress lives in claude/Spec.md (NEXT line at the bottom). Read it whole before any review thread.
-- Next: Spec review W2 (T159): list W2 systems, Zack picks which to go over, then system by system. 62 still waits on Zack's trial notes or his "swap".
+Thread 162, 2026-12-11. Latest save 20261211T2328 (live). No pull.
+- Done: Bubbles verify items 1-2 (partial). Daily particle cap = 90 upgrades/day at Boron lv 45 (from the save's atom text; Griffy 2023's 50 is old), so clicks, not particles, are the limit past 100M. Sailing treasure readable from account.sailing.lootPile; refinery salts are chest items. Logged in Project doc claude/Spec-W2-wip.md (Verified T162).
+- Half done: Bubbles (not locked). 62 (Zack trialing cards-new.html).
+- Spec review progress: claude/Spec.md + claude/Spec-W2-wip.md. Read both whole before any review thread.
+- Next: Bubbles (T163): finish the wip "To verify next thread" list (SailT name map + spice/W7 storages, rank split into 90 daily clicks vs material pushes, Boron next level, brewing), then propose locked text. 62 still waits on Zack's trial notes or his "swap".
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.
 
