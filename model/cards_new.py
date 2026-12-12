@@ -141,7 +141,10 @@ def render(b):
             f'<span class="s">save {E(b.get("snapshot"))}, {age} at build. Main goal: {E((b.get("main_goal") or {}).get("section", "none"))}</span>'
             f'<nav><a href="/zack.html" style="color:#fc6;border-color:#664">Pull</a>{nav}</nav></header>'
             + (f'<div class="card age"><b>Optimizers failed on save {E(b["failed"]["save"])}:</b> {E(", ".join(b["failed"]["systems"]))}. '
-               f'Their lines show older results.</div>' if b.get('failed') else '') + f'<main>{"".join(parts)}</main></body></html>')
+               f'Their lines show older results.</div>' if b.get('failed') else '')
+               + (f'<div class="card age"><b>Not on the cards (read error):</b> {E("; ".join(b["adapter_errors"]))}. '
+                  f'Those lines are missing this pull, not done.</div>' if b.get('adapter_errors') else '')  # T154 queue 67
+            + f'<main>{"".join(parts)}</main></body></html>')
 
 
 if __name__ == '__main__':

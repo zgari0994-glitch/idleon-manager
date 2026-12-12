@@ -32,6 +32,7 @@ RES = ROOT / 'results' / 'corgan'
 
 ORDER = ['Zemo', 'Cat', 'Ticles', 'Tastic', 'Bish', 'Tacular', 'Totle', 'Matic', 'Naut', 'Topher', 'Tachio']   # PLAN 5.8
 sys.path.insert(0, str(ROOT / 'model'))
+sys.path.insert(1, str(ROOT))   # T154 queue 67: trapplan does 'from model import data'
 try:
     import score as _S; FULL = dict(_S.NICK)                    # full name -> nickname, same table the cards use
 except Exception:
@@ -787,10 +788,10 @@ def adapt_traps(latest_utc):
     d = load('traps')
     if not d: return [], ['traps']
     try:
-        from model import trapplan
+        import trapplan   # T154 queue 67: model/ is on sys.path, not the repo root
         p = trapplan.plan(traps=d)
     except Exception as e:
-        return [], [f'trapplan: {e}']
+        return [], [f'ERROR trapplan: {e}']
     who = FULL.get('Tacular', 'Tacular')
     out = [act(who, 'Traps', l['text'], l['why'], l['tier'], 0, 'traps.json', d['save_utc']) for l in p['lines']]
     return out, p['missing']
@@ -987,7 +988,10 @@ def build():
               adapt_prisma, adapt_minehead, adapt_fishing, adapt_coinmulti, adapt_pickle,
               adapt_traps, adapt_deathnote, adapt_printer,
               adapt_coralkid, adapt_worship, adapt_cards):
-        a2, m2 = f(latest_utc); acts += a2; missing += m2
+        try:                                          # T154 queue 67: one crashed adapter no longer takes down the rest
+            a2, m2 = f(latest_utc); acts += a2; missing += m2
+        except Exception as e:
+            missing.append(f"ERROR {f.__name__.removeprefix('adapt_')}: {e}")
     links, how, lev = graph(), howto(), open_levers()
     ch_info = chain(top, links, how, lev)
     inh = inherited(need, links)
@@ -1017,7 +1021,8 @@ def build():
     return {'snapshot': snap, 'latest_utc': latest_utc, 'main_goal': top, 'chain': ch_info,
             'levers_json': lev is not None,
             'active_goals': [g['id'] for g in goals], 'goal_gaps': goal_info,
-            'adapters_todo': ADAPTERS_TODO + missing, 'cards': cards}
+            'adapters_todo': ADAPTERS_TODO + missing, 'cards': cards,
+            'adapter_errors': [m.removeprefix('ERROR ') for m in missing if m.startswith('ERROR ')]}
 
 
 def md(b, only=None):
