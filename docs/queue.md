@@ -3,11 +3,11 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 171, 2026-12-12. Latest save 20261211T2328 (live). No pull.
-- Done: 7-lock re-check finished. Locks 6 (Vials item 4: junk-vial rule cut, no-stat vials show computed +2% mastery value) and 7 (Colosseum: W5/W6 = Zack's call + Griffy; Upgrade Vault Duplicate Entries already owned; score shown via Tome line, no hand-written rule either way; golden food before score = Zack's call) approved by Zack, exact texts in claude/Spec-W2-wip.md. New: no hand-written "don't care about X" rules either (Zack T171).
-- Half done: Spec.md NOT yet rewritten. 62 (Zack trialing cards-new.html).
-- Spec review progress: claude/Spec.md + claude/Spec-W2-wip.md. Read both whole before any review thread.
-- Next: T172: ONE Spec.md full rewrite: new rule into General input + process line, all 7 re-locks (exact texts in Spec-W2-wip.md, incl. save-fact fixes for Colosseum). Then Liquids from data only.
+Thread 172, 2026-12-12. Latest save 20261211T2328 (live). No pull.
+- Done: claude/Spec.md full rewrite: T169 data-only card rule (+T171 no "don't care" rules) in General input + process line; all 7 re-locks merged (Stamps, Owl, Kangaroo, Smithing, Colosseum, Vials, Sigils) with save-fact fixes. Spec-W2-wip.md 7-lock section is now MERGED (history only); only its Liquids section is live.
+- Liquids data check (T172, upgrades.json systems.bubbles costs): liquid per bubble level: atom-able 9-243 (Water bubbles up to 243, avg 32-74), under-100M 7-21. Worst case 90 clicks on the 243 bubble = 21.9k Water/day vs Water regen ~13.9k/day; mixed clicks (~50 avg) = ~4.5k/day across 4 liquids, well under regen. Today's ranked click list not computed (rows carry no gain), so whether any liquid binds is OPEN.
+- Half done: Liquids lock proposed to Zack (computed demand vs regen per liquid; liquid seats valued only when a liquid falls short; Decant passive; P2W maxed), awaiting his call. 62 (Zack trialing cards-new.html).
+- Next: T173: if Zack approved, write the Liquids lock into Spec.md (W2) + trim wip Liquids section; then W2 Fishing.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.
