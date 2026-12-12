@@ -3,10 +3,10 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 174, 2026-12-12. Latest save 20261211T2328 (live). No pull.
-- Done: W2 Fishing LOCKED (Zack "Approve", nobody AFK fishing confirmed) and W2 Catching LOCKED (Zack "Approved"; bugs come from the 3D Printer, only critters can't be printed). ONE Spec.md write: both locks with exact text + save facts, General input line (skill resources from the Printer, critters not), W2 header, account-wide block, NEXT. Spec-W2-wip.md now holds only the W2 pick list.
+Thread 175, 2026-12-12. Latest save 20261211T2328 (live). No pull.
+- Done: W2 Post Office LOCKED (Zack "Approve"; no reason to leave Matic/Naut/Tachio boxes at 0, he rarely plays them). ONE Spec.md write: lock text + save facts (upgrades.json systems.post_office), W2 header, account-wide block, NEXT.
 - Half done: none.
-- Next: T175: W2 Post Office, from data only (Zack T173: boxes maxed on most characters; check the save first).
+- Next: T176: W2 Islands, from data only (upgrades.json systems.islands, item 42; check the save first).
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.
