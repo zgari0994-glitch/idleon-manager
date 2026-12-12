@@ -3,10 +3,10 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 191, 2026-12-12. Latest save 20261211T2328 (live). No pull.
-- Done: Refinery lever sim (detail decisions.md T191). Crosslink r4, 12/cycle, 7.5 cycles/day, 1,046 owned. Days to 100K Crosslink: never ranking up ~1,100; ranking up each time power fills ~515 (ends rank 9); + Materials Science L1 400, L2 327, L3 276, L4 239. Materials Science (grid 48) = 25%/lv x his grid allmulti 1.2 = +30%/lv, max 4, 1 grid point each, selectable now; he has 0 unspent, next point at research lv 52 (~29h at 666k/hr). Tasty Treat ~+0.05%/lv: not a lever.
-- Open: Propagated unlock = 100K Crosslink is idleon.wiki only; Toolbox reads unlockedSaltCount from the save (refinery.ts line ~45), source of that count not checked yet.
-- Next: T192: check unlockedSaltCount source in Toolbox refinery.ts/game data (1 call), then revise spec line 5 (rank Crosslink up on fill = biggest free lever; Materials Science points vs research EXP nodes = Zack's call with the day numbers) and get approval. Then W3 order continues (atom collider, equinox, construction, death note, prayers, traps, salt lick, armor smithy, hat rack, Bubba, Worship TD, Dilapidated Slush).
+Thread 192, 2026-12-12. Latest save 20261211T2328 (live). No pull.
+- Done: W3 atom plan drafted (detail decisions.md T192), awaiting Zack's approval together with refinery spec line 5 (T191).
+- Open: particle cost per Boron bubble use = Toolbox parser getBubbleParticleCost (bubbles page "Or the first with particles"); not in tb_parsed yet, so the atom plan's day counts leave out bubble-use spend. Particle income: save delta 5.46B/day vs Toolbox atomParticlesPerHour 1.77B/day (gap = collider eating Oak Log prints, my read, one-day sample).
+- Next: get approval on refinery line 5 + atom plan, then W3 order continues (equinox, construction, death note, prayers, traps, salt lick, armor smithy, hat rack, Bubba, Worship TD, Dilapidated Slush).
 - Still waiting: Islands trash spend (T177/T188). Locked, not merged into Spec.md: Arcade, Killroy, Weekly Boss, Ballot, Star Signs, Obols, Dungeons, Printer.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
