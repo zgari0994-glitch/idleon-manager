@@ -20,7 +20,7 @@ Timers: Defecaus up; Baba up
 - Cat (15 lines): Tesseract: push Total Tesseract Upgrades to 4000 (now… | Tesseract: tachyon per map + Toolbox upgrade optimizer… || Park AFK: W7 Spelunking cave 2 (Decaying Crevasse)
 - Ticles (10 lines): Ready to claim (20): do these before AFK | Buy the missing bag Loot Luggage: 1 slots (Vendor) || Park AFK: W7 Spelunking cave 3 (Buried Church)
 - Tastic (15 lines): Do the weekly boss today: SWR Containment (2026-12-10… || Park AFK: W7 Spelunking cave 4 (One Way Opening)
-- Bish (14 lines): Active play setup: autistabish- Kill 1M Crabcakes for… || Park AFK: W7 Spelunking cave 3 (Buried Church)
+- Bish (15 lines): Active play setup: autistabish- Kill 1M Crabcakes for… || Park AFK: W7 Spelunking cave 3 (Buried Church)
 - Tacular (16 lines): Compass: kill Cheezer Deluxe next (Niagrilled Falls) | Compass: Elemental Path's next level costs 2.61B stard… || Park AFK: W6 Yolkrock Basin (Royal Egg), Fighting AFK, no candy. Use Aethermoons while standing here
 - Totle (18 lines): Buy the Bone Joe Pickle from the W2 town shop (daily r… | Spend the unspent super talent point (7 unspent) | Unblocks other characters (do these first): autisticle… || Park AFK: W7 Spelunking cave 2 (Decaying Crevasse)
 - Matic (15 lines): Active play setup: autistomatic- Kill 1M Crabcakes for… || Park AFK: W7 Spelunking cave 4 (One Way Opening)
