@@ -4,10 +4,10 @@ Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules;
 
 ## Last handoff
 Thread 167, 2026-12-11. Latest save 20261211T2328 (live). No pull.
-- Done: Vials 3 facts verified from Toolbox alchemy.ts (cost array lv0-13, no level roll, Rift Vial Mastery +2% per maxed vial to every vial effect); logged in claude/Spec-W2-wip.md with the exact proposed Vials lock text.
-- Half done: Vials (proposal sent, waiting on Zack). 62 (Zack trialing cards-new.html).
+- Done: Vials LOCKED (Zack "Approve"): 3 facts verified from Toolbox alchemy.ts (cost array, no level roll, Rift Vial Mastery +2% per maxed vial to every vial effect); lock text + facts in claude/Spec-W2-wip.md.
+- Half done: Vials merge into claude/Spec.md (MERGE TODO at top of Spec-W2-wip.md). 62 (Zack trialing cards-new.html).
 - Spec review progress: claude/Spec.md + claude/Spec-W2-wip.md. Read both whole before any review thread.
-- Next: Vials: get Zack's answer on the T167 proposal (text in Spec-W2-wip.md), lock + merge into Spec.md; then W2 Sigils.
+- Next: T168: do the Vials MERGE TODO, then W2 Sigils (Claude's read from save + sources, Zack corrects, verify, lock).
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.
 
