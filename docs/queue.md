@@ -3,11 +3,11 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 166, 2026-12-11. Latest save 20261211T2328 (live). No pull.
-- Done: Bubbles LOCKED (Zack "Approve"); merged into claude/Spec.md with its facts + the Choppin edit; Spec-W2-wip.md cleared of Bubbles. Vials first read logged in Spec-W2-wip.md (25 open, 59 maxed, 3 locked; 5 affordable now).
-- Half done: Vials (read out, 3 facts to verify). 62 (Zack trialing cards-new.html).
+Thread 167, 2026-12-11. Latest save 20261211T2328 (live). No pull.
+- Done: Vials 3 facts verified from Toolbox alchemy.ts (cost array lv0-13, no level roll, Rift Vial Mastery +2% per maxed vial to every vial effect); logged in claude/Spec-W2-wip.md with the exact proposed Vials lock text.
+- Half done: Vials (proposal sent, waiting on Zack). 62 (Zack trialing cards-new.html).
 - Spec review progress: claude/Spec.md + claude/Spec-W2-wip.md. Read both whole before any review thread.
-- Next: Vials (T167): verify vialCostsArray lv 0-8, that leveling has no roll, and the max-vial bonus size (Toolbox alchemy.ts); then Vials proposal to Zack.
+- Next: Vials: get Zack's answer on the T167 proposal (text in Spec-W2-wip.md), lock + merge into Spec.md; then W2 Sigils.
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.
 
