@@ -3,10 +3,10 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 175, 2026-12-12. Latest save 20261211T2328 (live). No pull.
-- Done: W2 Post Office LOCKED (Zack "Approve"; no reason to leave Matic/Naut/Tachio boxes at 0, he rarely plays them). ONE Spec.md write: lock text + save facts (upgrades.json systems.post_office), W2 header, account-wide block, NEXT.
-- Half done: none.
-- Next: T176: W2 Islands, from data only (upgrades.json systems.islands, item 42; check the save first).
+Thread 176, 2026-12-12. Latest save 20261211T2328 (live). No pull.
+- Done: W2 Islands PARTLY LOCKED (Shimmer, Crystal, daily trash collect line; Zack "approve"/"approved"). Written to Project doc claude/Spec-W2-wip.md Islands section (NOT yet merged into Spec.md; merge when Islands finishes). Found trash source: bribe #27 Random Garbage (owned) = random event bosses drop Garbage Piles. Zack's trash goal = Filthy Damage book + 5 Trash Tuna nametags (7,950).
+- Half done: Islands trash SPEND route.
+- Next: T177: Islands trash spend route: look up Garbage Pile drops (which bosses, Zack: maybe world mini bosses like Baba Yaga; trash per pile; pile item in his storage), then route sim (Garbage Gain vs straight buys vs Filthy Damage held-trash value), lock, merge all of Islands into Spec.md. Details in Spec-W2-wip.md.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.
@@ -100,3 +100,5 @@ One numbered list, each item DONE or TODO. Every thread takes the first TODO, wo
 - Brother Research guard: TABLED, decide when we reach brother's Research.
 - Pull chain ~24 min + engine ~3 min on later pulls (60 min job limit). Don't add >5 min without telling Zack.
 - results size: prisma ~7 MB, afk 1.5 MB, upgrades ~1.3 MB, dropdmg 1.2 MB, fishing 1.1 MB per pull. Check repo growth at the batch pass.
+68. TODO (found T176): islands adapter marks Trash Tuna Nametag one-time max 1; Gallery takes 5 (tag_6 max_level 5). Fix max + cost loop.
+69. TODO (found T176): model/batchc.py hard-codes Crystal Island "Mobs waiting" 0 and crystal_days None; read OptLacc[171] and use Toolbox getCrystalIslandMobs (cap 14, 13 days = 27, 14 = 15).
