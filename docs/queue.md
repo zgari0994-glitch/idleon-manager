@@ -3,11 +3,10 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 194, 2026-12-12. Latest save 20261211T2328 (live). No pull.
-- Done: W3 Construction draft shown; Zack rejected treating build rate as equal to con EXP ("the whole board is about juicing player XP to my two Royal Guardians").
-- Found (sourced, Griffy tags): Carpenter bubble = build rate % per construction level, which is why XP cogs are strong (LSpilc7jenU 2025-03-07 00:04:35); ~90% of build rate comes from Squires (_nfvmtYPP8o 04:41); keep XP% cogs until 1,500-2,000 construction levels on each Squire even late game (LSpilc7jenU 00:04:35); XP cog % keys off highest construction level (MTn3MS1e1PU 10:57). Save: Tastic RG con 1,121, Matic RG 1,080, everyone else 397-521. Refinery Throttle is NOT the link (auto refinery cycles; Griffy 2025-11-28: pointless late game).
-- Open: corgan conexp goal says +32% con EXP vs current board (build -52%). Check whether that gain lands on Tastic + Matic or spreads to non-Squires (per-player EXP in cogs.json board/after), and whether Carpenter bubble level is in our build-rate read. Salt Lick part of the draft not discussed yet.
-- Next: W3 Construction continues: the per-player con EXP check above, then re-propose Construction (cog board, build slots, Salt Lick), then Library (read Spec.md whole first).
+Thread 195, 2026-12-12. Latest save 20261211T2328 (live). No pull.
+- Done: per-player con EXP on the current board via Toolbox evaluateBoard (script kept local, not committed): only 2 player cogs on the board, both Squires. Matic (Autistomatic) c3 r2 ~2.33T/hr = 67% of board player EXP, Tastic (Autistastic) c2 r2 ~1.13T/hr = 33%; both at +2,543% player EXP boost, expMulti 52.3. Matic's base con EXP/hr (1.68B) is ~2x Tastic's (0.82B) in tb_parsed.
+- Found (flag): corgan cogs.json before.conexp = 1,133,525,910,401 = Tastic's EXP alone (Toolbox 1,133,048,593,707, 0.04% off). Matic's ~2.33T is not in corgan's conexp number, so the "+32% con EXP" (and build -52%) is judged on Tastic only. corgan's conexp moves also displace Player_Autistomatic (col 4 row 3 -> col 6 row 3 -> ...). corgan move labels don't map onto Toolbox's 12x8 board index (rows/cols past 7/11 appear), so his after-board could not be replayed here.
+- Next: W3 Construction continues: find why corgan's conexp counts one player (his save load of player cogs / character match, runner side only, never edit his code, PLAN 2.9), and how his move labels map to board slots; then re-score conexp with both Squires; then re-propose Construction (cog board, build slots, Salt Lick, Carpenter bubble in build-rate read), then Library (read Spec.md whole first).
 - Still waiting: Islands trash spend (T177/T188). Locked, not merged into Spec.md: Arcade, Killroy, Weekly Boss, Ballot, Star Signs, Obols, Dungeons, Printer, Refinery line 5, Atoms, Equinox.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
