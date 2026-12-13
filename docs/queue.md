@@ -3,12 +3,11 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 193, 2026-12-12. Latest save 20261211T2328 (live). No pull.
-- Done: W3 Equinox LOCKED (Zack "Approve"). Exact text:
-  - "Equinox: one line on the Global card every pull: 'Equinox: spend levels in this order: [upgrades]'. The order comes from the upgrade engine's account-wide gain, with adapters at build time for Voter Rights (Ballot multiplier, tied to the Ballot lock), Food Lust, Lab Fuse, Metal Detector and Slow Roast. Until an adapter exists, an upgrade shows as 'not scored' and gets no levels. Open clouds are shown with progress, and each one's line goes in the review it belongs to (Pickle vial: Vials item 1; Killroy 2,000 run and Prime: Killroy lock; Glaciaxus: Dungeons lock; hats: Sneaking review). Locked upgrades are shown as targets once their unlock is found in the data."
-  - Facts (decisions.md T193): bar 22.1k at 8.2k/hr (~2.7h/level); full at every login (Zack). Equinox Symbols 0/24 unlocked, no points (Zack confirmed). Food Lust 0/29 unlocked (Zack confirmed).
-- Open: none on Equinox. Not merged into Spec.md (no W3 section yet).
-- Next: W3 order continues: Construction (cog board, Salt Lick, Library; my read on order, no W3 list on file) (read Spec.md whole first).
+Thread 194, 2026-12-12. Latest save 20261211T2328 (live). No pull.
+- Done: W3 Construction draft shown; Zack rejected treating build rate as equal to con EXP ("the whole board is about juicing player XP to my two Royal Guardians").
+- Found (sourced, Griffy tags): Carpenter bubble = build rate % per construction level, which is why XP cogs are strong (LSpilc7jenU 2025-03-07 00:04:35); ~90% of build rate comes from Squires (_nfvmtYPP8o 04:41); keep XP% cogs until 1,500-2,000 construction levels on each Squire even late game (LSpilc7jenU 00:04:35); XP cog % keys off highest construction level (MTn3MS1e1PU 10:57). Save: Tastic RG con 1,121, Matic RG 1,080, everyone else 397-521. Refinery Throttle is NOT the link (auto refinery cycles; Griffy 2025-11-28: pointless late game).
+- Open: corgan conexp goal says +32% con EXP vs current board (build -52%). Check whether that gain lands on Tastic + Matic or spreads to non-Squires (per-player EXP in cogs.json board/after), and whether Carpenter bubble level is in our build-rate read. Salt Lick part of the draft not discussed yet.
+- Next: W3 Construction continues: the per-player con EXP check above, then re-propose Construction (cog board, build slots, Salt Lick), then Library (read Spec.md whole first).
 - Still waiting: Islands trash spend (T177/T188). Locked, not merged into Spec.md: Arcade, Killroy, Weekly Boss, Ballot, Star Signs, Obols, Dungeons, Printer, Refinery line 5, Atoms, Equinox.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
