@@ -6,9 +6,9 @@ Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules;
 Thread 197, 2026-12-12. Latest save 20261211T2328 (live). No pull. No code changed.
 - Done: Matic vs Tastic b checked (local run of corgan 17adcff board load on 20261211T2328, runner side). The save itself stores Tastic b 1.134T/hr and Matic 1.091T/hr (CogM, final values); recovered raw b 820M vs 788M, same fT 2543 (adjacent slots col 3/4 row 3), conexp total 5133%. So corgan's Tastic pick follows the save: his load is right. Tastic's stored 1.13T matches Toolbox; Matic's stored 1.09T is about half Toolbox's 2.33T. My read: Matic's stored cog value is stale (Zack rarely plays Matic) and the game only refreshes it when Matic is loaded, while Toolbox recomputes live. Unproven.
 - Side note: computeBoardTotals on the unrecovered board gives 1.57e15 (double-counts multipliers); run-cogs recovers first, so no effect on our results.
-- Zack-only check: log into Matic once, then pull; if Matic's stored b jumps toward ~2.3T, stale-save confirmed.
-- Waiting on Zack (design call, PLAN 2.6): keep corgan's max-player conexp as shipped, or re-score his candidate boards on our side by summed player EXP (his per-slot fT, his code untouched).
-- Next: Zack's answer on the conexp objective; then re-propose Construction (cog board, build slots, Salt Lick, Carpenter bubble), then Library (read Spec.md whole first).
+- Decided (A: Zack T197 "I'm not going against the optimizer"): cog conexp goal stays corgan's default as shipped (best single player). Re-score option dropped.
+- Open flag only (no action): Matic save b 1.09T vs Toolbox 2.33T; Zack says it has always differed, so not a stale save.
+- Next: re-propose Construction (cog board, build slots, Salt Lick, Carpenter bubble), then Library (read Spec.md whole first).
 - Still waiting: Islands trash spend (T177/T188). Locked, not merged into Spec.md: Arcade, Killroy, Weekly Boss, Ballot, Star Signs, Obols, Dungeons, Printer, Refinery line 5, Atoms, Equinox.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]

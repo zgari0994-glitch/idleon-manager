@@ -414,3 +414,4 @@ Save 20261211T2328: 15.6B particles; income 5.2B in 22.9h between saves (5.46B/d
 
 ## T197 2026-12-12: Matic vs Tastic cog b
 Save 20261211T2328 stores Tastic b 1.134T, Matic 1.091T (raw 820M vs 788M, fT 2543 both). corgan picks Tastic correctly from the save. Toolbox shows Matic 2.33T: Matic stored value likely stale (rarely played), my read; Zack check = log into Matic, pull, compare. Unrecovered-board computeBoardTotals double-counts (1.57e15); run-cogs recovers first, no effect.
+T197: Zack keeps corgan conexp objective as shipped ("not going against the optimizer"); re-score dropped.
