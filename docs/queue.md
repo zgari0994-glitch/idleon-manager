@@ -3,14 +3,13 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 192, 2026-12-12. Latest save 20261211T2328 (live). No pull.
-- Done: W3 Refinery line 5 and W3 Atom Collider LOCKED (Zack "Approve"). Exact texts:
-  - Refinery line 5: "Rank Crosslink up every time its power fills (biggest free lever: about 515 days to 100K vs about 1,100 never ranking). Materials Science points vs research EXP nodes is your call: with 1 to 4 levels, 400 / 327 / 276 / 239 days."
-  - Atoms: "Use all your daily Boron uses, buy a Boron level, use the refill, and repeat. Order: Helium 9, Lithium 64, Aluminium 18, Boron 46-50 (use the refill after each), Helium 10, Fluoride/Nitrogen/Carbon/Oxygen 50, Neon 50, Aluminium 22, Silicon 20, Phosphorus 15, Helium 11. Hold Hydrogen, Sodium, Magnesium, Beryllium and Helium 12+."
-  - Facts behind it (decisions.md T192): 200 Boron uses/day, unspent ones lost at reset (Zack); particle cost per use = floor(cost/1e9 x (index+1) x 1.04^index x 100) (Toolbox parsers/world-2/alchemy.ts getBubbleAtomCost), 35 to ~10K per use on his 51 eligible bubbles, negligible; income 5.46B/day real (Oak stock flat at 1.05B both saves while Oak prints ~1.2T, collider eats overflow; Toolbox 1.77B/day leaves that out, my read).
-- Open: none on atoms. Not merged into Spec.md (no W3 section yet).
-- Next: W3 order continues: Equinox (read Spec.md whole first).
-- Still waiting: Islands trash spend (T177/T188). Locked, not merged into Spec.md: Arcade, Killroy, Weekly Boss, Ballot, Star Signs, Obols, Dungeons, Printer, Refinery line 5, Atoms.
+Thread 193, 2026-12-12. Latest save 20261211T2328 (live). No pull.
+- Done: W3 Equinox LOCKED (Zack "Approve"). Exact text:
+  - "Equinox: one line on the Global card every pull: 'Equinox: spend levels in this order: [upgrades]'. The order comes from the upgrade engine's account-wide gain, with adapters at build time for Voter Rights (Ballot multiplier, tied to the Ballot lock), Food Lust, Lab Fuse, Metal Detector and Slow Roast. Until an adapter exists, an upgrade shows as 'not scored' and gets no levels. Open clouds are shown with progress, and each one's line goes in the review it belongs to (Pickle vial: Vials item 1; Killroy 2,000 run and Prime: Killroy lock; Glaciaxus: Dungeons lock; hats: Sneaking review). Locked upgrades are shown as targets once their unlock is found in the data."
+  - Facts (decisions.md T193): bar 22.1k at 8.2k/hr (~2.7h/level); full at every login (Zack). Equinox Symbols 0/24 unlocked, no points (Zack confirmed). Food Lust 0/29 unlocked (Zack confirmed).
+- Open: none on Equinox. Not merged into Spec.md (no W3 section yet).
+- Next: W3 order continues: Construction (cog board, Salt Lick, Library; my read on order, no W3 list on file) (read Spec.md whole first).
+- Still waiting: Islands trash spend (T177/T188). Locked, not merged into Spec.md: Arcade, Killroy, Weekly Boss, Ballot, Star Signs, Obols, Dungeons, Printer, Refinery line 5, Atoms, Equinox.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.
