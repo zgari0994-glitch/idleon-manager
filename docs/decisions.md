@@ -411,3 +411,6 @@ Save 20261211T2328: 15.6B particles; income 5.2B in 22.9h between saves (5.46B/d
 - Open clouds: Glaciaxus (+25% fill), Bobjoepickle vial lv2 54/100 (+5 Faux max), Killroy 2,000-kill run 1,517 (+35% fill), Sneaking hats 12/15 (+10 Scims max), Killroy Prime 23/40 (+15 Voter Rights max).
 - Zack: bar full at every login, he claims ~8x/day when he can, no alarms. Symbols unlocked, 0 points (confirmed). Food Lust unlocked, 0 points.
 - Lesson: don't ask what the fill rate already answers.
+
+## T197 2026-12-12: Matic vs Tastic cog b
+Save 20261211T2328 stores Tastic b 1.134T, Matic 1.091T (raw 820M vs 788M, fT 2543 both). corgan picks Tastic correctly from the save. Toolbox shows Matic 2.33T: Matic stored value likely stale (rarely played), my read; Zack check = log into Matic, pull, compare. Unrecovered-board computeBoardTotals double-counts (1.57e15); run-cogs recovers first, no effect.

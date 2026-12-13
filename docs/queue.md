@@ -3,11 +3,12 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 196, 2026-12-12. Latest save 20261211T2328 (live). No pull. No code changed.
-- Done: why corgan conexp = Tastic only. By design, not a load bug: his computeBoardTotals (js/cogs/cog-board.js, commit 17adcff) sets playerConExpHr = the single best player cog's b x (1 + fT/100) x (1 + totalConExp/100), a max, not a sum. His optimizer's conexp goal therefore grows one player and can move the other Squire anywhere. Board slots: his slotToPos is 12 wide x 8 (slot % 12, slot / 12); slots 96+ = spare/shelf, so the T195 "rows past 7" labels are spare slots.
-- Open (flag): his pick is Tastic, but Toolbox says Matic earns ~2x (2.33T vs 1.13T/hr). His b comes from the save's CogM b divided back by recoverRawPlayerStats, so the save's stored b for Matic vs Tastic differs from Toolbox's live calc. Not checked yet (needs a local run of his board load on 20261211T2328, runner side only).
-- Waiting on Zack (design call, PLAN 2.6 says objectives = creator defaults): keep corgan's max-player conexp as shipped, or re-score his candidate boards on our side by summed player EXP (his per-slot fT, his code untouched).
-- Next: Zack's answer on the conexp objective; meanwhile check Matic vs Tastic b on the save; then re-propose Construction (cog board, build slots, Salt Lick, Carpenter bubble), then Library (read Spec.md whole first).
+Thread 197, 2026-12-12. Latest save 20261211T2328 (live). No pull. No code changed.
+- Done: Matic vs Tastic b checked (local run of corgan 17adcff board load on 20261211T2328, runner side). The save itself stores Tastic b 1.134T/hr and Matic 1.091T/hr (CogM, final values); recovered raw b 820M vs 788M, same fT 2543 (adjacent slots col 3/4 row 3), conexp total 5133%. So corgan's Tastic pick follows the save: his load is right. Tastic's stored 1.13T matches Toolbox; Matic's stored 1.09T is about half Toolbox's 2.33T. My read: Matic's stored cog value is stale (Zack rarely plays Matic) and the game only refreshes it when Matic is loaded, while Toolbox recomputes live. Unproven.
+- Side note: computeBoardTotals on the unrecovered board gives 1.57e15 (double-counts multipliers); run-cogs recovers first, so no effect on our results.
+- Zack-only check: log into Matic once, then pull; if Matic's stored b jumps toward ~2.3T, stale-save confirmed.
+- Waiting on Zack (design call, PLAN 2.6): keep corgan's max-player conexp as shipped, or re-score his candidate boards on our side by summed player EXP (his per-slot fT, his code untouched).
+- Next: Zack's answer on the conexp objective; then re-propose Construction (cog board, build slots, Salt Lick, Carpenter bubble), then Library (read Spec.md whole first).
 - Still waiting: Islands trash spend (T177/T188). Locked, not merged into Spec.md: Arcade, Killroy, Weekly Boss, Ballot, Star Signs, Obols, Dungeons, Printer, Refinery line 5, Atoms, Equinox.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
