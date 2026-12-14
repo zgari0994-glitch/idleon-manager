@@ -1,11 +1,11 @@
 {
  "account": "zack",
- "snapshot": "20261211T2328",
- "save_utc": "2026-12-11T23:28:57.916001+00:00",
+ "snapshot": "20261214T0007",
+ "save_utc": "2026-12-14T00:07:22.093001+00:00",
  "corgan_commit": "17adcff64e3e2422cb865a38a61555d13921651f",
  "corgan_fallback": false,
- "ran_utc": "2026-12-11T23:53:16.513Z",
- "seconds": 0.839,
+ "ran_utc": "2026-12-14T00:22:37.609Z",
+ "seconds": 0.567,
  "map_rule": "current map per character (page default)",
  "characters": [
   {
@@ -16,17 +16,17 @@
    "map_name": "Trench Precipice",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1079.43,
+    "total_x": 1079.45,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1079.43,
+     "val": 1079.45,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6301.85,
+       "val": 6302.04,
        "fmt": "+",
        "children": [
         {
@@ -216,12 +216,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 467.068,
+         "val": 467.256,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 467.068,
+           "val": 467.256,
            "fmt": "raw",
            "children": [
             {
@@ -243,7 +243,7 @@
           },
           {
            "name": "GFood Multi",
-           "val": 101.742,
+           "val": 101.783,
            "fmt": "x",
            "children": [
             {
@@ -304,7 +304,7 @@
             },
             {
              "name": "Bubble: Shimmeron",
-             "val": 164.28,
+             "val": 167.545,
              "fmt": "raw",
              "children": [
               {
@@ -320,15 +320,15 @@
               },
               {
                "name": "Opassz ×",
-               "val": 2.9003,
+               "val": 2.95795,
                "fmt": "x",
                "note": "Warrior class 14",
                "children": [
                 {
                  "name": "WR Raw",
-                 "val": 2.9003,
+                 "val": 2.95795,
                  "fmt": "raw",
-                 "note": "decayMulti(2,50,953)"
+                 "note": "decayMulti(2,50,2328)"
                 }
                ]
               }
@@ -1885,7 +1885,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 40073,
+           "val": 40096,
            "fmt": "raw"
           },
           {
@@ -2530,9 +2530,9 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 95.0547,
+       "val": 95.0566,
        "fmt": "x",
-       "note": "(1.10 + 9295.0/100 + 1)"
+       "note": "(1.10 + 9295.2/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
@@ -3164,39 +3164,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.1047,
+       "val": 1.10471,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.789072,
+       "val": 0.789079,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 218225,
+         "val": 218419,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 3735.17,
+         "val": 3871.34,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 3420.17,
+           "val": 3556.34,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1507,
+             "val": 1567,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1507,
+             "val": 1567,
              "fmt": "raw"
             },
             {
@@ -4171,17 +4171,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 33.0338,
+         "val": 33.0428,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3137.6,
+           "val": 3138.5,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2398.31,
+             "val": 2399.27,
              "fmt": "raw"
             },
             {
@@ -4442,9 +4442,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.789072,
+         "val": 0.789079,
          "fmt": "raw",
-         "note": "(218225-1000)/(218225+2500)*0.5+0.297"
+         "note": "(218419-1000)/(218419+2500)*0.5+0.297"
         }
        ]
       },
@@ -4466,47 +4466,47 @@
     }
    },
    "damage": {
-    "max": 2.13485e+25,
-    "min": 1.06769e+25,
+    "max": 2.16845e+25,
+    "min": 1.08449e+25,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 632002,
-    "pct_mult": 4077840,
+    "base": 636908,
+    "pct_mult": 4084510,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 2.13485e+25,
+     "val": 2.16845e+25,
      "children": [
       {
        "name": "Max Damage",
-       "val": 2.13485e+25,
+       "val": 2.16845e+25,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 1.06769e+25,
+       "val": 1.08449e+25,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 8283570000000,
+       "val": 8335500000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 4077840,
+       "val": 4084510,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 3114300,
+       "val": 3133210,
        "fmt": "raw",
-       "note": "raw=758969"
+       "note": "raw=761483"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 632002,
+       "val": 636908,
        "fmt": "raw"
       },
       {
@@ -6673,7 +6673,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 40073,
+           "val": 40096,
            "fmt": "raw"
           },
           {
@@ -7940,39 +7940,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10493,
+       "val": 1.10494,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.789238,
+       "val": 0.789242,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 222945,
+         "val": 223082,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 3735.17,
+         "val": 3871.34,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 3420.17,
+           "val": 3556.34,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1507,
+             "val": 1567,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1507,
+             "val": 1567,
              "fmt": "raw"
             },
             {
@@ -9224,9 +9224,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.789238,
+         "val": 0.789242,
          "fmt": "raw",
-         "note": "(222945-1000)/(222945+2500)*0.5+0.297"
+         "note": "(223082-1000)/(223082+2500)*0.5+0.297"
         }
        ]
       },
@@ -9248,47 +9248,47 @@
     }
    },
    "damage": {
-    "max": 3.33863e+24,
-    "min": 1.66973e+24,
+    "max": 3.36013e+24,
+    "min": 1.68049e+24,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 497034,
-    "pct_mult": 3317470,
+    "base": 497067,
+    "pct_mult": 3317800,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 3.33863e+24,
+     "val": 3.36013e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 3.33863e+24,
+       "val": 3.36013e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 1.66973e+24,
+       "val": 1.68049e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 2024770000000,
+       "val": 2037470000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (WIS)",
-       "val": 5001200,
+       "val": 5003130,
        "fmt": "raw",
-       "note": "raw=747643"
+       "note": "raw=747932"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 3317470,
+       "val": 3317800,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 497034,
+       "val": 497067,
        "fmt": "raw"
       },
       {
@@ -11163,7 +11163,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 40073,
+           "val": 40096,
            "fmt": "raw"
           },
           {
@@ -12522,18 +12522,18 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.1052,
+       "val": 1.10521,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.789432,
+       "val": 0.789436,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 228722,
+         "val": 228858,
          "fmt": "full"
         },
         {
@@ -12747,23 +12747,23 @@
         },
         {
          "name": "Top Level",
-         "val": 3735.17,
+         "val": 3871.34,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 3420.17,
+           "val": 3556.34,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1507,
+             "val": 1567,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1507,
+             "val": 1567,
              "fmt": "raw"
             },
             {
@@ -13811,9 +13811,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.789432,
+         "val": 0.789436,
          "fmt": "raw",
-         "note": "(228722-1000)/(228722+2500)*0.5+0.297"
+         "note": "(228858-1000)/(228858+2500)*0.5+0.297"
         }
        ]
       },
@@ -13835,47 +13835,47 @@
     }
    },
    "damage": {
-    "max": 7.13744e+24,
-    "min": 5.49918e+24,
+    "max": 7.14985e+24,
+    "min": 5.50874e+24,
     "mastery_pct": 77.0469,
     "mastery_cap_pct": 80,
-    "base": 379630,
-    "pct_mult": 5701380,
+    "base": 379658,
+    "pct_mult": 5701560,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 7.13744e+24,
+     "val": 7.14985e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 7.13744e+24,
+       "val": 7.14985e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 5.49918e+24,
+       "val": 5.50874e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 3297640000000,
+       "val": 3303010000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 5701380,
+       "val": 5701560,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (AGI)",
-       "val": 1780090,
+       "val": 1780350,
        "fmt": "raw",
-       "note": "raw=858990"
+       "note": "raw=859114"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 379630,
+       "val": 379658,
        "fmt": "raw"
       },
       {
@@ -13918,17 +13918,17 @@
    "map_name": "Sushi Perimeter",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 2129.62,
+    "total_x": 2129.66,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 2129.62,
+     "val": 2129.66,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6303.22,
+       "val": 6303.41,
        "fmt": "+",
        "children": [
         {
@@ -14118,12 +14118,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 466.936,
+         "val": 467.124,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 466.936,
+           "val": 467.124,
            "fmt": "raw",
            "children": [
             {
@@ -14145,7 +14145,7 @@
           },
           {
            "name": "GFood Multi",
-           "val": 101.713,
+           "val": 101.754,
            "fmt": "x",
            "children": [
             {
@@ -14206,7 +14206,7 @@
             },
             {
              "name": "Bubble: Shimmeron",
-             "val": 164.28,
+             "val": 167.545,
              "fmt": "raw",
              "children": [
               {
@@ -14222,15 +14222,15 @@
               },
               {
                "name": "Opassz ×",
-               "val": 2.9003,
+               "val": 2.95795,
                "fmt": "x",
                "note": "Warrior class 16",
                "children": [
                 {
                  "name": "WR Raw",
-                 "val": 2.9003,
+                 "val": 2.95795,
                  "fmt": "raw",
-                 "note": "decayMulti(2,50,953)"
+                 "note": "decayMulti(2,50,2328)"
                 }
                ]
               }
@@ -16085,7 +16085,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 40073,
+           "val": 40096,
            "fmt": "raw"
           },
           {
@@ -16734,9 +16734,9 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 101.434,
+       "val": 101.436,
        "fmt": "x",
-       "note": "(1.11 + 9932.9/100 + 1)"
+       "note": "(1.11 + 9933.1/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
@@ -17421,39 +17421,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10562,
+       "val": 1.10563,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.789731,
+       "val": 0.789738,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 238261,
+         "val": 238466,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 3735.17,
+         "val": 3871.34,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 3420.17,
+           "val": 3556.34,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1507,
+             "val": 1567,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1507,
+             "val": 1567,
              "fmt": "raw"
             },
             {
@@ -18434,17 +18434,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 34.338,
+         "val": 34.348,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3257.5,
+           "val": 3258.5,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2517.54,
+             "val": 2518.55,
              "fmt": "raw"
             },
             {
@@ -18705,9 +18705,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.789731,
+         "val": 0.789738,
          "fmt": "raw",
-         "note": "(238261-1000)/(238261+2500)*0.5+0.297"
+         "note": "(238466-1000)/(238466+2500)*0.5+0.297"
         }
        ]
       },
@@ -18729,47 +18729,47 @@
     }
    },
    "damage": {
-    "max": 5.05086e+24,
-    "min": 3.33375e+24,
+    "max": 5.13932e+24,
+    "min": 3.39214e+24,
     "mastery_pct": 66.0035,
     "mastery_cap_pct": 80,
-    "base": 507478,
-    "pct_mult": 4325880,
+    "base": 512453,
+    "pct_mult": 4332790,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 5.05086e+24,
+     "val": 5.13932e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 5.05086e+24,
+       "val": 5.13932e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 3.33375e+24,
+       "val": 3.39214e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 2300770000000,
+       "val": 2314640000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 4325880,
+       "val": 4332790,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 3809870,
+       "val": 3831900,
        "fmt": "raw",
-       "note": "raw=930183"
+       "note": "raw=932990"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 507478,
+       "val": 512453,
        "fmt": "raw"
       },
       {
@@ -20681,7 +20681,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 40073,
+           "val": 40096,
            "fmt": "raw"
           },
           {
@@ -21960,39 +21960,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10433,
+       "val": 1.10434,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.78881,
+       "val": 0.788815,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 211179,
+         "val": 211315,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 3735.17,
+         "val": 3871.34,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 3420.17,
+           "val": 3556.34,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1507,
+             "val": 1567,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1507,
+             "val": 1567,
              "fmt": "raw"
             },
             {
@@ -23226,9 +23226,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.78881,
+         "val": 0.788815,
          "fmt": "raw",
-         "note": "(211179-1000)/(211179+2500)*0.5+0.297"
+         "note": "(211315-1000)/(211315+2500)*0.5+0.297"
         }
        ]
       },
@@ -23250,47 +23250,47 @@
     }
    },
    "damage": {
-    "max": 1.87522e+25,
-    "min": 9.37844e+24,
+    "max": 1.8875e+25,
+    "min": 9.43985e+24,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 524001,
-    "pct_mult": 3200110,
+    "base": 524034,
+    "pct_mult": 3200460,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.87522e+25,
+     "val": 1.8875e+25,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.87522e+25,
+       "val": 1.8875e+25,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 9.37844e+24,
+       "val": 9.43985e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 11182900000000,
+       "val": 11254200000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (WIS)",
-       "val": 4597040,
+       "val": 4599040,
        "fmt": "raw",
-       "note": "raw=664861"
+       "note": "raw=665151"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 3200110,
+       "val": 3200460,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 524001,
+       "val": 524034,
        "fmt": "raw"
       },
       {
@@ -25202,7 +25202,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 40073,
+           "val": 40096,
            "fmt": "raw"
           },
           {
@@ -26561,18 +26561,18 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10432,
+       "val": 1.10433,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.788801,
+       "val": 0.788807,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 210948,
+         "val": 211084,
          "fmt": "full"
         },
         {
@@ -26786,23 +26786,23 @@
         },
         {
          "name": "Top Level",
-         "val": 3735.17,
+         "val": 3871.34,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 3420.17,
+           "val": 3556.34,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1507,
+             "val": 1567,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1507,
+             "val": 1567,
              "fmt": "raw"
             },
             {
@@ -27868,9 +27868,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.788801,
+         "val": 0.788807,
          "fmt": "raw",
-         "note": "(210948-1000)/(210948+2500)*0.5+0.297"
+         "note": "(211084-1000)/(211084+2500)*0.5+0.297"
         }
        ]
       },
@@ -27892,47 +27892,47 @@
     }
    },
    "damage": {
-    "max": 5.51265e+24,
-    "min": 4.24732e+24,
+    "max": 5.52371e+24,
+    "min": 4.25585e+24,
     "mastery_pct": 77.0469,
     "mastery_cap_pct": 80,
-    "base": 426181,
-    "pct_mult": 4525200,
+    "base": 426209,
+    "pct_mult": 4525380,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 5.51265e+24,
+     "val": 5.52371e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 5.51265e+24,
+       "val": 5.52371e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 4.24732e+24,
+       "val": 4.25585e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 2858440000000,
+       "val": 2863870000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 4525200,
+       "val": 4525380,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (AGI)",
-       "val": 1353110,
+       "val": 1353370,
        "fmt": "raw",
-       "note": "raw=652951"
+       "note": "raw=653075"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 426181,
+       "val": 426209,
        "fmt": "raw"
       },
       {
@@ -29795,7 +29795,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 40073,
+           "val": 40096,
            "fmt": "raw"
           },
           {
@@ -31126,12 +31126,12 @@
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.791262,
+       "val": 0.791264,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 302481,
+         "val": 302617,
          "fmt": "full"
         },
         {
@@ -31824,23 +31824,23 @@
         },
         {
          "name": "Top Level",
-         "val": 3735.17,
+         "val": 3871.34,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 3420.17,
+           "val": 3556.34,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1507,
+             "val": 1567,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1507,
+             "val": 1567,
              "fmt": "raw"
             },
             {
@@ -32404,9 +32404,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.791262,
+         "val": 0.791264,
          "fmt": "raw",
-         "note": "(302481-1000)/(302481+2500)*0.5+0.297"
+         "note": "(302617-1000)/(302617+2500)*0.5+0.297"
         }
        ]
       },
@@ -32428,47 +32428,47 @@
     }
    },
    "damage": {
-    "max": 4.23495e+23,
-    "min": 2.118e+23,
+    "max": 4.263e+23,
+    "min": 2.13203e+23,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 110057,
-    "pct_mult": 2270570,
+    "base": 110076,
+    "pct_mult": 2270770,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 4.23495e+23,
+     "val": 4.263e+23,
      "children": [
       {
        "name": "Max Damage",
-       "val": 4.23495e+23,
+       "val": 4.263e+23,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 2.118e+23,
+       "val": 2.13203e+23,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 1694720000000,
+       "val": 1705490000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 2270570,
+       "val": 2270770,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (LUK)",
-       "val": 835575,
+       "val": 835951,
        "fmt": "raw",
-       "note": "raw=302481"
+       "note": "raw=302617"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 110057,
+       "val": 110076,
        "fmt": "raw"
       },
       {
@@ -32511,17 +32511,17 @@
    "map_name": "Pirate Mess Hall",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1062.62,
+    "total_x": 1062.64,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1062.62,
+     "val": 1062.64,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6301.65,
+       "val": 6301.84,
        "fmt": "+",
        "children": [
         {
@@ -32711,12 +32711,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 466.868,
+         "val": 467.055,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 466.868,
+           "val": 467.055,
            "fmt": "raw",
            "children": [
             {
@@ -32738,7 +32738,7 @@
           },
           {
            "name": "GFood Multi",
-           "val": 101.698,
+           "val": 101.739,
            "fmt": "x",
            "children": [
             {
@@ -32799,7 +32799,7 @@
             },
             {
              "name": "Bubble: Shimmeron",
-             "val": 164.28,
+             "val": 167.545,
              "fmt": "raw",
              "children": [
               {
@@ -32815,15 +32815,15 @@
               },
               {
                "name": "Opassz ×",
-               "val": 2.9003,
+               "val": 2.95795,
                "fmt": "x",
                "note": "Warrior class 16",
                "children": [
                 {
                  "name": "WR Raw",
-                 "val": 2.9003,
+                 "val": 2.95795,
                  "fmt": "raw",
-                 "note": "decayMulti(2,50,953)"
+                 "note": "decayMulti(2,50,2328)"
                 }
                ]
               }
@@ -34380,7 +34380,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 40073,
+           "val": 40096,
            "fmt": "raw"
           },
           {
@@ -35026,9 +35026,9 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 93.5394,
+       "val": 93.5412,
        "fmt": "x",
-       "note": "(1.10 + 9143.5/100 + 1)"
+       "note": "(1.10 + 9143.7/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
@@ -35660,39 +35660,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10446,
+       "val": 1.10447,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.788903,
+       "val": 0.788911,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 213639,
+         "val": 213833,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 3735.17,
+         "val": 3871.34,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 3420.17,
+           "val": 3556.34,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1507,
+             "val": 1567,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1507,
+             "val": 1567,
              "fmt": "raw"
             },
             {
@@ -36649,17 +36649,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 32.486,
+         "val": 32.495,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3105.6,
+           "val": 3106.5,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2366.32,
+             "val": 2367.27,
              "fmt": "raw"
             },
             {
@@ -36920,9 +36920,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.788903,
+         "val": 0.788911,
          "fmt": "raw",
-         "note": "(213639-1000)/(213639+2500)*0.5+0.297"
+         "note": "(213833-1000)/(213833+2500)*0.5+0.297"
         }
        ]
       },
@@ -36944,47 +36944,47 @@
     }
    },
    "damage": {
-    "max": 4.64346e+24,
-    "min": 3.06094e+24,
+    "max": 4.72311e+24,
+    "min": 3.11345e+24,
     "mastery_pct": 65.9194,
     "mastery_cap_pct": 80,
-    "base": 520441,
-    "pct_mult": 3171800,
+    "base": 525142,
+    "pct_mult": 3177110,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 4.64346e+24,
+     "val": 4.72311e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 4.64346e+24,
+       "val": 4.72311e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 3.06094e+24,
+       "val": 3.11345e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 2812960000000,
+       "val": 2830860000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 3171800,
+       "val": 3177110,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 2688030,
+       "val": 2705210,
        "fmt": "raw",
-       "note": "raw=689094"
+       "note": "raw=691494"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 520441,
+       "val": 525142,
        "fmt": "raw"
       },
       {
@@ -38859,7 +38859,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 40073,
+           "val": 40096,
            "fmt": "raw"
           },
           {
@@ -40145,33 +40145,33 @@
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.788897,
+       "val": 0.788902,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 213459,
+         "val": 213596,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 3735.17,
+         "val": 3871.34,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 3420.17,
+           "val": 3556.34,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1507,
+             "val": 1567,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1507,
+             "val": 1567,
              "fmt": "raw"
             },
             {
@@ -41405,9 +41405,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.788897,
+         "val": 0.788902,
          "fmt": "raw",
-         "note": "(213459-1000)/(213459+2500)*0.5+0.297"
+         "note": "(213596-1000)/(213596+2500)*0.5+0.297"
         }
        ]
       },
@@ -41429,47 +41429,47 @@
     }
    },
    "damage": {
-    "max": 4.34182e+24,
-    "min": 2.17145e+24,
+    "max": 4.37033e+24,
+    "min": 2.18571e+24,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 469177,
-    "pct_mult": 3173120,
+    "base": 469211,
+    "pct_mult": 3173470,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 4.34182e+24,
+     "val": 4.37033e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 4.34182e+24,
+       "val": 4.37033e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 2.17145e+24,
+       "val": 2.18571e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 2916420000000,
+       "val": 2935030000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (WIS)",
-       "val": 4480200,
+       "val": 4482160,
        "fmt": "raw",
-       "note": "raw=662332"
+       "note": "raw=662622"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 3173120,
+       "val": 3173470,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 469177,
+       "val": 469211,
        "fmt": "raw"
       },
       {
@@ -41512,17 +41512,17 @@
    "map_name": "Pirate Mess Hall",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1062.82,
+    "total_x": 1062.84,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1062.82,
+     "val": 1062.84,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6302.53,
+       "val": 6302.72,
        "fmt": "+",
        "children": [
         {
@@ -41712,12 +41712,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 466.996,
+         "val": 467.183,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 466.996,
+           "val": 467.183,
            "fmt": "raw",
            "children": [
             {
@@ -41739,7 +41739,7 @@
           },
           {
            "name": "GFood Multi",
-           "val": 101.726,
+           "val": 101.767,
            "fmt": "x",
            "children": [
             {
@@ -41800,7 +41800,7 @@
             },
             {
              "name": "Bubble: Shimmeron",
-             "val": 164.28,
+             "val": 167.545,
              "fmt": "raw",
              "children": [
               {
@@ -41816,15 +41816,15 @@
               },
               {
                "name": "Opassz ×",
-               "val": 2.9003,
+               "val": 2.95795,
                "fmt": "x",
                "note": "Warrior class 14",
                "children": [
                 {
                  "name": "WR Raw",
-                 "val": 2.9003,
+                 "val": 2.95795,
                  "fmt": "raw",
-                 "note": "decayMulti(2,50,953)"
+                 "note": "decayMulti(2,50,2328)"
                 }
                ]
               }
@@ -43381,7 +43381,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 40073,
+           "val": 40096,
            "fmt": "raw"
           },
           {
@@ -44027,9 +44027,9 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 93.5484,
+       "val": 93.5503,
        "fmt": "x",
-       "note": "(1.10 + 9144.4/100 + 1)"
+       "note": "(1.10 + 9144.6/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
@@ -44661,39 +44661,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10472,
+       "val": 1.10473,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.789087,
+       "val": 0.789094,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 218665,
+         "val": 218860,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 3735.17,
+         "val": 3871.34,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 3420.17,
+           "val": 3556.34,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1507,
+             "val": 1567,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1507,
+             "val": 1567,
              "fmt": "raw"
             },
             {
@@ -45650,17 +45650,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 32.702,
+         "val": 32.711,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3123.2,
+           "val": 3124.1,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2383.54,
+             "val": 2384.49,
              "fmt": "raw"
             },
             {
@@ -45921,9 +45921,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.789087,
+         "val": 0.789094,
          "fmt": "raw",
-         "note": "(218665-1000)/(218665+2500)*0.5+0.297"
+         "note": "(218860-1000)/(218860+2500)*0.5+0.297"
         }
        ]
       },
@@ -45945,47 +45945,47 @@
     }
    },
    "damage": {
-    "max": 3.76556e+24,
-    "min": 1.88325e+24,
+    "max": 3.83344e+24,
+    "min": 1.9172e+24,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 407777,
-    "pct_mult": 3087320,
+    "base": 411856,
+    "pct_mult": 3092400,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 3.76556e+24,
+     "val": 3.83344e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 3.76556e+24,
+       "val": 3.83344e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 1.88325e+24,
+       "val": 1.9172e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 2991070000000,
+       "val": 3009880000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 3087320,
+       "val": 3092400,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 3055670,
+       "val": 3074400,
        "fmt": "raw",
-       "note": "raw=759962"
+       "note": "raw=762478"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 407777,
+       "val": 411856,
        "fmt": "raw"
       },
       {
@@ -48074,7 +48074,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 40073,
+           "val": 40096,
            "fmt": "raw"
           },
           {
@@ -48689,7 +48689,7 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 97.8392,
+       "val": 97.8393,
        "fmt": "x",
        "note": "(1.10 + 9574.0/100 + 1)"
       },
@@ -49306,39 +49306,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.09922,
+       "val": 1.09923,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.785157,
+       "val": 0.785168,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 145264,
+         "val": 145400,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 3735.17,
+         "val": 3871.34,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 3420.17,
+           "val": 3556.34,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1507,
+             "val": 1567,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1507,
+             "val": 1567,
              "fmt": "raw"
             },
             {
@@ -50584,9 +50584,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.785157,
+         "val": 0.785168,
          "fmt": "raw",
-         "note": "(145264-1000)/(145264+2500)*0.5+0.297"
+         "note": "(145400-1000)/(145400+2500)*0.5+0.297"
         }
        ]
       },
@@ -50608,47 +50608,47 @@
     }
    },
    "damage": {
-    "max": 1.11682e+23,
-    "min": 5.58551e+22,
+    "max": 1.12662e+23,
+    "min": 5.63452e+22,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 93108.8,
-    "pct_mult": 1254140,
+    "base": 93126.6,
+    "pct_mult": 1254460,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.11682e+23,
+     "val": 1.12662e+23,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.11682e+23,
+       "val": 1.12662e+23,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 5.58551e+22,
+       "val": 5.63452e+22,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 956414000000,
+       "val": 964382000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 1254140,
+       "val": 1254460,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (LUK)",
-       "val": 262987,
+       "val": 263233,
        "fmt": "raw",
-       "note": "raw=145264"
+       "note": "raw=145400"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 93108.8,
+       "val": 93126.6,
        "fmt": "raw"
       },
       {

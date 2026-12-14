@@ -1,11 +1,11 @@
 {
  "account": "zack",
- "snapshot": "20261211T2328",
- "save_utc": "2026-12-11T23:28:57.916001+00:00",
+ "snapshot": "20261214T0007",
+ "save_utc": "2026-12-14T00:07:22.093001+00:00",
  "corgan_commit": "17adcff64e3e2422cb865a38a61555d13921651f",
  "corgan_fallback": false,
- "ran_utc": "2026-12-12T00:04:51.339Z",
- "seconds": 0.826,
+ "ran_utc": "2026-12-14T00:45:11.578Z",
+ "seconds": 0.683,
  "rule": "his page per character: current map, saved AFK target, overkill clamp 1..51",
  "missing_metadata": [],
  "characters": [
@@ -18,20 +18,20 @@
    "afk_target": "w7b7",
    "afk_target_name": "Mantaray",
    "monster_hp": 1e+31,
-   "max_damage": 2.13485e+25,
+   "max_damage": 2.16845e+25,
    "overkill_tier": 1,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 6437350000000000000,
+   "coin_multi_x": 6564940000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 6437350000000000000,
+    "val": 6564940000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
-      "val": 24395.1,
+      "val": 24400.8,
       "fmt": "x",
       "children": [
        {
@@ -41,9 +41,9 @@
        },
        {
         "name": "Vault: Bubble Money",
-        "val": 191430,
+        "val": 192000,
         "fmt": "raw",
-        "note": "12762 capped bubble levels"
+        "note": "12800 capped bubble levels"
        },
        {
         "name": "Vault: Recipe for Profit",
@@ -55,26 +55,26 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1449.21,
+      "val": 1477.47,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 120417,
+        "val": 123215,
         "fmt": "raw",
-        "note": "STR 758969, bubble value 39.7"
+        "note": "STR 761483, bubble value 40.5"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 12334.2,
+        "val": 12348,
         "fmt": "raw",
-        "note": "AGI 223870, bubble value 13.8"
+        "note": "AGI 224051, bubble value 13.8"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 12069.5,
+        "val": 12083.8,
         "fmt": "raw",
-        "note": "WIS 210291, bubble value 14.4"
+        "note": "WIS 210633, bubble value 14.4"
        }
       ]
      },
@@ -120,7 +120,7 @@
      },
      {
       "name": "Other Additive Sources",
-      "val": 135.033,
+      "val": 135.04,
       "fmt": "x",
       "children": [
        {
@@ -137,7 +137,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 1751.51,
+        "val": 1752.21,
         "fmt": "raw"
        },
        {
@@ -306,9 +306,9 @@
      },
      {
       "name": "Gambit: Coins from monsters",
-      "val": 1.63349,
+      "val": 1.63353,
       "fmt": "x",
-      "note": "63.3%"
+      "note": "63.4%"
      },
      {
       "name": "Companion: Equinox Broadbass",
@@ -422,25 +422,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1449.21,
+     "value": 1477.47,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 120417,
+     "value": 123215,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 12334.2,
+     "value": 12348,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 12069.5,
+     "value": 12083.8,
      "format": "raw"
     },
     {
@@ -530,7 +530,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Gambit: Coins from monsters",
-     "value": 1.63349,
+     "value": 1.63353,
      "format": "x"
     },
     {
@@ -614,7 +614,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Mainframe and Vault Progress",
-     "value": 24395.1,
+     "value": 24400.8,
      "format": "x"
     },
     {
@@ -632,7 +632,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Mainframe and Vault Progress > Vault: Bubble Money",
-     "value": 191430,
+     "value": 192000,
      "format": "raw"
     },
     {
@@ -692,7 +692,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 135.033,
+     "value": 135.04,
      "format": "x"
     },
     {
@@ -764,7 +764,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 1751.51,
+     "value": 1752.21,
      "format": "raw"
     },
     {
@@ -838,20 +838,20 @@
    "afk_target": "w5c2",
    "afk_target_name": "Tremor Wurm",
    "monster_hp": 1500000000,
-   "max_damage": 3.33863e+24,
+   "max_damage": 3.36013e+24,
    "overkill_tier": 50,
    "overkill_exponent": 2,
    "overkill_partial": false,
-   "coin_multi_x": 6668530000000000000,
+   "coin_multi_x": 6673350000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 6668530000000000000,
+    "val": 6673350000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
-      "val": 24395.1,
+      "val": 24400.8,
       "fmt": "x",
       "children": [
        {
@@ -861,9 +861,9 @@
        },
        {
         "name": "Vault: Bubble Money",
-        "val": 191430,
+        "val": 192000,
         "fmt": "raw",
-        "note": "12762 capped bubble levels"
+        "note": "12800 capped bubble levels"
        },
        {
         "name": "Vault: Recipe for Profit",
@@ -875,26 +875,26 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1466.36,
+      "val": 1467.04,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 120301,
+        "val": 120341,
         "fmt": "raw",
-        "note": "WIS 747643, bubble value 40.2"
+        "note": "WIS 747932, bubble value 40.2"
        },
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 13693.7,
+        "val": 13707.4,
         "fmt": "raw",
-        "note": "STR 250480, bubble value 13.7"
+        "note": "STR 250619, bubble value 13.7"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 12540.9,
+        "val": 12554.7,
         "fmt": "raw",
-        "note": "AGI 227650, bubble value 13.8"
+        "note": "AGI 227774, bubble value 13.8"
        }
       ]
      },
@@ -1126,9 +1126,9 @@
      },
      {
       "name": "Gambit: Coins from monsters",
-      "val": 1.63349,
+      "val": 1.63353,
       "fmt": "x",
-      "note": "63.3%"
+      "note": "63.4%"
      },
      {
       "name": "Companion: Equinox Broadbass",
@@ -1242,25 +1242,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1466.36,
+     "value": 1467.04,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 13693.7,
+     "value": 13707.4,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 12540.9,
+     "value": 12554.7,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 120301,
+     "value": 120341,
      "format": "raw"
     },
     {
@@ -1350,7 +1350,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Gambit: Coins from monsters",
-     "value": 1.63349,
+     "value": 1.63353,
      "format": "x"
     },
     {
@@ -1434,7 +1434,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Mainframe and Vault Progress",
-     "value": 24395.1,
+     "value": 24400.8,
      "format": "x"
     },
     {
@@ -1452,7 +1452,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Mainframe and Vault Progress > Vault: Bubble Money",
-     "value": 191430,
+     "value": 192000,
      "format": "raw"
     },
     {
@@ -1658,20 +1658,20 @@
    "afk_target": "w7b11",
    "afk_target_name": "Pirate Deckhand",
    "monster_hp": 5e+30,
-   "max_damage": 7.13744e+24,
+   "max_damage": 7.14985e+24,
    "overkill_tier": 1,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 6919800000000000000,
+   "coin_multi_x": 6923940000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 6919800000000000000,
+    "val": 6923940000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
-      "val": 24395.1,
+      "val": 24400.8,
       "fmt": "x",
       "children": [
        {
@@ -1681,9 +1681,9 @@
        },
        {
         "name": "Vault: Bubble Money",
-        "val": 191430,
+        "val": 192000,
         "fmt": "raw",
-        "note": "12762 capped bubble levels"
+        "note": "12800 capped bubble levels"
        },
        {
         "name": "Vault: Recipe for Profit",
@@ -1695,26 +1695,26 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1572.91,
+      "val": 1573.44,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 132586,
+        "val": 132624,
         "fmt": "raw",
-        "note": "AGI 858990, bubble value 38.6"
+        "note": "AGI 859114, bubble value 38.6"
        },
        {
         "name": "Bubble: Penny Of Strength",
         "val": 13597.9,
         "fmt": "raw",
-        "note": "STR 248500, bubble value 13.7"
+        "note": "STR 248640, bubble value 13.7"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 11007.5,
+        "val": 11021.8,
         "fmt": "raw",
-        "note": "WIS 191922, bubble value 14.4"
+        "note": "WIS 192212, bubble value 14.4"
        }
       ]
      },
@@ -1946,9 +1946,9 @@
      },
      {
       "name": "Gambit: Coins from monsters",
-      "val": 1.63349,
+      "val": 1.63353,
       "fmt": "x",
-      "note": "63.3%"
+      "note": "63.4%"
      },
      {
       "name": "Companion: Equinox Broadbass",
@@ -2062,7 +2062,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1572.91,
+     "value": 1573.44,
      "format": "x"
     },
     {
@@ -2074,13 +2074,13 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 132586,
+     "value": 132624,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 11007.5,
+     "value": 11021.8,
      "format": "raw"
     },
     {
@@ -2170,7 +2170,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Gambit: Coins from monsters",
-     "value": 1.63349,
+     "value": 1.63353,
      "format": "x"
     },
     {
@@ -2254,7 +2254,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Mainframe and Vault Progress",
-     "value": 24395.1,
+     "value": 24400.8,
      "format": "x"
     },
     {
@@ -2272,7 +2272,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Mainframe and Vault Progress > Vault: Bubble Money",
-     "value": 191430,
+     "value": 192000,
      "format": "raw"
     },
     {
@@ -2478,20 +2478,20 @@
    "afk_target": "w7b4",
    "afk_target_name": "Eggroll",
    "monster_hp": 4e+26,
-   "max_damage": 5.05086e+24,
+   "max_damage": 5.13932e+24,
    "overkill_tier": 1,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 52524800000000000000,
+   "coin_multi_x": 53580800000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 52524800000000000000,
+    "val": 53580800000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
-      "val": 24395.1,
+      "val": 24400.8,
       "fmt": "x",
       "children": [
        {
@@ -2501,9 +2501,9 @@
        },
        {
         "name": "Vault: Bubble Money",
-        "val": 191430,
+        "val": 192000,
         "fmt": "raw",
-        "note": "12762 capped bubble levels"
+        "note": "12800 capped bubble levels"
        },
        {
         "name": "Vault: Recipe for Profit",
@@ -2515,26 +2515,26 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1733.87,
+      "val": 1768.08,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 147595,
+        "val": 150974,
         "fmt": "raw",
-        "note": "STR 930183, bubble value 39.7"
+        "note": "STR 932990, bubble value 40.5"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 13106,
+        "val": 13119.8,
         "fmt": "raw",
-        "note": "AGI 237955, bubble value 13.8"
+        "note": "AGI 238145, bubble value 13.8"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 12586.1,
+        "val": 12614.8,
         "fmt": "raw",
-        "note": "WIS 219495, bubble value 14.4"
+        "note": "WIS 219843, bubble value 14.4"
        }
       ]
      },
@@ -2562,7 +2562,7 @@
      },
      {
       "name": "Other Additive Sources",
-      "val": 158.325,
+      "val": 158.342,
       "fmt": "x",
       "children": [
        {
@@ -2573,7 +2573,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 4118.31,
+        "val": 4119.96,
         "fmt": "raw"
        },
        {
@@ -2778,9 +2778,9 @@
      },
      {
       "name": "Gambit: Coins from monsters",
-      "val": 1.63349,
+      "val": 1.63353,
       "fmt": "x",
-      "note": "63.3%"
+      "note": "63.4%"
      },
      {
       "name": "Companion: Equinox Broadbass",
@@ -2889,25 +2889,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1733.87,
+     "value": 1768.08,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 147595,
+     "value": 150974,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 13106,
+     "value": 13119.8,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 12586.1,
+     "value": 12614.8,
      "format": "raw"
     },
     {
@@ -3003,7 +3003,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Gambit: Coins from monsters",
-     "value": 1.63349,
+     "value": 1.63353,
      "format": "x"
     },
     {
@@ -3087,7 +3087,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Mainframe and Vault Progress",
-     "value": 24395.1,
+     "value": 24400.8,
      "format": "x"
     },
     {
@@ -3105,7 +3105,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Mainframe and Vault Progress > Vault: Bubble Money",
-     "value": 191430,
+     "value": 192000,
      "format": "raw"
     },
     {
@@ -3165,7 +3165,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 158.325,
+     "value": 158.342,
      "format": "x"
     },
     {
@@ -3237,7 +3237,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 4118.31,
+     "value": 4119.96,
      "format": "raw"
     },
     {
@@ -3311,20 +3311,20 @@
    "afk_target": "w7b11",
    "afk_target_name": "Pirate Deckhand",
    "monster_hp": 5e+30,
-   "max_damage": 1.87522e+25,
+   "max_damage": 1.8875e+25,
    "overkill_tier": 1,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 5832260000000000000,
+   "coin_multi_x": 5836160000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 5832260000000000000,
+    "val": 5836160000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
-      "val": 24395.1,
+      "val": 24400.8,
       "fmt": "x",
       "children": [
        {
@@ -3334,9 +3334,9 @@
        },
        {
         "name": "Vault: Bubble Money",
-        "val": 191430,
+        "val": 192000,
         "fmt": "raw",
-        "note": "12762 capped bubble levels"
+        "note": "12800 capped bubble levels"
        },
        {
         "name": "Vault: Recipe for Profit",
@@ -3348,26 +3348,26 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1323.42,
+      "val": 1323.96,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 106984,
+        "val": 107024,
         "fmt": "raw",
-        "note": "WIS 664861, bubble value 40.2"
+        "note": "WIS 665151, bubble value 40.2"
        },
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 13379,
+        "val": 13392.7,
         "fmt": "raw",
-        "note": "STR 244637, bubble value 13.7"
+        "note": "STR 244777, bubble value 13.7"
        },
        {
         "name": "Bubble: Dollar Of Agility",
         "val": 11879.4,
         "fmt": "raw",
-        "note": "AGI 215560, bubble value 13.8"
+        "note": "AGI 215684, bubble value 13.8"
        }
       ]
      },
@@ -3599,9 +3599,9 @@
      },
      {
       "name": "Gambit: Coins from monsters",
-      "val": 1.63349,
+      "val": 1.63353,
       "fmt": "x",
-      "note": "63.3%"
+      "note": "63.4%"
      },
      {
       "name": "Companion: Equinox Broadbass",
@@ -3715,13 +3715,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1323.42,
+     "value": 1323.96,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 13379,
+     "value": 13392.7,
      "format": "raw"
     },
     {
@@ -3733,7 +3733,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 106984,
+     "value": 107024,
      "format": "raw"
     },
     {
@@ -3823,7 +3823,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Gambit: Coins from monsters",
-     "value": 1.63349,
+     "value": 1.63353,
      "format": "x"
     },
     {
@@ -3907,7 +3907,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Mainframe and Vault Progress",
-     "value": 24395.1,
+     "value": 24400.8,
      "format": "x"
     },
     {
@@ -3925,7 +3925,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Mainframe and Vault Progress > Vault: Bubble Money",
-     "value": 191430,
+     "value": 192000,
      "format": "raw"
     },
     {
@@ -4131,20 +4131,20 @@
    "afk_target": "w7b11",
    "afk_target_name": "Pirate Deckhand",
    "monster_hp": 5e+30,
-   "max_damage": 5.51265e+24,
+   "max_damage": 5.52371e+24,
    "overkill_tier": 1,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 5440060000000000000,
+   "coin_multi_x": 5443820000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 5440060000000000000,
+    "val": 5443820000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
-      "val": 24395.1,
+      "val": 24400.8,
       "fmt": "x",
       "children": [
        {
@@ -4154,9 +4154,9 @@
        },
        {
         "name": "Vault: Bubble Money",
-        "val": 191430,
+        "val": 192000,
         "fmt": "raw",
-        "note": "12762 capped bubble levels"
+        "note": "12800 capped bubble levels"
        },
        {
         "name": "Vault: Recipe for Profit",
@@ -4168,26 +4168,26 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1232.66,
+      "val": 1233.19,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 100781,
+        "val": 100819,
         "fmt": "raw",
-        "note": "AGI 652951, bubble value 38.6"
+        "note": "AGI 653075, bubble value 38.6"
        },
        {
         "name": "Bubble: Penny Of Strength",
         "val": 12339.4,
         "fmt": "raw",
-        "note": "STR 225549, bubble value 13.7"
+        "note": "STR 225689, bubble value 13.7"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 10045.9,
+        "val": 10060.3,
         "fmt": "raw",
-        "note": "WIS 175014, bubble value 14.4"
+        "note": "WIS 175304, bubble value 14.4"
        }
       ]
      },
@@ -4419,9 +4419,9 @@
      },
      {
       "name": "Gambit: Coins from monsters",
-      "val": 1.63349,
+      "val": 1.63353,
       "fmt": "x",
-      "note": "63.3%"
+      "note": "63.4%"
      },
      {
       "name": "Companion: Equinox Broadbass",
@@ -4535,7 +4535,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1232.66,
+     "value": 1233.19,
      "format": "x"
     },
     {
@@ -4547,13 +4547,13 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 100781,
+     "value": 100819,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 10045.9,
+     "value": 10060.3,
      "format": "raw"
     },
     {
@@ -4643,7 +4643,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Gambit: Coins from monsters",
-     "value": 1.63349,
+     "value": 1.63353,
      "format": "x"
     },
     {
@@ -4727,7 +4727,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Mainframe and Vault Progress",
-     "value": 24395.1,
+     "value": 24400.8,
      "format": "x"
     },
     {
@@ -4745,7 +4745,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Mainframe and Vault Progress > Vault: Bubble Money",
-     "value": 191430,
+     "value": 192000,
      "format": "raw"
     },
     {
@@ -4951,20 +4951,20 @@
    "afk_target": "w7b3",
    "afk_target_name": "Pirate Underling",
    "monster_hp": 2e+25,
-   "max_damage": 4.23495e+23,
+   "max_damage": 4.263e+23,
    "overkill_tier": 1,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 1466190000000000000,
+   "coin_multi_x": 1467200000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 1466190000000000000,
+    "val": 1467200000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
-      "val": 24395.1,
+      "val": 24400.8,
       "fmt": "x",
       "children": [
        {
@@ -4974,9 +4974,9 @@
        },
        {
         "name": "Vault: Bubble Money",
-        "val": 191430,
+        "val": 192000,
         "fmt": "raw",
-        "note": "12762 capped bubble levels"
+        "note": "12800 capped bubble levels"
        },
        {
         "name": "Vault: Recipe for Profit",
@@ -4988,26 +4988,26 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 337.86,
+      "val": 338.003,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Penny Of Strength",
         "val": 12394.1,
         "fmt": "raw",
-        "note": "STR 226571, bubble value 13.7"
+        "note": "STR 226710, bubble value 13.7"
        },
        {
         "name": "Bubble: Dollar Of Agility",
         "val": 10887.2,
         "fmt": "raw",
-        "note": "AGI 197506, bubble value 13.8"
+        "note": "AGI 197630, bubble value 13.8"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 10404.7,
+        "val": 10419.1,
         "fmt": "raw",
-        "note": "WIS 181323, bubble value 14.4"
+        "note": "WIS 181613, bubble value 14.4"
        }
       ]
      },
@@ -5244,9 +5244,9 @@
      },
      {
       "name": "Gambit: Coins from monsters",
-      "val": 1.63349,
+      "val": 1.63353,
       "fmt": "x",
-      "note": "63.3%"
+      "note": "63.4%"
      },
      {
       "name": "Companion: Equinox Broadbass",
@@ -5360,7 +5360,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 337.86,
+     "value": 338.003,
      "format": "x"
     },
     {
@@ -5378,7 +5378,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 10404.7,
+     "value": 10419.1,
      "format": "raw"
     },
     {
@@ -5468,7 +5468,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Gambit: Coins from monsters",
-     "value": 1.63349,
+     "value": 1.63353,
      "format": "x"
     },
     {
@@ -5552,7 +5552,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Mainframe and Vault Progress",
-     "value": 24395.1,
+     "value": 24400.8,
      "format": "x"
     },
     {
@@ -5570,7 +5570,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Mainframe and Vault Progress > Vault: Bubble Money",
-     "value": 191430,
+     "value": 192000,
      "format": "raw"
     },
     {
@@ -5782,20 +5782,20 @@
    "afk_target": "w7b11",
    "afk_target_name": "Pirate Deckhand",
    "monster_hp": 5e+30,
-   "max_damage": 4.64346e+24,
+   "max_damage": 4.72311e+24,
    "overkill_tier": 1,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 5888840000000000000,
+   "coin_multi_x": 6004580000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 5888840000000000000,
+    "val": 6004580000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
-      "val": 24395.1,
+      "val": 24400.8,
       "fmt": "x",
       "children": [
        {
@@ -5805,9 +5805,9 @@
        },
        {
         "name": "Vault: Bubble Money",
-        "val": 191430,
+        "val": 192000,
         "fmt": "raw",
-        "note": "12762 capped bubble levels"
+        "note": "12800 capped bubble levels"
        },
        {
         "name": "Vault: Recipe for Profit",
@@ -5819,26 +5819,26 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1327.07,
+      "val": 1352.73,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 109347,
+        "val": 111885,
         "fmt": "raw",
-        "note": "STR 689094, bubble value 39.7"
+        "note": "STR 691494, bubble value 40.5"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 11879.4,
+        "val": 11893.2,
         "fmt": "raw",
-        "note": "AGI 215710, bubble value 13.8"
+        "note": "AGI 215890, bubble value 13.8"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 11380.6,
+        "val": 11395,
         "fmt": "raw",
-        "note": "WIS 198335, bubble value 14.4"
+        "note": "WIS 198674, bubble value 14.4"
        }
       ]
      },
@@ -5884,7 +5884,7 @@
      },
      {
       "name": "Other Additive Sources",
-      "val": 134.896,
+      "val": 134.903,
       "fmt": "x",
       "children": [
        {
@@ -5901,7 +5901,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 1750.75,
+        "val": 1751.46,
         "fmt": "raw"
        },
        {
@@ -6070,9 +6070,9 @@
      },
      {
       "name": "Gambit: Coins from monsters",
-      "val": 1.63349,
+      "val": 1.63353,
       "fmt": "x",
-      "note": "63.3%"
+      "note": "63.4%"
      },
      {
       "name": "Companion: Equinox Broadbass",
@@ -6186,25 +6186,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1327.07,
+     "value": 1352.73,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 109347,
+     "value": 111885,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 11879.4,
+     "value": 11893.2,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 11380.6,
+     "value": 11395,
      "format": "raw"
     },
     {
@@ -6294,7 +6294,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Gambit: Coins from monsters",
-     "value": 1.63349,
+     "value": 1.63353,
      "format": "x"
     },
     {
@@ -6378,7 +6378,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Mainframe and Vault Progress",
-     "value": 24395.1,
+     "value": 24400.8,
      "format": "x"
     },
     {
@@ -6396,7 +6396,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Mainframe and Vault Progress > Vault: Bubble Money",
-     "value": 191430,
+     "value": 192000,
      "format": "raw"
     },
     {
@@ -6456,7 +6456,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 134.896,
+     "value": 134.903,
      "format": "x"
     },
     {
@@ -6528,7 +6528,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 1750.75,
+     "value": 1751.46,
      "format": "raw"
     },
     {
@@ -6602,20 +6602,20 @@
    "afk_target": "w7b11",
    "afk_target_name": "Pirate Deckhand",
    "monster_hp": 5e+30,
-   "max_damage": 4.34182e+24,
+   "max_damage": 4.37033e+24,
    "overkill_tier": 1,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 5857090000000000000,
+   "coin_multi_x": 5861630000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 5857090000000000000,
+    "val": 5861630000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
-      "val": 24395.1,
+      "val": 24400.8,
       "fmt": "x",
       "children": [
        {
@@ -6625,9 +6625,9 @@
        },
        {
         "name": "Vault: Bubble Money",
-        "val": 191430,
+        "val": 192000,
         "fmt": "raw",
-        "note": "12762 capped bubble levels"
+        "note": "12800 capped bubble levels"
        },
        {
         "name": "Vault: Recipe for Profit",
@@ -6639,26 +6639,26 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1318.99,
+      "val": 1319.66,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 106581,
+        "val": 106622,
         "fmt": "raw",
-        "note": "WIS 662332, bubble value 40.2"
+        "note": "WIS 662622, bubble value 40.2"
        },
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 13338,
+        "val": 13351.7,
         "fmt": "raw",
-        "note": "STR 243893, bubble value 13.7"
+        "note": "STR 244033, bubble value 13.7"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 11879.4,
+        "val": 11893.2,
         "fmt": "raw",
-        "note": "AGI 215662, bubble value 13.8"
+        "note": "AGI 215786, bubble value 13.8"
        }
       ]
      },
@@ -6890,9 +6890,9 @@
      },
      {
       "name": "Gambit: Coins from monsters",
-      "val": 1.63349,
+      "val": 1.63353,
       "fmt": "x",
-      "note": "63.3%"
+      "note": "63.4%"
      },
      {
       "name": "Companion: Equinox Broadbass",
@@ -7006,25 +7006,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1318.99,
+     "value": 1319.66,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 13338,
+     "value": 13351.7,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 11879.4,
+     "value": 11893.2,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 106581,
+     "value": 106622,
      "format": "raw"
     },
     {
@@ -7114,7 +7114,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Gambit: Coins from monsters",
-     "value": 1.63349,
+     "value": 1.63353,
      "format": "x"
     },
     {
@@ -7198,7 +7198,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Mainframe and Vault Progress",
-     "value": 24395.1,
+     "value": 24400.8,
      "format": "x"
     },
     {
@@ -7216,7 +7216,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Mainframe and Vault Progress > Vault: Bubble Money",
-     "value": 191430,
+     "value": 192000,
      "format": "raw"
     },
     {
@@ -7422,20 +7422,20 @@
    "afk_target": "w7b11",
    "afk_target_name": "Pirate Deckhand",
    "monster_hp": 5e+30,
-   "max_damage": 3.76556e+24,
+   "max_damage": 3.83344e+24,
    "overkill_tier": 1,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 6411540000000000000,
+   "coin_multi_x": 6539520000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 6411540000000000000,
+    "val": 6539520000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
-      "val": 24395.1,
+      "val": 24400.8,
       "fmt": "x",
       "children": [
        {
@@ -7445,9 +7445,9 @@
        },
        {
         "name": "Vault: Bubble Money",
-        "val": 191430,
+        "val": 192000,
         "fmt": "raw",
-        "note": "12762 capped bubble levels"
+        "note": "12800 capped bubble levels"
        },
        {
         "name": "Vault: Recipe for Profit",
@@ -7459,26 +7459,26 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1440.53,
+      "val": 1468.83,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 120576,
+        "val": 123377,
         "fmt": "raw",
-        "note": "STR 759962, bubble value 39.7"
+        "note": "STR 762478, bubble value 40.5"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 11810.5,
+        "val": 11824.3,
         "fmt": "raw",
-        "note": "AGI 214353, bubble value 13.8"
+        "note": "AGI 214533, bubble value 13.8"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 11567.2,
+        "val": 11581.5,
         "fmt": "raw",
-        "note": "WIS 201524, bubble value 14.4"
+        "note": "WIS 201864, bubble value 14.4"
        }
       ]
      },
@@ -7524,7 +7524,7 @@
      },
      {
       "name": "Other Additive Sources",
-      "val": 135.109,
+      "val": 135.116,
       "fmt": "x",
       "children": [
        {
@@ -7541,7 +7541,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 1751.24,
+        "val": 1751.94,
         "fmt": "raw"
        },
        {
@@ -7710,9 +7710,9 @@
      },
      {
       "name": "Gambit: Coins from monsters",
-      "val": 1.63349,
+      "val": 1.63353,
       "fmt": "x",
-      "note": "63.3%"
+      "note": "63.4%"
      },
      {
       "name": "Companion: Equinox Broadbass",
@@ -7826,25 +7826,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1440.53,
+     "value": 1468.83,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 120576,
+     "value": 123377,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 11810.5,
+     "value": 11824.3,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 11567.2,
+     "value": 11581.5,
      "format": "raw"
     },
     {
@@ -7934,7 +7934,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Gambit: Coins from monsters",
-     "value": 1.63349,
+     "value": 1.63353,
      "format": "x"
     },
     {
@@ -8018,7 +8018,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Mainframe and Vault Progress",
-     "value": 24395.1,
+     "value": 24400.8,
      "format": "x"
     },
     {
@@ -8036,7 +8036,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Mainframe and Vault Progress > Vault: Bubble Money",
-     "value": 191430,
+     "value": 192000,
      "format": "raw"
     },
     {
@@ -8096,7 +8096,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 135.109,
+     "value": 135.116,
      "format": "x"
     },
     {
@@ -8168,7 +8168,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 1751.24,
+     "value": 1751.94,
      "format": "raw"
     },
     {
@@ -8242,20 +8242,20 @@
    "afk_target": "w7a6",
    "afk_target_name": "Noble Clam",
    "monster_hp": 1000000000000000000,
-   "max_damage": 1.11682e+23,
+   "max_damage": 1.12662e+23,
    "overkill_tier": 7,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 1513940000000000000,
+   "coin_multi_x": 1517900000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 1513940000000000000,
+    "val": 1517900000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
-      "val": 24395.1,
+      "val": 24400.8,
       "fmt": "x",
       "children": [
        {
@@ -8265,9 +8265,9 @@
        },
        {
         "name": "Vault: Bubble Money",
-        "val": 191430,
+        "val": 192000,
         "fmt": "raw",
-        "note": "12762 capped bubble levels"
+        "note": "12800 capped bubble levels"
        },
        {
         "name": "Vault: Recipe for Profit",
@@ -8279,26 +8279,26 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 239.052,
+      "val": 239.614,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 8974.08,
+        "val": 8987.76,
         "fmt": "raw",
-        "note": "STR 164200, bubble value 13.7"
+        "note": "STR 164340, bubble value 13.7"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 7483.22,
+        "val": 7497,
         "fmt": "raw",
-        "note": "AGI 135950, bubble value 13.8"
+        "note": "AGI 136074, bubble value 13.8"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 7347.89,
+        "val": 7376.59,
         "fmt": "raw",
-        "note": "WIS 128212, bubble value 14.4"
+        "note": "WIS 128502, bubble value 14.4"
        }
       ]
      },
@@ -8530,9 +8530,9 @@
      },
      {
       "name": "Gambit: Coins from monsters",
-      "val": 1.63349,
+      "val": 1.63353,
       "fmt": "x",
-      "note": "63.3%"
+      "note": "63.4%"
      },
      {
       "name": "Companion: Equinox Broadbass",
@@ -8646,25 +8646,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 239.052,
+     "value": 239.614,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 8974.08,
+     "value": 8987.76,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 7483.22,
+     "value": 7497,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 7347.89,
+     "value": 7376.59,
      "format": "raw"
     },
     {
@@ -8754,7 +8754,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Gambit: Coins from monsters",
-     "value": 1.63349,
+     "value": 1.63353,
      "format": "x"
     },
     {
@@ -8838,7 +8838,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Mainframe and Vault Progress",
-     "value": 24395.1,
+     "value": 24400.8,
      "format": "x"
     },
     {
@@ -8856,7 +8856,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Mainframe and Vault Progress > Vault: Bubble Money",
-     "value": 191430,
+     "value": 192000,
      "format": "raw"
     },
     {

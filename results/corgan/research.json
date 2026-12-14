@@ -1,10 +1,10 @@
 {
  "account": "zack",
- "snapshot": "20261211T2328",
- "save_utc": "2026-12-11T23:28:57.916001+00:00",
+ "snapshot": "20261214T0007",
+ "save_utc": "2026-12-14T00:07:22.093001+00:00",
  "corgan_commit": "17adcff64e3e2422cb865a38a61555d13921651f",
  "corgan_fallback": false,
- "ran_utc": "2026-12-11T23:45:24.262Z",
+ "ran_utc": "2026-12-14T00:16:56.374Z",
  "config": {
   "target_hours": 24,
   "extendInsightLA": true,
@@ -12,20 +12,22 @@
   "includeTournament": false
  },
  "unlocked": true,
- "seconds": 1.348,
- "research_level": 51,
- "exp_hr_now": 665695,
- "exp_hr_opt": 838324,
- "gain_pct": 25.93,
+ "seconds": 1.002,
+ "research_level": 52,
+ "exp_hr_now": 671978,
+ "exp_hr_opt": 857642,
+ "gain_pct": 27.63,
  "final_level_24h": 52,
- "final_exp_24h": 599664,
+ "final_exp_24h": 33614700,
  "insight_la_extension": 0,
  "included_tournament": false,
  "free_points": 0,
  "free_points_meaning": "his freePoints = available grid points that cannot raise Research EXP (spend freely elsewhere); not unspent points",
- "grid_points_to_spend": 0,
+ "grid_points_to_spend": 1,
  "notice": null,
- "grid_steps": [],
+ "grid_steps": [
+  125
+ ],
  "lens_moves": [],
  "shape_moves": [
   {
@@ -73,16 +75,10 @@
  ],
  "later_events": [
   {
-   "hour": 23.2945,
-   "event": "level-up",
-   "level": 52,
-   "exp_hr": 849931
-  },
-  {
    "hour": 24,
    "event": "end",
    "level": 52,
-   "exp_hr": 849931
+   "exp_hr": 857642
   }
  ]
 }
