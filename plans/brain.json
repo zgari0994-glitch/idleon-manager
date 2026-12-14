@@ -107,11 +107,90 @@
  "goal_gaps": [],
  "adapters_todo": [
   "statengine (on demand)",
+  "killroy (run results shape unseen)",
   "cooking yellow points (goal pick = Zack)"
  ],
  "cards": {
   "Global": {
    "actions": [
+    {
+     "who": "Global",
+     "system": "Refinery",
+     "text": "Refinery: rank up Redox Salts (53 -> 54)",
+     "why": "ready, safe up to rank 8332",
+     "tier": 0,
+     "rank": 0,
+     "src": "refinery.json",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
+     "need": 21,
+     "serves": "feeds salt lick: salts pay for Salt Lick levels",
+     "age_h": -0.0
+    },
+    {
+     "who": "Global",
+     "system": "Refinery",
+     "text": "Refinery: Redox Salts fill",
+     "why": "flagged by the refinery sim",
+     "tier": 0,
+     "rank": 0,
+     "src": "refinery.json",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
+     "need": 21,
+     "serves": "feeds salt lick: salts pay for Salt Lick levels",
+     "age_h": -0.0
+    },
+    {
+     "who": "Global",
+     "system": "Refinery",
+     "text": "Refinery: rank up Explosive Salts (37 -> 38)",
+     "why": "ready, safe up to rank 53",
+     "tier": 0,
+     "rank": 1,
+     "src": "refinery.json",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
+     "need": 21,
+     "serves": "feeds salt lick: salts pay for Salt Lick levels",
+     "age_h": -0.0
+    },
+    {
+     "who": "Global",
+     "system": "Refinery",
+     "text": "Refinery: Explosive Salts fill",
+     "why": "first mat dry: Forest3 in ~3568.7h",
+     "tier": 0,
+     "rank": 1,
+     "src": "refinery.json",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
+     "need": 21,
+     "serves": "feeds salt lick: salts pay for Salt Lick levels",
+     "age_h": -0.0
+    },
+    {
+     "who": "Global",
+     "system": "Refinery",
+     "text": "Refinery: rank up Spontaneity Salts (32 -> 33)",
+     "why": "ready, safe up to rank 37",
+     "tier": 0,
+     "rank": 2,
+     "src": "refinery.json",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
+     "need": 21,
+     "serves": "feeds salt lick: salts pay for Salt Lick levels",
+     "age_h": -0.0
+    },
+    {
+     "who": "Global",
+     "system": "Refinery",
+     "text": "Refinery: Spontaneity Salts fill",
+     "why": "flagged by the refinery sim",
+     "tier": 0,
+     "rank": 2,
+     "src": "refinery.json",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
+     "need": 21,
+     "serves": "feeds salt lick: salts pay for Salt Lick levels",
+     "age_h": -0.0
+    },
     {
      "who": "Global",
      "system": "Equinox",
@@ -122,6 +201,20 @@
      "src": "upgrades.json:equinox",
      "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
+     "age_h": -0.0
+    },
+    {
+     "who": "Global",
+     "system": "Research",
+     "text": "Research: spend 1 grid points (1 steps)",
+     "why": "corgan grid order; level 52, 672K -> 858K exp/hr",
+     "tier": 2,
+     "rank": 0,
+     "src": "research.json",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
+     "need": 54,
+     "serves": "gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)",
+     "chain": true,
      "age_h": -0.0
     },
     {
@@ -272,9 +365,9 @@
      "tier": 2,
      "rank": 0,
      "src": "clamworks.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -284,9 +377,9 @@
      "tier": 2,
      "rank": 0,
      "src": "farming.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -296,9 +389,9 @@
      "tier": 2,
      "rank": 2,
      "src": "farming.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -308,9 +401,9 @@
      "tier": 2,
      "rank": 0,
      "src": "coralkid.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -320,9 +413,9 @@
      "tier": 2,
      "rank": 0,
      "src": "jar.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -332,141 +425,141 @@
      "tier": 2,
      "rank": 2,
      "src": "sailing.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
      "system": "Sneaking",
      "text": "Sneaking: move ninja twin 1 to floor 11",
-     "why": "corgan best (Whole-loadout & mixed-floor beam refinement): twin 1 is on floor 10",
+     "why": "corgan best (1 farmers with mark on Floor 11): twin 1 is on floor 10",
      "tier": 2,
      "rank": 0,
      "src": "sneak.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
      "system": "Sneaking",
      "text": "Sneaking: move ninja twin 2 to floor 11",
-     "why": "corgan best (Whole-loadout & mixed-floor beam refinement): twin 2 is on floor 10",
+     "why": "corgan best (1 farmers with mark on Floor 11): twin 2 is on floor 10",
      "tier": 2,
      "rank": 1,
      "src": "sneak.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
      "system": "Sneaking",
      "text": "Sneaking: move ninja twin 3 to floor 11",
-     "why": "corgan best (Whole-loadout & mixed-floor beam refinement): twin 3 is on floor 10",
+     "why": "corgan best (1 farmers with mark on Floor 11): twin 3 is on floor 10",
      "tier": 2,
      "rank": 2,
      "src": "sneak.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
      "system": "Sneaking",
      "text": "Sneaking: move ninja twin 4 to floor 11",
-     "why": "corgan best (Whole-loadout & mixed-floor beam refinement): twin 4 is on floor 10",
+     "why": "corgan best (1 farmers with mark on Floor 11): twin 4 is on floor 10",
      "tier": 2,
      "rank": 3,
      "src": "sneak.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
      "system": "Sneaking",
      "text": "Sneaking: move ninja twin 5 to floor 11",
-     "why": "corgan best (Whole-loadout & mixed-floor beam refinement): twin 5 is on floor 10",
+     "why": "corgan best (1 farmers with mark on Floor 11): twin 5 is on floor 10",
      "tier": 2,
      "rank": 4,
      "src": "sneak.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
      "system": "Sneaking",
      "text": "Sneaking: move ninja twin 6 to floor 11",
-     "why": "corgan best (Whole-loadout & mixed-floor beam refinement): twin 6 is on floor 10",
+     "why": "corgan best (1 farmers with mark on Floor 11): twin 6 is on floor 10",
      "tier": 2,
      "rank": 5,
      "src": "sneak.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
      "system": "Sneaking",
      "text": "Sneaking: move ninja twin 7 to floor 11",
-     "why": "corgan best (Whole-loadout & mixed-floor beam refinement): twin 7 is on floor 10",
+     "why": "corgan best (1 farmers with mark on Floor 11): twin 7 is on floor 10",
      "tier": 2,
      "rank": 6,
      "src": "sneak.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
      "system": "Sneaking",
      "text": "Sneaking: move ninja twin 8 to floor 11",
-     "why": "corgan best (Whole-loadout & mixed-floor beam refinement): twin 8 is on floor 10",
+     "why": "corgan best (1 farmers with mark on Floor 11): twin 8 is on floor 10",
      "tier": 2,
      "rank": 7,
      "src": "sneak.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
      "system": "Sneaking",
      "text": "Sneaking: move ninja twin 9 to floor 11",
-     "why": "corgan best (Whole-loadout & mixed-floor beam refinement): twin 9 is on floor 10",
+     "why": "corgan best (1 farmers with mark on Floor 11): twin 9 is on floor 10",
      "tier": 2,
      "rank": 8,
      "src": "sneak.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
      "system": "Sneaking",
      "text": "Sneaking: move ninja twin 10 to floor 11",
-     "why": "corgan best (Whole-loadout & mixed-floor beam refinement): twin 10 is on floor 10",
+     "why": "corgan best (1 farmers with mark on Floor 11): twin 10 is on floor 10",
      "tier": 2,
      "rank": 9,
      "src": "sneak.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
      "system": "Sneaking",
      "text": "Sneaking: move ninja twin 11 to floor 11",
-     "why": "corgan best (Whole-loadout & mixed-floor beam refinement): twin 11 is on no floor, earns nothing",
+     "why": "corgan best (1 farmers with mark on Floor 11): twin 11 is on no floor, earns nothing",
      "tier": 2,
      "rank": 10,
      "src": "sneak.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -486,63 +579,63 @@
      "who": "Global",
      "system": "Research",
      "text": "Research: move 3 shapes/lenses",
-     "why": "corgan +25.9% research exp/hr; level 51, 666K -> 838K exp/hr; next level in ~23.3h",
+     "why": "corgan +27.6% research exp/hr; level 52, 672K -> 858K exp/hr",
      "tier": 3,
      "rank": 1,
      "src": "research.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 54,
      "serves": "gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)",
      "chain": true,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
      "system": "Cogs",
-     "text": "Cogs: rearrange the board for conexp (30 moves)",
-     "why": "corgan best of 3 runs +31.8% conexp; build -51.5%, con exp 31.8%, flaggy -47.3%; 30 moves, list on the cog card; 3 goals over the 5% bar share one board",
+     "text": "Cogs: rearrange the board for conexp (31 moves)",
+     "why": "corgan best of 3 runs +31.8% conexp; build -51.5%, con exp 31.8%, flaggy -47.3%; 31 moves, list on the cog card; 3 goals over the 5% bar share one board",
      "tier": 3,
      "rank": 0,
      "src": "cogs.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
      "system": "Cogs",
-     "text": "Cogs: rearrange the board for weighted (52 moves)",
-     "why": "corgan best of 3 runs +8.5% weighted; build 4.1%, con exp 21.5%, flaggy 0%; 52 moves, list on the cog card; 3 goals over the 5% bar share one board",
+     "text": "Cogs: rearrange the board for weighted (53 moves)",
+     "why": "corgan best of 3 runs +8.5% weighted; build 4.1%, con exp 21.5%, flaggy 0%; 53 moves, list on the cog card; 3 goals over the 5% bar share one board",
      "tier": 3,
      "rank": 1,
      "src": "cogs.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
      "system": "Cogs",
-     "text": "Cogs: rearrange the board for build (74 moves)",
-     "why": "corgan best of 3 runs +7.6% build; build 7.6%, con exp -35.6%, flaggy 0%; 74 moves, list on the cog card; 3 goals over the 5% bar share one board",
+     "text": "Cogs: rearrange the board for build (72 moves)",
+     "why": "corgan best of 3 runs +7.6% build; build 7.6%, con exp -35.3%, flaggy 0%; 72 moves, list on the cog card; 3 goals over the 5% bar share one board",
      "tier": 3,
      "rank": 2,
      "src": "cogs.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
      "system": "Coral Kid",
      "text": "Coral Kid: buy Class EXP 5->6",
-     "why": "affordable from points above corgan's spiral reserve (341B kept); each moves claim points/EXP",
+     "why": "affordable from points above corgan's spiral reserve (442B kept); each moves claim points/EXP",
      "tier": 3,
      "rank": 0,
      "src": "coralkid.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -552,21 +645,21 @@
      "tier": 3,
      "rank": 1,
      "src": "jar.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
      "system": "Jelly",
      "text": "Jelly: save for Another Unlock (4.87B bloodcells)",
-     "why": "corgan step 1; 2.82B free now, ~0.7 days of his projected wait; boss 19 clear ~20 days out",
+     "why": "corgan step 1; 3.88B free now, ~0.7 days of his projected wait; boss 19 clear ~20 days out",
      "tier": 3,
      "rank": 1,
      "src": "jelly.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -576,21 +669,21 @@
      "tier": 3,
      "rank": 99,
      "src": "jelly.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
      "system": "Royal Guardian",
-     "text": "Royal Guardian: set corgan's layout (92 changes now)",
-     "why": "corgan drain-before-reset: 14 layout changes over ~12h to the reset, 4.75M currency, 264 rank exp/hr",
+     "text": "Royal Guardian: set corgan's layout (97 changes now)",
+     "why": "corgan drain-before-reset: 16 layout changes over ~11h to the reset, 6.48M currency, 32.3 rank exp/hr",
      "tier": 3,
      "rank": 0,
      "src": "royal.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -600,9 +693,9 @@
      "tier": 3,
      "rank": 1,
      "src": "sailing.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     }
    ],
    "park": null
@@ -630,8 +723,8 @@
     "switch_hours": 8,
     "before_claim": [],
     "src": "afk.json",
-    "save_utc": "2026-12-11T23:28:57.916001+00:00",
-    "age_h": 48.6
+    "save_utc": "2026-12-14T00:07:22.093001+00:00",
+    "age_h": -0.0
    }
   },
   "Cat": {
@@ -656,8 +749,8 @@
     "switch_hours": 8,
     "before_claim": [],
     "src": "afk.json",
-    "save_utc": "2026-12-11T23:28:57.916001+00:00",
-    "age_h": 48.6
+    "save_utc": "2026-12-14T00:07:22.093001+00:00",
+    "age_h": -0.0
    }
   },
   "Ticles": {
@@ -670,21 +763,21 @@
      "tier": 2,
      "rank": 0,
      "src": "glimbo.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Ticles",
      "system": "Minehead",
-     "text": "Minehead: buy Base Damage II to 23, Golden Tiles to 2, Big Hit Combos to 2",
-     "why": "corgan path: avg damage 24K -> 32.1K vs Clownhead 154K HP, win 0.0% -> 0.0%; uses 5.88K of 6.19K",
+     "text": "Minehead: buy Base Damage II to 32, Golden Tiles to 2, Big Hit Combos to 5, Mega Damage I to 49, Extra Lives to 2",
+     "why": "corgan path: avg damage 24K -> 50.4K vs Clownhead 154K HP, win 0.0% -> 0.0%; uses 31.5K of 31.9K",
      "tier": 2,
      "rank": 0,
      "src": "minehead.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     }
    ],
    "park": {
@@ -693,8 +786,8 @@
     "switch_hours": 8,
     "before_claim": [],
     "src": "afk.json",
-    "save_utc": "2026-12-11T23:28:57.916001+00:00",
-    "age_h": 48.6
+    "save_utc": "2026-12-14T00:07:22.093001+00:00",
+    "age_h": -0.0
    }
   },
   "Tastic": {
@@ -703,11 +796,11 @@
      "who": "Tastic",
      "system": "Spelunking",
      "text": "Spelunking: dive W7 Bizarrio",
-     "why": "sim avg depth 56 from 1 (record 1), 55 new depths, ~2.63e+24 amber; next: Pebble Cove 41 new depths; stamina full, regen is wasted; stamina refills in ~42h",
+     "why": "sim avg depth 57 from 1 (record 1), 56 new depths, ~2.90e+24 amber; next: Pebble Cove 39 new depths; stamina full, regen is wasted; stamina refills in ~42h",
      "tier": 0,
      "rank": 0,
      "src": "spelunk.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "party": [
       "Zemo",
       "Cat",
@@ -716,7 +809,7 @@
      "need": 54,
      "chain": true,
      "main": true,
-     "age_h": 48.6
+     "age_h": -0.0
     }
    ],
    "park": {
@@ -725,34 +818,20 @@
     "switch_hours": 8,
     "before_claim": [],
     "src": "afk.json",
-    "save_utc": "2026-12-11T23:28:57.916001+00:00",
-    "age_h": 48.6
+    "save_utc": "2026-12-14T00:07:22.093001+00:00",
+    "age_h": -0.0
    }
   },
   "Bish": {
-   "actions": [
-    {
-     "who": "Bish",
-     "system": "Worship",
-     "text": "Worship: run corgan's 'Tower refinement: wall:5:4' plan on Glublin - Forest Outskirts",
-     "why": "souls 2.64M -> 2.9M/hr (+10%), best wave 197.5",
-     "tier": 2,
-     "rank": 0,
-     "src": "worship.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
-     "need": 21,
-     "serves": "gates breeding: Menagerie rank 6 -> 7 needs 3 shells",
-     "age_h": 48.6
-    }
-   ],
+   "actions": [],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
     "why": "206M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
     "before_claim": [],
     "src": "afk.json",
-    "save_utc": "2026-12-11T23:28:57.916001+00:00",
-    "age_h": 48.6
+    "save_utc": "2026-12-14T00:07:22.093001+00:00",
+    "age_h": -0.0
    }
   },
   "Tacular": {
@@ -779,9 +858,9 @@
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
@@ -791,9 +870,9 @@
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
@@ -803,9 +882,9 @@
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
@@ -815,9 +894,9 @@
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
@@ -827,9 +906,9 @@
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
@@ -839,9 +918,9 @@
      "tier": 3,
      "rank": 0,
      "src": "traps.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
@@ -851,9 +930,9 @@
      "tier": 3,
      "rank": 0,
      "src": "traps.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
@@ -863,9 +942,9 @@
      "tier": 3,
      "rank": 0,
      "src": "traps.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": 48.6
+     "age_h": -0.0
     }
    ],
    "park": {
@@ -874,8 +953,8 @@
     "switch_hours": 8,
     "before_claim": [],
     "src": "afk.json",
-    "save_utc": "2026-12-11T23:28:57.916001+00:00",
-    "age_h": 48.6
+    "save_utc": "2026-12-14T00:07:22.093001+00:00",
+    "age_h": -0.0
    }
   },
   "Totle": {
@@ -886,8 +965,8 @@
     "switch_hours": 8,
     "before_claim": [],
     "src": "afk.json",
-    "save_utc": "2026-12-11T23:28:57.916001+00:00",
-    "age_h": 48.6
+    "save_utc": "2026-12-14T00:07:22.093001+00:00",
+    "age_h": -0.0
    }
   },
   "Matic": {
@@ -898,8 +977,8 @@
     "switch_hours": 8,
     "before_claim": [],
     "src": "afk.json",
-    "save_utc": "2026-12-11T23:28:57.916001+00:00",
-    "age_h": 48.6
+    "save_utc": "2026-12-14T00:07:22.093001+00:00",
+    "age_h": -0.0
    }
   },
   "Naut": {
@@ -910,8 +989,8 @@
     "switch_hours": 8,
     "before_claim": [],
     "src": "afk.json",
-    "save_utc": "2026-12-11T23:28:57.916001+00:00",
-    "age_h": 48.6
+    "save_utc": "2026-12-14T00:07:22.093001+00:00",
+    "age_h": -0.0
    }
   },
   "Topher": {
@@ -922,8 +1001,8 @@
     "switch_hours": 8,
     "before_claim": [],
     "src": "afk.json",
-    "save_utc": "2026-12-11T23:28:57.916001+00:00",
-    "age_h": 48.6
+    "save_utc": "2026-12-14T00:07:22.093001+00:00",
+    "age_h": -0.0
    }
   },
   "Tachio": {
@@ -936,10 +1015,10 @@
      "tier": 3,
      "rank": 0,
      "src": "printer.json",
-     "save_utc": "2026-12-11T23:28:57.916001+00:00",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 21,
      "serves": "feeds salt lick: print refinery monster drops (resample on Wind Walker)",
-     "age_h": 48.6
+     "age_h": -0.0
     }
    ],
    "park": {
@@ -948,8 +1027,8 @@
     "switch_hours": 8,
     "before_claim": [],
     "src": "afk.json",
-    "save_utc": "2026-12-11T23:28:57.916001+00:00",
-    "age_h": 48.6
+    "save_utc": "2026-12-14T00:07:22.093001+00:00",
+    "age_h": -0.0
    }
   }
  },
