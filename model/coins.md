@@ -1,5 +1,5 @@
-# Coins vs costs · save 20261211T2328
-Money: total 8.32e+36; richest Autistastic 2.42e+36
+# Coins vs costs · save 20261214T0007
+Money: total 8.34e+36; richest Autistastic 2.42e+36
 
 ## Upgrade Vault (cheapest next first)
 - Finders Keepers 200/250: next 2.28e+33 (11 chars can) · Autistastic can buy +27 (2.22e+36) · to max 2.16e+38 (nobody)
@@ -8,8 +8,8 @@ Money: total 8.32e+36; richest Autistastic 2.42e+36
 - Rest of the Essentials 161/200: next 3.73e+33 (11 chars can) · Autistastic can buy +26 (2.12e+36) · to max 2.28e+37 (nobody)
 - Kitchen Dream-mare 340/500: next 5.83e+33 (11 chars can) · Autistastic can buy +24 (2.29e+36) · to max 1.36e+47 (nobody)
 - Vault Mastery III 22/50: next 1.10e+34 (11 chars can) · Autistastic can buy +5 (1.77e+36) · to max 1.05e+48 (nobody)
-- Croppius Evolvius 222/250: next 2.83e+34 (10 chars can) · Autistastic can buy +14 (2.11e+36) · to max 4.03e+37 (nobody)
-- Go Go Bubba the Seal 266/500: next 3.02e+34 (10 chars can) · Autistastic can buy +14 (2.25e+36) · to max 1.43e+56 (nobody)
+- Croppius Evolvius 222/250: next 2.83e+34 (11 chars can) · Autistastic can buy +14 (2.11e+36) · to max 4.03e+37 (nobody)
+- Go Go Bubba the Seal 266/500: next 3.02e+34 (11 chars can) · Autistastic can buy +14 (2.25e+36) · to max 1.43e+56 (nobody)
 - Bigger Better Beans 40/50: next 5.69e+34 (10 chars can) · Autistastic can buy +4 (1.44e+36) · to max 3.62e+38 (nobody)
 - Mega Bits 273/300: next 1.13e+35 (10 chars can) · Autistastic can buy +8 (2.00e+36) · to max 1.10e+38 (nobody)
 - 24 Karat Foods 25/50: next 1.36e+35 (9 chars can) · Autistastic can buy +2 (6.81e+35) · to max 5.12e+49 (nobody)

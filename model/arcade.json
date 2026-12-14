@@ -1,11 +1,26 @@
 {
- "balls": 200,
+ "balls": 256,
  "full": false,
  "gold": 352,
  "ups": [
   [
-   "+7.42138% Multikill",
-   59,
+   "+6% Bonus",
+   15,
+   null
+  ],
+  [
+   "1.00x XP multi",
+   0,
+   null
+  ],
+  [
+   "+0% XP multi",
+   0,
+   null
+  ],
+  [
+   "1.00x Fill Spd",
+   0,
    null
   ],
   [
@@ -14,41 +29,26 @@
    null
   ],
   [
-   "+181.782% Drop",
-   102,
+   "+0% Marble DR",
+   0,
    null
   ],
   [
-   "3.42x Cook SPD",
-   102,
+   "1.00x Bloodcells",
+   0,
    null
   ],
   [
-   "+8.71795% Regen",
-   17,
+   "1.00x Lumi Gains",
+   0,
    null
   ],
   [
-   "+16% W Ess",
-   25,
-   null
-  ],
-  [
-   "+3.80952% EXP",
-   5,
-   null
-  ],
-  [
-   "+120% Bones",
-   60,
-   null
-  ],
-  [
-   "1.09x XP",
-   31,
+   "+0% who knows",
+   0,
    null
   ]
  ],
- "rotation": "+{% Multikill, +{% EXP, +{% Drop, }x Cook SPD, +{% Regen, +{% W Ess, +{% EXP, +{% Bones, }x XP",
- "snapshot": "20261211T2328"
+ "rotation": "+{% Bonus, }x XP multi, +{% XP multi, }x Fill Spd, +{% EXP, +{% Marble DR, }x Bloodcells, }x Lumi Gains, +{% who knows",
+ "snapshot": "20261214T0007"
 }
