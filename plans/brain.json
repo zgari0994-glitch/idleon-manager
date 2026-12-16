@@ -103,12 +103,47 @@
   ]
  },
  "levers_json": true,
- "active_goals": [],
- "goal_gaps": [],
+ "active_goals": [
+  "sailing_boats_400_600"
+ ],
+ "goal_gaps": [
+  {
+   "id": "sailing_boats_400_600",
+   "system": "sailing",
+   "lines": 2,
+   "moved_up": 2,
+   "jumped": 3,
+   "jumped_need": 0,
+   "jumped_top": "Ticles: Glimbo: trade Char Coral for Monster Tax x6",
+   "note": null
+  }
+ ],
  "adapters_todo": [
   "statengine (on demand)",
   "killroy (run results shape unseen)",
-  "cooking yellow points (goal pick = Zack)"
+  "cooking yellow points (goal pick = Zack)",
+  "spec 1 Library scorer",
+  "spec 2 Super Talents where-to-spend",
+  "spec 9 Worship sim on all 8 totems",
+  "spec 10 DNA + spice plan",
+  "spec 11 Cooking push plan",
+  "spec 12 Lab chip picker",
+  "spec 16/17 shared spending order",
+  "spec 19 Gaming bits + palette scorer",
+  "spec 20 wish ranking",
+  "spec 21 Slab shortest grinds",
+  "spec 22 land rank reset compare + bean trade lose/get/buy-after",
+  "spec 24 Summoning scorer",
+  "spec 25 Beanstalk drop maps",
+  "spec 32 Sushi scorer",
+  "spec 38 Advice Fish scorer",
+  "spec 41 class tree scorers",
+  "spec 42 outpost points",
+  "spec 43 Vault scorer",
+  "spec 45 card parks",
+  "spec 47 Storage sources",
+  "spec 51 new cogs",
+  "spec 8/15/39 earnable list + golden vine"
  ],
  "cards": {
   "Global": {
@@ -116,77 +151,21 @@
     {
      "who": "Global",
      "system": "Refinery",
-     "text": "Refinery: rank up Redox Salts (53 -> 54)",
-     "why": "ready, safe up to rank 8332",
+     "text": "Refinery: what to do with each salt",
+     "why": "no salt runs dry in the next day",
      "tier": 0,
      "rank": 0,
      "src": "refinery.json",
      "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 21,
-     "serves": "feeds salt lick: salts pay for Salt Lick levels",
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Refinery",
-     "text": "Refinery: Redox Salts fill",
-     "why": "flagged by the refinery sim",
-     "tier": 0,
-     "rank": 0,
-     "src": "refinery.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 21,
-     "serves": "feeds salt lick: salts pay for Salt Lick levels",
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Refinery",
-     "text": "Refinery: rank up Explosive Salts (37 -> 38)",
-     "why": "ready, safe up to rank 53",
-     "tier": 0,
-     "rank": 1,
-     "src": "refinery.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 21,
-     "serves": "feeds salt lick: salts pay for Salt Lick levels",
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Refinery",
-     "text": "Refinery: Explosive Salts fill",
-     "why": "first mat dry: Forest3 in ~3568.7h",
-     "tier": 0,
-     "rank": 1,
-     "src": "refinery.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 21,
-     "serves": "feeds salt lick: salts pay for Salt Lick levels",
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Refinery",
-     "text": "Refinery: rank up Spontaneity Salts (32 -> 33)",
-     "why": "ready, safe up to rank 37",
-     "tier": 0,
-     "rank": 2,
-     "src": "refinery.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 21,
-     "serves": "feeds salt lick: salts pay for Salt Lick levels",
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Refinery",
-     "text": "Refinery: Spontaneity Salts fill",
-     "why": "flagged by the refinery sim",
-     "tier": 0,
-     "rank": 2,
-     "src": "refinery.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
+     "items": [
+      "Redox Salts: full, rank it up (53 to 54)",
+      "Explosive Salts: full, rank it up (37 to 38)",
+      "Spontaneity Salts: full, rank it up (32 to 33)",
+      "Dioxide Synthesis: let it fill, then rank up",
+      "Purple Salt: let it fill, then rank up",
+      "Nullo Salt: let it fill, then rank up",
+      "Crosslink Salt: let it fill, then rank up"
+     ],
      "need": 21,
      "serves": "feeds salt lick: salts pay for Salt Lick levels",
      "age_h": -0.0
@@ -205,23 +184,9 @@
     },
     {
      "who": "Global",
-     "system": "Research",
-     "text": "Research: spend 1 grid points (1 steps)",
-     "why": "corgan grid order; level 52, 672K -> 858K exp/hr",
-     "tier": 2,
-     "rank": 0,
-     "src": "research.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 54,
-     "serves": "gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)",
-     "chain": true,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
      "system": "Stamps",
-     "text": "Stamps: level Multitool Stamp 180 -> 181",
-     "why": "+1.37% Laboratory EXP on Tastic, +0.39% Laboratory efficiency on Tachio, +0.22% Trapping efficiency on Tachio, costs 1.22e+19 coins",
+     "text": "Stamps: 8 things to do",
+     "why": "",
      "tier": 2,
      "rank": 0,
      "src": "upgrades.json:stamps",
@@ -229,111 +194,23 @@
      "key": "StampB46",
      "n_stats": 5,
      "need": 31,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Stamps",
-     "text": "Stamps: level Maxo Slappo Stamp 98 -> 99",
-     "why": "+0.32% accuracy on Ticles, +0.13% max-hp on Bish, costs 6.98e+18 coins",
-     "tier": 2,
-     "rank": 1,
-     "src": "upgrades.json:stamps",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "key": "StampA33",
-     "n_stats": 2,
-     "need": 31,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Stamps",
-     "text": "Stamps: level Intellectostampo 7 -> 8",
-     "why": "+0.4% accuracy on Matic, costs 197M coins",
-     "tier": 2,
-     "rank": 2,
-     "src": "upgrades.json:stamps",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "key": "StampA35",
-     "n_stats": 1,
-     "need": 31,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Stamps",
-     "text": "Stamps: level Summoner Stone Stamp 8 -> 9",
-     "why": "+0.39% Summoning EXP on Ticles, costs 78.7B coins",
-     "tier": 2,
-     "rank": 3,
-     "src": "upgrades.json:stamps",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "key": "StampB51",
-     "n_stats": 1,
-     "need": 31,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Stamps",
-     "text": "Stamps: level Ladle Stamp 160 -> 161",
-     "why": "+0.25% Cooking efficiency on Tachio, costs 1.77Q coins",
-     "tier": 2,
-     "rank": 4,
-     "src": "upgrades.json:stamps",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "key": "StampB39",
-     "n_stats": 1,
-     "need": 31,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Stamps",
-     "text": "Stamps: level Skelefish Stamp 22 -> 23",
-     "why": "+0.34% Fishing efficiency on Totle, costs 4.99Q coins",
-     "tier": 2,
-     "rank": 5,
-     "src": "upgrades.json:stamps",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "key": "StampB47",
-     "n_stats": 1,
-     "need": 31,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Stamps",
-     "text": "Stamps: level Sashe Sidestamp 70 -> 71",
-     "why": "+0.37% accuracy on Naut, costs 11.8Q coins",
-     "tier": 2,
-     "rank": 6,
-     "src": "upgrades.json:stamps",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "key": "StampA34",
-     "n_stats": 1,
-     "need": 31,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Stamps",
-     "text": "Stamps: level Stat Wallstreet Stamp 70 -> 71",
-     "why": "+0.12% coins on Totle, costs 2.79e+26 coins",
-     "tier": 2,
-     "rank": 7,
-     "src": "upgrades.json:stamps",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "key": "StampA39",
-     "n_stats": 1,
-     "need": 31,
-     "age_h": -0.0
+     "age_h": -0.0,
+     "items": [
+      "Level Multitool Stamp 180 -> 181 (+1.37% Laboratory EXP on Tastic, +0.39% Laboratory efficiency on Tachio, +0.22% Trapping efficiency on Tachio, costs 1.22e+19 coins)",
+      "Level Maxo Slappo Stamp 98 -> 99 (+0.32% accuracy on Ticles, +0.13% max-hp on Bish, costs 6.98e+18 coins)",
+      "Level Intellectostampo 7 -> 8 (+0.4% accuracy on Matic, costs 197M coins)",
+      "Level Summoner Stone Stamp 8 -> 9 (+0.39% Summoning EXP on Ticles, costs 78.7B coins)",
+      "Level Ladle Stamp 160 -> 161 (+0.25% Cooking efficiency on Tachio, costs 1.77Q coins)",
+      "Level Skelefish Stamp 22 -> 23 (+0.34% Fishing efficiency on Totle, costs 4.99Q coins)",
+      "Level Sashe Sidestamp 70 -> 71 (+0.37% accuracy on Naut, costs 11.8Q coins)",
+      "Level Stat Wallstreet Stamp 70 -> 71 (+0.12% coins on Totle, costs 2.79e+26 coins)"
+     ]
     },
     {
      "who": "Global",
      "system": "Atom Collider",
-     "text": "Atom Collider: level Aluminium - Stamp Supercharger (#12) 9 -> 10",
-     "why": "+1.37% Laboratory EXP on Tastic, +0.28% Laboratory efficiency on Tachio, +0.18% Cooking efficiency on Tachio, costs 19.2M particles, you have 19.4B",
+     "text": "Atom Collider: 2 things to do",
+     "why": "",
      "tier": 2,
      "rank": 0,
      "src": "upgrades.json:atom_collider",
@@ -341,21 +218,11 @@
      "key": "atom_12",
      "n_stats": 7,
      "need": 0,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Atom Collider",
-     "text": "Atom Collider: level Helium - Talent Power Stacker (#1) 8 -> 9",
-     "why": "+4.71% Worship efficiency on Naut, +4.67% Trapping efficiency on Tacular, +4.34% Mining efficiency on Tastic, costs 338M particles, you have 19.4B",
-     "tier": 2,
-     "rank": 1,
-     "src": "upgrades.json:atom_collider",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "key": "atom_1",
-     "n_stats": 3,
-     "need": 0,
-     "age_h": -0.0
+     "age_h": -0.0,
+     "items": [
+      "Level Aluminium - Stamp Supercharger (#12) 9 -> 10 (+1.37% Laboratory EXP on Tastic, +0.28% Laboratory efficiency on Tachio, +0.18% Cooking efficiency on Tachio, costs 19.2M particles, you have 19.4B)",
+      "Level Helium - Talent Power Stacker (#1) 8 -> 9 (+4.71% Worship efficiency on Naut, +4.67% Trapping efficiency on Tacular, +4.34% Mining efficiency on Tastic, costs 338M particles, you have 19.4B)"
+     ]
     },
     {
      "who": "Global",
@@ -383,180 +250,28 @@
     },
     {
      "who": "Global",
-     "system": "Farming",
-     "text": "Farming: trade crops for beans",
-     "why": "new record (5.48B beans)",
-     "tier": 2,
-     "rank": 2,
-     "src": "farming.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 0,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "God Rank",
-     "text": "God Rank: make offering slot 1 (tier 0, 4.71B offerings, 1% chance)",
-     "why": "corgan's recommended offer; rank 16 -> 17, ~1.0 attempts expected; rank up = claim point gain not in results",
-     "tier": 2,
-     "rank": 0,
-     "src": "coralkid.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 0,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
      "system": "Jar",
-     "text": "Jar: buy jar type 9 (380M Crimson)",
-     "why": "affordable now, 8 of 9 owned",
+     "text": "Jar: 2 things to do",
+     "why": "",
      "tier": 2,
      "rank": 0,
      "src": "jar.json",
      "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": -0.0,
+     "items": [
+      "Buy jar type 9 (380M Crimson) (affordable now, 8 of 9 owned)",
+      "Make 9 more Opal (to 10) (corgan next-tier pick, ~2 min on all slots, bonus 0 -> 10)"
+     ]
     },
     {
      "who": "Global",
-     "system": "Sailing",
-     "text": "Sailing: buy 6 boat upgrades (cheapest first)",
-     "why": "all affordable now across 4 currencies (359B gold bars); loot = more treasure, speed = more trips",
-     "tier": 2,
-     "rank": 2,
-     "src": "sailing.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 0,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Sneaking",
-     "text": "Sneaking: move ninja twin 1 to floor 11",
-     "why": "corgan best (1 farmers with mark on Floor 11): twin 1 is on floor 10",
-     "tier": 2,
-     "rank": 0,
-     "src": "sneak.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 0,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Sneaking",
-     "text": "Sneaking: move ninja twin 2 to floor 11",
-     "why": "corgan best (1 farmers with mark on Floor 11): twin 2 is on floor 10",
+     "system": "The Hole",
+     "text": "The Hole: next 10 opals go to Conjuror",
+     "why": "has 30, corgan's best split is 42",
      "tier": 2,
      "rank": 1,
-     "src": "sneak.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 0,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Sneaking",
-     "text": "Sneaking: move ninja twin 3 to floor 11",
-     "why": "corgan best (1 farmers with mark on Floor 11): twin 3 is on floor 10",
-     "tier": 2,
-     "rank": 2,
-     "src": "sneak.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 0,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Sneaking",
-     "text": "Sneaking: move ninja twin 4 to floor 11",
-     "why": "corgan best (1 farmers with mark on Floor 11): twin 4 is on floor 10",
-     "tier": 2,
-     "rank": 3,
-     "src": "sneak.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 0,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Sneaking",
-     "text": "Sneaking: move ninja twin 5 to floor 11",
-     "why": "corgan best (1 farmers with mark on Floor 11): twin 5 is on floor 10",
-     "tier": 2,
-     "rank": 4,
-     "src": "sneak.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 0,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Sneaking",
-     "text": "Sneaking: move ninja twin 6 to floor 11",
-     "why": "corgan best (1 farmers with mark on Floor 11): twin 6 is on floor 10",
-     "tier": 2,
-     "rank": 5,
-     "src": "sneak.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 0,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Sneaking",
-     "text": "Sneaking: move ninja twin 7 to floor 11",
-     "why": "corgan best (1 farmers with mark on Floor 11): twin 7 is on floor 10",
-     "tier": 2,
-     "rank": 6,
-     "src": "sneak.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 0,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Sneaking",
-     "text": "Sneaking: move ninja twin 8 to floor 11",
-     "why": "corgan best (1 farmers with mark on Floor 11): twin 8 is on floor 10",
-     "tier": 2,
-     "rank": 7,
-     "src": "sneak.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 0,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Sneaking",
-     "text": "Sneaking: move ninja twin 9 to floor 11",
-     "why": "corgan best (1 farmers with mark on Floor 11): twin 9 is on floor 10",
-     "tier": 2,
-     "rank": 8,
-     "src": "sneak.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 0,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Sneaking",
-     "text": "Sneaking: move ninja twin 10 to floor 11",
-     "why": "corgan best (1 farmers with mark on Floor 11): twin 10 is on floor 10",
-     "tier": 2,
-     "rank": 9,
-     "src": "sneak.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 0,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Sneaking",
-     "text": "Sneaking: move ninja twin 11 to floor 11",
-     "why": "corgan best (1 farmers with mark on Floor 11): twin 11 is on no floor, earns nothing",
-     "tier": 2,
-     "rank": 10,
-     "src": "sneak.json",
+     "src": "opal.json",
      "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
      "age_h": -0.0
@@ -577,23 +292,79 @@
     },
     {
      "who": "Global",
-     "system": "Research",
-     "text": "Research: move 3 shapes/lenses",
-     "why": "corgan +27.6% research exp/hr; level 52, 672K -> 858K exp/hr",
+     "system": "Death Note",
+     "text": "Death Note: 5 of 14 eclipses left, quickest first",
+     "why": "corgan's AFK kill credit, not yet checked against a real claim; 4 have no safe AFK map yet",
      "tier": 3,
-     "rank": 1,
-     "src": "research.json",
+     "rank": 0,
+     "src": "deathnote.json",
      "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 54,
-     "serves": "gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)",
-     "chain": true,
+     "items": [
+      "Eamsy Earl (W7 Seaweed Street): Cat, 8 min, 21M kills left",
+      "Eggroll (W7 Sushi Perimeter): Cat, 53 min, 122M kills left",
+      "Pufferblob (W7 Puffpuff Overpass): Cat, 1.4h, 231M kills left",
+      "Balloonfish (W7 Balloon Bay): Cat, 2.3h, 582M kills left",
+      "Trench Fish (W7 Deep End of the Koipond): Cat, 4.1h, 605M kills left"
+     ],
+     "need": 23,
      "age_h": -0.0
     },
     {
      "who": "Global",
+     "system": "Beanstalk",
+     "text": "Beanstalk: 5 golden foods still need deposits",
+     "why": "amount left for each tier",
+     "tier": 3,
+     "rank": 0,
+     "src": "upgrades.json:beanstalk",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
+     "items": [
+      "Golden Peanut (Mining Efficiency): 100K + 1M = 1.1M",
+      "Golden Bread (Coins from Monsters): 100K + 1M = 1.1M",
+      "Golden Cake (Drop Rate): 100K + 1M = 1.1M",
+      "Golden Saltwater Taffy (Spelunking EXP): 100K + 1M = 1.1M",
+      "Golden Sugar Cookie (Drop Rate): 10K + 100K + 1M = 1.11M"
+     ],
+     "need": 21,
+     "age_h": -0.0
+    },
+    {
+     "who": "Global",
+     "system": "Menagerie",
+     "text": "Menagerie: closest shell missions",
+     "why": "closest by percent done, not by time",
+     "tier": 3,
+     "rank": 1,
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
+     "items": [
+      "Crops Discovered: 294 of 300",
+      "Best Waves: 1.21K of 1.3K",
+      "Account LV: 11.1K of 12K",
+      "Turkey Meal LVs: 111 of 120",
+      "Successful Operations: 19 of 22"
+     ],
+     "need": 21,
+     "serves": "gates breeding: Crucible rounds 0 -> 250",
+     "age_h": 0.0
+    },
+    {
+     "who": "Global",
+     "system": "Armor Smithy",
+     "text": "Armor Smithy: finish the Prehistoric set",
+     "why": "reminder: 2.00x EXP Gain in all World 7 Skills",
+     "tier": 3,
+     "rank": 0,
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
+     "need": 0,
+     "age_h": 0.0
+    },
+    {
+     "who": "Global",
      "system": "Cogs",
-     "text": "Cogs: rearrange the board for conexp (31 moves)",
-     "why": "corgan best of 3 runs +31.8% conexp; build -51.5%, con exp 31.8%, flaggy -47.3%; 31 moves, list on the cog card; 3 goals over the 5% bar share one board",
+     "text": "Cogs: rearrange the board for construction EXP (31 moves)",
+     "why": "+32% construction EXP, build speed drops 52%",
      "tier": 3,
      "rank": 0,
      "src": "cogs.json",
@@ -603,97 +374,60 @@
     },
     {
      "who": "Global",
-     "system": "Cogs",
-     "text": "Cogs: rearrange the board for weighted (53 moves)",
-     "why": "corgan best of 3 runs +8.5% weighted; build 4.1%, con exp 21.5%, flaggy 0%; 53 moves, list on the cog card; 3 goals over the 5% bar share one board",
-     "tier": 3,
-     "rank": 1,
-     "src": "cogs.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 0,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Cogs",
-     "text": "Cogs: rearrange the board for build (72 moves)",
-     "why": "corgan best of 3 runs +7.6% build; build 7.6%, con exp -35.3%, flaggy 0%; 72 moves, list on the cog card; 3 goals over the 5% bar share one board",
+     "system": "Coral Reef",
+     "text": "Coral Reef: next Dancing Coral is +3% Research EXP",
+     "why": "74 of 2.97K Neon Coral",
      "tier": 3,
      "rank": 2,
-     "src": "cogs.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
      "need": 0,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Coral Kid",
-     "text": "Coral Kid: buy Class EXP 5->6",
-     "why": "affordable from points above corgan's spiral reserve (442B kept); each moves claim points/EXP",
-     "tier": 3,
-     "rank": 0,
-     "src": "coralkid.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 0,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Jar",
-     "text": "Jar: make 9 more Opal (to 10)",
-     "why": "corgan next-tier pick, ~2 min on all slots, bonus 0 -> 10",
-     "tier": 3,
-     "rank": 1,
-     "src": "jar.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 0,
-     "age_h": -0.0
+     "age_h": 0.0
     },
     {
      "who": "Global",
      "system": "Jelly",
-     "text": "Jelly: save for Another Unlock (4.87B bloodcells)",
-     "why": "corgan step 1; 3.88B free now, ~0.7 days of his projected wait; boss 19 clear ~20 days out",
+     "text": "Jelly: 2 things to do",
+     "why": "",
      "tier": 3,
      "rank": 1,
      "src": "jelly.json",
      "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": -0.0,
+     "items": [
+      "Save for Another Unlock (4.87B bloodcells) (corgan step 1; 3.88B free now, ~0.7 days of his projected wait; boss 19 clear ~20 days out)",
+      "Re-lay the board (35 moves) (corgan dps layout +11.41%)"
+     ]
     },
     {
      "who": "Global",
-     "system": "Jelly",
-     "text": "Jelly: re-lay the board (35 moves)",
-     "why": "corgan dps layout +11.41%",
+     "system": "The Button",
+     "text": "The Button: Save up 4.77e21 Feathers for your pal Orion",
+     "why": "you have 17.6Q",
      "tier": 3,
-     "rank": 99,
-     "src": "jelly.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
+     "rank": 8,
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 0.0
     },
     {
      "who": "Global",
-     "system": "Royal Guardian",
-     "text": "Royal Guardian: set corgan's layout (97 changes now)",
-     "why": "corgan drain-before-reset: 16 layout changes over ~11h to the reset, 6.48M currency, 32.3 rank exp/hr",
+     "system": "Tome",
+     "text": "Tome: 40,077 points, 7,754 to the next bracket",
+     "why": "closest to their next step",
      "tier": 3,
-     "rank": 0,
-     "src": "royal.json",
+     "rank": 9,
+     "src": "upgrades.json:tome",
      "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 0,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Sailing",
-     "text": "Sailing: re-send the fleet (corgan's boat/captain/island plan, 20 captain swaps)",
-     "why": "artifact finds x4.8, treasure 137M -> 265M/hr, all to island 16",
-     "tier": 3,
-     "rank": 1,
-     "src": "sailing.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
+     "items": [
+      "Items Found: 1.61K of 1.62K",
+      "Highest Killroy Score on a Warrior: 1.09K of 1.09K",
+      "Total Cooking Meals LV: 8.07K of 8.16K",
+      "Total Digits of all Deathnote Kills: 1.03K of 1.05K",
+      "Unique Obols Found: 92 of 96"
+     ],
      "need": 0,
      "age_h": -0.0
     }
@@ -715,6 +449,18 @@
      "n_stats": 2,
      "need": 0,
      "age_h": -0.0
+    },
+    {
+     "who": "Zemo",
+     "system": "Super Talents",
+     "text": "Super Talents: you have 2 points to spend",
+     "why": "unspent on the save",
+     "tier": 2,
+     "rank": 0,
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
+     "need": 0,
+     "age_h": 0.0
     }
    ],
    "park": {
@@ -724,7 +470,8 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-    "age_h": -0.0
+    "age_h": -0.0,
+    "good_until": "nothing finishes here, stay parked"
    }
   },
   "Cat": {
@@ -732,8 +479,8 @@
     {
      "who": "Cat",
      "system": "Emperor",
-     "text": "Emperor: fight 10 Showdown attempts",
-     "why": "10 of 11 banked",
+     "text": "Emperor: 10 of 11 fights banked",
+     "why": "",
      "tier": 2,
      "rank": -1,
      "src": "upgrades.json:emperor",
@@ -741,6 +488,18 @@
      "need": 42,
      "serves": "feeds compass: Emperor dust bonus",
      "age_h": -0.0
+    },
+    {
+     "who": "Cat",
+     "system": "Super Talents",
+     "text": "Super Talents: you have 1 point to spend",
+     "why": "unspent on the save",
+     "tier": 2,
+     "rank": 0,
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
+     "need": 0,
+     "age_h": 0.0
     }
    ],
    "park": {
@@ -750,11 +509,40 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-    "age_h": -0.0
+    "age_h": -0.0,
+    "good_until": "nothing finishes here, stay parked"
    }
   },
   "Ticles": {
    "actions": [
+    {
+     "who": "Ticles",
+     "system": "Sailing",
+     "text": "Sailing: re-send the fleet (corgan's boat/captain/island plan, 20 captain swaps)",
+     "why": "artifact finds x4.8, treasure 137M -> 265M/hr, all to island 16",
+     "tier": 1,
+     "rank": 1,
+     "src": "sailing.json",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
+     "need": 0,
+     "goal": "sailing_boats_400_600",
+     "goal_from_tier": 3,
+     "age_h": -0.0
+    },
+    {
+     "who": "Ticles",
+     "system": "Sailing",
+     "text": "Sailing: buy 6 boat upgrades (cheapest first)",
+     "why": "all affordable now across 4 currencies (359B gold bars); loot = more treasure, speed = more trips",
+     "tier": 1,
+     "rank": 2,
+     "src": "sailing.json",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
+     "need": 0,
+     "goal": "sailing_boats_400_600",
+     "goal_from_tier": 2,
+     "age_h": -0.0
+    },
     {
      "who": "Ticles",
      "system": "Glimbo",
@@ -778,6 +566,18 @@
      "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
      "age_h": -0.0
+    },
+    {
+     "who": "Ticles",
+     "system": "Super Talents",
+     "text": "Super Talents: you have 1 point to spend",
+     "why": "unspent on the save",
+     "tier": 2,
+     "rank": 0,
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
+     "need": 0,
+     "age_h": 0.0
     }
    ],
    "park": {
@@ -787,7 +587,8 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-    "age_h": -0.0
+    "age_h": -0.0,
+    "good_until": "nothing finishes here, stay parked"
    }
   },
   "Tastic": {
@@ -810,6 +611,139 @@
      "chain": true,
      "main": true,
      "age_h": -0.0
+    },
+    {
+     "who": "Tastic",
+     "system": "Refinery",
+     "text": "Refinery: use Refinery Throttle",
+     "why": "daily, your call",
+     "tier": 2,
+     "rank": 0,
+     "src": "refinery.json",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
+     "need": 21,
+     "serves": "feeds salt lick: salts pay for Salt Lick levels",
+     "age_h": -0.0
+    },
+    {
+     "who": "Tastic",
+     "system": "Super Talents",
+     "text": "Super Talents: you have 2 points to spend",
+     "why": "unspent on the save",
+     "tier": 2,
+     "rank": 0,
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
+     "need": 0,
+     "age_h": 0.0
+    },
+    {
+     "who": "Tastic",
+     "system": "Royal Guardian",
+     "text": "Royal Guardian: corgan's low-attention plan, 4 check-ins a day",
+     "why": "about 10.7M currency over 24h",
+     "tier": 3,
+     "rank": 0,
+     "src": "royal.json",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
+     "items": [
+      "Now: set the layout (list below)",
+      "3h later: collect, change 23 outposts",
+      "12h later: collect, change 29 outposts",
+      "24h later: collect"
+     ],
+     "more": [
+      "Now, Spore Meadows: 3 Workers, connect to resource node 7",
+      "Now, Froggy Fields: 2 Workers, connect to resource node 7",
+      "Now, Tunnels Entrance: 3 Workers",
+      "Now, Freefall Caverns: 3 Workers, connect to resource node 1",
+      "Now, The Ol' Straightaway: 2 Workers",
+      "Now, Echoing Egress: 2 Workers, connect to resource node 5",
+      "Now, Slip Slidy Ledges: 2 Workers, connect to resource node 2",
+      "Now, The Base Of The Bark: 3 Workers, connect to resource node 13",
+      "Now, Valley Of The Beans: 3 Workers, connect to resource node 7",
+      "Now, Rats Nest: 1 Guard, 2 Workers, connect to resource node 7",
+      "Now, Jungle Perimeter: 3 Workers, connect to resource node 10",
+      "Now, Birch Enclave: 1 Guard, 2 Workers, connect to resource node 7",
+      "Now, Hollowed Trunk: 3 Workers, connect to resource node 13",
+      "Now, Winding Willows: 2 Workers, connect to resource node 11",
+      "Now, Vegetable Patch: 2 Workers, connect to resource node 9",
+      "Now, Forest Outskirts: 3 Workers, connect to resource node 7",
+      "Now, Encroaching Forest Villas: 2 Workers, connect to resource node 8",
+      "Now, Tucked Away: 1 Worker, connect to resource node 9",
+      "Now, The Roots: 3 Workers, connect to resource node 11",
+      "Now, Where the Branches End: 1 Worker, connect to resource node 13",
+      "Now, Motherlode Pit: 2 Workers, connect to resource node 5",
+      "Now, Grand Owl Perch: 2 Workers, connect to resource node 15",
+      "Now, Jar Bridge: 2 Workers, connect to resource node 25",
+      "Now, The Mimic Hole: 1 Guard, 1 Worker, connect to resource node 25",
+      "Now, Dessert Dunes: 1 Worker",
+      "Now, Salty Shores: 1 Guard, connect to resource node 25",
+      "Now, The Grandioso Canyon: 1 Guard, 1 Worker, connect to resource node 30",
+      "Now, Shifty Sandbox: 2 Workers",
+      "Now, Pincer Plateau: 2 Workers",
+      "Now, Slamabam Straightaway: 1 Worker",
+      "Now, Deepwater Docks: 2 Workers, connect to resource node 23",
+      "Now, The Ring: 2 Workers, connect to resource node 30",
+      "Now, Up Up Down Down: 1 Worker",
+      "Now, Sands of Time: 1 Worker",
+      "Now, The Oasis: 1 Worker, connect to resource node 25",
+      "3h later, Spore Meadows: connect to resource node 15",
+      "3h later, Froggy Fields: connect to resource node 8",
+      "3h later, The Ol' Straightaway: 1 Guard, connect to resource node 3",
+      "3h later, Echoing Egress: connect to resource node 3",
+      "3h later, Slip Slidy Ledges: 1 Worker, connect to resource node 1",
+      "3h later, Valley Of The Beans: 3 Guards, connect to resource node 12",
+      "3h later, Rats Nest: connect to resource node 8",
+      "3h later, Jungle Perimeter: 1 Guard, connect to resource node 12",
+      "3h later, Birch Enclave: 1 Worker, connect to resource node 15",
+      "3h later, Winding Willows: 1 Guard, connect to resource node 12",
+      "3h later, Forest Outskirts: connect to resource node 9",
+      "3h later, The Roots: connect to resource node 12",
+      "3h later, Where the Branches End: connect to resource node 12",
+      "3h later, Motherlode Pit: connect to resource node 3",
+      "3h later, Grand Owl Perch: 3 Guards, connect to resource node 12",
+      "3h later, Jar Bridge: connect to resource node 26",
+      "3h later, The Mimic Hole: 1 Worker, connect to resource node 26",
+      "3h later, Salty Shores: 1 Worker, connect to resource node 20",
+      "3h later, The Grandioso Canyon: 1 Worker, connect to resource node 29",
+      "3h later, Shifty Sandbox: 1 Guard, connect to resource node 29",
+      "3h later, Pincer Plateau: 2 Guards, connect to resource node 29",
+      "3h later, The Ring: connect to resource node 32",
+      "3h later, The Oasis: 1 Guard, connect to resource node 28",
+      "12h later, Spore Meadows: connect to resource node 7",
+      "12h later, Froggy Fields: 2 Guards, connect to resource node 6",
+      "12h later, Tunnels Entrance: connect to resource node 2",
+      "12h later, Freefall Caverns: connect to resource node 2",
+      "12h later, The Ol' Straightaway: 1 Worker, connect to resource node 2",
+      "12h later, Slip Slidy Ledges: 1 Guard, connect to resource node 2",
+      "12h later, The Base Of The Bark: connect to resource node 12",
+      "12h later, Valley Of The Beans: 3 Workers, connect to resource node 7",
+      "12h later, Rats Nest: 1 Guard, connect to resource node 2",
+      "12h later, Jungle Perimeter: 1 Worker, connect to resource node 10",
+      "12h later, Birch Enclave: 3 Guards, connect to resource node 14",
+      "12h later, Hollowed Trunk: connect to resource node 12",
+      "12h later, Winding Willows: 1 Worker, connect to resource node 11",
+      "12h later, Vegetable Patch: 2 Guards, connect to resource node 12",
+      "12h later, Forest Outskirts: connect to resource node 10",
+      "12h later, Encroaching Forest Villas: 1 Guard, connect to resource node 4",
+      "12h later, Tucked Away: connect to resource node 4",
+      "12h later, The Roots: 3 Guards, connect to resource node 14",
+      "12h later, Where the Branches End: connect to resource node 14",
+      "12h later, Grand Owl Perch: connect to resource node 14",
+      "12h later, Jar Bridge: connect to resource node 25",
+      "12h later, The Mimic Hole: connect to resource node 27",
+      "12h later, Dessert Dunes: 1 Guard, connect to resource node 27",
+      "12h later, Salty Shores: 1 Worker, connect to resource node 23",
+      "12h later, The Grandioso Canyon: connect to resource node 31",
+      "12h later, Shifty Sandbox: 1 Worker, connect to resource node 30",
+      "12h later, Pincer Plateau: 2 Workers, connect to resource node 30",
+      "12h later, Deepwater Docks: connect to resource node 22",
+      "12h later, The Ring: connect to resource node 30"
+     ],
+     "more_title": "Every layout change, outpost by outpost",
+     "need": 0,
+     "age_h": -0.0
     }
    ],
    "park": {
@@ -819,11 +753,37 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-    "age_h": -0.0
+    "age_h": -0.0,
+    "good_until": "nothing finishes here, stay parked"
    }
   },
   "Bish": {
-   "actions": [],
+   "actions": [
+    {
+     "who": "Bish",
+     "system": "Super Talents",
+     "text": "Super Talents: you have 2 points to spend",
+     "why": "unspent on the save",
+     "tier": 2,
+     "rank": 0,
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
+     "need": 0,
+     "age_h": 0.0
+    },
+    {
+     "who": "Bish",
+     "system": "Coral Kid",
+     "text": "Coral Kid: buy Class EXP 5->6",
+     "why": "affordable from points above corgan's spiral reserve (442B kept); each moves claim points/EXP",
+     "tier": 3,
+     "rank": 0,
+     "src": "coralkid.json",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
+     "need": 0,
+     "age_h": -0.0
+    }
+   ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
     "why": "206M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
@@ -831,7 +791,8 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-    "age_h": -0.0
+    "age_h": -0.0,
+    "good_until": "nothing finishes here, stay parked"
    }
   },
   "Tacular": {
@@ -849,6 +810,30 @@
      "n_stats": 7,
      "need": 42,
      "age_h": -0.0
+    },
+    {
+     "who": "Tacular",
+     "system": "Breeding",
+     "text": "Breeding: put Quenchie on the shiny fence",
+     "why": "next level is +3% shiny speed for 24.1K EXP; Green Mushroom (26 on the fence) needs 611K for the same. After that: Crescent Spud (27.9K), Wode Board (28K)",
+     "tier": 2,
+     "rank": 0,
+     "src": "upgrades.json:breeding",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
+     "need": 21,
+     "age_h": -0.0
+    },
+    {
+     "who": "Tacular",
+     "system": "Super Talents",
+     "text": "Super Talents: you have 3 points to spend",
+     "why": "unspent on the save",
+     "tier": 2,
+     "rank": 0,
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
+     "need": 0,
+     "age_h": 0.0
     },
     {
      "who": "Tacular",
@@ -901,7 +886,7 @@
     {
      "who": "Tacular",
      "system": "Traps",
-     "text": "Autistotle: switch EXP-only traps to critter traps",
+     "text": "Totle: switch EXP-only traps to critter traps",
      "why": "trapping 115 is past Royal Traps (48), EXP traps add no critters",
      "tier": 2,
      "rank": 0,
@@ -909,6 +894,18 @@
      "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
      "age_h": -0.0
+    },
+    {
+     "who": "Tacular",
+     "system": "Breeding",
+     "text": "Breeding: to push it, kill actively with Whale Wallop",
+     "why": "about 2,400 active kills = 1 extra hour on the fence, eggs and spices (idleon.wiki). AFK and candy kills don't count",
+     "tier": 3,
+     "rank": 5,
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
+     "need": 21,
+     "age_h": 0.0
     },
     {
      "who": "Tacular",
@@ -954,11 +951,53 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-    "age_h": -0.0
+    "age_h": -0.0,
+    "good_until": "nothing finishes here, stay parked"
    }
   },
   "Totle": {
-   "actions": [],
+   "actions": [
+    {
+     "who": "Totle",
+     "system": "Research",
+     "text": "Research: spend 1 grid points (1 steps)",
+     "why": "corgan grid order; level 52, 672K -> 858K exp/hr",
+     "tier": 2,
+     "rank": 0,
+     "src": "research.json",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
+     "need": 54,
+     "serves": "gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)",
+     "chain": true,
+     "age_h": -0.0
+    },
+    {
+     "who": "Totle",
+     "system": "Super Talents",
+     "text": "Super Talents: you have 7 points to spend",
+     "why": "unspent on the save",
+     "tier": 2,
+     "rank": 0,
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
+     "need": 0,
+     "age_h": 0.0
+    },
+    {
+     "who": "Totle",
+     "system": "Research",
+     "text": "Research: move 3 shapes/lenses",
+     "why": "corgan +27.6% research exp/hr; level 52, 672K -> 858K exp/hr",
+     "tier": 3,
+     "rank": 1,
+     "src": "research.json",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
+     "need": 54,
+     "serves": "gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)",
+     "chain": true,
+     "age_h": -0.0
+    }
+   ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
     "why": "203M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
@@ -966,11 +1005,38 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-    "age_h": -0.0
+    "age_h": -0.0,
+    "good_until": "nothing finishes here, stay parked"
    }
   },
   "Matic": {
-   "actions": [],
+   "actions": [
+    {
+     "who": "Matic",
+     "system": "Refinery",
+     "text": "Refinery: use Refinery Throttle",
+     "why": "daily, your call",
+     "tier": 2,
+     "rank": 0,
+     "src": "refinery.json",
+     "save_utc": "2026-12-14T00:07:22.093001+00:00",
+     "need": 21,
+     "serves": "feeds salt lick: salts pay for Salt Lick levels",
+     "age_h": -0.0
+    },
+    {
+     "who": "Matic",
+     "system": "Super Talents",
+     "text": "Super Talents: you have 2 points to spend",
+     "why": "unspent on the save",
+     "tier": 2,
+     "rank": 0,
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
+     "need": 0,
+     "age_h": 0.0
+    }
+   ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
     "why": "199M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
@@ -978,11 +1044,25 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-    "age_h": -0.0
+    "age_h": -0.0,
+    "good_until": "nothing finishes here, stay parked"
    }
   },
   "Naut": {
-   "actions": [],
+   "actions": [
+    {
+     "who": "Naut",
+     "system": "Super Talents",
+     "text": "Super Talents: you have 1 point to spend",
+     "why": "unspent on the save",
+     "tier": 2,
+     "rank": 0,
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
+     "need": 0,
+     "age_h": 0.0
+    }
+   ],
    "park": {
     "text": "Park AFK: W7 Balloon Bay",
     "why": "144M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
@@ -990,11 +1070,25 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-    "age_h": -0.0
+    "age_h": -0.0,
+    "good_until": "good until Balloonfish is eclipsed, about 32h"
    }
   },
   "Topher": {
-   "actions": [],
+   "actions": [
+    {
+     "who": "Topher",
+     "system": "Super Talents",
+     "text": "Super Talents: you have 3 points to spend",
+     "why": "unspent on the save",
+     "tier": 2,
+     "rank": 0,
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
+     "need": 0,
+     "age_h": 0.0
+    }
+   ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
     "why": "223M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
@@ -1002,23 +1096,35 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-    "age_h": -0.0
+    "age_h": -0.0,
+    "good_until": "nothing finishes here, stay parked"
    }
   },
   "Tachio": {
    "actions": [
     {
      "who": "Tachio",
-     "system": "Printer",
-     "text": "Printer: raise sample size to the 90% cap (now 89.2%)",
-     "why": "0.8 points short; sources at 0 on this character: Talent: Printer Sampling, Combined Item Sources: SAMPLE SIZE, Talent: Super Samples, Arcade: Sample Size",
+     "system": "Super Talents",
+     "text": "Super Talents: you have 3 points to spend",
+     "why": "unspent on the save",
+     "tier": 2,
+     "rank": 0,
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
+     "need": 0,
+     "age_h": 0.0
+    },
+    {
+     "who": "Tachio",
+     "system": "Lab",
+     "text": "Lab: Tachio needs time in the lab",
+     "why": "Lab 61, gets souped up at 75",
      "tier": 3,
      "rank": 0,
-     "src": "printer.json",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "need": 21,
-     "serves": "feeds salt lick: print refinery monster drops (resample on Wind Walker)",
-     "age_h": -0.0
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
+     "need": 0,
+     "age_h": 0.0
     }
    ],
    "park": {
@@ -1028,7 +1134,8 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-    "age_h": -0.0
+    "age_h": -0.0,
+    "good_until": "good until Balloonfish is eclipsed, about 16h"
    }
   }
  },

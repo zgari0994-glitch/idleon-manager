@@ -1,7 +1,8 @@
 # Layer 2 brain v1, save 20261214T0007
 Main goal: Spelunking (its next 4 caves unlock things other systems are waiting on (Teal Summoning, +30 meal levels, Ethereal Sigils))
-Active goals: none
-Not read yet (adapters to build): statengine (on demand), killroy (run results shape unseen), cooking yellow points (goal pick = Zack)
+Active goals: sailing_boats_400_600
+- goal sailing_boats_400_600: 2 sailing lines first (2 moved up); efficiency gap: 3 higher-ranked lines pushed back, biggest Ticles: Glimbo: trade Char Coral for Monster Tax x6 (need 0); % cost not computed (target is not an optimizer input)
+Not read yet (adapters to build): statengine (on demand), killroy (run results shape unseen), cooking yellow points (goal pick = Zack), spec 1 Library scorer, spec 2 Super Talents where-to-spend, spec 9 Worship sim on all 8 totems, spec 10 DNA + spice plan, spec 11 Cooking push plan, spec 12 Lab chip picker, spec 16/17 shared spending order, spec 19 Gaming bits + palette scorer, spec 20 wish ranking, spec 21 Slab shortest grinds, spec 22 land rank reset compare + bean trade lose/get/buy-after, spec 24 Summoning scorer, spec 25 Beanstalk drop maps, spec 32 Sushi scorer, spec 38 Advice Fish scorer, spec 41 class tree scorers, spec 42 outpost points, spec 43 Vault scorer, spec 45 card parks, spec 47 Storage sources, spec 51 new cogs, spec 8/15/39 earnable list + golden vine
 
 ## Main-goal chain: Spelunking
 - how: All characters on the final cavern (after the Pit of Pages fix) [Pulse 2026-11-01 7EkdEAkWYng 00:05:39]
@@ -15,97 +16,135 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
     - how: Then Better Button 1 and Tiny Cogs (A) [Pulse 2026-09-22]
 
 ## Global
-- T0 Refinery: rank up Redox Salts (53 -> 54) (ready, safe up to rank 8332) [feeds salt lick: salts pay for Salt Lick levels]
-- T0 Refinery: Redox Salts fill (flagged by the refinery sim) [feeds salt lick: salts pay for Salt Lick levels]
-- T0 Refinery: rank up Explosive Salts (37 -> 38) (ready, safe up to rank 53) [feeds salt lick: salts pay for Salt Lick levels]
-- T0 Refinery: Explosive Salts fill (first mat dry: Forest3 in ~3568.7h) [feeds salt lick: salts pay for Salt Lick levels]
-- T0 Refinery: rank up Spontaneity Salts (32 -> 33) (ready, safe up to rank 37) [feeds salt lick: salts pay for Salt Lick levels]
-- T0 Refinery: Spontaneity Salts fill (flagged by the refinery sim) [feeds salt lick: salts pay for Salt Lick levels]
+- T0 Refinery: what to do with each salt (no salt runs dry in the next day) [feeds salt lick: salts pay for Salt Lick levels]
+    - Redox Salts: full, rank it up (53 to 54)
+    - Explosive Salts: full, rank it up (37 to 38)
+    - Spontaneity Salts: full, rank it up (32 to 33)
+    - Dioxide Synthesis: let it fill, then rank up
+    - Purple Salt: let it fill, then rank up
+    - Nullo Salt: let it fill, then rank up
+    - Crosslink Salt: let it fill, then rank up
 - T0 Equinox: bar is full, spend it (a full bar stops filling)
-- T2 Research: spend 1 grid points (1 steps) (corgan grid order; level 52, 672K -> 858K exp/hr) [gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)]
-- T2 Stamps: level Multitool Stamp 180 -> 181 (+1.37% Laboratory EXP on Tastic, +0.39% Laboratory efficiency on Tachio, +0.22% Trapping efficiency on Tachio, costs 1.22e+19 coins)
-- T2 Stamps: level Maxo Slappo Stamp 98 -> 99 (+0.32% accuracy on Ticles, +0.13% max-hp on Bish, costs 6.98e+18 coins)
-- T2 Stamps: level Intellectostampo 7 -> 8 (+0.4% accuracy on Matic, costs 197M coins)
-- T2 Stamps: level Summoner Stone Stamp 8 -> 9 (+0.39% Summoning EXP on Ticles, costs 78.7B coins)
-- T2 Stamps: level Ladle Stamp 160 -> 161 (+0.25% Cooking efficiency on Tachio, costs 1.77Q coins)
-- T2 Stamps: level Skelefish Stamp 22 -> 23 (+0.34% Fishing efficiency on Totle, costs 4.99Q coins)
-- T2 Stamps: level Sashe Sidestamp 70 -> 71 (+0.37% accuracy on Naut, costs 11.8Q coins)
-- T2 Stamps: level Stat Wallstreet Stamp 70 -> 71 (+0.12% coins on Totle, costs 2.79e+26 coins)
-- T2 Atom Collider: level Aluminium - Stamp Supercharger (#12) 9 -> 10 (+1.37% Laboratory EXP on Tastic, +0.28% Laboratory efficiency on Tachio, +0.18% Cooking efficiency on Tachio, costs 19.2M particles, you have 19.4B)
-- T2 Atom Collider: level Helium - Talent Power Stacker (#1) 8 -> 9 (+4.71% Worship efficiency on Naut, +4.67% Trapping efficiency on Tacular, +4.34% Mining efficiency on Tastic, costs 338M particles, you have 19.4B)
+- T2 Stamps: 8 things to do ()
+    - Level Multitool Stamp 180 -> 181 (+1.37% Laboratory EXP on Tastic, +0.39% Laboratory efficiency on Tachio, +0.22% Trapping efficiency on Tachio, costs 1.22e+19 coins)
+    - Level Maxo Slappo Stamp 98 -> 99 (+0.32% accuracy on Ticles, +0.13% max-hp on Bish, costs 6.98e+18 coins)
+    - Level Intellectostampo 7 -> 8 (+0.4% accuracy on Matic, costs 197M coins)
+    - Level Summoner Stone Stamp 8 -> 9 (+0.39% Summoning EXP on Ticles, costs 78.7B coins)
+    - Level Ladle Stamp 160 -> 161 (+0.25% Cooking efficiency on Tachio, costs 1.77Q coins)
+    - Level Skelefish Stamp 22 -> 23 (+0.34% Fishing efficiency on Totle, costs 4.99Q coins)
+    - Level Sashe Sidestamp 70 -> 71 (+0.37% accuracy on Naut, costs 11.8Q coins)
+    - Level Stat Wallstreet Stamp 70 -> 71 (+0.12% coins on Totle, costs 2.79e+26 coins)
+- T2 Atom Collider: 2 things to do ()
+    - Level Aluminium - Stamp Supercharger (#12) 9 -> 10 (+1.37% Laboratory EXP on Tastic, +0.28% Laboratory efficiency on Tachio, +0.18% Cooking efficiency on Tachio, costs 19.2M particles, you have 19.4B)
+    - Level Helium - Talent Power Stacker (#1) 8 -> 9 (+4.71% Worship efficiency on Naut, +4.67% Trapping efficiency on Tacular, +4.34% Mining efficiency on Tastic, costs 338M particles, you have 19.4B)
 - T2 Clamworks: buy Lucky Day (18K), Multi-Scalping (12.3K), Pearl Value (90K) (corgan rank on Tastic (best pearls/hr): Lucky Day +4% pearls/kill, Multi-Scalping +1% pearls/kill, Pearl Value +2% pearls/kill; 1.24M pearls owned)
 - T2 Farming: spend 105 land rank points (Soil EXP Boost +41, Soil EXP Superboost +33, Soil EXP Megaboost +31) (corgan rankXp: +17.8% rank XP)
-- T2 Farming: trade crops for beans (new record (5.48B beans))
-- T2 God Rank: make offering slot 1 (tier 0, 4.71B offerings, 1% chance) (corgan's recommended offer; rank 16 -> 17, ~1.0 attempts expected; rank up = claim point gain not in results)
-- T2 Jar: buy jar type 9 (380M Crimson) (affordable now, 8 of 9 owned)
-- T2 Sailing: buy 6 boat upgrades (cheapest first) (all affordable now across 4 currencies (359B gold bars); loot = more treasure, speed = more trips)
-- T2 Sneaking: move ninja twin 1 to floor 11 (corgan best (1 farmers with mark on Floor 11): twin 1 is on floor 10)
-- T2 Sneaking: move ninja twin 2 to floor 11 (corgan best (1 farmers with mark on Floor 11): twin 2 is on floor 10)
-- T2 Sneaking: move ninja twin 3 to floor 11 (corgan best (1 farmers with mark on Floor 11): twin 3 is on floor 10)
-- T2 Sneaking: move ninja twin 4 to floor 11 (corgan best (1 farmers with mark on Floor 11): twin 4 is on floor 10)
-- T2 Sneaking: move ninja twin 5 to floor 11 (corgan best (1 farmers with mark on Floor 11): twin 5 is on floor 10)
-- T2 Sneaking: move ninja twin 6 to floor 11 (corgan best (1 farmers with mark on Floor 11): twin 6 is on floor 10)
-- T2 Sneaking: move ninja twin 7 to floor 11 (corgan best (1 farmers with mark on Floor 11): twin 7 is on floor 10)
-- T2 Sneaking: move ninja twin 8 to floor 11 (corgan best (1 farmers with mark on Floor 11): twin 8 is on floor 10)
-- T2 Sneaking: move ninja twin 9 to floor 11 (corgan best (1 farmers with mark on Floor 11): twin 9 is on floor 10)
-- T2 Sneaking: move ninja twin 10 to floor 11 (corgan best (1 farmers with mark on Floor 11): twin 10 is on floor 10)
-- T2 Sneaking: move ninja twin 11 to floor 11 (corgan best (1 farmers with mark on Floor 11): twin 11 is on no floor, earns nothing)
+- T2 Jar: 2 things to do ()
+    - Buy jar type 9 (380M Crimson) (affordable now, 8 of 9 owned)
+    - Make 9 more Opal (to 10) (corgan next-tier pick, ~2 min on all slots, bonus 0 -> 10)
+- T2 The Hole: next 10 opals go to Conjuror (has 30, corgan's best split is 42)
 - T2 Zenith Market: level TRUE ZEN 10 -> 11 (+4.76% accuracy on Tacular, +4.21% Mining efficiency on Topher, +3.21% Catching efficiency on Matic, costs 13 Zenith Clusters, you have 16)
-- T3 Research: move 3 shapes/lenses (corgan +27.6% research exp/hr; level 52, 672K -> 858K exp/hr) [gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)]
-- T3 Cogs: rearrange the board for conexp (31 moves) (corgan best of 3 runs +31.8% conexp; build -51.5%, con exp 31.8%, flaggy -47.3%; 31 moves, list on the cog card; 3 goals over the 5% bar share one board)
-- T3 Cogs: rearrange the board for weighted (53 moves) (corgan best of 3 runs +8.5% weighted; build 4.1%, con exp 21.5%, flaggy 0%; 53 moves, list on the cog card; 3 goals over the 5% bar share one board)
-- T3 Cogs: rearrange the board for build (72 moves) (corgan best of 3 runs +7.6% build; build 7.6%, con exp -35.3%, flaggy 0%; 72 moves, list on the cog card; 3 goals over the 5% bar share one board)
-- T3 Coral Kid: buy Class EXP 5->6 (affordable from points above corgan's spiral reserve (442B kept); each moves claim points/EXP)
-- T3 Jar: make 9 more Opal (to 10) (corgan next-tier pick, ~2 min on all slots, bonus 0 -> 10)
-- T3 Jelly: save for Another Unlock (4.87B bloodcells) (corgan step 1; 3.88B free now, ~0.7 days of his projected wait; boss 19 clear ~20 days out)
-- T3 Jelly: re-lay the board (35 moves) (corgan dps layout +11.41%)
-- T3 Royal Guardian: set corgan's layout (97 changes now) (corgan drain-before-reset: 16 layout changes over ~11h to the reset, 6.48M currency, 32.3 rank exp/hr)
-- T3 Sailing: re-send the fleet (corgan's boat/captain/island plan, 20 captain swaps) (artifact finds x4.8, treasure 137M -> 265M/hr, all to island 16)
+- T3 Death Note: 5 of 14 eclipses left, quickest first (corgan's AFK kill credit, not yet checked against a real claim; 4 have no safe AFK map yet)
+    - Eamsy Earl (W7 Seaweed Street): Cat, 8 min, 21M kills left
+    - Eggroll (W7 Sushi Perimeter): Cat, 53 min, 122M kills left
+    - Pufferblob (W7 Puffpuff Overpass): Cat, 1.4h, 231M kills left
+    - Balloonfish (W7 Balloon Bay): Cat, 2.3h, 582M kills left
+    - Trench Fish (W7 Deep End of the Koipond): Cat, 4.1h, 605M kills left
+- T3 Beanstalk: 5 golden foods still need deposits (amount left for each tier)
+    - Golden Peanut (Mining Efficiency): 100K + 1M = 1.1M
+    - Golden Bread (Coins from Monsters): 100K + 1M = 1.1M
+    - Golden Cake (Drop Rate): 100K + 1M = 1.1M
+    - Golden Saltwater Taffy (Spelunking EXP): 100K + 1M = 1.1M
+    - Golden Sugar Cookie (Drop Rate): 10K + 100K + 1M = 1.11M
+- T3 Menagerie: closest shell missions (closest by percent done, not by time) [gates breeding: Crucible rounds 0 -> 250]
+    - Crops Discovered: 294 of 300
+    - Best Waves: 1.21K of 1.3K
+    - Account LV: 11.1K of 12K
+    - Turkey Meal LVs: 111 of 120
+    - Successful Operations: 19 of 22
+- T3 Armor Smithy: finish the Prehistoric set (reminder: 2.00x EXP Gain in all World 7 Skills)
+- T3 Cogs: rearrange the board for construction EXP (31 moves) (+32% construction EXP, build speed drops 52%)
+- T3 Coral Reef: next Dancing Coral is +3% Research EXP (74 of 2.97K Neon Coral)
+- T3 Jelly: 2 things to do ()
+    - Save for Another Unlock (4.87B bloodcells) (corgan step 1; 3.88B free now, ~0.7 days of his projected wait; boss 19 clear ~20 days out)
+    - Re-lay the board (35 moves) (corgan dps layout +11.41%)
+- T3 The Button: Save up 4.77e21 Feathers for your pal Orion (you have 17.6Q)
+- T3 Tome: 40,077 points, 7,754 to the next bracket (closest to their next step)
+    - Items Found: 1.61K of 1.62K
+    - Highest Killroy Score on a Warrior: 1.09K of 1.09K
+    - Total Cooking Meals LV: 8.07K of 8.16K
+    - Total Digits of all Deathnote Kills: 1.03K of 1.05K
+    - Unique Obols Found: 92 of 96
 
 ## Zemo
 - T2 Grimoire: level Superior Crop Research 74 -> 75 (+0.61% coins on Zemo, +0.13% damage on Tachio, costs 27.3B Femur bones, you have 1.06T)
-- Park AFK: W7 Coralcave Perimeter, switch in ~8h (352M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
+- T2 Super Talents: you have 2 points to spend (unspent on the save)
+- Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (352M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Cat
-- T2 Emperor: fight 10 Showdown attempts (10 of 11 banked) [feeds compass: Emperor dust bonus]
-- Park AFK: W7 Coralcave Perimeter, switch in ~8h (2.78B credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
+- T2 Emperor: 10 of 11 fights banked () [feeds compass: Emperor dust bonus]
+- T2 Super Talents: you have 1 point to spend (unspent on the save)
+- Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (2.78B credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Ticles
+- T1 Sailing: re-send the fleet (corgan's boat/captain/island plan, 20 captain swaps) (artifact finds x4.8, treasure 137M -> 265M/hr, all to island 16)
+- T1 Sailing: buy 6 boat upgrades (cheapest first) (all affordable now across 4 currencies (359B gold bars); loot = more treasure, speed = more trips)
 - T2 Glimbo: trade Char Coral for Monster Tax x6 (220 owned covers 6 trades (next 18))
 - T2 Minehead: buy Base Damage II to 32, Golden Tiles to 2, Big Hit Combos to 5, Mega Damage I to 49, Extra Lives to 2 (corgan path: avg damage 24K -> 50.4K vs Clownhead 154K HP, win 0.0% -> 0.0%; uses 31.5K of 31.9K)
-- Park AFK: W7 Coralcave Perimeter, switch in ~8h (202M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
+- T2 Super Talents: you have 1 point to spend (unspent on the save)
+- Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (202M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Tastic
 - T0 Spelunking: dive W7 Bizarrio (sim avg depth 57 from 1 (record 1), 56 new depths, ~2.90e+24 amber; next: Pebble Cove 39 new depths; stamina full, regen is wasted; stamina refills in ~42h)
-- Park AFK: W7 Coralcave Perimeter, switch in ~8h (208M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
+- T2 Refinery: use Refinery Throttle (daily, your call) [feeds salt lick: salts pay for Salt Lick levels]
+- T2 Super Talents: you have 2 points to spend (unspent on the save)
+- T3 Royal Guardian: corgan's low-attention plan, 4 check-ins a day (about 10.7M currency over 24h)
+    - Now: set the layout (list below)
+    - 3h later: collect, change 23 outposts
+    - 12h later: collect, change 29 outposts
+    - 24h later: collect
+- Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (208M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Bish
-- Park AFK: W7 Coralcave Perimeter, switch in ~8h (206M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
+- T2 Super Talents: you have 2 points to spend (unspent on the save)
+- T3 Coral Kid: buy Class EXP 5->6 (affordable from points above corgan's spiral reserve (442B kept); each moves claim points/EXP)
+- Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (206M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Tacular
 - T2 Compass: level Abomination Slayer XVII 3 -> 4 (+1.37% Laboratory EXP on Tastic, +0.28% Laboratory efficiency on Tachio, +0.18% Cooking efficiency on Tachio, costs 884M Moondust, you have 1.61B)
+- T2 Breeding: put Quenchie on the shiny fence (next level is +3% shiny speed for 24.1K EXP; Green Mushroom (26 on the fence) needs 611K for the same. After that: Crescent Spud (27.9K), Wode Board (28K))
+- T2 Super Talents: you have 3 points to spend (unspent on the save)
 - T2 Put 1 trap on Bunny (40h) for Bunny Brew 8 -> 9 (needs 622k more, one 40h box of 1 covers it)
 - T2 Put 1 trap on Honker (40h) for Goosey Glug 8 -> 9 (needs 960k more, one 40h box of 1 covers it)
 - T2 Put 7 traps on Tuttle (40h) for Turtle Tisane 12 -> 13 (needs 52.5M more, one 40h box of 7 covers it)
 - T2 Put 18 traps on Mousey (40h) for Bubonic Burp 12 -> 13 (needs 882M more, one 40h box of 18 covers it)
-- T2 Autistotle: switch EXP-only traps to critter traps (trapping 115 is past Royal Traps (48), EXP traps add no critters)
+- T2 Totle: switch EXP-only traps to critter traps (trapping 115 is past Royal Traps (48), EXP traps add no critters)
+- T3 Breeding: to push it, kill actively with Whale Wallop (about 2,400 active kills = 1 extra hour on the fence, eggs and spices (idleon.wiki). AFK and candy kills don't count)
 - T3 Traps for Poison Tincture 6 -> 7: 32.5k more shiny Froge (all 80 traps on it at 40h: 45 days; 20-min boxes: 9h (re-placed by hand))
 - T3 Traps on Dung Beat for bubble Premigreen 96 -> 97 (needs 25.4M, you hold 1.33M)
 - T3 Traps on Honker for Gargantuan Critta Pouch (anvil craft, not on your Slab yet) (needs 1.5M Honker (hold 39.8k))
-- Park AFK: W7 Coralcave Perimeter, switch in ~8h (212M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
+- Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (212M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Totle
-- Park AFK: W7 Coralcave Perimeter, switch in ~8h (203M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
+- T2 Research: spend 1 grid points (1 steps) (corgan grid order; level 52, 672K -> 858K exp/hr) [gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)]
+- T2 Super Talents: you have 7 points to spend (unspent on the save)
+- T3 Research: move 3 shapes/lenses (corgan +27.6% research exp/hr; level 52, 672K -> 858K exp/hr) [gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)]
+- Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (203M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Matic
-- Park AFK: W7 Coralcave Perimeter, switch in ~8h (199M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
+- T2 Refinery: use Refinery Throttle (daily, your call) [feeds salt lick: salts pay for Salt Lick levels]
+- T2 Super Talents: you have 2 points to spend (unspent on the save)
+- Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (199M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Naut
-- Park AFK: W7 Balloon Bay, switch in ~8h (144M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
+- T2 Super Talents: you have 1 point to spend (unspent on the save)
+- Park AFK: W7 Balloon Bay, good until Balloonfish is eclipsed, about 32h (144M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Topher
-- Park AFK: W7 Coralcave Perimeter, switch in ~8h (223M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
+- T2 Super Talents: you have 3 points to spend (unspent on the save)
+- Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (223M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Tachio
-- T3 Printer: raise sample size to the 90% cap (now 89.2%) (0.8 points short; sources at 0 on this character: Talent: Printer Sampling, Combined Item Sources: SAMPLE SIZE, Talent: Super Samples, Arcade: Sample Size) [feeds salt lick: print refinery monster drops (resample on Wind Walker)]
-- Park AFK: W7 Balloon Bay, switch in ~8h (297M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
+- T2 Super Talents: you have 3 points to spend (unspent on the save)
+- T3 Lab: Tachio needs time in the lab (Lab 61, gets souped up at 75)
+- Park AFK: W7 Balloon Bay, good until Balloonfish is eclipsed, about 16h (297M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)

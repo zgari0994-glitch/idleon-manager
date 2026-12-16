@@ -1,0 +1,357 @@
+"""Approved spec lines (T200, A: Zack "Approve", docs/spec-approved-T200.md). Section numbers below = that file.
+
+Called by model/brain.py after its adapters. Two jobs:
+  1. retire(): drops older lines an approved section replaces, so nothing shows twice or against the spec.
+  2. LINES: one function per section, built only from the save (model/data.py) and results/corgan/*.json.
+     A function that can't read its data raises; brain.py lists it as a read error, never a guess.
+Sections that still need a new scorer are in TODO and are named on the output.
+"""
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+RES = ROOT / 'results' / 'corgan'
+
+TODO = ['1 Library scorer', '2 Super Talents where-to-spend', '9 Worship sim on all 8 totems', '10 DNA + spice plan',
+        '11 Cooking push plan', '12 Lab chip picker', '16/17 shared spending order', '19 Gaming bits + palette scorer',
+        '20 wish ranking', '21 Slab shortest grinds', '22 land rank reset compare + bean trade lose/get/buy-after', '24 Summoning scorer',
+        '25 Beanstalk drop maps', '32 Sushi scorer', '38 Advice Fish scorer', '41 class tree scorers',
+        '42 outpost points', '43 Vault scorer', '45 card parks', '47 Storage sources', '51 new cogs', '8/15/39 earnable list + golden vine']
+
+
+def _res(name):
+    return json.load(open(RES / f'{name}.json'))
+
+
+def _data():
+    from model import data as D
+    return D.load()
+
+
+def _short(n):
+    from brain import short
+    return short(n)
+
+
+def _nice(s):
+    return str(s).replace('_', ' ').replace('|', ' ').strip()
+
+
+def _hrs(h):
+    if h < 1: return f"{max(1, round(h * 60))} min"
+    return f"{h:.1f}h" if h < 10 else (f"{h:.0f}h" if h < 72 else f"{h / 24:.0f} days")
+
+
+def retire(acts):
+    """Older lines replaced by an approved section."""
+    out = []
+    for a in acts:
+        s, t = a['system'], a['text']
+        if s == 'Cogs' and 'conexp' not in t: continue                     # 51: only the Construction lock's goal (corgan default)
+        if s == 'Sneaking': continue                                       # 23: no twin placement
+        if s == 'Refinery': continue                                       # 3: one line per salt, built below
+        if s == 'God Rank': continue                                       # 17: waits for the one-plan compare
+        if s == 'Emperor': continue                                        # 26: "X of N" every day, built below
+        if s == 'Beanstalk': continue                                      # 25: full missing list, built below
+        if s == 'Gaming' and re.search(r'harvest|log|shovel|snail|squirrel', t, re.I): continue   # 19
+        if s == 'Minehead' and re.search(r'tries|try', t, re.I): continue   # 33: tries only when win chance > 0
+        if s == 'Farming' and 'trade crops for beans' in t: continue        # 22 / T141: hidden until lose/get/buy-after is computed
+        if s == 'Royal Guardian': continue                                 # 42: low-attention plan, built below
+        if s == 'Printer' and a['who'] == 'Tachio': continue               # T189: no sample-size line for Tachio
+        a = dict(a)
+        for k in ('text', 'why'):                                          # nicknames only
+            for fn, nk in NICKS().items(): a[k] = (a.get(k) or '').replace(fn, nk)
+        if s == 'Cogs': a['text'], a['why'] = cog_text(a)
+        if s == 'Research': a['who'] = 'Totle'                             # 27
+        if s in ('Sailing',): a['who'] = 'Ticles'                          # 18
+        if s in ('Minehead', 'Glimbo'): a['who'] = 'Ticles'                # 33, 34
+        if s == 'Coral Kid': a['who'] = 'Bish'                             # 17
+        if s == 'Spelunking': a['who'] = 'Tastic'                          # 29
+        out.append(a)
+    return out
+
+
+def NICKS():
+    from brain import FULL
+    return FULL
+
+
+def cog_text(a):
+    n = re.search(r'\((\d+) moves\)', a['text']); g = re.search(r'\+([\d.]+)% conexp', a['why']); b = re.search(r'build (-?[\d.]+)%', a['why'])
+    return (f"Cogs: rearrange the board for construction EXP ({n.group(1)} moves)" if n else a['text'],
+            (f"+{float(g.group(1)):.0f}% construction EXP" + (f", build speed drops {abs(float(b.group(1))):.0f}%" if b and float(b.group(1)) < 0 else '')) if g else a['why'])
+
+
+# ---------------- sections ----------------
+
+def super_talents(act, full):                                              # 2
+    D = _data(); out = []
+    for c in D.characters:
+        n = c.get('superTalentLeftToSpend')
+        if n: out.append(act(full.get(c['name'], c['name']), 'Super Talents',
+                             f"Super Talents: you have {n} point{'s' if n != 1 else ''} to spend", 'unspent on the save', 2, 0, 'save', D_utc()))
+    return out
+
+
+def refinery(act, full):                                                   # 3
+    d = _res('refinery'); items, dry = [], []
+    for r in d.get('salts') or []:
+        if not r.get('unlocked'): continue
+        nm = _nice(r['salt'])
+        if r.get('action') == 'rank up':
+            items.append(f"{nm}: " + (f"full, rank it up ({r['rank']} to {r['rank'] + 1})" if r.get('rank_up_ready') else 'let it fill, then rank up'))
+        elif r.get('action') == 'hold':
+            items.append(f"{nm}: " + ('keep collecting, ' + (f"{_nice(r['limited_by']['name'])} has to catch up first" if r.get('limited_by') else 'not safe to rank yet')
+                                      if r['rank'] >= r['max_safe_rank'] else 'let it fill, then rank up'))
+        else:
+            items.append(f"{nm}: keep collecting, it's ranked ahead of what feeds it")
+        h = r.get('hours_until_dry')
+        if isinstance(h, (int, float)) and h < 24: dry.append(f"{nm} runs out of {_nice(r.get('first_dry_mat'))} in {_hrs(h)}")
+    out = [act('Global', 'Refinery', 'Refinery: what to do with each salt', '; '.join(dry) or 'no salt runs dry in the next day', 0, 0,
+               'refinery.json', d['save_utc'], items=items)]
+    for who in ('Tastic', 'Matic'):
+        out.append(act(who, 'Refinery', 'Refinery: use Refinery Throttle', 'daily, your call', 2, 0, 'refinery.json', d['save_utc']))
+    return out
+
+
+CANDY_OK = lambda w: w < 7                                                 # 4: candy can't be used in W7 (Zack T200)
+
+
+def death_note(act, full):                                                 # 4
+    d, afk = _res('deathnote'), _res('afk')
+    rows = [(w['world'] if isinstance(w.get('world'), int) else i + 1, r) for i, w in enumerate(d['worlds']) for r in w['rows'] if not r['eclipsed']]
+    best = {}
+    for c in afk['characters']:
+        for m in c['maps']:
+            if (m.get('survivability') or 0) < 100 or m.get('partial') or not m.get('kill_credit'): continue
+            rate = m['kill_credit'] / m['claim_hours']
+            if rate > best.get(m['mapIdx'], (0,))[0]: best[m['mapIdx']] = (rate, full.get(c['name'], c['name']), m['map'], m['world'])
+    timed = []
+    for w, r in rows:
+        b = best.get(r['map_idx'])
+        if b: timed.append((r['kills_to_eclipse'] / b[0], r, b))
+    timed.sort(key=lambda x: x[0])
+    items = []
+    for h, r, (rate, who, mp, w) in timed[:5]:
+        s = f"{r['name']} (W{w} {mp}): {who}, {_hrs(h)}, {_short(r['kills_to_eclipse'])} kills left"
+        if CANDY_OK(w) and h <= 4: s += f", or {max(1, -(-h // 1)):.0f} one-hour candies"
+        items.append(s)
+    if not rows: return []
+    no = len(rows) - len(timed)
+    return [act('Global', 'Death Note', f"Death Note: {len(items)} of {len(rows)} eclipses left, quickest first",
+                "corgan's AFK kill credit, not yet checked against a real claim" + (f"; {no} have no safe AFK map yet" if no else ''), 3, 0,
+                'deathnote.json', d['save_utc'], items=items)]
+
+
+def prayers(act, full):                                                    # 5
+    p = [x for x in _data().get('account.prayers') if (x.get('level') or 0) < (x.get('maxLevel') or 0)]
+    return [act('Global', 'Prayers', 'Prayers: ' + ', '.join(_nice(x['name']) for x in p) + ' can go higher', 'new max level or new prayer', 2, 0, 'save', D_utc())] if p else []
+
+
+def armor(act, full):                                                      # 7
+    s = _data().get('account.armorSmithy.sets'); s = list(s.values()) if isinstance(s, dict) else s
+    miss = [x for x in s if not x.get('unlocked')]
+    return [act('Global', 'Armor Smithy', 'Armor Smithy: finish the ' + ', '.join(_nice(x['setName']).replace(' SET', '').title() for x in miss) + ' set',
+                'reminder: ' + '; '.join(_nice(x['description']) for x in miss), 3, 0, 'save', D_utc())] if miss else []
+
+
+def breeding(act, full):                                                   # 10
+    u = _res('upgrades'); s = u['systems']['breeding']
+    rows = [r for r in s['rows'] if r.get('cost_currency') == 'shiny EXP' and 'Faster Shiny' in (r.get('effect') or '')
+            and r['level'] < r['max_level'] and r.get('cost')]
+    if not rows: return []
+    def per(r): return float(re.match(r'([\d.]+) per level', r['effect']).group(1))
+    rows.sort(key=lambda r: r['cost'] / per(r))
+    out, b = [], rows[0]
+    on = max((r for r in s['rows'] if r.get('cost_currency') == 'shiny EXP'), key=lambda r: r.get('on_fence') or 0)
+    if not b.get('on_fence'):
+        why = f"next level is +{per(b):g}% shiny speed for {_short(b['cost'])} EXP"
+        if on.get('on_fence') and on.get('cost'):
+            why += f"; {on['name']} ({on['on_fence']} on the fence) needs {_short(on['cost'])}" + (' for the same' if 'Faster Shiny' in on['effect'] and per(on) == per(b) else '')
+        if rows[1:3]: why += '. After that: ' + ', '.join(f"{r['name']} ({_short(r['cost'])})" for r in rows[1:3])
+        out.append(act('Tacular', 'Breeding', f"Breeding: put {b['name']} on the shiny fence", why, 2, 0, 'upgrades.json:breeding', u['save_utc']))
+    t = [x for c in _data().characters if full.get(c['name']) == 'Totle' for x in _talents(c) if 'ENHANCEMENT_ECLIPSE' in (x.get('name') or '')]
+    if t and (t[0].get('level') or 0) >= 150:
+        out.append(act('Tacular', 'Breeding', 'Breeding: to push it, kill actively with Whale Wallop',
+                       'about 2,400 active kills = 1 extra hour on the fence, eggs and spices (idleon.wiki). AFK and candy kills don\'t count', 3, 5, 'save', D_utc()))
+    return out
+
+
+def _talents(o):
+    if isinstance(o, dict):
+        if 'talentId' in o: yield o
+        for v in o.values(): yield from _talents(v)
+    elif isinstance(o, list):
+        for v in o: yield from _talents(v)
+
+
+def lab(act, full):                                                        # 12 (souped-up part; chips need the picker)
+    p = [x for x in _data().get('account.lab.playersCords') if not x.get('soupedUp')]
+    D = _data(); lv = {c['name']: (c.get('skillsInfo', {}).get('laboratory') or {}).get('level') for c in D.characters}
+    return [act(full.get(x['playerName'], x['playerName']), 'Lab', f"Lab: {full.get(x['playerName'], x['playerName'])} needs time in the lab",
+                f"Lab {lv.get(x['playerName'])}, gets souped up at 75", 3, 0, 'save', D_utc()) for x in p]
+
+
+def rift(act, full):                                                       # 13
+    r = _data().get('account.rift'); i = r['currentRift']
+    if i >= len(r['list']): return []
+    t = _nice(r['list'][i]['task'])
+    if 'CANNOT PROGRESS' in t.upper(): return []
+    return [act('Global', 'Rift', f"Rift {i + 1}: {t}", f"progress {r.get('currentProgress')}", 3, 0, 'save', D_utc())]
+
+
+def tome(act, full):                                                       # 14
+    T = _data().get('account.tome'); pts = T['totalPoints']; up = sorted(t for t in T['tops'] if t and t > pts)
+    u = _res('upgrades'); L = u['systems']['tome'].get('tome_lines') or []
+    near = []
+    for r in L:
+        q, nq = r.get('qty'), r.get('next_step_qty')
+        if isinstance(q, (int, float)) and isinstance(nq, (int, float)) and nq > q > 0 and not r.get('lower_is_better'): near.append((q / nq, r, q, nq))
+    near.sort(key=lambda x: -x[0])
+    items = [f"{_nice(r['name'])}: {_short(q)} of {_short(nq)}" for _, r, q, nq in near[:5]]
+    return [act('Global', 'Tome', f"Tome: {pts:,.0f} points" + (f", {up[0] - pts:,.0f} to the next bracket" if up else ''),
+                'closest to their next step' if items else 'next steps not readable this pull', 3, 9, 'upgrades.json:tome', u['save_utc'], items=items)]
+
+
+def opals(act, full):                                                      # 20
+    d = _res('opal'); r = [x for x in d['optimizer']['rows'] if x['optimized'] > x['current']]
+    if not r: return []
+    r.sort(key=lambda x: x['current'] - x['optimized']); nm = {v['idx']: v['name'] for v in d['overview'].get('villagers') or d['villagers']}
+    b = r[0]
+    return [act('Global', 'The Hole', f"The Hole: next 10 opals go to {nm[b['idx']]}", f"has {b['current']}, corgan's best split is {b['optimized']}", 2, 1, 'opal.json', d['save_utc'])]
+
+
+def monuments(act, full):                                                  # 20
+    d = _res('monument'); out = []
+    for m in d['characters'][0]['monuments']:
+        c = m['charge']
+        if c['seconds'] >= c['maxLinear']:
+            out.append(act('Global', 'The Hole', f"The Hole: fight the {m['name']} monument", f"its bonus has peaked ({c['multi']:.0f}x)", 0, 2, 'monument.json', d['save_utc']))
+    return out
+
+
+def beanstalk(act, full):                                                  # 25
+    u = _res('upgrades'); tiers = [10_000, 100_000, 1_000_000]; items = []
+    for r in u['systems']['beanstalk']['rows']:
+        left = tiers[r['level']:]
+        items.append(f"{_nice(r['name'])} ({r['effect']}): " + ' + '.join(_short(x) for x in left) + (f" = {_short(sum(left))}" if len(left) > 1 else ''))
+    return [act('Global', 'Beanstalk', f"Beanstalk: {len(items)} golden foods still need deposits", 'amount left for each tier', 3, 0, 'upgrades.json:beanstalk', u['save_utc'], items=items)] if items else []
+
+
+def emperor(act, full):                                                    # 26
+    s = _res('upgrades'); e = s['systems']['emperor']; n, m = e.get('attempts') or 0, e.get('max_attempts')
+    return [act('Cat', 'Emperor', f"Emperor: {n} of {m} fights banked", 'at the cap, new ones are lost' if m and n >= m else '', 0 if m and n >= m else 2, -1, 'upgrades.json:emperor', s['save_utc'])]
+
+
+def button(act, full):                                                     # 28
+    b = _data().get('account.button'); t = b['currentTask']; ds = {x['pressNumber']: x['description'] for x in b['taskSequence']}
+    return [act('Global', 'The Button', f"The Button: {_nice(ds.get(t['pressNumber'], 'current task'))}",
+                'done, go press it' if t.get('isReady') else f"you have {_short(t['progress'])}", 0 if t.get('isReady') else 3, 8, 'save', D_utc())]
+
+
+def menagerie(act, full):                                                  # 30
+    m = _data().get('account.menagerie'); vis = [x for x in m['missions'] if x.get('visible')]
+    out = []
+    ready = [x for x in vis if x.get('canClaim')]
+    if ready: out.append(act('Global', 'Menagerie', 'Menagerie: claim ' + ', '.join(_nice(x['name']) for x in ready), 'mission done', 0, 0, 'save', D_utc()))
+    o = sorted((x for x in vis if not x.get('canClaim') and x.get('requirement')), key=lambda x: -(x['progress'] / x['requirement']))[:5]
+    if o: out.append(act('Global', 'Menagerie', 'Menagerie: closest shell missions', 'closest by percent done, not by time', 3, 1, 'save', D_utc(),
+                         items=[f"{_nice(x['name'])}: {_short(x['progress'])} of {_short(x['requirement'])}" for x in o]))
+    return out
+
+
+def dancing_coral(act, full):                                              # 31
+    D = _data(); n = next((x for x in D.get('account.coralReef.dancingCoral') if not x.get('unlocked')), None)
+    if not n: return []
+    have = next((i.get('amount') for i in D.get('account.storage.list') if i.get('name') == n['coralName']), 0)
+    return [act('Global', 'Coral Reef', f"Coral Reef: next Dancing Coral is {_nice(n['description'])}", f"{_short(have)} of {_short(n['cost'])} {_nice(n['coralName'])}", 3, 2, 'save', D_utc())]
+
+
+def royal(act, full):                                                      # 42: corgan's low-attention plan (A: Zack T200)
+    d = _res('royal'); g = (d.get('goals') or {}).get('low-attention') or {}
+    if not g.get('available'): return []
+    R = _data().get('account.royalGuardian'); names = {o['mapIndex']: o['name'] for o in R['outposts']}
+    units = R['outpostStats']['unitNames']; out = []
+    def steps(actions):
+        by = {}
+        for x in actions: by.setdefault(x.get('mapIdx'), []).append(x)
+        L = []
+        for mi, xs in by.items():
+            prof, bits = {}, []
+            for x in xs:
+                if x['kind'] == 'profession': prof[units[x['type']]] = prof.get(units[x['type']], 0) + 1
+                elif x['kind'] == 'connection':
+                    e = x.get('endpoint') or {}
+                    bits.append(f"connect to {names.get(e.get('id'), 'map ' + str(e.get('id')))}" if e.get('kind') == 'map' else f"connect to resource node {e.get('id')}")
+                else: bits.append(_nice(x['kind']))
+            L.append(f"{names.get(mi, 'map ' + str(mi))}: " + ', '.join([f"{n} {u}{'s' if n != 1 else ''}" for u, n in prof.items()] + bits))
+        return L
+    first = [x for x in g['timelineActions'] if x['kind'] == 'layout-change']
+    t = sorted({round(x['timeHours'], 1) for x in g['timelineActions'] if x['kind'] in ('check-in', 'collect', 'layout-change')})
+    m = g.get('metrics') or {}; now = steps(first[0]['actions']) if first else []
+    items = [('Now' if h == 0 else f"{h:g}h later") + ': ' + ('collect' if h else 'set the layout (list below)')
+             + (f", change {len(steps(x['actions']))} outposts" if h and (x := next((y for y in first if round(y['timeHours'], 1) == h), None)) else '') for h in t]
+    return [act('Tastic', 'Royal Guardian', f"Royal Guardian: corgan's low-attention plan, {m.get('checkIns', len(t))} check-ins a day",
+                f"about {_short(m.get('currencyCollected'))} currency over {g['elapsedHours']}h", 3, 0, 'royal.json', d['save_utc'], items=items,
+                more=[('Now' if round(x['timeHours'], 1) == 0 else f"{round(x['timeHours'], 1):g}h later") + ', ' + l for x in first for l in steps(x['actions'])], more_title='Every layout change, outpost by outpost')]
+
+
+def achievements(act, full):                                               # 48 (list only; "easiest" has no data source yet)
+    return []
+
+
+_UTC = None
+
+
+def D_utc():
+    global _UTC
+    if _UTC is None:
+        from brain import latest_save
+        _UTC = latest_save()[1]
+    return _UTC
+
+
+LINES = [super_talents, refinery, death_note, prayers, armor, breeding, lab, rift, tome, opals, monuments, beanstalk, emperor,
+         button, menagerie, dancing_coral, royal]
+
+
+def group_global(actions):
+    """49: one line per system on Global. Order kept from the brain; a system with several lines becomes one entry with a list."""
+    by, order = {}, []
+    for a in actions:
+        if a['system'] not in by: by[a['system']] = []; order.append(a['system'])
+        by[a['system']].append(a)
+    out = []
+    for s in order:
+        L = by[s]
+        if len(L) == 1: out.append(L[0]); continue
+        strip = lambda t: (t[len(s) + 1:].strip() if t.startswith(s + ':') else t)
+        items = []
+        for a in L:
+            t = strip(a['text']); items.append((t[:1].upper() + t[1:] + (f" ({a['why']})" if a.get('why') else '')))
+            items += ['  ' + i for i in a.get('items') or []]
+        out.append(dict(L[0], text=f"{s}: {len(L)} things to do", why='', items=items))
+    return out
+
+
+def good_until(parks, full):
+    """50: a park ends with the time its target finishes. Today's readable target = an eclipse on that map."""
+    d, afk = _res('deathnote'), _res('afk')
+    left = {r['map_idx']: r for w in d['worlds'] for r in w['rows'] if not r['eclipsed']}
+    for c in afk['characters']:
+        p = parks.get(full.get(c['name'], c['name']))
+        if not p: continue
+        m = next((m for m in c['maps'] if p['text'].endswith(f"W{m['world']} {m['map']}")), None)
+        r = left.get(m['mapIdx']) if m else None
+        p['good_until'] = (f"good until {r['name']} is eclipsed, about {_hrs(r['kills_to_eclipse'] / (m['kill_credit'] / m['claim_hours']))}"
+                           if r and m.get('kill_credit') else 'nothing finishes here, stay parked')
+
+
+def build(acts, act, full):
+    """-> (acts after retire + new lines, missing list). One crashed section never takes down the rest."""
+    out, missing = retire(acts), []
+    for f in LINES:
+        try: out += f(act, full)
+        except Exception as e: missing.append(f"ERROR spec {f.__name__}: {type(e).__name__} {e}")
+    return out, missing + [f"spec {t}" for t in TODO]

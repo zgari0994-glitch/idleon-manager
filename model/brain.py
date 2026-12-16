@@ -992,6 +992,11 @@ def build():
             a2, m2 = f(latest_utc); acts += a2; missing += m2
         except Exception as e:
             missing.append(f"ERROR {f.__name__.removeprefix('adapt_')}: {e}")
+    try:                                              # T200: approved spec lines (docs/spec-approved-T200.md)
+        import brain_spec
+        acts, m3 = brain_spec.build(acts, act, FULL); missing += m3
+    except Exception as e:
+        missing.append(f"ERROR spec lines: {e}")
     links, how, lev = graph(), howto(), open_levers()
     ch_info = chain(top, links, how, lev)
     inh = inherited(need, links)
@@ -1013,9 +1018,12 @@ def build():
     acts.sort(key=lambda a: (a['tier'], -a['need'], not a.get('chain'), a['system'], a['rank']))
     goal_info = goal_gaps(goals, acts)
     parks = park(latest_utc, ch_info, links)
+    try: brain_spec.good_until(parks, FULL)            # spec 50
+    except Exception as e: missing.append(f"ERROR spec good_until: {e}")
     cards = {}
     for nick in ['Global'] + ORDER:
         cards[nick] = {'actions': [a for a in acts if a['who'] == nick], 'park': parks.get(nick)}
+    cards['Global']['actions'] = brain_spec.group_global(cards['Global']['actions'])   # spec 49
     bc = next((p.get('before_claim') for p in parks.values() if p.get('before_claim')), None)
     if bc: cards['Global']['before_claim'] = bc
     return {'snapshot': snap, 'latest_utc': latest_utc, 'main_goal': top, 'chain': ch_info,
@@ -1052,10 +1060,11 @@ def md(b, only=None):
             if a.get('failed_on'): ag += f" [optimizer failed on {a['failed_on']}]"
             sv = f" [{a['serves']}]" if a.get('serves') else ''
             out.append(f"- T{a['tier']} {a['text']} ({a['why']}){sv}{ag}")
+            for it in a.get('items') or []: out.append(f"    - {it}")
         for x in c.get('before_claim') or []: out.append(f"- Before claiming AFK (all): {x}")
         p = c.get('park')
         if p:
-            out.append(f"- {p['text']}, switch in ~{p.get('switch_hours')}h ({p['why']})")
+            out.append(f"- {p['text']}, {p.get('good_until') or ''} ({p['why']})")
         out.append('')
     return '\n'.join(out)
 

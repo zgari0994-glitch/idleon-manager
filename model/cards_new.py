@@ -33,8 +33,13 @@ def line(a):
     text = text[:1].upper() + text[1:]
     age = ''  # T131: old-save tag once per card header
     goal = '<span class="goal">your goal</span>' if a.get('tier') == 1 and a.get('goal') else ''
+    sub = ''  # T200: list lines (Death Note 5 of N, salts, Tome, grouped Global systems) + a folded longer list
+    if a.get('items'):
+        sub = '<ul class="it">' + ''.join(f'<li{" class=in" if str(x).startswith("  ") else ""}>{E(plain(str(x).strip()))}</li>' for x in a['items']) + '</ul>'
+    if a.get('more'):
+        sub += f'<details><summary>{E(a.get("more_title") or "More")}</summary><ul class="it">' + ''.join(f'<li>{E(plain(x))}</li>' for x in a['more']) + '</ul></details>'
     return (f'<li><div class="t"><span class="sys">{E(sysname)}</span>{E(plain(text))}{goal}</div>'
-            f'<div class="why">{E(plain(a.get("why") or ""))} {age}</div></li>')
+            f'<div class="why">{E(plain(a.get("why") or ""))} {age}</div>{sub}</li>')
 
 
 def oldtag(items):
@@ -52,7 +57,7 @@ def card(nick, c, n):
     before = ''.join(f'<li class="pre"><div class="t">Before claiming AFK</div><div class="why">{E(x)}</div></li>' for x in bc)
     park = ''
     if p:
-        sw = ', overnight'  # T131: claim_hours is the sim's claim length, not a switch estimate
+        sw = f", {p['good_until']}" if p.get('good_until') else ''  # spec 50
         park = f'<div class="park"><b>{E(p["text"])}{E(sw)}</b><div class="why">{E(plain(p.get("why") or ""))}</div></div>'
     else:
         park = '<div class="park none">No park pick in this save.</div>'
@@ -104,6 +109,7 @@ ol{margin:0;padding-left:20px}li{margin:0 0 8px}.t{font-weight:600}
 .sys{display:inline-block;font-size:11px;font-weight:normal;color:#bbb;background:#2a2a2a;border-radius:4px;padding:0 5px;margin-right:6px}
 .why{color:#aaa;font-size:13px}.age{color:#c96;font-size:12px}.goal{color:#6c6;font-size:12px;margin-left:6px}
 .pre .t{color:#fc6}.park{margin-top:6px;padding:8px;background:#16263a;border-radius:8px}.none{color:#888}
+.it{margin:4px 0;padding-left:18px;font-size:13px;color:#ccc}.it li{margin:0 0 3px}.it .in{margin-left:14px;color:#aaa}summary{color:#9cf;font-size:13px}
 .plan p,.plan ul{margin:4px 0}.src{color:#777;font-size:12px}.sub{color:#aaa;font-size:13px}
 """
 
@@ -116,11 +122,11 @@ def render(b):
     except Exception:
         age = 'age unknown'
     cards = b.get('cards') or {}
-    nav = ''.join(f'<a href="#{n}">{n}</a>' for n in ORDER + ['Global', 'Plan'] if n in cards or n == 'Plan')
+    nav = ''.join(f'<a href="#{n}">{n}</a>' for n in ['Global'] + ORDER + ['Plan'] if n in cards or n == 'Plan')
     parts = [card(n, cards[n], i + 1) for i, n in enumerate(ORDER) if n in cards]
     g = cards.get('Global')
     if g:  # T131: all stamp lines over the 0.1% bar as one line, cheapest first
-        st = [a for a in g['actions'] if a.get('system') == 'Stamps']
+        st = [a for a in g['actions'] if a.get('system') == 'Stamps' and not a.get('items')]   # grouped by spec 49 in the brain
         if len(st) > 1:
             def cst(a):
                 m = re.search(r'costs ([\d.]+(?:e[+-]?\d+)?)\s*(QQQ|QQ|Q|T|B|M|K)?\b', a.get('why') or '')
@@ -131,7 +137,7 @@ def render(b):
             i = g['actions'].index(min(st, key=lambda a: g['actions'].index(a)))
             g = dict(g, actions=[x for x in g['actions'] if x not in st]); g['actions'].insert(i, one)
     if g:
-        parts.append(f'<section class="card" id="Global"><h2>Global<span class="cnt">{len(g["actions"])} to do, any character</span></h2>'
+        parts.insert(0, f'<section class="card" id="Global"><h2>Global<span class="cnt">{len(g["actions"])} to do, any character</span></h2>'
                      f'{oldtag(g["actions"])}<ol>{"".join(line(a) for a in g["actions"])}'
                      + ''.join(f'<li class="pre"><div class="t">Before claiming AFK (all)</div><div class="why">{E(x)}</div></li>' for x in g.get('before_claim') or [])
                      + '</ol></section>')

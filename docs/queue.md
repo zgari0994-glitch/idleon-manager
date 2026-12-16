@@ -3,11 +3,14 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 200, 2026-12-15. Latest save 20261214T0007 (live). No pull. No code changed. (T199 = W3 Library draft in chat, never pushed; text below.)
-- ONE-TIME ask from Zack (T200), NOT a process or rule change: the rest of the review drafted at once, he approves in one go, then we build through it. Tonight, with the usage he has left.
-- Done: full draft of every system left, lock format, on save 20261214T0007 = docs/spec-remaining-draft.md. NOT approved until Zack says so in chat. Four questions at its top (Q1-Q4).
-- Next, once approved: merge it plus the 12 locked-but-unmerged systems into Spec.md word for word (texts: Spec-W2-wip.md, decisions.md, older handoffs via git log -p docs/queue.md; Construction = decisions.md T200), then build.
-- Still waiting on Zack (in game): Islands trash per Garbage Pile, whether Rando Island bosses drop piles, trash/day (T177/T188). Does not block the draft.
+Thread 200, 2026-12-16. Latest save 20261214T0007 (live). No pull run.
+- APPROVED (A: Zack T200 "Approve"): every remaining spec section, in one go. Exact text: docs/spec-approved-T200.md (same text: Project doc claude/Spec-Approved-T200.md). Evidence: docs/spec-remaining-draft.md; where wording differs the approved file wins. Older locks: Project docs claude/Spec.md + claude/Spec-W2-wip.md, docs/spec-locks-from-handoffs.md (Dungeons, Printer, Refinery line 5, Atoms, Equinox), docs/decisions.md T200 (Construction).
+- BUILT batch 1 (model/brain_spec.py, called by model/brain.py; model/cards_new.py renders lists, Global first): sections 2 (count), 3, 4, 5, 7, 10 (fence + Whale Wallop), 12 (souped-up line only), 13, 14, 18, 20 (opals, monuments), 23 (twin lines removed), 25 (missing list), 26, 27, 28, 30, 31 (Dancing Coral), 33, 42 (low-attention plan), 49, 50 (eclipse targets), 52 (docs/gaps.md), 53 (docs/release-notes.md). Ladle hold lifted. Goal sailing_boats_400_600 turned on by Zack.
+- NOT BUILT, next in this order: brain_spec.TODO list (each needs a scorer or sim run). Start with 1 Library scorer (swap test on corgan's engine, runner repo), then 12 chip picker the same way, then 19 Gaming bits from Toolbox getBitsMulti, 32, 43, 38, 41, 24, 42 outpost points (corgan planOutpostPointSpending), 16/17 shared spending order, rest of TODO. Older W1/W2 locks (Stamps, Forge, Bubbles block etc.) also still need building.
+- Checks owed: Death Note times vs one real claim; God Rank corgan 16 vs Toolbox 6; Lamp reset option (docs/gaps.md).
+- Dec 13 patch: needs a Toolbox version that supports it, then a fresh pull (docs/release-notes.md).
+- Old cards page stays until Zack reviews the new cards.
+- Still waiting on Zack (in game): Islands trash numbers (T177/T188).
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.
