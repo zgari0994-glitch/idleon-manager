@@ -2,7 +2,7 @@
 Main goal: Spelunking (its next 4 caves unlock things other systems are waiting on (Teal Summoning, +30 meal levels, Ethereal Sigils))
 Active goals: sailing_boats_400_600
 - goal sailing_boats_400_600: 2 sailing lines first (2 moved up); efficiency gap: 3 higher-ranked lines pushed back, biggest Ticles: Glimbo: trade Char Coral for Monster Tax x6 (need 0); % cost not computed (target is not an optimizer input)
-Not read yet (adapters to build): statengine (on demand), killroy (run results shape unseen), cooking yellow points (goal pick = Zack), spec 1 Library scorer, spec 2 Super Talents where-to-spend, spec 9 Worship sim on all 8 totems, spec 10 DNA + spice plan, spec 11 Cooking push plan, spec 12 Lab chip picker, spec 16/17 shared spending order, spec 19 Gaming bits + palette scorer, spec 20 wish ranking, spec 21 Slab shortest grinds, spec 22 land rank reset compare + bean trade lose/get/buy-after, spec 24 Summoning scorer, spec 25 Beanstalk drop maps, spec 32 Sushi scorer, spec 38 Advice Fish scorer, spec 41 class tree scorers, spec 42 outpost points, spec 43 Vault scorer, spec 45 card parks, spec 47 Storage sources, spec 51 new cogs, spec 8/15/39 earnable list + golden vine
+Not read yet (adapters to build): statengine (on demand), killroy (run results shape unseen), cooking yellow points (goal pick = Zack), spec 2 Super Talents where-to-spend, spec 9 Worship sim on all 8 totems, spec 10 DNA + spice plan, spec 11 Cooking push plan, spec 12 skilling chips + rotation + jewels, spec 16/17 shared spending order, spec 19 Gaming bits + palette scorer, spec 20 wish ranking, spec 21 Slab shortest grinds, spec 22 land rank reset compare + bean trade lose/get/buy-after, spec 24 Summoning scorer, spec 25 Beanstalk drop maps, spec 32 Sushi scorer, spec 38 Advice Fish scorer, spec 41 class tree scorers, spec 42 outpost points, spec 43 Vault scorer, spec 45 card parks, spec 47 Storage sources, spec 51 new cogs, spec 8/15/39 earnable list + golden vine
 
 ## Main-goal chain: Spelunking
 - how: All characters on the final cavern (after the Pit of Pages fix) [Pulse 2026-11-01 7EkdEAkWYng 00:05:39]
@@ -79,11 +79,23 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
 ## Zemo
 - T2 Grimoire: level Superior Crop Research 74 -> 75 (+0.61% coins on Zemo, +0.13% damage on Tachio, costs 27.3B Femur bones, you have 1.06T)
 - T2 Super Talents: you have 2 points to spend (unspent on the save)
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 30 talents can't be scored)
+    - #11 'str'ess Tested Garb, book to 339: +23.4% coins, takes 183 points
+    - #12 Carry A Big Stick, book to 339: +22.2% kills, takes 115 points
+    - #38 Strength In Numbers, book to 339: +5.83% damage, takes 109 points
+    - #40 Power Strike, book to 339: +5.56% kills, takes 118 points
+    - #41 Whirl, book to 339: +5.56% kills, takes 158 points
 - Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (352M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Cat
 - T2 Emperor: 10 of 11 fights banked () [feeds compass: Emperor dust bonus]
 - T2 Super Talents: you have 1 point to spend (unspent on the save)
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 40 talents can't be scored)
+    - #9 Power Overwhelming, book to 339: +33.3% damage, takes 161 points
+    - #20 Unt'wis'ted Robes, book to 339: +12% damage (other preset), takes 95 points
+    - #25 Knowledge Is Power, book to 339: +9.51% damage, takes 111 points
+    - #48 Individuality, book to 339: +3.26% damage (other preset), takes 163 points
+    - #51 Virile Vials, book to 339: +1.64% damage, takes 213 points
 - Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (2.78B credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Ticles
@@ -92,12 +104,24 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
 - T2 Glimbo: trade Char Coral for Monster Tax x6 (220 owned covers 6 trades (next 18))
 - T2 Minehead: buy Base Damage II to 32, Golden Tiles to 2, Big Hit Combos to 5, Mega Damage I to 49, Extra Lives to 2 (corgan path: avg damage 24K -> 50.4K vs Clownhead 154K HP, win 0.0% -> 0.0%; uses 31.5K of 31.9K)
 - T2 Super Talents: you have 1 point to spend (unspent on the save)
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 20 talents can't be scored)
+    - #5 High Polymer Limbs, book to 339: +37% damage, takes 178 points
+    - #33 Magic Shortbow, book to 339: +8% kills, takes 160 points
+    - #37 Kung Fu Kick, book to 339: +6.22% kills, takes 137 points
+    - #49 Have Another!, book to 339: +2.67% kills, takes 174 points
+    - #50 Speedna, book to 339: +1.78% kills, takes 168 points
 - Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (202M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Tastic
 - T0 Spelunking: dive W7 Bizarrio (sim avg depth 57 from 1 (record 1), 56 new depths, ~2.90e+24 amber; next: Pebble Cove 39 new depths; stamina full, regen is wasted; stamina refills in ~42h)
 - T2 Refinery: use Refinery Throttle (daily, your call) [feeds salt lick: salts pay for Salt Lick levels]
 - T2 Super Talents: you have 2 points to spend (unspent on the save)
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored)
+    - #1 Spelunking Specialty, book to 339: +82.2% Spelunking EXP (other preset), takes 239 points
+    - #3 Pit O' Pages, book to 339: +62.3% Spelunking efficiency (other preset), takes 239 points
+    - #17 'str'ess Tested Garb, book to 339: +15.3% coins, takes 116 points
+    - #21 Carry A Big Stick, book to 339: +12% damage, takes 72 points
+    - #36 Strength In Numbers, book to 339: +6.93% damage, takes 112 points
 - T3 Royal Guardian: corgan's low-attention plan, 4 check-ins a day (about 10.7M currency over 24h)
     - Now: set the layout (list below)
     - 3h later: collect, change 23 outposts
@@ -108,6 +132,12 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
 ## Bish
 - T2 Super Talents: you have 2 points to spend (unspent on the save)
 - T3 Coral Kid: buy Class EXP 5->6 (affordable from points above corgan's spiral reserve (442B kept); each moves claim points/EXP)
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored)
+    - #6 Power Overwhelming, book to 339: +33.3% kills, takes 134 points
+    - #7 Knowledge Is Power, book to 339: +33.3% kills (other preset), takes 95 points
+    - #8 Unt'wis'ted Robes, book to 339: +33.3% kills (other preset), takes 105 points
+    - #52 Symbols Of Beyond ~p, book to 339: +1.29% damage (other preset), takes 65 points
+    - #53 Gilded Sword, book to 339: +1.27% damage, takes 138 points
 - Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (206M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Tacular
@@ -120,6 +150,12 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
 - T2 Put 18 traps on Mousey (40h) for Bubonic Burp 12 -> 13 (needs 882M more, one 40h box of 18 covers it)
 - T2 Totle: switch EXP-only traps to critter traps (trapping 115 is past Royal Traps (48), EXP traps add no critters)
 - T3 Breeding: to push it, kill actively with Whale Wallop (about 2,400 active kills = 1 extra hour on the fence, eggs and spices (idleon.wiki). AFK and candy kills don't count)
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 34 talents can't be scored)
+    - #14 High Polymer Limbs, book to 339: +18.8% kills, takes 99 points
+    - #22 Garb Of Un'agi'ng Quality, book to 339: +11.6% damage (other preset), takes 101 points
+    - #42 Bear Trap, book to 339: +5.52% kills, takes 127 points
+    - #43 Nacho Party, book to 339: +5.52% kills, takes 124 points
+    - #44 Ballista, book to 339: +5.19% kills, takes 118 points
 - T3 Traps for Poison Tincture 6 -> 7: 32.5k more shiny Froge (all 80 traps on it at 40h: 45 days; 20-min boxes: 9h (re-placed by hand))
 - T3 Traps on Dung Beat for bubble Premigreen 96 -> 97 (needs 25.4M, you hold 1.33M)
 - T3 Traps on Honker for Gargantuan Critta Pouch (anvil craft, not on your Slab yet) (needs 1.5M Honker (hold 39.8k))
@@ -129,22 +165,50 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
 - T2 Research: spend 1 grid points (1 steps) (corgan grid order; level 52, 672K -> 858K exp/hr) [gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)]
 - T2 Super Talents: you have 7 points to spend (unspent on the save)
 - T3 Research: move 3 shapes/lenses (corgan +27.6% research exp/hr; level 52, 672K -> 858K exp/hr) [gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)]
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored)
+    - #24 Lucky Hit, book to 339: +10.1% damage, takes 194 points
+    - #29 Voodoo Statufication, book to 339: +8.64% damage (other preset), takes 59 points
+    - #45 Maestro Transfusion, book to 339: +4.57% Spelunking EXP, takes 195 points
+    - #46 F'luk'ey Fabrics, book to 339: +4.52% damage (other preset), takes 149 points
+    - #47 Eternal Luk, book to 339: +4.28% damage (other preset), takes 239 points
 - Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (203M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Matic
 - T2 Refinery: use Refinery Throttle (daily, your call) [feeds salt lick: salts pay for Salt Lick levels]
 - T2 Super Talents: you have 2 points to spend (unspent on the save)
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 22 talents can't be scored)
+    - #2 Spelunking Specialty, book to 339: +82.2% Spelunking EXP (other preset), takes 239 points
+    - #4 Pit O' Pages, book to 339: +62.3% Spelunking efficiency (other preset), takes 239 points
+    - #13 'str'ess Tested Garb, book to 339: +21.6% coins, takes 179 points
+    - #15 Guardian Disciple, book to 339: +18.4% kills, takes 239 points
+    - #23 Carry A Big Stick, book to 339: +10.8% kills, takes 62 points
 - Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (199M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Naut
 - T2 Super Talents: you have 1 point to spend (unspent on the save)
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 22 talents can't be scored)
+    - #10 Power Overwhelming, book to 339: +27.3% kills, takes 135 points
+    - #19 Unt'wis'ted Robes, book to 339: +13.6% kills, takes 100 points
+    - #26 Knowledge Is Power, book to 339: +9.12% damage, takes 110 points
+    - #27 Meteor Shower, book to 339: +9.09% kills, takes 163 points
+    - #28 Lightning Barrage, book to 339: +9.09% kills, takes 149 points
 - Park AFK: W7 Balloon Bay, good until Balloonfish is eclipsed, about 32h (144M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Topher
 - T2 Super Talents: you have 3 points to spend (unspent on the save)
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored)
+    - #16 Carry A Big Stick, book to 339: +16.8% damage, takes 99 points
+    - #18 'str'ess Tested Garb, book to 339: +14.4% coins, takes 132 points
+    - #34 Strength In Numbers, book to 339: +7.65% damage, takes 121 points
+    - #35 Bear Swipe, book to 339: +7.48% kills, takes 152 points
+    - #39 Power Strike, book to 339: +5.61% kills, takes 131 points
 - Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (223M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Tachio
 - T2 Super Talents: you have 3 points to spend (unspent on the save)
 - T3 Lab: Tachio needs time in the lab (Lab 61, gets souped up at 75)
+- T3 Library: top 3 books (ranked out of 53 on the account, by what the full book gives once the points are in)
+    - #30 Gilded Sword, book to 339: +8.17% kills (other preset), takes 239 points
+    - #31 Sharpened Axe, book to 339: +8.17% kills (other preset), takes 239 points
+    - #32 Lucky Clover, book to 339: +8.17% kills (other preset), takes 239 points
 - Park AFK: W7 Balloon Bay, good until Balloonfish is eclipsed, about 16h (297M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)

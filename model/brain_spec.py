@@ -13,8 +13,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RES = ROOT / 'results' / 'corgan'
 
-TODO = ['1 Library scorer', '2 Super Talents where-to-spend', '9 Worship sim on all 8 totems', '10 DNA + spice plan',
-        '11 Cooking push plan', '12 Lab chip picker', '16/17 shared spending order', '19 Gaming bits + palette scorer',
+TODO = ['2 Super Talents where-to-spend', '9 Worship sim on all 8 totems', '10 DNA + spice plan',
+        '11 Cooking push plan', '12 skilling chips + rotation + jewels', '16/17 shared spending order', '19 Gaming bits + palette scorer',
         '20 wish ranking', '21 Slab shortest grinds', '22 land rank reset compare + bean trade lose/get/buy-after', '24 Summoning scorer',
         '25 Beanstalk drop maps', '32 Sushi scorer', '38 Advice Fish scorer', '41 class tree scorers',
         '42 outpost points', '43 Vault scorer', '45 card parks', '47 Storage sources', '51 new cogs', '8/15/39 earnable list + golden vine']
@@ -91,6 +91,63 @@ def super_talents(act, full):                                              # 2
         n = c.get('superTalentLeftToSpend')
         if n: out.append(act(full.get(c['name'], c['name']), 'Super Talents',
                              f"Super Talents: you have {n} point{'s' if n != 1 else ''} to spend", 'unspent on the save', 2, 0, 'save', D_utc()))
+    return out
+
+
+CORE = {'credited-kills-per-hour': 'kills', 'drop-rate': 'drop rate', 'class-exp-per-hour': 'class EXP', 'coin-multi': 'coins', 'damage': 'damage'}
+
+
+def _skills_that_count():
+    """Skill stats that count for books: the skill of the main goal and of its chain steps (code-picked every pull), nothing hand-listed."""
+    import brain
+    _, top = brain.needs()
+    names = {top['section']} if top else set()
+    ch = brain.chain(top, brain.graph(), brain.howto(), brain.open_levers()) if top else None
+    for s in (ch or {}).get('steps') or []: names.add(s['from'].replace('_', ' ').title())
+    return {n.lower() for n in names}
+
+
+def library(act, full):                                                    # 1: one book = jump to the max library level (Zack buys the full max book)
+    """Both talent presets; only talents already at their book cap (below cap = needs points, not a book). Order = best single gain among
+    CORE stats + the main goal's skills. 55 = top 5 x 11 (fewer when a character has fewer scored books)."""
+    d = _res('books'); skills = _skills_that_count(); best, meta, un = {}, {}, {}
+    for sk in ('talents', 'talents_other_preset'):
+        S = d['systems'].get(sk)
+        if not S: continue
+        rows = {r['key']: r for r in S['rows']}
+        for r in S.get('no_stat_effect') or []: un.setdefault(r['char'], set()).add(r['name'])
+        for c in S['characters']:
+            for st in c['stats']:
+                lab = CORE.get(st['stat']) if not st.get('skill') else (f"{st['skill']} {st['stat'].replace('skill-', '').replace('exp', 'EXP')}" if st['skill'].lower() in skills else None)
+                if not lab: continue
+                for r in st['ranked_by_gain_per_cost']:
+                    k = (c['idx'], full.get(c['name'], c['name']), r['name'])
+                    if r['gain_pct'] >= 0.1 and r['gain_pct'] > best.get(k, (0,))[0]: best[k] = (r['gain_pct'], lab); meta[k] = rows[r['key']]
+    picks = []
+    for idx in {k[0] for k in best}:
+        picks += sorted(((g, lab, k) for k, (g, lab) in best.items() if k[0] == idx), key=lambda x: -x[0])[:5]
+    picks.sort(key=lambda x: -x[0]); by = {}
+    cap = lambda n: ' '.join(w[:1].upper() + w[1:].lower() for w in n.split(' '))
+    for i, (g, lab, k) in enumerate(picks, 1):
+        r = meta[k]
+        by.setdefault((k[0], k[1]), []).append(f"#{i} {cap(r['name'])}, book to {r['book_to']}: +{g:.3g}% {lab}" + (' (other preset)' if r.get('other_preset') else '') + f", takes {r['points_needed']} points")
+    return [act(nick, 'Library', f"Library: top {len(L)} books", f"ranked out of {len(picks)} on the account, by what the full book gives once the points are in"
+                + (f"; {len(un.get(idx, ()))} talents can't be scored" if un.get(idx) else ''), 3, -5, 'books.json', d['save_utc'], items=L) for (idx, nick), L in by.items()]
+
+
+def lab_chips(act, full):                                                  # 12: swaps with a spare chip that gain and cost nothing that counts
+    d = _res('books'); out = []
+    for c in d['systems']['lab_chips']['characters']:
+        tot, names = {}, {}
+        for st in c['stats']:
+            lab = CORE.get(st['stat']) if not st.get('skill') else None
+            if not lab: continue
+            for r in st['ranked_by_gain_per_cost']: tot.setdefault(r['key'], {})[lab] = r['gain_pct']; names[r['key']] = r['name']
+        ok = [(max(g.values()), k, g) for k, g in tot.items() if max(g.values()) >= 0.1 and min(g.values()) > -0.1]
+        if not ok: continue
+        g, k, gs = max(ok, key=lambda x: x[0]); lab = max(gs, key=gs.get); new, old = names[k].split(' for ')
+        out.append(act(full.get(c['name'], c['name']), 'Lab', f"Lab: swap {old} for {new}" if old != 'empty' else f"Lab: put {new} in the empty chip slot",
+                       f"+{g:.3g}% {lab}, nothing combat-related drops", 3, 1, 'books.json', d['save_utc']))
     return out
 
 
@@ -312,7 +369,7 @@ def D_utc():
     return _UTC
 
 
-LINES = [super_talents, refinery, death_note, prayers, armor, breeding, lab, rift, tome, opals, monuments, beanstalk, emperor,
+LINES = [library, lab_chips, super_talents, refinery, death_note, prayers, armor, breeding, lab, rift, tome, opals, monuments, beanstalk, emperor,
          button, menagerie, dancing_coral, royal]
 
 
