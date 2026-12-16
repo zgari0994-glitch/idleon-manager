@@ -3,16 +3,22 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 198, 2026-12-12. Latest save 20261211T2328 (live). No pull. No code changed.
-- Done: W3 Construction LOCKED (Zack T198 "Approve as long as you're not making shit up or taking some 1945 quote as current law"). Exact text:
-"Construction: one block in the account-wide section, not on any card.
-1. Cog board: corgan's optimizer runs on his default goal as shipped (con EXP; PLAN 2.6), best of 3, on the daily run. The line shows only when it beats the current board by 5%+. It gives the con EXP gain, what build and flaggy lose, and how many slots are building now, with a board and inventory picture and one thin line per move. Other goals aren't shown.
-2. Build slots: a buildings adapter is added to the upgrade engine at build time (+1 level re-scored, cost = build hours at the current rate, build rate as a scored stat). Slots are filled by gain per build hour. Atom Collider levels are scored through the Atoms lock. Until then the block lists what's building with time left, no picks.
-3. Salt: Salt Lick rows and Carpenter go in one ranking by gain per salt once build rate is scored. Any salt spend shows only if the Refinery sim, re-run with the spend, shows no stalled rank-up. Each line is 'Salt Lick: buy N levels of [row]' or 'Carpenter: +N', with N computed."
-- Sources behind it: corgan default = conexp (his cog-optimizer.html "Set conexp card active by default", cog-judge.js statMode 'conexp' (default), latest commit). 5% bar + best of 3 = Zack's explicit picks 12-03 (PLAN 4 status). Save 20261211T2328 cogs.json: conexp +31.8%, build -51.5%, flaggy -47.3%, 24 moves, 3/3 runs agree. Carpenter lv 157 = 5*L/(L+50) = 3.79% build per con level, next lv 248k Explosive; engine has no build stat. 8/8 slots building.
-- Lesson T198: never credit an optimizer pick to an old Zack remark; never state an unchecked "no other use" (Purple Salt cut).
-- Next: W3 Library (read Spec.md whole first).
-- Still waiting: Islands trash spend (T177/T188). Locked, not merged into Spec.md: Arcade, Killroy, Weekly Boss, Ballot, Star Signs, Obols, Dungeons, Printer, Refinery line 5, Atoms, Equinox, Construction.
+Thread 200, 2026-12-15. Latest save 20261214T0007 (live). No pull. No code changed. (T199 = W3 Library draft in chat, never pushed; text below.)
+- PROCESS CHANGE (A: Zack T200, quote in decisions.md T200): no more system-by-system threads. Claude drafts EVERYTHING left in one document with its recommendation per system; Zack says what he doesn't like or doesn't need; then one build of the whole spec. He does not want lots of threads. Nothing is built before his redline.
+- Why: he is away from the game until he gets home and wants it working when he starts again.
+- Next: write the full draft. Order:
+  1. Merge the locked-but-unmerged systems into Spec.md word for word: Arcade, Killroy (+ spend), Weekly Boss, Ballot, Star Signs, Obols, Dungeons, Printer, Refinery line 5, Atoms, Equinox, Construction. Texts: Spec-W2-wip.md, decisions.md, and older handoffs (git log -p docs/queue.md). Construction = decisions.md T200.
+  2. Draft all the rest on save 20261214T0007 (pages from model/system_index.yaml; skip any already locked):
+     W3: Library, Refinery lines 1-4 (T190 draft; no approval on record), Death Note, Prayers, Traps (start from approved T132 plan), Armor Smithy, Hat Rack, Worship, Dilapidated Slush.
+     W4: Breeding, Cooking, Lab, Rift, Tome, Cape Vine.
+     W5: Divinity, Sailing, Gaming, Hole, Slab.
+     W6: Farming, Sneaking, Summoning, Beanstalk, Emperor.
+     W7: Research, Spelunking, Gallery, Legend Talents, Coral Reef, Zenith Market, Clamworks, Advice Fish, Minehead, Glimbo, Sushi Station, Jelly Operator, Menagerie, The Button.
+     Class: Compass, Grimoire, Tesseract, Royal Armory. Misc: Storage, Quests, Upgrade Vault.
+     Account-wide: who does each Global job, when to switch characters.
+  3. Format, short for a phone: per system = what the save shows, what I'd do and why, where it shows. Systems with no card line get one line each. Questions only Zack can answer go in one list at the top; approval ask last. Spec.md card rules still apply (T169 data only, label my read vs sourced).
+- Library draft (T199, NOT approved, built on 20261211T2328, recheck on the new save): talents adapter scores +1 book level per talent per character, ranked by gain per book; lines on that character's own card at 0.1%+; unscorable talents listed as 'not scored'; Summoning Library Max is a target in Summoning; no line for the building. Open: does he dump the book pile or read a few per login; OK with book lines on each character's card (my read yes).
+- Still waiting on Zack (in game): Islands trash per Garbage Pile, whether Rando Island bosses drop piles, trash/day (T177/T188). Does not block the draft.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.

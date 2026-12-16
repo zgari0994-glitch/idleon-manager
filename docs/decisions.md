@@ -417,4 +417,19 @@ Save 20261211T2328 stores Tastic b 1.134T, Matic 1.091T (raw 820M vs 788M, fT 25
 T197: Zack keeps corgan conexp objective as shipped ("not going against the optimizer"); re-score dropped.
 
 ## T198 2026-12-12: W3 Construction LOCKED (Zack "Approve")
-- Lock text: docs/queue.md Last handoff T198 (exact). Pick = corgan default conexp (his code), not a Zack remark.
+- Lock text: T198 handoff, copied whole under T200 below (exact). Pick = corgan default conexp (his code), not a Zack remark.
+
+## T200 (2026-12-15) Spec process changed: one full draft, Zack redlines, one build
+- Zack (exact): "give me everything that you have and what you think we do and then I tell you what I don't like or what I don't need and then you then can just do it all at once instead of us going one little system at a time". Doesn't want lots of threads. Replaces the system-by-system review for everything not locked yet.
+- T198 handoff kept whole here because it holds the exact Construction lock text:
+
+Thread 198, 2026-12-12. Latest save 20261211T2328 (live). No pull. No code changed.
+- Done: W3 Construction LOCKED (Zack T198 "Approve as long as you're not making shit up or taking some 1945 quote as current law"). Exact text:
+"Construction: one block in the account-wide section, not on any card.
+1. Cog board: corgan's optimizer runs on his default goal as shipped (con EXP; PLAN 2.6), best of 3, on the daily run. The line shows only when it beats the current board by 5%+. It gives the con EXP gain, what build and flaggy lose, and how many slots are building now, with a board and inventory picture and one thin line per move. Other goals aren't shown.
+2. Build slots: a buildings adapter is added to the upgrade engine at build time (+1 level re-scored, cost = build hours at the current rate, build rate as a scored stat). Slots are filled by gain per build hour. Atom Collider levels are scored through the Atoms lock. Until then the block lists what's building with time left, no picks.
+3. Salt: Salt Lick rows and Carpenter go in one ranking by gain per salt once build rate is scored. Any salt spend shows only if the Refinery sim, re-run with the spend, shows no stalled rank-up. Each line is 'Salt Lick: buy N levels of [row]' or 'Carpenter: +N', with N computed."
+- Sources behind it: corgan default = conexp (his cog-optimizer.html "Set conexp card active by default", cog-judge.js statMode 'conexp' (default), latest commit). 5% bar + best of 3 = Zack's explicit picks 12-03 (PLAN 4 status). Save 20261211T2328 cogs.json: conexp +31.8%, build -51.5%, flaggy -47.3%, 24 moves, 3/3 runs agree. Carpenter lv 157 = 5*L/(L+50) = 3.79% build per con level, next lv 248k Explosive; engine has no build stat. 8/8 slots building.
+- Lesson T198: never credit an optimizer pick to an old Zack remark; never state an unchecked "no other use" (Purple Salt cut).
+- Next: W3 Library (read Spec.md whole first).
+- Still waiting: Islands trash spend (T177/T188). Locked, not merged into Spec.md: Arcade, Killroy, Weekly Boss, Ballot, Star Signs, Obols, Dungeons, Printer, Refinery line 5, Atoms, Equinox, Construction.
