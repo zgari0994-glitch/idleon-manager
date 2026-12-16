@@ -5,9 +5,8 @@ Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules;
 ## Last handoff
 Thread 200, 2026-12-15. Latest save 20261214T0007 (live). No pull. No code changed. (T199 = W3 Library draft in chat, never pushed; text below.)
 - ONE-TIME ask from Zack (T200), NOT a process or rule change: the rest of the review drafted at once, he approves in one go, then we build through it. Tonight, with the usage he has left.
-- Done: full draft on save 20261214T0007 = docs/spec-draft-T200.md (47 items, numbered). NOT approved until he says so in chat.
-- Next, once approved: (1) merge it plus the 12 locked-but-unmerged systems into Spec.md word for word (texts: Spec-W2-wip.md, decisions.md, older handoffs via git log -p docs/queue.md; Construction = decisions.md T200); (2) build in draft order.
-- Library draft (T199, NOT approved, built on 20261211T2328, recheck on the new save): talents adapter scores +1 book level per talent per character, ranked by gain per book; lines on that character's own card at 0.1%+; unscorable talents listed as 'not scored'; Summoning Library Max is a target in Summoning; no line for the building. Open: does he dump the book pile or read a few per login; OK with book lines on each character's card (my read yes).
+- Done: full draft of every system left, lock format, on save 20261214T0007 = docs/spec-remaining-draft.md (same file: Project doc claude/Spec-Remaining-Draft.md). NOT approved until Zack says so in chat. Four questions at its top (Q1-Q4).
+- Next, once approved: merge it plus the 12 locked-but-unmerged systems into Spec.md word for word (texts: Spec-W2-wip.md, decisions.md, older handoffs via git log -p docs/queue.md; Construction = decisions.md T200), then build.
 - Still waiting on Zack (in game): Islands trash per Garbage Pile, whether Rando Island bosses drop piles, trash/day (T177/T188). Does not block the draft.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
