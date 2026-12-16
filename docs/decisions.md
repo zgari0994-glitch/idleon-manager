@@ -419,8 +419,8 @@ T197: Zack keeps corgan conexp objective as shipped ("not going against the opti
 ## T198 2026-12-12: W3 Construction LOCKED (Zack "Approve")
 - Lock text: T198 handoff, copied whole under T200 below (exact). Pick = corgan default conexp (his code), not a Zack remark.
 
-## T200 (2026-12-15) Spec process changed: one full draft, Zack redlines, one build
-- Zack (exact): "give me everything that you have and what you think we do and then I tell you what I don't like or what I don't need and then you then can just do it all at once instead of us going one little system at a time". Doesn't want lots of threads. Replaces the system-by-system review for everything not locked yet.
+## T200 (2026-12-15) One-time batch draft of the rest of the spec (not a rule change)
+- Zack (exact): "give me everything that you have and what you think we do and then I tell you what I don't like or what I don't need and then you then can just do it all at once instead of us going one little system at a time". Later same night: one-time ask, no rules change.
 - T198 handoff kept whole here because it holds the exact Construction lock text:
 
 Thread 198, 2026-12-12. Latest save 20261211T2328 (live). No pull. No code changed.
