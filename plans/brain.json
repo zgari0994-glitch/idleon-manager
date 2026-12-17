@@ -128,17 +128,10 @@
   "spec 11 Cooking push plan",
   "spec 12 skilling chips + rotation + jewels",
   "spec 16/17 shared spending order",
-  "spec 19 Gaming bits + palette scorer",
   "spec 20 wish ranking",
   "spec 21 Slab shortest grinds",
   "spec 22 land rank reset compare + bean trade lose/get/buy-after",
-  "spec 24 Summoning scorer",
   "spec 25 Beanstalk drop maps",
-  "spec 32 Sushi scorer",
-  "spec 38 Advice Fish scorer",
-  "spec 41 class tree scorers",
-  "spec 42 outpost points",
-  "spec 43 Vault scorer",
   "spec 45 card parks",
   "spec 47 Storage sources",
   "spec 51 new cogs",
@@ -291,6 +284,20 @@
     },
     {
      "who": "Global",
+     "system": "Advice Fish",
+     "text": "Advice Fish: Advice on Sleeping 6 -> 33, Advice on Being Tired 43 -> 57",
+     "why": "cheaper per gain than the next Vault buys",
+     "tier": 3,
+     "rank": 1,
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
+     "need": 54,
+     "serves": "boosts spelunking: Advice on Being Tired when affordable (my read)",
+     "chain": true,
+     "age_h": 0.0
+    },
+    {
+     "who": "Global",
      "system": "Death Note",
      "text": "Death Note: 5 of 14 eclipses left, quickest first",
      "why": "corgan's AFK kill credit, not yet checked against a real claim; 4 have no safe AFK map yet",
@@ -385,6 +392,29 @@
     },
     {
      "who": "Global",
+     "system": "Gaming",
+     "text": "Gaming: bits and palette plan",
+     "why": "palette order is my read",
+     "tier": 3,
+     "rank": 1,
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
+     "items": [
+      "Next Superbit: Lucky Snail, 6e65 bits, you have 2e64 (30x short)",
+      "It does nothing until the snail is past Lv 25 (it's 17 now), so the first one that helps is Slabby Research at 3e67",
+      "Days left can't be read yet: bits only bank when you harvest",
+      "Bits sources giving nothing yet: Log Game (needs the Pro Log Flipper Superbit), Lamp, DJ Musto palette color, Meritocracy, Sushi Station",
+      "Palette, run these 4: Lilac Purple, Periwinkle, Babby Blue, Heather Purple (most bonus gained per plant)",
+      "Running now: Pair Green, Light Cyan, Creamy Orange, Peachy Pink",
+      "Best Black Star picks: Minty Blue, Pair Green, Offwhite",
+      "Missing colors closest to dropping: Chartreuse (1 in 3,030 plants), Lime Green (1 in 3,333 plants), Ocean Blue (1 in 4,545 plants)",
+      "Palette luck is 33x. Sources still at 0: Gamer Luck, Lucky Snail, Exotic shop, Arcade"
+     ],
+     "need": 0,
+     "age_h": 0.0
+    },
+    {
+     "who": "Global",
      "system": "Jelly",
      "text": "Jelly: 2 things to do",
      "why": "",
@@ -398,6 +428,26 @@
       "Save for Another Unlock (4.87B bloodcells) (corgan step 1; 3.88B free now, ~0.7 days of his projected wait; boss 19 clear ~20 days out)",
       "Re-lay the board (35 moves) (corgan dps layout +11.41%)"
      ]
+    },
+    {
+     "who": "Global",
+     "system": "Sushi",
+     "text": "Sushi: buy these for bucks per hour",
+     "why": "21% more bucks an hour, each pays itself back within 2 days",
+     "tier": 3,
+     "rank": 1,
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
+     "items": [
+      "1. Customer Surcharge I 210 -> 247",
+      "2. Hourly Wage Meter 380 -> 435",
+      "3. Customer Surcharge II 157 -> 175",
+      "4. Sushi Tier Vision 141 -> 155",
+      "Also affordable, they don't raise bucks per hour directly so they can't be ranked: Fastburn Fuel II, Fuel Capacity II, Fastburn Fuel I, Fuel Capacity I, Shake N' Bake, Quickpay Fee, Wholesale Pricing, Fuel Capacity III, Milktoast Slot, Sushi Slot, Fastburn Fuel III, Superior Sushi Skillz, Quality Freshness, Fastburn Fuel IV, Hot Slot, Charcoal Fireplace",
+      "Locked by Research (you're at 52): Bottomless Shakers at 53, Fuel Capacity IV at 55, 2nd Degree Searing at 56"
+     ],
+     "need": 0,
+     "age_h": 0.0
     },
     {
      "who": "Global",
@@ -429,26 +479,36 @@
      ],
      "need": 0,
      "age_h": -0.0
+    },
+    {
+     "who": "Global",
+     "system": "Vault",
+     "text": "Vault: next 10 buys in order",
+     "why": "all 10 plus the Advice Fish buys take 1% of your coins; order is my read",
+     "tier": 3,
+     "rank": 1,
+     "src": "books.json",
+     "save_utc": "2026-12-14T00:07:00+00:00",
+     "items": [
+      "1. Vault Mastery III to 23",
+      "2. Vault Mastery III to 24",
+      "3. Cooking Knowledge to 444",
+      "4. Cooking Knowledge to 445",
+      "5. Finders Keepers to 201",
+      "6. Cooking Knowledge to 446",
+      "7. Finders Keepers to 202",
+      "8. Cooking Knowledge to 447",
+      "9. Cooking Knowledge to 448",
+      "10. Rest of the Essentials to 162"
+     ],
+     "need": 0,
+     "age_h": 0.0
     }
    ],
    "park": null
   },
   "Zemo": {
    "actions": [
-    {
-     "who": "Zemo",
-     "system": "Grimoire",
-     "text": "Grimoire: level Superior Crop Research 74 -> 75",
-     "why": "+0.61% coins on Zemo, +0.13% damage on Tachio, costs 27.3B Femur bones, you have 1.06T",
-     "tier": 2,
-     "rank": 0,
-     "src": "upgrades.json:grimoire",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "key": "grim_22",
-     "n_stats": 2,
-     "need": 0,
-     "age_h": -0.0
-    },
     {
      "who": "Zemo",
      "system": "Super Talents",
@@ -458,6 +518,26 @@
      "rank": 0,
      "src": "save",
      "save_utc": "2026-12-14T00:07:00+00:00",
+     "need": 0,
+     "age_h": 0.0
+    },
+    {
+     "who": "Zemo",
+     "system": "Grimoire",
+     "text": "Grimoire: spend your bones, 19 levels",
+     "why": "+7% form damage, +3% bones",
+     "tier": 3,
+     "rank": 0,
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
+     "items": [
+      "1. Wraith Damage V 92 -> 97",
+      "2. Bovinae Hoarding 46 -> 48",
+      "3. Wraith Destruction III 90 -> 96",
+      "4. Femur Hoarding 130 -> 132",
+      "5. Wraith Damage III 156 -> 160",
+      "Next unlock: Wraith Destruction IV at 7,200 total levels (now 7,136)"
+     ],
      "need": 0,
      "age_h": 0.0
     },
@@ -537,6 +617,54 @@
      ],
      "need": 0,
      "age_h": -0.0
+    },
+    {
+     "who": "Cat",
+     "system": "Summoning",
+     "text": "Summoning: buy these for the next Teal fight (Maple and her Nostalgic Spearfish, win = 18.50x Total DMG)",
+     "why": "army health 5.37T to 11.6T, damage 43.9T to 45.7T, all affordable now",
+     "tier": 3,
+     "rank": 0,
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
+     "items": [
+      "1. Glombolic Units 63 -> 93",
+      "2. Undying Units 120 -> 150",
+      "3. Unit Wellness 177 -> 225",
+      "4. Unit Hitpoints 220 -> 265",
+      "5. Unit Ache Pea 172 -> 207",
+      "6. Infinite Health 134 -> 156"
+     ],
+     "more": [
+      "7. Unit Blood 129 -> 161",
+      "8. HP Laundering 80 -> 91",
+      "9. Unit Health 200 -> 236",
+      "10. Unit Constitution 198 -> 219",
+      "11. Allstar 7 -> 8"
+     ],
+     "more_title": "5 more buys",
+     "need": 0,
+     "age_h": 0.0
+    },
+    {
+     "who": "Cat",
+     "system": "Tesseract",
+     "text": "Tesseract: spend your tachyons, 25 levels",
+     "why": "+6% form damage, +5% tachyons",
+     "tier": 3,
+     "rank": 0,
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
+     "items": [
+      "1. Verdon Hoarding 43 -> 46",
+      "2. Arcanist Cataclysm III 70 -> 77",
+      "3. Arcanist Damage III 125 -> 132",
+      "4. Fractal Tesseract 12 -> 13",
+      "5. Arcanist Damage IV 202 -> 209",
+      "Next unlock: Astrology Cultism at 2,850 total levels (now 2,773)"
+     ],
+     "need": 0,
+     "age_h": 0.0
     }
    ],
    "park": {
@@ -725,7 +853,8 @@
       "Now: set the layout (list below)",
       "3h later: collect, change 23 outposts",
       "12h later: collect, change 29 outposts",
-      "24h later: collect"
+      "24h later: collect",
+      "Level-up points: put them in Expanded Barracks at every outpost (most collection per point)"
      ],
      "more": [
       "Now, Spore Meadows: 3 Workers, connect to resource node 7",
@@ -893,20 +1022,6 @@
    "actions": [
     {
      "who": "Tacular",
-     "system": "Compass",
-     "text": "Compass: level Abomination Slayer XVII 3 -> 4",
-     "why": "+1.37% Laboratory EXP on Tastic, +0.28% Laboratory efficiency on Tachio, +0.18% Cooking efficiency on Tachio, costs 884M Moondust, you have 1.61B",
-     "tier": 2,
-     "rank": 0,
-     "src": "upgrades.json:compass",
-     "save_utc": "2026-12-14T00:07:22.093001+00:00",
-     "key": "comp_76",
-     "n_stats": 7,
-     "need": 42,
-     "age_h": -0.0
-    },
-    {
-     "who": "Tacular",
      "system": "Breeding",
      "text": "Breeding: put Quenchie on the shiny fence",
      "why": "next level is +3% shiny speed for 24.1K EXP; Green Mushroom (26 on the fence) needs 611K for the same. After that: Crescent Spud (27.9K), Wode Board (28K)",
@@ -988,6 +1103,40 @@
      "save_utc": "2026-12-14T00:07:22.093001+00:00",
      "need": 0,
      "age_h": -0.0
+    },
+    {
+     "who": "Tacular",
+     "system": "Compass",
+     "text": "Compass: spend your dust, 445 levels",
+     "why": "+36% form damage, +16% dust",
+     "tier": 3,
+     "rank": 0,
+     "src": "save",
+     "save_utc": "2026-12-14T00:07:00+00:00",
+     "items": [
+      "1. Tempest Damage 168 -> 213",
+      "2. Tempest Damage III 162 -> 262",
+      "3. Mountains of Dust 33 -> 54",
+      "4. De Dust I 184 -> 227",
+      "5. Abomination Slayer I 210 -> 246",
+      "6. Abomination Slayer XIX 37 -> 50"
+     ],
+     "more": [
+      "7. Tempest Damage I 462 -> 522",
+      "8. Tempest Damage II 320 -> 380",
+      "9. Abomination Slayer V 185 -> 206",
+      "10. Spire of Dust 8 -> 13",
+      "11. Tempest Ultra Damage 5 -> 11",
+      "12. Tempest Heartbeat 260 -> 263",
+      "13. De Dust III 70 -> 77",
+      "14. Tempest Damage VII 16 -> 26",
+      "15. Tempest Damage VI 54 -> 62",
+      "16. Abomination Slayer XXII 59 -> 65",
+      "17. De Dust II 125 -> 126"
+     ],
+     "more_title": "11 more buys",
+     "need": 42,
+     "age_h": 0.0
     },
     {
      "who": "Tacular",

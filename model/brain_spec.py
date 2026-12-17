@@ -14,10 +14,10 @@ ROOT = Path(__file__).resolve().parent.parent
 RES = ROOT / 'results' / 'corgan'
 
 TODO = ['2 Super Talents where-to-spend', '9 Worship sim on all 8 totems', '10 DNA + spice plan',
-        '11 Cooking push plan', '12 skilling chips + rotation + jewels', '16/17 shared spending order', '19 Gaming bits + palette scorer',
-        '20 wish ranking', '21 Slab shortest grinds', '22 land rank reset compare + bean trade lose/get/buy-after', '24 Summoning scorer',
-        '25 Beanstalk drop maps', '32 Sushi scorer', '38 Advice Fish scorer', '41 class tree scorers',
-        '42 outpost points', '43 Vault scorer', '45 card parks', '47 Storage sources', '51 new cogs', '8/15/39 earnable list + golden vine']
+        '11 Cooking push plan', '12 skilling chips + rotation + jewels', '16/17 shared spending order', 
+        '20 wish ranking', '21 Slab shortest grinds', '22 land rank reset compare + bean trade lose/get/buy-after', 
+        '25 Beanstalk drop maps', 
+        '45 card parks', '47 Storage sources', '51 new cogs', '8/15/39 earnable list + golden vine']
 
 
 def _res(name):
@@ -57,6 +57,7 @@ def retire(acts):
         if s == 'Gaming' and re.search(r'harvest|log|shovel|snail|squirrel', t, re.I): continue   # 19
         if s == 'Minehead' and re.search(r'tries|try', t, re.I): continue   # 33: tries only when win chance > 0
         if s == 'Farming' and 'trade crops for beans' in t: continue        # 22 / T141: hidden until lose/get/buy-after is computed
+        if s in ('Grimoire', 'Compass', 'Tesseract', 'Summoning', 'Gaming', 'Vault', 'Sushi', 'Advice Fish'): continue   # 19, 24, 32, 38, 41, 43: buy-order lists built below
         if s == 'Royal Guardian': continue                                 # 42: low-attention plan, built below
         if s == 'Printer' and a['who'] == 'Tachio': continue               # T189: no sample-size line for Tachio
         a = dict(a)
@@ -349,9 +350,139 @@ def royal(act, full):                                                      # 42:
     m = g.get('metrics') or {}; now = steps(first[0]['actions']) if first else []
     items = [('Now' if h == 0 else f"{h:g}h later") + ': ' + ('collect' if h else 'set the layout (list below)')
              + (f", change {len(steps(x['actions']))} outposts" if h and (x := next((y for y in first if round(y['timeHours'], 1) == h), None)) else '') for h in t]
+    recs = {}
+    for x in d.get('outposts') or []:
+        n = ((x.get('outpost_points') or {}).get('recommendation') or {}).get('name')
+        if n: recs.setdefault(n, []).append(x['mapIdx'])
+    if recs:                                                                # planOutpostPointSpending, best collection per point
+        top = max(recs, key=lambda k: len(recs[k])); odd = [f"{names.get(m, m)}: {k}" for k, ms in recs.items() if k != top for m in ms]
+        items.append(f"Level-up points: put them in {top} at {'every outpost' if not odd else 'every outpost except ' + ', '.join(odd)} (most collection per point)")
     return [act('Tastic', 'Royal Guardian', f"Royal Guardian: corgan's low-attention plan, {m.get('checkIns', len(t))} check-ins a day",
                 f"about {_short(m.get('currencyCollected'))} currency over {g['elapsedHours']}h", 3, 0, 'royal.json', d['save_utc'], items=items,
                 more=[('Now' if round(x['timeHours'], 1) == 0 else f"{round(x['timeHours'], 1):g}h later") + ', ' + l for x in first for l in steps(x['actions'])], more_title='Every layout change, outpost by outpost')]
+
+
+def _e(x):
+    m, e = f'{float(x):.1e}'.split('e'); return f"{m.rstrip('0').rstrip('.')}e{int(e)}"
+
+
+def _plan(k):
+    p = _data().get(f'account._zack.plans.{k}')
+    if 'error' in p: raise ValueError(p['error'][:120])
+    return p
+
+
+def _rows(rows, n=None):
+    return [f"{i}. {_nice(r['name'])} {r['from']} -> {r['to']}" for i, r in enumerate(rows[:n], 1)]
+
+
+def _cut(L, n):
+    """Top n on the card, the rest folded."""
+    return dict(items=L[:n], **({'more': L[n:], 'more_title': f'{len(L) - n} more buys'} if len(L) > n else {}))
+
+
+def gaming(act, full):                                                      # 19 (A: Zack T200: bits, next Superbit, palette; no "ready" lines)
+    D = _data(); p = _plan('gaming'); g = D.get('account.gaming'); bits, left = float(p['bits']), p['superbits_left']; items = []
+    nx = left[0] if left else None
+    if nx:
+        snail = int(g.get('snailLevel') or 0); dud = nx['name'] == 'Lucky_Snail' and snail <= 25
+        items.append(f"Next Superbit: {_nice(nx['name'])}, {_e(nx['cost'])} bits, you have {_e(bits)} ({nx['cost'] / bits:.0f}x short)")
+        if dud and len(left) > 1: items.append(f"It does nothing until the snail is past Lv 25 (it's {snail} now), so the first one that helps is {_nice(left[1]['name'])} at {_e(left[1]['cost'])}")
+        items.append("Days left can't be read yet: bits only bank when you harvest")
+    tree = {x['name']: x['value'] for x in p['breakdown']['tree'] if x.get('name') and 'value' in x}
+    flat = [n for n in ('Log Game', 'Lamp', 'Palette 7', 'Meritocracy', 'Sushi Station') if tree.get(n) == 1]
+    if flat: items.append('Bits sources giving nothing yet: ' + ', '.join({'Palette 7': 'DJ Musto palette color', 'Log Game': 'Log Game (needs the Pro Log Flipper Superbit)'}.get(n, n) for n in flat))
+    pal = [x for x in g['palette'] if isinstance(x, dict)]
+    ref = next(x for x in pal if x['index'] == 11); glob = ref['bonus'] / ref.get('blackStarMulti', 1) / (ref['level'] * ref['x4'])
+    f = lambda x, L: (L / (L + 25) if x['x5'] == 1 else L) * x['x4']
+    sc = []
+    for x in pal:
+        if not x.get('chance') or not x['level'] or x['index'] == 21: continue
+        b0, b1 = x['bonus'], x['bonus'] * f(x, x['level'] + 1) / f(x, x['level'])
+        sc.append((((100 + b1) / (100 + b0) - 1) * 100 * x['chance'], x))
+    sc.sort(key=lambda z: -z[0]); n = int(g.get('selectedSlots') or 4); run = sc[:n]
+    on = [x['name'] for x in pal if x.get('active')]
+    items.append(f"Palette, run these {n}: " + ', '.join(_nice(x['name']) for _, x in run) + ' (most bonus gained per plant)')
+    items.append('Running now: ' + ', '.join(_nice(x) for x in on))
+    star = sorted((x for x in pal if x['level'] and (x.get('blackStars') or 0) < 2), key=lambda x: -(100 + 2 * x['bonus']) / (100 + x['bonus']))[:3]
+    items.append('Best Black Star picks: ' + ', '.join(_nice(x['name']) for x in star))
+    miss = sorted((x for x in pal if not x['level'] and x.get('chance')), key=lambda x: -x['chance'])[:3]
+    items.append('Missing colors closest to dropping: ' + ', '.join(f"{_nice(x['name'])} (1 in {1 / x['chance']:,.0f} plants)" for x in miss))
+    kids = [k for x in g['paletteLuck']['breakdown']['tree'] for k in x.get('children') or [] if k['value'] == 0]
+    items.append(f"Palette luck is {g['paletteLuck']['value']:.0f}x. Sources still at 0: " + ', '.join(k['name'] for k in kids))
+    return [act('Global', 'Gaming', 'Gaming: bits and palette plan', 'palette order is my read', 3, 1, 'save', D_utc(), items=items)]
+
+
+def summoning(act, full):                                                   # 24
+    p = _plan('summoning'); rows = p['rows']
+    if not rows: return []
+    b = next((b for r in _data().get('account.summoning.allBattles') for b in r if isinstance(b, dict) and not b.get('won')), None)
+    return [act('Cat', 'Summoning', "Summoning: buy these for the next Teal fight" + (f" ({_nice(b['territoryName'])}, win = {_nice(b['bonus']['bonus'])})" if b else ''),
+                f"army health {_short(p['health'])} to {_short(p['health_after'])}, damage {_short(p['damage'])} to {_short(p['damage_after'])}, all affordable now", 3, 0, 'save', D_utc(), **_cut(_rows(rows), 6))]
+
+
+def sushi(act, full):                                                       # 32
+    p = _plan('sushi'); rows = p['rows']; free = [x for x in p['no_direct_gain'] if x['affordable']]; lock = sorted(p['research_locked'], key=lambda x: x['need'])[:3]
+    if not rows and not free: return []
+    items = _rows(rows)
+    if free: items.append("Also affordable, they don't raise bucks per hour directly so they can't be ranked: " + ', '.join(_nice(x['name']) for x in sorted(free, key=lambda x: x['cost'])))
+    if lock: items.append(f"Locked by Research (you're at {p['research_level']}): " + ', '.join(f"{_nice(x['name'])} at {x['need']}" for x in lock))
+    return [act('Global', 'Sushi', 'Sushi: buy these for bucks per hour', f"{(p['after_per_hour'] / p['per_hour'] - 1) * 100:.0f}% more bucks an hour, each pays itself back within 2 days", 3, 1, 'save', D_utc(), items=items)]
+
+
+TREES = {'grimoire': ('Grimoire', 'extraBones', 'bones'), 'compass': ('Compass', 'dust', 'dust'), 'tesseract': ('Tesseract', 'tachyons', 'tachyons')}
+
+
+def class_trees(act, full):                                                 # 41: Toolbox's own buy-order walk, damage + the form's own currency from one wallet
+    D = _data(); out = []
+    for k, (label, cur, word) in TREES.items():
+        p = _plan(k); t = p['total_pct']; tot = D.get(f'account.{k}.totalUpgradeLevels')
+        if not p['rows']: continue
+        L = _rows(p['rows'])
+        if k == 'grimoire': nx = (_nice(D.get('account.grimoire.nextUnlock.name')), D.get('account.grimoire.nextUnlock.unlockLevel'))
+        elif k == 'tesseract': nx = next(((_nice(u['name']), u['x6']) for u in sorted(D.get('account.tesseract.upgrades'), key=lambda u: u['x6']) if not u['unlocked']), None)
+        else: nx = None                                                     # Compass opens path by path, no single total
+        kw = _cut(L, 6)
+        if nx: kw['items'] = kw['items'] + [f"Next unlock: {nx[0]} at {nx[1]:,} total levels (now {tot:,})"]
+        out.append(act(full.get(p['who'], p['who']), label, f"{label}: spend your {word}, {p['steps']} levels",
+                       f"+{t.get('damage', 0):.0f}% form damage, +{t.get(cur, 0):.0f}% {word}", 3, 0, 'save', D_utc(), **kw))
+    return out
+
+
+def coins(act, full):                                                       # 43 + 38: Vault and Advice Fish share one coin order
+    """Gain = the engine's best stat gain where the upgrade moves a stat (average over the 11), else the rise of the upgrade's own bonus (my read). Order = gain per coin."""
+    import math
+    D = _data(); V = _res('books')['systems']['vault']; U = {u['index']: u for u in D.get('account.upgradeVault.upgrades')}
+    tome = D.get('account.tome.totalPoints'); money = float(D.get('account.currencies.rawMoney')); eng = {}
+    for c in V['characters']:
+        for st in c['stats']:
+            for r in st['ranked_by_gain_per_cost']: eng.setdefault(r['key'], {}).setdefault((st['stat'], st.get('skill')), []).append(r['gain_pct'])
+    cand = []
+    for r in V['rows']:
+        i = int(r['key'].split('_')[1]); u = U[i]; lv = r['level']
+        c0 = lambda L, u=u: L + (u['x1'] + L) * u['x2'] ** L
+        k = u['cost'] / c0(lv); b = float(u['bonus'])
+        own = (lambda L, b=b, lv=lv: math.log((100 + b * (L + 1) / lv) / (100 + b * L / lv)) * 100) if i != 57 else (lambda L, b=b, lv=lv: b / lv / tome * 100)
+        if i == 89: own = lambda L: sum(math.log((100 + float(x['bonus']) * (101 + L) / (100 + lv)) / (100 + float(x['bonus']) * (100 + L) / (100 + lv))) * 100 for j, x in U.items() if 61 <= j <= 88 and x['level'] and float(x['bonus']) > 0)
+        e = max((sum(v) / 11 for v in eng.get(r['key'], {}).values()), default=0)
+        g = own if i == 89 or not e else (lambda L, e=e: e)
+        cand.append({'sys': 'Vault', 'name': r['name'], 'lv': lv, 'max': r['max_level'], 'cost': lambda L, k=k, c0=c0: k * c0(L), 'gain': g})
+    for u in D.get('account.adviceFish.upgrades'):
+        cand.append({'sys': 'Advice Fish', 'name': _nice(u['name']), 'lv': u['level'], 'max': 10 ** 9, 'cost': lambda L, u=u: 1.15 ** L * 10.01 ** u['x3'],
+                     'gain': lambda L, u=u: math.log((100 + (L + 1) / (101 + L) * u['x2']) / (100 + L / (100 + L) * u['x2'])) * 100})
+    buys, left = [], money
+    while len([b for b in buys if b[0] == 'Vault']) < 10 and len(buys) < 400:
+        ok = [c for c in cand if c['lv'] < c['max'] and c['cost'](c['lv']) <= left]
+        if not ok: break
+        c = max(ok, key=lambda c: c['gain'](c['lv']) / c['cost'](c['lv'])); left -= c['cost'](c['lv']); c['lv'] += 1; buys.append((c['sys'], c['name'], c['lv']))
+    vb = [b for b in buys if b[0] == 'Vault']; fb = {}
+    for s, n, L in buys:
+        if s == 'Advice Fish': a = fb.setdefault(n, [L - 1, L]); a[1] = L
+    out = []
+    if vb: out.append(act('Global', 'Vault', f"Vault: next {len(vb)} buys in order", f"all 10 plus the Advice Fish buys take {(money - left) / money * 100:.0f}% of your coins; order is my read", 3, 1, 'books.json', D_utc(),
+                          items=[f"{i}. {n} to {L}" for i, (_, n, L) in enumerate(vb, 1)]))
+    if fb: out.append(act('Global', 'Advice Fish', 'Advice Fish: ' + ', '.join(f"{n} {a} -> {b}" for n, (a, b) in fb.items()), 'cheaper per gain than the next Vault buys', 3, 1, 'save', D_utc()))
+    return out
 
 
 def achievements(act, full):                                               # 48 (list only; "easiest" has no data source yet)
@@ -370,7 +501,7 @@ def D_utc():
 
 
 LINES = [library, lab_chips, super_talents, refinery, death_note, prayers, armor, breeding, lab, rift, tome, opals, monuments, beanstalk, emperor,
-         button, menagerie, dancing_coral, royal]
+         button, menagerie, dancing_coral, royal, gaming, summoning, sushi, class_trees, coins]
 
 
 def group_global(actions):

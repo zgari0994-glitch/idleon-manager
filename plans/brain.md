@@ -2,7 +2,7 @@
 Main goal: Spelunking (its next 4 caves unlock things other systems are waiting on (Teal Summoning, +30 meal levels, Ethereal Sigils))
 Active goals: sailing_boats_400_600
 - goal sailing_boats_400_600: 2 sailing lines first (2 moved up); efficiency gap: 3 higher-ranked lines pushed back, biggest Ticles: Glimbo: trade Char Coral for Monster Tax x6 (need 0); % cost not computed (target is not an optimizer input)
-Not read yet (adapters to build): statengine (on demand), killroy (run results shape unseen), cooking yellow points (goal pick = Zack), spec 2 Super Talents where-to-spend, spec 9 Worship sim on all 8 totems, spec 10 DNA + spice plan, spec 11 Cooking push plan, spec 12 skilling chips + rotation + jewels, spec 16/17 shared spending order, spec 19 Gaming bits + palette scorer, spec 20 wish ranking, spec 21 Slab shortest grinds, spec 22 land rank reset compare + bean trade lose/get/buy-after, spec 24 Summoning scorer, spec 25 Beanstalk drop maps, spec 32 Sushi scorer, spec 38 Advice Fish scorer, spec 41 class tree scorers, spec 42 outpost points, spec 43 Vault scorer, spec 45 card parks, spec 47 Storage sources, spec 51 new cogs, spec 8/15/39 earnable list + golden vine
+Not read yet (adapters to build): statengine (on demand), killroy (run results shape unseen), cooking yellow points (goal pick = Zack), spec 2 Super Talents where-to-spend, spec 9 Worship sim on all 8 totems, spec 10 DNA + spice plan, spec 11 Cooking push plan, spec 12 skilling chips + rotation + jewels, spec 16/17 shared spending order, spec 20 wish ranking, spec 21 Slab shortest grinds, spec 22 land rank reset compare + bean trade lose/get/buy-after, spec 25 Beanstalk drop maps, spec 45 card parks, spec 47 Storage sources, spec 51 new cogs, spec 8/15/39 earnable list + golden vine
 
 ## Main-goal chain: Spelunking
 - how: All characters on the final cavern (after the Pit of Pages fix) [Pulse 2026-11-01 7EkdEAkWYng 00:05:39]
@@ -44,6 +44,7 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
     - Make 9 more Opal (to 10) (corgan next-tier pick, ~2 min on all slots, bonus 0 -> 10)
 - T2 The Hole: next 10 opals go to Conjuror (has 30, corgan's best split is 42)
 - T2 Zenith Market: level TRUE ZEN 10 -> 11 (+4.76% accuracy on Tacular, +4.21% Mining efficiency on Topher, +3.21% Catching efficiency on Matic, costs 13 Zenith Clusters, you have 16)
+- T3 Advice Fish: Advice on Sleeping 6 -> 33, Advice on Being Tired 43 -> 57 (cheaper per gain than the next Vault buys) [boosts spelunking: Advice on Being Tired when affordable (my read)]
 - T3 Death Note: 5 of 14 eclipses left, quickest first (corgan's AFK kill credit, not yet checked against a real claim; 4 have no safe AFK map yet)
     - Eamsy Earl (W7 Seaweed Street): Cat, 8 min, 21M kills left
     - Eggroll (W7 Sushi Perimeter): Cat, 53 min, 122M kills left
@@ -65,9 +66,26 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
 - T3 Armor Smithy: finish the Prehistoric set (reminder: 2.00x EXP Gain in all World 7 Skills)
 - T3 Cogs: rearrange the board for construction EXP (31 moves) (+32% construction EXP, build speed drops 52%)
 - T3 Coral Reef: next Dancing Coral is +3% Research EXP (74 of 2.97K Neon Coral)
+- T3 Gaming: bits and palette plan (palette order is my read)
+    - Next Superbit: Lucky Snail, 6e65 bits, you have 2e64 (30x short)
+    - It does nothing until the snail is past Lv 25 (it's 17 now), so the first one that helps is Slabby Research at 3e67
+    - Days left can't be read yet: bits only bank when you harvest
+    - Bits sources giving nothing yet: Log Game (needs the Pro Log Flipper Superbit), Lamp, DJ Musto palette color, Meritocracy, Sushi Station
+    - Palette, run these 4: Lilac Purple, Periwinkle, Babby Blue, Heather Purple (most bonus gained per plant)
+    - Running now: Pair Green, Light Cyan, Creamy Orange, Peachy Pink
+    - Best Black Star picks: Minty Blue, Pair Green, Offwhite
+    - Missing colors closest to dropping: Chartreuse (1 in 3,030 plants), Lime Green (1 in 3,333 plants), Ocean Blue (1 in 4,545 plants)
+    - Palette luck is 33x. Sources still at 0: Gamer Luck, Lucky Snail, Exotic shop, Arcade
 - T3 Jelly: 2 things to do ()
     - Save for Another Unlock (4.87B bloodcells) (corgan step 1; 3.88B free now, ~0.7 days of his projected wait; boss 19 clear ~20 days out)
     - Re-lay the board (35 moves) (corgan dps layout +11.41%)
+- T3 Sushi: buy these for bucks per hour (21% more bucks an hour, each pays itself back within 2 days)
+    - 1. Customer Surcharge I 210 -> 247
+    - 2. Hourly Wage Meter 380 -> 435
+    - 3. Customer Surcharge II 157 -> 175
+    - 4. Sushi Tier Vision 141 -> 155
+    - Also affordable, they don't raise bucks per hour directly so they can't be ranked: Fastburn Fuel II, Fuel Capacity II, Fastburn Fuel I, Fuel Capacity I, Shake N' Bake, Quickpay Fee, Wholesale Pricing, Fuel Capacity III, Milktoast Slot, Sushi Slot, Fastburn Fuel III, Superior Sushi Skillz, Quality Freshness, Fastburn Fuel IV, Hot Slot, Charcoal Fireplace
+    - Locked by Research (you're at 52): Bottomless Shakers at 53, Fuel Capacity IV at 55, 2nd Degree Searing at 56
 - T3 The Button: Save up 4.77e21 Feathers for your pal Orion (you have 17.6Q)
 - T3 Tome: 40,077 points, 7,754 to the next bracket (closest to their next step)
     - Items Found: 1.61K of 1.62K
@@ -75,10 +93,27 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
     - Total Cooking Meals LV: 8.07K of 8.16K
     - Total Digits of all Deathnote Kills: 1.03K of 1.05K
     - Unique Obols Found: 92 of 96
+- T3 Vault: next 10 buys in order (all 10 plus the Advice Fish buys take 1% of your coins; order is my read)
+    - 1. Vault Mastery III to 23
+    - 2. Vault Mastery III to 24
+    - 3. Cooking Knowledge to 444
+    - 4. Cooking Knowledge to 445
+    - 5. Finders Keepers to 201
+    - 6. Cooking Knowledge to 446
+    - 7. Finders Keepers to 202
+    - 8. Cooking Knowledge to 447
+    - 9. Cooking Knowledge to 448
+    - 10. Rest of the Essentials to 162
 
 ## Zemo
-- T2 Grimoire: level Superior Crop Research 74 -> 75 (+0.61% coins on Zemo, +0.13% damage on Tachio, costs 27.3B Femur bones, you have 1.06T)
 - T2 Super Talents: you have 2 points to spend (unspent on the save)
+- T3 Grimoire: spend your bones, 19 levels (+7% form damage, +3% bones)
+    - 1. Wraith Damage V 92 -> 97
+    - 2. Bovinae Hoarding 46 -> 48
+    - 3. Wraith Destruction III 90 -> 96
+    - 4. Femur Hoarding 130 -> 132
+    - 5. Wraith Damage III 156 -> 160
+    - Next unlock: Wraith Destruction IV at 7,200 total levels (now 7,136)
 - T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 30 talents can't be scored)
     - #11 'str'ess Tested Garb, book to 339: +23.4% coins, takes 183 points
     - #12 Carry A Big Stick, book to 339: +22.2% kills, takes 115 points
@@ -96,6 +131,20 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
     - #25 Knowledge Is Power, book to 339: +9.51% damage, takes 111 points
     - #48 Individuality, book to 339: +3.26% damage (other preset), takes 163 points
     - #51 Virile Vials, book to 339: +1.64% damage, takes 213 points
+- T3 Summoning: buy these for the next Teal fight (Maple and her Nostalgic Spearfish, win = 18.50x Total DMG) (army health 5.37T to 11.6T, damage 43.9T to 45.7T, all affordable now)
+    - 1. Glombolic Units 63 -> 93
+    - 2. Undying Units 120 -> 150
+    - 3. Unit Wellness 177 -> 225
+    - 4. Unit Hitpoints 220 -> 265
+    - 5. Unit Ache Pea 172 -> 207
+    - 6. Infinite Health 134 -> 156
+- T3 Tesseract: spend your tachyons, 25 levels (+6% form damage, +5% tachyons)
+    - 1. Verdon Hoarding 43 -> 46
+    - 2. Arcanist Cataclysm III 70 -> 77
+    - 3. Arcanist Damage III 125 -> 132
+    - 4. Fractal Tesseract 12 -> 13
+    - 5. Arcanist Damage IV 202 -> 209
+    - Next unlock: Astrology Cultism at 2,850 total levels (now 2,773)
 - Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (2.78B credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Ticles
@@ -127,6 +176,7 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
     - 3h later: collect, change 23 outposts
     - 12h later: collect, change 29 outposts
     - 24h later: collect
+    - Level-up points: put them in Expanded Barracks at every outpost (most collection per point)
 - Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (208M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Bish
@@ -141,7 +191,6 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
 - Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (206M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Tacular
-- T2 Compass: level Abomination Slayer XVII 3 -> 4 (+1.37% Laboratory EXP on Tastic, +0.28% Laboratory efficiency on Tachio, +0.18% Cooking efficiency on Tachio, costs 884M Moondust, you have 1.61B)
 - T2 Breeding: put Quenchie on the shiny fence (next level is +3% shiny speed for 24.1K EXP; Green Mushroom (26 on the fence) needs 611K for the same. After that: Crescent Spud (27.9K), Wode Board (28K))
 - T2 Super Talents: you have 3 points to spend (unspent on the save)
 - T2 Put 1 trap on Bunny (40h) for Bunny Brew 8 -> 9 (needs 622k more, one 40h box of 1 covers it)
@@ -149,6 +198,13 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
 - T2 Put 7 traps on Tuttle (40h) for Turtle Tisane 12 -> 13 (needs 52.5M more, one 40h box of 7 covers it)
 - T2 Put 18 traps on Mousey (40h) for Bubonic Burp 12 -> 13 (needs 882M more, one 40h box of 18 covers it)
 - T2 Totle: switch EXP-only traps to critter traps (trapping 115 is past Royal Traps (48), EXP traps add no critters)
+- T3 Compass: spend your dust, 445 levels (+36% form damage, +16% dust)
+    - 1. Tempest Damage 168 -> 213
+    - 2. Tempest Damage III 162 -> 262
+    - 3. Mountains of Dust 33 -> 54
+    - 4. De Dust I 184 -> 227
+    - 5. Abomination Slayer I 210 -> 246
+    - 6. Abomination Slayer XIX 37 -> 50
 - T3 Breeding: to push it, kill actively with Whale Wallop (about 2,400 active kills = 1 extra hour on the fence, eggs and spices (idleon.wiki). AFK and candy kills don't count)
 - T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 34 talents can't be scored)
     - #14 High Polymer Limbs, book to 339: +18.8% kills, takes 99 points

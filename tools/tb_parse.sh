@@ -9,7 +9,7 @@ if [ ! -d "$TB/.git" ]; then mkdir -p "$(dirname "$TB")"; git clone -q --depth 1
 OLD=$(git -C "$TB" rev-parse HEAD); git -C "$TB" pull -q --ff-only || echo "WARN: Toolbox source update failed, using $OLD"
 NEW=$(git -C "$TB" rev-parse HEAD)
 if [ ! -d "$TB/node_modules" ] || ! git -C "$TB" diff --quiet "$OLD" "$NEW" -- package.json; then (cd "$TB" && npm install --ignore-scripts --no-audit --no-fund >/dev/null 2>&1); fi
-cp "$REPO/tools/tbparse/zack.test.mjs" "$REPO/tools/tbparse/zack.config.mjs" "$TB/tools/parse-golden/"
+cp "$REPO/tools/tbparse/zack.test.mjs" "$REPO/tools/tbparse/zack.config.mjs" "$REPO/tools/tbparse/plans.mjs" "$TB/tools/parse-golden/"
 (cd "$TB" && ZRAW="$D/raw.json.gz" ZOUT="$D/tb_parsed.json.gz" ZCOMMIT="$NEW" VITE_CONFIG_NATIVE_IGNORE_WARNING=true \
   npx vitest run --config tools/parse-golden/zack.config.mjs 2>&1 | grep -E "FAIL|Error" | head -5 || true)
 test -s "$D/tb_parsed.json.gz" || { echo "ERROR: Toolbox parse produced nothing"; exit 1; }

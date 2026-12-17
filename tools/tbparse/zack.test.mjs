@@ -21,6 +21,8 @@ import { getJadeUpgCost } from '@parsers/world-6/sneaking';
 import { getEventShopRotation } from '@parsers/misc';
 import { getRefineryCycleTimes, getSaltsBalance, getSaltMatsTimeLeft, getPrinterCoveredMats, calcTimeToRankUp } from '@parsers/world-3/refinery';
 
+import { buildPlans } from './plans.mjs';
+
 // ---- Zack 2026-11-28: numbers the website computes in its pages (pending "website-only" gaps)
 const safe = (fn, fb = null) => { try { return fn(); } catch (e) { return { error: String(e).slice(0, 120) }; } };
 const slim = (steps, n = 15) => (Array.isArray(steps) ? steps.slice(0, n).map((s) => {
@@ -149,6 +151,7 @@ it('parse save', () => {
   account._zack = {};
   try { account._zack.bubbleCosts = bubbleCosts(account); } catch (e) { console.log('extra bubbleCosts failed', e); account._zack.bubbleCostsError = String(e); }
   try { account._zack.web = websiteExtras(account, characters); } catch (e) { console.log('extra web failed', e); account._zack.webError = String(e); }
+  try { account._zack.plans = buildPlans(account, characters, fx.data ?? fx); } catch (e) { console.log('extra plans failed', e); account._zack.plansError = String(e); }
   try { account._zack.alerts = toolboxAlerts(account, characters, (t || Date.now() / 1000) * 1000); } catch (e) { console.log('extra alerts failed', e); account._zack.alertsError = String(e); }
   const out = clonePlain({ account, characters, _meta: { parsed_at_save_time: t, toolbox_commit: process.env.ZCOMMIT || '' } });
   fs.writeFileSync(process.env.ZOUT, zlib.gzipSync(JSON.stringify(out)));
