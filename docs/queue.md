@@ -3,15 +3,10 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 209, 2026-12-18. Latest save 20261218T1513 (live). No pull run by Claude. No model code changed.
-- Spec item 10 (b): Zack picked "chase the formula from game code" (option 2). FOUND in the game client N.js (legendsofidleon.com/ytGl5oc/N.js, read in the built-in browser, 2026-12-18):
-  Every trash adds Breeding("GeneticsPerTrashPet") to Breeding[3][8] (single trash, new-pet trash and AutoUseAllEggies all use it).
-  GeneticsPerTrashPet = floor( (randomInt(3,5) + randomFloat() + Holes("B_UPG",52)/100) * (1 + (C(0)+C(6)+C(11)+C(13))/4) )
-  C(e) = PetArenaCrucBonus = 1 if arenaCruc > e else 0. arenaCruc = Crucible waves reached = Toolbox breeding.maxCrucibleLevel (OptionsListAccount[628]). So Crucible waves past 0/6/11/13 each add +25%, max x2.
-  Holes("B_UPG",52) = 0 unless cavern schematic 52 is owned (Holes[13][52] != 0); then its base value (name not looked up yet: find in Toolbox parsers/world-5/hole.ts).
-  So base per trash ~3 to 6 before multipliers (the wiki's "2 to 6" was close but wrong).
-- NEXT TODO: spec item 10 (b) build the Dead DNA source line from the formula above: read maxCrucibleLevel + schematic 52 via data.py (DataMissing if absent), compute min/avg/max DNA per trash, trashes needed for the next Grand Martial level, and name the cheapest unclaimed lever (next Crucible threshold wave or schematic 52). No hand numbers.
-- Unchanged from T204-T208: territory line not yet seen on a real pull, check-owed list, NOT BUILT list after 10, Dec 13 patch, Islands trash numbers (Zack in game). dead_dna read error on cards-new until the next daily run adds pet_upgrades.
+Thread 210, 2026-12-18. Latest save 20261218T1513 (live). No pull run by Claude.
+- DONE spec item 10 (b) (manager c7f29a3): model/brain_spec.py dead_dna_source, Tacular card. Reads breeding.deadCells/maxCrucibleLevel/arenaBonuses/petUpgrades + caverns.engineerBonuses index 52 (DNA Rock Tumbler, totalBonus 600 = +6 per trash). Crucible C(0/6/11/13) = the four 1.25X Grey DNA bonuses at waves 5/50/125/175 (additive, max x2). His save: 9 to 11 DNA per trash, Crucible 0 (x1), ~11 trashes for Grand Martial 51, lever = Crucible wave 5 (11 to 14), Crucible gated by Luminous Menagerie. randomInt inclusive = my read. Rock Tumbler cap (x3=10?) not checked vs Toolbox hole.ts.
+- NEXT TODO: spec item 11 Cooking push plan (brain_spec TODO list order).
+- Unchanged from T204-T209: territory line not yet seen on a real pull, check-owed list, NOT BUILT list after 10, Dec 13 patch, Islands trash numbers (Zack in game). dead_dna (10 a) read error on cards-new until the next daily run adds pet_upgrades.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.
