@@ -241,11 +241,26 @@ def breeding(act, full):                                                   # 10
             why += f"; {on['name']} ({on['on_fence']} on the fence) needs {_short(on['cost'])}" + (' for the same' if 'Faster Shiny' in on['effect'] and per(on) == per(b) else '')
         if rows[1:3]: why += '. After that: ' + ', '.join(f"{r['name']} ({_short(r['cost'])})" for r in rows[1:3])
         out.append(act('Tacular', 'Breeding', f"Breeding: put {b['name']} on the shiny fence", why, 2, 0, 'upgrades.json:breeding', u['save_utc']))
+    out += _territory_swaps(act)
     t = [x for c in _data().characters if full.get(c['name']) == 'Totle' for x in _talents(c) if 'ENHANCEMENT_ECLIPSE' in (x.get('name') or '')]
     if t and (t[0].get('level') or 0) >= 150:
         out.append(act('Tacular', 'Breeding', 'Breeding: to push it, kill actively with Whale Wallop',
                        'about 2,400 active kills = 1 extra hour on the fence, eggs and spices (idleon.wiki). AFK and candy kills don\'t count', 3, 5, 'save', D_utc()))
     return out
+
+
+def _territory_swaps(act):
+    # Spec 10 (c), T206: model/territory.py search = Toolbox territory formula, stored pet swaps, greedy.
+    # Score = bar fills per hour summed over territories (my read: Toolbox has no spice/hr). Card floor 0.1% per swap.
+    from model import territory as TR
+    r = TR.search(); names = json.load(open(Path(__file__).resolve().parent.parent / 'sources' / 'toolbox' / 'monster_names.json'))
+    mv = [m for m in r['moves'] if m['gain_pct'] >= 0.1]
+    if not mv: return []
+    nm = lambda n: names.get(n) or n.replace('_', ' ')
+    steps = '; '.join(f"{m['territory']}: {nm(m['out'][0])} ({_short(m['out'][2])}) out, stored {nm(m['in'][0])} ({m['in'][1]} gene, {_short(m['in'][2])}) in" for m in mv)
+    gain = sum(m['gain_pct'] for m in mv)
+    return [act('Tacular', 'Breeding', f"Breeding: {len(mv)} territory pet swap{'s' if len(mv) > 1 else ''}, about +{gain:.1f}% spice",
+                steps + ' (Toolbox forage formula; spice per bar fill is my read)', 3, 1, 'territory.py', r['save'])]
 
 
 def _talents(o):

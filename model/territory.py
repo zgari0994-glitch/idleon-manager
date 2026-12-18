@@ -87,8 +87,8 @@ LOCKED = {'Converter', 'Alchemic', 'Monolithic', 'Looter'}
 def genes():
     global GENES
     if GENES is None:
-        f = Path('/home/claude/work/tbsrc/IdleonToolbox/data/website-data/shared-data.json')
-        GENES = json.load(open(f))['petGenes']
+        # Vendored from Toolbox data/website-data/shared-data.json petGenes (name + abilityType only), T206
+        GENES = json.load(open(ROOT / 'sources' / 'toolbox' / 'pet_genes.json'))
     return GENES
 
 
