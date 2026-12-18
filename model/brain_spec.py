@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 RES = ROOT / 'results' / 'corgan'
 
 TODO = ['2 Super Talents where-to-spend',
-        '12 skilling chips + rotation + jewels', '16/17 shared spending order', 
+        '16/17 shared spending order', 
         '20 wish ranking', '21 Slab shortest grinds', '22 land rank reset compare + bean trade lose/get/buy-after', 
         '25 Beanstalk drop maps', 
         '45 card parks', '47 Storage sources', '51 new cogs', '8/15/39 earnable list + golden vine']
@@ -149,19 +149,62 @@ def library(act, full):                                                    # 1: 
                 + (f"; {len(un.get(idx, ()))} talents can't be scored" if un.get(idx) else ''), 3, -5, 'books.json', d['save_utc'], items=L) for (idx, nick), L in by.items()]
 
 
-def lab_chips(act, full):                                                  # 12: swaps with a spare chip that gain and cost nothing that counts
-    d = _res('books'); out = []
-    for c in d['systems']['lab_chips']['characters']:
+def lab_chips(act, full):                                                  # 12: chips for what each character is doing now, spares allocated once
+    """Activity = the save's afkType: a skill scores that skill's EXP/efficiency/AFK rows, FIGHTING or idle scores the CORE combat stats.
+    A swap counts at +0.1% or more with nothing that counts dropping past -0.1%. Spare chips (Repository) are shared, so swaps are taken
+    best-first across all 11 and each spare is used once; swaps left over feed the rotation buy line in lab_shop()."""
+    d = _res('books'); D = _data(); S = d['systems']['lab_chips']
+    act_of = {c['name']: (c.get('afkType') or '') for c in D.characters}
+    spare = {}
+    for r in S['rows']: spare[r['name'].split(' for ')[0]] = r.get('spare') or 0
+    cand = []
+    for c in S['characters']:
+        a = act_of.get(c['name'], ''); skill = a.title() if a and a.upper() not in ('FIGHTING', 'NOTHING') else None
         tot, names = {}, {}
         for st in c['stats']:
-            lab = CORE.get(st['stat']) if not st.get('skill') else None
+            if skill: lab = f"{skill} {st['stat'].replace('skill-', '').replace('-', ' ')}" if (st.get('skill') or '').lower() == skill.lower() else None
+            else: lab = CORE.get(st['stat']) if not st.get('skill') else None
             if not lab: continue
             for r in st['ranked_by_gain_per_cost']: tot.setdefault(r['key'], {})[lab] = r['gain_pct']; names[r['key']] = r['name']
-        ok = [(max(g.values()), k, g) for k, g in tot.items() if max(g.values()) >= 0.1 and min(g.values()) > -0.1]
-        if not ok: continue
-        g, k, gs = max(ok, key=lambda x: x[0]); lab = max(gs, key=gs.get); new, old = names[k].split(' for ')
-        out.append(act(full.get(c['name'], c['name']), 'Lab', f"Lab: swap {old} for {new}" if old != 'empty' else f"Lab: put {new} in the empty chip slot",
-                       f"+{g:.3g}% {lab}, nothing combat-related drops", 3, 1, 'books.json', d['save_utc']))
+        for k, g in tot.items():
+            if max(g.values()) >= 0.1 and min(g.values()) > -0.1:
+                lab = max(g, key=g.get); new, old = names[k].split(' for ')
+                cand.append((g[lab], c['name'], new, old, lab, skill))
+    cand.sort(key=lambda x: -x[0]); done, out, unmet = set(), [], []
+    for g, nm, new, old, lab, skill in cand:
+        if nm in done: continue
+        if spare.get(new, 0) < 1: unmet.append((g, nm, new, lab)); continue
+        spare[new] -= 1; done.add(nm); who = full.get(nm, nm)
+        out.append(act(who, 'Lab', f"Lab: swap {old} for {new}" if old != 'empty' else f"Lab: put {new} in the empty chip slot",
+                       f"+{g:.3g}% {lab} while {('AFK on ' + skill) if skill else 'fighting'}, nothing that counts drops; spare chip from the Repository", 3, 1, 'books.json', d['save_utc']))
+    lab_chips.unmet = [u for u in unmet if u[1] not in done]
+    return out
+
+
+def lab_shop(act, full):                                                   # 12: rotation chips worth buying + missing jewels as targets
+    if not hasattr(lab_chips, 'unmet'): lab_chips(lambda *a, **k: None, full)
+    D = _data(); L = D.get('account.lab'); chips = {c['index']: c for c in L['chips']}; utc = D_utc(); out = []
+    def need(reqs):
+        parts = []
+        for r in reqs:
+            raw, n = r.get('rawName', ''), _nice(r.get('name'))
+            if raw.startswith('CookingSpice'): parts.append(f"{_short(r['amount'])} {n} spice")
+            elif raw.startswith('CookingM'): parts.append(f"{_short(r['amount'])} {n}")
+            else: parts.append(f"{_short(r['amount'])} {n} (have {_short(D.item_count(raw))})")
+        return ', '.join(parts)
+    for i in L.get('currentRotation') or []:
+        c = chips.get(i)
+        if not c: continue
+        nm = _nice(c['name']); want = [u for u in lab_chips.unmet if u[2] == nm]
+        if not want: continue
+        g, who, _, lab = want[0]
+        out.append(act('Cat', 'Lab', f"Lab shop: buy {nm} while it's in the rotation",
+                       f"{full.get(who, who)} gains +{g:.3g}% {lab} and no spare is left" + (f" ({len(want)} characters want one)" if len(want) > 1 else '') + f"; needs {need(c['requirements'])}",
+                       3, 1, 'save + books.json', utc))
+    miss = [j for j in L['jewels'] if not j.get('acquired')]
+    if miss:
+        out.append(act('Cat', 'Lab', f"Lab: {len(miss)} jewels not owned yet", "target list with what each needs; not scored (no jewel gain adapter)", 3, -5, 'save', utc,
+                       items=[f"{_nice(j['name'])} ({_nice(j['description'])}): needs {need(j['requirements'])}" for j in miss]))
     return out
 
 
@@ -636,7 +679,7 @@ def D_utc():
     return _UTC
 
 
-LINES = [library, lab_chips, super_talents, refinery, death_note, prayers, armor, breeding, dead_dna, dead_dna_source, lab, rift, tome, opals, monuments, beanstalk, emperor,
+LINES = [library, lab_chips, lab_shop, super_talents, refinery, death_note, prayers, armor, breeding, dead_dna, dead_dna_source, lab, rift, tome, opals, monuments, beanstalk, emperor,
          button, menagerie, worship, dancing_coral, royal, gaming, summoning, sushi, class_trees, coins, cooking]
 
 
