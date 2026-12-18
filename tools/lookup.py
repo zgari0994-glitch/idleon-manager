@@ -438,6 +438,18 @@ def render_levels(key, lst, spec):
     rows, maxed, locked = [], 0, []
     if not all(isinstance(d, dict) for d in lst):
         return [f'{key}: {len(lst)} items (non-dict list)']
+    if key in ('shopCaptains', 'captains') and any('firstBonusName' in d for d in lst):   # T201: captains are rolls, not upgrades
+        def roll(d):
+            out = []
+            for k in ('first', 'second'):
+                if int(d.get(f'{k}BonusIndex', -1)) < 0: continue
+                out.append(f"{d.get(f'{k}BonusName') or '?'} {fmt(d.get(f'{k}BonusValue'))}/lv (now {fmt(d.get(f'{k}Bonus'))})")
+            return ', '.join(out) or 'no rolls'
+        lines = [f"  {key}: {len(lst)}"]
+        for i, d in enumerate(lst):
+            tag = f"cost {fmt(d.get('cost'))}" if key == 'shopCaptains' else f"{d.get('captainMappedIndex', i)}"
+            lines.append(f"    {tag} Lv {fmt(d.get('level'))}: {roll(d)}")
+        return lines
     empty = sum(1 for d in lst if PLACEHOLDER(d))
     lst = [d for d in lst if not PLACEHOLDER(d)]
     for d in lst:
