@@ -445,3 +445,7 @@ Thread 198, 2026-12-12. Latest save 20261211T2328 (live). No pull. No code chang
 
 ## T205 (2026-12-18) Spec 10 (c) territory forage port
 model/territory.py: Toolbox parsers/world-4/breeding.ts territory forageSpeed ported 1:1; validate = 0 mismatches on 28 territories, save 20261218T1513 (vault upgrade 56 = x4.9; Toolbox fightPower req 0 on all rows). Handoff note correction: Fastidious/Flashy are getCombatMixGeneMulti (1.5x each; Fastidious if a combat pet is on the team, Flashy if none). Swap search: stored pets (raw PetsStored, gene via Toolbox petGenes) into each slot, neighbors re-scored, greedy; score = sum(forageSpeed/reqProgress) (my read). Locked genes never swapped out: Converter, Alchemic, Monolithic, Looter (first unlocked run swapped out Converters/Alchemics for +62% on paper, which ignores their value). Result: +2.8% total, top move Dr. Def slot 1 Borger 165k -> 270k. Not yet on a card.
+
+## T207 (2026-12-18) Spec 10 (a) pet_upgrades adapter (runner 04dfdfe)
+Toolbox components/World4/Breeding/BreedingUpgrades.jsx calcCellCost / calcFoodCost and parsers/world-4/breeding.ts calcUpgradeBonus ported; level from breedingData[2], max from Toolbox parse (Blooming Axe includes Minehead bonus). Check: Grand Martial 49 -> 3*50*1.01^49 = 244 matches T204. corgan descriptors read breedingData[2] only at [0] (skill-exp breedCount), so rows 1-12 rank as a cost list, never a made-up order. Save 1513: 0 mismatches, ~4s.
+
