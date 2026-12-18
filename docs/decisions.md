@@ -466,3 +466,9 @@ Zack picked option 2. N.js read in the built-in browser. GeneticsPerTrashPet = f
 ## T213 2026-12-18 spec 16/17 shared spending design
 A: Zack "Approve". Text: "Shared spending: every line that spends a resource reports the resource, cost, gain and who. Per resource, the order is: (1) asks that are a step in today's main-goal chain or something it waits on, (2) then asks that top the most tracked stats (the engine's no-weights rule), (3) ties broken by gain per cost. The balance is walked down that order, and a line shows only if it still fits after everything above it. The card shows only the buys to make, nothing about what doesn't fit. Divinity points: corgan's spiral reserve comes first, then God Rank and Coral Kid go through the same order. God Rank uses the game's rank (Toolbox's number, 6 today). Its line shows the cost per try, the chance, and the cost of a sure rank against points above the reserve. Blessings join the bits, gold, particles and coins orders on Bish's card."
 God Rank: Toolbox godRank = Divinity[25] - 10 (6); corgan shows raw 16. No cheap-buy shortcut (Zack). Build next thread.
+
+
+## T214 (2026-12-18) spec 16/17 shared spending built
+- model/brain_spec.py: spend_step (per resource: chain, then n tracked stats, then gain/cost; balance walked, misfits dropped), blessings, divinity_points; retire drops old God Rank + Coral Kid lines; '16/17' removed from TODO.
+- model/brain.py: upgrade lines carry spend={res,cost,have(full balance),gain,n}; spend_step runs after chain/need flags, before sort.
+- Check on 20261218T1513: 90 lines, 0 errors. Bish: Coral Kid Class EXP 5->6 (580M), God Rank offering 1 for rank 7 (4.71B/try, 1%; sure 471B); 8 blessings fit (bits 4, particles 3, gold 1, coins 1).

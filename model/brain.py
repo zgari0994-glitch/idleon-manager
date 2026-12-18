@@ -232,9 +232,10 @@ def adapt_upgrades(latest_utc):
         pool = {}
         for k in ('particles', 'clusters', 'lumi', 'bits'):
             if isinstance(s.get(k), (int, float)): pool[s.get('currency')] = s[k]
+        start = dict(pool)                                             # 16/17: full balance for the shared spend step
         for rank, (_, cost, key, cidx, t, r) in enumerate(sorted(cand, key=lambda c: (c[0], c[1]))):
             cur = r.get('cost_currency') or s.get('currency')
-            if cur not in pool and isinstance(s.get('points_left'), (int, float)): pool[cur] = s['points_left']  # T131: 1 point = 1 line
+            if cur not in pool and isinstance(s.get('points_left'), (int, float)): pool[cur] = start[cur] = s['points_left']  # T131: 1 point = 1 line
             owned = r.get('owned', pool.get(cur))
             spent = pool.get(cur, owned)
             if isinstance(cost, (int, float)) and cost and isinstance(spent, (int, float)):
@@ -248,7 +249,8 @@ def adapt_upgrades(latest_utc):
             costs = f", costs {short(cost)} {cur}" if cost else ''
             out.append(act(who, NICE.get(sk, sk), f"{NICE.get(sk, sk)}: level {t['row'].get('name', key)}{lvl}",
                            f"{gains}{costs}" + (f", you have {short(owned)}" if isinstance(owned, (int, float)) else ''),
-                           2, rank, f'upgrades.json:{sk}', save, key=key, n_stats=len(t['stats'])))
+                           2, rank, f'upgrades.json:{sk}', save, key=key, n_stats=len(t['stats']),
+                           spend={'res': cur, 'cost': cost, 'have': r.get('owned', start.get(cur)), 'gain': best[0][1][0] if best else 0, 'n': len(t['stats'])}))
         # timers ready / caps full (tier 0)
         if sk == 'equinox' and s.get('bar_full_now'):
             out.append(act('Global', 'Equinox', 'Equinox: bar is full, spend it', 'a full bar stops filling', 0, 0, 'upgrades.json:equinox', save))
@@ -1015,6 +1017,8 @@ def build():
         if n in chain_nodes: a['chain'] = True
         if ch_info and n == ch_info['node']: a['main'] = True   # T141 queue 66: plan block lists computed lines on the main goal
         a['age_h'] = age(a['save_utc'], latest_utc)
+    try: acts = brain_spec.spend_step(acts)           # spec 16/17: one spend walk per resource, after chain flags
+    except Exception as e: missing.append(f"ERROR spec spend_step: {type(e).__name__} {e}")
     acts.sort(key=lambda a: (a['tier'], -a['need'], not a.get('chain'), a['system'], a['rank']))
     goal_info = goal_gaps(goals, acts)
     parks = park(latest_utc, ch_info, links)

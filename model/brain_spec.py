@@ -14,7 +14,6 @@ ROOT = Path(__file__).resolve().parent.parent
 RES = ROOT / 'results' / 'corgan'
 
 TODO = ['2 Super Talents where-to-spend',
-        '16/17 shared spending order', 
         '20 wish ranking', '21 Slab shortest grinds', '22 land rank reset compare + bean trade lose/get/buy-after', 
         '25 Beanstalk drop maps', 
         '45 card parks', '47 Storage sources', '51 new cogs', '8/15/39 earnable list + golden vine']
@@ -51,7 +50,7 @@ def retire(acts):
         if s == 'Cogs' and 'conexp' not in t: continue                     # 51: only the Construction lock's goal (corgan default)
         if s == 'Sneaking': continue                                       # 23: no twin placement
         if s == 'Refinery': continue                                       # 3: one line per salt, built below
-        if s == 'God Rank': continue                                       # 17: waits for the one-plan compare
+        if s in ('God Rank', 'Coral Kid'): continue                        # 16/17: rebuilt in divinity_points through the spend step
         if s == 'Emperor': continue                                        # 26: "X of N" every day, built below
         if s == 'Beanstalk': continue                                      # 25: full missing list, built below
         if s == 'Gaming' and re.search(r'harvest|log|shovel|snail|squirrel', t, re.I): continue   # 19
@@ -671,6 +670,75 @@ def cooking(act, full):                                                    # 11:
     return out
 
 
+RES_NAME = {'sailingGold': 'gold'}
+
+
+def blessings(act, full):
+    """16/17 (A: Zack T213): every unmaxed blessing = one spend line on Bish; joins the bits / gold / particles / coins orders."""
+    D = _data(); out = []
+    for d in D.system('divinity')['deities']:
+        c = d.get('cost') or {}; cost, typ = c.get('nextLevelCost') or c.get('cost'), c.get('type')
+        if d['level'] >= d['maxLevel'] or not cost or not typ: continue
+        hv = c.get('currency')
+        if isinstance(hv, dict): hv = hv.get('value') or hv.get('amount') or hv.get('totalAmount')
+        b = d.get('blessingBonus') or 0
+        res = RES_NAME.get(typ, typ); st = _nice(str(d.get('blessing', '')).replace('{', f"{b:,.0f}"))
+        gain = 100 * (b / max(1, d['level'])) / (100 + b) if 'Divinity PTS' in st else 0
+        out.append(act('Bish', 'Divinity', f"Divinity: level {d.get('name')} blessing {d['level']} -> {d['level'] + 1}",
+                       f"now {st}; costs {_short(cost)} {res}, you have {_short(hv)}", 2, 0, 'save', D_utc(),
+                       spend={'res': res, 'cost': cost, 'have': hv, 'gain': gain, 'n': 0}))
+    return out
+
+
+def divinity_points(act, full):
+    """16/17 (A: Zack T213): corgan's spiral reserve first; God Rank + Coral Kid buys then go through the spend step
+    on the points above it. God Rank = Toolbox's game rank (raw Divinity rank minus 10)."""
+    d = _res('coralkid')
+    if not d.get('unlocked'): return []
+    rs = d.get('reserve') or {}; kept = (rs.get('points') or 0) if rs.get('available') else 0
+    have, out, U = max(0, (d.get('points') or 0) - kept), [], d['save_utc']
+    rank = _data().system('divinity')['godRank']
+    offers = (d.get('offering_plan') or {}).get('offers') or []
+    tr, sure = next((o for o in offers if o.get('recommended')), None), next((o for o in offers if o.get('chance', 0) >= 1), None)
+    ru = next((u for u in d.get('upgrades') or [] if u.get('id') == 'rank'), d.get('rank_up') or {})
+    if tr:
+        g = max(ru.get('claim_point_gain_pct') or 0, ru.get('claim_exp_gain_pct') or 0, ru.get('class_factor_gain_pct') or 0)
+        out.append(act('Bish', 'God Rank', f"God Rank: make offering {tr['slot'] + 1} for rank {rank + 1}, {_short(tr['cost'])} points a try at {tr['chance'] * 100:.0f}%",
+                       (f"a sure rank costs {_short(sure['cost'])}; " if sure else '') + f"you have {_short(have)} above corgan's spiral reserve ({_short(kept)} kept)"
+                       + (f"; rank up = +{g:.1f}% class factor" if g else ''), 2, 0, 'coralkid.json', U,
+                       spend={'res': 'Divinity points', 'cost': tr['cost'], 'have': have, 'gain': g, 'n': 0}))
+    for u in d.get('upgrades') or []:
+        if u.get('id') == 'rank' or not (u.get('unlocked') and u.get('safe') and u.get('currency') == 'points' and u.get('cost')): continue
+        g = max(u.get('claim_point_gain_pct') or 0, u.get('claim_exp_gain_pct') or 0, u.get('class_factor_gain_pct') or 0)
+        if g <= 0: continue
+        out.append(act('Bish', 'Coral Kid', f"Coral Kid: buy {u['name']} {u['level']} -> {u['level'] + 1}",
+                       f"+{g:.1f}% claim; costs {_short(u['cost'])} points, you have {_short(have)} above the spiral reserve", 3, 0, 'coralkid.json', U,
+                       spend={'res': 'Divinity points', 'cost': u['cost'], 'have': have, 'gain': g, 'n': 0}))
+    return out
+
+
+def spend_step(acts):
+    """16/17 shared spending (A: Zack T213 "Approve"). Per resource: (1) main-goal chain lines, (2) most tracked stats,
+    (3) gain per cost. Balance walked down that order; a line shows only if it still fits. Nothing shown for what doesn't fit."""
+    def num(x):
+        try: return float(x)
+        except (TypeError, ValueError): return None
+    by = {}
+    for a in acts:
+        s = a.get('spend')
+        if s: s['cost'], s['have'] = num(s.get('cost')), num(s.get('have'))
+        if s and isinstance(s.get('cost'), (int, float)) and s['cost'] > 0 and isinstance(s.get('have'), (int, float)):
+            by.setdefault(s['res'], []).append(a)
+    drop = set()
+    for res, L in by.items():
+        L.sort(key=lambda a: (not a.get('chain'), -(a['spend'].get('n') or 0), -(a['spend'].get('gain') or 0) / a['spend']['cost']))
+        left = min(a['spend']['have'] for a in L)
+        for i, a in enumerate(L):
+            if a['spend']['cost'] <= left: left -= a['spend']['cost']; a['spend']['order'] = i
+            else: drop.add(id(a))
+    return [a for a in acts if id(a) not in drop]
+
+
 def D_utc():
     global _UTC
     if _UTC is None:
@@ -680,7 +748,7 @@ def D_utc():
 
 
 LINES = [library, lab_chips, lab_shop, super_talents, refinery, death_note, prayers, armor, breeding, dead_dna, dead_dna_source, lab, rift, tome, opals, monuments, beanstalk, emperor,
-         button, menagerie, worship, dancing_coral, royal, gaming, summoning, sushi, class_trees, coins, cooking]
+         button, menagerie, worship, dancing_coral, royal, gaming, summoning, sushi, class_trees, coins, cooking, blessings, divinity_points]
 
 
 def group_global(actions):
