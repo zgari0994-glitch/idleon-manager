@@ -451,3 +451,6 @@ Toolbox components/World4/Breeding/BreedingUpgrades.jsx calcCellCost / calcFoodC
 
 ## T208 (2026-12-18) Spec 10 (a) manager side
 brain_spec.dead_dna (new LINES entry after breeding): reads upgrades.json pet_upgrades rows + no_stat_effect; Grand Martial of Shinytown first (Pulse 2026-10 "faster shinies is priority one", only creator-sourced order); N = levels affordable from dead_dna, cost per level = Toolbox calcCellCost baseMatCost*(1+L)*costMatScale^L from data.py. GM maxed -> cheapest-first cost list labeled no creator order. Raises (read error) until pet_upgrades is in upgrades.json. model/breeding.py: WEIGHT dict removed, rank = GM first then cost, wiki DNA income line removed. Test on 1513: 1 level, 244 of 389 DNA, matches T204/T207.
+
+## T209 2026-12-18: spec 10 (b) Dead DNA source, searched, blocked
+No DNA-per-trash formula in Toolbox (breeding.ts reads Breeding[3][8] deadCells only), corgan (data lists only), or creator transcripts (Griffy 2022-05-11 names trashing as the source, no amount). Game text confirms trashing mobs/eggs + Auto Use Trash Eggs toggle are the only sources. No line built; question to Zack in queue.md handoff. Next: spec 11.
