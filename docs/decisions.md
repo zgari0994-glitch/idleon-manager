@@ -454,3 +454,6 @@ brain_spec.dead_dna (new LINES entry after breeding): reads upgrades.json pet_up
 
 ## T209 2026-12-18: spec 10 (b) Dead DNA source, searched, blocked
 No DNA-per-trash formula in Toolbox (breeding.ts reads Breeding[3][8] deadCells only), corgan (data lists only), or creator transcripts (Griffy 2022-05-11 names trashing as the source, no amount). Game text confirms trashing mobs/eggs + Auto Use Trash Eggs toggle are the only sources. No line built; question to Zack in queue.md handoff. Next: spec 11.
+
+## T209 (cont) 2026-12-18: Dead DNA per trash formula found in game N.js
+Zack picked option 2. N.js read in the built-in browser. GeneticsPerTrashPet = floor((randomInt(3,5)+randomFloat()+Holes B_UPG 52/100) * (1+(count of Crucible waves reached > 0,6,11,13)/4)). arenaCruc = Toolbox maxCrucibleLevel (OptionsListAccount[628]). B_UPG 52 = 0 unless schematic 52 owned. Next: build line (queue handoff).
