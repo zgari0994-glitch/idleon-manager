@@ -87,11 +87,23 @@ def cog_text(a):
 # ---------------- sections ----------------
 
 def super_talents(act, full):                                              # 2
+    """Spec 2 (A: Zack T200): one line with the unspent count; where to spend only with a creator source.
+    Picks = model/supertalents.py (Griffy 2025-11-28 per-class guide + Pulse), its order, only talents the character has points in."""
     D = _data(); out = []
+    try:
+        import supertalents as ST; picks = ST.build()
+    except Exception:
+        picks = {}
     for c in D.characters:
         n = c.get('superTalentLeftToSpend')
-        if n: out.append(act(full.get(c['name'], c['name']), 'Super Talents',
-                             f"Super Talents: you have {n} point{'s' if n != 1 else ''} to spend", 'unspent on the save', 2, 0, 'save', D_utc()))
+        if not n: continue
+        nm = full.get(c['name'], c['name']); why = 'unspent on the save'
+        where = []
+        for r in (picks.get(nm) or picks.get(c['name']) or {}).get('presets', []):
+            if r.get('picks'):
+                where.append(f"preset {r['preset']} ({'skilling' if r['role'] == 'skill' else 'fighting'}): " + ', '.join(p for p, _ in r['picks']))
+        if where: why = 'Griffy/Pulse picks, in their order: ' + '; '.join(where)
+        out.append(act(nm, 'Super Talents', f"Super Talents: you have {n} point{'s' if n != 1 else ''} to spend", why, 2, 0, 'save', D_utc()))
     return out
 
 
