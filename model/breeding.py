@@ -10,11 +10,11 @@ import spend
 
 ROOT = Path(__file__).resolve().parent.parent
 SNAP = ROOT / 'snapshots' / (ROOT / 'snapshots' / 'LATEST').read_text().strip()
-# priority weights from sources: Pulse 2026-10 "priority one is faster shinies, then meal bonuses"; AutoReview Blooming Axe 2->10 (pet damage)
+# T208: no hand weights. Only creator-sourced order: Pulse 2026-10 "priority one is faster shinies" = Grand Martial of Shinytown first.
+# Everything else is a cost list (cheapest first), never a made-up rank. Rows come from upgrades.json pet_upgrades (runner 04dfdfe) when present.
+SOURCED = ['Grand Martial of Shinytown']
 NOSTAT = {'Shattershell Iteration', 'Gene Splicing', 'Overwhelmed Golden Egg', 'Failsafe Restitution Cloud', 'Rarity of the Egg'}   # chance/cost effects, not a stat %
-WEIGHT = {'Grand Martial of Shinytown': 3, 'Paint Bucket': 1.5, 'Blooming Axe': 2, 'Breedability Mobs': 1.5}
-NOTE = {'Grand Martial of Shinytown': 'Pulse 2026-10: faster shinies is priority one', 'Blooming Axe': 'AutoReview: 2 -> 10 for pet damage',
-        'Breedability Mobs': 'Heart VII pets 0/68 (AutoReview)', 'Gene Splicing': 'only helps unlock new mob types',
+NOTE = {'Grand Martial of Shinytown': 'Pulse 2026-10: faster shinies is priority one', 'Gene Splicing': 'only helps unlock new mob types',
         'Overwhelmed Golden Egg': 'new mob chance only', 'Failsafe Restitution Cloud': 'new/shiny mob chance'}
 
 
@@ -41,8 +41,13 @@ def build():
         ups.append({'name': name, 'lv': lv, 'max': mx, 'maxed': lv >= mx, 'effect': eff, 'have': dna, 'cost': cell, 'meal_cost': food})
         if lv >= mx: continue
         opts.append({'item': f"{name} {lv}/{mx}", 'currency': 'DNA', 'balance': dna, 'cost': cell, 'gain_pct': None,
-                     'stat': eff, 'weight': WEIGHT.get(name, 1), 'note': NOTE.get(name, '')})
+                     'stat': eff, 'note': NOTE.get(name, '')})
+    pu = _pet_upgrades()
+    if pu is not None:                                     # engine rows win (same Toolbox formula, checked vs the save)
+        dna = pu['dead_dna']; opts = [{'item': f"{r['name']} {r['level']}/{r['max_level']}", 'currency': 'DNA', 'balance': dna, 'cost': r['cost'],
+                                       'gain_pct': None, 'stat': r['effect'], 'note': NOTE.get(r['name'], '')} for r in pu['open']]
     ranked = spend.rank(opts)['DNA'] if opts else []
+    ranked.sort(key=lambda x: (0 if any(x['item'].startswith(s) for s in SOURCED) else 1, x['cost'] or 0))
     terr = []
     eggs = (sum(1 for e in B['eggs'] if e), int(B['eggCapacity']))
     tpe = f"{B['timeToNextEgg'] / 3600:.1f}h" if B.get('timeToNextEgg') else None
@@ -66,13 +71,26 @@ def build():
     return out
 
 
+def _pet_upgrades():
+    try:
+        s = json.load(open(ROOT / 'results' / 'corgan' / 'upgrades.json'))['systems']['pet_upgrades']
+    except (OSError, KeyError):
+        return None
+    op = [r for r in (s.get('rows') or []) + (s.get('no_stat_effect') or []) if r['level'] < (r.get('max_level') or 0)
+          and r['name'] != 'No Upgrade Selected']
+    return {'dead_dna': s.get('dead_dna') or 0, 'open': op}
+
+
 def card_lines(o):
     L = []
-    # Zack 2026-11-21: sourced order beats my gain-per-cost math. Faster shinies first (Pulse: priority one), never a weighted pick ahead of it.
-    SOURCED = ['Grand Martial of Shinytown']
+    # Zack 2026-11-21: sourced order beats my math. T208: rank is GM first, then cost list (no weights).
     rk = [x for x in o['rank'] if x['afford']]
-    rk = sorted(rk, key=lambda x: (0 if any(x['item'].startswith(s) for s in SOURCED) else 1))
-    if rk: L.append(f"TOP: spend Dead DNA on Grand Martial of Shinytown first (faster shiny levels; Pulse: faster shinies are priority one), then {', '.join(x['item'].split(' ')[0] + ' ' + x['item'].split(' ')[1] for x in rk[1:3] if not x['item'].startswith('Grand'))}. Dead DNA comes from trashing pets (2 to 6 each, idleon.wiki), so trash every egg you don't keep.")
+    if rk and rk[0]['item'].startswith('Grand'):
+        rest = [x['item'] for x in rk[1:3]]
+        L.append("TOP: spend Dead DNA on Grand Martial of Shinytown first (faster shiny levels; Pulse: faster shinies are priority one)"
+                 + (f". Other buys, cheapest first (no creator order): {', '.join(rest)}." if rest else "."))
+    elif rk:
+        L.append(f"Dead DNA buys, cheapest first (no creator order): {', '.join(x['item'] for x in rk[:3])}.")
     claim = sum(t['claim'] for t in o['territory'])
     if claim: L.append(f"Claim {claim:,} territory spice. It pays for kitchen upgrades on Autiszemo.")
     if o['eggs'] and o['eggs'][0] == o['eggs'][1]: L.append('Eggs are full. Pulse: keep clicking them past full to level them.')

@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RES = ROOT / 'results' / 'corgan'
 
-TODO = ['2 Super Talents where-to-spend', '10 DNA + spice plan',
+TODO = ['2 Super Talents where-to-spend', '10 (b) Dead DNA source',
         '11 Cooking push plan', '12 skilling chips + rotation + jewels', '16/17 shared spending order', 
         '20 wish ranking', '21 Slab shortest grinds', '22 land rank reset compare + bean trade lose/get/buy-after', 
         '25 Beanstalk drop maps', 
@@ -247,6 +247,32 @@ def breeding(act, full):                                                   # 10
         out.append(act('Tacular', 'Breeding', 'Breeding: to push it, kill actively with Whale Wallop',
                        'about 2,400 active kills = 1 extra hour on the fence, eggs and spices (idleon.wiki). AFK and candy kills don\'t count', 3, 5, 'save', D_utc()))
     return out
+
+
+def dead_dna(act, full):                                                   # 10 (a)
+    # T208: upgrades.json pet_upgrades (runner 04dfdfe, Toolbox calcCellCost, 0 mismatches vs save). Only creator-sourced order:
+    # Pulse 2026-10 "faster shinies is priority one" = Grand Martial of Shinytown first. Other rows = cost list only, never ranked.
+    u = _res('upgrades')
+    if 'pet_upgrades' not in u['systems']:
+        raise KeyError('pet_upgrades not in upgrades.json yet (runner adds it from the next daily run)')
+    s = u['systems']['pet_upgrades']; dna = float(s.get('dead_dna') or 0)
+    op = [r for r in (s.get('rows') or []) + (s.get('no_stat_effect') or []) if r['level'] < (r.get('max_level') or 0) and r['name'] != 'No Upgrade Selected']
+    gm = next((r for r in op if r['name'].startswith('Grand Martial')), None)
+    if gm:
+        P = next(p for p in _data().system('breeding')['petUpgrades'] if _nice(p['name']).startswith('Grand Martial'))
+        n, spent, L = 0, 0.0, gm['level']
+        while L < gm['max_level']:
+            c = P['baseMatCost'] * (1 + L) * P['costMatScale'] ** L
+            if spent + c > dna: break
+            spent += c; L += 1; n += 1
+        if not n: return []
+        return [act('Tacular', 'Breeding', f"Dead DNA: buy {n} Grand Martial of Shinytown ({_short(round(spent))} DNA)",
+                    f"{gm['level']} -> {L} of {gm['max_level']}, faster shiny levels (Pulse: faster shinies are priority one); {_short(round(dna - spent))} DNA left",
+                    2, 0, 'upgrades.json:pet_upgrades', u['save_utc'])]
+    ok = sorted((r for r in op if r['cost'] and r['cost'] <= dna), key=lambda r: r['cost'])[:3]
+    if not ok: return []
+    return [act('Tacular', 'Breeding', 'Dead DNA: ' + ', '.join(f"{r['name']} {r['level'] + 1} ({_short(round(r['cost']))})" for r in ok),
+                f"Grand Martial maxed; no creator order for the rest, cheapest first; {_short(round(dna))} DNA owned", 3, 0, 'upgrades.json:pet_upgrades', u['save_utc'])]
 
 
 def _territory_swaps(act):
@@ -547,7 +573,7 @@ def D_utc():
     return _UTC
 
 
-LINES = [library, lab_chips, super_talents, refinery, death_note, prayers, armor, breeding, lab, rift, tome, opals, monuments, beanstalk, emperor,
+LINES = [library, lab_chips, super_talents, refinery, death_note, prayers, armor, breeding, dead_dna, lab, rift, tome, opals, monuments, beanstalk, emperor,
          button, menagerie, worship, dancing_coral, royal, gaming, summoning, sushi, class_trees, coins]
 
 
