@@ -434,3 +434,5 @@ Thread 198, 2026-12-12. Latest save 20261211T2328 (live). No pull. No code chang
 - Next: W3 Library (read Spec.md whole first).
 - Still waiting: Islands trash spend (T177/T188). Locked, not merged into Spec.md: Arcade, Killroy, Weekly Boss, Ballot, Star Signs, Obols, Dungeons, Printer, Refinery line 5, Atoms, Equinox, Construction.
 - 2026-12-16 T200: Zack approved the whole remaining spec (docs/spec-approved-T200.md). His calls in the discussion: shared resources get one spending order, no selfish checkers; 5% bar for all big rearranges; Royal Guardian = corgan low-attention plan (departs from PLAN 2.6 default, his OK); boats to 400 is an active goal; 100K ladle dream is done, hold lifted; no twin placement, Tachio stays on the bottom floor; no candy in W7; Library top 5 per character.
+
+- 2026-12-18 T202: Spec item 2 Super Talents done. supertalents.py names from brain/talent_names.json (Toolbox), case-insensitive match, odd = super not in tree. Open-points count mismatch vs Toolbox superTalentLeftToSpend logged as a check owed.

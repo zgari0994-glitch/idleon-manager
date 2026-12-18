@@ -87,7 +87,8 @@ def preset_roles(T, sl_active, sl_other, active_idx):
     return {p: ('skill' if p == skill_p else 'fight') for p in by_preset}, by_preset, sh
 
 def build():
-    from utils.all_talentsDict import all_talentsDict as T
+    # Toolbox talents.json names (brain/talent_names.json, T202); AutoReview utils not in this repo
+    T = {int(k): {'name': v} for k, v in json.load(open(ROOT / 'brain' / 'talent_names.json'))['names'].items()}
     raw = json.load(gzip.open(SNAP / 'raw.json.gz')); raw = raw.get('data', raw)
     J = lambda v: json.loads(v) if isinstance(v, str) else v
     sp = J(raw['Spelunk'])
@@ -98,7 +99,8 @@ def build():
         cls = c['class_name']; picks = None if cls == 'Beginner' else PICKS.get(cls)   # Pulse only says 'maybe' for Beginner: hold
         act = int(c.get('active_talent_preset') or 0)
         roles, by_preset, sh = preset_roles(T, J(raw[f'SL_{i}']), J(raw[f'SLpre_{i}']), act)
-        tree = {name_of(k) for k in by_preset[1]}          # talents this character actually has
+        L = lambda n: n.lower()                             # source names vs Toolbox casing differ (T202)
+        tree = {L(name_of(k)) for k in by_preset[1]}       # talents this character actually has
         own = {n for r in (picks or {}).values() for n, _ in r}
         other = {n for k, v in PICKS.items() if k != cls for r in v.values() for n, _ in r} - own   # another class's picks = left from an old class
         rows, taken = [], set()
@@ -107,13 +109,14 @@ def build():
             have = [name_of(x) for x in sp[off + i] if x != -1]
             open_ = pts - len(have)
             row = {'preset': p, 'role': role, 'skill_share': round(sh[p], 2), 'have': have, 'open': max(open_, 0), 'picks': []}
-            wrong = [h for h in have if h in other]
+            wrong = [h for h in have if L(h) not in tree]   # super on a talent not in this tree = left from an old class (T202)
             if wrong: row['odd'] = wrong
             if open_ > 0 and picks:
-                pts_on = {name_of(k): v for k, v in by_preset[p].items()}
-                cand = [(n, s) for n, s in picks[role] if n not in have and n in tree and (pts_on.get(n) or 0) > 0]
+                pts_on = {L(name_of(k)): v for k, v in by_preset[p].items()}
+                hv = {L(h) for h in have}
+                cand = [(n, s) for n, s in picks[role] if L(n) not in hv and L(n) in tree and (pts_on.get(L(n)) or 0) > 0]
                 row['picks'] = cand[:open_]
-                row['skipped'] = [n for n, _ in picks[role] if n not in have and n not in [x for x, _ in cand]]
+                row['skipped'] = [n for n, _ in picks[role] if L(n) not in hv and n not in [x for x, _ in cand]]
             rows.append(row)
         # same pick on both presets only if a source puts it on both role lists
         both = set(n for n, _ in rows[0]['picks']) & set(n for n, _ in rows[1]['picks'])
