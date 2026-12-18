@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RES = ROOT / 'results' / 'corgan'
 
-TODO = ['2 Super Talents where-to-spend', '10 (b) Dead DNA source',
+TODO = ['2 Super Talents where-to-spend',
         '11 Cooking push plan', '12 skilling chips + rotation + jewels', '16/17 shared spending order', 
         '20 wish ranking', '21 Slab shortest grinds', '22 land rank reset compare + bean trade lose/get/buy-after', 
         '25 Beanstalk drop maps', 
@@ -273,6 +273,42 @@ def dead_dna(act, full):                                                   # 10 
     if not ok: return []
     return [act('Tacular', 'Breeding', 'Dead DNA: ' + ', '.join(f"{r['name']} {r['level'] + 1} ({_short(round(r['cost']))})" for r in ok),
                 f"Grand Martial maxed; no creator order for the rest, cheapest first; {_short(round(dna))} DNA owned", 3, 0, 'upgrades.json:pet_upgrades', u['save_utc'])]
+
+
+def dead_dna_source(act, full):                                            # 10 (b)
+    # T210: game client N.js (read T209): per trash DNA = floor((randomInt(3,5) + randomFloat() + Holes B_UPG 52 / 100) * (1 + sum C(e) / 4)),
+    # C(e) for e in 0, 6, 11, 13 = the four '1.25X GREY DNA FROM TRASHING' Crucible bonuses (save arenaBonuses waves 5/50/125/175; additive, max x2).
+    # B_UPG 52 = cavern schematic index 52 (DNA Rock Tumbler) totalBonus. randomInt inclusive of 5 = my read.
+    D = _data(); b = D.system('breeding'); eb = D.system('caverns')['engineerBonuses']
+    rt = next((e for e in eb if str(e.get('index')) == '52'), None)
+    if rt is None: raise KeyError('schematic 52 (DNA Rock Tumbler) not in caverns.engineerBonuses')
+    B = float(rt.get('totalBonus') or 0) / 100 if rt.get('unlocked') else 0.0
+    cruc = float(b['maxCrucibleLevel'])
+    waves = sorted(x['wave'] for x in b['arenaBonuses'] if x['type'] == 'crucible' and 'GREY_DNA' in x['bonus'])
+    if len(waves) != 4: raise KeyError(f'expected 4 Crucible Grey DNA bonuses, found {len(waves)}')
+    def per(m):
+        import math
+        v = [math.floor((r + i / 1000 + B) * m) for r in (3, 4, 5) for i in range(1000)]
+        return min(v), max(v), sum(v) / len(v)
+    have = sum(1 for w in waves if cruc >= w); m = 1 + have / 4
+    lo, hi, avg = per(m)
+    dna = float(b['deadCells'])
+    P = next(p for p in b['petUpgrades'] if _nice(p['name']).startswith('Grand Martial'))
+    L, left = P['level'], dna
+    cost = lambda L: P['baseMatCost'] * (1 + L) * P['costMatScale'] ** L
+    while L < P['maxLevel'] and cost(L) <= left: left -= cost(L); L += 1
+    goal = ''
+    if L < P['maxLevel']:
+        import math
+        need = cost(L) - left
+        goal = f"; about {math.ceil(need / avg)} trashes for Grand Martial {L + 1}"
+    nxt = next((w for w in waves if cruc < w), None)
+    lever = ''
+    if nxt is not None:
+        nlo, nhi, _ = per(1 + (have + 1) / 4)
+        lever = f". Biggest lever: Crucible wave {nxt} (you're at {int(cruc)}) makes it {nlo} to {nhi}" + (' (Crucible opens from Luminous Menagerie)' if cruc == 0 else '')
+    return [act('Tacular', 'Breeding', f"Dead DNA: trash every pet you don't keep, {lo} to {hi} DNA each",
+                f"game code: Rock Tumbler +{B:g} per trash, Crucible x{m:g}{goal}{lever}", 3, 0, 'save', D_utc())]
 
 
 def _territory_swaps(act):
@@ -573,7 +609,7 @@ def D_utc():
     return _UTC
 
 
-LINES = [library, lab_chips, super_talents, refinery, death_note, prayers, armor, breeding, dead_dna, lab, rift, tome, opals, monuments, beanstalk, emperor,
+LINES = [library, lab_chips, super_talents, refinery, death_note, prayers, armor, breeding, dead_dna, dead_dna_source, lab, rift, tome, opals, monuments, beanstalk, emperor,
          button, menagerie, worship, dancing_coral, royal, gaming, summoning, sushi, class_trees, coins]
 
 
