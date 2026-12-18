@@ -1,5 +1,5 @@
 {
- "snapshot": "20261214T0007",
+ "snapshot": "20261218T1513",
  "found": 294,
  "night_rank": [
   {
@@ -7,36 +7,36 @@
    "currency": "beans",
    "balance": 161.803120017052,
    "cost": 28671,
-   "gain_pct": 1.7836853059778575,
-   "stat": "+301.06320000000005% crop value per per ",
+   "gain_pct": 1.7836054967222845,
+   "stat": "+293.6792% crop value per per crop you h",
    "weight": 1,
    "share": 177.19683030202654,
    "afford": false,
-   "score": 0.010066124224330767
+   "score": 0.010065673825441369
   },
   {
    "item": "Super Gmo 50/110",
    "currency": "beans",
    "balance": 161.803120017052,
    "cost": 594044,
-   "gain_pct": 1.9898472003655008,
-   "stat": "+70.5% all 'GMO' bonuses per crop you ha",
+   "gain_pct": 1.9895523167737554,
+   "stat": "+69.5% all 'GMO' bonuses per crop you ha",
    "weight": 3,
    "share": 3671.4001555556856,
    "afford": false,
-   "score": 0.0016259577676552613
+   "score": 0.0016257168103262442
   },
   {
    "item": "Speed Gmo 100/560",
    "currency": "beans",
    "balance": 161.803120017052,
    "cost": 11829190,
-   "gain_pct": 0.9999451760277137,
-   "stat": "+6246.299999999999% growth speed per cro",
+   "gain_pct": 0.9999428407593857,
+   "stat": "+6074.3% growth speed per crop you have ",
    "weight": 1,
    "share": 73108.54079175576,
    "afford": false,
-   "score": 1.3677542530577695e-05
+   "score": 1.3677510588094604e-05
   },
   {
    "item": "Exp Gmo 38/160",
@@ -44,7 +44,7 @@
    "balance": 161.803120017052,
    "cost": 492,
    "gain_pct": null,
-   "stat": "+7893.179999999999% farming EXP gain cro",
+   "stat": "+7675.58% farming EXP gain crop you have",
    "weight": 1,
    "share": 3.0407324651598153,
    "afford": false,
@@ -76,11 +76,11 @@
   }
  ],
  "stacks": {
-  "Evolution GMO": 292,
-  "Speed GMO": 292,
-  "EXP GMO": 292,
-  "Value GMO": 292,
-  "Super GMO": 278
+  "Evolution GMO": 288,
+  "Speed GMO": 288,
+  "EXP GMO": 288,
+  "Value GMO": 288,
+  "Super GMO": 274
  },
  "beans": 161.803120017052,
  "evo_base": null,
@@ -96,42 +96,62 @@
    "have": 0.0
   },
   {
+   "crop": 40,
+   "family": "Earthy",
+   "have": 0.0
+  },
+  {
    "crop": 54,
    "family": "Bulbo",
+   "have": 0.0
+  },
+  {
+   "crop": 62,
+   "family": "Sushi",
+   "have": 0.0
+  },
+  {
+   "crop": 66,
+   "family": "Sushi",
+   "have": 0.0
+  },
+  {
+   "crop": 92,
+   "family": "Mushie",
    "have": 0.0
   }
  ],
  "family_stacks": {
-  "Basic": [
-   20,
-   21
-  ],
-  "Earthy": [
-   25,
-   25
-  ],
-  "Bulbo": [
-   14,
-   15
-  ],
-  "Sushi": [
-   23,
-   23
-  ],
   "Mushie": [
-   23,
+   22,
    23
+  ],
+  "Medal": [
+   64,
+   64
   ],
   "Glassy": [
    123,
    123
   ],
-  "Medal": [
-   64,
-   64
+  "Sushi": [
+   21,
+   23
+  ],
+  "Basic": [
+   20,
+   21
+  ],
+  "Bulbo": [
+   14,
+   15
+  ],
+  "Earthy": [
+   24,
+   25
   ]
  },
- "rank_unspent": 105,
+ "rank_unspent": 313,
  "rank_plan": [],
  "night": [
   {
@@ -152,7 +172,7 @@
    "maxed": false,
    "have": 161.803120017052,
    "cost": 11829190,
-   "desc": "+6246.299999999999% growth speed per crop you have 1000 of"
+   "desc": "+6074.3% growth speed per crop you have 1000 of"
   },
   {
    "name": "Og Fertilizer",
@@ -172,7 +192,7 @@
    "maxed": false,
    "have": 161.803120017052,
    "cost": 492,
-   "desc": "+7893.179999999999% farming EXP gain crop you have 2500 of"
+   "desc": "+7675.58% farming EXP gain crop you have 2500 of"
   },
   {
    "name": "Value Gmo",
@@ -182,7 +202,7 @@
    "maxed": false,
    "have": 161.803120017052,
    "cost": 28671,
-   "desc": "+301.06320000000005% crop value per per crop you have 10000 of"
+   "desc": "+293.6792% crop value per per crop you have 10000 of"
   },
   {
    "name": "Super Gmo",
@@ -192,7 +212,7 @@
    "maxed": false,
    "have": 161.803120017052,
    "cost": 594044,
-   "desc": "+70.5% all 'GMO' bonuses per crop you have 100K"
+   "desc": "+69.5% all 'GMO' bonuses per crop you have 100K"
   }
  ],
  "day": [
@@ -238,13 +258,13 @@
   },
   {
    "name": "Product Doubler",
-   "lv": 146,
+   "lv": 149,
    "max": 560,
    "market": "Day",
    "maxed": false,
-   "have": 3193348146.7939024,
-   "cost": 1453857744687.5835,
-   "desc": "+438% chance for crops to be worth 2x when collected"
+   "have": 3193348146.7939,
+   "cost": 2512266182820.144,
+   "desc": "+447% chance for crops to be worth 2x when collected"
   },
   {
    "name": "More Beenz",
@@ -268,69 +288,69 @@
   }
  ],
  "exotic_left": [
-  2,
+  0,
   6
  ],
  "exotic_next": null,
  "exotic_rotation": [
   {
-   "name": "Sproutluck Iii",
-   "lv": 148,
+   "name": "Geneology I",
+   "lv": 84,
    "returns": "",
-   "desc": "1.9x crop evolution chance",
-   "creator": null
+   "desc": "+0.46% crop evolution chance per Farming LV above 50",
+   "creator": "Pulse 2026-10: a few levels, it returns rarely"
   },
   {
-   "name": "Stableroot Iii",
+   "name": "Stableroot I",
    "lv": 0,
    "returns": "",
    "desc": "+0% Land Rank EXP gain for all plots",
-   "creator": "Pulse 2026-10: 4th pick"
+   "creator": null
   },
   {
-   "name": "Plump Database",
+   "name": "Evergrow I",
+   "lv": 85,
+   "returns": "",
+   "desc": "1.08x Overgrowth Chance for all crops",
+   "creator": null
+  },
+  {
+   "name": "Scienterrific",
+   "lv": 132,
+   "returns": "",
+   "desc": "+2.33% higher bonuses from Crop Scientist",
+   "creator": "Pulse 2026-10: amazing (Crop Scientist bonuses)"
+  },
+  {
+   "name": "Gravel Pound",
+   "lv": 73,
+   "returns": "",
+   "desc": "1.2x Total Spelunking POW @ (Not Farming Related)",
+   "creator": "Pulse 2026-10: strong, ~7th (Spelunking POW)"
+  },
+  {
+   "name": "Exalted Eldou",
    "lv": 0,
    "returns": "",
-   "desc": "+0% higher bonuses from the Land Rank Database",
-   "creator": "Pulse 2026-10: top 5"
-  },
-  {
-   "name": "Legumioso Ii",
-   "lv": 81,
-   "returns": "",
-   "desc": "+26.23% Extra Beans from Legumulyte",
+   "desc": "+0% Exalted Stamp Bonus @ (Not Farming Related)",
    "creator": null
   },
   {
-   "name": "Largumes I",
-   "lv": 61,
+   "name": "Snapegrass",
+   "lv": 45,
    "returns": "",
-   "desc": "1.05x more Beans from Lugumulyte",
+   "desc": "1.65x Jade Gain in Sneaking @ (Not Farming Related)",
    "creator": null
   },
   {
-   "name": "Better Night I",
-   "lv": 55,
+   "name": "Pommelion Seed",
+   "lv": 158,
    "returns": "",
-   "desc": "+2.09% cheaper Night Market upgrades",
-   "creator": null
-  },
-  {
-   "name": "Bud Courier",
-   "lv": 0,
-   "returns": "",
-   "desc": "+0% chance for 2x Snail Mail @ (Not Farming Related)",
-   "creator": null
-  },
-  {
-   "name": "Hollow Trunk",
-   "lv": 82,
-   "returns": "",
-   "desc": "1.15x Jar Collectibles Chance @ (Not Farming Related)",
+   "desc": "+3.41% Drop Rate @ (Not Farming Related)",
    "creator": null
   }
  ],
- "growth_speed": 216652.31872225172,
+ "growth_speed": 210686.51515530376,
  "crop_value": 10000,
  "vine": 5
 }

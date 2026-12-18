@@ -1,7 +1,7 @@
 {
- "snapshot": "20261214T0007",
+ "snapshot": "20261218T1513",
  "cur": {
-  "at": "2026-12-14T00:07:22.093001Z",
+  "at": "2026-12-18T15:13:15.454000Z",
   "kills": {
    "Green Mushroom": [
     "World 1",
@@ -265,7 +265,7 @@
    ],
    "Tremor Wurm": [
     "World 5",
-    733830424532.697
+    1537019099904.0542
    ],
    "Sprout Spirit": [
     "World 6",
@@ -369,7 +369,7 @@
    ],
    "Coralcave Guardian": [
     "World 7",
-    3410689790.0343537
+    3410696629.8844337
    ],
    "Trench Fish": [
     "World 7",
@@ -385,7 +385,7 @@
    ],
    "Pirate Deckhand": [
     "World 7",
-    0
+    205932130
    ],
    "Dreadnaught Captain": [
     "World 7",
@@ -405,7 +405,7 @@
    ],
    "Mantaray": [
     "World 7",
-    47504964
+    70236307
    ],
    "Glowfish": [
     "World 7",
@@ -463,7 +463,7 @@
   "multi": {},
   "eclipse": null
  },
- "prev_at": "2026-12-11T23:28:57.916001Z",
+ "prev_at": "2026-12-14T00:07:22.093001Z",
  "groups": [
   {
    "name": "Complete a minimum of Eclipse Skull (1B) in W7",
@@ -491,13 +491,6 @@
      "res": "none"
     },
     {
-     "label": "Pirate Deckhand in Pirate Mess Hall (1B remaining)",
-     "cur": "0%",
-     "goal": "100%",
-     "optional": true,
-     "res": "none"
-    },
-    {
      "label": "Dreadnaught Captain in Dreadnaught Chamber (1B remaining)",
      "cur": "0%",
      "goal": "100%",
@@ -519,8 +512,8 @@
      "res": "dementia-skull"
     },
     {
-     "label": "Mantaray in Trench Precipice (952M remaining)",
-     "cur": "5%",
+     "label": "Mantaray in Trench Precipice (930M remaining)",
+     "cur": "7%",
      "goal": "100%",
      "optional": true,
      "res": "dementia-skull"
@@ -563,6 +556,13 @@
     {
      "label": "Trench Fish in Deep End of the Koipond (605M remaining)",
      "cur": "39%",
+     "goal": "100%",
+     "optional": true,
+     "res": "lava-skull"
+    },
+    {
+     "label": "Pirate Deckhand in Pirate Mess Hall (794M remaining)",
+     "cur": "21%",
      "goal": "100%",
      "optional": true,
      "res": "lava-skull"
@@ -1885,7 +1885,7 @@
     {
      "label": "Coralcave Guardian in Coralcave Perimeter",
      "cur": "",
-     "goal": "2,822,395,524"
+     "goal": "2,822,402,363"
     },
     {
      "label": "Pirate Underling in Pirate Upper Deck",
@@ -1938,6 +1938,11 @@
      "goal": "97,414,685"
     },
     {
+     "label": "Mantaray in Trench Precipice",
+     "cur": "",
+     "goal": "70,236,307"
+    },
+    {
      "label": "Pufferblob in Puffpuff Overpass",
      "cur": "",
      "goal": "68,092,796"
@@ -1946,11 +1951,6 @@
      "label": "Noble Clam in The Clamworks",
      "cur": "",
      "goal": "51,615,528"
-    },
-    {
-     "label": "Mantaray in Trench Precipice",
-     "cur": "",
-     "goal": "47,504,964"
     },
     {
      "label": "Shellslug in Barnacle Curb",
@@ -2563,7 +2563,9 @@
  ],
  "ar_tier": "18/23",
  "rate": {
-  "Tremor Wurm": 5424603440.744641,
-  "Noble Clam": 5775355.573225741
+  "Tremor Wurm": 7229541024.769924,
+  "Coralcave Guardian": 61.565829142036776,
+  "Pirate Deckhand": 1853605.295748105,
+  "Mantaray": 204605.94354201364
  }
 }
