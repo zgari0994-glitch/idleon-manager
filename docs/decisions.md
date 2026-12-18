@@ -457,3 +457,5 @@ No DNA-per-trash formula in Toolbox (breeding.ts reads Breeding[3][8] deadCells 
 
 ## T209 (cont) 2026-12-18: Dead DNA per trash formula found in game N.js
 Zack picked option 2. N.js read in the built-in browser. GeneticsPerTrashPet = floor((randomInt(3,5)+randomFloat()+Holes B_UPG 52/100) * (1+(count of Crucible waves reached > 0,6,11,13)/4)). arenaCruc = Toolbox maxCrucibleLevel (OptionsListAccount[628]). B_UPG 52 = 0 unless schematic 52 owned. Next: build line (queue handoff).
+
+- 2026-12-18 T211: spec item 11 Cooking push plan built (model/brain_spec.py cooking(), Global). Source = results/corgan/cooking.json only (speed strategy, owned ladles, NMLB floor, mastery optimal); no new scorer. Finding on 20261218T1513: corgan's 30-day plan levels meals only through No Meal Left Behind (+90), kitchens/ladles/jelly add 0 and no purchase is worth it (meals 0-66 at 111 = cost wall; 67-73 at 87-102). Ladles: all 70.5K go to Woahtermelon (30% of one level). Mastery: corgan optimal moves 3 points Salty -> Sweet, 1.08K -> 2.27K/hr; respec-in-game unconfirmed (Zack). adapt_cooking lines retired by section 11; yellow points still listed missing (goal pick = Zack).

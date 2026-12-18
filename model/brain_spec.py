@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 RES = ROOT / 'results' / 'corgan'
 
 TODO = ['2 Super Talents where-to-spend',
-        '11 Cooking push plan', '12 skilling chips + rotation + jewels', '16/17 shared spending order', 
+        '12 skilling chips + rotation + jewels', '16/17 shared spending order', 
         '20 wish ranking', '21 Slab shortest grinds', '22 land rank reset compare + bean trade lose/get/buy-after', 
         '25 Beanstalk drop maps', 
         '45 card parks', '47 Storage sources', '51 new cogs', '8/15/39 earnable list + golden vine']
@@ -58,6 +58,7 @@ def retire(acts):
         if s == 'Minehead' and re.search(r'tries|try', t, re.I): continue   # 33: tries only when win chance > 0
         if s == 'Farming' and 'trade crops for beans' in t: continue        # 22 / T141: hidden until lose/get/buy-after is computed
         if s in ('Grimoire', 'Compass', 'Tesseract', 'Summoning', 'Gaming', 'Vault', 'Sushi', 'Advice Fish'): continue   # 19, 24, 32, 38, 41, 43: buy-order lists built below
+        if s == 'Cooking': continue                                        # 11: push plan built below
         if s == 'Royal Guardian': continue                                 # 42: low-attention plan, built below
         if s == 'Printer' and a['who'] == 'Tachio': continue               # T189: no sample-size line for Tachio
         a = dict(a)
@@ -601,6 +602,32 @@ def achievements(act, full):                                               # 48 
 _UTC = None
 
 
+def cooking(act, full):                                                    # 11: corgan's 30-day meal plan (speed, owned ladles, NMLB floor) + mastery
+    d = _res('cooking'); L = d['ladle']; p = L['plan']; nf = L['nmlb_floor']; m = d['mastery']
+    names = {i: _nice(x.get('name')) for i, x in enumerate(_data().system('cooking')['meals'])}
+    nm = sum(x['nmlbLevels'] for x in p['perMeal']); other = sum(x['ladleLevels'] + x['jellyLevels'] for x in p['perMeal'])
+    tail = (f"next {p['days']} days: +{nm} meal levels from No Meal Left Behind, +{other} from kitchens/ladles/jelly"
+            + ("; corgan finds nothing worth buying" if not p['purchases'] else f"; {len(p['purchases'])} buys in plan"))
+    out, U = [], d['save_utc']
+    rot = (nf.get('rotation') or [None])[0]
+    if rot and nf.get('currentPick') != rot['meal']:
+        out.append(act('Global', 'Cooking', f"Cooking: set No Meal Left Behind to {rot['name']} ({rot['from']} to {rot['to']})",
+                       f"corgan floor rotation day 1; {tail}", 2, 0, 'cooking.json', U))
+        tail = ''
+    ph = p['timeline'][0]['phases'][0]
+    if ph['kind'] == 'now' and ph['ladles'] > 0:
+        sv = ph['saving']; lb = ph['levelsBought']
+        got = f"+{lb} levels" if lb else f"{sv['progress'] * 100:.0f}% of the way to Lv {sv['toLevel']}"
+        out.append(act('Global', 'Cooking', f"Cooking: spend all {_short(ph['ladles'])} ladles on {names.get(sv['meal'], sv['meal'])}",
+                       f"corgan plan: {got}" + (f"; {tail}" if tail else ''), 2, 1, 'cooking.json', U))
+    o = m.get('optimal') or {}; cur = m.get('currentRate') or 0
+    ch = [x for x in o.get('levels') or [] if x['optimal'] != x['current']]
+    if ch and cur and o.get('rate', 0) >= cur * (1 + 5 / 100):                    # 5% worth-it bar
+        out.append(act('Global', 'Cooking', "Cooking mastery: set " + ', '.join(f"{x['upgrade'].split(' ')[0].title()} {x['current']} to {x['optimal']}" for x in ch),
+                       f"corgan optimal points: {_short(cur)} to {_short(o['rate'])} mastery/hr (+{(o['rate'] / cur - 1) * 100:.0f}%)", 2, 2, 'cooking.json', U))
+    return out
+
+
 def D_utc():
     global _UTC
     if _UTC is None:
@@ -610,7 +637,7 @@ def D_utc():
 
 
 LINES = [library, lab_chips, super_talents, refinery, death_note, prayers, armor, breeding, dead_dna, dead_dna_source, lab, rift, tome, opals, monuments, beanstalk, emperor,
-         button, menagerie, worship, dancing_coral, royal, gaming, summoning, sushi, class_trees, coins]
+         button, menagerie, worship, dancing_coral, royal, gaming, summoning, sushi, class_trees, coins, cooking]
 
 
 def group_global(actions):
