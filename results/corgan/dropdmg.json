@@ -1,32 +1,32 @@
 {
  "account": "zack",
- "snapshot": "20261214T0007",
- "save_utc": "2026-12-14T00:07:22.093001+00:00",
- "corgan_commit": "17adcff64e3e2422cb865a38a61555d13921651f",
+ "snapshot": "20261218T1513",
+ "save_utc": "2026-12-18T15:13:15.454000+00:00",
+ "corgan_commit": "572304c599cbb36eb184f3de3973abb2432c6041",
  "corgan_fallback": false,
- "ran_utc": "2026-12-14T00:22:37.609Z",
- "seconds": 0.567,
+ "ran_utc": "2026-12-18T15:30:02.763Z",
+ "seconds": 0.9,
  "map_rule": "current map per character (page default)",
  "characters": [
   {
    "idx": 0,
    "name": "Autiszemo",
    "class": "DEATH BRINGER",
-   "map": 321,
-   "map_name": "Trench Precipice",
+   "map": 312,
+   "map_name": "Coralcave Perimeter",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1079.45,
+    "total_x": 1080.9,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1079.45,
+     "val": 1080.9,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6302.04,
+       "val": 6314.59,
        "fmt": "+",
        "children": [
         {
@@ -169,7 +169,7 @@
         },
         {
          "name": "Farming: Crop Scientist 7",
-         "val": 560.351,
+         "val": 563.244,
          "fmt": "+",
          "note": "farm cropSC7",
          "children": [
@@ -186,7 +186,7 @@
           },
           {
            "name": "Multi",
-           "val": 2.88841,
+           "val": 2.90332,
            "fmt": "x",
            "children": [
             {
@@ -206,9 +206,9 @@
             },
             {
              "name": "Exotic: Scienterrific",
-             "val": 1.18532,
+             "val": 2.33216,
              "fmt": "raw",
-             "note": "Level 63"
+             "note": "Level 132"
             }
            ]
           }
@@ -216,12 +216,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 467.256,
+         "val": 473.504,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 467.256,
+           "val": 473.504,
            "fmt": "raw",
            "children": [
             {
@@ -243,12 +243,12 @@
           },
           {
            "name": "GFood Multi",
-           "val": 101.783,
+           "val": 103.144,
            "fmt": "x",
            "children": [
             {
              "name": "Meal: Yumi Peachring",
-             "val": 7411.36,
+             "val": 7518.78,
              "fmt": "raw",
              "children": [
               {
@@ -290,12 +290,12 @@
               },
               {
                "name": "Cooking Mastery ×",
-               "val": 1.64286,
+               "val": 1.66667,
                "fmt": "x",
                "children": [
                 {
                  "name": "Mastery Lv",
-                 "val": 9,
+                 "val": 10,
                  "fmt": "raw"
                 }
                ]
@@ -304,19 +304,19 @@
             },
             {
              "name": "Bubble: Shimmeron",
-             "val": 167.545,
+             "val": 169.026,
              "fmt": "raw",
              "children": [
               {
                "name": "Bubble Lv",
-               "val": 97,
+               "val": 100,
                "fmt": "raw"
               },
               {
                "name": "Base decay",
-               "val": 56.6423,
+               "val": 57.1429,
                "fmt": "raw",
-               "note": "decay(80,40,97)"
+               "note": "decay(80,40,100)"
               },
               {
                "name": "Opassz ×",
@@ -846,6 +846,25 @@
          ]
         },
         {
+         "name": "Exotic: Pommelion Seed",
+         "val": 3.41105,
+         "fmt": "+",
+         "note": "farm exotic59",
+         "children": [
+          {
+           "name": "Level",
+           "val": 158,
+           "fmt": "raw"
+          },
+          {
+           "name": "Formula Result",
+           "val": 3.41105,
+           "fmt": "raw",
+           "note": "25 × lv / (1000 + lv)"
+          }
+         ]
+        },
+        {
          "name": "Card: IdleOn 4th Anniversary",
          "val": 0,
          "fmt": "+",
@@ -918,7 +937,7 @@
            "name": "Not active vote",
            "val": 0,
            "fmt": "raw",
-           "note": "active=12"
+           "note": "active=29"
           }
          ]
         },
@@ -971,11 +990,6 @@
          ]
         },
         {
-         "name": "Exotic: Pommelion Seed",
-         "val": 0,
-         "note": "farm exotic59"
-        },
-        {
          "name": "Spelunking: Golden Hardhat",
          "val": 0,
          "note": "spelunk 50"
@@ -995,7 +1009,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2993.15,
+       "val": 2993.66,
        "fmt": "+",
        "children": [
         {
@@ -1879,24 +1893,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 233.616,
+         "val": 234.127,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 40096,
+           "val": 40108,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 320,
+           "val": 321,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 113.406,
+           "val": 113.654,
            "fmt": "raw"
           },
           {
@@ -2530,13 +2544,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 95.0566,
+       "val": 95.1874,
        "fmt": "x",
-       "note": "(1.10 + 9295.2/100 + 1)"
+       "note": "(1.10 + 9308.3/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.3559,
+       "val": 11.3555,
        "fmt": "x",
        "children": [
         {
@@ -3042,6 +3056,11 @@
          ]
         },
         {
+         "name": "Celestial skull multiplier",
+         "val": 1,
+         "fmt": "x"
+        },
+        {
          "name": "Ola: Sneaking Mastery",
          "val": 0.3,
          "fmt": "+",
@@ -3164,39 +3183,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10471,
+       "val": 1.10487,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.789079,
+       "val": 0.789193,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 218419,
+         "val": 221662,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 3871.34,
+         "val": 4756.46,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 3556.34,
+           "val": 4441.46,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1567,
+             "val": 1957,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1567,
+             "val": 1957,
              "fmt": "raw"
             },
             {
@@ -3412,12 +3431,12 @@
         },
         {
          "name": "Equipment and Obol Stats",
-         "val": 1690.14,
+         "val": 1698.34,
          "fmt": "raw",
          "children": [
           {
            "name": "Gallery Base LUK",
-           "val": 951.339,
+           "val": 959.541,
            "fmt": "raw",
            "children": [
             {
@@ -3567,6 +3586,88 @@
              ]
             },
             {
+             "name": "Cape Vine Base LUK",
+             "val": 58.3625,
+             "fmt": "raw",
+             "children": [
+              {
+               "name": "Item: Timeless Watch",
+               "val": 14.375,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Phoenix Wings",
+               "val": 11.5,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Riftwalker Wings",
+               "val": 8.625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Chains of the Gilded Vaultguard",
+               "val": 8.625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Gilded Emperor Wings",
+               "val": 4.3125,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Blooming Vine",
+               "val": 3.45,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Eternal Flames of The Divine",
+               "val": 3.1625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Cascading Scaled Cape of Krieg",
+               "val": 2.875,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Angel Wings",
+               "val": 1.4375,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Radiant Amarok Backstabber",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Gilded Efaunt Dislodged Tusks",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Blighted Chizoar Shard Cape",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Molten Cloak",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Giant Nightshade",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Crystal Crescent",
+               "val": 0,
+               "fmt": "raw"
+              }
+             ]
+            },
+            {
              "name": "Premhat Base LUK",
              "val": 50.16,
              "fmt": "raw",
@@ -3654,110 +3755,6 @@
                "val": 1.52,
                "fmt": "raw",
                "note": "base=1"
-              }
-             ]
-            },
-            {
-             "name": "Cape Vine Base LUK",
-             "val": 50.16,
-             "fmt": "raw",
-             "note": "Native cache: Hatrack base plus the final deposited cape only",
-             "children": [
-              {
-               "name": "Hatrack cached base",
-               "val": 50.16,
-               "fmt": "raw",
-               "children": [
-                {
-                 "name": "EquipmentHats64",
-                 "val": 15.2,
-                 "fmt": "raw",
-                 "note": "base=10"
-                },
-                {
-                 "name": "EquipmentHats21",
-                 "val": 7.6,
-                 "fmt": "raw",
-                 "note": "base=5"
-                },
-                {
-                 "name": "EquipmentHats78",
-                 "val": 7.6,
-                 "fmt": "raw",
-                 "note": "base=5"
-                },
-                {
-                 "name": "EquipmentHats111",
-                 "val": 4.56,
-                 "fmt": "raw",
-                 "note": "base=3"
-                },
-                {
-                 "name": "EquipmentHats38",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats86",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats65",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats40",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats55",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats35",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats57",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats45",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats62",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats85",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                }
-               ]
-              },
-              {
-               "name": "Item: Crystal Crescent",
-               "val": 0,
-               "fmt": "raw"
               }
              ]
             }
@@ -4171,17 +4168,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 33.0428,
+         "val": 33.3638,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3138.5,
+           "val": 3170.6,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2399.27,
+             "val": 2431.36,
              "fmt": "raw"
             },
             {
@@ -4442,9 +4439,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.789079,
+         "val": 0.789193,
          "fmt": "raw",
-         "note": "(218419-1000)/(218419+2500)*0.5+0.297"
+         "note": "(221662-1000)/(221662+2500)*0.5+0.297"
         }
        ]
       },
@@ -4466,47 +4463,47 @@
     }
    },
    "damage": {
-    "max": 2.16845e+25,
-    "min": 1.08449e+25,
+    "max": 2.18426e+25,
+    "min": 1.0924e+25,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 636908,
-    "pct_mult": 4084510,
+    "base": 633079,
+    "pct_mult": 4116680,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 2.16845e+25,
+     "val": 2.18426e+25,
      "children": [
       {
        "name": "Max Damage",
-       "val": 2.16845e+25,
+       "val": 2.18426e+25,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 1.08449e+25,
+       "val": 1.0924e+25,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 8335500000000,
+       "val": 8381070000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 4084510,
+       "val": 4116680,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 3133210,
+       "val": 3159950,
        "fmt": "raw",
-       "note": "raw=761483"
+       "note": "raw=767980"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 636908,
+       "val": 633079,
        "fmt": "raw"
       },
       {
@@ -4549,17 +4546,17 @@
    "map_name": "The Worm Nest",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1158.82,
+    "total_x": 1160.28,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1158.82,
+     "val": 1160.28,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6295.58,
+       "val": 6308.08,
        "fmt": "+",
        "children": [
         {
@@ -4702,7 +4699,7 @@
         },
         {
          "name": "Farming: Crop Scientist 7",
-         "val": 560.351,
+         "val": 563.244,
          "fmt": "+",
          "note": "farm cropSC7",
          "children": [
@@ -4719,7 +4716,7 @@
           },
           {
            "name": "Multi",
-           "val": 2.88841,
+           "val": 2.90332,
            "fmt": "x",
            "children": [
             {
@@ -4739,9 +4736,9 @@
             },
             {
              "name": "Exotic: Scienterrific",
-             "val": 1.18532,
+             "val": 2.33216,
              "fmt": "raw",
-             "note": "Level 63"
+             "note": "Level 132"
             }
            ]
           }
@@ -4749,12 +4746,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 460.793,
+         "val": 466.985,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 460.793,
+           "val": 466.985,
            "fmt": "raw",
            "children": [
             {
@@ -4776,12 +4773,12 @@
           },
           {
            "name": "GFood Multi",
-           "val": 100.375,
+           "val": 101.724,
            "fmt": "x",
            "children": [
             {
              "name": "Meal: Yumi Peachring",
-             "val": 7411.36,
+             "val": 7518.78,
              "fmt": "raw",
              "children": [
               {
@@ -4823,12 +4820,12 @@
               },
               {
                "name": "Cooking Mastery ×",
-               "val": 1.64286,
+               "val": 1.66667,
                "fmt": "x",
                "children": [
                 {
                  "name": "Mastery Lv",
-                 "val": 9,
+                 "val": 10,
                  "fmt": "raw"
                 }
                ]
@@ -4854,19 +4851,19 @@
             },
             {
              "name": "Bubble: Shimmeron",
-             "val": 56.6423,
+             "val": 57.1429,
              "fmt": "raw",
              "children": [
               {
                "name": "Bubble Lv",
-               "val": 97,
+               "val": 100,
                "fmt": "raw"
               },
               {
                "name": "Base decay",
-               "val": 56.6423,
+               "val": 57.1429,
                "fmt": "raw",
-               "note": "decay(80,40,97)"
+               "note": "decay(80,40,100)"
               }
              ]
             },
@@ -5342,6 +5339,25 @@
          ]
         },
         {
+         "name": "Exotic: Pommelion Seed",
+         "val": 3.41105,
+         "fmt": "+",
+         "note": "farm exotic59",
+         "children": [
+          {
+           "name": "Level",
+           "val": 158,
+           "fmt": "raw"
+          },
+          {
+           "name": "Formula Result",
+           "val": 3.41105,
+           "fmt": "raw",
+           "note": "25 × lv / (1000 + lv)"
+          }
+         ]
+        },
+        {
          "name": "Card: IdleOn 4th Anniversary",
          "val": 0,
          "fmt": "+",
@@ -5414,7 +5430,7 @@
            "name": "Not active vote",
            "val": 0,
            "fmt": "raw",
-           "note": "active=12"
+           "note": "active=29"
           }
          ]
         },
@@ -5467,11 +5483,6 @@
          ]
         },
         {
-         "name": "Exotic: Pommelion Seed",
-         "val": 0,
-         "note": "farm exotic59"
-        },
-        {
          "name": "Spelunking: Golden Hardhat",
          "val": 0,
          "note": "spelunk 50"
@@ -5491,7 +5502,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3572.97,
+       "val": 3573.48,
        "fmt": "+",
        "children": [
         {
@@ -6667,24 +6678,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 233.616,
+         "val": 234.127,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 40096,
+           "val": 40108,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 320,
+           "val": 321,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 113.406,
+           "val": 113.654,
            "fmt": "raw"
           },
           {
@@ -7300,13 +7311,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 100.79,
+       "val": 100.921,
        "fmt": "x",
-       "note": "(1.10 + 9868.6/100 + 1)"
+       "note": "(1.11 + 9881.6/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.4973,
+       "val": 11.4969,
        "fmt": "x",
        "children": [
         {
@@ -7818,6 +7829,11 @@
          ]
         },
         {
+         "name": "Celestial skull multiplier",
+         "val": 1,
+         "fmt": "x"
+        },
+        {
          "name": "Ola: Sneaking Mastery",
          "val": 0.3,
          "fmt": "+",
@@ -7940,39 +7956,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10494,
+       "val": 1.10509,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.789242,
+       "val": 0.789354,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 223082,
+         "val": 226363,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 3871.34,
+         "val": 4756.46,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 3556.34,
+           "val": 4441.46,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1567,
+             "val": 1957,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1567,
+             "val": 1957,
              "fmt": "raw"
             },
             {
@@ -8188,12 +8204,12 @@
         },
         {
          "name": "Equipment and Obol Stats",
-         "val": 1742.9,
+         "val": 1751.1,
          "fmt": "raw",
          "children": [
           {
            "name": "Gallery Base LUK",
-           "val": 1007.1,
+           "val": 1015.3,
            "fmt": "raw",
            "children": [
             {
@@ -8343,6 +8359,88 @@
              ]
             },
             {
+             "name": "Cape Vine Base LUK",
+             "val": 58.3625,
+             "fmt": "raw",
+             "children": [
+              {
+               "name": "Item: Timeless Watch",
+               "val": 14.375,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Phoenix Wings",
+               "val": 11.5,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Riftwalker Wings",
+               "val": 8.625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Chains of the Gilded Vaultguard",
+               "val": 8.625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Gilded Emperor Wings",
+               "val": 4.3125,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Blooming Vine",
+               "val": 3.45,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Eternal Flames of The Divine",
+               "val": 3.1625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Cascading Scaled Cape of Krieg",
+               "val": 2.875,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Angel Wings",
+               "val": 1.4375,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Radiant Amarok Backstabber",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Gilded Efaunt Dislodged Tusks",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Blighted Chizoar Shard Cape",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Molten Cloak",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Giant Nightshade",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Crystal Crescent",
+               "val": 0,
+               "fmt": "raw"
+              }
+             ]
+            },
+            {
              "name": "Premhat Base LUK",
              "val": 50.16,
              "fmt": "raw",
@@ -8430,110 +8528,6 @@
                "val": 1.52,
                "fmt": "raw",
                "note": "base=1"
-              }
-             ]
-            },
-            {
-             "name": "Cape Vine Base LUK",
-             "val": 50.16,
-             "fmt": "raw",
-             "note": "Native cache: Hatrack base plus the final deposited cape only",
-             "children": [
-              {
-               "name": "Hatrack cached base",
-               "val": 50.16,
-               "fmt": "raw",
-               "children": [
-                {
-                 "name": "EquipmentHats64",
-                 "val": 15.2,
-                 "fmt": "raw",
-                 "note": "base=10"
-                },
-                {
-                 "name": "EquipmentHats21",
-                 "val": 7.6,
-                 "fmt": "raw",
-                 "note": "base=5"
-                },
-                {
-                 "name": "EquipmentHats78",
-                 "val": 7.6,
-                 "fmt": "raw",
-                 "note": "base=5"
-                },
-                {
-                 "name": "EquipmentHats111",
-                 "val": 4.56,
-                 "fmt": "raw",
-                 "note": "base=3"
-                },
-                {
-                 "name": "EquipmentHats38",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats86",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats65",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats40",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats55",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats35",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats57",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats45",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats62",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats85",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                }
-               ]
-              },
-              {
-               "name": "Item: Crystal Crescent",
-               "val": 0,
-               "fmt": "raw"
               }
              ]
             }
@@ -8953,17 +8947,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 32.6848,
+         "val": 33.0018,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3101.4,
+           "val": 3133.1,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2360.88,
+             "val": 2392.61,
              "fmt": "raw"
             },
             {
@@ -9224,9 +9218,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.789242,
+         "val": 0.789354,
          "fmt": "raw",
-         "note": "(223082-1000)/(223082+2500)*0.5+0.297"
+         "note": "(226363-1000)/(226363+2500)*0.5+0.297"
         }
        ]
       },
@@ -9248,47 +9242,47 @@
     }
    },
    "damage": {
-    "max": 3.36013e+24,
-    "min": 1.68049e+24,
+    "max": 3.40115e+24,
+    "min": 1.701e+24,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 497067,
-    "pct_mult": 3317800,
+    "base": 494306,
+    "pct_mult": 3346950,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 3.36013e+24,
+     "val": 3.40115e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 3.36013e+24,
+       "val": 3.40115e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 1.68049e+24,
+       "val": 1.701e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 2037470000000,
+       "val": 2055800000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (WIS)",
-       "val": 5003130,
+       "val": 5063850,
        "fmt": "raw",
-       "note": "raw=747932"
+       "note": "raw=757009"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 3317800,
+       "val": 3346950,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 497067,
+       "val": 494306,
        "fmt": "raw"
       },
       {
@@ -9327,21 +9321,21 @@
    "idx": 2,
    "name": "Autisticles",
    "class": "SIEGE BREAKER",
-   "map": 325,
-   "map_name": "Pirate Mess Hall",
+   "map": 200,
+   "map_name": "Magma Rivertown",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1068.41,
+    "total_x": 1069.85,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1068.41,
+     "val": 1069.85,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6292.22,
+       "val": 6304.72,
        "fmt": "+",
        "children": [
         {
@@ -9484,7 +9478,7 @@
         },
         {
          "name": "Farming: Crop Scientist 7",
-         "val": 560.351,
+         "val": 563.244,
          "fmt": "+",
          "note": "farm cropSC7",
          "children": [
@@ -9501,7 +9495,7 @@
           },
           {
            "name": "Multi",
-           "val": 2.88841,
+           "val": 2.90332,
            "fmt": "x",
            "children": [
             {
@@ -9521,9 +9515,9 @@
             },
             {
              "name": "Exotic: Scienterrific",
-             "val": 1.18532,
+             "val": 2.33216,
              "fmt": "raw",
-             "note": "Level 63"
+             "note": "Level 132"
             }
            ]
           }
@@ -9531,12 +9525,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 458.187,
+         "val": 464.38,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 458.187,
+           "val": 464.38,
            "fmt": "raw",
            "children": [
             {
@@ -9558,12 +9552,12 @@
           },
           {
            "name": "GFood Multi",
-           "val": 99.8073,
+           "val": 101.156,
            "fmt": "x",
            "children": [
             {
              "name": "Meal: Yumi Peachring",
-             "val": 7411.36,
+             "val": 7518.78,
              "fmt": "raw",
              "children": [
               {
@@ -9605,12 +9599,12 @@
               },
               {
                "name": "Cooking Mastery ×",
-               "val": 1.64286,
+               "val": 1.66667,
                "fmt": "x",
                "children": [
                 {
                  "name": "Mastery Lv",
-                 "val": 9,
+                 "val": 10,
                  "fmt": "raw"
                 }
                ]
@@ -9636,19 +9630,19 @@
             },
             {
              "name": "Bubble: Shimmeron",
-             "val": 56.6423,
+             "val": 57.1429,
              "fmt": "raw",
              "children": [
               {
                "name": "Bubble Lv",
-               "val": 97,
+               "val": 100,
                "fmt": "raw"
               },
               {
                "name": "Base decay",
-               "val": 56.6423,
+               "val": 57.1429,
                "fmt": "raw",
-               "note": "decay(80,40,97)"
+               "note": "decay(80,40,100)"
               }
              ]
             },
@@ -10124,6 +10118,25 @@
          ]
         },
         {
+         "name": "Exotic: Pommelion Seed",
+         "val": 3.41105,
+         "fmt": "+",
+         "note": "farm exotic59",
+         "children": [
+          {
+           "name": "Level",
+           "val": 158,
+           "fmt": "raw"
+          },
+          {
+           "name": "Formula Result",
+           "val": 3.41105,
+           "fmt": "raw",
+           "note": "25 × lv / (1000 + lv)"
+          }
+         ]
+        },
+        {
          "name": "Card: IdleOn 4th Anniversary",
          "val": 0,
          "fmt": "+",
@@ -10196,7 +10209,7 @@
            "name": "Not active vote",
            "val": 0,
            "fmt": "raw",
-           "note": "active=12"
+           "note": "active=29"
           }
          ]
         },
@@ -10249,11 +10262,6 @@
          ]
         },
         {
-         "name": "Exotic: Pommelion Seed",
-         "val": 0,
-         "note": "farm exotic59"
-        },
-        {
          "name": "Spelunking: Golden Hardhat",
          "val": 0,
          "note": "spelunk 50"
@@ -10273,7 +10281,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2904.32,
+       "val": 2904.83,
        "fmt": "+",
        "children": [
         {
@@ -11157,24 +11165,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 233.616,
+         "val": 234.127,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 40096,
+           "val": 40108,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 320,
+           "val": 321,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 113.406,
+           "val": 113.654,
            "fmt": "raw"
           },
           {
@@ -11854,47 +11862,19 @@
         },
         {
          "name": "Talent: Boss Battle Spillover",
-         "val": 0,
-         "fmt": "+",
-         "children": [
-          {
-           "name": "Base Level",
-           "val": 84,
-           "fmt": "raw"
-          },
-          {
-           "name": "Effective Level",
-           "val": 84,
-           "fmt": "raw"
-          },
-          {
-           "name": "Per Skull",
-           "val": 11.413,
-           "fmt": "raw"
-          },
-          {
-           "name": "Bonus Levels",
-           "val": 0,
-           "fmt": "+"
-          },
-          {
-           "name": "Skulls Beaten",
-           "val": 0,
-           "fmt": "raw"
-          }
-         ]
+         "val": 0
         }
        ]
       },
       {
        "name": "Base Drop Rate",
-       "val": 94.0706,
+       "val": 94.2005,
        "fmt": "x",
-       "note": "(1.11 + 9196.5/100 + 1)"
+       "note": "(1.10 + 9209.5/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.3576,
+       "val": 11.3572,
        "fmt": "x",
        "children": [
         {
@@ -12400,6 +12380,11 @@
          ]
         },
         {
+         "name": "Celestial skull multiplier",
+         "val": 1,
+         "fmt": "x"
+        },
+        {
          "name": "Ola: Sneaking Mastery",
          "val": 0.3,
          "fmt": "+",
@@ -12424,28 +12409,11 @@
         {
          "name": "Arcane Map Bonus",
          "val": 0,
-         "fmt": "+",
-         "note": "arcane map",
          "children": [
           {
-           "name": "Cap",
-           "val": 44.2586,
+           "name": "Map data row is incomplete",
+           "val": 1,
            "fmt": "raw"
-          },
-          {
-           "name": "Map Kills",
-           "val": 0,
-           "fmt": "raw"
-          },
-          {
-           "name": "Raw Bonus",
-           "val": 0,
-           "fmt": "+"
-          },
-          {
-           "name": "Capped Bonus",
-           "val": 0,
-           "fmt": "+"
           }
          ]
         },
@@ -12522,23 +12490,63 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10521,
+       "val": 1.10498,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.789436,
+       "val": 0.789271,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 228858,
+         "val": 223924,
          "fmt": "full"
         },
         {
+         "name": "Top Level",
+         "val": 4756.46,
+         "fmt": "raw",
+         "children": [
+          {
+           "name": "Bubble: Lotto Skills",
+           "val": 4441.46,
+           "fmt": "raw",
+           "note": "LOTTO_SKILLS",
+           "children": [
+            {
+             "name": "Level",
+             "val": 1957,
+             "fmt": "raw"
+            },
+            {
+             "name": "Base",
+             "val": 1957,
+             "fmt": "raw"
+            },
+            {
+             "name": "Prisma Multi",
+             "val": 2.26952,
+             "fmt": "x"
+            }
+           ]
+          },
+          {
+           "name": "Talent: Stat Overload (Stat Overload)",
+           "val": 300,
+           "fmt": "raw"
+          },
+          {
+           "name": "Companion: Sandy Pot",
+           "val": 15,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Flat Add",
-         "val": 3989.97,
+         "val": 3734.97,
          "fmt": "raw",
          "children": [
           {
@@ -12607,23 +12615,6 @@
            ]
           },
           {
-           "name": "Talent: Quest Chungus Quest Scaling",
-           "val": 297,
-           "fmt": "raw",
-           "children": [
-            {
-             "name": "Completed Quests",
-             "val": 297,
-             "fmt": "raw"
-            },
-            {
-             "name": "Talent: Quest Chungus Eff",
-             "val": 297,
-             "fmt": "raw"
-            }
-           ]
-          },
-          {
            "name": "Family Bonus: LUK",
            "val": 200,
            "fmt": "raw"
@@ -12681,15 +12672,26 @@
            ]
           },
           {
+           "name": "Talent: Quest Chungus Quest Scaling",
+           "val": 92,
+           "fmt": "raw",
+           "children": [
+            {
+             "name": "Completed Quests",
+             "val": 297,
+             "fmt": "raw"
+            },
+            {
+             "name": "Talent: Quest Chungus Eff",
+             "val": 92,
+             "fmt": "raw"
+            }
+           ]
+          },
+          {
            "name": "Sigil: Good Fortune",
            "val": 60,
            "fmt": "raw"
-          },
-          {
-           "name": "Talent: Will Of The Eldest",
-           "val": 50,
-           "fmt": "raw",
-           "note": "Capped by highest class level"
           },
           {
            "name": "Shared Base Stats",
@@ -12729,6 +12731,12 @@
            "fmt": "raw"
           },
           {
+           "name": "Talent: Will Of The Eldest",
+           "val": 0,
+           "fmt": "raw",
+           "note": "Capped by highest class level"
+          },
+          {
            "name": "Cards: Base LUK",
            "val": 0,
            "fmt": "raw"
@@ -12746,53 +12754,13 @@
          ]
         },
         {
-         "name": "Top Level",
-         "val": 3871.34,
-         "fmt": "raw",
-         "children": [
-          {
-           "name": "Bubble: Lotto Skills",
-           "val": 3556.34,
-           "fmt": "raw",
-           "note": "LOTTO_SKILLS",
-           "children": [
-            {
-             "name": "Level",
-             "val": 1567,
-             "fmt": "raw"
-            },
-            {
-             "name": "Base",
-             "val": 1567,
-             "fmt": "raw"
-            },
-            {
-             "name": "Prisma Multi",
-             "val": 2.26952,
-             "fmt": "x"
-            }
-           ]
-          },
-          {
-           "name": "Talent: Stat Overload (Stat Overload)",
-           "val": 300,
-           "fmt": "raw"
-          },
-          {
-           "name": "Companion: Sandy Pot",
-           "val": 15,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Equipment and Obol Stats",
-         "val": 1592.14,
+         "val": 1600.34,
          "fmt": "raw",
          "children": [
           {
            "name": "Gallery Base LUK",
-           "val": 951.339,
+           "val": 959.541,
            "fmt": "raw",
            "children": [
             {
@@ -12942,6 +12910,88 @@
              ]
             },
             {
+             "name": "Cape Vine Base LUK",
+             "val": 58.3625,
+             "fmt": "raw",
+             "children": [
+              {
+               "name": "Item: Timeless Watch",
+               "val": 14.375,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Phoenix Wings",
+               "val": 11.5,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Riftwalker Wings",
+               "val": 8.625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Chains of the Gilded Vaultguard",
+               "val": 8.625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Gilded Emperor Wings",
+               "val": 4.3125,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Blooming Vine",
+               "val": 3.45,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Eternal Flames of The Divine",
+               "val": 3.1625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Cascading Scaled Cape of Krieg",
+               "val": 2.875,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Angel Wings",
+               "val": 1.4375,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Radiant Amarok Backstabber",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Gilded Efaunt Dislodged Tusks",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Blighted Chizoar Shard Cape",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Molten Cloak",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Giant Nightshade",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Crystal Crescent",
+               "val": 0,
+               "fmt": "raw"
+              }
+             ]
+            },
+            {
              "name": "Premhat Base LUK",
              "val": 50.16,
              "fmt": "raw",
@@ -13029,110 +13079,6 @@
                "val": 1.52,
                "fmt": "raw",
                "note": "base=1"
-              }
-             ]
-            },
-            {
-             "name": "Cape Vine Base LUK",
-             "val": 50.16,
-             "fmt": "raw",
-             "note": "Native cache: Hatrack base plus the final deposited cape only",
-             "children": [
-              {
-               "name": "Hatrack cached base",
-               "val": 50.16,
-               "fmt": "raw",
-               "children": [
-                {
-                 "name": "EquipmentHats64",
-                 "val": 15.2,
-                 "fmt": "raw",
-                 "note": "base=10"
-                },
-                {
-                 "name": "EquipmentHats21",
-                 "val": 7.6,
-                 "fmt": "raw",
-                 "note": "base=5"
-                },
-                {
-                 "name": "EquipmentHats78",
-                 "val": 7.6,
-                 "fmt": "raw",
-                 "note": "base=5"
-                },
-                {
-                 "name": "EquipmentHats111",
-                 "val": 4.56,
-                 "fmt": "raw",
-                 "note": "base=3"
-                },
-                {
-                 "name": "EquipmentHats38",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats86",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats65",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats40",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats55",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats35",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats57",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats45",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats62",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats85",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                }
-               ]
-              },
-              {
-               "name": "Item: Crystal Crescent",
-               "val": 0,
-               "fmt": "raw"
               }
              ]
             }
@@ -13540,17 +13486,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 32.228,
+         "val": 32.545,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3082.8,
+           "val": 3114.5,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2343.96,
+             "val": 2375.64,
              "fmt": "raw"
             },
             {
@@ -13811,9 +13757,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.789436,
+         "val": 0.789271,
          "fmt": "raw",
-         "note": "(228858-1000)/(228858+2500)*0.5+0.297"
+         "note": "(223924-1000)/(223924+2500)*0.5+0.297"
         }
        ]
       },
@@ -13835,47 +13781,47 @@
     }
    },
    "damage": {
-    "max": 7.14985e+24,
-    "min": 5.50874e+24,
+    "max": 1.23599e+24,
+    "min": 9.5229e+23,
     "mastery_pct": 77.0469,
     "mastery_cap_pct": 80,
-    "base": 379658,
-    "pct_mult": 5701560,
+    "base": 184437,
+    "pct_mult": 2095080,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 7.14985e+24,
+     "val": 1.23599e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 7.14985e+24,
+       "val": 1.23599e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 5.50874e+24,
+       "val": 9.5229e+23,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 3303010000000,
+       "val": 3198650000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 5701560,
+       "val": 2095080,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (AGI)",
-       "val": 1780350,
+       "val": 1792990,
        "fmt": "raw",
-       "note": "raw=859114"
+       "note": "raw=865213"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 379658,
+       "val": 184437,
        "fmt": "raw"
       },
       {
@@ -13918,17 +13864,17 @@
    "map_name": "Sushi Perimeter",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 2129.66,
+    "total_x": 2132.35,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 2129.66,
+     "val": 2132.35,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6303.41,
+       "val": 6315.96,
        "fmt": "+",
        "children": [
         {
@@ -14071,7 +14017,7 @@
         },
         {
          "name": "Farming: Crop Scientist 7",
-         "val": 560.351,
+         "val": 563.244,
          "fmt": "+",
          "note": "farm cropSC7",
          "children": [
@@ -14088,7 +14034,7 @@
           },
           {
            "name": "Multi",
-           "val": 2.88841,
+           "val": 2.90332,
            "fmt": "x",
            "children": [
             {
@@ -14108,9 +14054,9 @@
             },
             {
              "name": "Exotic: Scienterrific",
-             "val": 1.18532,
+             "val": 2.33216,
              "fmt": "raw",
-             "note": "Level 63"
+             "note": "Level 132"
             }
            ]
           }
@@ -14118,12 +14064,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 467.124,
+         "val": 473.372,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 467.124,
+           "val": 473.372,
            "fmt": "raw",
            "children": [
             {
@@ -14145,12 +14091,12 @@
           },
           {
            "name": "GFood Multi",
-           "val": 101.754,
+           "val": 103.115,
            "fmt": "x",
            "children": [
             {
              "name": "Meal: Yumi Peachring",
-             "val": 7411.36,
+             "val": 7518.78,
              "fmt": "raw",
              "children": [
               {
@@ -14192,12 +14138,12 @@
               },
               {
                "name": "Cooking Mastery ×",
-               "val": 1.64286,
+               "val": 1.66667,
                "fmt": "x",
                "children": [
                 {
                  "name": "Mastery Lv",
-                 "val": 9,
+                 "val": 10,
                  "fmt": "raw"
                 }
                ]
@@ -14206,19 +14152,19 @@
             },
             {
              "name": "Bubble: Shimmeron",
-             "val": 167.545,
+             "val": 169.026,
              "fmt": "raw",
              "children": [
               {
                "name": "Bubble Lv",
-               "val": 97,
+               "val": 100,
                "fmt": "raw"
               },
               {
                "name": "Base decay",
-               "val": 56.6423,
+               "val": 57.1429,
                "fmt": "raw",
-               "note": "decay(80,40,97)"
+               "note": "decay(80,40,100)"
               },
               {
                "name": "Opassz ×",
@@ -14748,6 +14694,25 @@
          ]
         },
         {
+         "name": "Exotic: Pommelion Seed",
+         "val": 3.41105,
+         "fmt": "+",
+         "note": "farm exotic59",
+         "children": [
+          {
+           "name": "Level",
+           "val": 158,
+           "fmt": "raw"
+          },
+          {
+           "name": "Formula Result",
+           "val": 3.41105,
+           "fmt": "raw",
+           "note": "25 × lv / (1000 + lv)"
+          }
+         ]
+        },
+        {
          "name": "Card: IdleOn 4th Anniversary",
          "val": 0,
          "fmt": "+",
@@ -14820,7 +14785,7 @@
            "name": "Not active vote",
            "val": 0,
            "fmt": "raw",
-           "note": "active=12"
+           "note": "active=29"
           }
          ]
         },
@@ -14873,11 +14838,6 @@
          ]
         },
         {
-         "name": "Exotic: Pommelion Seed",
-         "val": 0,
-         "note": "farm exotic59"
-        },
-        {
          "name": "Spelunking: Golden Hardhat",
          "val": 0,
          "note": "spelunk 50"
@@ -14897,7 +14857,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3629.66,
+       "val": 3630.17,
        "fmt": "+",
        "children": [
         {
@@ -16079,24 +16039,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 233.616,
+         "val": 234.127,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 40096,
+           "val": 40108,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 320,
+           "val": 321,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 113.406,
+           "val": 113.654,
            "fmt": "raw"
           },
           {
@@ -16734,13 +16694,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 101.436,
+       "val": 101.567,
        "fmt": "x",
-       "note": "(1.11 + 9933.1/100 + 1)"
+       "note": "(1.11 + 9946.1/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 20.9951,
+       "val": 20.9945,
        "fmt": "x",
        "children": [
         {
@@ -17304,6 +17264,11 @@
          ]
         },
         {
+         "name": "Celestial skull multiplier",
+         "val": 1,
+         "fmt": "x"
+        },
+        {
          "name": "Ola: Sneaking Mastery",
          "val": 0.3,
          "fmt": "+",
@@ -17421,39 +17386,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10563,
+       "val": 1.10578,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.789738,
+       "val": 0.789841,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 238466,
+         "val": 241937,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 3871.34,
+         "val": 4756.46,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 3556.34,
+           "val": 4441.46,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1567,
+             "val": 1957,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1567,
+             "val": 1957,
              "fmt": "raw"
             },
             {
@@ -17669,12 +17634,12 @@
         },
         {
          "name": "Equipment and Obol Stats",
-         "val": 1770.7,
+         "val": 1778.9,
          "fmt": "raw",
          "children": [
           {
            "name": "Gallery Base LUK",
-           "val": 1007.1,
+           "val": 1015.3,
            "fmt": "raw",
            "children": [
             {
@@ -17824,6 +17789,88 @@
              ]
             },
             {
+             "name": "Cape Vine Base LUK",
+             "val": 58.3625,
+             "fmt": "raw",
+             "children": [
+              {
+               "name": "Item: Timeless Watch",
+               "val": 14.375,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Phoenix Wings",
+               "val": 11.5,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Riftwalker Wings",
+               "val": 8.625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Chains of the Gilded Vaultguard",
+               "val": 8.625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Gilded Emperor Wings",
+               "val": 4.3125,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Blooming Vine",
+               "val": 3.45,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Eternal Flames of The Divine",
+               "val": 3.1625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Cascading Scaled Cape of Krieg",
+               "val": 2.875,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Angel Wings",
+               "val": 1.4375,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Radiant Amarok Backstabber",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Gilded Efaunt Dislodged Tusks",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Blighted Chizoar Shard Cape",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Molten Cloak",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Giant Nightshade",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Crystal Crescent",
+               "val": 0,
+               "fmt": "raw"
+              }
+             ]
+            },
+            {
              "name": "Premhat Base LUK",
              "val": 50.16,
              "fmt": "raw",
@@ -17911,110 +17958,6 @@
                "val": 1.52,
                "fmt": "raw",
                "note": "base=1"
-              }
-             ]
-            },
-            {
-             "name": "Cape Vine Base LUK",
-             "val": 50.16,
-             "fmt": "raw",
-             "note": "Native cache: Hatrack base plus the final deposited cape only",
-             "children": [
-              {
-               "name": "Hatrack cached base",
-               "val": 50.16,
-               "fmt": "raw",
-               "children": [
-                {
-                 "name": "EquipmentHats64",
-                 "val": 15.2,
-                 "fmt": "raw",
-                 "note": "base=10"
-                },
-                {
-                 "name": "EquipmentHats21",
-                 "val": 7.6,
-                 "fmt": "raw",
-                 "note": "base=5"
-                },
-                {
-                 "name": "EquipmentHats78",
-                 "val": 7.6,
-                 "fmt": "raw",
-                 "note": "base=5"
-                },
-                {
-                 "name": "EquipmentHats111",
-                 "val": 4.56,
-                 "fmt": "raw",
-                 "note": "base=3"
-                },
-                {
-                 "name": "EquipmentHats38",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats86",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats65",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats40",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats55",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats35",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats57",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats45",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats62",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats85",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                }
-               ]
-              },
-              {
-               "name": "Item: Crystal Crescent",
-               "val": 0,
-               "fmt": "raw"
               }
              ]
             }
@@ -18434,17 +18377,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 34.348,
+         "val": 34.685,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3258.5,
+           "val": 3292.2,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2518.55,
+             "val": 2552.24,
              "fmt": "raw"
             },
             {
@@ -18705,9 +18648,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.789738,
+         "val": 0.789841,
          "fmt": "raw",
-         "note": "(238466-1000)/(238466+2500)*0.5+0.297"
+         "note": "(241937-1000)/(241937+2500)*0.5+0.297"
         }
        ]
       },
@@ -18729,47 +18672,47 @@
     }
    },
    "damage": {
-    "max": 5.13932e+24,
-    "min": 3.39214e+24,
+    "max": 5.59678e+24,
+    "min": 3.69407e+24,
     "mastery_pct": 66.0035,
     "mastery_cap_pct": 80,
-    "base": 512453,
-    "pct_mult": 4332790,
+    "base": 508907,
+    "pct_mult": 4365690,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 5.13932e+24,
+     "val": 5.59678e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 5.13932e+24,
+       "val": 5.59678e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 3.39214e+24,
+       "val": 3.69407e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 2314640000000,
+       "val": 2519110000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 4332790,
+       "val": 4365690,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 3831900,
+       "val": 3862720,
        "fmt": "raw",
-       "note": "raw=932990"
+       "note": "raw=940494"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 512453,
+       "val": 508907,
        "fmt": "raw"
       },
       {
@@ -18812,17 +18755,17 @@
    "map_name": "Pirate Mess Hall",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1089.42,
+    "total_x": 1090.87,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1089.42,
+     "val": 1090.87,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6292.22,
+       "val": 6304.72,
        "fmt": "+",
        "children": [
         {
@@ -18965,7 +18908,7 @@
         },
         {
          "name": "Farming: Crop Scientist 7",
-         "val": 560.351,
+         "val": 563.244,
          "fmt": "+",
          "note": "farm cropSC7",
          "children": [
@@ -18982,7 +18925,7 @@
           },
           {
            "name": "Multi",
-           "val": 2.88841,
+           "val": 2.90332,
            "fmt": "x",
            "children": [
             {
@@ -19002,9 +18945,9 @@
             },
             {
              "name": "Exotic: Scienterrific",
-             "val": 1.18532,
+             "val": 2.33216,
              "fmt": "raw",
-             "note": "Level 63"
+             "note": "Level 132"
             }
            ]
           }
@@ -19012,12 +18955,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 458.187,
+         "val": 464.38,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 458.187,
+           "val": 464.38,
            "fmt": "raw",
            "children": [
             {
@@ -19039,12 +18982,12 @@
           },
           {
            "name": "GFood Multi",
-           "val": 99.8073,
+           "val": 101.156,
            "fmt": "x",
            "children": [
             {
              "name": "Meal: Yumi Peachring",
-             "val": 7411.36,
+             "val": 7518.78,
              "fmt": "raw",
              "children": [
               {
@@ -19086,12 +19029,12 @@
               },
               {
                "name": "Cooking Mastery ×",
-               "val": 1.64286,
+               "val": 1.66667,
                "fmt": "x",
                "children": [
                 {
                  "name": "Mastery Lv",
-                 "val": 9,
+                 "val": 10,
                  "fmt": "raw"
                 }
                ]
@@ -19117,19 +19060,19 @@
             },
             {
              "name": "Bubble: Shimmeron",
-             "val": 56.6423,
+             "val": 57.1429,
              "fmt": "raw",
              "children": [
               {
                "name": "Bubble Lv",
-               "val": 97,
+               "val": 100,
                "fmt": "raw"
               },
               {
                "name": "Base decay",
-               "val": 56.6423,
+               "val": 57.1429,
                "fmt": "raw",
-               "note": "decay(80,40,97)"
+               "note": "decay(80,40,100)"
               }
              ]
             },
@@ -19605,6 +19548,25 @@
          ]
         },
         {
+         "name": "Exotic: Pommelion Seed",
+         "val": 3.41105,
+         "fmt": "+",
+         "note": "farm exotic59",
+         "children": [
+          {
+           "name": "Level",
+           "val": 158,
+           "fmt": "raw"
+          },
+          {
+           "name": "Formula Result",
+           "val": 3.41105,
+           "fmt": "raw",
+           "note": "25 × lv / (1000 + lv)"
+          }
+         ]
+        },
+        {
          "name": "Card: IdleOn 4th Anniversary",
          "val": 0,
          "fmt": "+",
@@ -19677,7 +19639,7 @@
            "name": "Not active vote",
            "val": 0,
            "fmt": "raw",
-           "note": "active=12"
+           "note": "active=29"
           }
          ]
         },
@@ -19730,11 +19692,6 @@
          ]
         },
         {
-         "name": "Exotic: Pommelion Seed",
-         "val": 0,
-         "note": "farm exotic59"
-        },
-        {
          "name": "Spelunking: Golden Hardhat",
          "val": 0,
          "note": "spelunk 50"
@@ -19754,7 +19711,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3093.84,
+       "val": 3094.35,
        "fmt": "+",
        "children": [
         {
@@ -20675,24 +20632,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 233.616,
+         "val": 234.127,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 40096,
+           "val": 40108,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 320,
+           "val": 321,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 113.406,
+           "val": 113.654,
            "fmt": "raw"
           },
           {
@@ -21326,13 +21283,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 95.9649,
+       "val": 96.0951,
        "fmt": "x",
-       "note": "(1.10 + 9386.1/100 + 1)"
+       "note": "(1.10 + 9399.1/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.3523,
+       "val": 11.352,
        "fmt": "x",
        "children": [
         {
@@ -21838,6 +21795,11 @@
          ]
         },
         {
+         "name": "Celestial skull multiplier",
+         "val": 1,
+         "fmt": "x"
+        },
+        {
          "name": "Ola: Sneaking Mastery",
          "val": 0.3,
          "fmt": "+",
@@ -21960,39 +21922,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10434,
+       "val": 1.10451,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.788815,
+       "val": 0.788935,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 211315,
+         "val": 214499,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 3871.34,
+         "val": 4756.46,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 3556.34,
+           "val": 4441.46,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1567,
+             "val": 1957,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1567,
+             "val": 1957,
              "fmt": "raw"
             },
             {
@@ -22208,12 +22170,12 @@
         },
         {
          "name": "Equipment and Obol Stats",
-         "val": 1593.14,
+         "val": 1601.34,
          "fmt": "raw",
          "children": [
           {
            "name": "Gallery Base LUK",
-           "val": 951.339,
+           "val": 959.541,
            "fmt": "raw",
            "children": [
             {
@@ -22363,6 +22325,88 @@
              ]
             },
             {
+             "name": "Cape Vine Base LUK",
+             "val": 58.3625,
+             "fmt": "raw",
+             "children": [
+              {
+               "name": "Item: Timeless Watch",
+               "val": 14.375,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Phoenix Wings",
+               "val": 11.5,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Riftwalker Wings",
+               "val": 8.625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Chains of the Gilded Vaultguard",
+               "val": 8.625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Gilded Emperor Wings",
+               "val": 4.3125,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Blooming Vine",
+               "val": 3.45,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Eternal Flames of The Divine",
+               "val": 3.1625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Cascading Scaled Cape of Krieg",
+               "val": 2.875,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Angel Wings",
+               "val": 1.4375,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Radiant Amarok Backstabber",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Gilded Efaunt Dislodged Tusks",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Blighted Chizoar Shard Cape",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Molten Cloak",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Giant Nightshade",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Crystal Crescent",
+               "val": 0,
+               "fmt": "raw"
+              }
+             ]
+            },
+            {
              "name": "Premhat Base LUK",
              "val": 50.16,
              "fmt": "raw",
@@ -22450,110 +22494,6 @@
                "val": 1.52,
                "fmt": "raw",
                "note": "base=1"
-              }
-             ]
-            },
-            {
-             "name": "Cape Vine Base LUK",
-             "val": 50.16,
-             "fmt": "raw",
-             "note": "Native cache: Hatrack base plus the final deposited cape only",
-             "children": [
-              {
-               "name": "Hatrack cached base",
-               "val": 50.16,
-               "fmt": "raw",
-               "children": [
-                {
-                 "name": "EquipmentHats64",
-                 "val": 15.2,
-                 "fmt": "raw",
-                 "note": "base=10"
-                },
-                {
-                 "name": "EquipmentHats21",
-                 "val": 7.6,
-                 "fmt": "raw",
-                 "note": "base=5"
-                },
-                {
-                 "name": "EquipmentHats78",
-                 "val": 7.6,
-                 "fmt": "raw",
-                 "note": "base=5"
-                },
-                {
-                 "name": "EquipmentHats111",
-                 "val": 4.56,
-                 "fmt": "raw",
-                 "note": "base=3"
-                },
-                {
-                 "name": "EquipmentHats38",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats86",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats65",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats40",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats55",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats35",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats57",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats45",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats62",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats85",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                }
-               ]
-              },
-              {
-               "name": "Item: Crystal Crescent",
-               "val": 0,
-               "fmt": "raw"
               }
              ]
             }
@@ -22955,17 +22895,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 32.14,
+         "val": 32.455,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3071,
+           "val": 3102.5,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2332.14,
+             "val": 2363.66,
              "fmt": "raw"
             },
             {
@@ -23226,9 +23166,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.788815,
+         "val": 0.788935,
          "fmt": "raw",
-         "note": "(211315-1000)/(211315+2500)*0.5+0.297"
+         "note": "(214499-1000)/(214499+2500)*0.5+0.297"
         }
        ]
       },
@@ -23250,47 +23190,47 @@
     }
    },
    "damage": {
-    "max": 1.8875e+25,
-    "min": 9.43985e+24,
+    "max": 1.90837e+25,
+    "min": 9.54424e+24,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 524034,
-    "pct_mult": 3200460,
+    "base": 520419,
+    "pct_mult": 3228520,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.8875e+25,
+     "val": 1.90837e+25,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.8875e+25,
+       "val": 1.90837e+25,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 9.43985e+24,
+       "val": 9.54424e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 11254200000000,
+       "val": 11358100000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (WIS)",
-       "val": 4599040,
+       "val": 4657480,
        "fmt": "raw",
-       "note": "raw=665151"
+       "note": "raw=673602"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 3200460,
+       "val": 3228520,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 524034,
+       "val": 520419,
        "fmt": "raw"
       },
       {
@@ -23333,17 +23273,17 @@
    "map_name": "Pirate Mess Hall",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1078.75,
+    "total_x": 1080.19,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1078.75,
+     "val": 1080.19,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6292.98,
+       "val": 6305.47,
        "fmt": "+",
        "children": [
         {
@@ -23486,7 +23426,7 @@
         },
         {
          "name": "Farming: Crop Scientist 7",
-         "val": 560.351,
+         "val": 563.244,
          "fmt": "+",
          "note": "farm cropSC7",
          "children": [
@@ -23503,7 +23443,7 @@
           },
           {
            "name": "Multi",
-           "val": 2.88841,
+           "val": 2.90332,
            "fmt": "x",
            "children": [
             {
@@ -23523,9 +23463,9 @@
             },
             {
              "name": "Exotic: Scienterrific",
-             "val": 1.18532,
+             "val": 2.33216,
              "fmt": "raw",
-             "note": "Level 63"
+             "note": "Level 132"
             }
            ]
           }
@@ -23533,12 +23473,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 458.189,
+         "val": 464.381,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 458.189,
+           "val": 464.381,
            "fmt": "raw",
            "children": [
             {
@@ -23560,12 +23500,12 @@
           },
           {
            "name": "GFood Multi",
-           "val": 99.8076,
+           "val": 101.157,
            "fmt": "x",
            "children": [
             {
              "name": "Meal: Yumi Peachring",
-             "val": 7411.36,
+             "val": 7518.78,
              "fmt": "raw",
              "children": [
               {
@@ -23607,12 +23547,12 @@
               },
               {
                "name": "Cooking Mastery ×",
-               "val": 1.64286,
+               "val": 1.66667,
                "fmt": "x",
                "children": [
                 {
                  "name": "Mastery Lv",
-                 "val": 9,
+                 "val": 10,
                  "fmt": "raw"
                 }
                ]
@@ -23638,19 +23578,19 @@
             },
             {
              "name": "Bubble: Shimmeron",
-             "val": 56.6423,
+             "val": 57.1429,
              "fmt": "raw",
              "children": [
               {
                "name": "Bubble Lv",
-               "val": 97,
+               "val": 100,
                "fmt": "raw"
               },
               {
                "name": "Base decay",
-               "val": 56.6423,
+               "val": 57.1429,
                "fmt": "raw",
-               "note": "decay(80,40,97)"
+               "note": "decay(80,40,100)"
               }
              ]
             },
@@ -24126,6 +24066,25 @@
          ]
         },
         {
+         "name": "Exotic: Pommelion Seed",
+         "val": 3.41105,
+         "fmt": "+",
+         "note": "farm exotic59",
+         "children": [
+          {
+           "name": "Level",
+           "val": 158,
+           "fmt": "raw"
+          },
+          {
+           "name": "Formula Result",
+           "val": 3.41105,
+           "fmt": "raw",
+           "note": "25 × lv / (1000 + lv)"
+          }
+         ]
+        },
+        {
          "name": "Card: IdleOn 4th Anniversary",
          "val": 0,
          "fmt": "+",
@@ -24198,7 +24157,7 @@
            "name": "Not active vote",
            "val": 0,
            "fmt": "raw",
-           "note": "active=12"
+           "note": "active=29"
           }
          ]
         },
@@ -24251,11 +24210,6 @@
          ]
         },
         {
-         "name": "Exotic: Pommelion Seed",
-         "val": 0,
-         "note": "farm exotic59"
-        },
-        {
          "name": "Spelunking: Golden Hardhat",
          "val": 0,
          "note": "spelunk 50"
@@ -24275,7 +24229,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2995.94,
+       "val": 2996.45,
        "fmt": "+",
        "children": [
         {
@@ -25196,24 +25150,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 233.616,
+         "val": 234.127,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 40096,
+           "val": 40108,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 320,
+           "val": 321,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 113.406,
+           "val": 113.654,
            "fmt": "raw"
           },
           {
@@ -25927,13 +25881,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 94.9935,
+       "val": 95.1237,
        "fmt": "x",
-       "note": "(1.10 + 9288.9/100 + 1)"
+       "note": "(1.10 + 9301.9/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.356,
+       "val": 11.3557,
        "fmt": "x",
        "children": [
         {
@@ -26439,6 +26393,11 @@
          ]
         },
         {
+         "name": "Celestial skull multiplier",
+         "val": 1,
+         "fmt": "x"
+        },
+        {
          "name": "Ola: Sneaking Mastery",
          "val": 0.3,
          "fmt": "+",
@@ -26561,19 +26520,59 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10433,
+       "val": 1.10449,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.788807,
+       "val": 0.788922,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 211084,
+         "val": 214149,
          "fmt": "full"
+        },
+        {
+         "name": "Top Level",
+         "val": 4756.46,
+         "fmt": "raw",
+         "children": [
+          {
+           "name": "Bubble: Lotto Skills",
+           "val": 4441.46,
+           "fmt": "raw",
+           "note": "LOTTO_SKILLS",
+           "children": [
+            {
+             "name": "Level",
+             "val": 1957,
+             "fmt": "raw"
+            },
+            {
+             "name": "Base",
+             "val": 1957,
+             "fmt": "raw"
+            },
+            {
+             "name": "Prisma Multi",
+             "val": 2.26952,
+             "fmt": "x"
+            }
+           ]
+          },
+          {
+           "name": "Talent: Stat Overload (Stat Overload)",
+           "val": 300,
+           "fmt": "raw"
+          },
+          {
+           "name": "Companion: Sandy Pot",
+           "val": 15,
+           "fmt": "raw"
+          }
+         ]
         },
         {
          "name": "Flat Add",
@@ -26785,53 +26784,13 @@
          ]
         },
         {
-         "name": "Top Level",
-         "val": 3871.34,
-         "fmt": "raw",
-         "children": [
-          {
-           "name": "Bubble: Lotto Skills",
-           "val": 3556.34,
-           "fmt": "raw",
-           "note": "LOTTO_SKILLS",
-           "children": [
-            {
-             "name": "Level",
-             "val": 1567,
-             "fmt": "raw"
-            },
-            {
-             "name": "Base",
-             "val": 1567,
-             "fmt": "raw"
-            },
-            {
-             "name": "Prisma Multi",
-             "val": 2.26952,
-             "fmt": "x"
-            }
-           ]
-          },
-          {
-           "name": "Talent: Stat Overload (Stat Overload)",
-           "val": 300,
-           "fmt": "raw"
-          },
-          {
-           "name": "Companion: Sandy Pot",
-           "val": 15,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Equipment and Obol Stats",
-         "val": 1685.14,
+         "val": 1693.34,
          "fmt": "raw",
          "children": [
           {
            "name": "Gallery Base LUK",
-           "val": 951.339,
+           "val": 959.541,
            "fmt": "raw",
            "children": [
             {
@@ -26981,6 +26940,88 @@
              ]
             },
             {
+             "name": "Cape Vine Base LUK",
+             "val": 58.3625,
+             "fmt": "raw",
+             "children": [
+              {
+               "name": "Item: Timeless Watch",
+               "val": 14.375,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Phoenix Wings",
+               "val": 11.5,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Riftwalker Wings",
+               "val": 8.625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Chains of the Gilded Vaultguard",
+               "val": 8.625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Gilded Emperor Wings",
+               "val": 4.3125,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Blooming Vine",
+               "val": 3.45,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Eternal Flames of The Divine",
+               "val": 3.1625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Cascading Scaled Cape of Krieg",
+               "val": 2.875,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Angel Wings",
+               "val": 1.4375,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Radiant Amarok Backstabber",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Gilded Efaunt Dislodged Tusks",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Blighted Chizoar Shard Cape",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Molten Cloak",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Giant Nightshade",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Crystal Crescent",
+               "val": 0,
+               "fmt": "raw"
+              }
+             ]
+            },
+            {
              "name": "Premhat Base LUK",
              "val": 50.16,
              "fmt": "raw",
@@ -27068,110 +27109,6 @@
                "val": 1.52,
                "fmt": "raw",
                "note": "base=1"
-              }
-             ]
-            },
-            {
-             "name": "Cape Vine Base LUK",
-             "val": 50.16,
-             "fmt": "raw",
-             "note": "Native cache: Hatrack base plus the final deposited cape only",
-             "children": [
-              {
-               "name": "Hatrack cached base",
-               "val": 50.16,
-               "fmt": "raw",
-               "children": [
-                {
-                 "name": "EquipmentHats64",
-                 "val": 15.2,
-                 "fmt": "raw",
-                 "note": "base=10"
-                },
-                {
-                 "name": "EquipmentHats21",
-                 "val": 7.6,
-                 "fmt": "raw",
-                 "note": "base=5"
-                },
-                {
-                 "name": "EquipmentHats78",
-                 "val": 7.6,
-                 "fmt": "raw",
-                 "note": "base=5"
-                },
-                {
-                 "name": "EquipmentHats111",
-                 "val": 4.56,
-                 "fmt": "raw",
-                 "note": "base=3"
-                },
-                {
-                 "name": "EquipmentHats38",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats86",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats65",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats40",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats55",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats35",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats57",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats45",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats62",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats85",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                }
-               ]
-              },
-              {
-               "name": "Item: Crystal Crescent",
-               "val": 0,
-               "fmt": "raw"
               }
              ]
             }
@@ -27597,17 +27534,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 29.074,
+         "val": 29.346,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 2754.4,
+           "val": 2781.6,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2015.17,
+             "val": 2042.4,
              "fmt": "raw"
             },
             {
@@ -27868,9 +27805,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.788807,
+         "val": 0.788922,
          "fmt": "raw",
-         "note": "(211084-1000)/(211084+2500)*0.5+0.297"
+         "note": "(214149-1000)/(214149+2500)*0.5+0.297"
         }
        ]
       },
@@ -27892,47 +27829,47 @@
     }
    },
    "damage": {
-    "max": 5.52371e+24,
-    "min": 4.25585e+24,
+    "max": 5.54527e+24,
+    "min": 4.27245e+24,
     "mastery_pct": 77.0469,
     "mastery_cap_pct": 80,
-    "base": 426209,
-    "pct_mult": 4525380,
+    "base": 422167,
+    "pct_mult": 4549810,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 5.52371e+24,
+     "val": 5.54527e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 5.52371e+24,
+       "val": 5.54527e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 4.25585e+24,
+       "val": 4.27245e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 2863870000000,
+       "val": 2886990000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 4525380,
+       "val": 4549810,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (AGI)",
-       "val": 1353370,
+       "val": 1357180,
        "fmt": "raw",
-       "note": "raw=653075"
+       "note": "raw=654913"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 426209,
+       "val": 422167,
        "fmt": "raw"
       },
       {
@@ -27975,17 +27912,17 @@
    "map_name": "Pirate Upper Deck",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1064.23,
+    "total_x": 1065.67,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1064.23,
+     "val": 1065.67,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6281.34,
+       "val": 6293.84,
        "fmt": "+",
        "children": [
         {
@@ -28128,7 +28065,7 @@
         },
         {
          "name": "Farming: Crop Scientist 7",
-         "val": 560.351,
+         "val": 563.244,
          "fmt": "+",
          "note": "farm cropSC7",
          "children": [
@@ -28145,7 +28082,7 @@
           },
           {
            "name": "Multi",
-           "val": 2.88841,
+           "val": 2.90332,
            "fmt": "x",
            "children": [
             {
@@ -28165,9 +28102,9 @@
             },
             {
              "name": "Exotic: Scienterrific",
-             "val": 1.18532,
+             "val": 2.33216,
              "fmt": "raw",
-             "note": "Level 63"
+             "note": "Level 132"
             }
            ]
           }
@@ -28175,12 +28112,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 458.165,
+         "val": 464.357,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 458.165,
+           "val": 464.357,
            "fmt": "raw",
            "children": [
             {
@@ -28202,12 +28139,12 @@
           },
           {
            "name": "GFood Multi",
-           "val": 99.8023,
+           "val": 101.151,
            "fmt": "x",
            "children": [
             {
              "name": "Meal: Yumi Peachring",
-             "val": 7411.36,
+             "val": 7518.78,
              "fmt": "raw",
              "children": [
               {
@@ -28249,12 +28186,12 @@
               },
               {
                "name": "Cooking Mastery ×",
-               "val": 1.64286,
+               "val": 1.66667,
                "fmt": "x",
                "children": [
                 {
                  "name": "Mastery Lv",
-                 "val": 9,
+                 "val": 10,
                  "fmt": "raw"
                 }
                ]
@@ -28280,19 +28217,19 @@
             },
             {
              "name": "Bubble: Shimmeron",
-             "val": 56.6423,
+             "val": 57.1429,
              "fmt": "raw",
              "children": [
               {
                "name": "Bubble Lv",
-               "val": 97,
+               "val": 100,
                "fmt": "raw"
               },
               {
                "name": "Base decay",
-               "val": 56.6423,
+               "val": 57.1429,
                "fmt": "raw",
-               "note": "decay(80,40,97)"
+               "note": "decay(80,40,100)"
               }
              ]
             },
@@ -28756,6 +28693,25 @@
          ]
         },
         {
+         "name": "Exotic: Pommelion Seed",
+         "val": 3.41105,
+         "fmt": "+",
+         "note": "farm exotic59",
+         "children": [
+          {
+           "name": "Level",
+           "val": 158,
+           "fmt": "raw"
+          },
+          {
+           "name": "Formula Result",
+           "val": 3.41105,
+           "fmt": "raw",
+           "note": "25 × lv / (1000 + lv)"
+          }
+         ]
+        },
+        {
          "name": "Card: IdleOn 4th Anniversary",
          "val": 0,
          "fmt": "+",
@@ -28828,7 +28784,7 @@
            "name": "Not active vote",
            "val": 0,
            "fmt": "raw",
-           "note": "active=12"
+           "note": "active=29"
           }
          ]
         },
@@ -28881,11 +28837,6 @@
          ]
         },
         {
-         "name": "Exotic: Pommelion Seed",
-         "val": 0,
-         "note": "farm exotic59"
-        },
-        {
          "name": "Spelunking: Golden Hardhat",
          "val": 0,
          "note": "spelunk 50"
@@ -28905,7 +28856,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2890.17,
+       "val": 2890.68,
        "fmt": "+",
        "children": [
         {
@@ -29789,24 +29740,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 233.616,
+         "val": 234.127,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 40096,
+           "val": 40108,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 320,
+           "val": 321,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 113.406,
+           "val": 113.654,
            "fmt": "raw"
           },
           {
@@ -30503,13 +30454,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 93.8229,
+       "val": 93.9531,
        "fmt": "x",
-       "note": "(1.11 + 9171.5/100 + 1)"
+       "note": "(1.11 + 9184.5/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.3429,
+       "val": 11.3426,
        "fmt": "x",
        "children": [
         {
@@ -30998,6 +30949,11 @@
          ]
         },
         {
+         "name": "Celestial skull multiplier",
+         "val": 1,
+         "fmt": "x"
+        },
+        {
          "name": "Ola: Sneaking Mastery",
          "val": 0.3,
          "fmt": "+",
@@ -31120,23 +31076,23 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10777,
+       "val": 1.10788,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.791264,
+       "val": 0.791343,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 302617,
+         "val": 306828,
          "fmt": "full"
         },
         {
          "name": "Equipment and Obol Stats",
-         "val": 5240.36,
+         "val": 5258.15,
          "fmt": "raw",
          "children": [
           {
@@ -31208,7 +31164,7 @@
           },
           {
            "name": "Gallery Base LUK",
-           "val": 951.339,
+           "val": 959.541,
            "fmt": "raw",
            "children": [
             {
@@ -31358,6 +31314,88 @@
              ]
             },
             {
+             "name": "Cape Vine Base LUK",
+             "val": 58.3625,
+             "fmt": "raw",
+             "children": [
+              {
+               "name": "Item: Timeless Watch",
+               "val": 14.375,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Phoenix Wings",
+               "val": 11.5,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Riftwalker Wings",
+               "val": 8.625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Chains of the Gilded Vaultguard",
+               "val": 8.625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Gilded Emperor Wings",
+               "val": 4.3125,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Blooming Vine",
+               "val": 3.45,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Eternal Flames of The Divine",
+               "val": 3.1625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Cascading Scaled Cape of Krieg",
+               "val": 2.875,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Angel Wings",
+               "val": 1.4375,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Radiant Amarok Backstabber",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Gilded Efaunt Dislodged Tusks",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Blighted Chizoar Shard Cape",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Molten Cloak",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Giant Nightshade",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Crystal Crescent",
+               "val": 0,
+               "fmt": "raw"
+              }
+             ]
+            },
+            {
              "name": "Premhat Base LUK",
              "val": 50.16,
              "fmt": "raw",
@@ -31445,110 +31483,6 @@
                "val": 1.52,
                "fmt": "raw",
                "note": "base=1"
-              }
-             ]
-            },
-            {
-             "name": "Cape Vine Base LUK",
-             "val": 50.16,
-             "fmt": "raw",
-             "note": "Native cache: Hatrack base plus the final deposited cape only",
-             "children": [
-              {
-               "name": "Hatrack cached base",
-               "val": 50.16,
-               "fmt": "raw",
-               "children": [
-                {
-                 "name": "EquipmentHats64",
-                 "val": 15.2,
-                 "fmt": "raw",
-                 "note": "base=10"
-                },
-                {
-                 "name": "EquipmentHats21",
-                 "val": 7.6,
-                 "fmt": "raw",
-                 "note": "base=5"
-                },
-                {
-                 "name": "EquipmentHats78",
-                 "val": 7.6,
-                 "fmt": "raw",
-                 "note": "base=5"
-                },
-                {
-                 "name": "EquipmentHats111",
-                 "val": 4.56,
-                 "fmt": "raw",
-                 "note": "base=3"
-                },
-                {
-                 "name": "EquipmentHats38",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats86",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats65",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats40",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats55",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats35",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats57",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats45",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats62",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats85",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                }
-               ]
-              },
-              {
-               "name": "Item: Crystal Crescent",
-               "val": 0,
-               "fmt": "raw"
               }
              ]
             }
@@ -31824,23 +31758,23 @@
         },
         {
          "name": "Top Level",
-         "val": 3871.34,
+         "val": 4756.46,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 3556.34,
+           "val": 4441.46,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1567,
+             "val": 1957,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1567,
+             "val": 1957,
              "fmt": "raw"
             },
             {
@@ -32133,17 +32067,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 28.955,
+         "val": 29.227,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 2748.5,
+           "val": 2775.7,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2015.01,
+             "val": 2042.25,
              "fmt": "raw"
             },
             {
@@ -32404,9 +32338,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.791264,
+         "val": 0.791343,
          "fmt": "raw",
-         "note": "(302617-1000)/(302617+2500)*0.5+0.297"
+         "note": "(306828-1000)/(306828+2500)*0.5+0.297"
         }
        ]
       },
@@ -32428,47 +32362,47 @@
     }
    },
    "damage": {
-    "max": 4.263e+23,
-    "min": 2.13203e+23,
+    "max": 4.35614e+23,
+    "min": 2.17861e+23,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 110076,
-    "pct_mult": 2270770,
+    "base": 109657,
+    "pct_mult": 2289460,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 4.263e+23,
+     "val": 4.35614e+23,
      "children": [
       {
        "name": "Max Damage",
-       "val": 4.263e+23,
+       "val": 4.35614e+23,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 2.13203e+23,
+       "val": 2.17861e+23,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 1705490000000,
+       "val": 1735130000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 2270770,
+       "val": 2289460,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (LUK)",
-       "val": 835951,
+       "val": 847584,
        "fmt": "raw",
-       "note": "raw=302617"
+       "note": "raw=306828"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 110076,
+       "val": 109657,
        "fmt": "raw"
       },
       {
@@ -32511,17 +32445,17 @@
    "map_name": "Pirate Mess Hall",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1062.64,
+    "total_x": 1064.09,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1062.64,
+     "val": 1064.09,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6301.84,
+       "val": 6314.39,
        "fmt": "+",
        "children": [
         {
@@ -32664,7 +32598,7 @@
         },
         {
          "name": "Farming: Crop Scientist 7",
-         "val": 560.351,
+         "val": 563.244,
          "fmt": "+",
          "note": "farm cropSC7",
          "children": [
@@ -32681,7 +32615,7 @@
           },
           {
            "name": "Multi",
-           "val": 2.88841,
+           "val": 2.90332,
            "fmt": "x",
            "children": [
             {
@@ -32701,9 +32635,9 @@
             },
             {
              "name": "Exotic: Scienterrific",
-             "val": 1.18532,
+             "val": 2.33216,
              "fmt": "raw",
-             "note": "Level 63"
+             "note": "Level 132"
             }
            ]
           }
@@ -32711,12 +32645,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 467.055,
+         "val": 473.304,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 467.055,
+           "val": 473.304,
            "fmt": "raw",
            "children": [
             {
@@ -32738,12 +32672,12 @@
           },
           {
            "name": "GFood Multi",
-           "val": 101.739,
+           "val": 103.1,
            "fmt": "x",
            "children": [
             {
              "name": "Meal: Yumi Peachring",
-             "val": 7411.36,
+             "val": 7518.78,
              "fmt": "raw",
              "children": [
               {
@@ -32785,12 +32719,12 @@
               },
               {
                "name": "Cooking Mastery ×",
-               "val": 1.64286,
+               "val": 1.66667,
                "fmt": "x",
                "children": [
                 {
                  "name": "Mastery Lv",
-                 "val": 9,
+                 "val": 10,
                  "fmt": "raw"
                 }
                ]
@@ -32799,19 +32733,19 @@
             },
             {
              "name": "Bubble: Shimmeron",
-             "val": 167.545,
+             "val": 169.026,
              "fmt": "raw",
              "children": [
               {
                "name": "Bubble Lv",
-               "val": 97,
+               "val": 100,
                "fmt": "raw"
               },
               {
                "name": "Base decay",
-               "val": 56.6423,
+               "val": 57.1429,
                "fmt": "raw",
-               "note": "decay(80,40,97)"
+               "note": "decay(80,40,100)"
               },
               {
                "name": "Opassz ×",
@@ -33341,6 +33275,25 @@
          ]
         },
         {
+         "name": "Exotic: Pommelion Seed",
+         "val": 3.41105,
+         "fmt": "+",
+         "note": "farm exotic59",
+         "children": [
+          {
+           "name": "Level",
+           "val": 158,
+           "fmt": "raw"
+          },
+          {
+           "name": "Formula Result",
+           "val": 3.41105,
+           "fmt": "raw",
+           "note": "25 × lv / (1000 + lv)"
+          }
+         ]
+        },
+        {
          "name": "Card: IdleOn 4th Anniversary",
          "val": 0,
          "fmt": "+",
@@ -33413,7 +33366,7 @@
            "name": "Not active vote",
            "val": 0,
            "fmt": "raw",
-           "note": "active=12"
+           "note": "active=29"
           }
          ]
         },
@@ -33466,11 +33419,6 @@
          ]
         },
         {
-         "name": "Exotic: Pommelion Seed",
-         "val": 0,
-         "note": "farm exotic59"
-        },
-        {
          "name": "Spelunking: Golden Hardhat",
          "val": 0,
          "note": "spelunk 50"
@@ -33490,7 +33438,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2841.84,
+       "val": 2842.35,
        "fmt": "+",
        "children": [
         {
@@ -34374,24 +34322,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 233.616,
+         "val": 234.127,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 40096,
+           "val": 40108,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 320,
+           "val": 321,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 113.406,
+           "val": 113.654,
            "fmt": "raw"
           },
           {
@@ -35026,13 +34974,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 93.5412,
+       "val": 93.672,
        "fmt": "x",
-       "note": "(1.10 + 9143.7/100 + 1)"
+       "note": "(1.10 + 9156.7/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.3601,
+       "val": 11.3598,
        "fmt": "x",
        "children": [
         {
@@ -35538,6 +35486,11 @@
          ]
         },
         {
+         "name": "Celestial skull multiplier",
+         "val": 1,
+         "fmt": "x"
+        },
+        {
          "name": "Ola: Sneaking Mastery",
          "val": 0.3,
          "fmt": "+",
@@ -35660,39 +35613,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10447,
+       "val": 1.10464,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.788911,
+       "val": 0.789029,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 213833,
+         "val": 217036,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 3871.34,
+         "val": 4756.46,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 3556.34,
+           "val": 4441.46,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1567,
+             "val": 1957,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1567,
+             "val": 1957,
              "fmt": "raw"
             },
             {
@@ -35908,12 +35861,12 @@
         },
         {
          "name": "Equipment and Obol Stats",
-         "val": 1578.14,
+         "val": 1586.34,
          "fmt": "raw",
          "children": [
           {
            "name": "Gallery Base LUK",
-           "val": 951.339,
+           "val": 959.541,
            "fmt": "raw",
            "children": [
             {
@@ -36063,6 +36016,88 @@
              ]
             },
             {
+             "name": "Cape Vine Base LUK",
+             "val": 58.3625,
+             "fmt": "raw",
+             "children": [
+              {
+               "name": "Item: Timeless Watch",
+               "val": 14.375,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Phoenix Wings",
+               "val": 11.5,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Riftwalker Wings",
+               "val": 8.625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Chains of the Gilded Vaultguard",
+               "val": 8.625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Gilded Emperor Wings",
+               "val": 4.3125,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Blooming Vine",
+               "val": 3.45,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Eternal Flames of The Divine",
+               "val": 3.1625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Cascading Scaled Cape of Krieg",
+               "val": 2.875,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Angel Wings",
+               "val": 1.4375,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Radiant Amarok Backstabber",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Gilded Efaunt Dislodged Tusks",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Blighted Chizoar Shard Cape",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Molten Cloak",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Giant Nightshade",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Crystal Crescent",
+               "val": 0,
+               "fmt": "raw"
+              }
+             ]
+            },
+            {
              "name": "Premhat Base LUK",
              "val": 50.16,
              "fmt": "raw",
@@ -36150,110 +36185,6 @@
                "val": 1.52,
                "fmt": "raw",
                "note": "base=1"
-              }
-             ]
-            },
-            {
-             "name": "Cape Vine Base LUK",
-             "val": 50.16,
-             "fmt": "raw",
-             "note": "Native cache: Hatrack base plus the final deposited cape only",
-             "children": [
-              {
-               "name": "Hatrack cached base",
-               "val": 50.16,
-               "fmt": "raw",
-               "children": [
-                {
-                 "name": "EquipmentHats64",
-                 "val": 15.2,
-                 "fmt": "raw",
-                 "note": "base=10"
-                },
-                {
-                 "name": "EquipmentHats21",
-                 "val": 7.6,
-                 "fmt": "raw",
-                 "note": "base=5"
-                },
-                {
-                 "name": "EquipmentHats78",
-                 "val": 7.6,
-                 "fmt": "raw",
-                 "note": "base=5"
-                },
-                {
-                 "name": "EquipmentHats111",
-                 "val": 4.56,
-                 "fmt": "raw",
-                 "note": "base=3"
-                },
-                {
-                 "name": "EquipmentHats38",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats86",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats65",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats40",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats55",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats35",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats57",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats45",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats62",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats85",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                }
-               ]
-              },
-              {
-               "name": "Item: Crystal Crescent",
-               "val": 0,
-               "fmt": "raw"
               }
              ]
             }
@@ -36649,17 +36580,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 32.495,
+         "val": 32.812,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3106.5,
+           "val": 3138.2,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2367.27,
+             "val": 2398.94,
              "fmt": "raw"
             },
             {
@@ -36920,9 +36851,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.788911,
+         "val": 0.789029,
          "fmt": "raw",
-         "note": "(213833-1000)/(213833+2500)*0.5+0.297"
+         "note": "(217036-1000)/(217036+2500)*0.5+0.297"
         }
        ]
       },
@@ -36944,47 +36875,47 @@
     }
    },
    "damage": {
-    "max": 4.72311e+24,
-    "min": 3.11345e+24,
+    "max": 5.10909e+24,
+    "min": 3.36789e+24,
     "mastery_pct": 65.9194,
     "mastery_cap_pct": 80,
-    "base": 525142,
-    "pct_mult": 3177110,
+    "base": 520756,
+    "pct_mult": 3200970,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 4.72311e+24,
+     "val": 5.10909e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 4.72311e+24,
+       "val": 5.10909e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 3.11345e+24,
+       "val": 3.36789e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 2830860000000,
+       "val": 3064980000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 3177110,
+       "val": 3200970,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 2705210,
+       "val": 2728130,
        "fmt": "raw",
-       "note": "raw=691494"
+       "note": "raw=697353"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 525142,
+       "val": 520756,
        "fmt": "raw"
       },
       {
@@ -37027,17 +36958,17 @@
    "map_name": "Pirate Mess Hall",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1062.38,
+    "total_x": 1063.83,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1062.38,
+     "val": 1063.83,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6295.96,
+       "val": 6308.46,
        "fmt": "+",
        "children": [
         {
@@ -37180,7 +37111,7 @@
         },
         {
          "name": "Farming: Crop Scientist 7",
-         "val": 560.351,
+         "val": 563.244,
          "fmt": "+",
          "note": "farm cropSC7",
          "children": [
@@ -37197,7 +37128,7 @@
           },
           {
            "name": "Multi",
-           "val": 2.88841,
+           "val": 2.90332,
            "fmt": "x",
            "children": [
             {
@@ -37217,9 +37148,9 @@
             },
             {
              "name": "Exotic: Scienterrific",
-             "val": 1.18532,
+             "val": 2.33216,
              "fmt": "raw",
-             "note": "Level 63"
+             "note": "Level 132"
             }
            ]
           }
@@ -37227,12 +37158,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 458.195,
+         "val": 464.388,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 458.195,
+           "val": 464.388,
            "fmt": "raw",
            "children": [
             {
@@ -37254,12 +37185,12 @@
           },
           {
            "name": "GFood Multi",
-           "val": 99.809,
+           "val": 101.158,
            "fmt": "x",
            "children": [
             {
              "name": "Meal: Yumi Peachring",
-             "val": 7411.36,
+             "val": 7518.78,
              "fmt": "raw",
              "children": [
               {
@@ -37301,12 +37232,12 @@
               },
               {
                "name": "Cooking Mastery ×",
-               "val": 1.64286,
+               "val": 1.66667,
                "fmt": "x",
                "children": [
                 {
                  "name": "Mastery Lv",
-                 "val": 9,
+                 "val": 10,
                  "fmt": "raw"
                 }
                ]
@@ -37332,19 +37263,19 @@
             },
             {
              "name": "Bubble: Shimmeron",
-             "val": 56.6423,
+             "val": 57.1429,
              "fmt": "raw",
              "children": [
               {
                "name": "Bubble Lv",
-               "val": 97,
+               "val": 100,
                "fmt": "raw"
               },
               {
                "name": "Base decay",
-               "val": 56.6423,
+               "val": 57.1429,
                "fmt": "raw",
-               "note": "decay(80,40,97)"
+               "note": "decay(80,40,100)"
               }
              ]
             },
@@ -37820,6 +37751,25 @@
          ]
         },
         {
+         "name": "Exotic: Pommelion Seed",
+         "val": 3.41105,
+         "fmt": "+",
+         "note": "farm exotic59",
+         "children": [
+          {
+           "name": "Level",
+           "val": 158,
+           "fmt": "raw"
+          },
+          {
+           "name": "Formula Result",
+           "val": 3.41105,
+           "fmt": "raw",
+           "note": "25 × lv / (1000 + lv)"
+          }
+         ]
+        },
+        {
          "name": "Card: IdleOn 4th Anniversary",
          "val": 0,
          "fmt": "+",
@@ -37892,7 +37842,7 @@
            "name": "Not active vote",
            "val": 0,
            "fmt": "raw",
-           "note": "active=12"
+           "note": "active=29"
           }
          ]
         },
@@ -37945,11 +37895,6 @@
          ]
         },
         {
-         "name": "Exotic: Pommelion Seed",
-         "val": 0,
-         "note": "farm exotic59"
-        },
-        {
          "name": "Spelunking: Golden Hardhat",
          "val": 0,
          "note": "spelunk 50"
@@ -37969,7 +37914,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2841.84,
+       "val": 2842.35,
        "fmt": "+",
        "children": [
         {
@@ -38853,24 +38798,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 233.616,
+         "val": 234.127,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 40096,
+           "val": 40108,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 320,
+           "val": 321,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 113.406,
+           "val": 113.654,
            "fmt": "raw"
           },
           {
@@ -39505,13 +39450,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 93.4825,
+       "val": 93.6127,
        "fmt": "x",
-       "note": "(1.10 + 9137.8/100 + 1)"
+       "note": "(1.10 + 9150.8/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.3645,
+       "val": 11.3642,
        "fmt": "x",
        "children": [
         {
@@ -40017,6 +39962,11 @@
          ]
         },
         {
+         "name": "Celestial skull multiplier",
+         "val": 1,
+         "fmt": "x"
+        },
+        {
          "name": "Ola: Sneaking Mastery",
          "val": 0.3,
          "fmt": "+",
@@ -40139,39 +40089,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10446,
+       "val": 1.10463,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.788902,
+       "val": 0.78902,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 213596,
+         "val": 216809,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 3871.34,
+         "val": 4756.46,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 3556.34,
+           "val": 4441.46,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1567,
+             "val": 1957,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1567,
+             "val": 1957,
              "fmt": "raw"
             },
             {
@@ -40387,12 +40337,12 @@
         },
         {
          "name": "Equipment and Obol Stats",
-         "val": 1582.14,
+         "val": 1590.34,
          "fmt": "raw",
          "children": [
           {
            "name": "Gallery Base LUK",
-           "val": 951.339,
+           "val": 959.541,
            "fmt": "raw",
            "children": [
             {
@@ -40542,6 +40492,88 @@
              ]
             },
             {
+             "name": "Cape Vine Base LUK",
+             "val": 58.3625,
+             "fmt": "raw",
+             "children": [
+              {
+               "name": "Item: Timeless Watch",
+               "val": 14.375,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Phoenix Wings",
+               "val": 11.5,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Riftwalker Wings",
+               "val": 8.625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Chains of the Gilded Vaultguard",
+               "val": 8.625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Gilded Emperor Wings",
+               "val": 4.3125,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Blooming Vine",
+               "val": 3.45,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Eternal Flames of The Divine",
+               "val": 3.1625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Cascading Scaled Cape of Krieg",
+               "val": 2.875,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Angel Wings",
+               "val": 1.4375,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Radiant Amarok Backstabber",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Gilded Efaunt Dislodged Tusks",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Blighted Chizoar Shard Cape",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Molten Cloak",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Giant Nightshade",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Crystal Crescent",
+               "val": 0,
+               "fmt": "raw"
+              }
+             ]
+            },
+            {
              "name": "Premhat Base LUK",
              "val": 50.16,
              "fmt": "raw",
@@ -40629,110 +40661,6 @@
                "val": 1.52,
                "fmt": "raw",
                "note": "base=1"
-              }
-             ]
-            },
-            {
-             "name": "Cape Vine Base LUK",
-             "val": 50.16,
-             "fmt": "raw",
-             "note": "Native cache: Hatrack base plus the final deposited cape only",
-             "children": [
-              {
-               "name": "Hatrack cached base",
-               "val": 50.16,
-               "fmt": "raw",
-               "children": [
-                {
-                 "name": "EquipmentHats64",
-                 "val": 15.2,
-                 "fmt": "raw",
-                 "note": "base=10"
-                },
-                {
-                 "name": "EquipmentHats21",
-                 "val": 7.6,
-                 "fmt": "raw",
-                 "note": "base=5"
-                },
-                {
-                 "name": "EquipmentHats78",
-                 "val": 7.6,
-                 "fmt": "raw",
-                 "note": "base=5"
-                },
-                {
-                 "name": "EquipmentHats111",
-                 "val": 4.56,
-                 "fmt": "raw",
-                 "note": "base=3"
-                },
-                {
-                 "name": "EquipmentHats38",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats86",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats65",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats40",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats55",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats35",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats57",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats45",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats62",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats85",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                }
-               ]
-              },
-              {
-               "name": "Item: Crystal Crescent",
-               "val": 0,
-               "fmt": "raw"
               }
              ]
             }
@@ -41134,17 +41062,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 32.378,
+         "val": 32.696,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3094.8,
+           "val": 3126.6,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2354.05,
+             "val": 2385.87,
              "fmt": "raw"
             },
             {
@@ -41405,9 +41333,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.788902,
+         "val": 0.78902,
          "fmt": "raw",
-         "note": "(213596-1000)/(213596+2500)*0.5+0.297"
+         "note": "(216809-1000)/(216809+2500)*0.5+0.297"
         }
        ]
       },
@@ -41429,47 +41357,47 @@
     }
    },
    "damage": {
-    "max": 4.37033e+24,
-    "min": 2.18571e+24,
+    "max": 4.42128e+24,
+    "min": 2.21119e+24,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 469211,
-    "pct_mult": 3173470,
+    "base": 466298,
+    "pct_mult": 3201200,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 4.37033e+24,
+     "val": 4.42128e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 4.37033e+24,
+       "val": 4.42128e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 2.18571e+24,
+       "val": 2.21119e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 2935030000000,
+       "val": 2961900000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (WIS)",
-       "val": 4482160,
+       "val": 4538760,
        "fmt": "raw",
-       "note": "raw=662622"
+       "note": "raw=670989"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 3173470,
+       "val": 3201200,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 469211,
+       "val": 466298,
        "fmt": "raw"
       },
       {
@@ -41512,17 +41440,17 @@
    "map_name": "Pirate Mess Hall",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1062.84,
+    "total_x": 1064.29,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1062.84,
+     "val": 1064.29,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6302.72,
+       "val": 6315.27,
        "fmt": "+",
        "children": [
         {
@@ -41665,7 +41593,7 @@
         },
         {
          "name": "Farming: Crop Scientist 7",
-         "val": 560.351,
+         "val": 563.244,
          "fmt": "+",
          "note": "farm cropSC7",
          "children": [
@@ -41682,7 +41610,7 @@
           },
           {
            "name": "Multi",
-           "val": 2.88841,
+           "val": 2.90332,
            "fmt": "x",
            "children": [
             {
@@ -41702,9 +41630,9 @@
             },
             {
              "name": "Exotic: Scienterrific",
-             "val": 1.18532,
+             "val": 2.33216,
              "fmt": "raw",
-             "note": "Level 63"
+             "note": "Level 132"
             }
            ]
           }
@@ -41712,12 +41640,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 467.183,
+         "val": 473.432,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 467.183,
+           "val": 473.432,
            "fmt": "raw",
            "children": [
             {
@@ -41739,12 +41667,12 @@
           },
           {
            "name": "GFood Multi",
-           "val": 101.767,
+           "val": 103.128,
            "fmt": "x",
            "children": [
             {
              "name": "Meal: Yumi Peachring",
-             "val": 7411.36,
+             "val": 7518.78,
              "fmt": "raw",
              "children": [
               {
@@ -41786,12 +41714,12 @@
               },
               {
                "name": "Cooking Mastery ×",
-               "val": 1.64286,
+               "val": 1.66667,
                "fmt": "x",
                "children": [
                 {
                  "name": "Mastery Lv",
-                 "val": 9,
+                 "val": 10,
                  "fmt": "raw"
                 }
                ]
@@ -41800,19 +41728,19 @@
             },
             {
              "name": "Bubble: Shimmeron",
-             "val": 167.545,
+             "val": 169.026,
              "fmt": "raw",
              "children": [
               {
                "name": "Bubble Lv",
-               "val": 97,
+               "val": 100,
                "fmt": "raw"
               },
               {
                "name": "Base decay",
-               "val": 56.6423,
+               "val": 57.1429,
                "fmt": "raw",
-               "note": "decay(80,40,97)"
+               "note": "decay(80,40,100)"
               },
               {
                "name": "Opassz ×",
@@ -42342,6 +42270,25 @@
          ]
         },
         {
+         "name": "Exotic: Pommelion Seed",
+         "val": 3.41105,
+         "fmt": "+",
+         "note": "farm exotic59",
+         "children": [
+          {
+           "name": "Level",
+           "val": 158,
+           "fmt": "raw"
+          },
+          {
+           "name": "Formula Result",
+           "val": 3.41105,
+           "fmt": "raw",
+           "note": "25 × lv / (1000 + lv)"
+          }
+         ]
+        },
+        {
          "name": "Card: IdleOn 4th Anniversary",
          "val": 0,
          "fmt": "+",
@@ -42414,7 +42361,7 @@
            "name": "Not active vote",
            "val": 0,
            "fmt": "raw",
-           "note": "active=12"
+           "note": "active=29"
           }
          ]
         },
@@ -42467,11 +42414,6 @@
          ]
         },
         {
-         "name": "Exotic: Pommelion Seed",
-         "val": 0,
-         "note": "farm exotic59"
-        },
-        {
          "name": "Spelunking: Golden Hardhat",
          "val": 0,
          "note": "spelunk 50"
@@ -42491,7 +42433,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2841.84,
+       "val": 2842.35,
        "fmt": "+",
        "children": [
         {
@@ -43375,24 +43317,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 233.616,
+         "val": 234.127,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 40096,
+           "val": 40108,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 320,
+           "val": 321,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 113.406,
+           "val": 113.654,
            "fmt": "raw"
           },
           {
@@ -44027,13 +43969,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 93.5503,
+       "val": 93.6811,
        "fmt": "x",
-       "note": "(1.10 + 9144.6/100 + 1)"
+       "note": "(1.10 + 9157.6/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.3612,
+       "val": 11.3608,
        "fmt": "x",
        "children": [
         {
@@ -44539,6 +44481,11 @@
          ]
         },
         {
+         "name": "Celestial skull multiplier",
+         "val": 1,
+         "fmt": "x"
+        },
+        {
          "name": "Ola: Sneaking Mastery",
          "val": 0.3,
          "fmt": "+",
@@ -44661,39 +44608,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10473,
+       "val": 1.10489,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.789094,
+       "val": 0.789209,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 218860,
+         "val": 222113,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 3871.34,
+         "val": 4756.46,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 3556.34,
+           "val": 4441.46,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1567,
+             "val": 1957,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1567,
+             "val": 1957,
              "fmt": "raw"
             },
             {
@@ -44909,12 +44856,12 @@
         },
         {
          "name": "Equipment and Obol Stats",
-         "val": 1588.14,
+         "val": 1596.34,
          "fmt": "raw",
          "children": [
           {
            "name": "Gallery Base LUK",
-           "val": 951.339,
+           "val": 959.541,
            "fmt": "raw",
            "children": [
             {
@@ -45064,6 +45011,88 @@
              ]
             },
             {
+             "name": "Cape Vine Base LUK",
+             "val": 58.3625,
+             "fmt": "raw",
+             "children": [
+              {
+               "name": "Item: Timeless Watch",
+               "val": 14.375,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Phoenix Wings",
+               "val": 11.5,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Riftwalker Wings",
+               "val": 8.625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Chains of the Gilded Vaultguard",
+               "val": 8.625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Gilded Emperor Wings",
+               "val": 4.3125,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Blooming Vine",
+               "val": 3.45,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Eternal Flames of The Divine",
+               "val": 3.1625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Cascading Scaled Cape of Krieg",
+               "val": 2.875,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Angel Wings",
+               "val": 1.4375,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Radiant Amarok Backstabber",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Gilded Efaunt Dislodged Tusks",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Blighted Chizoar Shard Cape",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Molten Cloak",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Giant Nightshade",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Crystal Crescent",
+               "val": 0,
+               "fmt": "raw"
+              }
+             ]
+            },
+            {
              "name": "Premhat Base LUK",
              "val": 50.16,
              "fmt": "raw",
@@ -45151,110 +45180,6 @@
                "val": 1.52,
                "fmt": "raw",
                "note": "base=1"
-              }
-             ]
-            },
-            {
-             "name": "Cape Vine Base LUK",
-             "val": 50.16,
-             "fmt": "raw",
-             "note": "Native cache: Hatrack base plus the final deposited cape only",
-             "children": [
-              {
-               "name": "Hatrack cached base",
-               "val": 50.16,
-               "fmt": "raw",
-               "children": [
-                {
-                 "name": "EquipmentHats64",
-                 "val": 15.2,
-                 "fmt": "raw",
-                 "note": "base=10"
-                },
-                {
-                 "name": "EquipmentHats21",
-                 "val": 7.6,
-                 "fmt": "raw",
-                 "note": "base=5"
-                },
-                {
-                 "name": "EquipmentHats78",
-                 "val": 7.6,
-                 "fmt": "raw",
-                 "note": "base=5"
-                },
-                {
-                 "name": "EquipmentHats111",
-                 "val": 4.56,
-                 "fmt": "raw",
-                 "note": "base=3"
-                },
-                {
-                 "name": "EquipmentHats38",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats86",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats65",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats40",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats55",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats35",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats57",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats45",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats62",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats85",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                }
-               ]
-              },
-              {
-               "name": "Item: Crystal Crescent",
-               "val": 0,
-               "fmt": "raw"
               }
              ]
             }
@@ -45650,17 +45575,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 32.711,
+         "val": 33.03,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3124.1,
+           "val": 3156,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2384.49,
+             "val": 2416.39,
              "fmt": "raw"
             },
             {
@@ -45921,9 +45846,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.789094,
+         "val": 0.789209,
          "fmt": "raw",
-         "note": "(218860-1000)/(218860+2500)*0.5+0.297"
+         "note": "(222113-1000)/(222113+2500)*0.5+0.297"
         }
        ]
       },
@@ -45945,47 +45870,47 @@
     }
    },
    "damage": {
-    "max": 3.83344e+24,
-    "min": 1.9172e+24,
+    "max": 3.85308e+24,
+    "min": 1.92702e+24,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 411856,
-    "pct_mult": 3092400,
+    "base": 408710,
+    "pct_mult": 3115400,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 3.83344e+24,
+     "val": 3.85308e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 3.83344e+24,
+       "val": 3.85308e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 1.9172e+24,
+       "val": 1.92702e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 3009880000000,
+       "val": 3026070000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 3092400,
+       "val": 3115400,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 3074400,
+       "val": 3099000,
        "fmt": "raw",
-       "note": "raw=762478"
+       "note": "raw=768578"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 411856,
+       "val": 408710,
        "fmt": "raw"
       },
       {
@@ -46028,17 +45953,17 @@
    "map_name": "The Clamworks",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1107.94,
+    "total_x": 1109.38,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1107.94,
+     "val": 1109.38,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6277.91,
+       "val": 6290.41,
        "fmt": "+",
        "children": [
         {
@@ -46181,7 +46106,7 @@
         },
         {
          "name": "Farming: Crop Scientist 7",
-         "val": 560.351,
+         "val": 563.244,
          "fmt": "+",
          "note": "farm cropSC7",
          "children": [
@@ -46198,7 +46123,7 @@
           },
           {
            "name": "Multi",
-           "val": 2.88841,
+           "val": 2.90332,
            "fmt": "x",
            "children": [
             {
@@ -46218,9 +46143,9 @@
             },
             {
              "name": "Exotic: Scienterrific",
-             "val": 1.18532,
+             "val": 2.33216,
              "fmt": "raw",
-             "note": "Level 63"
+             "note": "Level 132"
             }
            ]
           }
@@ -46228,12 +46153,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 460.389,
+         "val": 466.582,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 460.389,
+           "val": 466.582,
            "fmt": "raw",
            "children": [
             {
@@ -46255,12 +46180,12 @@
           },
           {
            "name": "GFood Multi",
-           "val": 100.287,
+           "val": 101.636,
            "fmt": "x",
            "children": [
             {
              "name": "Meal: Yumi Peachring",
-             "val": 7411.36,
+             "val": 7518.78,
              "fmt": "raw",
              "children": [
               {
@@ -46302,12 +46227,12 @@
               },
               {
                "name": "Cooking Mastery ×",
-               "val": 1.64286,
+               "val": 1.66667,
                "fmt": "x",
                "children": [
                 {
                  "name": "Mastery Lv",
-                 "val": 9,
+                 "val": 10,
                  "fmt": "raw"
                 }
                ]
@@ -46350,19 +46275,19 @@
             },
             {
              "name": "Bubble: Shimmeron",
-             "val": 56.6423,
+             "val": 57.1429,
              "fmt": "raw",
              "children": [
               {
                "name": "Bubble Lv",
-               "val": 97,
+               "val": 100,
                "fmt": "raw"
               },
               {
                "name": "Base decay",
-               "val": 56.6423,
+               "val": 57.1429,
                "fmt": "raw",
-               "note": "decay(80,40,97)"
+               "note": "decay(80,40,100)"
               }
              ]
             },
@@ -46809,6 +46734,25 @@
          ]
         },
         {
+         "name": "Exotic: Pommelion Seed",
+         "val": 3.41105,
+         "fmt": "+",
+         "note": "farm exotic59",
+         "children": [
+          {
+           "name": "Level",
+           "val": 158,
+           "fmt": "raw"
+          },
+          {
+           "name": "Formula Result",
+           "val": 3.41105,
+           "fmt": "raw",
+           "note": "25 × lv / (1000 + lv)"
+          }
+         ]
+        },
+        {
          "name": "Card: IdleOn 4th Anniversary",
          "val": 0,
          "fmt": "+",
@@ -46881,7 +46825,7 @@
            "name": "Not active vote",
            "val": 0,
            "fmt": "raw",
-           "note": "active=12"
+           "note": "active=29"
           }
          ]
         },
@@ -46934,11 +46878,6 @@
          ]
         },
         {
-         "name": "Exotic: Pommelion Seed",
-         "val": 0,
-         "note": "farm exotic59"
-        },
-        {
          "name": "Spelunking: Golden Hardhat",
          "val": 0,
          "note": "spelunk 50"
@@ -46958,7 +46897,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3296.09,
+       "val": 3296.6,
        "fmt": "+",
        "children": [
         {
@@ -48068,24 +48007,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 233.616,
+         "val": 234.127,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 40096,
+           "val": 40108,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 320,
+           "val": 321,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 113.406,
+           "val": 113.654,
            "fmt": "raw"
           },
           {
@@ -48689,13 +48628,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 97.8393,
+       "val": 97.9696,
        "fmt": "x",
-       "note": "(1.10 + 9574.0/100 + 1)"
+       "note": "(1.10 + 9587.0/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.3241,
+       "val": 11.3237,
        "fmt": "x",
        "children": [
         {
@@ -49184,6 +49123,11 @@
          ]
         },
         {
+         "name": "Celestial skull multiplier",
+         "val": 1,
+         "fmt": "x"
+        },
+        {
          "name": "Ola: Sneaking Mastery",
          "val": 0.3,
          "fmt": "+",
@@ -49306,39 +49250,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.09923,
+       "val": 1.09947,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.785168,
+       "val": 0.785334,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 145400,
+         "val": 147514,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 3871.34,
+         "val": 4756.46,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 3556.34,
+           "val": 4441.46,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 1567,
+             "val": 1957,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 1567,
+             "val": 1957,
              "fmt": "raw"
             },
             {
@@ -49554,12 +49498,12 @@
         },
         {
          "name": "Equipment and Obol Stats",
-         "val": 2183.14,
+         "val": 2191.34,
          "fmt": "raw",
          "children": [
           {
            "name": "Gallery Base LUK",
-           "val": 951.339,
+           "val": 959.541,
            "fmt": "raw",
            "children": [
             {
@@ -49709,6 +49653,88 @@
              ]
             },
             {
+             "name": "Cape Vine Base LUK",
+             "val": 58.3625,
+             "fmt": "raw",
+             "children": [
+              {
+               "name": "Item: Timeless Watch",
+               "val": 14.375,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Phoenix Wings",
+               "val": 11.5,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Riftwalker Wings",
+               "val": 8.625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Chains of the Gilded Vaultguard",
+               "val": 8.625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Gilded Emperor Wings",
+               "val": 4.3125,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Blooming Vine",
+               "val": 3.45,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Eternal Flames of The Divine",
+               "val": 3.1625,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Cascading Scaled Cape of Krieg",
+               "val": 2.875,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Angel Wings",
+               "val": 1.4375,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Radiant Amarok Backstabber",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Gilded Efaunt Dislodged Tusks",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Blighted Chizoar Shard Cape",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Molten Cloak",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Giant Nightshade",
+               "val": 0,
+               "fmt": "raw"
+              },
+              {
+               "name": "Item: Crystal Crescent",
+               "val": 0,
+               "fmt": "raw"
+              }
+             ]
+            },
+            {
              "name": "Premhat Base LUK",
              "val": 50.16,
              "fmt": "raw",
@@ -49796,110 +49822,6 @@
                "val": 1.52,
                "fmt": "raw",
                "note": "base=1"
-              }
-             ]
-            },
-            {
-             "name": "Cape Vine Base LUK",
-             "val": 50.16,
-             "fmt": "raw",
-             "note": "Native cache: Hatrack base plus the final deposited cape only",
-             "children": [
-              {
-               "name": "Hatrack cached base",
-               "val": 50.16,
-               "fmt": "raw",
-               "children": [
-                {
-                 "name": "EquipmentHats64",
-                 "val": 15.2,
-                 "fmt": "raw",
-                 "note": "base=10"
-                },
-                {
-                 "name": "EquipmentHats21",
-                 "val": 7.6,
-                 "fmt": "raw",
-                 "note": "base=5"
-                },
-                {
-                 "name": "EquipmentHats78",
-                 "val": 7.6,
-                 "fmt": "raw",
-                 "note": "base=5"
-                },
-                {
-                 "name": "EquipmentHats111",
-                 "val": 4.56,
-                 "fmt": "raw",
-                 "note": "base=3"
-                },
-                {
-                 "name": "EquipmentHats38",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats86",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats65",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats40",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats55",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats35",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats57",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats45",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats62",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                },
-                {
-                 "name": "EquipmentHats85",
-                 "val": 1.52,
-                 "fmt": "raw",
-                 "note": "base=1"
-                }
-               ]
-              },
-              {
-               "name": "Item: Crystal Crescent",
-               "val": 0,
-               "fmt": "raw"
               }
              ]
             }
@@ -50313,17 +50235,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 20.598,
+         "val": 20.752,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 1875,
+           "val": 1890.4,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 1144.39,
+             "val": 1159.78,
              "fmt": "raw"
             },
             {
@@ -50584,9 +50506,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.785168,
+         "val": 0.785334,
          "fmt": "raw",
-         "note": "(145400-1000)/(145400+2500)*0.5+0.297"
+         "note": "(147514-1000)/(147514+2500)*0.5+0.297"
         }
        ]
       },
@@ -50608,47 +50530,47 @@
     }
    },
    "damage": {
-    "max": 1.12662e+23,
-    "min": 5.63452e+22,
+    "max": 1.15651e+23,
+    "min": 5.78398e+22,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 93126.6,
-    "pct_mult": 1254460,
+    "base": 92524.2,
+    "pct_mult": 1273250,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.12662e+23,
+     "val": 1.15651e+23,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.12662e+23,
+       "val": 1.15651e+23,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 5.63452e+22,
+       "val": 5.78398e+22,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 964382000000,
+       "val": 981702000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 1254460,
+       "val": 1273250,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (LUK)",
-       "val": 263233,
+       "val": 267060,
        "fmt": "raw",
-       "note": "raw=145400"
+       "note": "raw=147514"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 93126.6,
+       "val": 92524.2,
        "fmt": "raw"
       },
       {

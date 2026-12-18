@@ -1,15 +1,15 @@
 {
  "account": "zack",
- "snapshot": "20261214T0007",
- "save_utc": "2026-12-14T00:07:22.093001+00:00",
- "ran_utc": "2026-12-14T00:45:17.971Z",
+ "snapshot": "20261218T1513",
+ "save_utc": "2026-12-18T15:13:15.454000+00:00",
+ "ran_utc": "2026-12-18T15:44:18.378Z",
  "engine": "refinery v1 (Toolbox refinery.ts)",
- "seconds": 0.092,
+ "seconds": 0.118,
  "note": "action: rank up = rank-up ready and below max safe rank; hold = not ready or at max safe rank; over-ranked = above what the salt below + printer can feed (deficit). stall = deficit or a material runs dry within 24h. fill = ready to rank up. Hours to rank-up count from the save, no squire cycles. Raw, no pick.",
  "cycle_seconds": {
-  "combustionTime": 29.952888708529297,
-  "polymerizeTime": 11509.013810223541,
-  "synthesisTime": 119.81155483411719
+  "combustionTime": 29.953111354566435,
+  "polymerizeTime": 11493.299938006217,
+  "synthesisTime": 119.81244541826574
  },
  "salts": [
   {
@@ -125,20 +125,22 @@
     "name": "Spontaneity_Salts",
     "rawName": "Refinery3"
    },
-   "action": "hold",
-   "refined": 170422,
+   "action": "rank up",
+   "refined": 799974,
    "power_cap": 800000,
-   "rank_up_ready": false,
-   "hours_to_rank_up": 213.8,
+   "rank_up_ready": true,
+   "hours_to_rank_up": 0,
    "output_per_hr": 2940,
    "consumed_per_hr_by_next": 2340,
    "balance_per_hr": 600,
    "deficit": false,
    "output_maxed": false,
-   "hours_until_dry": 3233,
+   "hours_until_dry": 3018.8,
    "first_dry_mat": "Soul2",
    "printer_covered": [],
-   "flags": []
+   "flags": [
+    "fill"
+   ]
   },
   {
    "index": 4,
@@ -155,20 +157,22 @@
     "name": "Dioxide_Synthesis",
     "rawName": "Refinery4"
    },
-   "action": "hold",
-   "refined": 137381,
+   "action": "rank up",
+   "refined": 499991,
    "power_cap": 500000,
-   "rank_up_ready": false,
-   "hours_to_rank_up": 152.8,
+   "rank_up_ready": true,
+   "hours_to_rank_up": 0,
    "output_per_hr": 2370,
    "consumed_per_hr_by_next": 2160,
    "balance_per_hr": 210,
    "deficit": false,
    "output_maxed": false,
-   "hours_until_dry": 3589.5,
+   "hours_until_dry": 3436.5,
    "first_dry_mat": "Fish4",
    "printer_covered": [],
-   "flags": []
+   "flags": [
+    "fill"
+   ]
   },
   {
    "index": 5,
@@ -186,16 +190,16 @@
     "rawName": "Refinery5"
    },
    "action": "hold",
-   "refined": 126947,
+   "refined": 276962,
    "power_cap": 400000,
    "rank_up_ready": false,
-   "hours_to_rank_up": 124.5,
+   "hours_to_rank_up": 56.1,
    "output_per_hr": 2190,
    "consumed_per_hr_by_next": 2.5,
    "balance_per_hr": 2187.5,
    "deficit": false,
    "output_maxed": false,
-   "hours_until_dry": 131.7,
+   "hours_until_dry": 63.2,
    "first_dry_mat": "Soul4",
    "printer_covered": [],
    "flags": []
@@ -208,27 +212,29 @@
    "active": 1,
    "auto_refine_pct": 0,
    "rank": 4,
-   "max_safe_rank": 366,
+   "max_safe_rank": 365,
    "limited_by": {
     "active": true,
     "isPrinter": false,
     "name": "Nullo_Salt",
     "rawName": "Refinery6"
    },
-   "action": "hold",
-   "refined": 2544,
+   "action": "rank up",
+   "refined": 3000,
    "power_cap": 3000,
-   "rank_up_ready": false,
-   "hours_to_rank_up": 121.5,
+   "rank_up_ready": true,
+   "hours_to_rank_up": 0,
    "output_per_hr": 3.8,
    "consumed_per_hr_by_next": 0,
    "balance_per_hr": 3.8,
    "deficit": false,
    "output_maxed": false,
-   "hours_until_dry": 341714.7,
+   "hours_until_dry": 341118.4,
    "first_dry_mat": "Soul7",
    "printer_covered": [],
-   "flags": []
+   "flags": [
+    "fill"
+   ]
   },
   {
    "index": 7,
@@ -308,6 +314,27 @@
   },
   {
    "salt": "Spontaneity_Salts",
+   "flags": [
+    "fill"
+   ],
+   "action": "rank up"
+  },
+  {
+   "salt": "Dioxide_Synthesis",
+   "flags": [
+    "fill"
+   ],
+   "action": "rank up"
+  },
+  {
+   "salt": "Purple_Salt",
+   "flags": [
+    "fill"
+   ],
+   "action": "rank up"
+  },
+  {
+   "salt": "Crosslink_Salt",
    "flags": [
     "fill"
    ],
