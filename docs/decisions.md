@@ -436,3 +436,9 @@ Thread 198, 2026-12-12. Latest save 20261211T2328 (live). No pull. No code chang
 - 2026-12-16 T200: Zack approved the whole remaining spec (docs/spec-approved-T200.md). His calls in the discussion: shared resources get one spending order, no selfish checkers; 5% bar for all big rearranges; Royal Guardian = corgan low-attention plan (departs from PLAN 2.6 default, his OK); boats to 400 is an active goal; 100K ladle dream is done, hold lifted; no twin placement, Tachio stays on the bottom floor; no candy in W7; Library top 5 per character.
 
 - 2026-12-18 T202: Spec item 2 Super Talents done. supertalents.py names from brain/talent_names.json (Toolbox), case-insensitive match, odd = super not in tree. Open-points count mismatch vs Toolbox superTalentLeftToSpend logged as a check owed.
+
+## 2026-12-18 Thread 203: spec item 9 Worship
+- Runner 31ebb7e: run-worship.mjs adds all_trials = corgan Run button (same plan source + simOpts as his defaults, timeline off) on trials 0-7 for every character with tower data, 3 seeds each; per row min/mean/max best wave, record, charge cost, charge now/max. Each character run separately (inputs differ). +39s on 2 cores.
+- Manager model/brain_spec.py worship(): Bish line only while the Menagerie "Best Waves" mission is open; gain = min_wave - record; pick = most waves per charge among characters holding the charge; tie = charge closest to full. No line when no record is beaten.
+- 20261218T1513 local test: no record beaten (Glublin preset 160-200 vs 190; heuristic totems 2-8 reach 100-120 vs records 140-170). No line.
+

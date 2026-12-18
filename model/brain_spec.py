@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RES = ROOT / 'results' / 'corgan'
 
-TODO = ['2 Super Talents where-to-spend', '9 Worship sim on all 8 totems', '10 DNA + spice plan',
+TODO = ['2 Super Talents where-to-spend', '10 DNA + spice plan',
         '11 Cooking push plan', '12 skilling chips + rotation + jewels', '16/17 shared spending order', 
         '20 wish ranking', '21 Slab shortest grinds', '22 land rank reset compare + bean trade lose/get/buy-after', 
         '25 Beanstalk drop maps', 
@@ -331,6 +331,26 @@ def menagerie(act, full):                                                  # 30
     return out
 
 
+def worship(act, full):                                                    # 9 (A: Zack T200; built T203)
+    """While the Menagerie 'Best Waves' mission needs waves: the totem + character charge with the most waves per charge from corgan's
+    tower sim on all 8 totems (3 runs each; gain = the lowest of the 3 runs over the record). No line when the sim beats no record."""
+    m = next((x for x in _data().get('account.menagerie')['missions'] if x.get('visible') and not x.get('canClaim')
+              and 'Best Waves' in (x.get('description') or '')), None)
+    d = _res('worship')
+    if not m or not d.get('all_trials'): return []
+    need = m['requirement'] - m['progress']; best = None
+    for t in d['all_trials']:
+        for r in t['rows']:
+            g = (r.get('min_wave') or 0) - (r.get('best') or 0)
+            if g <= 0 or not r.get('charge') or (r.get('charge_now') or 0) < r['charge']: continue
+            k = (g / r['charge'], r['charge_now'] / (r['charge_max'] or 1))   # tie: the charge closest to full
+            if not best or k > best[0]: best = (k, t, r, g)
+    if not best: return []
+    _, t, r, g = best; nick = NICKS().get(r['name'], r['name'])
+    return [act('Bish', 'Worship', f"Worship: run {_nice(t['name'])} on {nick}'s charge for about +{g} waves",
+                f"most waves per charge of all 8 totems ({r['charge']} charge); Menagerie needs {need} more", 2, 2, 'worship.json:all_trials', d.get('save_utc'))]
+
+
 def dancing_coral(act, full):                                              # 31
     D = _data(); n = next((x for x in D.get('account.coralReef.dancingCoral') if not x.get('unlocked')), None)
     if not n: return []
@@ -513,7 +533,7 @@ def D_utc():
 
 
 LINES = [library, lab_chips, super_talents, refinery, death_note, prayers, armor, breeding, lab, rift, tome, opals, monuments, beanstalk, emperor,
-         button, menagerie, dancing_coral, royal, gaming, summoning, sushi, class_trees, coins]
+         button, menagerie, worship, dancing_coral, royal, gaming, summoning, sushi, class_trees, coins]
 
 
 def group_global(actions):
