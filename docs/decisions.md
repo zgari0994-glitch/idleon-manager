@@ -442,3 +442,6 @@ Thread 198, 2026-12-12. Latest save 20261211T2328 (live). No pull. No code chang
 - Manager model/brain_spec.py worship(): Bish line only while the Menagerie "Best Waves" mission is open; gain = min_wave - record; pick = most waves per charge among characters holding the charge; tie = charge closest to full. No line when no record is beaten.
 - 20261218T1513 local test: no record beaten (Glublin preset 160-200 vs 190; heuristic totems 2-8 reach 100-120 vs records 140-170). No line.
 
+
+## T205 (2026-12-18) Spec 10 (c) territory forage port
+model/territory.py: Toolbox parsers/world-4/breeding.ts territory forageSpeed ported 1:1; validate = 0 mismatches on 28 territories, save 20261218T1513 (vault upgrade 56 = x4.9; Toolbox fightPower req 0 on all rows). Handoff note correction: Fastidious/Flashy are getCombatMixGeneMulti (1.5x each; Fastidious if a combat pet is on the team, Flashy if none). Swap search: stored pets (raw PetsStored, gene via Toolbox petGenes) into each slot, neighbors re-scored, greedy; score = sum(forageSpeed/reqProgress) (my read). Locked genes never swapped out: Converter, Alchemic, Monolithic, Looter (first unlocked run swapped out Converters/Alchemics for +62% on paper, which ignores their value). Result: +2.8% total, top move Dr. Def slot 1 Borger 165k -> 270k. Not yet on a card.
