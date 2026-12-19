@@ -122,7 +122,7 @@ def render(b):
     except Exception:
         age = 'age unknown'
     cards = b.get('cards') or {}
-    nav = ''.join(f'<a href="#{n}">{n}</a>' for n in ['Global'] + ORDER + ['Plan'] if n in cards or n == 'Plan')
+    nav = ''.join(f'<a href="#{n}">{n}</a>' for n in ORDER + ['Global', 'Plan'] if n in cards or n == 'Plan')
     parts = [card(n, cards[n], i + 1) for i, n in enumerate(ORDER) if n in cards]
     g = cards.get('Global')
     if g:  # T131: all stamp lines over the 0.1% bar as one line, cheapest first
@@ -137,7 +137,7 @@ def render(b):
             i = g['actions'].index(min(st, key=lambda a: g['actions'].index(a)))
             g = dict(g, actions=[x for x in g['actions'] if x not in st]); g['actions'].insert(i, one)
     if g:
-        parts.insert(0, f'<section class="card" id="Global"><h2>Global<span class="cnt">{len(g["actions"])} to do, any character</span></h2>'
+        parts.append(f'<section class="card" id="Global"><h2>Global<span class="cnt">{len(g["actions"])} to do, any character</span></h2>'
                      f'{oldtag(g["actions"])}<ol>{"".join(line(a) for a in g["actions"])}'
                      + ''.join(f'<li class="pre"><div class="t">Before claiming AFK (all)</div><div class="why">{E(x)}</div></li>' for x in g.get('before_claim') or [])
                      + '</ol></section>')
