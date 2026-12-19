@@ -6,7 +6,8 @@ Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules;
 Thread 217, 2026-12-18. Latest save 20261219T0200 (live, not the first pull of the ET day, so no runner run). No pull run by Claude.
 - super_talents not in books.json yet (last daily run 20261218T1513 at 15:43 UTC, before runner 5081e72). Waits for the first pull of the 12-19 ET day.
 - DONE queue 69 (Crystal Island, see queue line).
-- NEXT TODO: spec 2 Super Talents manager half: after the next daily run, check books.json systems.super_talents (rows + seconds, step still under its 930s timeout); then brain_spec.super_talents = sourced picks first, then top engine-scored talents for the remaining points, labeled "engine score"; talents that move nothing = "not scored"; drop '2 Super Talents' from TODO. If still no daily run: queue 68 (runner islands adapter Trash Tuna Nametag max 5).
+- NEXT TODO: spec 2 Super Talents manager half: after the next daily run, check books.json systems.super_talents (rows + seconds, step still under its 930s timeout); then brain_spec.super_talents = sourced picks first, then top engine-scored talents for the remaining points, labeled "engine score"; talents that move nothing = "not scored"; drop '2 Super Talents' from TODO.
+- DONE queue 68 (runner 05dedeb). Queue has no other TODO left besides REOPENED 30 (Obols, per locked spec in Spec-W2-wip.md); if Super Talents is still waiting, start 30.
 - Unchanged from T204-T216: territory line not yet seen on a real pull, check-owed list, NOT BUILT list after 10, Dec 13 patch, Islands trash numbers (Zack in game), Rock Tumbler cap vs Toolbox hole.ts, cooking mastery move check, meal/spice counts in lab chip costs. dead_dna (10 a) read error on cards-new until the next daily run adds pet_upgrades. Blessing gain only known for Divinity PTS blessings; Singularity cost not checked.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
@@ -101,5 +102,5 @@ One numbered list, each item DONE or TODO. Every thread takes the first TODO, wo
 - Brother Research guard: TABLED, decide when we reach brother's Research.
 - Pull chain ~24 min + engine ~3 min on later pulls (60 min job limit). Don't add >5 min without telling Zack.
 - results size: prisma ~7 MB, afk 1.5 MB, upgrades ~1.3 MB, dropdmg 1.2 MB, fishing 1.1 MB per pull. Check repo growth at the batch pass.
-68. TODO (found T176): islands adapter marks Trash Tuna Nametag one-time max 1; Gallery takes 5 (tag_6 max_level 5). Fix max + cost loop.
+68. DONE (T217, runner 05dedeb): Trash Tuna Nametag row = gallery tag_6 level (spelunkData[17][6], Toolbox gallery.ts index 6 = EquipmentNametag6b), max 5, next cost = Toolbox price, cost_to_max = price x buys left, affordable_now from garbage. Stat gain stays on the gallery tag_6 row. node --check OK; not yet run on a real save.
 69. DONE (T217): Crystal Island days + mobs read from the Toolbox parse (islands.list Crystal: unclaimedDays = OptLacc[171], mobsWaiting); Toolbox getCrystalIslandMobs ported (crystal_mobs, matches its test 0/1/5/13/14 = 0/3/11/27/15). Card line only at 13 days (enter today, 27) or capped 14 (15 mobs, enter to restart). His save 20261219T0200: 14 days, capped.
