@@ -8,6 +8,20 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+# T229: Global sections by world. Worlds = Toolbox page paths (world-N/...); Fountain + Jar W5 per decisions T36/T37; Cogs = W3 construction.
+WORLD_ORDER = ['W1', 'W2', 'W3', 'W4', 'W5', 'W6', 'W7', 'Account-wide']
+GLOBAL_WORLD = {
+    'Stamps': 'W1', 'Anvil': 'W1', 'Forge': 'W1', 'Bribes': 'W1', 'Post Office': 'W1', 'Statues': 'W1',
+    'Islands': 'W2', 'Bubbles': 'W2', 'Vials': 'W2', 'Arcade': 'W2', 'Killroy': 'W2', 'Sigils': 'W2', 'Alchemy': 'W2',
+    'Refinery': 'W3', 'Equinox': 'W3', 'Atom Collider': 'W3', 'Cogs': 'W3', 'Death Note': 'W3', 'Armor Smithy': 'W3',
+    'Salt Lick': 'W3', 'Printer': 'W3', 'Prayers': 'W3', 'Worship': 'W3', 'Traps': 'W3', 'Hat Rack': 'W3',
+    'Cooking': 'W4', 'Rift': 'W4', 'Tome': 'W4', 'Breeding': 'W4', 'Lab': 'W4', 'Cape Vine': 'W4',
+    'The Hole': 'W5', 'Gaming': 'W5', 'Fountain': 'W5', 'Jar': 'W5', 'Sailing': 'W5', 'Divinity': 'W5', 'Slab': 'W5',
+    'Farming': 'W6', 'Beanstalk': 'W6', 'Emperor': 'W6', 'Sneaking': 'W6', 'Summoning': 'W6',
+    'Clamworks': 'W7', 'Legend Talents': 'W7', 'Zenith Market': 'W7', 'Advice Fish': 'W7', 'Menagerie': 'W7', 'Coral Reef': 'W7',
+    'Jelly': 'W7', 'Sushi': 'W7', 'The Button': 'W7', 'Gallery': 'W7', 'Glimbo': 'W7', 'Minehead': 'W7', 'Research': 'W7', 'Spelunking': 'W7',
+    'Obols': 'Account-wide', 'Vault': 'Account-wide',
+}
 ORDER = ['Zemo', 'Cat', 'Ticles', 'Tastic', 'Bish', 'Tacular', 'Totle', 'Matic', 'Naut', 'Topher', 'Tachio']
 E = lambda s: html.escape(str(s))
 # game-style suffixes (K M B T Q QQ QQQ); past QQQ the e-number stays
@@ -109,7 +123,7 @@ ol{margin:0;padding-left:20px}li{margin:0 0 8px}.t{font-weight:600}
 .sys{display:inline-block;font-size:11px;font-weight:normal;color:#bbb;background:#2a2a2a;border-radius:4px;padding:0 5px;margin-right:6px}
 .why{color:#aaa;font-size:13px}.age{color:#c96;font-size:12px}.goal{color:#6c6;font-size:12px;margin-left:6px}
 .pre .t{color:#fc6}.park{margin-top:6px;padding:8px;background:#16263a;border-radius:8px}.none{color:#888}
-.it{margin:4px 0;padding-left:18px;font-size:13px;color:#ccc}.it li{margin:0 0 3px}.it .in{margin-left:14px;color:#aaa}summary{color:#9cf;font-size:13px}
+.it{margin:4px 0;padding-left:18px;font-size:13px;color:#ccc}.it li{margin:0 0 3px}.it .in{margin-left:14px;color:#aaa}summary{color:#9cf;font-size:13px}.gw{margin:6px 0}.gw>summary{font-size:15px;color:#fff;padding:6px 0;cursor:pointer}
 .plan p,.plan ul{margin:4px 0}.src{color:#777;font-size:12px}.sub{color:#aaa;font-size:13px}
 """
 
@@ -137,10 +151,14 @@ def render(b):
             i = g['actions'].index(min(st, key=lambda a: g['actions'].index(a)))
             g = dict(g, actions=[x for x in g['actions'] if x not in st]); g['actions'].insert(i, one)
     if g:
+        groups = {}  # T229: Global split by world, each section collapsible and closed (A: Zack "split by world")
+        for a in g['actions']:
+            groups.setdefault(GLOBAL_WORLD.get(a.get('system'), 'Other (no world set)'), []).append(a)
+        secs = ''.join(f'<details class="gw"><summary>{E(w)} ({len(groups[w])} to do)</summary><ol>{"".join(line(a) for a in groups[w])}</ol></details>'
+                       for w in WORLD_ORDER + ['Other (no world set)'] if w in groups)
+        pre = ''.join(f'<li class="pre"><div class="t">Before claiming AFK (all)</div><div class="why">{E(x)}</div></li>' for x in g.get('before_claim') or [])
         parts.append(f'<section class="card" id="Global"><h2>Global<span class="cnt">{len(g["actions"])} to do, any character</span></h2>'
-                     f'{oldtag(g["actions"])}<ol>{"".join(line(a) for a in g["actions"])}'
-                     + ''.join(f'<li class="pre"><div class="t">Before claiming AFK (all)</div><div class="why">{E(x)}</div></li>' for x in g.get('before_claim') or [])
-                     + '</ol></section>')
+                     f'{oldtag(g["actions"])}' + (f'<ol>{pre}</ol>' if pre else '') + secs + '</section>')
     parts.append(f'<div id="Plan">{plan_block(b)}</div>')
     return (f'<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<title>IdleOn cards (new)</title><link rel="manifest" href="/manifest-new.webmanifest"><link rel="apple-touch-icon" href="/icon-180.png"><style>{CSS}</style></head><body><header><b>IdleOn cards</b> '
