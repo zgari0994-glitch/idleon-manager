@@ -482,3 +482,6 @@ Not yet sourced: retool fragment cost, Slab, Glacial Guard (wiki offset 100000).
 
 ## T220 2026-12-19: queue 30 (a) obol retool/upgrade calc
 model/obols.py built (see queue.md handoff T220). Sourced: wiki pick odds, ranges, upgrade success (T219). My read: uniform value spread, hex/sparkle misc remainder, LUK as best stat for drop-rate obols, Bronze->Silver only shape-keeping upgrade. Save 20261219T0200: Zemo/Cat/Ticles boards un-rerolled. Pending: % value + 0.1% bar via stat descriptors, card wiring, Slab, Glacial Guard.
+
+## T223 (2026-12-19) queue 30 (d)
+brain.py adapt_obols: obols.py card_lines per character (Family -> Global), Slab missing lines -> Global T3, Glacial Guild from events.py T2 on Global only while ObolKnight missing (next one as the line, next 4 as items). obols.py NICK replaced by score.NICK (Autisbish/Autismatic/Autisnaut typos skipped 3 boards). Gains still raw roll gaps; % gain + 0.1% bar = 30 (e).

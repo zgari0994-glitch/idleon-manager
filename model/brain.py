@@ -952,6 +952,31 @@ def park(latest_utc, ch_info=None, links=()):
     return out
 
 
+def adapt_obols(latest_utc):
+    """Queue 30 d (T223). model/obols.py on the latest save: retool/upgrade lines per character board (Family board ->
+    Global), Slab missing obols -> Global, Glacial Guild times (model/events.py) on Global only while the Knight obol
+    is missing from the Slab. Gains are raw roll gaps, not stat-descriptor %, so the 0.1% bar is not applied yet
+    (queue 30 e)."""
+    import obols, events
+    from data import load as _load
+    D = _load(); r = obols.build(D); save = r['save']; out = []
+    for who in ORDER + ['Family']:
+        for i, t in enumerate(obols.card_lines(r, who)):
+            out.append(act('Global' if who == 'Family' else who, 'Obols', t.split(':')[0], t.split(':', 1)[1].strip() if ':' in t else '',
+                           3, i, 'obols.py', save))
+    for i, t in enumerate(obols.slab_lines(r['slab'])[1:]):
+        out.append(act('Global', 'Obols', t.split(':')[0], (t.split(':', 1)[1].strip() if ':' in t else '')
+                       + f"; Slab {r['slab']['obtained']} of {r['slab']['total']}", 3, 100 + i, 'obols.py', save))
+    if any(m['raw'] == 'ObolKnight' for m in r['slab']['missing']):
+        ev = events.lines(D)
+        if ev.get('error'): return out, [f"ERROR events: {ev['error']}"]
+        if ev.get('glacial_text'):
+            out.append(act('Global', 'Obols', 'Glacial Guild: ' + ev['glacial_text'][0].split(': ', 1)[1],
+                           'Knight obol for the Slab drops there (Ice Guard, 1 in 60, Griffy)', 2, 0, 'events.py', save,
+                           items=[t.split(': ', 1)[1] for t in ev['glacial_text'][1:5]]))
+    return out, []
+
+
 # ---------------- brain ----------------
 
 def goal_gaps(goals, acts):
@@ -989,7 +1014,7 @@ def build():
               adapt_statues, adapt_clamworks, adapt_cglunko, adapt_opal, adapt_monument, adapt_glimbo,
               adapt_prisma, adapt_minehead, adapt_fishing, adapt_coinmulti, adapt_pickle,
               adapt_traps, adapt_deathnote, adapt_printer,
-              adapt_coralkid, adapt_worship, adapt_cards):
+              adapt_coralkid, adapt_worship, adapt_cards, adapt_obols):
         try:                                          # T154 queue 67: one crashed adapter no longer takes down the rest
             a2, m2 = f(latest_utc); acts += a2; missing += m2
         except Exception as e:

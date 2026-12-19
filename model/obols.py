@@ -32,9 +32,7 @@ PICK = {  # shape group -> stat pick odds per roll (sourced, misc on hex/sparkle
     'big': {'STR': .182, 'AGI': .182, 'WIS': .182, 'LUK': .121, 'Weapon_Power': .0909, 'misc': .242},
 }
 BASE = ('STR', 'AGI', 'WIS', 'LUK')
-NICK = {'Autiszemo': 'Zemo', 'Autistocat': 'Cat', 'Autisticles': 'Ticles', 'Autistastic': 'Tastic',
-        'Autisbish': 'Bish', 'Autistacular': 'Tacular', 'Autistotle': 'Totle', 'Autismatic': 'Matic',
-        'Autisnaut': 'Naut', 'Autistopher': 'Topher', 'Autistachio': 'Tachio'}
+from score import NICK  # noqa: E402  T223: shared table (local copy misspelled Bish/Matic/Naut, dropped their boards)
 
 
 def tier(raw):
