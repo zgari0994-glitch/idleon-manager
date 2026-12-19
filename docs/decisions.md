@@ -472,3 +472,10 @@ God Rank: Toolbox godRank = Divinity[25] - 10 (6); corgan shows raw 16. No cheap
 - model/brain_spec.py: spend_step (per resource: chain, then n tracked stats, then gain/cost; balance walked, misfits dropped), blessings, divinity_points; retire drops old God Rank + Coral Kid lines; '16/17' removed from TODO.
 - model/brain.py: upgrade lines carry spend={res,cost,have(full balance),gain,n}; spend_step runs after chain/need flags, before sort.
 - Check on 20261218T1513: 90 lines, 0 errors. Bish: Coral Kid Class EXP 5->6 (580M), God Rank offering 1 for rank 7 (4.71B/try, 1%; sure 471B); 8 blessings fit (bits 4, particles 3, gold 1, coins 1).
+
+## T219 (2026-12-19) queue 30 obol sourcing
+Source: idleon.wiki/wiki/Obols (first 100k of 249k chars). Toolbox parsers/obols.ts checked: no upgrade/retool math, only save read (rerolled = any positive stone stat; game sums positive stats only).
+Upgrade (combine 2 identical): success B 1/4, S 1/5, G 1/6, P 1/7, Dementia 1/8; fragments 2/6/14/32/80; fail loss B 1/10, S 1/20, G+ 0, left obol kept; coin cost per tier in a garbled table (B 14s14c, S 1g67s50c, G 15g22s18c, P 1p19g62s80c, D 9p40g15s8c).
+Retool: two independent rolls, same stat replaces. STR/AGI/WIS 20% (circle/square) / 18.2% (hex/sparkle); LUK 13.3/12.1; WP 0/9.09 range -1..+1; misc 26.7% one bonus or 13.3% each of two, range -1..+1; base stat range -1..+(1+tier), tier Bronze 0 .. Hyper 5.
+Hyper: Decimation (square, 6% multikill/tier) from Hyper Obol Stack Square Edition; Destruction (circle, 2%/tier) from Hyper Obol Stack.
+Not yet sourced: retool fragment cost, Slab, Glacial Guard (wiki offset 100000).
