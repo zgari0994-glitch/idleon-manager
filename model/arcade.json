@@ -1,15 +1,30 @@
 {
- "balls": 831,
+ "balls": 5,
  "full": false,
- "gold": 352,
+ "gold": 600,
  "ups": [
   [
-   "+6% Bonus",
-   15,
+   "1.00x Critters",
+   0,
    null
   ],
   [
-   "1.00x XP multi",
+   "+8.71795% Regen",
+   17,
+   null
+  ],
+  [
+   "1.40x Breed Rate",
+   25,
+   null
+  ],
+  [
+   "+0.952381% Bonus",
+   5,
+   null
+  ],
+  [
+   "+0% Bonus",
    0,
    null
   ],
@@ -19,36 +34,21 @@
    null
   ],
   [
-   "1.00x Fill Spd",
+   "1.00x Bucks",
    0,
    null
   ],
   [
-   "+0% EXP",
+   "1.00x Mining EXP",
    0,
    null
   ],
   [
-   "+0% Marble DR",
-   0,
-   null
-  ],
-  [
-   "1.00x Bloodcells",
-   0,
-   null
-  ],
-  [
-   "1.00x Lumi Gains",
-   0,
-   null
-  ],
-  [
-   "1.00x Muncher XP",
+   "1.00x Mining Eff",
    0,
    null
   ]
  ],
- "rotation": "+{% Bonus, }x XP multi, +{% XP multi, }x Fill Spd, +{% EXP, +{% Marble DR, }x Bloodcells, }x Lumi Gains, }x Muncher XP",
- "snapshot": "20261218T1513"
+ "rotation": "}x Critters, +{% Regen, }x Breed Rate, +{% Bonus, +{% Bonus, +{% XP multi, }x Bucks, }x Mining EXP, }x Mining Eff",
+ "snapshot": "20261219T0200"
 }

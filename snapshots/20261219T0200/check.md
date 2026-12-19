@@ -1,10 +1,10 @@
-# Data check 20261211T0037
-Save age: 0.1h
-Toolbox source: e630c6d39f  |  compared with: 20261208T1509
+# Data check 20261219T0200
+Save age: 0.0h
+Toolbox source: 3a8c7cab2b  |  compared with: 20261218T1513
 Systems: 108 OK, 1 missing, 1 not in parser
 
 ## FAILS
-- basketball: account.highscores.minigameHighscores[name=hoops]: 'minigameHighscores[name=hoops]' not in the parsed save (20261211T0037)
+- basketball: account.highscores.minigameHighscores[name=hoops]: 'minigameHighscores[name=hoops]' not in the parsed save (20261219T0200)
 
 ## Warnings
 - world_bosses: not in Toolbox's parser
@@ -24,13 +24,13 @@ Systems: 108 OK, 1 missing, 1 not in parser
 | atom_collider | OK | 7 entries |
 | autoloot | OK | 1 entries |
 | ballot | OK | 8 entries |
-| basketball | MISSING | account.highscores.minigameHighscores[name=hoops]: 'minigameHighscores[name=hoops]' not in the parsed save (20261211T0037) |
+| basketball | MISSING | account.highscores.minigameHighscores[name=hoops]: 'minigameHighscores[name=hoops]' not in the parsed save (20261219T0200) |
 | beanstalk | OK | 35 entries |
 | breeding | OK | 26 entries |
 | bribes | OK | 41 entries |
 | bubba | OK | 14 entries |
 | cape_vine | OK | 11 entries |
-| cards | OK | 275 entries |
+| cards | OK | 289 entries |
 | caverns | OK | 19 entries |
 | clam_work | OK | 15 entries |
 | class_kill_talents | OK | 11 entries |

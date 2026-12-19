@@ -1,8 +1,8 @@
-# Mechanics layer · game save 2026-12-18 10:13 AM ET
+# Mechanics layer · game save 2026-12-18 09:00 PM ET
 
 Rule-changers and account-wide buffs you own. Facts from the save; sources for missing items added separately.
 
-## Companions (57 owned, 119 missing)
+## Companions (66 owned, 110 missing)
 - King Doot (upgraded): All Divinities count as Active, and 1.25x Divinity PTS gain
 - Rift Slug: +25 Lv for all Talents
 - Dedotated Ram (upgraded): Use Storage Chest from anywhere, and +30% Carry Capacity
@@ -11,8 +11,8 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Molti: +5% All Skill Efficiency
 - Bored Bean: +5% AFK Gains Rate for Fighting and Skills
 - Slime: +25% Golden Balls earned in Arcade for Upgrades
-- Sandy Pot: +15 Base All Stats (STR/AGI/WIS/LUK)
-- Bloque: +20% All Skill EXP
+- Sandy Pot (upgraded): +20 Base All Stats (STR/AGI/WIS/LUK)
+- Bloque (upgraded): +30% All Skill EXP
 - Frog (upgraded): +15% Total Damage
 - Ancient Golem (upgraded): 15x Total Damage
 - Samurai Guardian: 3x Villager EXP and +25 Opals
@@ -26,14 +26,14 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Poisonic Frog: +15% Defence
 - Quenchie (upgraded): +20% Drop Rate
 - Green Mushroom: +15% Accuracy
-- Cool Bird: 4x Coins from Mobs
+- Cool Bird (upgraded): 6x Coins from Mobs
 - Axolotl: +50% AFK Gains
 - Mallay: 1.30x Drop Rate
 - Spirit Reindeer: 2.00x Gold Ball Shop Bonuses
 - RIP Tide: +30% AFK gains for World 7 skills, and +1 Worldclass Showcase Slot in Gallery
 - Squirrel (upgraded): 1.75x Kills for Opening Portals and Deathnote
 - Mr Pig: 2x Friend Bonuses, +2 Friend Bonus Slots, Auto Loot, Storage Quickref Usage, Infinite Teleporting
-- Whale: 2x Class EXP gain and 2x All Skill EXP gain
+- Whale (upgraded): 2.5x Class EXP gain and 2.5x All Skill EXP gain
 - Chippy: 2x Total Damage, and 2x Class EXP gain
 - Bunny: 3x Class EXP gain
 - Panda: 2x Refinery Salts produced (affects POW produced in Refinery)
@@ -53,23 +53,32 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Bubba the Seal: +30% Gallery Bonus Multi (World 7 feature)
 - Santa Snake (upgraded): +50% Class EXP, +50% Drop Rate, 1.01x Class EXP, and 1.01x Drop Rate
 - Santas Little Helper: 3x bonuses from Orion, Poppy, and Bubba (and all future Clickers)
+- Jellofish: 1.50x Research EXP gain (World 7 feature)
 - Koi Fish: 100x Gaming Bits gained (World 5 feature)
+- Neonscale: +1 new Research Shape, shows up after you get Research LV. 20
 - Pirate Deckhand: Multiplies ALL Research Grid bonuses by 1.15x (World 7 feature)
+- Dreadnaught Captain: Glimbo's Swap Meet's prices are 5.00x cheaper (World 7 feature)
+- Rift Hivemind: +50% Prisma Bubble bonus multi and +5 Prisma Bubbles
 - Cryosnake: All Upgrade Vault upgrades are 50% cheaper!
+- Clammie (upgraded): +150% Class EXP and Drop Rate
+- Baby Troll: +100% Class EXP and 1.50x Class EXP Multi
 - Mama Troll: +100% Drop Rate and 1.50x Drop Rate Multi
 - Mantaray: All bonuses from The Button in W7 are 1.50x bigger
+- Rift Stalker: +10 Research PTS, +20% Research AFK Gains, 2x Research EXP Gain, and +1 Magnifier
+- Mechanical Mouse: 2x Construction Build Speed
 - Crystal Glunko: 1.50x Damage, 1.40x Class EXP, 1.30x Drop Rate, and 1.20x extra Kills
 - Armadillo: +100% additive Crystal Monster Spawn chance
-- Missing: Glunko Supreme, Wild Boar, Jellofish, Neonscale, Magni Pufferfin, Dreadnaught Captain, Bubba Supreme, Nutto, Biggie Hours, Baba Yaga, Walking Stick, Carrotman, Demon Hound, Gloomie Mushroom, Crabcake, Mr Blueberry, Crystal Carrot, Crystal Crabal, Crystal Cattle, Crystal Candalight, Demon Genie, Eldritch Croaker, Lava Slimer, King Frog, Ghost, Glublin, Mamooth, Mimic, Moonmoon, Red Mushroom, Wood Mushroom, Pincermin, Wode Board, Crescent Spud, Rat, Rift Spooker, Rift Hivemind, Floofie, Sand Castle, Sand Giant, Dig Doug, Xylobone, Bloodbone, Glunko The Massive, Snelbie, Shell Snake, Snowman, Bop Box, Tyson, Beefie, Catherine, TV, Donut, Soda Can, Gelatinous Cuboid, Choccie, Clammie, Octodar, Flombeige, Stilted Seeker, Suggma, Maccie, Mister Brightside, Cheese Nub, Stiltmole, Citringe, Lampar, Fire Spirit, Crawler, Tremor Wurm, Sprout Spirit, Ricecake, River Spirit, Baby Troll, Woodlin Spirit, Bamboo Spirit, Lantern Spirit, Ceramic Spirit, Skydoggie Spirit, Royal Egg, Minichief Spirit, Doodlefish, Noble Clam, Demonblub, Coralcave Crab, Coralcave Guardian, Trench Fish, Boomy Mine, Pirate Underling, Eggroll, Kelpfish, Glowfish, Ancientfish, Bronze Champion Ram, Silver Champion Ram, Gold Champion Ram, Rift Stalker, Glimbo, Vanillie, Valenslime, Mechanical Mouse, Lucky Slug, Potluck, Poppy, Wickerlight Spirit, Smoke Devil, Bronze Champion Troll, Silver Champion Troll, Gold Champion Troll, Abacus Frog, Bin Goosey, Magician Grub, Imperial Ogre, Pipsqueak, Verminous, Bronze Champion Earl, Silver Champion Earl, Gold Champion Earl, Guppy
+- Guppy: Guppy got memory of goldfish... Guppy forgot what his bonus is, for now...
+- Missing: Glunko Supreme, Wild Boar, Magni Pufferfin, Bubba Supreme, Nutto, Biggie Hours, Baba Yaga, Walking Stick, Carrotman, Demon Hound, Gloomie Mushroom, Crabcake, Mr Blueberry, Crystal Carrot, Crystal Crabal, Crystal Cattle, Crystal Candalight, Demon Genie, Eldritch Croaker, Lava Slimer, King Frog, Ghost, Glublin, Mamooth, Mimic, Moonmoon, Red Mushroom, Wood Mushroom, Pincermin, Wode Board, Crescent Spud, Rat, Rift Spooker, Floofie, Sand Castle, Sand Giant, Dig Doug, Xylobone, Bloodbone, Glunko The Massive, Snelbie, Shell Snake, Snowman, Bop Box, Tyson, Beefie, Catherine, TV, Donut, Soda Can, Gelatinous Cuboid, Choccie, Octodar, Flombeige, Stilted Seeker, Suggma, Maccie, Mister Brightside, Cheese Nub, Stiltmole, Citringe, Lampar, Fire Spirit, Crawler, Tremor Wurm, Sprout Spirit, Ricecake, River Spirit, Woodlin Spirit, Bamboo Spirit, Lantern Spirit, Ceramic Spirit, Skydoggie Spirit, Royal Egg, Minichief Spirit, Doodlefish, Noble Clam, Demonblub, Coralcave Crab, Coralcave Guardian, Trench Fish, Boomy Mine, Pirate Underling, Eggroll, Kelpfish, Glowfish, Ancientfish, Bronze Champion Ram, Silver Champion Ram, Gold Champion Ram, Glimbo, Vanillie, Valenslime, Lucky Slug, Potluck, Poppy, Wickerlight Spirit, Smoke Devil, Bronze Champion Troll, Silver Champion Troll, Gold Champion Troll, Abacus Frog, Bin Goosey, Magician Grub, Imperial Ogre, Pipsqueak, Verminous, Bronze Champion Earl, Silver Champion Earl, Gold Champion Earl
 
 ## Packs (38 owned)
 - Owned: Lava Supporter Pack, New Year Pack, Easter Bundle, Totally Chill Pack, Summer Bundle, Giftmas Bundle, Auto-Loot Pack, Outta This World Pack, Super Hot Fire Pack, Riftwalker Pack, Bloomin' Pet Pack, Island Explorer Pack, Equinox Pack, Calm Serenity Pack, Sacred Methods Pack, Timeless Pack, Ancient Echos Pack, Deathbringer Pack, Windwalker Pack, Arcane Cultist Pack, Fallen Spirits Pet Pack, Storage Ram Pack, Blazing Star Anniversary Pack, Midnight Tide Anniversary Pack, Lush Emerald Anniversary Pack, Eternal Hunter Pack, Gilded Treasure, Lil' Squirrel Pack, Ocean Raider Pack, Piggy Pal, Autumn Breeze Pack, Chonky Seal Pack, Giftmas Bunny Pack, Giftmas Hedgehog Pack, Giftmas Panda Pack, Santa's Little Helper Pack, Crystal Glunko Pack, Armadillo Pack
 - Not owned: Starter Pack, Dungeon Bundle, Eggscellent Pack, Gem Motherlode Pack, Valenslime Day Pack, The Robot Pack, Glimbo Pack, Heavy Armor Pack, Vanillie Pack, Potluck Pack, Eggroll Pack, Wicker Spirit Anniversary Pack, Time Traveler Pack, Beeg Egg Pack, Spooker Pack, Boaring Pack, Coralcave Guardian Pack, Daydreamer Pack, Gelatinous Pack, Alpha Omega Pack, Imperial Power Pack, Pack of Magnificence, Halloween Pack, Cathie's Big Day Pack
 
-## Gem shop upgrades owned (65)
-- Parallel Villagers 5/5; Resource Boost 10/10; Conjuror Pts 12/12; Item Backpack Space 6/6; Storage Chest Space 12/12; Carry Capacity 10/10; Food Slot 2/2; More Storage Space 10/10; Card Presets 5/5; Daily Minigame Plays 1/4; Subclass Swap Token 1/2; Complete Class Redo 1/1; Ancient Card Pack 3/100000; Eternal Card Pack 3/100000; Extra Card Slot 4/4; 4 Star Cardifier 10/100000; Biggy Arcade Balls 3/100000; Tier 3 Keychain 2/100000; Legion Commander Hat 10/1; Cosmic Time Candy 1/20; World 6 Kills Ring 1/2; Legend Tier Ribbon 5/10; Infinity Hammer 1/1; Brimstone Forge Slot 16/16; Ivory Bubble Cauldrons 4/4; Bleach Liquid Cauldrons 4/4; Obol Storage Space 2/12; Sigil Supercharge 10/10; Crystal 3D Printer 1/1; More Sample Spaces 6/6; Burning Bad Books 4/4; Zen Cogs 8/8; Cog Inventory Space 10/20; Tower Building Slots 4/4; Fluorescent Flaggies 6/6; Royal Egg Cap 5/5; Richelin Kitchen 10/10; Mainframe Jewel 2/2; Souped Up Tube 5/5; Mob Storage 3/12; Fenceyard Space 6/6; New Meal 5/100000; Davey Jones Training 8/8; Chest Sluggo 12/12; Divinity Sparkie 8/8; Golden Sprinkler 4/4; Lava Sprouts 6/6; Snehebatu Link 1/1; Plot Of Land 12/12; Shroom Familiar 6/6; Novelty Jade Coins 7/7; Instagrow Generator 8/8; King Of All Winners 5/5; Gallery Showcases 6/6; More Coral 10/10; Legend Talent Pts 5/5; Super Auto Mode 4/4; Bling Bags 8/8; Professional Papers 10/10; Parallel Villagers The Explorer 1/1; Parallel Villagers The Engineer 1/1; Parallel Villagers The Conjuror 1/1; Parallel Villagers The Measurer 1/1; Parallel Villagers The Librarian 1/1; Dragonic Liquid Cauldron 1/4
+## Gem shop upgrades owned (67)
+- Parallel Villagers 5/5; Resource Boost 10/10; Conjuror Pts 12/12; Item Backpack Space 6/6; Storage Chest Space 12/12; Carry Capacity 10/10; Food Slot 2/2; More Storage Space 10/10; Card Presets 5/5; Daily Minigame Plays 1/4; Subclass Swap Token 1/2; Complete Class Redo 1/1; Ancient Card Pack 3/100000; Eternal Card Pack 3/100000; Extra Card Slot 4/4; 4 Star Cardifier 15/100000; Biggy Arcade Balls 9/100000; Tier 3 Keychain 2/100000; Legion Commander Hat 20/1; Cosmic Time Candy 1/20; World 6 Kills Ring 1/2; Legend Tier Ribbon 5/10; Infinity Hammer 1/1; Brimstone Forge Slot 16/16; Ivory Bubble Cauldrons 4/4; Bleach Liquid Cauldrons 4/4; Obol Storage Space 2/12; Sigil Supercharge 10/10; Crystal 3D Printer 1/1; More Sample Spaces 6/6; Burning Bad Books 4/4; Zen Cogs 8/8; Cog Inventory Space 10/20; Tower Building Slots 4/4; Fluorescent Flaggies 6/6; Royal Egg Cap 5/5; Richelin Kitchen 10/10; Console Chip 7/7; Mainframe Jewel 2/2; Souped Up Tube 5/5; Mob Storage 3/12; Fenceyard Space 6/6; New Meal 5/100000; Davey Jones Training 8/8; Chest Sluggo 12/12; Divinity Sparkie 8/8; Golden Sprinkler 4/4; Lava Sprouts 6/6; Snehebatu Link 1/1; Plot Of Land 12/12; Pristine Charm 2/2; Shroom Familiar 6/6; Novelty Jade Coins 7/7; Instagrow Generator 8/8; King Of All Winners 5/5; Gallery Showcases 6/6; More Coral 10/10; Legend Talent Pts 5/5; Super Auto Mode 4/4; Bling Bags 8/8; Professional Papers 10/10; Parallel Villagers The Explorer 1/1; Parallel Villagers The Engineer 1/1; Parallel Villagers The Conjuror 1/1; Parallel Villagers The Measurer 1/1; Parallel Villagers The Librarian 1/1; Dragonic Liquid Cauldron 1/4
 
-## Event shop (16 owned)
+## Event shop (18 owned)
 - Equinox Enhancement: Get 1.5x faster Bar Fill Rate in Equinox Valley in World 3
 - Sleepy Joe Armstrong: +20% AFK Gains for all things IdleOn related
 - Gilded Vote Button: Get +17% higher Ballot Bonus Multi from Voting
@@ -80,13 +89,15 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Royal Vote Button: Get +30% higher Ballot Bonus Multi instead of +17%
 - Friendly Slot: Adds +1 more slot for your Friend Bonuses in Codex!
 - Bonus Points: You now earn 1.5x PTS for the Hoops and Darts shops!
+- Coolral: Boosts daily gain for the Coral Reef in W7 by 1.30x
 - Plain Showcase: Get +1 more trophy slot for the Gallery in World 7
 - Higgs Boson: All atoms have a +20 higher Max LV
 - King of the Rack: +10% Hat Rack Bonus Multi
 - Legend Scroll: Get +2 more Legend Talent PTS for World 7
+- Golden Registrant: Registering for Grand Tournament gives 1000 Gold Balls
 - Big Clot: Earn 2x more currency from World 7's Jelly Operator
 - Extra Lumi: +50% Lumi Gains for the Menagerie in World 7
-- Not owned: Golden Tome (35 pts): Adds a new DMG Multi bonus type to the Tome in World 4; Stamp Stack (30 pts): Get +3 Stamp LVs every day for a random Stamp; Bubble Broth (20 pts): Get +5 LVs for a random Alchemy Bubble every day; Supreme Wiring (45 pts): +2% Printer Output per day, taking new sample resets this; Village Encouragement (40 pts): All Villagers in World 5 Camp get 1.25x EXP Gain; Extra Page (20 pts): Get +1 more Filter Page. Find it on the left side of Cards; Storage Chest (20 pts): Get +12 storage slots for your storage chest; Storage Vault (40 pts): Get +16 storage slots for your storage chest; Ribbon Connoisseur (60 pts): Get +3 more ribbons every day for your Ribbon Shelf; Another Page (50 pts): Get +1 more Filter Page. Find it on the left side of Cards; Extra Exaltedness (35 pts): Get +1 Exalted Stamp use, and +20% Exalt Bonus.; Smiley Statue (90 pts): All statues give 1.30x higher bonuses, forever!; Government Subsidy (17 pts): Get 1.60x more coins from defeating monsters!; Automated Mail (15 pts): Get +5 Boxes at the Post Office every day you play!; Fossil Meritocracy (45 pts): Get +20% higher Meritocracy Bonus in World 7; Coolral (30 pts): Boosts daily gain for the Coral Reef in W7 by 1.30x; Singed Tome (125 pts): Adds a new Drop Rate Multi bonus to the Tome in World 4; Worldclass Showcase (180 pts): Turns a Gallery Slot in World 7 to Grade 4; Omega Bubble (90 pts): Kattlekruk divinity gives 1.50x more daily bubbles; Kaleidoscope (35 pts): Gives you 1 more Kaleidoscope for Research in World 7; Magnifying Glass (25 pts): Gives you 1 more Magnifier for Research in World 7; Keen Observations (33 pts): Get +3 more Daily Attempts at finding Observations!; Shape Obsession (200 pts): Get +1 more Shape for your Research Grid in World 7; Rift Guy Sticker (75 pts): Increases all Sticker Bonuses by +30%; Glimbo Coupon (60 pts): Lowers the cost of all Glimbo Trades in World 7 by 25%; Tiny Cog Twins (175 pts): Daily producion of Tiny Cogs is now double!; Glimbo VIP Pass (210 pts): Each Glimbo Trade boosts Vault Max LV by +2 not +1; Golden Registrant (15 pts): Registering for Grand Tournament gives 1000 Gold Balls; Glass Dice (35 pts): +50% total Crystal Mob Spawn Chance; Magnate Exotica (170 pts): +8 weekly Exotic Market purchases and +30% are free; Minehead Money (35 pts): Earn 2x more currency for World 7's Depth Charge; Sushi Stackz (20 pts): Earn 2x more currency for World 7's Sushi Station; Research Registrant (150 pts): Registering for Tournament gives 12hrs Research gains; Monumental Reverence (175 pts): +100 LVs for all Monument bonuses every day forever; Noble Sluggo (90 pts): Roams your dock, giving 1.50x Artifact Find chance; Doggie Sticker (250 pts): Boosts Sticker odds by 2x daily, resets when finding one; 6 Star Cardifiers (200 pts): Gives you EIGHT usable 6star cardifiers!; Elegant Ribbons (190 pts): New ribbons have 25% chance to be +1 Tier higher!; Fishmaxxing (275 pts): 5x Fish and 75% cheaper upgrades for Poppy!; Dough Roller (50 pts): 2x Cooking Speed; Bejeweled Ladle (250 pts): +5 Purple and Yellow PTS for Cooking Mastery!; Boat Discount (100 pts): All sailing boat upgrades are 30% cheaper; Ivory Locket (100 pts): +3 Slot Unlocks for Jelly Operator; Meatmaxxing (250 pts): 3x Fish and 50% cheaper upgrades for Bubba!; Smol Pouch (25 pts): Get +2 Inventory slots for your Items Backpack; A North Star (60 pts): +1 Black Star to use in the Gaming Palette; Organic Label (90 pts): +5 uses, doubles your choice of Exotic Market upgrade!; Menagerie Shell (250 pts): Instantly get +5 Shells for the Luminous Menagerie; Graduate Thesis (15 pts): Get +1 Research PTS; Gilded Awnings (120 pts): +25 Max LV for most of the Upgrade Vault; Full Kitchen Simmer (190 pts): 10x Max Fuel Capacity for the Sushi Station; Slot of Friendship (200 pts): Adds +1 more slot for your Friend Bonuses
+- Not owned: Golden Tome (35 pts): Adds a new DMG Multi bonus type to the Tome in World 4; Stamp Stack (30 pts): Get +3 Stamp LVs every day for a random Stamp; Bubble Broth (20 pts): Get +5 LVs for a random Alchemy Bubble every day; Supreme Wiring (45 pts): +2% Printer Output per day, taking new sample resets this; Village Encouragement (40 pts): All Villagers in World 5 Camp get 1.25x EXP Gain; Extra Page (20 pts): Get +1 more Filter Page. Find it on the left side of Cards; Storage Chest (20 pts): Get +12 storage slots for your storage chest; Storage Vault (40 pts): Get +16 storage slots for your storage chest; Ribbon Connoisseur (60 pts): Get +3 more ribbons every day for your Ribbon Shelf; Another Page (50 pts): Get +1 more Filter Page. Find it on the left side of Cards; Extra Exaltedness (35 pts): Get +1 Exalted Stamp use, and +20% Exalt Bonus.; Smiley Statue (90 pts): All statues give 1.30x higher bonuses, forever!; Government Subsidy (17 pts): Get 1.60x more coins from defeating monsters!; Automated Mail (15 pts): Get +5 Boxes at the Post Office every day you play!; Fossil Meritocracy (45 pts): Get +20% higher Meritocracy Bonus in World 7; Singed Tome (125 pts): Adds a new Drop Rate Multi bonus to the Tome in World 4; Worldclass Showcase (180 pts): Turns a Gallery Slot in World 7 to Grade 4; Omega Bubble (90 pts): Kattlekruk divinity gives 1.50x more daily bubbles; Kaleidoscope (35 pts): Gives you 1 more Kaleidoscope for Research in World 7; Magnifying Glass (25 pts): Gives you 1 more Magnifier for Research in World 7; Keen Observations (33 pts): Get +3 more Daily Attempts at finding Observations!; Shape Obsession (200 pts): Get +1 more Shape for your Research Grid in World 7; Rift Guy Sticker (75 pts): Increases all Sticker Bonuses by +30%; Glimbo Coupon (60 pts): Lowers the cost of all Glimbo Trades in World 7 by 25%; Tiny Cog Twins (175 pts): Daily producion of Tiny Cogs is now double!; Glimbo VIP Pass (210 pts): Each Glimbo Trade boosts Vault Max LV by +2 not +1; Glass Dice (35 pts): +50% total Crystal Mob Spawn Chance; Magnate Exotica (170 pts): +8 weekly Exotic Market purchases and +30% are free; Minehead Money (35 pts): Earn 2x more currency for World 7's Depth Charge; Sushi Stackz (20 pts): Earn 2x more currency for World 7's Sushi Station; Research Registrant (150 pts): Registering for Tournament gives 12hrs Research gains; Monumental Reverence (175 pts): +100 LVs for all Monument bonuses every day forever; Noble Sluggo (90 pts): Roams your dock, giving 1.50x Artifact Find chance; Doggie Sticker (250 pts): Boosts Sticker odds by 2x daily, resets when finding one; 6 Star Cardifiers (200 pts): Gives you EIGHT usable 6star cardifiers!; Elegant Ribbons (190 pts): New ribbons have 25% chance to be +1 Tier higher!; Fishmaxxing (275 pts): 5x Fish and 75% cheaper upgrades for Poppy!; Dough Roller (50 pts): 2x Cooking Speed; Bejeweled Ladle (250 pts): +5 Purple and Yellow PTS for Cooking Mastery!; Boat Discount (100 pts): All sailing boat upgrades are 30% cheaper; Ivory Locket (100 pts): +3 Slot Unlocks for Jelly Operator; Meatmaxxing (250 pts): 3x Fish and 50% cheaper upgrades for Bubba!; Smol Pouch (25 pts): Get +2 Inventory slots for your Items Backpack; A North Star (60 pts): +1 Black Star to use in the Gaming Palette; Organic Label (90 pts): +5 uses, doubles your choice of Exotic Market upgrade!; Menagerie Shell (250 pts): Instantly get +5 Shells for the Luminous Menagerie; Graduate Thesis (15 pts): Get +1 Research PTS; Gilded Awnings (120 pts): +25 Max LV for most of the Upgrade Vault; Full Kitchen Simmer (190 pts): 10x Max Fuel Capacity for the Sushi Station; Slot of Friendship (200 pts): Adds +1 more slot for your Friend Bonuses
 
 ## Legend talents (29 leveled)
 - Coral Restoration 2/2: +{% more Daily Coral gained each and every day!
@@ -127,6 +138,7 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Sushi Station Linguistics: You can now speak to the knife found in the map past Glimbo to play the Sushi Station game!<br>Also, }x more Bucks gained from your Sushi!
 - Menagerie Missionary: Unlocks +| more Missions for the Luminous Menagerie, so you can claim more shells and rank up!<br>Also, +{% hourly Lumi Gains
 - Lil' Baby Menagerie: Adds a baby menagerie jellyfish here in town for quick access to the Luminous Menagerie!<br>Also boosts hourly Lumi Gains by }x
+- Glimbo Insider Trading Secrets: +{% Drop Rate TRUE Multi per 100 Glimbo Trades!<br>Total Bonus:^x DR
 - Glimbo BOGO Offer: Some of Glimbo's trades give +| additional LVs! This works retroactively. Also, }x Coin gain
 - Day 'N' Nite: Increases the Max LV of all Day and Night Market upgrades by +{
 - Well Dressed: The first MISC Bonus on your Attire Equipment (i.e. Clothing) gives }x more bonus!
@@ -150,7 +162,10 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Sticker Depot: Unlocks the Sticker mechanic for Farming! Also, boosts Megacrop growth chance by }x
 - Tiny Cogs: Unlocks the Tiny Cog board, and generates a single Tiny Cog per day! Also boosts Flaggy Rate by }x
 - Observationalistic: Gives you +| more Daily Rolls for getting new Observations! Also, +{% Research EXP gain!
+- Optical Monocle: Gives +| Optical Monocles to use for Observations! Also +{% Insight EXP gain, to level up your Observations faster with!
 - Oracular Spectacular: Taking only what you need from it, your Optical Monocles generate +{% more Insight!
+- Game Design 101: Psst... you forgot to give Observation LV a purpose while helping Lava research new content! How about you do... Observations give }x more EXP per LV!
+- Game Design 102: Design problem, why would players level up old Observations? How about... +{% Research EXP per TOTAL Observation LV!<br>Total Bonus:$%
 - Adequate Sized, Actually: All Tiny Cogs you get have a {% chance be 1 Tier higher than they otherwise would've been! Huge, honestly!
 - Takin' Notes: Multiplies Research EXP gain by }x, TRUE multiplier style! So this bonus will never be additive!
 - Powered Down Research: Further increases your Research AFK Gains rate by +{%, in your unending quest for 100%
@@ -163,11 +178,11 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 
 ## Kill-count talents
 - Archlord of the Pirates (Drop Rate and Class EXP): 15704 kills, value 18.71. Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day
-- King of the Remembered (Printer Output): 3766130 kills, value 24.01. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
+- King of the Remembered (Printer Output): 3769026 kills, value 24.01. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
 - Wormhole Emperor (Damage): 784595 kills, value 6.22. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
 
 ## Family bonuses (top level of each class, account-wide)
-- Journeyman 1007; Maestro 1007; Voidwalker 1007; Warrior 1034; Barbarian 1034; Squire 1014; Blood Berserker 1034; Death Bringer 1034; Divine Knight 1014; Royal Guardian 1014; Archer 1052; Bowman 1052; Hunter 1029; Siege Breaker 1052; Wind Walker 1029; Beast Master 1029; Mage 1018; Wizard 1018; Shaman 985; Elemental Sorcerer 1018; Bubonic Conjuror 985; Arcane Cultist 985
+- Journeyman 1035; Maestro 1035; Voidwalker 1035; Warrior 1052; Barbarian 1042; Squire 1052; Blood Berserker 1042; Death Bringer 1042; Divine Knight 1052; Royal Guardian 1052; Archer 1074; Bowman 1052; Hunter 1074; Siege Breaker 1052; Wind Walker 1074; Beast Master 1074; Mage 1022; Wizard 1022; Shaman 1014; Elemental Sorcerer 1022; Bubonic Conjuror 1014; Arcane Cultist 1014
 
 ## Divinity blessings
 - Snehebatu None; Arctis None; Nobisect None; Harriep None; Goharut None; Omniphau None; Purrmep None; Flutterbis None; Kattlekruk None; Bagur None
@@ -176,9 +191,9 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Open: Hitting the Mark, Minecart Maniac, Spike Minigame Master, Minecart Master, Choppin' to the Beat, Two-Time Savior, Seriousleaf-ast!, Golden Fly, Wassup Yo!, Fishing Finesse, Catching Coronation, A Fish Too Far, Threadin' the Needle, Two Desserts!, WAAAAAAAHH!, Fish Aint Biting, Wazzzzam!, Just Passing By, Good Times Roll, Giant Slayer, There Can Be Only 1, Knock on Wood, Sepia Vision, A Most Nice Sale, Kingpin Defeated, Capitalist Win, Matrix Wickermen, Lv. 5 Nothing, I LOVE These Mobs, Hunned Times a Day, Space Party!!!, The True Pirate, The True Emperor, No Krakens? ):, POiNG Champion, Chemical Collector, Perfect Trade Deal, Legendary Flag, Hug from Timmy, That's MY Crown, Legumulucky, Yellow Belt, Penta Defence
 
 ## Cosmetics with stats
-- Hats on rack: 42
-- Capes on vine: 15; missing: Easter Egg Backpack, Giant Rose, Giant Violet, Giant Starflower, Dragonroll Mantlepiece, Beeg Egg, Bladed Rucksack, Lovely Balloon
-- Gallery multi 1.63x
+- Hats on rack: 45
+- Capes on vine: 16; missing: Easter Egg Backpack, Giant Rose, Giant Violet, Giant Starflower, Dragonroll Mantlepiece, Beeg Egg, Bladed Rucksack, Lovely Balloon
+- Gallery multi 1.66x
 - Trophies missing: Ultra Unboxer, Megalodon, Idle Skiller, Master of Nothing, Baller, Nine Dart Finish, Luckiest Lad
 - Nametags missing: Spring Flowers Nametag, Trash Tuna Nametag, Summer Shovel Nametag, 3rd Anniversary IdleOn Nametag, Lovely Day Nametag, Spectacular 4th Year Nametag, 4th Anniversary IdleOn Nametag, Deadbones Nametag, Treasure Nametag, Tome Expert Nametag, Tome Elite Nametag, Tome Pro Nametag, Tome Master Nametag, Reliquarium Nametag, Sweet Chocolate Nametag, Pot of Gold Nametag, Emerald Nametag, 5th Anniversary IdleOn Nametag, Wonderful 5th Year Nametag, Grand Egg Nametag, All That Glitters Nametag, Singed Nametag, Spooky Scary Nametag
 - How to get each missing one (pack vs in-game): source pass pending (wiki).

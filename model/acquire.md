@@ -46,7 +46,7 @@ kind: in-game = obtainable by playing; paid = gem shop/bundle; event = limited-t
 - **Treasure Nametag** [event] 25% Drop Rate, 25% Money · Summer Cooler, Events, Summer Event
 - **Wonderful 5th Year Nametag** [event] 25% Kills in World 7, 55% Class Exp Multi · Events
 
-## Hats (rack) missing (57)
+## Hats (rack) missing (56)
 - **Festive Beast Mask** [in-game] 15% Bonus Money · Lantern Spirit
 - **Funky Hat** [in-game] 1% Afk Gains Multi · River Spirit
 - **Heiress Headdress** [in-game] 5% Masterclass Drops · Mama Troll
@@ -75,7 +75,6 @@ kind: in-game = obtainable by playing; paid = gem shop/bundle; event = limited-t
 - **Goldberry** [event] 10% Drop Rate · Anniversary Box, IdleOn 4th Anniversary
 - **Green Beanie** [paid/event] 3% Drop Rate · Edible Coin, Luckulyte, Gem Shop (Limited)
 - **Halloween Pumpkin (Premium Helmet)** [event]  · Halloween Treat, Halloween Grave
-- **Helper Elf Hat** [event] 2% Divinity Exp · Giftmas Gift, Big Ol Giftmas Box
 - **Hotdog Hero** [paid/event] 5% Skill Efficiency · Summer Cooler, Anniversary Box, Cropfall Basket, Gem Shop
 - **Husky Hat** [event] 2% Class Exp Multi · Giftmas Present, Anniversary Box, IdleOn 5th Anniversary
 - **Ice Cream Sundae** [event] 25% Money · Choco Box

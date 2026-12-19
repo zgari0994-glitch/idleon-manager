@@ -42,7 +42,7 @@
  },
  "Autistocat": {
   "class": "Arcane Cultist",
-  "points": 5,
+  "points": 6,
   "presets": [
    {
     "preset": 1,
@@ -55,8 +55,14 @@
      "Passion Of The Summon",
      "Leaf Thief"
     ],
-    "open": 0,
-    "picks": []
+    "open": 1,
+    "picks": [
+     [
+      "Skill Wiz",
+      "Griffy: skilling output"
+     ]
+    ],
+    "skipped": []
    },
    {
     "preset": 2,
@@ -69,8 +75,14 @@
      "Sizzling Skull",
      "Arcane Skulls"
     ],
-    "open": 0,
-    "picks": []
+    "open": 1,
+    "picks": [
+     [
+      "Arcane Crystals",
+      "Griffy: more arcane monsters"
+     ]
+    ],
+    "skipped": []
    }
   ]
  },
@@ -324,7 +336,7 @@
    {
     "preset": 2,
     "role": "skill",
-    "skill_share": 0.14,
+    "skill_share": 0.13,
     "have": [
      "Smart Efficiency",
      "Leaf Thief",

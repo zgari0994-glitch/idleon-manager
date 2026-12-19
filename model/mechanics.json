@@ -42,13 +42,13 @@
   },
   {
    "name": "Sandy Pot",
-   "effect": "+15 Base All Stats (STR/AGI/WIS/LUK)",
-   "upgraded": false
+   "effect": "+20 Base All Stats (STR/AGI/WIS/LUK)",
+   "upgraded": true
   },
   {
    "name": "Bloque",
-   "effect": "+20% All Skill EXP",
-   "upgraded": false
+   "effect": "+30% All Skill EXP",
+   "upgraded": true
   },
   {
    "name": "Frog",
@@ -117,8 +117,8 @@
   },
   {
    "name": "Cool Bird",
-   "effect": "4x Coins from Mobs",
-   "upgraded": false
+   "effect": "6x Coins from Mobs",
+   "upgraded": true
   },
   {
    "name": "Axolotl",
@@ -152,8 +152,8 @@
   },
   {
    "name": "Whale",
-   "effect": "2x Class EXP gain and 2x All Skill EXP gain",
-   "upgraded": false
+   "effect": "2.5x Class EXP gain and 2.5x All Skill EXP gain",
+   "upgraded": true
   },
   {
    "name": "Chippy",
@@ -251,8 +251,18 @@
    "upgraded": false
   },
   {
+   "name": "Jellofish",
+   "effect": "1.50x Research EXP gain (World 7 feature)",
+   "upgraded": false
+  },
+  {
    "name": "Koi Fish",
    "effect": "100x Gaming Bits gained (World 5 feature)",
+   "upgraded": false
+  },
+  {
+   "name": "Neonscale",
+   "effect": "+1 new Research Shape, shows up after you get Research LV. 20",
    "upgraded": false
   },
   {
@@ -261,8 +271,28 @@
    "upgraded": false
   },
   {
+   "name": "Dreadnaught Captain",
+   "effect": "Glimbo's Swap Meet's prices are 5.00x cheaper (World 7 feature)",
+   "upgraded": false
+  },
+  {
+   "name": "Rift Hivemind",
+   "effect": "+50% Prisma Bubble bonus multi and +5 Prisma Bubbles",
+   "upgraded": false
+  },
+  {
    "name": "Cryosnake",
    "effect": "All Upgrade Vault upgrades are 50% cheaper!",
+   "upgraded": false
+  },
+  {
+   "name": "Clammie",
+   "effect": "+150% Class EXP and Drop Rate",
+   "upgraded": true
+  },
+  {
+   "name": "Baby Troll",
+   "effect": "+100% Class EXP and 1.50x Class EXP Multi",
    "upgraded": false
   },
   {
@@ -276,6 +306,16 @@
    "upgraded": false
   },
   {
+   "name": "Rift Stalker",
+   "effect": "+10 Research PTS, +20% Research AFK Gains, 2x Research EXP Gain, and +1 Magnifier",
+   "upgraded": false
+  },
+  {
+   "name": "Mechanical Mouse",
+   "effect": "2x Construction Build Speed",
+   "upgraded": false
+  },
+  {
    "name": "Crystal Glunko",
    "effect": "1.50x Damage, 1.40x Class EXP, 1.30x Drop Rate, and 1.20x extra Kills",
    "upgraded": false
@@ -284,15 +324,17 @@
    "name": "Armadillo",
    "effect": "+100% additive Crystal Monster Spawn chance",
    "upgraded": false
+  },
+  {
+   "name": "Guppy",
+   "effect": "Guppy got memory of goldfish... Guppy forgot what his bonus is, for now...",
+   "upgraded": false
   }
  ],
  "companions_missing": [
   "Glunko Supreme",
   "Wild Boar",
-  "Jellofish",
-  "Neonscale",
   "Magni Pufferfin",
-  "Dreadnaught Captain",
   "Bubba Supreme",
   "Nutto",
   "Biggie Hours",
@@ -323,7 +365,6 @@
   "Crescent Spud",
   "Rat",
   "Rift Spooker",
-  "Rift Hivemind",
   "Floofie",
   "Sand Castle",
   "Sand Giant",
@@ -343,7 +384,6 @@
   "Soda Can",
   "Gelatinous Cuboid",
   "Choccie",
-  "Clammie",
   "Octodar",
   "Flombeige",
   "Stilted Seeker",
@@ -360,7 +400,6 @@
   "Sprout Spirit",
   "Ricecake",
   "River Spirit",
-  "Baby Troll",
   "Woodlin Spirit",
   "Bamboo Spirit",
   "Lantern Spirit",
@@ -383,11 +422,9 @@
   "Bronze Champion Ram",
   "Silver Champion Ram",
   "Gold Champion Ram",
-  "Rift Stalker",
   "Glimbo",
   "Vanillie",
   "Valenslime",
-  "Mechanical Mouse",
   "Lucky Slug",
   "Potluck",
   "Poppy",
@@ -404,8 +441,7 @@
   "Verminous",
   "Bronze Champion Earl",
   "Silver Champion Earl",
-  "Gold Champion Earl",
-  "Guppy"
+  "Gold Champion Earl"
  ],
  "packs_owned": [
   "Lava Supporter Pack",
@@ -566,13 +602,13 @@
   },
   {
    "name": "4 Star Cardifier",
-   "lv": 10,
+   "lv": 15,
    "max": 100000,
    "section": "Usables"
   },
   {
    "name": "Biggy Arcade Balls",
-   "lv": 3,
+   "lv": 9,
    "max": 100000,
    "section": "Usables"
   },
@@ -584,7 +620,7 @@
   },
   {
    "name": "Legion Commander Hat",
-   "lv": 10,
+   "lv": 20,
    "max": 1,
    "section": "Usables"
   },
@@ -697,6 +733,12 @@
    "section": "Bonuses"
   },
   {
+   "name": "Console Chip",
+   "lv": 7,
+   "max": 7,
+   "section": "Bonuses"
+  },
+  {
    "name": "Mainframe Jewel",
    "lv": 2,
    "max": 2,
@@ -766,6 +808,12 @@
    "name": "Plot Of Land",
    "lv": 12,
    "max": 12,
+   "section": "Bonuses"
+  },
+  {
+   "name": "Pristine Charm",
+   "lv": 2,
+   "max": 2,
    "section": "Bonuses"
   },
   {
@@ -907,6 +955,10 @@
    "effect": "You now earn 1.5x PTS for the Hoops and Darts shops!"
   },
   {
+   "name": "Coolral",
+   "effect": "Boosts daily gain for the Coral Reef in W7 by 1.30x"
+  },
+  {
    "name": "Plain Showcase",
    "effect": "Get +1 more trophy slot for the Gallery in World 7"
   },
@@ -921,6 +973,10 @@
   {
    "name": "Legend Scroll",
    "effect": "Get +2 more Legend Talent PTS for World 7"
+  },
+  {
+   "name": "Golden Registrant",
+   "effect": "Registering for Grand Tournament gives 1000 Gold Balls"
   },
   {
    "name": "Big Clot",
@@ -1008,11 +1064,6 @@
    "effect": "Get +20% higher Meritocracy Bonus in World 7"
   },
   {
-   "name": "Coolral",
-   "cost": "30",
-   "effect": "Boosts daily gain for the Coral Reef in W7 by 1.30x"
-  },
-  {
    "name": "Singed Tome",
    "cost": "125",
    "effect": "Adds a new Drop Rate Multi bonus to the Tome in World 4"
@@ -1066,11 +1117,6 @@
    "name": "Glimbo VIP Pass",
    "cost": "210",
    "effect": "Each Glimbo Trade boosts Vault Max LV by +2 not +1"
-  },
-  {
-   "name": "Golden Registrant",
-   "cost": "15",
-   "effect": "Registering for Grand Tournament gives 1000 Gold Balls"
   },
   {
    "name": "Glass Dice",
@@ -1484,6 +1530,11 @@
    "effect": "Adds a baby menagerie jellyfish here in town for quick access to the Luminous Menagerie!<br>Also boosts hourly Lumi Gains by }x"
   },
   {
+   "name": "Glimbo Insider Trading Secrets",
+   "lv": 1,
+   "effect": "+{% Drop Rate TRUE Multi per 100 Glimbo Trades!<br>Total Bonus:^x DR"
+  },
+  {
    "name": "Glimbo BOGO Offer",
    "lv": 1,
    "effect": "Some of Glimbo's trades give +| additional LVs! This works retroactively. Also, }x Coin gain"
@@ -1590,7 +1641,7 @@
   },
   {
    "name": "Tiny Cogs",
-   "lv": 1,
+   "lv": 2,
    "effect": "Unlocks the Tiny Cog board, and generates a single Tiny Cog per day! Also boosts Flaggy Rate by }x"
   },
   {
@@ -1599,9 +1650,24 @@
    "effect": "Gives you +| more Daily Rolls for getting new Observations! Also, +{% Research EXP gain!"
   },
   {
+   "name": "Optical Monocle",
+   "lv": 3,
+   "effect": "Gives +| Optical Monocles to use for Observations! Also +{% Insight EXP gain, to level up your Observations faster with!"
+  },
+  {
    "name": "Oracular Spectacular",
-   "lv": 1,
+   "lv": 2,
    "effect": "Taking only what you need from it, your Optical Monocles generate +{% more Insight!"
+  },
+  {
+   "name": "Game Design 101",
+   "lv": 3,
+   "effect": "Psst... you forgot to give Observation LV a purpose while helping Lava research new content! How about you do... Observations give }x more EXP per LV!"
+  },
+  {
+   "name": "Game Design 102",
+   "lv": 4,
+   "effect": "Design problem, why would players level up old Observations? How about... +{% Research EXP per TOTAL Observation LV!<br>Total Bonus:$%"
   },
   {
    "name": "Adequate Sized, Actually",
@@ -1652,57 +1718,57 @@
  "family_bonuses": [
   {
    "class": "Journeyman",
-   "level": 1007,
+   "level": 1035,
    "value": null
   },
   {
    "class": "Maestro",
-   "level": 1007,
-   "value": 5.4434137291280145
+   "level": 1035,
+   "value": 5.45750452079566
   },
   {
    "class": "Voidwalker",
-   "level": 1007,
+   "level": 1035,
    "value": null
   },
   {
    "class": "Warrior",
-   "level": 1034,
+   "level": 1052,
    "value": null
   },
   {
    "class": "Barbarian",
-   "level": 1034,
+   "level": 1042,
    "value": null
   },
   {
    "class": "Squire",
-   "level": 1014,
+   "level": 1052,
    "value": null
   },
   {
    "class": "Blood Berserker",
-   "level": 1034,
+   "level": 1042,
    "value": null
   },
   {
    "class": "Death Bringer",
-   "level": 1034,
+   "level": 1042,
    "value": null
   },
   {
    "class": "Divine Knight",
-   "level": 1014,
+   "level": 1052,
    "value": null
   },
   {
    "class": "Royal Guardian",
-   "level": 1014,
-   "value": 5.252225519287834
+   "level": 1052,
+   "value": 5.356935577481138
   },
   {
    "class": "Archer",
-   "level": 1052,
+   "level": 1074,
    "value": null
   },
   {
@@ -1712,7 +1778,7 @@
   },
   {
    "class": "Hunter",
-   "level": 1029,
+   "level": 1074,
    "value": null
   },
   {
@@ -1722,42 +1788,42 @@
   },
   {
    "class": "Wind Walker",
-   "level": 1029,
+   "level": 1074,
    "value": null
   },
   {
    "class": "Beast Master",
-   "level": 1029,
+   "level": 1074,
    "value": null
   },
   {
    "class": "Mage",
-   "level": 1018,
+   "level": 1022,
    "value": null
   },
   {
    "class": "Wizard",
-   "level": 1018,
-   "value": 165
+   "level": 1022,
+   "value": 166
   },
   {
    "class": "Shaman",
-   "level": 985,
-   "value": 1.3621212121212123
+   "level": 1014,
+   "value": 1.3631336405529955
   },
   {
    "class": "Elemental Sorcerer",
-   "level": 1018,
-   "value": 14.611239414934564
+   "level": 1022,
+   "value": 14.627782041442824
   },
   {
    "class": "Bubonic Conjuror",
-   "level": 985,
+   "level": 1014,
    "value": null
   },
   {
    "class": "Arcane Cultist",
-   "level": 985,
+   "level": 1014,
    "value": null
   }
  ],
@@ -1772,8 +1838,8 @@
   {
    "name": "King of the Remembered",
    "type": "Printer Output",
-   "kills": 3766130,
-   "value": 24.00906299508056,
+   "kills": 3769026,
+   "value": 24.010281818972196,
    "how": "Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from"
   },
   {
@@ -1872,8 +1938,8 @@
   "Yellow Belt",
   "Penta Defence"
  ],
- "hats_owned": 42,
- "capes_deposited": 15,
+ "hats_owned": 45,
+ "capes_deposited": 16,
  "capes_missing": [
   "Easter Egg Backpack",
   "Giant Rose",
@@ -1884,7 +1950,7 @@
   "Bladed Rucksack",
   "Lovely Balloon"
  ],
- "gallery_multi": 1.626217162872154,
+ "gallery_multi": 1.656217162872154,
  "gallery_missing": {
   "trophy": [
    "Ultra Unboxer",
