@@ -114,13 +114,12 @@
    "moved_up": 2,
    "jumped": 3,
    "jumped_need": 0,
-   "jumped_top": "Ticles: Glimbo: trade Char Coral for Monster Tax x6",
+   "jumped_top": "Ticles: Glimbo: trade Char Coral for Monster Tax x15",
    "note": null
   }
  ],
  "adapters_todo": [
   "statengine (on demand)",
-  "killroy (run results shape unseen)",
   "cooking yellow points (goal pick = Zack)",
   "ERROR spec dead_dna: KeyError 'pet_upgrades not in upgrades.json yet (runner adds it from the next daily run)'",
   "spec 2 Super Talents where-to-spend",
@@ -140,23 +139,23 @@
      "who": "Global",
      "system": "Refinery",
      "text": "Refinery: what to do with each salt",
-     "why": "no salt runs dry in the next day",
+     "why": "Nullo Salt runs out of Soul4 in 1 min",
      "tier": 0,
      "rank": 0,
      "src": "refinery.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "items": [
-      "Redox Salts: full, rank it up (53 to 54)",
-      "Explosive Salts: full, rank it up (37 to 38)",
-      "Spontaneity Salts: full, rank it up (32 to 33)",
-      "Dioxide Synthesis: full, rank it up (20 to 21)",
-      "Purple Salt: full, rank it up (17 to 18)",
+      "Redox Salts: full, rank it up (54 to 55)",
+      "Explosive Salts: full, rank it up (38 to 39)",
+      "Spontaneity Salts: full, rank it up (33 to 34)",
+      "Dioxide Synthesis: full, rank it up (21 to 22)",
+      "Purple Salt: full, rank it up (18 to 19)",
       "Nullo Salt: let it fill, then rank up",
-      "Crosslink Salt: full, rank it up (4 to 5)"
+      "Crosslink Salt: let it fill, then rank up"
      ],
      "need": 21,
      "serves": "feeds salt lick: salts pay for Salt Lick levels",
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -216,17 +215,18 @@
     {
      "who": "Global",
      "system": "Cooking",
-     "text": "Cooking: 2 things to do",
+     "text": "Cooking: 3 things to do",
      "why": "",
      "tier": 2,
-     "rank": 1,
+     "rank": 0,
      "src": "cooking.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 12,
-     "age_h": 10.8,
+     "age_h": -0.0,
      "items": [
-      "Spend all 70.5K ladles on Woahtermelon (corgan plan: 30% of the way to Lv 98; next 30 days: +90 meal levels from No Meal Left Behind, +0 from kitchens/ladles/jelly; corgan finds nothing worth buying)",
-      "Cooking mastery: set Salty 8 to 5, Sweet 1 to 4 (corgan optimal points: 1.08K to 2.27K mastery/hr (+111%))"
+      "Set No Meal Left Behind to Giga Chip (93 to 96) (corgan floor rotation day 1; next 30 days: +90 meal levels from No Meal Left Behind, +199 from kitchens/ladles/jelly; 199 buys in plan)",
+      "Spend all 13.2K ladles on Octoplop (corgan plan: +139 levels)",
+      "Cooking mastery: set Salty 8 to 5, Sweet 1 to 5 (corgan optimal points: 1.36K to 3.69K mastery/hr (+171%))"
      ]
     },
     {
@@ -258,38 +258,38 @@
     {
      "who": "Global",
      "system": "Clamworks",
-     "text": "Clamworks: buy Lucky Day (18K), Multi-Scalping (12.3K), Pearl Value (90K)",
-     "why": "corgan rank on Tastic (best pearls/hr): Lucky Day +4% pearls/kill, Multi-Scalping +1% pearls/kill, Pearl Value +2% pearls/kill; 1.24M pearls owned",
+     "text": "Clamworks: buy Multi-Scalping (12.3K), Encystation Up (48.4M)",
+     "why": "corgan rank on Tastic (best pearls/hr): Multi-Scalping +1% pearls/kill, Encystation Up +7% pearls/kill; 93.9M pearls owned",
      "tier": 2,
      "rank": 0,
      "src": "clamworks.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Global",
      "system": "Farming",
-     "text": "Farming: spend 313 land rank points (Soil EXP Boost +130, Soil EXP Superboost +106, Soil EXP Megaboost +77)",
-     "why": "corgan rankXp: +43.1% rank XP",
+     "text": "Farming: spend 321 land rank points (Soil EXP Boost +133, Soil EXP Superboost +109, Soil EXP Megaboost +79)",
+     "why": "corgan rankXp: +43.9% rank XP",
      "tier": 2,
      "rank": 0,
      "src": "farming.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Global",
      "system": "Fountain",
-     "text": "Fountain: buy Water Bender to 11, Fountain Filling to 21",
-     "why": "corgan 24h sim, 2 affordable now; bronze 226 -> 291/hr over the day",
+     "text": "Fountain: buy Water Bender to 11",
+     "why": "corgan 24h sim, 1 affordable now; bronze 296 -> 391/hr over the day",
      "tier": 2,
      "rank": 0,
      "src": "fountain.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -299,29 +299,12 @@
      "tier": 2,
      "rank": 0,
      "src": "jar.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": 10.8,
+     "age_h": -0.0,
      "items": [
       "Buy jar type 9 (380M Crimson) (affordable now, 8 of 9 owned)",
       "Make 9 more Opal (to 10) (corgan next-tier pick, ~2 min on all slots, bonus 0 -> 10)"
-     ]
-    },
-    {
-     "who": "Global",
-     "system": "Jelly",
-     "text": "Jelly: 3 things to do",
-     "why": "",
-     "tier": 2,
-     "rank": 1,
-     "src": "jelly.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
-     "need": 0,
-     "age_h": 10.8,
-     "items": [
-      "Buy Another Unlock (4.87B bloodcells) (corgan step 1 for boss 19; 581M bloodcells left after)",
-      "Save for Another Unlock (56B bloodcells) (corgan step 2; 581M free now, ~16.7 days of his projected wait; boss 19 clear ~20 days out)",
-      "Re-lay the board (35 moves) (corgan dps layout +11.41%)"
      ]
     },
     {
@@ -332,9 +315,9 @@
      "tier": 2,
      "rank": 1,
      "src": "opal.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -375,21 +358,21 @@
     {
      "who": "Global",
      "system": "Death Note",
-     "text": "Death Note: 5 of 14 eclipses left, quickest first",
+     "text": "Death Note: 5 of 13 eclipses left, quickest first",
      "why": "corgan's AFK kill credit, not yet checked against a real claim; 4 have no safe AFK map yet",
      "tier": 3,
      "rank": 0,
      "src": "deathnote.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "items": [
-      "Eamsy Earl (W7 Seaweed Street): Cat, 8 min, 21M kills left",
-      "Eggroll (W7 Sushi Perimeter): Cat, 53 min, 122M kills left",
-      "Pufferblob (W7 Puffpuff Overpass): Cat, 1.4h, 231M kills left",
-      "Balloonfish (W7 Balloon Bay): Cat, 2.3h, 582M kills left",
-      "Trench Fish (W7 Deep End of the Koipond): Cat, 4.1h, 605M kills left"
+      "Eamsy Earl (W7 Seaweed Street): Tacular, 18 min, 21M kills left",
+      "Pufferblob (W7 Puffpuff Overpass): Tacular, 3.2h, 231M kills left",
+      "Balloonfish (W7 Balloon Bay): Tacular, 5.3h, 582M kills left",
+      "Trench Fish (W7 Deep End of the Koipond): Tacular, 9.4h, 605M kills left",
+      "Boomy Mine (W7 Minefield): Tacular, 13h, 906M kills left"
      ],
      "need": 23,
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -450,9 +433,9 @@
      "tier": 3,
      "rank": 0,
      "src": "cogs.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -488,6 +471,18 @@
      ],
      "need": 0,
      "age_h": 0.0
+    },
+    {
+     "who": "Global",
+     "system": "Jelly",
+     "text": "Jelly: save for Another Unlock (56B bloodcells)",
+     "why": "corgan step 1; 3.73B free now, ~5.7 days of his projected wait; boss 21 clear ~7 days out",
+     "tier": 3,
+     "rank": 1,
+     "src": "jelly.json",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
+     "need": 0,
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -636,12 +631,12 @@
    ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "354M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
+    "why": "363M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
     "before_claim": [],
     "src": "afk.json",
-    "save_utc": "2026-12-18T15:13:15.454000+00:00",
-    "age_h": 10.8,
+    "save_utc": "2026-12-19T02:00:46.946000+00:00",
+    "age_h": -0.0,
     "good_until": "nothing finishes here, stay parked"
    }
   },
@@ -759,12 +754,12 @@
    ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "2.8B credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
+    "why": "829M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
     "before_claim": [],
     "src": "afk.json",
-    "save_utc": "2026-12-18T15:13:15.454000+00:00",
-    "age_h": 10.8,
+    "save_utc": "2026-12-19T02:00:46.946000+00:00",
+    "age_h": -0.0,
     "good_until": "nothing finishes here, stay parked"
    }
   },
@@ -774,53 +769,53 @@
      "who": "Ticles",
      "system": "Sailing",
      "text": "Sailing: re-send the fleet (corgan's boat/captain/island plan, 20 captain swaps)",
-     "why": "artifact finds x4.8, treasure 219M -> 424M/hr, all to island 16",
+     "why": "artifact finds x2.9, treasure 415M -> 512M/hr, all to island 16",
      "tier": 1,
      "rank": 1,
      "src": "sailing.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
      "goal": "sailing_boats_400_600",
      "goal_from_tier": 3,
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Ticles",
      "system": "Sailing",
-     "text": "Sailing: buy 6 boat upgrades (cheapest first)",
-     "why": "all affordable now across 4 currencies (359B gold bars); loot = more treasure, speed = more trips",
+     "text": "Sailing: buy 4 boat upgrades (cheapest first)",
+     "why": "all affordable now across 3 currencies (51.3B gold bars); loot = more treasure, speed = more trips",
      "tier": 1,
      "rank": 2,
      "src": "sailing.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
      "goal": "sailing_boats_400_600",
      "goal_from_tier": 2,
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Ticles",
      "system": "Glimbo",
-     "text": "Glimbo: trade Char Coral for Monster Tax x6",
-     "why": "220 owned covers 6 trades (next 18)",
+     "text": "Glimbo: trade Char Coral for Monster Tax x15",
+     "why": "220 owned covers 15 trades (next 3)",
      "tier": 2,
      "rank": 0,
      "src": "glimbo.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Ticles",
      "system": "Minehead",
-     "text": "Minehead: buy Base Damage II to 38, Golden Tiles to 2, Big Hit Combos to 8, Mega Damage I to 53, Extra Lives to 2, Grid Expansion to 5, Bettah Numbahs to 42, Base Damage I to 64",
-     "why": "corgan path: avg damage 24K -> 77.7K vs Clownhead 154K HP, win 0.0% -> 2.1%; uses 77.6K of 82.4K",
+     "text": "Minehead: buy Base Damage II to 23, Golden Tiles to 2",
+     "why": "corgan path: avg damage 24.1K -> 31.7K vs Clownhead 154K HP, win 0.0% -> 0.0%; uses 5.33K of 5.44K",
      "tier": 2,
      "rank": 0,
      "src": "minehead.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Ticles",
@@ -855,14 +850,14 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Balloon Bay",
-    "why": "773M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
+    "text": "Park AFK: W7 Coralcave Perimeter",
+    "why": "848M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
     "before_claim": [],
     "src": "afk.json",
-    "save_utc": "2026-12-18T15:13:15.454000+00:00",
-    "age_h": 10.8,
-    "good_until": "good until Balloonfish is eclipsed, about 6.0h"
+    "save_utc": "2026-12-19T02:00:46.946000+00:00",
+    "age_h": -0.0,
+    "good_until": "nothing finishes here, stay parked"
    }
   },
   "Tastic": {
@@ -871,11 +866,11 @@
      "who": "Tastic",
      "system": "Spelunking",
      "text": "Spelunking: dive W7 Bizarrio",
-     "why": "sim avg depth 58 from 1 (record 1), 57 new depths, ~3.12e+24 amber; next: Pebble Cove 41 new depths; stamina full, regen is wasted; stamina refills in ~42h",
+     "why": "sim avg depth 60 from 1 (record 1), 59 new depths, ~1.33e+25 amber; next: Pebble Cove 46 new depths; stamina full, regen is wasted; stamina refills in ~45h",
      "tier": 0,
      "rank": 0,
      "src": "spelunk.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "party": [
       "Zemo",
       "Cat",
@@ -884,7 +879,7 @@
      "need": 54,
      "chain": true,
      "main": true,
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Tastic",
@@ -894,10 +889,10 @@
      "tier": 2,
      "rank": 0,
      "src": "refinery.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 21,
      "serves": "feeds salt lick: salts pay for Salt Lick levels",
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Tastic",
@@ -934,104 +929,113 @@
      "who": "Tastic",
      "system": "Royal Guardian",
      "text": "Royal Guardian: corgan's low-attention plan, 4 check-ins a day",
-     "why": "about 4.49M currency over 24h",
+     "why": "about 8.61M currency over 24h",
      "tier": 3,
      "rank": 0,
      "src": "royal.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "items": [
       "Now: set the layout (list below)",
-      "3h later: collect, change 11 outposts",
-      "12h later: collect, change 25 outposts",
+      "3h later: collect, change 12 outposts",
+      "12h later: collect, change 32 outposts",
       "24h later: collect",
       "Level-up points: put them in Expanded Barracks at every outpost (most collection per point)"
      ],
      "more": [
-      "Now, Spore Meadows: 3 Workers, connect to resource node 7",
-      "Now, Froggy Fields: 2 Workers, connect to resource node 7",
+      "Now, Spore Meadows: 3 Workers",
+      "Now, Froggy Fields: 3 Workers",
       "Now, Tunnels Entrance: 3 Guards, connect to resource node 1",
-      "Now, Freefall Caverns: 3 Workers, connect to resource node 1",
+      "Now, Freefall Caverns: 3 Workers",
       "Now, The Ol' Straightaway: 2 Guards, 1 Worker, connect to resource node 1",
       "Now, Echoing Egress: 2 Guards, 1 Worker, connect to resource node 1",
-      "Now, Slip Slidy Ledges: 2 Workers, connect to resource node 2",
-      "Now, The Base Of The Bark: 1 Worker, connect to resource node 15",
-      "Now, Valley Of The Beans: 3 Workers, connect to resource node 7",
-      "Now, Rats Nest: 1 Guard, 2 Workers, connect to resource node 7",
-      "Now, Jungle Perimeter: 2 Workers, connect to resource node 7",
-      "Now, Birch Enclave: 2 Workers, connect to resource node 15",
-      "Now, Hollowed Trunk: 1 Worker, connect to resource node 15",
-      "Now, Winding Willows: 3 Guards, connect to resource node 15",
+      "Now, Slip Slidy Ledges: 2 Workers",
+      "Now, The Base Of The Bark: 1 Worker",
+      "Now, Valley Of The Beans: 3 Workers",
+      "Now, Rats Nest: 1 Guard, 2 Workers, connect to resource node 15",
+      "Now, Jungle Perimeter: 1 Worker, connect to resource node 15",
+      "Now, Birch Enclave: 2 Workers",
+      "Now, Hollowed Trunk: 1 Worker",
+      "Now, Winding Willows: 3 Guards, connect to resource node 9",
       "Now, Vegetable Patch: 2 Workers, connect to resource node 9",
-      "Now, Forest Outskirts: 3 Workers, connect to resource node 7",
-      "Now, Encroaching Forest Villas: 2 Workers, connect to resource node 9",
-      "Now, Tucked Away: 1 Worker, connect to resource node 9",
+      "Now, Forest Outskirts: 3 Workers, connect to resource node 9",
+      "Now, Encroaching Forest Villas: 2 Workers",
+      "Now, Tucked Away: 1 Worker",
       "Now, The Roots: 2 Traders",
       "Now, Where the Branches End: 3 Guards, connect to resource node 15",
       "Now, Motherlode Pit: 1 Guard, 2 Workers, connect to resource node 1",
-      "Now, Grand Owl Perch: 2 Workers, connect to resource node 15",
-      "Now, Jar Bridge: 2 Workers, connect to resource node 25",
-      "Now, The Mimic Hole: 1 Guard, 1 Worker, connect to resource node 25",
-      "Now, Dessert Dunes: 1 Guard, connect to resource node 27",
-      "Now, Salty Shores: 1 Worker, connect to resource node 20",
-      "Now, The Grandioso Canyon: 2 Workers, connect to resource node 31",
-      "Now, Shifty Sandbox: 1 Guard, 1 Worker, connect to resource node 31",
-      "Now, Pincer Plateau: 1 Guard, 1 Worker, connect to resource node 28",
+      "Now, Grand Owl Perch: 2 Workers",
+      "Now, Jar Bridge: 1 Guard, 1 Worker, connect to resource node 28",
+      "Now, The Mimic Hole: 2 Workers",
+      "Now, Dessert Dunes: 1 Worker",
+      "Now, Salty Shores: 1 Worker, connect to resource node 22",
+      "Now, Faraway Piers: connect to resource node 22",
+      "Now, The Grandioso Canyon: 2 Workers",
+      "Now, Shifty Sandbox: 1 Guard, 1 Worker",
+      "Now, Pincer Plateau: 1 Guard, 1 Worker",
       "Now, Slamabam Straightaway: 1 Worker",
       "Now, Deepwater Docks: 2 Workers",
       "Now, The Ring: 2 Workers",
       "Now, Up Up Down Down: 1 Worker",
       "Now, Sands of Time: 1 Worker",
-      "Now, The Oasis: 1 Worker, connect to resource node 25",
-      "3h later, Spore Meadows: connect to resource node 15",
-      "3h later, Froggy Fields: 2 Guards, connect to resource node 15",
-      "3h later, Slip Slidy Ledges: 1 Worker, connect to resource node 1",
-      "3h later, Valley Of The Beans: 1 Guard, connect to resource node 15",
-      "3h later, Rats Nest: connect to resource node 15",
-      "3h later, Jungle Perimeter: 1 Guard, connect to resource node 15",
-      "3h later, Vegetable Patch: 1 Guard, connect to resource node 15",
-      "3h later, Forest Outskirts: connect to resource node 9",
-      "3h later, Jar Bridge: 2 Guards, connect to resource node 27",
-      "3h later, The Mimic Hole: 1 Worker, connect to resource node 27",
-      "3h later, The Oasis: 1 Guard, connect to resource node 28",
-      "12h later, Spore Meadows: 3 Traders",
-      "12h later, Froggy Fields: 2 Traders",
-      "12h later, Tunnels Entrance: 3 Traders",
-      "12h later, Freefall Caverns: 3 Traders",
-      "12h later, The Ol' Straightaway: 3 Traders",
-      "12h later, Echoing Egress: 3 Traders",
-      "12h later, Slip Slidy Ledges: 3 Traders",
-      "12h later, The Base Of The Bark: 3 Traders",
-      "12h later, Valley Of The Beans: 3 Traders",
-      "12h later, Rats Nest: 3 Traders",
-      "12h later, Jungle Perimeter: 3 Traders",
-      "12h later, Birch Enclave: 3 Traders",
-      "12h later, Hollowed Trunk: 3 Traders",
-      "12h later, Winding Willows: 3 Traders",
-      "12h later, Vegetable Patch: 3 Traders",
-      "12h later, Forest Outskirts: 3 Traders",
-      "12h later, Encroaching Forest Villas: 3 Traders",
-      "12h later, Tucked Away: 3 Traders",
-      "12h later, Where the Branches End: 3 Traders",
-      "12h later, Motherlode Pit: 3 Traders",
-      "12h later, Grand Owl Perch: 3 Traders",
-      "12h later, Jar Bridge: 1 Worker, connect to resource node 28",
-      "12h later, The Mimic Hole: 2 Traders",
-      "12h later, Dessert Dunes: 1 Trader",
-      "12h later, Salty Shores: connect to resource node 22"
+      "Now, The Oasis: 1 Guard, connect to resource node 27",
+      "3h later, Spore Meadows: 3 Guards, connect to resource node 9",
+      "3h later, Froggy Fields: 3 Guards, connect to resource node 9",
+      "3h later, The Base Of The Bark: 3 Traders",
+      "3h later, Valley Of The Beans: 2 Guards, connect to resource node 9",
+      "3h later, Rats Nest: 3 Traders",
+      "3h later, Jungle Perimeter: connect to resource node 9",
+      "3h later, Birch Enclave: 3 Guards, connect to resource node 9",
+      "3h later, Hollowed Trunk: 3 Traders",
+      "3h later, Where the Branches End: 3 Traders",
+      "3h later, Grand Owl Perch: 3 Traders",
+      "3h later, Dessert Dunes: 1 Guard, connect to resource node 31",
+      "3h later, The Oasis: 1 Worker, connect to resource node 28",
+      "12h later, Spore Meadows: 3 Workers, connect to resource node 7",
+      "12h later, Froggy Fields: 3 Workers, connect to resource node 7",
+      "12h later, Tunnels Entrance: 3 Workers, connect to resource node 5",
+      "12h later, Freefall Caverns: 1 Guard, connect to resource node 5",
+      "12h later, The Ol' Straightaway: 2 Workers, connect to resource node 5",
+      "12h later, Echoing Egress: 2 Workers, connect to resource node 5",
+      "12h later, Slip Slidy Ledges: connect to resource node 2",
+      "12h later, The Base Of The Bark: 1 Guard, 2 Workers, connect to resource node 11",
+      "12h later, Valley Of The Beans: 2 Workers, connect to resource node 7",
+      "12h later, Rats Nest: 1 Guard, 2 Workers, connect to resource node 8",
+      "12h later, Jungle Perimeter: 2 Workers, connect to resource node 10",
+      "12h later, Birch Enclave: 3 Workers, connect to resource node 15",
+      "12h later, Hollowed Trunk: 3 Workers, connect to resource node 13",
+      "12h later, Winding Willows: 3 Workers, connect to resource node 10",
+      "12h later, Vegetable Patch: 2 Guards, connect to resource node 8",
+      "12h later, Forest Outskirts: 2 Guards, connect to resource node 8",
+      "12h later, Encroaching Forest Villas: connect to resource node 8",
+      "12h later, Tucked Away: 1 Guard, connect to resource node 8",
+      "12h later, The Roots: 3 Workers, connect to resource node 11",
+      "12h later, Where the Branches End: 3 Workers, connect to resource node 13",
+      "12h later, Motherlode Pit: 1 Worker, connect to resource node 5",
+      "12h later, Grand Owl Perch: 3 Workers",
+      "12h later, Jar Bridge: 1 Worker, connect to resource node 26",
+      "12h later, The Mimic Hole: connect to resource node 26",
+      "12h later, Dessert Dunes: 2 Workers, connect to resource node 29",
+      "12h later, Salty Shores: connect to resource node 20",
+      "12h later, Faraway Piers: connect to resource node 20",
+      "12h later, Pincer Plateau: 1 Worker, connect to resource node 30",
+      "12h later, Deepwater Docks: connect to resource node 23",
+      "12h later, The Ring: connect to resource node 30",
+      "12h later, Up Up Down Down: 1 Guard, connect to resource node 31",
+      "12h later, The Oasis: 1 Worker, connect to resource node 25"
      ],
      "more_title": "Every layout change, outpost by outpost",
      "need": 0,
-     "age_h": 10.8
+     "age_h": -0.0
     }
    ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "209M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
+    "why": "214M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
     "before_claim": [],
     "src": "afk.json",
-    "save_utc": "2026-12-18T15:13:15.454000+00:00",
-    "age_h": 10.8,
+    "save_utc": "2026-12-19T02:00:46.946000+00:00",
+    "age_h": -0.0,
     "good_until": "nothing finishes here, stay parked"
    }
   },
@@ -1040,15 +1044,15 @@
     {
      "who": "Bish",
      "system": "Worship",
-     "text": "Worship: run corgan's 'Beam mutation: wall:5:4' plan on Glublin - Forest Outskirts",
-     "why": "souls 2.64M -> 2.9M/hr (+10%), best wave 197.5",
+     "text": "Worship: run corgan's 'Glublin 230 hold + boss DPS' plan on Glublin - Forest Outskirts",
+     "why": "souls 34.4M -> 36.7M/hr (+7%), best wave 195",
      "tier": 2,
      "rank": 0,
      "src": "worship.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 21,
      "serves": "gates breeding: Menagerie rank 6 -> 7 needs 3 shells",
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Bish",
@@ -1234,21 +1238,21 @@
      "who": "Bish",
      "system": "God Rank",
      "text": "God Rank: make offering 1 for rank 7, 4.71B points a try at 1%",
-     "why": "a sure rank costs 471B; you have 54.2B above corgan's spiral reserve (395B kept); rank up = +3.3% class factor",
+     "why": "a sure rank costs 471B; you have 54.6B above corgan's spiral reserve (395B kept); rank up = +3.3% class factor",
      "tier": 2,
      "rank": 0,
      "src": "coralkid.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "spend": {
       "res": "Divinity points",
       "cost": 4710760000.0,
-      "have": 54236000000.0,
+      "have": 54644000000.0,
       "gain": 3.33,
       "n": 0,
       "order": 1
      },
      "need": 0,
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Bish",
@@ -1266,21 +1270,21 @@
      "who": "Bish",
      "system": "Coral Kid",
      "text": "Coral Kid: buy Class EXP 5 -> 6",
-     "why": "+3.2% claim; costs 580M points, you have 54.2B above the spiral reserve",
+     "why": "+3.2% claim; costs 580M points, you have 54.6B above the spiral reserve",
      "tier": 3,
      "rank": 0,
      "src": "coralkid.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "spend": {
       "res": "Divinity points",
       "cost": 579784000.0,
-      "have": 54236000000.0,
+      "have": 54644000000.0,
       "gain": 3.16,
       "n": 0,
       "order": 0
      },
      "need": 0,
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Bish",
@@ -1304,12 +1308,12 @@
    ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "208M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
+    "why": "1.2B credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
     "before_claim": [],
     "src": "afk.json",
-    "save_utc": "2026-12-18T15:13:15.454000+00:00",
-    "age_h": 10.8,
+    "save_utc": "2026-12-19T02:00:46.946000+00:00",
+    "age_h": -0.0,
     "good_until": "nothing finishes here, stay parked"
    }
   },
@@ -1323,9 +1327,9 @@
      "tier": 1,
      "rank": 0,
      "src": "traps.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
@@ -1359,9 +1363,9 @@
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
@@ -1371,33 +1375,33 @@
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
      "system": "Traps",
-     "text": "Put 16 traps on Mousey (40h) for Bubonic Burp 12 -> 13",
-     "why": "needs 886M more, one 40h box of 16 covers it",
+     "text": "Put 2 traps on Mousey (40h) for Bubonic Burp 12 -> 13",
+     "why": "needs 886M more, one 40h box of 2 covers it",
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
      "system": "Traps",
      "text": "Totle: switch EXP-only traps to critter traps",
-     "why": "trapping 115 is past Royal Traps (48), EXP traps add no critters",
+     "why": "trapping 118 is past Royal Traps (48), EXP traps add no critters",
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
@@ -1497,9 +1501,9 @@
      "tier": 3,
      "rank": 0,
      "src": "traps.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
@@ -1509,9 +1513,9 @@
      "tier": 3,
      "rank": 0,
      "src": "traps.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
@@ -1521,38 +1525,24 @@
      "tier": 3,
      "rank": 0,
      "src": "traps.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": 10.8
+     "age_h": -0.0
     }
    ],
    "park": {
     "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "213M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
+    "why": "1.21B credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
     "before_claim": [],
     "src": "afk.json",
-    "save_utc": "2026-12-18T15:13:15.454000+00:00",
-    "age_h": 10.8,
+    "save_utc": "2026-12-19T02:00:46.946000+00:00",
+    "age_h": -0.0,
     "good_until": "nothing finishes here, stay parked"
    }
   },
   "Totle": {
    "actions": [
-    {
-     "who": "Totle",
-     "system": "Research",
-     "text": "Research: spend 2 grid points (2 steps)",
-     "why": "corgan grid order; level 53, 673K -> 870K exp/hr",
-     "tier": 2,
-     "rank": 0,
-     "src": "research.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
-     "need": 54,
-     "serves": "gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)",
-     "chain": true,
-     "age_h": 10.8
-    },
     {
      "who": "Totle",
      "system": "Super Talents",
@@ -1564,20 +1554,6 @@
      "save_utc": "2026-12-19T02:00:00+00:00",
      "need": 0,
      "age_h": 0.0
-    },
-    {
-     "who": "Totle",
-     "system": "Research",
-     "text": "Research: move 3 shapes/lenses",
-     "why": "corgan +29.4% research exp/hr; level 53, 673K -> 870K exp/hr; next level in ~14.9h",
-     "tier": 3,
-     "rank": 1,
-     "src": "research.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
-     "need": 54,
-     "serves": "gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)",
-     "chain": true,
-     "age_h": 10.8
     },
     {
      "who": "Totle",
@@ -1600,14 +1576,14 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "204M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
+    "text": "Park AFK: W7 Balloon Bay",
+    "why": "681M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
     "before_claim": [],
     "src": "afk.json",
-    "save_utc": "2026-12-18T15:13:15.454000+00:00",
-    "age_h": 10.8,
-    "good_until": "nothing finishes here, stay parked"
+    "save_utc": "2026-12-19T02:00:46.946000+00:00",
+    "age_h": -0.0,
+    "good_until": "good until Balloonfish is eclipsed, about 6.8h"
    }
   },
   "Matic": {
@@ -1620,10 +1596,10 @@
      "tier": 2,
      "rank": 0,
      "src": "refinery.json",
-     "save_utc": "2026-12-18T15:13:15.454000+00:00",
+     "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 21,
      "serves": "feeds salt lick: salts pay for Salt Lick levels",
-     "age_h": 10.8
+     "age_h": -0.0
     },
     {
      "who": "Matic",
@@ -1658,14 +1634,14 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "201M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
+    "text": "Park AFK: W7 Balloon Bay",
+    "why": "752M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
     "before_claim": [],
     "src": "afk.json",
-    "save_utc": "2026-12-18T15:13:15.454000+00:00",
-    "age_h": 10.8,
-    "good_until": "nothing finishes here, stay parked"
+    "save_utc": "2026-12-19T02:00:46.946000+00:00",
+    "age_h": -0.0,
+    "good_until": "good until Balloonfish is eclipsed, about 6.2h"
    }
   },
   "Naut": {
@@ -1704,13 +1680,13 @@
    ],
    "park": {
     "text": "Park AFK: W7 Balloon Bay",
-    "why": "145M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
+    "why": "744M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
     "before_claim": [],
     "src": "afk.json",
-    "save_utc": "2026-12-18T15:13:15.454000+00:00",
-    "age_h": 10.8,
-    "good_until": "good until Balloonfish is eclipsed, about 32h"
+    "save_utc": "2026-12-19T02:00:46.946000+00:00",
+    "age_h": -0.0,
+    "good_until": "good until Balloonfish is eclipsed, about 6.3h"
    }
   },
   "Topher": {
@@ -1760,14 +1736,14 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "224M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
+    "text": "Park AFK: W7 Balloon Bay",
+    "why": "868M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
     "before_claim": [],
     "src": "afk.json",
-    "save_utc": "2026-12-18T15:13:15.454000+00:00",
-    "age_h": 10.8,
-    "good_until": "nothing finishes here, stay parked"
+    "save_utc": "2026-12-19T02:00:46.946000+00:00",
+    "age_h": -0.0,
+    "good_until": "good until Balloonfish is eclipsed, about 5.4h"
    }
   },
   "Tachio": {
@@ -1816,13 +1792,13 @@
    ],
    "park": {
     "text": "Park AFK: W7 Balloon Bay",
-    "why": "299M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
+    "why": "324M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
     "before_claim": [],
     "src": "afk.json",
-    "save_utc": "2026-12-18T15:13:15.454000+00:00",
-    "age_h": 10.8,
-    "good_until": "good until Balloonfish is eclipsed, about 16h"
+    "save_utc": "2026-12-19T02:00:46.946000+00:00",
+    "age_h": -0.0,
+    "good_until": "good until Balloonfish is eclipsed, about 14h"
    }
   }
  },
