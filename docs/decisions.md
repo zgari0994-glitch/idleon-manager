@@ -485,3 +485,6 @@ model/obols.py built (see queue.md handoff T220). Sourced: wiki pick odds, range
 
 ## T223 (2026-12-19) queue 30 (d)
 brain.py adapt_obols: obols.py card_lines per character (Family -> Global), Slab missing lines -> Global T3, Glacial Guild from events.py T2 on Global only while ObolKnight missing (next one as the line, next 4 as items). obols.py NICK replaced by score.NICK (Autisbish/Autismatic/Autisnaut typos skipped 3 boards). Gains still raw roll gaps; % gain + 0.1% bar = 30 (e).
+
+## T224 (2026-12-19) queue 30 e half
+SLAB_SOURCE: all 8 Hyper obols sourced from idleon.wiki Obols Hyper table. Circles (Lucky Rolls 4% DR, Stragiwisluk 2% all stats, Supa Damagio 3% dmg, Destruction 2% MK/tier) = Hyper Obol Stack; Lucky Rolls also Gem Shop Limited Specials random Hyper. Squares (Rare Drops 10% DR, All Statisticals 5% all stats, Mega Damagio 12% dmg, Decimation 6% MK/tier) = Hyper Obol Stack Square Edition. Stack contents not listed on the wiki. % gain for retool lines needs a runner adapter (manager has no descriptor scorer).

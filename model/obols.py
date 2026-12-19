@@ -113,6 +113,10 @@ SLAB_SOURCE = {
     'ObolFrog': 'Grandfrogger',
     'ObolKnight': 'Ice Guard (Glacial Guard world event; Griffy: 1 in 60)',
     'ObolHyperB0': 'Hyper Obol Stack Square Edition', 'ObolHyperB2': 'Hyper Obol Stack Square Edition',
+    # T224: rest of the Hyper set, idleon.wiki Obols Hyper table (Source column)
+    'ObolHyperB1': 'Hyper Obol Stack Square Edition', 'ObolHyperB3': 'Hyper Obol Stack Square Edition',
+    'ObolHyper0': 'Hyper Obol Stack, or Gem Shop Limited Specials (Random Hyper Obol)',
+    'ObolHyper1': 'Hyper Obol Stack', 'ObolHyper2': 'Hyper Obol Stack', 'ObolHyper3': 'Hyper Obol Stack',
 }
 SLAB_SOURCED_CHAIN = {'ObolPlatinumMining', 'ObolPlatinumCard', 'ObolPlatinumWorship', 'ObolPinkMining',
                       'ObolPinkFishing', 'ObolPinkCatching', 'ObolPinkCard', 'ObolGoldPop'}
