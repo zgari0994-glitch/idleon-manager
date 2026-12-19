@@ -479,3 +479,6 @@ Upgrade (combine 2 identical): success B 1/4, S 1/5, G 1/6, P 1/7, Dementia 1/8;
 Retool: two independent rolls, same stat replaces. STR/AGI/WIS 20% (circle/square) / 18.2% (hex/sparkle); LUK 13.3/12.1; WP 0/9.09 range -1..+1; misc 26.7% one bonus or 13.3% each of two, range -1..+1; base stat range -1..+(1+tier), tier Bronze 0 .. Hyper 5.
 Hyper: Decimation (square, 6% multikill/tier) from Hyper Obol Stack Square Edition; Destruction (circle, 2%/tier) from Hyper Obol Stack.
 Not yet sourced: retool fragment cost, Slab, Glacial Guard (wiki offset 100000).
+
+## T220 2026-12-19: queue 30 (a) obol retool/upgrade calc
+model/obols.py built (see queue.md handoff T220). Sourced: wiki pick odds, ranges, upgrade success (T219). My read: uniform value spread, hex/sparkle misc remainder, LUK as best stat for drop-rate obols, Bronze->Silver only shape-keeping upgrade. Save 20261219T0200: Zemo/Cat/Ticles boards un-rerolled. Pending: % value + 0.1% bar via stat descriptors, card wiring, Slab, Glacial Guard.
