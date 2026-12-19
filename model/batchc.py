@@ -1,4 +1,5 @@
 """Batch C planners (Zack 2026-11-19). Each system: build_<x>() + lines_<x>(o). Thin wrapper modules (emperor.py, islands.py ...) register in plan.py."""
+import math
 import re
 from tbhelp import tb, ar_items, n, save
 G = lambda t, k: (re.search(re.escape(k) + r'\n([^\n]+)', t) or [None, None])[1]
@@ -38,14 +39,26 @@ def lines_emperor(o):
 
 def build_islands():
     I = _D().system('islands')
+    cr = next((x for x in I.get('list') or [] if x.get('name') == 'Crystal' and x.get('unlocked')), None)
     return save('islands', {'Bottles': f"{I['bottles']:,.0f}", 'Unclaimed trash days': I.get('numberOfDaysAfk'), 'Garbage to collect': str(I.get('trashPerDaysAfk') or 0),
-                            'Garbage': None, 'Mobs waiting': '0', 'Shimmer': I.get('allShimmerBonus'), 'crystal_days': None})
+                            'Garbage': None, 'Mobs waiting': str(cr['mobsWaiting']) if cr else '0', 'Shimmer': I.get('allShimmerBonus'),
+                            'crystal_days': cr['unclaimedDays'] if cr else None, 'crystal_max_days': cr.get('maxDays') if cr else None})
+
+
+def crystal_mobs(days, cap=14):
+    # Toolbox parsers/world-2/islands.ts getCrystalIslandMobs (T217, queue 69): 1 + 2/day under the cap, sqrt(16 x days) at it
+    if days <= 0: return 0
+    return math.ceil(1 + 2 * days if days < cap else (16 * days) ** 0.5)
 
 
 def lines_islands(o):
     d = []
     if o['Garbage to collect'] and o['Garbage to collect'] != '0': d.append(f"collect {o['Garbage to collect']} garbage")
-    if o['Mobs waiting'] and o['Mobs waiting'] != '0': d.append(f"fight the {o['Mobs waiting']} crystal mobs (they drop candy)")
+    cd, cap = o.get('crystal_days'), o.get('crystal_max_days') or 14
+    if cd is not None and cd == cap - 1:
+        d.append(f"enter Crystal Island today for {crystal_mobs(cd, cap)} candy mobs (at {cap} days it caps and drops to {crystal_mobs(cap, cap)})")
+    elif cd is not None and cd >= cap:
+        d.append(f"enter Crystal Island: capped, only {o['Mobs waiting']} mobs now, entering restarts the count ({cap - 1} days = {crystal_mobs(cap - 1, cap)})")
     return [f"TOP: Islands: {' and '.join(d)}."] if d else []
 
 
