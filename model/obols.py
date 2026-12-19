@@ -105,6 +105,82 @@ def check(o, where, D_storage):
     return row
 
 
+# Slab (queue 30 b, T221). Upgrade chain = wiki Source column naming the previous tier
+# (e.g. Platinum Obol of Dwarven Delving <- Golden Obol of Diligent Digging). idleon.wiki Obols, T221.
+SLAB_SOURCE = {
+    'ObolPlatinumMining': 'Marvelous Obol Stack', 'ObolPlatinumCard': 'Marvelous Obol Stack',
+    'ObolPlatinumWorship': None,  # upgrade only
+    'ObolPinkMining': 'Marvelous Obol Stack', 'ObolPinkFishing': 'Marvelous Obol Stack',
+    'ObolPinkCatching': 'Marvelous Obol Stack', 'ObolPinkCard': 'Marvelous Obol Stack',
+    'ObolKnight': 'Ice Guard (Glacial Guard world event; Griffy: 1 in 60)',
+    'ObolHyperB0': 'Hyper Obol Stack Square Edition', 'ObolHyperB2': 'Hyper Obol Stack Square Edition',
+}
+SLAB_SOURCED_CHAIN = {'ObolPlatinumMining', 'ObolPlatinumCard', 'ObolPlatinumWorship', 'ObolPinkMining',
+                      'ObolPinkFishing', 'ObolPinkCatching', 'ObolPinkCard'}
+ORDER = ['Bronze', 'Silver', 'Gold', 'Platinum', 'Pink']
+
+
+def _prev(raw):
+    m = re.match(r'Obol(Bronze|Silver|Gold|Platinum|Pink)(.+)$', raw)
+    if not m or m.group(1) == 'Bronze':
+        return None
+    return f"Obol{ORDER[ORDER.index(m.group(1)) - 1]}{m.group(2)}"
+
+
+def slab(D, storage):
+    """Missing Slab obols -> how to make or get each. Storage only (board copies are in use, my read)."""
+    items = [x for x in D.get('account.looty').get('slabItems') or [] if x.get('rawName', '').startswith('Obol')]
+    got = {x['rawName'] for x in items if x.get('obtained')}
+    out = []
+    for x in items:
+        raw = x['rawName']
+        if raw in got:
+            continue
+        row = {'raw': raw, 'name': x.get('name', raw).replace('_', ' '), 'source': SLAB_SOURCE.get(raw),
+               'chain': None}
+        p = _prev(raw)
+        if p:
+            # walk down the chain to the first tier with 2 copies (2 identical obols per upgrade, sourced)
+            steps, cur = [], raw
+            while cur:
+                pv = _prev(cur)
+                if not pv:
+                    break
+                n = storage.count(pv)
+                steps.append({'from': pv, 'copies': n, 'success': UPGRADE_OK[TIERS[re.match(r'Obol(\w+?)(?=[A-Z0-9])', pv).group(1)]]})
+                if n >= 2 or pv in got and n:
+                    break
+                cur = pv
+            row['chain'] = {'steps': steps, 'sourced': raw in SLAB_SOURCED_CHAIN}
+        out.append(row)
+    return {'total': len(items), 'obtained': len(got & {x['rawName'] for x in items}), 'missing': out}
+
+
+def _nice(raw):
+    m = re.match(r'Obol(Bronze|Silver|Gold|Platinum|Pink)(.+)$', raw)
+    return f"{TIER_NAME[TIERS[m.group(1)]]} {m.group(2)}" if m else raw
+
+
+def slab_lines(s):
+    if not s['missing']:
+        return []
+    out = [f"Slab obols {s['obtained']} of {s['total']}"]
+    for r in s['missing']:
+        tag = '' if (r['chain'] or {}).get('sourced', True) else ' (chain = my read)'
+        st = (r['chain'] or {}).get('steps') or []
+        if st and st[0]['copies'] >= 2:
+            out.append(f"Upgrade 2 {_nice(st[0]['from'])} into {_nice(r['raw'])}: {st[0]['copies']} in storage, "
+                       f"{round(st[0]['success'] * 100)}% per try{tag}")
+        elif st:
+            base = next((s_ for s_ in reversed(st) if s_['copies']), None)
+            have = f"{base['copies']} {_nice(base['from'])} in storage" if base else "none in storage"
+            src = f"; or from {r['source']}" if r['source'] else ''
+            out.append(f"{_nice(r['raw'])}: needs 2 {_nice(st[0]['from'])} ({have}){src}{tag}")
+        else:
+            out.append(f"{r['name']}: from {r['source']}" if r['source'] else f"{r['name']}: source not checked yet")
+    return out
+
+
 def build(D=None):
     D = D or load()
     storage = [x for tab in D.get('account.obols.inventory') for x in tab
@@ -118,7 +194,7 @@ def build(D=None):
         rows += [check(o, nick, storage) for o in board if o.get('rawName', '').startswith('Obol')]
     rows += [check(o, 'Family', storage) for o in D.get('account.obols.list')
              if o.get('rawName', '').startswith('Obol')]
-    return {'save': D.stamp, 'age_hours': D.age_hours, 'rows': rows}
+    return {'save': D.stamp, 'age_hours': D.age_hours, 'rows': rows, 'slab': slab(D, storage)}
 
 
 def card_lines(res, who):
@@ -152,3 +228,6 @@ if __name__ == '__main__':
         print(f"\n## {w} ({n} obols, {len(ls)} lines)")
         for line in ls:
             print(' -', line)
+    print('\n## Slab (Global)')
+    for line in slab_lines(res['slab']):
+        print(' -', line)
