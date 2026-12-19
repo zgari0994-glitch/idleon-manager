@@ -8,10 +8,16 @@ cd "$(dirname "$0")/.."
 OUT=$(mktemp -d)
 cp accounts/brother/dashboard/index.html accounts/brother/site/upload.html accounts/brother/site/zack.html \
    accounts/brother/site/manifest.webmanifest accounts/brother/site/manifest-new.webmanifest accounts/brother/site/icon-*.png accounts/brother/site/status-banner.js "$OUT/"
-[ -f plans/checklist.html ] && cp plans/checklist.html "$OUT/cards.html" || echo "::warning::no plans/checklist.html yet"
-[ -f plans/cards_new.html ] && cp plans/cards_new.html "$OUT/cards-new.html" || echo "::warning::no plans/cards_new.html yet"   # queue 61 new cards
+# T229 swap (A: Zack "Swap"): new cards are cards.html; cards-new.html stays as a copy so old shortcuts work; old checklist kept as cards-old.html.
+[ -f plans/checklist.html ] && cp plans/checklist.html "$OUT/cards-old.html" || echo "::warning::no plans/checklist.html yet"
+if [ -f plans/cards_new.html ]; then
+  cp plans/cards_new.html "$OUT/cards.html"; cp plans/cards_new.html "$OUT/cards-new.html"
+else
+  echo "::warning::new cards failed this pull; cards.html falls back to the old checklist"
+  [ -f plans/checklist.html ] && sed '0,/<body[^>]*>/s//&<div style="background:#600;color:#fff;padding:10px;font:15px sans-serif"><b>New cards failed this pull.<\/b> Showing the old cards.<\/div>/' plans/checklist.html > "$OUT/cards.html"
+fi
 # queue 91 (T228): red failure banner on Zack's pages (reads status from the public repo, so it works even if a pull failed)
-for f in cards.html cards-new.html zack.html; do [ -f "$OUT/$f" ] && sed -i '0,/<body[^>]*>/s//&<script src="status-banner.js"><\/script>/' "$OUT/$f" || true; done
+for f in cards.html cards-new.html cards-old.html zack.html; do [ -f "$OUT/$f" ] && sed -i '0,/<body[^>]*>/s//&<script src="status-banner.js"><\/script>/' "$OUT/$f" || true; done
 cd accounts/brother/site   # wrangler picks up ./functions (the upload endpoints) from here
 npx -y wrangler@4 pages project create idleon-brother --production-branch main 2>/dev/null || true
 echo "$UPLOAD_PASSCODE" | npx -y wrangler@4 pages secret put UPLOAD_PASSCODE --project-name idleon-brother >/dev/null
