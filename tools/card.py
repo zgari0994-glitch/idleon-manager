@@ -1,27 +1,27 @@
-"""One character's card from the latest checklist, plus the account goal. Q&A threads use this instead of reading cards4 whole.
-Usage: python3 tools/card.py <name or nickname>   (e.g. Totle, Autistotle, goal, global)"""
-import sys, re, pathlib
+"""One character's card from plans/brain.json, the same source and text as cards.html (queue 92, A: Zack T229).
+Usage: python3 tools/card.py <nick>   (Zemo, Cat, ... or full name)   |   global   |   goal   |   all"""
+import sys, json, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent
-NICK = {'zemo':'Autiszemo','cat':'Autistocat','ticles':'Autisticles','tastic':'Autistastic','bish':'Autistabish',
-        'tacular':'Autistacular','totle':'Autistotle','matic':'Autistomatic','naut':'Autistronaut',
-        'topher':'Autistopher','tachio':'Autistachio'}
-save = (R/'snapshots'/'LATEST').read_text().strip()
-f = R/'plans'/f'checklist_{save}.md'
-if not f.exists(): sys.exit(f'MISSING {f.name}: the last pull did not build the checklist. Tell Zack to re-run the pull.')
-secs = re.split(r'(?m)^(?=## )', f.read_text())
-def sec(prefix): return next((s for s in secs if s.startswith('## '+prefix) or s.startswith('## ') and f'({prefix})' in s.split('\n')[0]), '')
+sys.path.insert(0, str(R / 'model'))
+import cards_new as C
+NICK = {'zemo': 'Zemo', 'cat': 'Cat', 'ticles': 'Ticles', 'tastic': 'Tastic', 'bish': 'Bish', 'tacular': 'Tacular',
+        'totle': 'Totle', 'matic': 'Matic', 'naut': 'Naut', 'topher': 'Topher', 'tachio': 'Tachio'}
+FULL = {'autiszemo': 'zemo', 'autistocat': 'cat', 'autisticles': 'ticles', 'autistastic': 'tastic', 'autistabish': 'bish',
+        'autistacular': 'tacular', 'autistotle': 'totle', 'autistomatic': 'matic', 'autistronaut': 'naut',
+        'autistopher': 'topher', 'autistachio': 'tachio'}
+f = R / 'plans' / 'brain.json'
+if not f.exists(): sys.exit('MISSING plans/brain.json: the last pull did not build the new cards. Tell Zack to re-run the pull.')
+b = json.loads(f.read_text())
+latest = (R / 'snapshots' / 'LATEST').read_text().strip() if (R / 'snapshots' / 'LATEST').exists() else '?'
 q = (sys.argv[1] if len(sys.argv) > 1 else 'goal').strip().lower()
-name = NICK.get(q) or next((v for v in NICK.values() if v.lower() == q), None)
-print(f'save {save}')
-import cogplan; print(cogplan.text())
-import jellyplan; print(jellyplan.text())
-import researchplan; print(researchplan.text())
-import coralkidplan; print(coralkidplan.text())
-b = R/'plans'/'brief.md'
-if b.exists(): print('\n'.join(l for l in b.read_text().splitlines()[:4] if l.startswith('Main goal') or l.startswith('Next needs')))
-if q in ('global', 'g'): print(sec('Global').strip()); sys.exit()
-print('(Global jobs: plans/brief.md or card.py global)')
-if name:
-    print(); print(sec(name).strip() or f'no section for {name}')
-elif q != 'goal':
-    sys.exit(f'unknown name {q}; use a nickname: ' + ', '.join(NICK))
+q = FULL.get(q, q)
+mg = b.get('main_goal') or {}
+print(f"save {b.get('snapshot')} (latest save {latest}{', CARDS OLDER THAN LATEST SAVE' if latest != b.get('snapshot') else ''})")
+print(f"Main goal: {mg.get('section', 'none')} (score {mg.get('score', '?')}). {mg.get('why', '')}")
+if b.get('failed'): print(f"Optimizers failed on save {b['failed']['save']}: {', '.join(b['failed']['systems'])}")
+if b.get('adapter_errors'): print('Not on the cards (read error): ' + '; '.join(b['adapter_errors']))
+print()
+if q in ('global', 'g'): print(C.global_text(b))
+elif q == 'all': print('\n\n'.join([C.card_text(b, n) for n in C.ORDER] + [C.global_text(b)]))
+elif q in NICK: print(C.card_text(b, NICK[q]))
+elif q != 'goal': sys.exit(f'unknown name {q}; use a nickname: ' + ', '.join(NICK.values()))

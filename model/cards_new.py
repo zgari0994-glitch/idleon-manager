@@ -128,17 +128,9 @@ ol{margin:0;padding-left:20px}li{margin:0 0 8px}.t{font-weight:600}
 """
 
 
-def render(b):
-    latest = b.get('latest_utc') or ''
-    try:
-        age_h = (datetime.now(timezone.utc) - datetime.fromisoformat(latest)).total_seconds() / 3600
-        age = f"{age_h:.0f}h old" if age_h >= 1 else 'under 1h old'
-    except Exception:
-        age = 'age unknown'
-    cards = b.get('cards') or {}
-    nav = ''.join(f'<a href="#{n}">{n}</a>' for n in ORDER + ['Global', 'Plan'] if n in cards or n == 'Plan')
-    parts = [card(n, cards[n], i + 1) for i, n in enumerate(ORDER) if n in cards]
-    g = cards.get('Global')
+def global_card(b):
+    """Global card after the T131 stamp merge. Shared by the page and chat (queue 92)."""
+    g = (b.get('cards') or {}).get('Global')
     if g:  # T131: all stamp lines over the 0.1% bar as one line, cheapest first
         st = [a for a in g['actions'] if a.get('system') == 'Stamps' and not a.get('items')]   # grouped by spec 49 in the brain
         if len(st) > 1:
@@ -150,12 +142,32 @@ def render(b):
                        why='; '.join(re.sub(r',? ?costs .*', '', a.get('why') or '') + ' (' + plain(re.search(r'costs ([^,;]+?)(?: coins)', a.get('why') or '').group(1) if re.search(r'costs ([^,;]+?)(?: coins)', a.get('why') or '') else '?') + ')' for a in st))
             i = g['actions'].index(min(st, key=lambda a: g['actions'].index(a)))
             g = dict(g, actions=[x for x in g['actions'] if x not in st]); g['actions'].insert(i, one)
+    return g
+
+
+def world_groups(g):
+    """T229: Global split by world, in WORLD_ORDER. Returns [(world, actions)]."""
+    groups = {}
+    for a in g['actions']:
+        groups.setdefault(GLOBAL_WORLD.get(a.get('system'), 'Other (no world set)'), []).append(a)
+    return [(w, groups[w]) for w in WORLD_ORDER + ['Other (no world set)'] if w in groups]
+
+
+def render(b):
+    latest = b.get('latest_utc') or ''
+    try:
+        age_h = (datetime.now(timezone.utc) - datetime.fromisoformat(latest)).total_seconds() / 3600
+        age = f"{age_h:.0f}h old" if age_h >= 1 else 'under 1h old'
+    except Exception:
+        age = 'age unknown'
+    cards = b.get('cards') or {}
+    nav = ''.join(f'<a href="#{n}">{n}</a>' for n in ORDER + ['Global', 'Plan'] if n in cards or n == 'Plan')
+    parts = [card(n, cards[n], i + 1) for i, n in enumerate(ORDER) if n in cards]
+    g = global_card(b)
     if g:
-        groups = {}  # T229: Global split by world, each section collapsible and closed (A: Zack "split by world")
-        for a in g['actions']:
-            groups.setdefault(GLOBAL_WORLD.get(a.get('system'), 'Other (no world set)'), []).append(a)
-        secs = ''.join(f'<details class="gw"><summary>{E(w)} ({len(groups[w])} to do)</summary><ol>{"".join(line(a) for a in groups[w])}</ol></details>'
-                       for w in WORLD_ORDER + ['Other (no world set)'] if w in groups)
+        # T229: Global split by world, each section collapsible and closed (A: Zack "split by world")
+        secs = ''.join(f'<details class="gw"><summary>{E(w)} ({len(xs)} to do)</summary><ol>{"".join(line(a) for a in xs)}</ol></details>'
+                       for w, xs in world_groups(g))
         pre = ''.join(f'<li class="pre"><div class="t">Before claiming AFK (all)</div><div class="why">{E(x)}</div></li>' for x in g.get('before_claim') or [])
         parts.append(f'<section class="card" id="Global"><h2>Global<span class="cnt">{len(g["actions"])} to do, any character</span></h2>'
                      f'{oldtag(g["actions"])}' + (f'<ol>{pre}</ol>' if pre else '') + secs + '</section>')
@@ -171,7 +183,59 @@ def render(b):
             + f'<main>{"".join(parts)}</main></body></html>')
 
 
+# ---- queue 92 (A: Zack T229): chat reads the same cards as the page, same text and order ----
+def line_text(a, n):
+    text = a['text']; sysname = a.get('system') or ''
+    if sysname and text.startswith(sysname + ':'): text = text[len(sysname) + 1:].strip()
+    text = text[:1].upper() + text[1:]
+    goal = ' [your goal]' if a.get('tier') == 1 and a.get('goal') else ''
+    why = plain(a.get('why') or '').strip()
+    out = [f"{n}. [{sysname}] {plain(text)}{goal}" + (f"\n   why: {why}" if why else '')]
+    out += [f"   {'  ' if str(x).startswith('  ') else ''}- {plain(str(x).strip())}" for x in a.get('items') or []]
+    if a.get('more'):
+        out.append(f"   {a.get('more_title') or 'More'}:"); out += [f"     - {plain(x)}" for x in a['more']]
+    return '\n'.join(out)
+
+
+def card_text(b, nick):
+    c = (b.get('cards') or {}).get(nick)
+    if c is None: return f'no card for {nick} on this save'
+    acts = c.get('actions') or []
+    L = [f"## {ORDER.index(nick) + 1}. {nick} ({len(acts)} to do)"]
+    L += [line_text(a, i) for i, a in enumerate(acts, 1)] or ['Nothing to do before parking.']
+    L += [f"Before claiming AFK: {x}" for x in c.get('before_claim') or []]
+    p = c.get('park') or {}
+    L.append((p["text"] if p["text"].lower().startswith("park") else f"Park: {p['text']}") + (f", {p['good_until']}" if p.get('good_until') else '') + (f" ({plain(p.get('why'))})" if p.get('why') else '') if p else 'No park pick in this save.')
+    return '\n'.join(L)
+
+
+def global_text(b, short=False):
+    g = global_card(b)
+    if not g: return '## Global: none on this save'
+    L = [f"## Global ({len(g['actions'])} to do, any character)"]
+    L += [f"Before claiming AFK (all): {x}" for x in g.get('before_claim') or []]
+    for w, xs in world_groups(g):
+        if short:
+            L.append(f"- **{w}** ({len(xs)}): " + ' | '.join(plain(re.sub(r'\s+', ' ', a['text']))[:60] for a in xs))
+        else:
+            L.append(f"### {w} ({len(xs)} to do)"); L += [line_text(a, i) for i, a in enumerate(xs, 1)]
+    return '\n'.join(L)
+
+
+def brief_patch(b):
+    """plans/brief.md keeps its header (goal, timers) from model/scope.py; Global + Characters come from brain.json."""
+    f = ROOT / 'plans' / 'brief.md'
+    head = f.read_text().split('\n## Global')[0].rstrip() if f.exists() else f"# Brief, save {b.get('snapshot')}"
+    L = [head, '', global_text(b, short=True), '', '## Characters (full card: python3 tools/card.py <nick>)']
+    for n in ORDER:
+        c = (b.get('cards') or {}).get(n) or {}; acts = c.get('actions') or []; p = c.get('park') or {}
+        L.append(f"- {n} ({len(acts)} to do): " + ' | '.join(plain(a['text'])[:55] for a in acts[:3])
+                 + (f" || {p['text']}" if p.get('text') else ''))
+    f.write_text('\n'.join(L) + '\n')
+
+
 if __name__ == '__main__':
     b = json.load(open(ROOT / 'plans' / 'brain.json'))
     (ROOT / 'plans' / 'cards_new.html').write_text(render(b))
+    brief_patch(b)  # queue 92
     print(f"cards_new: {sum(len(c.get('actions') or []) for c in b['cards'].values())} lines, save {b.get('snapshot')}")
