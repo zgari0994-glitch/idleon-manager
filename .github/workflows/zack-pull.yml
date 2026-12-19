@@ -141,3 +141,15 @@ jobs:
         run: |
           echo "::error::Cards page NOT updated: idleon-brother.pages.dev/cards.html still shows the previous save" | tee -a "$GITHUB_STEP_SUMMARY"
           exit 1
+
+      - name: Record pull status for the failure banner (queue 91, T228)
+        if: always()
+        env:
+          JOB_OK: ${{ job.status == 'success' && steps.publish.outcome == 'success' }}
+        run: |
+          S=$(cat snapshots/LATEST 2>/dev/null || echo none)
+          python3 -c "import json,sys,datetime as d;json.dump({'ok':sys.argv[1]=='true','snapshot':sys.argv[2],'run_id':sys.argv[3],'utc':d.datetime.now(d.timezone.utc).isoformat(timespec='seconds'),'step':'' if sys.argv[1]=='true' else 'pull or publish step failed'},open('state/pull-status.json','w'),indent=1)" "$JOB_OK" "$S" "${{ github.run_id }}"
+          git config user.name "zack-pull[bot]"; git config user.email "zack-pull@users.noreply.github.com"
+          git add state/pull-status.json; git diff --cached --quiet && exit 0
+          git commit -q -m "pull status: $S ok=$JOB_OK"
+          for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && exit 0; sleep 5; done; echo "::error::pull status push failed"; exit 1

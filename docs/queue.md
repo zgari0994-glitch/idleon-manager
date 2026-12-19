@@ -3,10 +3,10 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
-Thread 227, 2026-12-19 (~14 calls).
-- DONE: run 50516989140 green (cogs 19m, engine 36m, save 20261219T1718). Obols in upgrades.json; super_talents is HELD by design and lives in books.json (8 characters), not missing. Queue 90 DONE (runner 85b63da), untested until the next daily run.
-- NEXT TODO: check that the next daily run is green with the new retry1.sh (any "retrying once" warnings), then queue 91.
-- Unchanged from T225: see decisions.md T225 for the open list (Gold Pop Slab only, Molten vs Infinisixes, events.py DST offset before March, etc.).
+Thread 228, 2026-12-19 (~15 calls).
+- DONE: queue 91 loud failure (manager, see decisions.md T228). Runner side was already there (run-status.json published to results/corgan/ since T132). Live on the next pull's deploy.
+- Not checkable yet: next daily run with retry1.sh (first pull of Dec 20 ET). Runner run 50516989140 + zack-pull 50516731826 both green.
+- NEXT TODO: on the next pull, confirm the banner stays hidden on a clean run and that state/pull-status.json gets written; check the daily run for "retrying once" warnings; then queue 92.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.
@@ -90,7 +90,7 @@ One numbered list, each item DONE or TODO. Every thread takes the first TODO, wo
 - Engine adapter (19-48): read the system from tb_parsed (levels, max, next cost, currency); prefer his own cost code if it exists (bubbles: bubbleUpgradeCosts); find where corgan's descriptors read it (js/save/data.js export or saveData key); add to ADAPTERS in run-upgrades.mjs (list / get / set); local run (UP_SYSTEMS=<name>, UP_CHARS=0 for a quick check); new adapters go straight into the pull (Zack OK past the 5 min engine bar, Thread 69); engine ~5.2 min, still tell Zack before anything that adds >5 min to the whole pull; decisions.md line; queue mark.
 
 90. DONE (T227, runner 85b63da): runner self-heal. Every pull --rebase now --autostash (6 spots + last-good push now pulls first); 34 system steps run through retry1.sh (one retry, none on timeout/kill); (c) already true: every system step is continue-on-error + if always(). Was TODO (A: Zack T226 "124 and 5", layer 1): runner self-heal. (a) cogs.yml + statengine.yml push step: `git pull -q --rebase --autostash` (or clean tree first); 12-18 run 50324761587 went red here with all 33 systems ok ("cannot pull with rebase: You have unstaged changes"). (b) each failed step retries once; corgan fallback to last good commit stays. (c) one system failing never stops the chain (check current behavior first). Needs idleon-runner attached with push.
-91. TODO (A: Zack T226, layer 2): loud failure. Runner writes results/run-status.json (it already builds /tmp/run-status.json: ok, failed, snapshot) into the published results; manager zack-pull also writes its own pass/fail. cards.html, cards-new.html and zack.html show a red banner at the top when the last run failed, a system is missing, or results are from an older save than the latest pull.
+91. DONE (T228, manager): status-banner.js on cards/cards-new/zack.html via site_build.sh; zack-pull writes state/pull-status.json (if always). Was TODO (A: Zack T226, layer 2): loud failure. Runner writes results/run-status.json (it already builds /tmp/run-status.json: ok, failed, snapshot) into the published results; manager zack-pull also writes its own pass/fail. cards.html, cards-new.html and zack.html show a red banner at the top when the last run failed, a system is missing, or results are from an older save than the latest pull.
 
 ## Zack-only (in game, not queue)
 - Sneak gear swap check (twin 6 Lotus Flower 326 -> Black Belt 85, proven=false).

@@ -496,3 +496,9 @@ Runner ae7e99c: 'obols' swap adapter in run-upgrades.mjs (perChar, swap). Row = 
 ## T227 (2026-12-19)
 - Run 50516989140 green. super_talents not in upgrades.json because run-upgrades.mjs HELD list sends it to books.json (T216 design); confirmed 8 chars there.
 - Queue 90 (runner 85b63da): `--autostash` on all pull --rebase in cogs.yml/statengine.yml; last-good push now pull+retry; retry1.sh wraps the 34 continue-on-error system steps (bash -eo pipefail, one retry, exit 124/137/143 not retried, ::warning::/::error:: annotations). (c) verified: steps already if always() + continue-on-error, so one system failing never stops the chain.
+
+## T228 (2026-12-19): queue 91 loud failure
+- accounts/brother/site/status-banner.js: reads state/pull-status.json, results/corgan/run-status.json and snapshots/LATEST from raw.githubusercontent (not the deploy, so it shows even when a pull failed before publishing). Red banner when: last pull failed; run-status.failed non-empty (due system wrote nothing); run-status save is from an earlier ET day than the latest save and the pull is >75 min old (daily run never landed). Later same-day pulls reading older results = normal per PLAN 5.7, no banner. Raw GitHub can lag ~5 min.
+- tools/site_build.sh copies it and injects the script tag after <body> in cards.html, cards-new.html, zack.html (generators untouched).
+- zack-pull.yml last step (if: always()): writes + pushes state/pull-status.json (ok = job success and publish success). state/ is outside the inbox/zack/** trigger, so no loop. Seeded with run 50516731826.
+- Engine job failures (upgrades/obols/books) are not in run-status yet: they surface as a red runner run, which the run watch already catches.
