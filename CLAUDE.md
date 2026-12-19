@@ -36,3 +36,6 @@ Built in zack-pull by model/checklist.py. GLOBAL section = jobs anyone can do (t
 
 ## Docs (open only when needed)
 docs/pipeline.md (pull steps, data layer, owners, weekly boss) · docs/guidance.md (creator rules) · docs/cards.md · docs/planners.md · docs/scoring.md · docs/layout.md
+
+## Runner access (A: Zack, Thread 226, 2026-12-19)
+At thread start, attach the private runner read-only so run status is visible: add_repo owner zgari0994-glitch repo idleon-runner access read (and idleon-manager access push if pushing). Then `gh run list -R zgari0994-glitch/idleon-runner -L 4` answers "is the daily run done". Check once when asked, never poll. Runner code stays private (PLAN 2.8).
