@@ -1,4 +1,4 @@
-# Mechanics layer · game save 2026-12-19 12:18 PM ET
+# Mechanics layer · game save 2026-12-19 06:39 PM ET
 
 Rule-changers and account-wide buffs you own. Facts from the save; sources for missing items added separately.
 
@@ -178,7 +178,7 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Smart Eye: Raises the minimum possible Roll by +1 for each failed Roll, up to +$. This resets back to 0 upon a successful Roll. Also +{% Research EXP Gain.
 
 ## Kill-count talents
-- Archlord of the Pirates (Drop Rate and Class EXP): 17624 kills, value 18.93. Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day
+- Archlord of the Pirates (Drop Rate and Class EXP): 22868 kills, value 19.44. Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day
 - King of the Remembered (Printer Output): 3772343 kills, value 24.01. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
 - Wormhole Emperor (Damage): 784595 kills, value 6.22. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
 

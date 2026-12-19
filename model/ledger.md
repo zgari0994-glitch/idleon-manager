@@ -1,8 +1,8 @@
-# Material ledger · save 20261219T1718 vs 20261219T0200 (15.3 h)
+# Material ledger · save 20261219T2339 vs 20261219T1718 (6.4 h)
 
 ## Watchlist
 - Tangled Cords: 13,246,102, +0/hr · Autistocat: Dream of Ironfish 68 -> 70 (exact cost: check bubble cost)
-- Void Bar: 37,461,807, -2,784/hr, RUNS OUT 560.7 d · Autistastic: ran out before (Zack); construction/printer use
+- Void Bar: 37,400,687, -9,610/hr, RUNS OUT 162.2 d · Autistastic: ran out before (Zack); construction/printer use
 - Copper Bar: 60,594,722 / target 1,000,000,000, short 939,405,278, +0/hr · no net income: change producer · Autistocat: Barium Mixture 12 -> 13 needs 1B Copper Bars (Toolbox map finding)
 
 ## Falling, out within 7 days

@@ -1,4 +1,4 @@
-# Buff sources · save 20261219T1718 vs 20261219T0200
+# Buff sources · save 20261219T2339 vs 20261219T1718
 25 stats, 230 sources owned, 181 missing
 
 ## Active: Sources of Crystal Spawn Chance  (12 owned / 3 missing)
@@ -85,7 +85,7 @@
 - [x] Companions - Crystal Glunko:1.50x Damage, 1.40x Class EXP, 1.30x Drop Rate, and 1.20x extra Kills
 - [x] Companions - Mallay:1.30x Drop Rate
 - [x] These bonuses are applied after the flat account-wide and character-specific bonuses in the shown order.
-- [ ] Siege Breaker Talent - Archlord of the Pirates: 1.18933/1.21286x Drop Rate MULTILevel 434/762 with your curren 0.02M -> 1.00M · account
+- [ ] Siege Breaker Talent - Archlord of the Pirates: 1.19437/1.21853x Drop Rate MULTILevel 434/762 with your curren 0.02M -> 1.00M · account
 - [x] Rift - Sneaking Mastery: +30/30% Drop Rate
 - [x] Gem Shop - Island Explorer Pack: 1.2/1.2x Drop Rate MULTI
 - [x] Map-specific: Drop Rate MULTI from Arcane Cultist's 'Overwhelming Energy' talent. See character-specific secti

@@ -79,7 +79,7 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Bizarrio:Sigils can be upgraded (1x): Bizarrio:Sigils can be upgraded a 4th time to Ethereal! Each one also gives +0.2 0 -> 1 (toward Autistomatic Spelunking)
 - Sources of Stamp Cost Reduction (1x): Sources of Stamp Cost Reduction · Sigils - Level 1 Envelope Pile: +72/600% 1 -> 5
 - Sailing gold track: Boat (1x): Sailing gold track: Boat 3 (Lv 353 -> 400): buy 2 speed + 0 loot levels now. Gold bars 60.8B; still need 6.09T gold to 400 (plus 887B T1). Next gold boats: 4.
-- Sailing trades next 24h (1x): Sailing trades next 24h (one per 6h): now T14 453M -> 62B gold TAKE (you hold less than it asks; take it if the game lets you); +6h T19 453M -> 88.7B gold TAKE;
+- Sailing trades next 24h (1x): Sailing trades next 24h (one per 6h): now T19 453M -> 88.7B gold TAKE; +6h T8 453M -> 15.1B gold TAKE (you hold less than it asks; take it if the game lets you)
 - Next goal: Bloodclot 0 (1x): Next goal: Bloodclot 0 -> 4
 - Next goal: Anyone Minor (1x): Next goal: Anyone Minor Linked to Purrmep 0 -> 1
 - Next goal: Moai HeadGet (1x): Next goal: Moai HeadGet bonuses from all shrines from any map! You must be in same map/worl 6 -> 7
@@ -104,7 +104,7 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Refinery: Next goal: Rank (1x): Refinery: Next goal: Rank 55 Red Salt: excess  -> 528
 - Refinery: Next goal: Red (1x): Refinery: Next goal: Red Salt 55 -> 8332
 - Refinery: Next goal: Green (1x): Refinery: Next goal: Green Salt 22 -> 8332
-- AutoReview's top atom is (1x): AutoReview's top atom is Helium: 32.9B particles, about 10.1 days away at your rate (2.45B a day).
+- AutoReview's top atom is (1x): AutoReview's top atom is Helium: 32.9B particles, about 9.9 days away at your rate (2.43B a day).
 - Next goal: Current Snail (1x): Next goal: Current Snail Rank 18 -> 49
 - Next goal: Royal Talent (1x): Next goal: Royal Talent Points I 98 -> 200
 - Next goal: Ymir the (1x): Next goal: Ymir the Frostborne 0 -> 1
