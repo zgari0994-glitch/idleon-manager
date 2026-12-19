@@ -112,11 +112,12 @@ SLAB_SOURCE = {
     'ObolPlatinumWorship': None,  # upgrade only
     'ObolPinkMining': 'Marvelous Obol Stack', 'ObolPinkFishing': 'Marvelous Obol Stack',
     'ObolPinkCatching': 'Marvelous Obol Stack', 'ObolPinkCard': 'Marvelous Obol Stack',
+    'ObolFrog': 'Grandfrogger',
     'ObolKnight': 'Ice Guard (Glacial Guard world event; Griffy: 1 in 60)',
     'ObolHyperB0': 'Hyper Obol Stack Square Edition', 'ObolHyperB2': 'Hyper Obol Stack Square Edition',
 }
 SLAB_SOURCED_CHAIN = {'ObolPlatinumMining', 'ObolPlatinumCard', 'ObolPlatinumWorship', 'ObolPinkMining',
-                      'ObolPinkFishing', 'ObolPinkCatching', 'ObolPinkCard'}
+                      'ObolPinkFishing', 'ObolPinkCatching', 'ObolPinkCard', 'ObolGoldPop'}
 ORDER = ['Bronze', 'Silver', 'Gold', 'Platinum', 'Pink']
 
 
