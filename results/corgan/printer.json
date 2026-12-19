@@ -1,10 +1,10 @@
 {
  "account": "zack",
- "snapshot": "20261219T0200",
- "save_utc": "2026-12-19T02:00:46.946000+00:00",
- "ran_utc": "2026-12-19T02:26:26.306Z",
+ "snapshot": "20261219T1718",
+ "save_utc": "2026-12-19T17:18:08.089000+00:00",
+ "ran_utc": "2026-12-19T17:42:47.765Z",
  "engine": "printer-sample v1",
- "seconds": 0.138,
+ "seconds": 0.14,
  "note": "Sample = sample_size_pct of the character's gather rate when the sample is taken (cap 90%). Higher = better sampler. inactive_sources = terms at 0 on that character. headroom_pct = additive points above the cap (negative = below cap). Raw, no pick.",
  "ranked": [
   {
@@ -189,12 +189,12 @@
     ]
    ],
    "sample_size_pct": 90,
-   "additive_pct": 124.81619480867005,
+   "additive_pct": 142.31619480867008,
    "capped": true,
    "terms": [
     {
      "source": "Talent: Printer Sampling",
-     "pct": 0
+     "pct": 17.5
     },
     {
      "source": "SaltLick: Refinery1",
@@ -246,12 +246,11 @@
     }
    ],
    "inactive_sources": [
-    "Talent: Printer Sampling",
     "Combined Item Sources: SAMPLE SIZE",
     "Talent: Super Samples",
     "Arcade: Sample Size"
    ],
-   "headroom_pct": 34.82
+   "headroom_pct": 52.32
   },
   {
    "ci": 2,

@@ -1,15 +1,15 @@
 {
  "account": "zack",
- "snapshot": "20261219T0200",
- "save_utc": "2026-12-19T02:00:46.946000+00:00",
+ "snapshot": "20261219T1718",
+ "save_utc": "2026-12-19T17:18:08.089000+00:00",
  "corgan_commit": "572304c599cbb36eb184f3de3973abb2432c6041",
  "corgan_fallback": false,
- "ran_utc": "2026-12-19T02:13:01.006Z",
+ "ran_utc": "2026-12-19T17:28:14.319Z",
  "boss": 21,
  "progress": {
   "obstruction": 21,
-  "tries": 0,
-  "bloodcells": 3733756672.16001,
+  "tries": 6,
+  "bloodcells": 5209507663.146306,
   "bestDps": 453598.3202304,
   "fever": 1,
   "bestBloodcells": 1229792492.48858
@@ -826,7 +826,8 @@
    }
   ],
   "note": "Purchases may save until an upgrade is affordable, using limited daily attempts and passive Bloodcells to estimate calendar time. Candidates are ranked by benefit delivered over the planning horizon, with proxy screening, shared-seed adaptive simulation, bounded lookahead, and final bounded layout re-optimization. Slot-token upgrades automatically select their best screened section.",
-  "seconds": 336.901
+  "seconds": 336.901,
+  "locked": "boss 21 not beaten yet; plan from save 20261219T0200"
  },
  "layout_plan": {
   "objective": "dps",
@@ -870,6 +871,6 @@
    "162": 1,
    "165": 1
   },
-  "seconds": 54.287
+  "seconds": 56.804
  }
 }

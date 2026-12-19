@@ -1,11 +1,11 @@
 {
  "account": "zack",
- "snapshot": "20261219T0200",
- "save_utc": "2026-12-19T02:00:46.946000+00:00",
+ "snapshot": "20261219T1718",
+ "save_utc": "2026-12-19T17:18:08.089000+00:00",
  "corgan_commit": "572304c599cbb36eb184f3de3973abb2432c6041",
  "corgan_fallback": false,
- "ran_utc": "2026-12-19T02:26:23.963Z",
- "seconds": 0.663,
+ "ran_utc": "2026-12-19T17:42:45.234Z",
+ "seconds": 0.683,
  "rule": "his page per character: current map, saved AFK target, overkill clamp 1..51",
  "missing_metadata": [],
  "characters": [
@@ -18,16 +18,16 @@
    "afk_target": "w7a12",
    "afk_target_name": "Coralcave Guardian",
    "monster_hp": 1e+26,
-   "max_damage": 1.36487e+26,
+   "max_damage": 1.3856e+26,
    "overkill_tier": 1,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 41635300000000000000,
+   "coin_multi_x": 42050100000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 41635300000000000000,
+    "val": 42050100000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
@@ -55,26 +55,26 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1589.37,
+      "val": 1602.33,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 130833,
+        "val": 131861,
         "fmt": "raw",
-        "note": "STR 795020, bubble value 41.1"
+        "note": "STR 801447, bubble value 41.1"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 14856.8,
+        "val": 15014.1,
         "fmt": "raw",
-        "note": "WIS 236442, bubble value 15.7"
+        "note": "WIS 238791, bubble value 15.7"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 13147.3,
+        "val": 13257.6,
         "fmt": "raw",
-        "note": "AGI 238660, bubble value 13.8"
+        "note": "AGI 240732, bubble value 13.8"
        }
       ]
      },
@@ -130,7 +130,7 @@
      },
      {
       "name": "Divinity and Crop Scientist",
-      "val": 141.298,
+      "val": 141.336,
       "fmt": "x",
       "children": [
        {
@@ -141,14 +141,14 @@
        },
        {
         "name": "Divinity Minor: Harriep",
-        "val": 1226.21,
+        "val": 1229.93,
         "fmt": "raw"
        }
       ]
      },
      {
       "name": "Other Additive Sources",
-      "val": 138.164,
+      "val": 138.376,
       "fmt": "x",
       "children": [
        {
@@ -165,7 +165,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 1792.88,
+        "val": 1814.04,
         "fmt": "raw"
        },
        {
@@ -422,25 +422,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1589.37,
+     "value": 1602.33,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 130833,
+     "value": 131861,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 13147.3,
+     "value": 13257.6,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 14856.8,
+     "value": 15014.1,
      "format": "raw"
     },
     {
@@ -674,13 +674,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Divinity and Crop Scientist",
-     "value": 141.298,
+     "value": 141.336,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Divinity and Crop Scientist > Divinity Minor: Harriep",
-     "value": 1226.21,
+     "value": 1229.93,
      "format": "raw"
     },
     {
@@ -692,7 +692,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 138.164,
+     "value": 138.376,
      "format": "x"
     },
     {
@@ -764,7 +764,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 1792.88,
+     "value": 1814.04,
      "format": "raw"
     },
     {
@@ -833,21 +833,21 @@
    "idx": 1,
    "name": "Autistocat",
    "class": "ARCANE CULTIST",
-   "map": 318,
-   "map_name": "Sushi Perimeter",
-   "afk_target": "w7b4",
-   "afk_target_name": "Eggroll",
-   "monster_hp": 4e+26,
-   "max_damage": 2.11177e+25,
-   "overkill_tier": 1,
+   "map": 301,
+   "map_name": "Refraction Bend",
+   "afk_target": "Spelunking0",
+   "afk_target_name": "Fearful Tunnel",
+   "monster_hp": 5,
+   "max_damage": 5.20915e+24,
+   "overkill_tier": 34,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 42856500000000000000,
+   "coin_multi_x": 42905100000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 42856500000000000000,
+    "val": 42905100000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
@@ -875,26 +875,26 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1665.98,
+      "val": 1680.24,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 138442,
+        "val": 139632,
         "fmt": "raw",
-        "note": "WIS 785448, bubble value 44.1"
+        "note": "WIS 792213, bubble value 44.1"
        },
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 14701.9,
+        "val": 14827.1,
         "fmt": "raw",
-        "note": "STR 264485, bubble value 13.9"
+        "note": "STR 266715, bubble value 13.9"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 13354,
+        "val": 13464.3,
         "fmt": "raw",
-        "note": "AGI 242403, bubble value 13.8"
+        "note": "AGI 244479, bubble value 13.8"
        }
       ]
      },
@@ -950,7 +950,7 @@
      },
      {
       "name": "Divinity and Crop Scientist",
-      "val": 141.298,
+      "val": 141.336,
       "fmt": "x",
       "children": [
        {
@@ -961,14 +961,14 @@
        },
        {
         "name": "Divinity Minor: Harriep",
-        "val": 1226.21,
+        "val": 1229.93,
         "fmt": "raw"
        }
       ]
      },
      {
       "name": "Other Additive Sources",
-      "val": 135.677,
+      "val": 134.643,
       "fmt": "x",
       "children": [
        {
@@ -985,7 +985,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 1768.44,
+        "val": 1789.14,
         "fmt": "raw"
        },
        {
@@ -1016,19 +1016,8 @@
         "fmt": "raw"
        },
        {
-        "name": "Talent: American Tipper",
-        "val": 65.5337,
-        "fmt": "raw",
-        "note": "class level scaler 17"
-       },
-       {
         "name": "Vial: Monster Cash",
         "val": 65.52,
-        "fmt": "raw"
-       },
-       {
-        "name": "Talent: Cash Money",
-        "val": 46.6667,
         "fmt": "raw"
        },
        {
@@ -1040,7 +1029,7 @@
           "name": "Map Factor",
           "val": 7,
           "fmt": "x",
-          "note": "map=318"
+          "note": "map=301"
          },
          {
           "name": "Guild Base",
@@ -1086,12 +1075,6 @@
         "name": "Box Rewards: Monster Cash",
         "val": 23.4,
         "fmt": "raw"
-       },
-       {
-        "name": "Talent: Coins For Charon",
-        "val": 11.8881,
-        "fmt": "raw",
-        "note": "scales with overkill tier"
        }
       ]
      },
@@ -1242,25 +1225,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1665.98,
+     "value": 1680.24,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 14701.9,
+     "value": 14827.1,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 13354,
+     "value": 13464.3,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 138442,
+     "value": 139632,
      "format": "raw"
     },
     {
@@ -1494,13 +1477,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Divinity and Crop Scientist",
-     "value": 141.298,
+     "value": 141.336,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Divinity and Crop Scientist > Divinity Minor: Harriep",
-     "value": 1226.21,
+     "value": 1229.93,
      "format": "raw"
     },
     {
@@ -1512,14 +1495,8 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 135.677,
+     "value": 134.643,
      "format": "x"
-    },
-    {
-     "depth": 1,
-     "path": "Coin Multiplier > Other Additive Sources > Talent: Cash Money",
-     "value": 46.6667,
-     "format": "raw"
     },
     {
      "depth": 1,
@@ -1571,20 +1548,8 @@
     },
     {
      "depth": 1,
-     "path": "Coin Multiplier > Other Additive Sources > Talent: Coins For Charon",
-     "value": 11.8881,
-     "format": "raw"
-    },
-    {
-     "depth": 1,
-     "path": "Coin Multiplier > Other Additive Sources > Talent: American Tipper",
-     "value": 65.5337,
-     "format": "raw"
-    },
-    {
-     "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 1768.44,
+     "value": 1789.14,
      "format": "raw"
     },
     {
@@ -1653,21 +1618,21 @@
    "idx": 2,
    "name": "Autisticles",
    "class": "SIEGE BREAKER",
-   "map": 304,
-   "map_name": "Barnacle Curb",
-   "afk_target": "Spelunking1",
-   "afk_target_name": "Decaying Crevasse",
-   "monster_hp": 5,
-   "max_damage": 2.13995e+24,
-   "overkill_tier": 33,
-   "overkill_exponent": 5,
+   "map": 208,
+   "map_name": "OJ Bay",
+   "afk_target": "w5b3",
+   "afk_target_name": "Citringe",
+   "monster_hp": 420000000,
+   "max_damage": 9.98626e+24,
+   "overkill_tier": 49,
+   "overkill_exponent": 2,
    "overkill_partial": false,
-   "coin_multi_x": 42243500000000000000,
+   "coin_multi_x": 45397900000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 42243500000000000000,
+    "val": 45397900000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
@@ -1695,26 +1660,26 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1667.98,
+      "val": 1676.79,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 138183,
+        "val": 138530,
         "fmt": "raw",
-        "note": "AGI 895140, bubble value 38.6"
+        "note": "AGI 897495, bubble value 38.6"
        },
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 14382,
+        "val": 14632.4,
         "fmt": "raw",
-        "note": "STR 258682, bubble value 13.9"
+        "note": "STR 263160, bubble value 13.9"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 14133.6,
+        "val": 14416.6,
         "fmt": "raw",
-        "note": "WIS 224802, bubble value 15.7"
+        "note": "WIS 229279, bubble value 15.7"
        }
       ]
      },
@@ -1769,26 +1734,8 @@
       ]
      },
      {
-      "name": "Divinity and Crop Scientist",
-      "val": 141.298,
-      "fmt": "x",
-      "children": [
-       {
-        "name": "Crop Scientist: Cash",
-        "val": 12803.6,
-        "fmt": "raw",
-        "note": "294 crops"
-       },
-       {
-        "name": "Divinity Minor: Harriep",
-        "val": 1226.21,
-        "fmt": "raw"
-       }
-      ]
-     },
-     {
       "name": "Other Additive Sources",
-      "val": 133.652,
+      "val": 142.84,
       "fmt": "x",
       "children": [
        {
@@ -1805,7 +1752,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 1758.67,
+        "val": 1780.2,
         "fmt": "raw"
        },
        {
@@ -1826,6 +1773,18 @@
         "note": "kill-count tier 9"
        },
        {
+        "name": "Talent: Coins For Charon",
+        "val": 582.517,
+        "fmt": "raw",
+        "note": "scales with overkill tier"
+       },
+       {
+        "name": "Talent: American Tipper",
+        "val": 281.409,
+        "fmt": "raw",
+        "note": "class level scaler 73"
+       },
+       {
         "name": "Combined Item Sources: MONEY",
         "val": 183.013,
         "fmt": "raw"
@@ -1841,22 +1800,9 @@
         "fmt": "raw"
        },
        {
-        "name": "Guild: Coin Supercharger x map",
+        "name": "Talent: Cash Money",
         "val": 46.6667,
-        "fmt": "raw",
-        "children": [
-         {
-          "name": "Map Factor",
-          "val": 7,
-          "fmt": "x",
-          "note": "map=304"
-         },
-         {
-          "name": "Guild Base",
-          "val": 6.66667,
-          "fmt": "raw"
-         }
-        ]
+        "fmt": "raw"
        },
        {
         "name": "Card: Molti",
@@ -1887,6 +1833,24 @@
         ]
        },
        {
+        "name": "Guild: Coin Supercharger x map",
+        "val": 33.3333,
+        "fmt": "raw",
+        "children": [
+         {
+          "name": "Guild Base",
+          "val": 6.66667,
+          "fmt": "raw"
+         },
+         {
+          "name": "Map Factor",
+          "val": 5,
+          "fmt": "x",
+          "note": "map=208"
+         }
+        ]
+       },
+       {
         "name": "Flurbo Shop: Monster Cash",
         "val": 25,
         "fmt": "raw"
@@ -1894,6 +1858,24 @@
        {
         "name": "Box Rewards: Monster Cash",
         "val": 23.4,
+        "fmt": "raw"
+       }
+      ]
+     },
+     {
+      "name": "Divinity and Crop Scientist",
+      "val": 141.336,
+      "fmt": "x",
+      "children": [
+       {
+        "name": "Crop Scientist: Cash",
+        "val": 12803.6,
+        "fmt": "raw",
+        "note": "294 crops"
+       },
+       {
+        "name": "Divinity Minor: Harriep",
+        "val": 1229.93,
         "fmt": "raw"
        }
       ]
@@ -2045,25 +2027,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1667.98,
+     "value": 1676.79,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 14382,
+     "value": 14632.4,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 138183,
+     "value": 138530,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 14133.6,
+     "value": 14416.6,
      "format": "raw"
     },
     {
@@ -2297,13 +2279,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Divinity and Crop Scientist",
-     "value": 141.298,
+     "value": 141.336,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Divinity and Crop Scientist > Divinity Minor: Harriep",
-     "value": 1226.21,
+     "value": 1229.93,
      "format": "raw"
     },
     {
@@ -2315,8 +2297,14 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 133.652,
+     "value": 142.84,
      "format": "x"
+    },
+    {
+     "depth": 1,
+     "path": "Coin Multiplier > Other Additive Sources > Talent: Cash Money",
+     "value": 46.6667,
+     "format": "raw"
     },
     {
      "depth": 1,
@@ -2351,7 +2339,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Guild: Coin Supercharger x map",
-     "value": 46.6667,
+     "value": 33.3333,
      "format": "raw"
     },
     {
@@ -2363,13 +2351,25 @@
     {
      "depth": 2,
      "path": "Coin Multiplier > Other Additive Sources > Guild: Coin Supercharger x map > Map Factor",
-     "value": 7,
+     "value": 5,
      "format": "x"
     },
     {
      "depth": 1,
+     "path": "Coin Multiplier > Other Additive Sources > Talent: Coins For Charon",
+     "value": 582.517,
+     "format": "raw"
+    },
+    {
+     "depth": 1,
+     "path": "Coin Multiplier > Other Additive Sources > Talent: American Tipper",
+     "value": 281.409,
+     "format": "raw"
+    },
+    {
+     "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 1758.67,
+     "value": 1780.2,
      "format": "raw"
     },
     {
@@ -2443,16 +2443,16 @@
    "afk_target": "w7b4",
    "afk_target_name": "Eggroll",
    "monster_hp": 4e+26,
-   "max_damage": 1.54676e+25,
+   "max_damage": 1.59561e+25,
    "overkill_tier": 1,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 354063000000000000000,
+   "coin_multi_x": 358699000000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 354063000000000000000,
+    "val": 358699000000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
@@ -2480,26 +2480,26 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1896.72,
+      "val": 1914.94,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 160126,
+        "val": 161607,
         "fmt": "raw",
-        "note": "STR 973227, bubble value 41.1"
+        "note": "STR 982175, bubble value 41.1"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 15485.7,
+        "val": 15674.4,
         "fmt": "raw",
-        "note": "WIS 246381, bubble value 15.7"
+        "note": "WIS 249424, bubble value 15.7"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 13960.4,
+        "val": 14112,
         "fmt": "raw",
-        "note": "AGI 253388, bubble value 13.8"
+        "note": "AGI 256204, bubble value 13.8"
        }
       ]
      },
@@ -2555,7 +2555,7 @@
      },
      {
       "name": "Other Additive Sources",
-      "val": 162.016,
+      "val": 162.533,
       "fmt": "x",
       "children": [
        {
@@ -2566,7 +2566,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 4215.62,
+        "val": 4267.35,
         "fmt": "raw"
        },
        {
@@ -2684,7 +2684,7 @@
      },
      {
       "name": "Divinity and Crop Scientist",
-      "val": 141.298,
+      "val": 141.336,
       "fmt": "x",
       "children": [
        {
@@ -2695,7 +2695,7 @@
        },
        {
         "name": "Divinity Minor: Harriep",
-        "val": 1226.21,
+        "val": 1229.93,
         "fmt": "raw"
        }
       ]
@@ -2854,25 +2854,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1896.72,
+     "value": 1914.94,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 160126,
+     "value": 161607,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 13960.4,
+     "value": 14112,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 15485.7,
+     "value": 15674.4,
      "format": "raw"
     },
     {
@@ -3112,13 +3112,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Divinity and Crop Scientist",
-     "value": 141.298,
+     "value": 141.336,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Divinity and Crop Scientist > Divinity Minor: Harriep",
-     "value": 1226.21,
+     "value": 1229.93,
      "format": "raw"
     },
     {
@@ -3130,7 +3130,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 162.016,
+     "value": 162.533,
      "format": "x"
     },
     {
@@ -3202,7 +3202,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 4215.62,
+     "value": 4267.35,
      "format": "raw"
     },
     {
@@ -3276,16 +3276,16 @@
    "afk_target": "Spelunking1",
    "afk_target_name": "Decaying Crevasse",
    "monster_hp": 5,
-   "max_damage": 5.11227e+25,
+   "max_damage": 5.24029e+25,
    "overkill_tier": 35,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 42921400000000000000,
+   "coin_multi_x": 43425900000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 42921400000000000000,
+    "val": 43425900000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
@@ -3313,26 +3313,26 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1694.75,
+      "val": 1711.46,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 142453,
+        "val": 143819,
         "fmt": "raw",
-        "note": "WIS 808140, bubble value 44.1"
+        "note": "WIS 815916, bubble value 44.1"
        },
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 14256.8,
+        "val": 14409.8,
         "fmt": "raw",
-        "note": "STR 256401, bubble value 13.9"
+        "note": "STR 259149, bubble value 13.9"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 12665,
+        "val": 12816.6,
         "fmt": "raw",
-        "note": "AGI 229957, bubble value 13.8"
+        "note": "AGI 232500, bubble value 13.8"
        }
       ]
      },
@@ -3388,7 +3388,7 @@
      },
      {
       "name": "Divinity and Crop Scientist",
-      "val": 141.298,
+      "val": 141.336,
       "fmt": "x",
       "children": [
        {
@@ -3399,14 +3399,14 @@
        },
        {
         "name": "Divinity Minor: Harriep",
-        "val": 1226.21,
+        "val": 1229.93,
         "fmt": "raw"
        }
       ]
      },
      {
       "name": "Other Additive Sources",
-      "val": 133.652,
+      "val": 133.867,
       "fmt": "x",
       "children": [
        {
@@ -3423,7 +3423,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 1758.67,
+        "val": 1780.2,
         "fmt": "raw"
        },
        {
@@ -3663,25 +3663,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1694.75,
+     "value": 1711.46,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 14256.8,
+     "value": 14409.8,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 12665,
+     "value": 12816.6,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 142453,
+     "value": 143819,
      "format": "raw"
     },
     {
@@ -3915,13 +3915,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Divinity and Crop Scientist",
-     "value": 141.298,
+     "value": 141.336,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Divinity and Crop Scientist > Divinity Minor: Harriep",
-     "value": 1226.21,
+     "value": 1229.93,
      "format": "raw"
     },
     {
@@ -3933,7 +3933,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 133.652,
+     "value": 133.867,
      "format": "x"
     },
     {
@@ -3987,7 +3987,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 1758.67,
+     "value": 1780.2,
      "format": "raw"
     },
     {
@@ -4061,16 +4061,16 @@
    "afk_target": "Spelunking0",
    "afk_target_name": "Fearful Tunnel",
    "monster_hp": 5,
-   "max_damage": 2.95626e+24,
+   "max_damage": 3.00444e+24,
    "overkill_tier": 34,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 33135400000000000000,
+   "coin_multi_x": 33461400000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 33135400000000000000,
+    "val": 33461400000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
@@ -4098,26 +4098,26 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1307.53,
+      "val": 1318,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 104447,
+        "val": 105258,
         "fmt": "raw",
-        "note": "AGI 676663, bubble value 38.6"
+        "note": "AGI 681900, bubble value 38.6"
        },
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 13171.9,
+        "val": 13283.2,
         "fmt": "raw",
-        "note": "STR 236880, bubble value 13.9"
+        "note": "STR 238811, bubble value 13.9"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 13033.1,
+        "val": 13158.9,
         "fmt": "raw",
-        "note": "WIS 207441, bubble value 15.7"
+        "note": "WIS 209450, bubble value 15.7"
        }
       ]
      },
@@ -4173,7 +4173,7 @@
      },
      {
       "name": "Divinity and Crop Scientist",
-      "val": 141.298,
+      "val": 141.336,
       "fmt": "x",
       "children": [
        {
@@ -4184,14 +4184,14 @@
        },
        {
         "name": "Divinity Minor: Harriep",
-        "val": 1226.21,
+        "val": 1229.93,
         "fmt": "raw"
        }
       ]
      },
      {
       "name": "Other Additive Sources",
-      "val": 133.66,
+      "val": 133.867,
       "fmt": "x",
       "children": [
        {
@@ -4208,7 +4208,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 1759.51,
+        "val": 1780.2,
         "fmt": "raw"
        },
        {
@@ -4448,25 +4448,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1307.53,
+     "value": 1318,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 13171.9,
+     "value": 13283.2,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 104447,
+     "value": 105258,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 13033.1,
+     "value": 13158.9,
      "format": "raw"
     },
     {
@@ -4700,13 +4700,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Divinity and Crop Scientist",
-     "value": 141.298,
+     "value": 141.336,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Divinity and Crop Scientist > Divinity Minor: Harriep",
-     "value": 1226.21,
+     "value": 1229.93,
      "format": "raw"
     },
     {
@@ -4718,7 +4718,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 133.66,
+     "value": 133.867,
      "format": "x"
     },
     {
@@ -4772,7 +4772,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 1759.51,
+     "value": 1780.2,
      "format": "raw"
     },
     {
@@ -4846,16 +4846,16 @@
    "afk_target": "Ore2",
    "afk_target_name": "Flintil",
    "monster_hp": 5,
-   "max_damage": 8.3504e+23,
+   "max_damage": 8.65358e+23,
    "overkill_tier": 49,
    "overkill_exponent": 2,
    "overkill_partial": false,
-   "coin_multi_x": 10269300000000000000,
+   "coin_multi_x": 10405000000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 10269300000000000000,
+    "val": 10405000000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
@@ -4883,26 +4883,26 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 410.033,
+      "val": 414.671,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 14368.1,
+        "val": 14521.1,
         "fmt": "raw",
-        "note": "STR 258393, bubble value 13.9"
+        "note": "STR 261186, bubble value 13.9"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 13897.8,
+        "val": 14070.8,
         "fmt": "raw",
-        "note": "WIS 221094, bubble value 15.7"
+        "note": "WIS 223866, bubble value 15.7"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 12637.4,
+        "val": 12775.2,
         "fmt": "raw",
-        "note": "AGI 229335, bubble value 13.8"
+        "note": "AGI 231899, bubble value 13.8"
        }
       ]
      },
@@ -4958,7 +4958,7 @@
      },
      {
       "name": "Divinity and Crop Scientist",
-      "val": 141.298,
+      "val": 141.336,
       "fmt": "x",
       "children": [
        {
@@ -4969,14 +4969,14 @@
        },
        {
         "name": "Divinity Minor: Harriep",
-        "val": 1226.21,
+        "val": 1229.93,
         "fmt": "raw"
        }
       ]
      },
      {
       "name": "Other Additive Sources",
-      "val": 133.251,
+      "val": 133.466,
       "fmt": "x",
       "children": [
        {
@@ -4993,7 +4993,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 1758.58,
+        "val": 1780.11,
         "fmt": "raw"
        },
        {
@@ -5233,25 +5233,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 410.033,
+     "value": 414.671,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 14368.1,
+     "value": 14521.1,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 12637.4,
+     "value": 12775.2,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 13897.8,
+     "value": 14070.8,
      "format": "raw"
     },
     {
@@ -5485,13 +5485,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Divinity and Crop Scientist",
-     "value": 141.298,
+     "value": 141.336,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Divinity and Crop Scientist > Divinity Minor: Harriep",
-     "value": 1226.21,
+     "value": 1229.93,
      "format": "raw"
     },
     {
@@ -5503,7 +5503,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 133.251,
+     "value": 133.466,
      "format": "x"
     },
     {
@@ -5557,7 +5557,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 1758.58,
+     "value": 1780.11,
      "format": "raw"
     },
     {
@@ -5631,16 +5631,16 @@
    "afk_target": "Spelunking2",
    "afk_target_name": "Buried Church",
    "monster_hp": 5,
-   "max_damage": 1.41347e+24,
+   "max_damage": 1.43933e+24,
    "overkill_tier": 33,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 24531800000000000000,
+   "coin_multi_x": 24724300000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 24531800000000000000,
+    "val": 24724300000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
@@ -5668,26 +5668,26 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 962.724,
+      "val": 968.438,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 69407.2,
+        "val": 69654,
         "fmt": "raw",
-        "note": "STR 421796, bubble value 41.1"
+        "note": "STR 423478, bubble value 41.1"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 14086.5,
+        "val": 14259.4,
         "fmt": "raw",
-        "note": "WIS 224007, bubble value 15.7"
+        "note": "WIS 226803, bubble value 15.7"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 12678.8,
+        "val": 12830.3,
         "fmt": "raw",
-        "note": "AGI 230200, bubble value 13.8"
+        "note": "AGI 232769, bubble value 13.8"
        }
       ]
      },
@@ -5743,7 +5743,7 @@
      },
      {
       "name": "Divinity and Crop Scientist",
-      "val": 141.298,
+      "val": 141.336,
       "fmt": "x",
       "children": [
        {
@@ -5754,14 +5754,14 @@
        },
        {
         "name": "Divinity Minor: Harriep",
-        "val": 1226.21,
+        "val": 1229.93,
         "fmt": "raw"
        }
       ]
      },
      {
       "name": "Other Additive Sources",
-      "val": 134.396,
+      "val": 134.616,
       "fmt": "x",
       "children": [
        {
@@ -5778,7 +5778,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 1792.13,
+        "val": 1814.12,
         "fmt": "raw"
        },
        {
@@ -6018,25 +6018,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 962.724,
+     "value": 968.438,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 69407.2,
+     "value": 69654,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 12678.8,
+     "value": 12830.3,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 14086.5,
+     "value": 14259.4,
      "format": "raw"
     },
     {
@@ -6270,13 +6270,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Divinity and Crop Scientist",
-     "value": 141.298,
+     "value": 141.336,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Divinity and Crop Scientist > Divinity Minor: Harriep",
-     "value": 1226.21,
+     "value": 1229.93,
      "format": "raw"
     },
     {
@@ -6288,7 +6288,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 134.396,
+     "value": 134.616,
      "format": "x"
     },
     {
@@ -6342,7 +6342,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 1792.13,
+     "value": 1814.12,
      "format": "raw"
     },
     {
@@ -6416,16 +6416,16 @@
    "afk_target": "Spelunking0",
    "afk_target_name": "Fearful Tunnel",
    "monster_hp": 5,
-   "max_damage": 1.62555e+24,
+   "max_damage": 1.65865e+24,
    "overkill_tier": 33,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 42778100000000000000,
+   "coin_multi_x": 43190400000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 42778100000000000000,
+    "val": 43190400000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
@@ -6453,26 +6453,26 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1683.45,
+      "val": 1696.5,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 141351,
+        "val": 142365,
         "fmt": "raw",
-        "note": "WIS 801808, bubble value 44.1"
+        "note": "WIS 807620, bubble value 44.1"
        },
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 14215.1,
+        "val": 14368.1,
         "fmt": "raw",
-        "note": "STR 255644, bubble value 13.9"
+        "note": "STR 258395, bubble value 13.9"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 12678.8,
+        "val": 12816.6,
         "fmt": "raw",
-        "note": "AGI 230093, bubble value 13.8"
+        "note": "AGI 232647, bubble value 13.8"
        }
       ]
      },
@@ -6528,7 +6528,7 @@
      },
      {
       "name": "Divinity and Crop Scientist",
-      "val": 141.298,
+      "val": 141.336,
       "fmt": "x",
       "children": [
        {
@@ -6539,14 +6539,14 @@
        },
        {
         "name": "Divinity Minor: Harriep",
-        "val": 1226.21,
+        "val": 1229.93,
         "fmt": "raw"
        }
       ]
      },
      {
       "name": "Other Additive Sources",
-      "val": 133.722,
+      "val": 133.937,
       "fmt": "x",
       "children": [
        {
@@ -6563,7 +6563,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 1758.69,
+        "val": 1780.23,
         "fmt": "raw"
        },
        {
@@ -6803,25 +6803,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1683.45,
+     "value": 1696.5,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 14215.1,
+     "value": 14368.1,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 12678.8,
+     "value": 12816.6,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 141351,
+     "value": 142365,
      "format": "raw"
     },
     {
@@ -7055,13 +7055,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Divinity and Crop Scientist",
-     "value": 141.298,
+     "value": 141.336,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Divinity and Crop Scientist > Divinity Minor: Harriep",
-     "value": 1226.21,
+     "value": 1229.93,
      "format": "raw"
     },
     {
@@ -7073,7 +7073,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 133.722,
+     "value": 133.937,
      "format": "x"
     },
     {
@@ -7127,7 +7127,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 1758.69,
+     "value": 1780.23,
      "format": "raw"
     },
     {
@@ -7201,16 +7201,16 @@
    "afk_target": "Ore1",
    "afk_target_name": "Sparkie",
    "monster_hp": 5,
-   "max_damage": 1.92852e+24,
+   "max_damage": 1.96041e+24,
    "overkill_tier": 49,
    "overkill_exponent": 2,
    "overkill_partial": false,
-   "coin_multi_x": 25689500000000000000,
+   "coin_multi_x": 25998800000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 25689500000000000000,
+    "val": 25998800000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
@@ -7238,26 +7238,26 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1012.6,
+      "val": 1022.84,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 74591.1,
+        "val": 75290.5,
         "fmt": "raw",
-        "note": "STR 453266, bubble value 41.1"
+        "note": "STR 457625, bubble value 41.1"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 13834.9,
+        "val": 14007.9,
         "fmt": "raw",
-        "note": "WIS 220232, bubble value 15.7"
+        "note": "WIS 222992, bubble value 15.7"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 12733.9,
+        "val": 12885.5,
         "fmt": "raw",
-        "note": "AGI 231191, bubble value 13.8"
+        "note": "AGI 233765, bubble value 13.8"
        }
       ]
      },
@@ -7313,7 +7313,7 @@
      },
      {
       "name": "Divinity and Crop Scientist",
-      "val": 141.298,
+      "val": 141.336,
       "fmt": "x",
       "children": [
        {
@@ -7324,14 +7324,14 @@
        },
        {
         "name": "Divinity Minor: Harriep",
-        "val": 1226.21,
+        "val": 1229.93,
         "fmt": "raw"
        }
       ]
      },
      {
       "name": "Other Additive Sources",
-      "val": 133.731,
+      "val": 133.951,
       "fmt": "x",
       "children": [
        {
@@ -7348,7 +7348,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 1792.61,
+        "val": 1814.6,
         "fmt": "raw"
        },
        {
@@ -7588,25 +7588,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1012.6,
+     "value": 1022.84,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 74591.1,
+     "value": 75290.5,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 12733.9,
+     "value": 12885.5,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 13834.9,
+     "value": 14007.9,
      "format": "raw"
     },
     {
@@ -7840,13 +7840,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Divinity and Crop Scientist",
-     "value": 141.298,
+     "value": 141.336,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Divinity and Crop Scientist > Divinity Minor: Harriep",
-     "value": 1226.21,
+     "value": 1229.93,
      "format": "raw"
     },
     {
@@ -7858,7 +7858,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 133.731,
+     "value": 133.951,
      "format": "x"
     },
     {
@@ -7912,7 +7912,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 1792.61,
+     "value": 1814.6,
      "format": "raw"
     },
     {
@@ -7986,16 +7986,16 @@
    "afk_target": "w7a6",
    "afk_target_name": "Noble Clam",
    "monster_hp": 1000000000000000000,
-   "max_damage": 4.65101e+23,
+   "max_damage": 4.75693e+23,
    "overkill_tier": 8,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 10283900000000000000,
+   "coin_multi_x": 10374300000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 10283900000000000000,
+    "val": 10374300000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
@@ -8051,26 +8051,26 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 269.64,
+      "val": 271.534,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 9583.36,
+        "val": 9639,
         "fmt": "raw",
-        "note": "STR 172341, bubble value 13.9"
+        "note": "STR 173490, bubble value 13.9"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 9259.97,
+        "val": 9338.58,
         "fmt": "raw",
-        "note": "WIS 147298, bubble value 15.7"
+        "note": "WIS 148582, bubble value 15.7"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 8020.69,
+        "val": 8075.81,
         "fmt": "raw",
-        "note": "AGI 145518, bubble value 13.8"
+        "note": "AGI 146517, bubble value 13.8"
        }
       ]
      },
@@ -8098,7 +8098,7 @@
      },
      {
       "name": "Divinity and Crop Scientist",
-      "val": 141.298,
+      "val": 141.336,
       "fmt": "x",
       "children": [
        {
@@ -8109,14 +8109,14 @@
        },
        {
         "name": "Divinity Minor: Harriep",
-        "val": 1226.21,
+        "val": 1229.93,
         "fmt": "raw"
        }
       ]
      },
      {
       "name": "Other Additive Sources",
-      "val": 138.625,
+      "val": 138.832,
       "fmt": "x",
       "children": [
        {
@@ -8133,7 +8133,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 1766.92,
+        "val": 1787.62,
         "fmt": "raw"
        },
        {
@@ -8390,25 +8390,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 269.64,
+     "value": 271.534,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 9583.36,
+     "value": 9639,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 8020.69,
+     "value": 8075.81,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 9259.97,
+     "value": 9338.58,
      "format": "raw"
     },
     {
@@ -8642,13 +8642,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Divinity and Crop Scientist",
-     "value": 141.298,
+     "value": 141.336,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Divinity and Crop Scientist > Divinity Minor: Harriep",
-     "value": 1226.21,
+     "value": 1229.93,
      "format": "raw"
     },
     {
@@ -8660,7 +8660,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 138.625,
+     "value": 138.832,
      "format": "x"
     },
     {
@@ -8732,7 +8732,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 1766.92,
+     "value": 1787.62,
      "format": "raw"
     },
     {
