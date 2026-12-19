@@ -488,3 +488,7 @@ brain.py adapt_obols: obols.py card_lines per character (Family -> Global), Slab
 
 ## T224 (2026-12-19) queue 30 e half
 SLAB_SOURCE: all 8 Hyper obols sourced from idleon.wiki Obols Hyper table. Circles (Lucky Rolls 4% DR, Stragiwisluk 2% all stats, Supa Damagio 3% dmg, Destruction 2% MK/tier) = Hyper Obol Stack; Lucky Rolls also Gem Shop Limited Specials random Hyper. Squares (Rare Drops 10% DR, All Statisticals 5% all stats, Mega Damagio 12% dmg, Decimation 6% MK/tier) = Hyper Obol Stack Square Edition. Stack contents not listed on the wiki. % gain for retool lines needs a runner adapter (manager has no descriptor scorer).
+
+
+## T225 (2026-12-19) queue 30 (e) obol % gain
+Runner ae7e99c: 'obols' swap adapter in run-upgrades.mjs (perChar, swap). Row = personal-board obol whose map (obolMapsData[ci][slot]) is short of the best roll; apply() writes the best roll alone (retool replaces both rolls; Kruk/Lava keep other rolls, misc only), every descriptor re-scored, put back. Zemo on 20261219T0200: 21 rows, top +0.048% credited kills (Molten Dead Divine), drop rate ~+0.01% per retool. Manager obols.py: gains() + BAR 0.1, card_lines filters and appends best % (my read: per-obol best over all stats). Family board unscored, lines unchanged.

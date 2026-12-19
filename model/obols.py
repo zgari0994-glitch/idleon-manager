@@ -197,7 +197,36 @@ def build(D=None):
         rows += [check(o, nick, storage) for o in board if o.get('rawName', '').startswith('Obol')]
     rows += [check(o, 'Family', storage) for o in D.get('account.obols.list')
              if o.get('rawName', '').startswith('Obol')]
-    return {'save': D.stamp, 'age_hours': D.age_hours, 'rows': rows, 'slab': slab(D, storage)}
+    return {'save': D.stamp, 'age_hours': D.age_hours, 'rows': rows, 'slab': slab(D, storage), 'gains': gains()}
+
+
+BAR = 0.1  # % gain a retool line needs to show (A: Zack 12-09, upgrade lines)
+
+
+def gains(path=None):
+    """(nick, obol name) -> best % gain over all stats, from the runner's obols adapter (T225). None = not run yet."""
+    import gzip
+    import json
+    import os
+    root = Path(__file__).resolve().parent.parent / 'results' / 'corgan'
+    path = path or os.environ.get('OBOL_GAINS') or next((str(root / f) for f in ('upgrades.json', 'upgrades.json.gz') if (root / f).exists()), None)
+    if not path:
+        return None
+    op = gzip.open if path.endswith('.gz') else open
+    with op(path, 'rt') as f:
+        sysd = (json.load(f).get('systems') or {}).get('obols')
+    if not sysd:
+        return None
+    out = {}
+    for c in sysd.get('characters') or []:
+        nick = NICK.get(c.get('name'), c.get('name'))
+        for st in c.get('stats') or []:
+            for r in st.get('ranked_by_gain_per_cost') or []:
+                k = (nick, r['name'].replace('|', ' ').replace('_', ' '))
+                g = r.get('gain_pct') or 0
+                if g > out.get(k, (0, ''))[0]:
+                    out[k] = (g, (st.get('skill') or '') + ' ' + st['stat'])
+    return out
 
 
 def card_lines(res, who):
@@ -209,9 +238,15 @@ def card_lines(res, who):
         g = groups.setdefault((r['obol'], tuple(r['gap'])), {'n': 0, 'r': r})
         g['n'] += 1
     out = []
+    G = res.get('gains')
     for (name, gap), g in groups.items():
         r, n = g['r'], g['n']
         what = f"{n}x {name}" if n > 1 else name
+        if G is not None and who != 'Family' and any(k[0] == who for k in G):
+            best = G.get((who, name.replace('|', ' ')))
+            if not best or best[0] < BAR:
+                continue  # under the 0.1% bar (or moves no stat)
+            gap = gap + (f"best roll = +{best[0]:.1f}% {best[1].strip().replace('-', ' ')}",)
         if r['tries']:
             out.append(f"Retool {what}: {' and '.join(gap)} still open (about 1 in {r['tries']} retools for the best roll, my read on the spread)")
         else:
