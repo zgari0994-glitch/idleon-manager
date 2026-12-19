@@ -1,6 +1,6 @@
 {
  "v": 2,
- "save": "20261219T0200",
+ "save": "20261219T1718",
  "day": "2026-12-19",
  "systems": {
   "achievements": {
@@ -334,9 +334,7 @@
    "target": "0 unspent on all 11, no cap 0",
    "src": "Griffy",
    "finished": false,
-   "flags": [
-    "STALL: live now unchanged 3 pulls"
-   ],
+   "flags": [],
    "cadence": "daily",
    "look_at": "characters[].anvil: producing, cap, availablePoints",
    "who": "every character (own anvil)",
@@ -425,7 +423,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Anvil [feeder] rung 1/3: now 63 (live) -> 0 unspent on all 11, no cap 0. Next: Spend 29 anvil points on Ticles, 11 on Totle (then the 2-4 on the rest) [my_read (data)] (+3 more scored) | STALL: live now unchanged 3 pulls"
+   "summary": "Anvil [feeder] rung 1/3: now 63 (live) -> 0 unspent on all 11, no cap 0. Next: Spend 29 anvil points on Ticles, 11 on Totle (then the 2-4 on the rest) [my_read (data)] (+3 more scored)"
   },
   "arcade": {
    "slug": "arcade",
@@ -435,7 +433,7 @@
    "section": "Arcade",
    "rung": 1,
    "rungs": 3,
-   "now": 5,
+   "now": 38,
    "now_src": "live",
    "now_path": "arcade.balls",
    "op": "<=",
@@ -476,7 +474,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Arcade [feeder] rung 1/3: now 5 (live) -> Spend 292 balls on S tier (Tab 1 talent points first). Next: Dump balls into Tab 1 talent points bonus [Griffy]"
+   "summary": "Arcade [feeder] rung 1/3: now 38 (live) -> Spend 292 balls on S tier (Tab 1 talent points first). Next: Dump balls into Tab 1 talent points bonus [Griffy]"
   },
   "armor_sets": {
    "slug": "armor_sets",
@@ -1040,7 +1038,7 @@
    "section": "Cards",
    "rung": 1,
    "rungs": 5,
-   "now": 23336,
+   "now": 27935,
    "now_src": "live",
    "now_path": "cards.Coralcave_Guardian.amount",
    "op": ">=",
@@ -1093,7 +1091,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Cards [feeder] rung 1/5: now 23,336 (live) -> 400001. Next: Farm Coralcave Guardian cards with the DR preset [Pulse 2026-09-07] (+1 more scored)"
+   "summary": "Cards [feeder] rung 1/5: now 27,935 (live) -> 400001. Next: Farm Coralcave Guardian cards with the DR preset [Pulse 2026-09-07] (+1 more scored)"
   },
   "caverns": {
    "slug": "caverns",
@@ -1369,7 +1367,7 @@
    "section": "none (AutoReview does not rate it)",
    "rung": 2,
    "rungs": 2,
-   "now": 195,
+   "now": 201,
    "now_src": "live",
    "now_path": "currencies.ColosseumTickets.totalAmount",
    "op": ">=",
@@ -1410,7 +1408,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Colo Scores [independent] rung 2/2: now 195 (live) -> Farm W5 + W6 colos for golden foods. Next: Spend tickets on W6 (and W5, lagging at 23.8M) for golden food [Griffy]"
+   "summary": "Colo Scores [independent] rung 2/2: now 201 (live) -> Farm W5 + W6 colos for golden foods. Next: Spend tickets on W6 (and W5, lagging at 23.8M) for golden food [Griffy]"
   },
   "companions": {
    "slug": "companions",
@@ -3547,7 +3545,7 @@
    "section": "Library",
    "rung": 1,
    "rungs": 3,
-   "now": 293,
+   "now": 302,
    "now_src": "live",
    "now_path": "libraryTimes.bookCount",
    "op": ">=",
@@ -3588,7 +3586,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Library [feeder] rung 1/3: now 293 (live) -> Book the card's #1-9 ranked talents to 328 (e.g. Archlord Of The Pirates 223, Dank Rank.... Next: Spend books on the top ranked talent (always show #1-55 rank) [AutoReview + Griffy 2026-10-04]"
+   "summary": "Library [feeder] rung 1/3: now 302 (live) -> Book the card's #1-9 ranked talents to 328 (e.g. Archlord Of The Pirates 223, Dank Rank.... Next: Spend books on the top ranked talent (always show #1-55 rank) [AutoReview + Griffy 2026-10-04]"
   },
   "meals": {
    "slug": "meals",
@@ -4119,7 +4117,9 @@
    "target": "Pick up a black star or two (first 8 doubler placements are solved)",
    "src": "Pulse",
    "finished": false,
-   "flags": [],
+   "flags": [
+    "STALL: live now unchanged 4 pulls"
+   ],
    "cadence": "weekly",
    "look_at": "account.gaming.palette + paletteLuck",
    "who": "Autistastic\"   # Gaming owner (data_map gaming)",
@@ -4160,7 +4160,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Palette [feeder] rung 1/3: now 15 (live) -> Pick up a black star or two (first 8 doubler placements are solved). Next: Check black star count + where Pulse's doubler placements go; move/add stars [Pulse]"
+   "summary": "Palette [feeder] rung 1/3: now 15 (live) -> Pick up a black star or two (first 8 doubler placements are solved). Next: Check black star count + where Pulse's doubler placements go; move/add stars [Pulse] | STALL: live now unchanged 4 pulls"
   },
   "poppy": {
    "slug": "poppy",
@@ -4654,7 +4654,7 @@
    "section": "Royal Armory",
    "rung": 2,
    "rungs": 3,
-   "now": 426,
+   "now": 457,
    "now_src": "live",
    "now_path": "royalGuardian.armory.totalLevels",
    "op": ">=",
@@ -4662,8 +4662,7 @@
    "src": "Toolbox",
    "finished": false,
    "flags": [
-    "TARGET HIT (live 426 >= 260): rung 1 done, now rung 2 -> 270 levels unlocks Resource Grades (+1 Grade per refill: ...",
-    "STALL: live now unchanged 3 pulls",
+    "TARGET HIT (live 457 >= 260): rung 1 done, now rung 2 -> 270 levels unlocks Resource Grades (+1 Grade per refill: ...",
     "TRIGGER fired (Resource Grades cost covered (61.8K RGres10)): buy Resource Grades once 270 armory levels unlock it"
    ],
    "cadence": "daily",
@@ -4683,7 +4682,7 @@
      "then": "buy Resource Grades once 270 armory levels unlock it",
      "source": "Toolbox",
      "state": "fired",
-     "cur": 965133.7045290321,
+     "cur": 292886.54690475337,
      "val": 61824
     },
     {
@@ -4714,7 +4713,7 @@
     "Autistomatic"
    ],
    "split": null,
-   "summary": "Royal Armory [feeder] rung 2/3: now 426 (live) -> 270 levels unlocks Resource Grades (+1 Grade per refill: +50% max resources, +25% colle.... Next: Buy the affordable armory levels each day (cheapest first, card lists them live), Royal Talent Points I 66 ... [Toolbox] | TARGET HIT (live 426 >= 260): rung 1 done, now rung 2 -> 270 levels unlocks Resource Grades (+1 Grade per refill: ... | STALL: live now unchanged 3 pulls | TRIGGER fired (Resource Grades cost covered (61.8K RGres10)): buy Resource Grades once 270 armory levels unlock it"
+   "summary": "Royal Armory [feeder] rung 2/3: now 457 (live) -> 270 levels unlocks Resource Grades (+1 Grade per refill: +50% max resources, +25% colle.... Next: Buy the affordable armory levels each day (cheapest first, card lists them live), Royal Talent Points I 66 ... [Toolbox] | TARGET HIT (live 457 >= 260): rung 1 done, now rung 2 -> 270 levels unlocks Resource Grades (+1 Grade per refill: ... | TRIGGER fired (Resource Grades cost covered (61.8K RGres10)): buy Resource Grades once 270 armory levels unlock it"
   },
   "sailing": {
    "slug": "sailing",
@@ -4828,7 +4827,7 @@
    "section": "none (AutoReview does not rate it)",
    "rung": 1,
    "rungs": 4,
-   "now": 228.0,
+   "now": 229.0,
    "now_src": "live",
    "now_path": "shrines[*].shrineLevel|sum",
    "op": ">=",
@@ -4874,7 +4873,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Shrines [feeder] rung 1/4: now 228 (live) -> All shrines on the farming map for damage + drop rate. Next: Check which town gives the most shrine XP for where everyone is AFK now; move shrines there if map 150 is n... [Griffy]"
+   "summary": "Shrines [feeder] rung 1/4: now 229 (live) -> All shrines on the farming map for damage + drop rate. Next: Check which town gives the most shrine XP for where everyone is AFK now; move shrines there if map 150 is n... [Griffy]"
   },
   "slab": {
    "slug": "slab",
@@ -4884,7 +4883,7 @@
    "section": "Slab",
    "rung": 2,
    "rungs": 3,
-   "now": 1614,
+   "now": 1617,
    "now_src": "live",
    "now_path": "looty.lootedItems",
    "op": ">=",
@@ -4892,7 +4891,7 @@
    "src": "Griffy",
    "finished": false,
    "flags": [
-    "TARGET HIT (live 1,614 >= 1,600): rung 1 done, now rung 2 -> Easy grabs: new fish, cheap catching tool, marbles, Bone ..."
+    "TARGET HIT (live 1,617 >= 1,600): rung 1 done, now rung 2 -> Easy grabs: new fish, cheap catching tool, marbles, Bone ..."
    ],
    "cadence": "weekly",
    "look_at": "looted count",
@@ -4922,7 +4921,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Slab [independent] rung 2/3: now 1,614 (live) -> Easy grabs: new fish, cheap catching tool, marbles, Bone Meal, Icebreaker. Next: Grab 40 easy Slab items (fish, catching tool, marbles, Bone Meal, Icebreaker) [Griffy 2026-04-23 kD7KZ5zX6Ss 00:47:59] | TARGET HIT (live 1,614 >= 1,600): rung 1 done, now rung 2 -> Easy grabs: new fish, cheap catching tool, marbles, Bone ..."
+   "summary": "Slab [independent] rung 2/3: now 1,617 (live) -> Easy grabs: new fish, cheap catching tool, marbles, Bone Meal, Icebreaker. Next: Grab 40 easy Slab items (fish, catching tool, marbles, Bone Meal, Icebreaker) [Griffy 2026-04-23 kD7KZ5zX6Ss 00:47:59] | TARGET HIT (live 1,617 >= 1,600): rung 1 done, now rung 2 -> Easy grabs: new fish, cheap catching tool, marbles, Bone ..."
   },
   "snail_mail": {
    "slug": "snail_mail",
@@ -4932,7 +4931,7 @@
    "section": "Snail Mail",
    "rung": 1,
    "rungs": 3,
-   "now": 17,
+   "now": 18,
    "now_src": "live",
    "now_path": "gaming.snailLevel",
    "op": ">=",
@@ -4969,7 +4968,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Snail Mail [feeder] rung 1/3: now 17 (live) -> Snail Mail comes from Meadow runs: normal run (no shortcut), go as deep as possible, 3-.... Next: Meadow run (normal, deepest) with 3-4 characters for Snail Mail + Blinding Lanterns [Pulse] | STALL: live now unchanged 4 pulls"
+   "summary": "Snail Mail [feeder] rung 1/3: now 18 (live) -> Snail Mail comes from Meadow runs: normal run (no shortcut), go as deep as possible, 3-.... Next: Meadow run (normal, deepest) with 3-4 characters for Snail Mail + Blinding Lanterns [Pulse] | STALL: live now unchanged 4 pulls"
   },
   "sneaking": {
    "slug": "sneaking",
@@ -5124,7 +5123,7 @@
    "section": "Stamps",
    "rung": 2,
    "rungs": 4,
-   "now": 10511.0,
+   "now": 10522.0,
    "now_src": "live",
    "now_path": "stamps.*[*].level|sum",
    "op": ">=",
@@ -5167,7 +5166,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Stamps [feeder] rung 2/4: now 10,511 (live) -> 11000. Next: Level Ladle stamp toward 180 if materials not reserved [Toolbox]"
+   "summary": "Stamps [feeder] rung 2/4: now 10,522 (live) -> 11000. Next: Level Ladle stamp toward 180 if materials not reserved [Toolbox]"
   },
   "star_signs": {
    "slug": "star_signs",
@@ -5506,7 +5505,7 @@
    "section": "Sushi Station",
    "rung": 1,
    "rungs": 3,
-   "now": 214723555049018100,
+   "now": 392967040202831300,
    "now_src": "live",
    "now_path": "sushiStation.currency.bucks",
    "op": ">=",
@@ -5554,7 +5553,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Sushi Station [independent] rung 1/3: now 2.15e+17 (live) -> Fuel Capacity III 1. Next: Buy Fuel Capacity III (319M), Sushi Tier Vision (1.07B), Shake N' Bake (1.31B), then Fuel Capacity II/I + F... [AutoReview + data]"
+   "summary": "Sushi Station [independent] rung 1/3: now 3.93e+17 (live) -> Fuel Capacity III 1. Next: Buy Fuel Capacity III (319M), Sushi Tier Vision (1.07B), Shake N' Bake (1.31B), then Fuel Capacity II/I + F... [AutoReview + data]"
   },
   "talents": {
    "slug": "talents",
@@ -5775,7 +5774,7 @@
    "section": "none (AutoReview does not rate it)",
    "rung": 1,
    "rungs": 3,
-   "now": 40483,
+   "now": 40549,
    "now_src": "live",
    "now_path": "tome.totalPoints",
    "op": ">=",
@@ -5806,7 +5805,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Tome [independent] rung 1/3: now 40,483 (live) -> No Tome-only pushes; rank follows account progress. Next: None standalone. When working Bubbles/Menagerie/Arcade, note the Tome gain [Griffy 2026-04-23 kD7KZ5zX6Ss 00:42:49]"
+   "summary": "Tome [independent] rung 1/3: now 40,549 (live) -> No Tome-only pushes; rank follows account progress. Next: None standalone. When working Bubbles/Menagerie/Arcade, note the Tome gain [Griffy 2026-04-23 kD7KZ5zX6Ss 00:42:49]"
   },
   "trapping": {
    "slug": "trapping",
@@ -5877,9 +5876,7 @@
    "target": "Kitchen Dream-mare 327",
    "src": "Griffy + AutoReview",
    "finished": false,
-   "flags": [
-    "STALL: live now unchanged 3 pulls"
-   ],
+   "flags": [],
    "cadence": "daily",
    "look_at": "bank 1.62e33 coins vs cheapest open row (Topheavy Charms 3.47e30)",
    "who": "Autistopher",
@@ -5905,7 +5902,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Vault [independent] rung 1/3: now 10,690 (live) -> Kitchen Dream-mare 327. Next: Buy Kitchen Dream-mare, then cheapest open row the coins allow [Griffy 2026-03-27 0qlwJ8Qm-4w 00:07:44] | STALL: live now unchanged 3 pulls"
+   "summary": "Vault [independent] rung 1/3: now 10,690 (live) -> Kitchen Dream-mare 327. Next: Buy Kitchen Dream-mare, then cheapest open row the coins allow [Griffy 2026-03-27 0qlwJ8Qm-4w 00:07:44]"
   },
   "weekly_boss": {
    "slug": "weekly_boss",

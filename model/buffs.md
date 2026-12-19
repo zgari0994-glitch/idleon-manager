@@ -1,8 +1,5 @@
-# Buff sources · save 20261219T0200 vs 20261218T1513
+# Buff sources · save 20261219T1718 vs 20261219T0200
 25 stats, 230 sources owned, 181 missing
-
-## Newly unlocked since last save
-- Sources of daily Corals: Event Shop - Coolral: Boosts daily gain for the Coral Reef in W7 by 1.30x
 
 ## Active: Sources of Crystal Spawn Chance  (12 owned / 3 missing)
 - [x] Chocolatey Chip for more Crystal Mobs
@@ -21,7 +18,7 @@
 - [x] Best Crystal Spawn Chance on Non-Jman: 7.0930% (1 in 14.10)
 - [x] Best Crystal Spawn Chance on Jman: 24.3723% (1 in 4.10)
 
-## Drop Rate: Account wide sources of Drop Rate (+7895.1%)  (39 owned / 40 missing)
+## Drop Rate: Account wide sources of Drop Rate (+7903.2%)  (39 owned / 40 missing)
 - [ ] Bosses n Nightmares- Domeo Magmus card:+6/10.5% Total Drop Rate (Passive) 4 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Ancient Golem card:+12/28% Total Drop Rate (Passive) 3 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Crystal Glunko card:+0/42% Total Drop Rate (Passive) 0 -> 7 · Autistronaut
@@ -34,13 +31,13 @@
 - [ ] Skull of Major Droprate: +280.5% Drop Rate bonus for all characters, always!(1.50 per level after Writhing Gri 187 -> 999999 · account
 - [ ] Plutus the Prosperous: Tier 11.50x Drop Rate 1 -> ∞ · account
 - [ ] Owl - Drop Rate:+862.5% Drop Rate 11 -> ∞ · Autistopher
-- [ ] Stamps - Golden Sixes Stamp: +75.81% Drop RateNote: Can be further increased by Exalted Stamp bonuses 120 -> 210 · Autistopher
+- [ ] Stamps - Golden Sixes Stamp: +78.44% Drop RateNote: Can be further increased by Exalted Stamp bonuses 131 -> 210 · Autistopher
 - [x] Arcade Bonus 27: +60.3% Drop Rate
 - [ ] Obols - Family Obols: +108/228% Drop RateNote: Includes Rare and Hyper Obols, each rerolled with +1% DR 108 -> 228 · account
 - [ ] Alchemy Bubbles - Droppin Loads: +32.57/39.6% Drop RateNext breakpoint: 90% value at level 630 307 -> 6930 · Autistocat
 - [ ] Sigils - Level 3 Trove: +180/1200% 3 -> 5 · Autistocat
 - [x] Weekly Ballot - Drop Rate: +0.0/96.9%(Buff is Inactive)
-- [ ] Equinox: Faux Jewels: +100/180% Drop Rate 20 -> 36 · Autistopher
+- [ ] Equinox: Faux Jewels: +105/180% Drop Rate 21 -> 36 · Autistopher
 - [x] Armor Set - Efaunt Set: +25.0% Drop Rate
 - [x] Hat Rack - Drop Rate: +181.35%45 hats, 1.55x multi
 - [x] Hat Rack - Drop Rate Multi: +3.1%45 hats, 1.55x multi
@@ -48,7 +45,7 @@
 - [ ] Breeding - Shiny Xylobone: +10/20% Drop Rate 10 -> 20 · Autistacular
 - [ ] Breeding - Shiny Choccie: +5/20% Drop Rate 5 -> 20 · Autistacular
 - [ ] Grey Tome Book: 1.81x higher bonuses from the Tome(1.00 per level: Not scaled by Writhing Grimoire) 81 -> 150 · Autistopher
-- [x] Tome- Red Pages:+235.7% Drop Rate40,495 Total Tome PointsIncreases every 100 points over 8000
+- [x] Tome- Red Pages:+236.2% Drop Rate40,560 Total Tome PointsIncreases every 100 points over 8000
 - [x] Cape Vine - Chains of the Gilded Vaultguard+11.6% Drop Rate MultiPlain Vine: 0.29x
 - [ ] Cape Vine - Lovely Balloon+250% Drop RateNot deposited 0 -> 1 · Autistachio
 - [x] Cape Vine - Molten Cloak+8.7% Drop RatePlain Vine: 0.29x
@@ -88,7 +85,7 @@
 - [x] Companions - Crystal Glunko:1.50x Damage, 1.40x Class EXP, 1.30x Drop Rate, and 1.20x extra Kills
 - [x] Companions - Mallay:1.30x Drop Rate
 - [x] These bonuses are applied after the flat account-wide and character-specific bonuses in the shown order.
-- [ ] Siege Breaker Talent - Archlord of the Pirates: 1.1871/1.21035x Drop Rate MULTILevel 434/762 with your current 0.02M -> 1.00M · account
+- [ ] Siege Breaker Talent - Archlord of the Pirates: 1.18933/1.21286x Drop Rate MULTILevel 434/762 with your curren 0.02M -> 1.00M · account
 - [x] Rift - Sneaking Mastery: +30/30% Drop Rate
 - [x] Gem Shop - Island Explorer Pack: 1.2/1.2x Drop Rate MULTI
 - [x] Map-specific: Drop Rate MULTI from Arcane Cultist's 'Overwhelming Energy' talent. See character-specific secti
@@ -103,12 +100,12 @@
 - [x] Character-specific: Drop Rate MULTI from Equipment. See character-specific sections
 
 ## Cards: Sources of Card Drop Chance  (12 owned / 4 missing)
-- [x] Total Card Drop Chance bonus: 17.3x (17.89x if Jman)
+- [x] Total Card Drop Chance bonus: 17.31x (17.9x if Jman)
 - [x] Passive +20% bonus. Not multiplied by other Multi Groups
 - [x] Bribe: Five Aces in the Deck: 1.2/1.2x
 - [x] Vial - Anearful: +131.04%
 - [ ] Stamps - Card Stamp: +657% Card Drop Rate 260 -> 330 · Autistopher
-- [ ] Alchemy Bubbles - Card Champ: +71.83/100% 102 -> 3960 · Autistocat
+- [ ] Alchemy Bubbles - Card Champ: +72.97/100% 108 -> 3960 · Autistocat
 - [ ] Guild Bonus - C2 Card Spotter:+15.88% Card Drop Rate 18 -> 50 · Autistronaut
 - [x] Blunder Hills- Gigafrog card:+35/35% Card Drop Chance
 - [x] Yum-Yum Desert- Snelbie card:+56/56% Card Drop Chance
@@ -135,7 +132,7 @@
 - [ ] Level 26 Pantheon Shrine: +81%Shrines have no Max level. Goal of 32 is arbitrary 26 -> 32 · Autistastic
 - [x] Chaotic Chizoar card to increase Shrine (1.35x multi already included)
 - [x] Gem Shop - Carry Capacity (Inventory and Storage): +250/250%
-- [ ] Star Sign - Seraph Cosmos: Multis Passive signs by 2.144/5x. Increases every 20 Summoning levels. (Note: Some  140 -> 160 · Autistocat
+- [ ] Star Sign - Seraph Cosmos: Multis Passive signs by 2.144/5x. Increases every 20 Summoning levels. (Note: Some  144 -> 160 · Autistocat
 - [x] Silkrode Nanochip: 2 owned. Doubles star signs when equipped.
 - [x] Starsign: Mr No Sleep: 30/30% base
 - [x] Starsign: Pack Mule: 10/10% base
@@ -271,17 +268,17 @@
 - [ ] Autistopher: Prayer not needed. You may remove if desired. 👍 98.8% -> 90% · Autiszemo
 - [ ] Autistachio: Prayer not needed, not worn. 👍 98.8% -> 90% · Autiszemo
 
-## Sampling: Sources of Printer Output. Grand Total: 88.958 - 533.750x  (9 owned / 5 missing)
+## Sampling: Sources of Printer Output. Grand Total: 94.192 - 565.153x  (9 owned / 5 missing)
 - [x] Blue Dot before your sample = Only 2x from Lab is active
 - [x] Yellow Star = Only 3x from Harriep is active
 - [x] Purple Swirl = 6x total from Lab and Harriep
 - [x] Lab Bonus: Wired In: 2x (Thanks Doot!)
 - [x] Divinity: Harriep Major Link bonus: 3x (Thanks Doot!)
 - [x] DK's King of the Remembered: 1.240xNot max booked!Not max leveled in any preset!
-- [ ] Sailing: Level 6 Gold Relic:1.70x (10/140 days) 10 -> 140 · Autisticles
+- [ ] Sailing: Level 6 Gold Relic:1.77x (11/140 days) 11 -> 140 · Autisticles
 - [ ] Event Shop: Supreme Wiring:1.00x (0/50 days) 0 -> 50 · Autistotle
 - [x] Companions - Biggole Mole:3d Printer samples grow +1%/day for 100 days
-- [ ] Compass: Nomadic-3: Moon of Print: 2.36x (34/100 days) 34 -> 100 · Autistacular
+- [ ] Compass: Nomadic-3: Moon of Print: 2.40x (35/100 days) 35 -> 100 · Autistacular
 - [ ] Legend Talent: Yet Another Printer Multi (Lv 0/2):1.00x (0/20 days) 0 -> 20 · Autisticles
 - [x] Weekly Ballot - 1.000/1.510x(Buff is Inactive)
 - [ ] Rift: Skill Mastery: base 7%Additional 1% per Skill at 750: 17/18% 24% -> 25% · Autiszemo
@@ -359,13 +356,13 @@
 - [x] W5 Taskboard Merit: 28/28%The in-game display is incorrect. Don't @ me.
 - [ ] Neon - Damage N' Cheapener: 56/64% 56 -> 64 · Autistastic
 - [x] Superbit: Atom Redux: 10/10%
-- [ ] Atom Collider building: 15.8/20.0% 158 -> 200 · Autistastic
+- [ ] Atom Collider building: 15.9/20.0% 159 -> 200 · Autistastic
 - [x] Atom Split bubble: 10.59/14%
 - [x] Stamps - Atomic Stamp: +13.1% lower Atom upgrade costs
 - [ ] Death of the Atom Price: All Atoms are +0.0% cheaper to upgrade(1.50 per level after Writhing Grimoire)Require 0 -> 999999 · Autistastic
 - [ ] Nomadic-15: Atomic Cost Crash: All Atoms are +45.00% cheaper to upgrade(1.00 per level) 45 -> 999999 · Autistastic
-- [x] Remaining cost: 35.91%
-- [x] Total discount: 64.09% off
+- [x] Remaining cost: 35.90%
+- [x] Total discount: 64.10% off
 
 ## Breeding: Sources of Shiny Pet Level Rate  (5 owned / 5 missing)
 - [x] Summoning Bonus:18.51x Shiny EXP
@@ -373,9 +370,9 @@
 - [ ] Farming Crop Depot - Crayon:+6710.42/7532.1% Mobs 294 -> 330 · Autiszemo
 - [x] Lab Jewel - Emerald Ulthurite: +48/48%
 - [x] Faster Shiny Mob Lv Up Rate Shiny Pets: +177% total
-- [ ] Breeding Upgrade - Grand Martial of Shinytown: +255% 51 -> 300 · Autistacular
+- [ ] Breeding Upgrade - Grand Martial of Shinytown: +260% 52 -> 300 · Autistacular
 - [x] Star Sign: Breedabilli: +15/15%
-- [ ] Star Sign - Seraph Cosmos: Multis Passive signs by 2.144/5x. Increases every 20 Summoning levels. (Note: Some  140 -> 160 · Autistocat
+- [ ] Star Sign - Seraph Cosmos: Multis Passive signs by 2.144/5x. Increases every 20 Summoning levels. (Note: Some  144 -> 160 · Autistocat
 - [x] Silkrode Nanochip: 2 owned. Doubles star signs when equipped.
 - [ ] Shiny OverLV (Shiny LVs above 20): 1.0xNeeds Menagerie Unlock 12 0 -> 680 · Autistacular
 
@@ -417,7 +414,7 @@
 - [ ] MSA Sailing: +111% (+1% per 10 waves in Worship) 1111 -> 2100 · Autisticles
 - [x] Upgrade Vault - Speedy Sailing: +122.00% Faster Sailing speed for all boats! Faster trips mean more CHESTS!(1.
 - [x] Star Signs - C. Shanti Minor: +85.74%
-- [ ] Star Sign - Seraph Cosmos: Multis Passive signs by 2.144/5x. Increases every 20 Summoning levels. (Note: Some  140 -> 160 · Autistocat
+- [ ] Star Sign - Seraph Cosmos: Multis Passive signs by 2.144/5x. Increases every 20 Summoning levels. (Note: Some  144 -> 160 · Autistocat
 - [x] Silkrode Nanochip: 2 owned. Doubles star signs when equipped.
 - [x] Gem Shop - Davey Jones Training (W5)
 - [x] Legend Talent - Davey Jones Returns: 1.6x bonus to all the same stats that 'Davey Jones Training' gives, check

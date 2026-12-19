@@ -329,6 +329,11 @@
    "name": "Guppy",
    "effect": "Guppy got memory of goldfish... Guppy forgot what his bonus is, for now...",
    "upgraded": false
+  },
+  {
+   "name": "Ore Muncher",
+   "effect": "2x all Ore Muncher EXP Gain",
+   "upgraded": false
   }
  ],
  "companions_missing": [
@@ -481,7 +486,9 @@
   "Giftmas Panda Pack",
   "Santa's Little Helper Pack",
   "Crystal Glunko Pack",
-  "Armadillo Pack"
+  "Armadillo Pack",
+  "Dig Dug Pack",
+  "Ore Muncher Pack"
  ],
  "packs_missing": [
   "Starter Pack",
@@ -619,27 +626,21 @@
    "section": "Usables"
   },
   {
-   "name": "Legion Commander Hat",
+   "name": "Legend Tier Ribbon",
    "lv": 20,
-   "max": 1,
-   "section": "Usables"
-  },
-  {
-   "name": "Cosmic Time Candy",
-   "lv": 1,
    "max": 20,
    "section": "Usables"
   },
   {
-   "name": "World 6 Kills Ring",
+   "name": "Megafeather Nametag",
    "lv": 1,
-   "max": 2,
+   "max": 1,
    "section": "Usables"
   },
   {
-   "name": "Legend Tier Ribbon",
+   "name": "6 Star Cardifier",
    "lv": 5,
-   "max": 10,
+   "max": 5,
    "section": "Usables"
   },
   {
@@ -808,12 +809,6 @@
    "name": "Plot Of Land",
    "lv": 12,
    "max": 12,
-   "section": "Bonuses"
-  },
-  {
-   "name": "Pristine Charm",
-   "lv": 2,
-   "max": 2,
    "section": "Bonuses"
   },
   {
@@ -1738,7 +1733,7 @@
   },
   {
    "class": "Barbarian",
-   "level": 1042,
+   "level": 1048,
    "value": null
   },
   {
@@ -1748,12 +1743,12 @@
   },
   {
    "class": "Blood Berserker",
-   "level": 1042,
+   "level": 1048,
    "value": null
   },
   {
    "class": "Death Bringer",
-   "level": 1042,
+   "level": 1048,
    "value": null
   },
   {
@@ -1798,7 +1793,7 @@
   },
   {
    "class": "Mage",
-   "level": 1022,
+   "level": 1043,
    "value": null
   },
   {
@@ -1808,8 +1803,8 @@
   },
   {
    "class": "Shaman",
-   "level": 1014,
-   "value": 1.3631336405529955
+   "level": 1043,
+   "value": 1.3640933572710952
   },
   {
    "class": "Elemental Sorcerer",
@@ -1818,12 +1813,12 @@
   },
   {
    "class": "Bubonic Conjuror",
-   "level": 1014,
+   "level": 1043,
    "value": null
   },
   {
    "class": "Arcane Cultist",
-   "level": 1014,
+   "level": 1043,
    "value": null
   }
  ],
@@ -1831,15 +1826,15 @@
   {
    "name": "Archlord of the Pirates",
    "type": "Drop Rate and Class EXP",
-   "kills": 15704,
-   "value": 18.7095676390724,
+   "kills": 17624,
+   "value": 18.932932386388654,
    "how": "Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day"
   },
   {
    "name": "King of the Remembered",
    "type": "Printer Output",
-   "kills": 3769026,
-   "value": 24.010281818972196,
+   "kills": 3772343,
+   "value": 24.011676676774073,
    "how": "Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from"
   },
   {

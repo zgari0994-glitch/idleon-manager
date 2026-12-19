@@ -1,6 +1,6 @@
 {
- "snapshot": "20261219T0200",
- "latest_utc": "2026-12-19T02:00:00+00:00",
+ "snapshot": "20261219T1718",
+ "latest_utc": "2026-12-19T17:18:00+00:00",
  "main_goal": {
   "section": "Spelunking",
   "stage": "gate",
@@ -155,7 +155,7 @@
      ],
      "need": 21,
      "serves": "feeds salt lick: salts pay for Salt Lick levels",
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Global",
@@ -167,7 +167,7 @@
      "src": "upgrades.json:equinox",
      "save_utc": "2026-12-18T15:13:15.454000+00:00",
      "need": 0,
-     "age_h": 10.8
+     "age_h": 26.1
     },
     {
      "who": "Global",
@@ -179,7 +179,7 @@
      "src": "upgrades.json:islands",
      "save_utc": "2026-12-18T15:13:15.454000+00:00",
      "need": 0,
-     "age_h": 10.8
+     "age_h": 26.1
     },
     {
      "who": "Global",
@@ -200,7 +200,7 @@
       "n": 6
      },
      "need": 31,
-     "age_h": 10.8,
+     "age_h": 26.1,
      "items": [
       "Level Multitool Stamp 180 -> 181 (+1.37% Laboratory EXP on Tastic, +0.43% Laboratory efficiency on Ticles, +0.27% Worship efficiency on Ticles, costs 1.22e+19 coins)",
       "Level Maxo Slappo Stamp 98 -> 99 (+0.32% accuracy on Ticles, +0.13% max-hp on Bish, costs 6.98e+18 coins)",
@@ -222,7 +222,7 @@
      "src": "cooking.json",
      "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 12,
-     "age_h": -0.0,
+     "age_h": 15.3,
      "items": [
       "Set No Meal Left Behind to Giga Chip (93 to 96) (corgan floor rotation day 1; next 30 days: +90 meal levels from No Meal Left Behind, +199 from kitchens/ladles/jelly; 199 buys in plan)",
       "Spend all 13.2K ladles on Octoplop (corgan plan: +139 levels)",
@@ -249,7 +249,7 @@
       "order": 0
      },
      "need": 0,
-     "age_h": 10.8,
+     "age_h": 26.1,
      "items": [
       "Level Aluminium - Stamp Supercharger (#12) 9 -> 10 (+1.37% Laboratory EXP on Tastic, +0.31% Laboratory efficiency on Ticles, +0.19% Worship efficiency on Ticles, costs 19.2M particles, you have 29.8B)",
       "Level Helium - Talent Power Stacker (#1) 8 -> 9 (+4.73% Trapping efficiency on Tacular, +4.71% Worship efficiency on Naut, +4.4% Catching efficiency on Ticles, costs 338M particles, you have 29.8B)"
@@ -265,7 +265,7 @@
      "src": "clamworks.json",
      "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Global",
@@ -277,7 +277,7 @@
      "src": "farming.json",
      "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Global",
@@ -289,7 +289,7 @@
      "src": "fountain.json",
      "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Global",
@@ -301,11 +301,53 @@
      "src": "jar.json",
      "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": -0.0,
+     "age_h": 15.3,
      "items": [
       "Buy jar type 9 (380M Crimson) (affordable now, 8 of 9 owned)",
       "Make 9 more Opal (to 10) (corgan next-tier pick, ~2 min on all slots, bonus 0 -> 10)"
      ]
+    },
+    {
+     "who": "Global",
+     "system": "Obols",
+     "text": "Obols: 24 things to do",
+     "why": "",
+     "tier": 2,
+     "rank": 0,
+     "src": "events.py",
+     "save_utc": "20261219T1718",
+     "items": [
+      "Glacial Guild: W3 Signature Slopes, Sun 8am ET (Knight obol for the Slab drops there (Ice Guard, 1 in 60, Griffy))",
+      "  W3 Snowfield Outskirts, Sun 4pm ET",
+      "  W3 Wam Wonderland, Sun 6pm ET",
+      "  W3 Mamooooth Mountain, Mon 2pm ET",
+      "  W3 Signature Slopes, Mon 9pm ET",
+      "Retool Silver Obol of Pop Pop (+3 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))",
+      "Retool 10x Silver Obol of Pop Pop (+2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))",
+      "Retool 4x Golden Obol of Triple Sixes (+3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread))",
+      "Retool Silver Obol of Pop Pop (+1 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))",
+      "Retool 3x Platinum Obol of Yahtzee Sixes (+4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread))",
+      "Retool Magma Obol of Big Time Domeo (+1 % DROP RATE still open (retool range unsourced for this obol (no tier in the wiki table)))",
+      "Platinum Mining (needs 2 gold Mining (1 gold Mining in storage); or from Marvelous Obol Stack; Slab 92 of 109)",
+      "Dementia Mining (needs 2 platinum Mining (1 gold Mining in storage); or from Marvelous Obol Stack; Slab 92 of 109)",
+      "Dementia Fishing (needs 2 platinum Fishing (1 platinum Fishing in storage); or from Marvelous Obol Stack; Slab 92 of 109)",
+      "Dementia Catching (needs 2 platinum Catching (1 platinum Catching in storage); or from Marvelous Obol Stack; Slab 92 of 109)",
+      "Gold Pop (needs 2 silver Pop (none in storage); Slab 92 of 109)",
+      "Platinum Card (needs 2 gold Card (1 gold Card in storage); or from Marvelous Obol Stack; Slab 92 of 109)",
+      "Dementia Card (needs 2 platinum Card (1 gold Card in storage); or from Marvelous Obol Stack; Slab 92 of 109)",
+      "Platinum Worship (needs 2 gold Worship (1 bronze Worship in storage); Slab 92 of 109)",
+      "Grumpy Obol of the Grandfrogger (from Grandfrogger; Slab 92 of 109)",
+      "Vigilant Obol of Ice Guard (from Ice Guard (Glacial Guard world event; Griffy: 1 in 60); Slab 92 of 109)",
+      "Hyper Obol of Lucky Rolls (from Hyper Obol Stack, or Gem Shop Limited Specials (Random Hyper Obol); Slab 92 of 109)",
+      "Hyper Obol of Stragiwisluk (from Hyper Obol Stack; Slab 92 of 109)",
+      "Hyper Obol of Supa Damagio (from Hyper Obol Stack; Slab 92 of 109)",
+      "Hyper Obol of Destruction (from Hyper Obol Stack; Slab 92 of 109)",
+      "Hyper Obol of Rare Drops (from Hyper Obol Stack Square Edition; Slab 92 of 109)",
+      "Hyper Obol of All Statisticals (from Hyper Obol Stack Square Edition; Slab 92 of 109)",
+      "Hyper Obol of Mega Damagio (from Hyper Obol Stack Square Edition; Slab 92 of 109)"
+     ],
+     "need": 0,
+     "age_h": null
     },
     {
      "who": "Global",
@@ -317,7 +359,7 @@
      "src": "opal.json",
      "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Global",
@@ -339,7 +381,7 @@
       "order": 0
      },
      "need": 0,
-     "age_h": 10.8
+     "age_h": 26.1
     },
     {
      "who": "Global",
@@ -349,7 +391,7 @@
      "tier": 3,
      "rank": 1,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "need": 54,
      "serves": "boosts spelunking: Advice on Being Tired when affordable (my read)",
      "chain": true,
@@ -372,7 +414,7 @@
       "Boomy Mine (W7 Minefield): Tacular, 13h, 906M kills left"
      ],
      "need": 23,
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Global",
@@ -391,7 +433,7 @@
       "Golden Sugar Cookie (Drop Rate): 10K + 100K + 1M = 1.11M"
      ],
      "need": 21,
-     "age_h": 10.8
+     "age_h": 26.1
     },
     {
      "who": "Global",
@@ -401,7 +443,7 @@
      "tier": 3,
      "rank": 1,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "items": [
       "Crops Discovered: 294 of 300",
       "Successful Operations: 21 of 22",
@@ -421,7 +463,7 @@
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -435,17 +477,17 @@
      "src": "cogs.json",
      "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Global",
      "system": "Coral Reef",
      "text": "Coral Reef: next Dancing Coral is +3% Research EXP",
-     "why": "843 of 2.97K Neon Coral",
+     "why": "952 of 2.97K Neon Coral",
      "tier": 3,
      "rank": 2,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -457,16 +499,16 @@
      "tier": 3,
      "rank": 1,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "items": [
-      "Next Superbit: Lucky Snail, 6e65 bits, you have 2e64 (29x short)",
-      "It does nothing until the snail is past Lv 25 (it's 17 now), so the first one that helps is Slabby Research at 3e67",
+      "Next Superbit: Lucky Snail, 6e65 bits, you have 2.6e65 (2x short)",
+      "It does nothing until the snail is past Lv 25 (it's 18 now), so the first one that helps is Slabby Research at 3e67",
       "Days left can't be read yet: bits only bank when you harvest",
-      "Bits sources giving nothing yet: Log Game (needs the Pro Log Flipper Superbit), Lamp, DJ Musto palette color, Meritocracy, Sushi Station",
+      "Bits sources giving nothing yet: Log Game (needs the Pro Log Flipper Superbit), Lamp, DJ Musto palette color, Meritocracy",
       "Palette, run these 4: Lilac Purple, Periwinkle, Babby Blue, Heather Purple (most bonus gained per plant)",
       "Running now: Pair Green, Light Cyan, Creamy Orange, Peachy Pink",
       "Best Black Star picks: Minty Blue, Pair Green, Offwhite",
-      "Missing colors closest to dropping: Chartreuse (1 in 2,787 plants), Lime Green (1 in 3,065 plants), Ocean Blue (1 in 4,180 plants)",
+      "Missing colors closest to dropping: Chartreuse (1 in 2,767 plants), Lime Green (1 in 3,043 plants), Ocean Blue (1 in 4,150 plants)",
       "Palette luck is 36x. Sources still at 0: Gamer Luck, Lucky Snail, Exotic shop, Arcade"
      ],
      "need": 0,
@@ -482,7 +524,7 @@
      "src": "jelly.json",
      "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Global",
@@ -492,7 +534,7 @@
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -500,18 +542,18 @@
      "who": "Global",
      "system": "Sushi",
      "text": "Sushi: buy these for bucks per hour",
-     "why": "31% more bucks an hour, each pays itself back within 2 days",
+     "why": "29% more bucks an hour, each pays itself back within 2 days",
      "tier": 3,
      "rank": 1,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "items": [
-      "1. Customer Surcharge I 210 -> 259",
-      "2. Hourly Wage Meter 389 -> 457",
-      "3. Customer Surcharge II 157 -> 186",
-      "4. Sushi Tier Vision 141 -> 164",
-      "5. Customer Surcharge III 93 -> 96",
-      "Also affordable, they don't raise bucks per hour directly so they can't be ranked: Fastburn Fuel II, Fuel Capacity II, Fastburn Fuel I, Fuel Capacity I, Shake N' Bake, Quickpay Fee, Wholesale Pricing, Fuel Capacity III, Milktoast Slot, Superior Sushi Skillz, Fastburn Fuel III, Quality Freshness, Hot Slot, Bottomless Shakers, Fastburn Fuel IV",
+      "1. Customer Surcharge I 221 -> 263",
+      "2. Customer Surcharge II 157 -> 190",
+      "3. Sushi Tier Vision 141 -> 167",
+      "4. Hourly Wage Meter 414 -> 464",
+      "5. Customer Surcharge III 93 -> 99",
+      "Also affordable, they don't raise bucks per hour directly so they can't be ranked: Fastburn Fuel II, Fastburn Fuel I, Shake N' Bake, Quickpay Fee, Wholesale Pricing, Fuel Capacity III, Milktoast Slot, Superior Sushi Skillz, Fastburn Fuel III, Fuel Capacity II, Quality Freshness, Hot Slot, Fuel Capacity I, Bottomless Shakers, Fastburn Fuel IV",
       "Locked by Research (you're at 54): Fuel Capacity IV at 55, 2nd Degree Searing at 56, Copper Firelighter at 57"
      ],
      "need": 0,
@@ -521,18 +563,18 @@
      "who": "Global",
      "system": "The Button",
      "text": "The Button: Have a total Palette Multi of 47x or higher in Gaming",
-     "why": "you have 35.9",
+     "why": "you have 36.1",
      "tier": 3,
      "rank": 8,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
     {
      "who": "Global",
      "system": "Tome",
-     "text": "Tome: 40,483 points, 7,485 to the next bracket",
+     "text": "Tome: 40,549 points, 7,419 to the next bracket",
      "why": "closest to their next step",
      "tier": 3,
      "rank": 9,
@@ -546,7 +588,7 @@
       "Unique Obols Found: 92 of 96"
      ],
      "need": 0,
-     "age_h": 10.8
+     "age_h": 26.1
     },
     {
      "who": "Global",
@@ -556,7 +598,7 @@
      "tier": 3,
      "rank": 1,
      "src": "books.json",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "items": [
       "1. Vault Mastery III to 23",
       "2. Vault Mastery III to 24",
@@ -585,25 +627,24 @@
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
     {
      "who": "Zemo",
      "system": "Grimoire",
-     "text": "Grimoire: spend your bones, 21 levels",
+     "text": "Grimoire: spend your bones, 17 levels",
      "why": "+8% form damage, +3% bones",
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "items": [
       "1. Wraith Damage V 92 -> 98",
       "2. Bovinae Hoarding 46 -> 48",
       "3. Wraith Destruction III 90 -> 96",
-      "4. Femur Hoarding 130 -> 132",
-      "5. Wraith Damage III 156 -> 161",
+      "4. Femur Hoarding 130 -> 133",
       "Next unlock: Wraith Destruction IV at 7,200 total levels (now 7,136)"
      ],
      "need": 0,
@@ -626,7 +667,55 @@
       "#46 Apocalypse Zow, book to 339: +2.42% damage, takes 65 points"
      ],
      "need": 0,
-     "age_h": 10.8
+     "age_h": 26.1
+    },
+    {
+     "who": "Zemo",
+     "system": "Obols",
+     "text": "Retool 6x Golden Obol of Triple Sixes",
+     "why": "+1 % DROP RATE and +3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 0,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Zemo",
+     "system": "Obols",
+     "text": "Retool 12x Silver Obol of Pop Pop",
+     "why": "+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 1,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Zemo",
+     "system": "Obols",
+     "text": "Retool 2x Platinum Obol of Yahtzee Sixes",
+     "why": "+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 2,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Zemo",
+     "system": "Obols",
+     "text": "Retool Molten Obol of Dead Divine",
+     "why": "+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table))",
+     "tier": 3,
+     "rank": 3,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
     }
    ],
    "park": {
@@ -636,7 +725,7 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-19T02:00:46.946000+00:00",
-    "age_h": -0.0,
+    "age_h": 15.3,
     "good_until": "nothing finishes here, stay parked"
    }
   },
@@ -653,7 +742,7 @@
      "save_utc": "2026-12-18T15:13:15.454000+00:00",
      "need": 42,
      "serves": "feeds compass: Emperor dust bonus",
-     "age_h": 10.8
+     "age_h": 26.1
     },
     {
      "who": "Cat",
@@ -663,7 +752,7 @@
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -675,7 +764,7 @@
      "tier": 3,
      "rank": -5,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "items": [
       "Pure Opal Rhombol (Bolsters 'Depot Studies PhD'): needs 5K Tottoise (have 8.29K), 100M Bill Jack Pep, 10K Lullaby Airway spice",
       "Eternal Energy Jewel (Boosts entire Lab): needs 1K Dark Lantern (have 1.23M), 10M Sticky Bun, 10K Bamboo Forest spice"
@@ -700,50 +789,99 @@
       "#48 Virile Vials, book to 339: +1.64% damage, takes 213 points"
      ],
      "need": 0,
-     "age_h": 10.8
+     "age_h": 26.1
+    },
+    {
+     "who": "Cat",
+     "system": "Obols",
+     "text": "Retool 6x Golden Obol of Triple Sixes",
+     "why": "+1 % DROP RATE and +3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 0,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Cat",
+     "system": "Obols",
+     "text": "Retool 12x Silver Obol of Pop Pop",
+     "why": "+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 1,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Cat",
+     "system": "Obols",
+     "text": "Retool 2x Platinum Obol of Yahtzee Sixes",
+     "why": "+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 2,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Cat",
+     "system": "Obols",
+     "text": "Retool Molten Obol of Dead Divine",
+     "why": "+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table))",
+     "tier": 3,
+     "rank": 3,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
     },
     {
      "who": "Cat",
      "system": "Summoning",
      "text": "Summoning: buy these for the next Teal fight (Maple and her Nostalgic Spearfish, win = 18.50x Total DMG)",
-     "why": "army health 5.37T to 12.7T, damage 43.9T to 45.7T, all affordable now",
+     "why": "army health 13.3T to 21.8T, damage 135T to 141T, all affordable now",
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "items": [
-      "1. Glombolic Units 63 -> 97",
-      "2. Undying Units 120 -> 151",
-      "3. Unit Wellness 177 -> 229",
-      "4. Unit Hitpoints 220 -> 269",
-      "5. Unit Ache Pea 172 -> 211",
-      "6. Infinite Health 134 -> 159"
+      "1. Undying Units 140 -> 162",
+      "2. Glombolic Units 88 -> 108",
+      "3. Infinite Health 151 -> 169",
+      "4. Unit Hitpoints 252 -> 282",
+      "5. Unit Wellness 207 -> 240",
+      "6. Unit Ache Pea 197 -> 222"
      ],
      "more": [
-      "7. Unit Blood 129 -> 164",
-      "8. HP Laundering 80 -> 93",
-      "9. Unit Health 200 -> 241",
-      "10. Unit Constitution 198 -> 223",
-      "11. Allstar 7 -> 8"
+      "7. Allstar 7 -> 8",
+      "8. HP Laundering 91 -> 98",
+      "9. Unit Health 226 -> 256",
+      "10. Unit Constitution 212 -> 234",
+      "11. Unit Blood 150 -> 172",
+      "12. DMG Laundering 98 -> 99"
      ],
-     "more_title": "5 more buys",
+     "more_title": "6 more buys",
      "need": 0,
      "age_h": 0.0
     },
     {
      "who": "Cat",
      "system": "Tesseract",
-     "text": "Tesseract: spend your tachyons, 28 levels",
-     "why": "+6% form damage, +5% tachyons",
+     "text": "Tesseract: spend your tachyons, 29 levels",
+     "why": "+6% form damage, +6% tachyons",
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "items": [
       "1. Verdon Hoarding 43 -> 46",
       "2. Arcanist Cataclysm III 70 -> 78",
       "3. Arcanist Damage III 125 -> 132",
-      "4. Ripple in Spacetime 58 -> 59",
+      "4. Ripple in Spacetime 58 -> 60",
       "5. Fractal Tesseract 12 -> 13",
       "6. Arcanist Damage IV 202 -> 210",
       "Next unlock: Astrology Cultism at 2,850 total levels (now 2,773)"
@@ -759,7 +897,7 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-19T02:00:46.946000+00:00",
-    "age_h": -0.0,
+    "age_h": 15.3,
     "good_until": "nothing finishes here, stay parked"
    }
   },
@@ -777,7 +915,7 @@
      "need": 0,
      "goal": "sailing_boats_400_600",
      "goal_from_tier": 3,
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Ticles",
@@ -791,7 +929,7 @@
      "need": 0,
      "goal": "sailing_boats_400_600",
      "goal_from_tier": 2,
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Ticles",
@@ -803,7 +941,7 @@
      "src": "glimbo.json",
      "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Ticles",
@@ -815,17 +953,17 @@
      "src": "minehead.json",
      "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Ticles",
      "system": "Super Talents",
-     "text": "Super Talents: you have 2 points to spend",
+     "text": "Super Talents: you have 1 point to spend",
      "why": "unspent on the save",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -846,7 +984,55 @@
       "#53 Veins Of The Infernal, book to 339: +0.833% damage (other preset), takes 91 points"
      ],
      "need": 0,
-     "age_h": 10.8
+     "age_h": 26.1
+    },
+    {
+     "who": "Ticles",
+     "system": "Obols",
+     "text": "Retool 6x Golden Obol of Triple Sixes",
+     "why": "+1 % DROP RATE and +3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 0,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Ticles",
+     "system": "Obols",
+     "text": "Retool 12x Silver Obol of Pop Pop",
+     "why": "+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 1,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Ticles",
+     "system": "Obols",
+     "text": "Retool 2x Platinum Obol of Yahtzee Sixes",
+     "why": "+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 2,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Ticles",
+     "system": "Obols",
+     "text": "Retool Molten Obol of Dead Divine",
+     "why": "+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table))",
+     "tier": 3,
+     "rank": 3,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
     }
    ],
    "park": {
@@ -856,7 +1042,7 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-19T02:00:46.946000+00:00",
-    "age_h": -0.0,
+    "age_h": 15.3,
     "good_until": "nothing finishes here, stay parked"
    }
   },
@@ -879,7 +1065,7 @@
      "need": 54,
      "chain": true,
      "main": true,
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Tastic",
@@ -892,7 +1078,7 @@
      "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 21,
      "serves": "feeds salt lick: salts pay for Salt Lick levels",
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Tastic",
@@ -902,7 +1088,7 @@
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -923,7 +1109,79 @@
       "#33 Strength In Numbers, book to 339: +6.96% damage, takes 112 points"
      ],
      "need": 0,
-     "age_h": 10.8
+     "age_h": 26.1
+    },
+    {
+     "who": "Tastic",
+     "system": "Obols",
+     "text": "Retool 5x Golden Obol of Triple Sixes",
+     "why": "+3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 0,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Tastic",
+     "system": "Obols",
+     "text": "Retool 10x Silver Obol of Pop Pop",
+     "why": "+2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 1,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Tastic",
+     "system": "Obols",
+     "text": "Retool Dementia Obol of Infinisixes",
+     "why": "+1 % DROP RATE and +5 LUK still open (about 1 in 359 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 2,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Tastic",
+     "system": "Obols",
+     "text": "Retool Golden Obol of Triple Sixes",
+     "why": "+4 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 3,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Tastic",
+     "system": "Obols",
+     "text": "Retool 2x Silver Obol of Pop Pop",
+     "why": "+1 LUK still open (about 1 in 169 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 4,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Tastic",
+     "system": "Obols",
+     "text": "Retool Platinum Obol of Yahtzee Sixes",
+     "why": "+4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 5,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
     },
     {
      "who": "Tastic",
@@ -1025,7 +1283,7 @@
      ],
      "more_title": "Every layout change, outpost by outpost",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 15.3
     }
    ],
    "park": {
@@ -1035,7 +1293,7 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-19T02:00:46.946000+00:00",
-    "age_h": -0.0,
+    "age_h": 15.3,
     "good_until": "nothing finishes here, stay parked"
    }
   },
@@ -1052,21 +1310,21 @@
      "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 21,
      "serves": "gates breeding: Menagerie rank 6 -> 7 needs 3 shells",
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Snehebatu blessing 140 -> 141",
-     "why": "now +364% Divinity PTS Gain; costs 1.86e+35 bits, you have 2.04e+64",
+     "why": "now +364% Divinity PTS Gain; costs 1.86e+35 bits, you have 2.58e+65",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "spend": {
       "res": "bits",
       "cost": 1.8550894892833458e+35,
-      "have": 2.03594623993398e+64,
+      "have": 2.583304032938352e+65,
       "gain": 0.5603448275862069,
       "n": 0,
       "order": 0
@@ -1078,15 +1336,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Arctis blessing 140 -> 141",
-     "why": "now +546% Divinity PTS Gain; costs 3.62B gold, you have 54.6B",
+     "why": "now +546% Divinity PTS Gain; costs 3.62B gold, you have 60.8B",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "spend": {
       "res": "gold",
       "cost": 3617391300.9004045,
-      "have": 54620676309.0784,
+      "have": 60783260821.88535,
       "gain": 0.6037151702786377,
       "n": 0,
       "order": 0
@@ -1098,15 +1356,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Nobisect blessing 168 -> 169",
-     "why": "now +8,400 All Skill Efficiency; costs 3.30e+63 bits, you have 2.04e+64",
+     "why": "now +8,400 All Skill Efficiency; costs 3.30e+63 bits, you have 2.58e+65",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "spend": {
       "res": "bits",
       "cost": 3.30252079424523e+63,
-      "have": 2.03594623993398e+64,
+      "have": 2.583304032938352e+65,
       "gain": 0,
       "n": 0,
       "order": 1
@@ -1118,15 +1376,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Goharut blessing 138 -> 139",
-     "why": "now +718% Sailing Speed; costs 4.80e+63 bits, you have 2.04e+64",
+     "why": "now +718% Sailing Speed; costs 4.80e+63 bits, you have 2.58e+65",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "spend": {
       "res": "bits",
       "cost": 4.800598310434211e+63,
-      "have": 2.03594623993398e+64,
+      "have": 2.583304032938352e+65,
       "gain": 0,
       "n": 0,
       "order": 2
@@ -1138,15 +1396,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Omniphau blessing 140 -> 141",
-     "why": "now +728% Divinity PTS Gain; costs 43.5M particles, you have 6.65B",
+     "why": "now +728% Divinity PTS Gain; costs 43.5M particles, you have 8.21B",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "spend": {
       "res": "particles",
       "cost": 43522236.12416758,
-      "have": 6646148310.270136,
+      "have": 8205571413.1952915,
       "gain": 0.6280193236714976,
       "n": 0,
       "order": 2
@@ -1158,15 +1416,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Purrmep blessing 199 -> 200",
-     "why": "now +776% Sailing Speed; costs 1.17e+35 coins, you have 6.90e+37",
+     "why": "now +776% Sailing Speed; costs 1.17e+35 coins, you have 1.05e+38",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "spend": {
       "res": "coins",
       "cost": 1.1661480730882475e+35,
-      "have": 6.90159274363946e+37,
+      "have": 1.051986047818733e+38,
       "gain": 0,
       "n": 0,
       "order": 0
@@ -1178,15 +1436,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Flutterbis blessing 130 -> 131",
-     "why": "now +169% Total Damage; costs 894M particles, you have 6.65B",
+     "why": "now +169% Total Damage; costs 894M particles, you have 8.21B",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "spend": {
       "res": "particles",
       "cost": 894163805.6408606,
-      "have": 6646148310.270136,
+      "have": 8205571413.1952915,
       "gain": 0,
       "n": 0,
       "order": 3
@@ -1198,15 +1456,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Kattlekruk blessing 114 -> 115",
-     "why": "now +148% Total Damage; costs 7.40e+63 bits, you have 2.04e+64",
+     "why": "now +148% Total Damage; costs 7.40e+63 bits, you have 2.58e+65",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "spend": {
       "res": "bits",
       "cost": 7.395104114874203e+63,
-      "have": 2.03594623993398e+64,
+      "have": 2.583304032938352e+65,
       "gain": 0,
       "n": 0,
       "order": 3
@@ -1218,15 +1476,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Bagur blessing 80 -> 81",
-     "why": "now +520% Sailing Speed; costs 13.3M particles, you have 6.65B",
+     "why": "now +520% Sailing Speed; costs 13.3M particles, you have 8.21B",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "spend": {
       "res": "particles",
       "cost": 13288396.785101194,
-      "have": 6646148310.270136,
+      "have": 8205571413.1952915,
       "gain": 0,
       "n": 0,
       "order": 4
@@ -1252,7 +1510,7 @@
       "order": 1
      },
      "need": 0,
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Bish",
@@ -1262,7 +1520,7 @@
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -1284,7 +1542,7 @@
       "order": 0
      },
      "need": 0,
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Bish",
@@ -1303,7 +1561,43 @@
       "#18 Energy Bolt, book to 339: +16.7% kills, takes 115 points"
      ],
      "need": 0,
-     "age_h": 10.8
+     "age_h": 26.1
+    },
+    {
+     "who": "Bish",
+     "system": "Obols",
+     "text": "Retool 6x Golden Obol of Triple Sixes",
+     "why": "+3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 0,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Bish",
+     "system": "Obols",
+     "text": "Retool 12x Silver Obol of Pop Pop",
+     "why": "+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 1,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Bish",
+     "system": "Obols",
+     "text": "Retool 2x Platinum Obol of Yahtzee Sixes",
+     "why": "+4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 2,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
     }
    ],
    "park": {
@@ -1313,7 +1607,7 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-19T02:00:46.946000+00:00",
-    "age_h": -0.0,
+    "age_h": 15.3,
     "good_until": "nothing finishes here, stay parked"
    }
   },
@@ -1329,7 +1623,7 @@
      "src": "traps.json",
      "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Tacular",
@@ -1341,7 +1635,7 @@
      "src": "upgrades.json:breeding",
      "save_utc": "2026-12-18T15:13:15.454000+00:00",
      "need": 21,
-     "age_h": 10.8
+     "age_h": 26.1
     },
     {
      "who": "Tacular",
@@ -1351,7 +1645,7 @@
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -1365,7 +1659,7 @@
      "src": "traps.json",
      "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Tacular",
@@ -1377,7 +1671,7 @@
      "src": "traps.json",
      "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Tacular",
@@ -1389,7 +1683,7 @@
      "src": "traps.json",
      "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Tacular",
@@ -1401,40 +1695,39 @@
      "src": "traps.json",
      "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Tacular",
      "system": "Compass",
-     "text": "Compass: spend your dust, 456 levels",
-     "why": "+38% form damage, +18% dust",
+     "text": "Compass: spend your dust, 460 levels",
+     "why": "+40% form damage, +18% dust",
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "items": [
       "1. Tempest Damage 168 -> 214",
-      "2. Tempest Damage III 162 -> 264",
+      "2. Tempest Damage III 162 -> 265",
       "3. Mountains of Dust 33 -> 55",
       "4. De Dust I 184 -> 228",
-      "5. Abomination Slayer I 210 -> 246",
+      "5. Abomination Slayer I 210 -> 247",
       "6. Abomination Slayer XIX 37 -> 51"
      ],
      "more": [
-      "7. Tempest Damage I 462 -> 524",
-      "8. Tempest Damage II 320 -> 382",
-      "9. Abomination Slayer V 185 -> 206",
+      "7. Tempest Damage I 462 -> 525",
+      "8. Tempest Damage II 320 -> 383",
+      "9. Abomination Slayer V 185 -> 207",
       "10. Spire of Dust 8 -> 13",
-      "11. Tempest Ultra Damage 5 -> 11",
-      "12. Tempest Heartbeat 260 -> 266",
+      "11. Tempest Ultra Damage 5 -> 12",
+      "12. Tempest Heartbeat 260 -> 264",
       "13. De Dust III 70 -> 73",
       "14. Tempest Damage VII 16 -> 27",
       "15. Solardust Hoarding 37 -> 38",
       "16. Tempest Damage VI 54 -> 63",
-      "17. Abomination Slayer XXII 59 -> 64",
-      "18. Tempest Health II 42 -> 43"
+      "17. Abomination Slayer XXII 59 -> 65"
      ],
-     "more_title": "12 more buys",
+     "more_title": "11 more buys",
      "need": 42,
      "age_h": 0.0
     },
@@ -1442,23 +1735,23 @@
      "who": "Tacular",
      "system": "Breeding",
      "text": "Dead DNA: trash every pet you don't keep, 9 to 11 DNA each",
-     "why": "game code: Rock Tumbler +6 per trash, Crucible x1; about 12 trashes for Grand Martial 52. Biggest lever: Crucible wave 5 (you're at 0) makes it 11 to 14 (Crucible opens from Luminous Menagerie)",
+     "why": "game code: Rock Tumbler +6 per trash, Crucible x1; about 23 trashes for Grand Martial 53. Biggest lever: Crucible wave 5 (you're at 0) makes it 11 to 14 (Crucible opens from Luminous Menagerie)",
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "need": 21,
      "age_h": 0.0
     },
     {
      "who": "Tacular",
      "system": "Breeding",
-     "text": "Breeding: 4 territory pet swaps, about +7.7% spice",
-     "why": "The Beach Boys: Stilted Seeker (171K) out, stored Stilted Seeker (Borger gene, 270K) in; Confetti Cake Brigade: Stilted Seeker (236K) out, stored Whale (Badumdum gene, 220K) in; Dr. Def, phD MD: Stilted Seeker (165K) out, stored Stilted Seeker (Borger gene, 236K) in; The Beach Boys: Mafioso (198K) out, stored Mafioso (Forager gene, 223K) in (Toolbox forage formula; spice per bar fill is my read)",
+     "text": "Breeding: 5 territory pet swaps, about +5.3% spice",
+     "why": "The Beach Boys: Stilted Seeker (171K) out, stored Stilted Seeker (Borger gene, 270K) in; The Dihydrogen Monoxiders: Mafioso (263K) out, stored Whale (Badumdum gene, 220K) in; Branchial Heirarchy: Mafioso (189K) out, stored Mafioso (Forager gene, 263K) in; Dr. Def, phD MD: Stilted Seeker (165K) out, stored Stilted Seeker (Borger gene, 171K) in; The Sands of Time: Stilted Seeker (175K) out, stored Stilted Seeker (Borger gene, 268K) in (Toolbox forage formula; spice per bar fill is my read)",
      "tier": 3,
      "rank": 1,
      "src": "territory.py",
-     "save_utc": "20261219T0200",
+     "save_utc": "20261219T1718",
      "need": 21,
      "age_h": null
     },
@@ -1470,7 +1763,7 @@
      "tier": 3,
      "rank": 5,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "need": 21,
      "age_h": 0.0
     },
@@ -1491,7 +1784,55 @@
       "#39 Ballista, book to 339: +4.78% kills, takes 118 points"
      ],
      "need": 0,
-     "age_h": 10.8
+     "age_h": 26.1
+    },
+    {
+     "who": "Tacular",
+     "system": "Obols",
+     "text": "Retool 6x Golden Obol of Triple Sixes",
+     "why": "+1 % DROP RATE and +3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 0,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Tacular",
+     "system": "Obols",
+     "text": "Retool 12x Silver Obol of Pop Pop",
+     "why": "+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 1,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Tacular",
+     "system": "Obols",
+     "text": "Retool 2x Platinum Obol of Yahtzee Sixes",
+     "why": "+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 2,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Tacular",
+     "system": "Obols",
+     "text": "Retool Molten Obol of Dead Divine",
+     "why": "+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table))",
+     "tier": 3,
+     "rank": 3,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
     },
     {
      "who": "Tacular",
@@ -1503,7 +1844,7 @@
      "src": "traps.json",
      "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Tacular",
@@ -1515,7 +1856,7 @@
      "src": "traps.json",
      "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Tacular",
@@ -1527,7 +1868,7 @@
      "src": "traps.json",
      "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 15.3
     }
    ],
    "park": {
@@ -1537,7 +1878,7 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-19T02:00:46.946000+00:00",
-    "age_h": -0.0,
+    "age_h": 15.3,
     "good_until": "nothing finishes here, stay parked"
    }
   },
@@ -1551,7 +1892,7 @@
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -1572,7 +1913,55 @@
       "#43 Eternal Luk, book to 339: +4.25% damage (other preset), takes 239 points"
      ],
      "need": 0,
-     "age_h": 10.8
+     "age_h": 26.1
+    },
+    {
+     "who": "Totle",
+     "system": "Obols",
+     "text": "Retool 6x Golden Obol of Triple Sixes",
+     "why": "+1 % DROP RATE and +3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 0,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Totle",
+     "system": "Obols",
+     "text": "Retool 12x Silver Obol of Pop Pop",
+     "why": "+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 1,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Totle",
+     "system": "Obols",
+     "text": "Retool 2x Platinum Obol of Yahtzee Sixes",
+     "why": "+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 2,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Totle",
+     "system": "Obols",
+     "text": "Retool Molten Obol of Dead Divine",
+     "why": "+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table))",
+     "tier": 3,
+     "rank": 3,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
     }
    ],
    "park": {
@@ -1582,7 +1971,7 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-19T02:00:46.946000+00:00",
-    "age_h": -0.0,
+    "age_h": 15.3,
     "good_until": "good until Balloonfish is eclipsed, about 6.8h"
    }
   },
@@ -1599,7 +1988,7 @@
      "save_utc": "2026-12-19T02:00:46.946000+00:00",
      "need": 21,
      "serves": "feeds salt lick: salts pay for Salt Lick levels",
-     "age_h": -0.0
+     "age_h": 15.3
     },
     {
      "who": "Matic",
@@ -1609,7 +1998,7 @@
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -1630,7 +2019,55 @@
       "#25 Carry A Big Stick, book to 339: +10.7% damage, takes 62 points"
      ],
      "need": 0,
-     "age_h": 10.8
+     "age_h": 26.1
+    },
+    {
+     "who": "Matic",
+     "system": "Obols",
+     "text": "Retool 6x Golden Obol of Triple Sixes",
+     "why": "+1 % DROP RATE and +3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 0,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Matic",
+     "system": "Obols",
+     "text": "Retool 12x Silver Obol of Pop Pop",
+     "why": "+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 1,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Matic",
+     "system": "Obols",
+     "text": "Retool 2x Platinum Obol of Yahtzee Sixes",
+     "why": "+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 2,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Matic",
+     "system": "Obols",
+     "text": "Retool Molten Obol of Dead Divine",
+     "why": "+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table))",
+     "tier": 3,
+     "rank": 3,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
     }
    ],
    "park": {
@@ -1640,7 +2077,7 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-19T02:00:46.946000+00:00",
-    "age_h": -0.0,
+    "age_h": 15.3,
     "good_until": "good until Balloonfish is eclipsed, about 6.2h"
    }
   },
@@ -1654,7 +2091,7 @@
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -1675,7 +2112,55 @@
       "#42 Energy Bolt, book to 339: +4.35% kills, takes 115 points"
      ],
      "need": 0,
-     "age_h": 10.8
+     "age_h": 26.1
+    },
+    {
+     "who": "Naut",
+     "system": "Obols",
+     "text": "Retool 6x Golden Obol of Triple Sixes",
+     "why": "+1 % DROP RATE and +3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 0,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Naut",
+     "system": "Obols",
+     "text": "Retool 12x Silver Obol of Pop Pop",
+     "why": "+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 1,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Naut",
+     "system": "Obols",
+     "text": "Retool 2x Platinum Obol of Yahtzee Sixes",
+     "why": "+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 2,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Naut",
+     "system": "Obols",
+     "text": "Retool Molten Obol of Dead Divine",
+     "why": "+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table))",
+     "tier": 3,
+     "rank": 3,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
     }
    ],
    "park": {
@@ -1685,7 +2170,7 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-19T02:00:46.946000+00:00",
-    "age_h": -0.0,
+    "age_h": 15.3,
     "good_until": "good until Balloonfish is eclipsed, about 6.3h"
    }
   },
@@ -1699,7 +2184,7 @@
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -1713,7 +2198,7 @@
      "src": "books.json",
      "save_utc": "2026-12-18T15:13:15.454000+00:00",
      "need": 0,
-     "age_h": 10.8
+     "age_h": 26.1
     },
     {
      "who": "Topher",
@@ -1732,7 +2217,55 @@
       "#34 Power Strike, book to 339: +6.42% kills, takes 131 points"
      ],
      "need": 0,
-     "age_h": 10.8
+     "age_h": 26.1
+    },
+    {
+     "who": "Topher",
+     "system": "Obols",
+     "text": "Retool 6x Golden Obol of Triple Sixes",
+     "why": "+1 % DROP RATE and +3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 0,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Topher",
+     "system": "Obols",
+     "text": "Retool 12x Silver Obol of Pop Pop",
+     "why": "+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 1,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Topher",
+     "system": "Obols",
+     "text": "Retool 2x Platinum Obol of Yahtzee Sixes",
+     "why": "+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 2,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Topher",
+     "system": "Obols",
+     "text": "Retool Molten Obol of Dead Divine",
+     "why": "+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table))",
+     "tier": 3,
+     "rank": 3,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
     }
    ],
    "park": {
@@ -1742,7 +2275,7 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-19T02:00:46.946000+00:00",
-    "age_h": -0.0,
+    "age_h": 15.3,
     "good_until": "good until Balloonfish is eclipsed, about 5.4h"
    }
   },
@@ -1756,7 +2289,7 @@
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -1768,7 +2301,7 @@
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-19T02:00:00+00:00",
+     "save_utc": "2026-12-19T17:18:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -1787,7 +2320,55 @@
       "#50 Lucky Clover, book to 339: +1.56% damage, takes 239 points"
      ],
      "need": 0,
-     "age_h": 10.8
+     "age_h": 26.1
+    },
+    {
+     "who": "Tachio",
+     "system": "Obols",
+     "text": "Retool 6x Golden Obol of Triple Sixes",
+     "why": "+1 % DROP RATE and +3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 0,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Tachio",
+     "system": "Obols",
+     "text": "Retool 12x Silver Obol of Pop Pop",
+     "why": "+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 1,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Tachio",
+     "system": "Obols",
+     "text": "Retool 2x Platinum Obol of Yahtzee Sixes",
+     "why": "+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread)",
+     "tier": 3,
+     "rank": 2,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
+    },
+    {
+     "who": "Tachio",
+     "system": "Obols",
+     "text": "Retool Molten Obol of Dead Divine",
+     "why": "+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table))",
+     "tier": 3,
+     "rank": 3,
+     "src": "obols.py",
+     "save_utc": "20261219T1718",
+     "need": 0,
+     "age_h": null
     }
    ],
    "park": {
@@ -1797,7 +2378,7 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-19T02:00:46.946000+00:00",
-    "age_h": -0.0,
+    "age_h": 15.3,
     "good_until": "good until Balloonfish is eclipsed, about 14h"
    }
   }
