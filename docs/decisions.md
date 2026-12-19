@@ -492,3 +492,7 @@ SLAB_SOURCE: all 8 Hyper obols sourced from idleon.wiki Obols Hyper table. Circl
 
 ## T225 (2026-12-19) queue 30 (e) obol % gain
 Runner ae7e99c: 'obols' swap adapter in run-upgrades.mjs (perChar, swap). Row = personal-board obol whose map (obolMapsData[ci][slot]) is short of the best roll; apply() writes the best roll alone (retool replaces both rolls; Kruk/Lava keep other rolls, misc only), every descriptor re-scored, put back. Zemo on 20261219T0200: 21 rows, top +0.048% credited kills (Molten Dead Divine), drop rate ~+0.01% per retool. Manager obols.py: gains() + BAR 0.1, card_lines filters and appends best % (my read: per-obol best over all stats). Family board unscored, lines unchanged.
+
+## T227 (2026-12-19)
+- Run 50516989140 green. super_talents not in upgrades.json because run-upgrades.mjs HELD list sends it to books.json (T216 design); confirmed 8 chars there.
+- Queue 90 (runner 85b63da): `--autostash` on all pull --rebase in cogs.yml/statengine.yml; last-good push now pull+retry; retry1.sh wraps the 34 continue-on-error system steps (bash -eo pipefail, one retry, exit 124/137/143 not retried, ::warning::/::error:: annotations). (c) verified: steps already if always() + continue-on-error, so one system failing never stops the chain.
