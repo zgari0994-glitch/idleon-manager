@@ -17,7 +17,7 @@ Built in zack-pull by model/checklist.py. GLOBAL section = jobs anyone can do (t
 - Normal question: at most 2 tool calls. Call 1 = read plans/brief.md (small, rebuilt every pull: save age, main goal, Global list, one line per character). Drill down only if needed: `python3 tools/card.py <nickname>` (Global + that card) or `python3 tools/lookup.py <system> [terms]`.
 - Repo blocked? Read ONLY https://idleon-brother.pages.dev/cards.html and give its save age. Never answer from Project docs (legacy, weeks old).
 - Bigger work: ask Zack first with a call estimate. Answer follow-ups from what's loaded. Recommend a fresh thread at ~15 calls or 20 turns.
-- Never pull or re-run the pipeline unless Zack says "pull" or "after work". No scheduled tasks.
+- Never pull or re-run the pipeline unless Zack says "pull" or "after work". One scheduled task only: the run watch (PLAN 2.10, T226).
 - "update <system>" (PLAN 5.7, T97) = rerun that runner system on the latest save, no pull, 1 call: `gh workflow run cogs.yml -R zgari0994-glitch/idleon-runner -f account=zack -f systems=<x>` (comma list or all; names in idleon-runner due.py ALL). Results show their save and age (PLAN 5.2), never pending for age.
 
 ## Data
@@ -39,3 +39,6 @@ docs/pipeline.md (pull steps, data layer, owners, weekly boss) · docs/guidance.
 
 ## Runner access (A: Zack, Thread 226, 2026-12-19)
 At thread start, attach the private runner read-only so run status is visible: add_repo owner zgari0994-glitch repo idleon-runner access read (and idleon-manager access push if pushing). Then `gh run list -R zgari0994-glitch/idleon-runner -L 4` answers "is the daily run done". Check once when asked, never poll. Runner code stays private (PLAN 2.8).
+
+## No quiet failures (A: Zack, Thread 226, 2026-12-19 "124 and 5")
+Every thread opens by checking the last runner run (gh run list above, plus the manager zack-pull run). If it failed: read the log (`gh run view <id> --log-failed`), fix it if it is a code bug (pre-approved, like a queue item), rerun only the failed systems with "update <system>", and say so in the first line of the reply. If the fix needs a design decision or Zack's approval, stop and ask in plain words. Same for the scheduled run watch, which pushes Zack when it needs him. Fixes need idleon-runner attached with access push.
