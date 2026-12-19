@@ -1,18 +1,18 @@
 {
  "account": "zack",
- "snapshot": "20261218T1513",
- "save_utc": "2026-12-18T15:13:15.454000+00:00",
+ "snapshot": "20261219T0200",
+ "save_utc": "2026-12-19T02:00:46.946000+00:00",
  "corgan_commit": "572304c599cbb36eb184f3de3973abb2432c6041",
  "corgan_fallback": false,
- "ran_utc": "2026-12-18T15:22:19.745Z",
+ "ran_utc": "2026-12-19T02:13:11.912Z",
  "goal": "jade",
  "evaluated": 256,
  "proven": false,
- "seconds": 8.446,
- "saved_jade_hr": 6.69862e+46,
- "best_jade_hr": 1.69448e+49,
- "gain_pct": 25195.99,
- "winner_label": "1 farmers with mark on Floor 11",
+ "seconds": 6.201,
+ "saved_jade_hr": 7.70944e+46,
+ "best_jade_hr": 3.00554e+49,
+ "gain_pct": 38885.24,
+ "winner_label": "Solo loadout on Floor 11",
  "twin_index": "0-based",
  "move_gains": [
   {
@@ -21,21 +21,21 @@
     5,
     6
    ],
-   "gain_pct": 6223.32,
+   "gain_pct": 6051.39,
    "changes": [
     {
      "twin": 5,
      "slot": 0,
      "from": "Thundergloves",
      "from_level": 562,
-     "to": "Chainmail Gloves",
-     "to_level": 519
+     "to": "Thundergloves",
+     "to_level": 490
     },
     {
      "twin": 6,
      "slot": 0,
-     "from": "Chainmail Gloves",
-     "from_level": 519,
+     "from": "Thundergloves",
+     "from_level": 490,
      "to": "Thundergloves",
      "to_level": 562
     },
@@ -51,137 +51,17 @@
   },
   {
    "kind": "floor",
-   "twin": 10,
-   "from": 0,
-   "to": 11,
-   "gain_pct": 0.54
-  },
-  {
-   "kind": "floor",
-   "twin": 5,
-   "from": 10,
-   "to": 11,
-   "gain_pct": 0.43
-  },
-  {
-   "kind": "floor",
-   "twin": 1,
-   "from": 10,
-   "to": 11,
-   "gain_pct": 0.4
-  },
-  {
-   "kind": "floor",
-   "twin": 2,
-   "from": 10,
-   "to": 11,
-   "gain_pct": 0.4
-  },
-  {
-   "kind": "floor",
-   "twin": 4,
-   "from": 10,
-   "to": 11,
-   "gain_pct": 0.4
-  },
-  {
-   "kind": "floor",
-   "twin": 7,
-   "from": 10,
-   "to": 11,
-   "gain_pct": 0.4
-  },
-  {
-   "kind": "floor",
-   "twin": 8,
-   "from": 10,
-   "to": 11,
-   "gain_pct": 0.4
-  },
-  {
-   "kind": "floor",
-   "twin": 0,
-   "from": 10,
-   "to": 11,
-   "gain_pct": 0.39
-  },
-  {
-   "kind": "floor",
-   "twin": 9,
-   "from": 10,
-   "to": 11,
-   "gain_pct": 0.39
-  },
-  {
-   "kind": "floor",
-   "twin": 3,
-   "from": 10,
-   "to": 11,
-   "gain_pct": 0.35
-  },
-  {
-   "kind": "floor",
    "twin": 6,
    "from": 10,
    "to": 11,
-   "gain_pct": -62.35
+   "gain_pct": 104.62
   }
  ],
  "move_gains_error": null,
  "floor_moves": [
   {
-   "twin": 0,
-   "from": 10,
-   "to": 11
-  },
-  {
-   "twin": 1,
-   "from": 10,
-   "to": 11
-  },
-  {
-   "twin": 2,
-   "from": 10,
-   "to": 11
-  },
-  {
-   "twin": 3,
-   "from": 10,
-   "to": 11
-  },
-  {
-   "twin": 4,
-   "from": 10,
-   "to": 11
-  },
-  {
-   "twin": 5,
-   "from": 10,
-   "to": 11
-  },
-  {
    "twin": 6,
    "from": 10,
-   "to": 11
-  },
-  {
-   "twin": 7,
-   "from": 10,
-   "to": 11
-  },
-  {
-   "twin": 8,
-   "from": 10,
-   "to": 11
-  },
-  {
-   "twin": 9,
-   "from": 10,
-   "to": 11
-  },
-  {
-   "twin": 10,
-   "from": 0,
    "to": 11
   }
  ],
@@ -189,9 +69,9 @@
   {
    "twin": 5,
    "slot": 0,
-   "key": "NjGl1",
-   "name": "Chainmail Gloves",
-   "level": 519,
+   "key": "NjGl2",
+   "name": "Thundergloves",
+   "level": 490,
    "from": "Thundergloves"
   },
   {
@@ -200,7 +80,7 @@
    "key": "NjGl2",
    "name": "Thundergloves",
    "level": 562,
-   "from": "Chainmail Gloves"
+   "from": "Thundergloves"
   },
   {
    "twin": 6,
@@ -229,9 +109,9 @@
    {
     "twin": 0,
     "slot": 0,
-    "key": "NjGl0",
-    "name": "Leather Gloves",
-    "level": 527
+    "key": "NjGl1",
+    "name": "Chainmail Gloves",
+    "level": 519
    },
    {
     "twin": 0,
@@ -355,9 +235,9 @@
    {
     "twin": 6,
     "slot": 0,
-    "key": "NjGl1",
-    "name": "Chainmail Gloves",
-    "level": 519
+    "key": "NjGl2",
+    "name": "Thundergloves",
+    "level": 490
    },
    {
     "twin": 6,
@@ -378,7 +258,7 @@
     "slot": 0,
     "key": "NjGl0",
     "name": "Leather Gloves",
-    "level": 465
+    "level": 527
    },
    {
     "twin": 7,
@@ -441,7 +321,7 @@
     "slot": 0,
     "key": "NjGl0",
     "name": "Leather Gloves",
-    "level": 462
+    "level": 465
    },
    {
     "twin": 10,
@@ -461,25 +341,25 @@
  },
  "best": {
   "floors": [
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
    11,
-   11,
-   11,
-   11,
-   11,
-   11,
-   11,
-   11,
-   11,
-   11,
-   11
+   10,
+   10,
+   10,
+   0
   ],
   "slots": [
    {
     "twin": 0,
     "slot": 0,
-    "key": "NjGl0",
-    "name": "Leather Gloves",
-    "level": 527
+    "key": "NjGl1",
+    "name": "Chainmail Gloves",
+    "level": 519
    },
    {
     "twin": 0,
@@ -582,9 +462,9 @@
    {
     "twin": 5,
     "slot": 0,
-    "key": "NjGl1",
-    "name": "Chainmail Gloves",
-    "level": 519
+    "key": "NjGl2",
+    "name": "Thundergloves",
+    "level": 490
    },
    {
     "twin": 5,
@@ -626,7 +506,7 @@
     "slot": 0,
     "key": "NjGl0",
     "name": "Leather Gloves",
-    "level": 465
+    "level": 527
    },
    {
     "twin": 7,
@@ -689,7 +569,7 @@
     "slot": 0,
     "key": "NjGl0",
     "name": "Leather Gloves",
-    "level": 462
+    "level": 465
    },
    {
     "twin": 10,
@@ -709,15 +589,15 @@
   "twins": [
    {
     "idx": 0,
-    "floor": 11,
+    "floor": 10,
     "mode": "normal",
     "hitChance": 1,
-    "hitsPerHour": 8.65442,
+    "hitsPerHour": 8.84331,
     "expRecipient": 0
    },
    {
     "idx": 1,
-    "floor": 11,
+    "floor": 10,
     "mode": "normal",
     "hitChance": 1,
     "hitsPerHour": 8.84311,
@@ -725,7 +605,7 @@
    },
    {
     "idx": 2,
-    "floor": 11,
+    "floor": 10,
     "mode": "normal",
     "hitChance": 1,
     "hitsPerHour": 8.83913,
@@ -733,7 +613,7 @@
    },
    {
     "idx": 3,
-    "floor": 11,
+    "floor": 10,
     "mode": "normal",
     "hitChance": 1,
     "hitsPerHour": 8.83722,
@@ -741,7 +621,7 @@
    },
    {
     "idx": 4,
-    "floor": 11,
+    "floor": 10,
     "mode": "normal",
     "hitChance": 1,
     "hitsPerHour": 8.68088,
@@ -749,31 +629,31 @@
    },
    {
     "idx": 5,
-    "floor": 11,
+    "floor": 10,
     "mode": "normal",
     "hitChance": 1,
-    "hitsPerHour": 8.84331,
+    "hitsPerHour": 9.12427,
     "expRecipient": 5
    },
    {
     "idx": 6,
     "floor": 11,
     "mode": "normal",
-    "hitChance": 1,
-    "hitsPerHour": 9.13104,
+    "hitChance": 0.610053,
+    "hitsPerHour": 4.87643,
     "expRecipient": 6
    },
    {
     "idx": 7,
-    "floor": 11,
+    "floor": 10,
     "mode": "normal",
     "hitChance": 1,
-    "hitsPerHour": 8.65118,
+    "hitsPerHour": 8.65442,
     "expRecipient": 7
    },
    {
     "idx": 8,
-    "floor": 11,
+    "floor": 10,
     "mode": "normal",
     "hitChance": 1,
     "hitsPerHour": 8.6539,
@@ -781,7 +661,7 @@
    },
    {
     "idx": 9,
-    "floor": 11,
+    "floor": 10,
     "mode": "normal",
     "hitChance": 1,
     "hitsPerHour": 8.65198,
@@ -789,10 +669,10 @@
    },
    {
     "idx": 10,
-    "floor": 11,
-    "mode": "normal",
+    "floor": 0,
+    "mode": "training",
     "hitChance": 1,
-    "hitsPerHour": 8.651,
+    "hitsPerHour": 8.65118,
     "expRecipient": 10
    }
   ]
