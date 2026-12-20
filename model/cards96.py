@@ -9,6 +9,53 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from tbhelp import ROOT
 
+# Queue 97 (A: Zack T237): weekly boss + mini boss counters back on the cards. Owner per model/data_map.yaml (Autistastic).
+BOSS_OWNER = 'Tastic'
+MINI_MAX = {'Dilapidated_Slush': 10, 'Mutated_Mush': 8, 'Domeo_Magmus': 6, 'Demented_Spiritlord': 6}  # jobs.yaml (Toolbox misc.ts)
+
+
+def _alert(raw, *path):
+    """Toolbox alerts block in the parsed save; account._zack.alerts.account.<path>. None = not present."""
+    node = raw.get('account') or {}
+    for k in ('_zack', 'alerts', 'account') + path:
+        if not isinstance(node, dict) or k not in node: return None
+        node = node[k]
+    return node
+
+
+def boss_lines():
+    """Weekly boss (rules only, tools/weekly_boss.py) + mini boss fights stored per boss, from the save via model/data.py."""
+    from data import load, DataMissing
+    sys.path.insert(0, str(ROOT / 'tools'))
+    import weekly_boss
+    base = {'sys_rank': -1, 'why': ''}
+    out = []
+    try:
+        D = load(); raw = D.raw; D.system('weekly_boss')
+    except DataMissing as e:
+        return [dict(base, system='weekly_boss', gain_i=0, text=f'Weekly boss + mini bosses: DataMissing ({e})', page='systems/weekly_boss.html')]
+    wb = _alert(raw, 'World 2', 'weeklyBosses')
+    if wb is None and _alert(raw, 'General') is None:
+        out.append(dict(base, system='weekly_boss', gain_i=0, text='Weekly boss: DataMissing (Toolbox alerts not in this save), check in game', page='systems/weekly_boss.html'))
+    elif wb and wb.get('daily'):
+        tr = wb.get('trophy') or {}
+        sk = f" Best trophy run so far: {tr.get('bestSkulls', 0)} of {tr.get('maxSkulls', 5)} skulls." if tr else ''
+        out.append(dict(base, system='weekly_boss', gain_i=0, text=weekly_boss.today_line() + '.' + sk,
+                        why='Weekly boss, daily attempt not used yet (rules only, fan sheet rotation)', page='systems/weekly_boss.html'))
+    mb = _alert(raw, 'General', 'etc', 'miniBosses')
+    if mb is None:
+        out.append(dict(base, system='world_bosses', gain_i=1, text='Mini bosses: DataMissing (stored fights not in this save), check in game', page='systems/world_bosses.html'))
+    else:
+        for i, m in enumerate(x for x in mb if x.get('unlocked')):
+            nm = m['name'].replace('_', ' '); mx = MINI_MAX.get(m['name'])
+            cnt = f"{m['current']}/{mx}" if mx else str(m['current'])
+            act = 'RUN NOW, at max' if m.get('maxed') or (mx and m['current'] >= mx) else f"wait, next fight in {m.get('daysTillNext')}d"
+            out.append(dict(base, system='world_bosses', gain_i=2 + i, text=f"{nm}: {cnt} fights stored, {act}",
+                            why='Mini bosses, run only at max stored (Zack rule)', page='systems/world_bosses.html'))
+    for l in out:  # no system page for these yet: plain text, never a broken link
+        if not (ROOT / 'plans' / l['page']).exists(): l['page'] = ''
+    return out
+
 ORDER = ['Zemo', 'Cat', 'Ticles', 'Tastic', 'Bish', 'Tacular', 'Totle', 'Matic', 'Naut', 'Topher', 'Tachio', 'Global']
 
 
@@ -33,6 +80,7 @@ def build():
             cards[who].append({'system': s['key'], 'sys_rank': si, 'gain_i': gi, 'text': txt,
                                'why': f"{title(s['key'])}, {gap_words(s['behind'])}" + (f": {short}" if short else ''),
                                'page': f"systems/{s['key']}.html"})
+    cards[BOSS_OWNER] += boss_lines()
     out = {'snapshot': L['snapshot'], 'account_stage': L['account_stage'], 'cards': []}
     for n in ORDER:
         lines = sorted(cards[n], key=lambda x: (x['sys_rank'], x['gain_i']))
@@ -64,16 +112,19 @@ CSS = ('body{font:15px system-ui;max-width:760px;margin:auto;padding:12px;backgr
 def E(x): return html.escape(str(x or ''))
 
 
+def A(page, text): return f'<a href="{E(page)}">{E(text)}</a>' if page else E(text)
+
+
 def write_html(o):
     secs = []
     for c in o['cards']:
         li = ''
         for g in groups(c['lines']):
             if len(g) == 1:
-                li += f'<li><a href="{E(g[0]["page"])}">{E(g[0]["text"])}</a><div class="w">{E(g[0]["why"])}</div></li>'
+                li += f'<li>{A(g[0]["page"], g[0]["text"])}<div class="w">{E(g[0]["why"])}</div></li>'
             else:
                 sub = ''.join(f'<div>{E(l["text"].split(":", 1)[-1].strip())}</div>' for l in g)
-                li += f'<li><a href="{E(g[0]["page"])}">{E(g[0]["text"].split(":", 1)[0])}</a>, in this order:{sub}<div class="w">{E(g[0]["why"])}</div></li>'
+                li += f'<li>{A(g[0]["page"], g[0]["text"].split(":", 1)[0])}, in this order:{sub}<div class="w">{E(g[0]["why"])}</div></li>'
         li = li or '<li class="m">Nothing to do before parking.</li>'
         p = c['park']
         park = (f'<div class="park"><b>{E(p["text"])}</b>' + (f', {E(p["switch"])}' if p['switch'] else '') + f'<div class="w">{E(p["why"])}</div></div>') if p else \

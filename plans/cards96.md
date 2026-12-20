@@ -25,10 +25,12 @@ Park: Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked
 Park: Park AFK: W7 Balloon Bay, nothing finishes here, stay parked
 
 ## Tastic
-1. Refinery: use Refinery Throttle (Refinery, on pace: daily, your call)
-2. Library, in this order: #8 'str'ess Tested Garb, book to 339: +14.7% coins, takes 116 points; #11 Carry A Big Stick, book to 339: +11.7% damage, takes 72 points; #23 Strength In Numbers, book to 339: +6.93% damage, takes 112 points; #45 Firmly Grasp It, book to 339: +0.927% coins (other preset), takes 154 points; #48 Gamer Strength, book to 339: +0.842% damage, takes 139 points (Library, not rated: ranked out of 53 on the account, by what the full book gives once the points are in; 30 talents can't be scored)
-3. Royal Guardian, in this order: 3h later: collect, change 23 outposts; 12h later: collect, change 25 outposts; 24h later: collect; Level-up points: put them in Expanded Barracks at every outpost (most collection per point) (Royal Guardian, not rated: about 11.2M currency over 24h)
-4. Spelunking: dive W7 Bizarrio (Spelunk, not rated: sim avg depth 63 from 1 (record 1), 62 new depths, ~1.97e+25 amber; next: Pebble Cove 40 new depths; stamina full, regen is wasted; stamina refills in ~45h)
+1. Do the weekly boss today: The Nugenator (2026-12-17 to 2026-12-24, resets 00:00 GMT). 5 Skulls run: 311113 | 12332 | 3121 | 4. Trophy run: 313123 | 2133313 (trophies 2, class EXP 15%, dmg 10%). Requirements: Digits of Crabcake kills -  1, 4, 7, 9, 10; Mining lvl -  2, 6, 8; Cooking lvl -  3, 5, 11. Next week not stored yet: refresh the sheet. Best trophy run so far: 0 of 5 skulls. (Weekly boss, daily attempt not used yet (rules only, fan sheet rotation))
+2. Dilapidated Slush, in this order: 4/10 fights stored, wait, next fight in 6d; 3/8 fights stored, wait, next fight in 3d; 3/6 fights stored, wait, next fight in 3d; 3/6 fights stored, wait, next fight in 3d (Mini bosses, run only at max stored (Zack rule))
+3. Refinery: use Refinery Throttle (Refinery, on pace: daily, your call)
+4. Library, in this order: #8 'str'ess Tested Garb, book to 339: +14.7% coins, takes 116 points; #11 Carry A Big Stick, book to 339: +11.7% damage, takes 72 points; #23 Strength In Numbers, book to 339: +6.93% damage, takes 112 points; #45 Firmly Grasp It, book to 339: +0.927% coins (other preset), takes 154 points; #48 Gamer Strength, book to 339: +0.842% damage, takes 139 points (Library, not rated: ranked out of 53 on the account, by what the full book gives once the points are in; 30 talents can't be scored)
+5. Royal Guardian, in this order: 3h later: collect, change 23 outposts; 12h later: collect, change 25 outposts; 24h later: collect; Level-up points: put them in Expanded Barracks at every outpost (most collection per point) (Royal Guardian, not rated: about 11.2M currency over 24h)
+6. Spelunking: dive W7 Bizarrio (Spelunk, not rated: sim avg depth 63 from 1 (record 1), 62 new depths, ~1.97e+25 amber; next: Pebble Cove 40 new depths; stamina full, regen is wasted; stamina refills in ~45h)
 Park: Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked
 
 ## Bish
