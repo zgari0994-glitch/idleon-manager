@@ -54,3 +54,16 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T259 queue 96 stages block. Stage tag per row = my read (no creator names Colosseum stages; AutoReview does not rate it here); rows from the approved GOAL ladder above
+# Save 20261220T2226: 207 Colosseum tickets; high scores W1 503K, W2 1.30M, W3 9.67M, W4 90.7M, W5 (molten) 26.7M, W6 (whimsical) 269M
+# FLAGS for spec review (ladder not changed): r1 passed (207 tickets, W6 entry ~30); check line stale (W5 23.8M and W6 256M, now 26.7M and 269M); objective has no target; which golden food drops where still not in creator rows
+stages:
+  - {stage: "Late W6", label: "Stockpile tickets (W6 entry ~30 tickets)", note: "Ladder r1", source: "Griffy", date: "2026-11-07",
+     drivers: [{name: "Colosseum tickets", data: "account.currencies.ColosseumTickets.totalAmount", target: 30}]}
+  - {stage: "Early W7", label: "Farm W5 + W6 colos for golden foods", note: "Ladder r2; W5 lagging behind W4 is my read", source: "Griffy", date: "2026-07-19",
+     drivers: [{name: "W5 colo high score", data: "account.highscores.coloHighscores[name=molten].score"}, {name: "W6 colo high score", data: "account.highscores.coloHighscores[name=whimsical].score"}, {name: "W4 colo high score", data: "account.highscores.coloHighscores[name=astro].score"}]}
+```
+<!-- STAGES:END -->
