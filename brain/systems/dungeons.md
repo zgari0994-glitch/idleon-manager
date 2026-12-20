@@ -63,3 +63,23 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T253 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above
+# Save 20261220T1548: rank 45, progress 546,773 of 600,000 (rankReq) to 46; flurbos 2,034; credits 11,938; Weapon Power 50, Class Exp 24, Accuracy 50
+# r3 (keychain) and r4 (Serrated Rex Rings) have no driver: no keychain or ring roll path in the parsed save
+# FLAGS for spec review (ladder not changed): r1 passed (rank 45 reached; next is 46 at 600K); objective now-numbers stale (546,773 of 600,000, not 451K of 490K); r2 flurbo count stale (2,034 now, not 14.9K)
+stages:
+  - {stage: "Late W6", label: "Dungeon rank 44 -> 45", note: "Ladder r1 (Toolbox rankReq); trigger says next rank target comes from rankReq", source: "Toolbox 2026-11-28", date: "2026-11-28",
+     drivers: [{name: "Dungeon rank", data: "account.dungeons.rank", target: 45}, {name: "Rank progress", data: "account.dungeons.progress"}]}
+  - {stage: "Late W6", label: "Flurbos into weapon power, then class XP and accuracy", note: "Ladder r2: not Mega Crit gambling", source: "Griffy 2026-10-04", date: "2026-10-04",
+     drivers: [{name: "Flurbos", data: "account.dungeons.flurbos"}, {name: "Weapon Power level", data: "account.dungeons.upgrades.0.level"}, {name: "Class Exp level", data: "account.dungeons.upgrades.2.level"}, {name: "Accuracy level", data: "account.dungeons.upgrades.5.level"}]}
+  - {stage: "Early W7", label: "-7 keychain at 10% (ideal double-6 = 12%)", note: "Ladder r3: Diamond Hunk chain BiS with a skill speed roll (~4%); daily world boss in a full party for rolls", source: "Pulse 2026-09-08", date: "2026-09-08",
+     drivers: []}
+  - {stage: "Early W7", label: "Happy Hour runs: Serrated Rex Rings for the characters", note: "Ladder r4", source: "Griffy 2026-09-27", date: "2026-09-27",
+     drivers: []}
+  - {stage: "Mid W7", label: "S-tier RNG items: Tax Ledger 8, Sneaky Cap 5, Super Soda 5", note: "Ladder r5; tier list is 2022 (old)", source: "Griffy 2022-09-24", date: "2022-09-24",
+     drivers: [{name: "Tax Ledger", data: "account.dungeons.rngItems.6.level", target: 8}, {name: "Sneaky Cap", data: "account.dungeons.rngItems.28.level", target: 5}, {name: "Super Soda", data: "account.dungeons.rngItems.38.level", target: 5}]}
+```
+<!-- STAGES:END -->
