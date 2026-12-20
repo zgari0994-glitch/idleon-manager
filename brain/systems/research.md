@@ -56,3 +56,20 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T254 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above
+# Save 20261220T1548: Research 55; grid points 85 earned, 85 spent, 0 free; Optical Monocle 3/4, Kaleidoscope 4/4, Better Button 0/3, Tiny Cogs 2/4; observations 24 of 43 found; 9 daily rolls left at save time
+# FLAGS for spec review (ladder not changed): r1 passed (Optical Monocle 3 vs 1); r2 passed (Kaleidoscope 4/4, max); objective stale (Monocle 3, not 0); check line stale (Research 55, not 41)
+stages:
+  - {stage: "Early W7", label: "Optical Monocle 0 -> 1 (Pulse S)", note: "Ladder r1", source: "Pulse", date: "2026-09-02",
+     drivers: [{name: "Optical Monocle level", data: "account.research.gridSquares.91.level", target: 1}]}
+  - {stage: "Early W7", label: "Kaleidoscope 4 -> max (Pulse S)", note: "Ladder r2", source: "Pulse", date: "2026-09-02",
+     drivers: [{name: "Kaleidoscope level", data: "account.research.gridSquares.72.level"}, {name: "Kaleidoscope max level", data: "account.research.gridSquares.72.maxLv"}]}
+  - {stage: "Mid W7", label: "Better Button 0 -> 1, Tiny Cogs up (Pulse A)", note: "Ladder r3; next grid point goes to the next ladder rung", source: "Pulse", date: "2026-09-22",
+     drivers: [{name: "Better Button level", data: "account.research.gridSquares.125.level", target: 1}, {name: "Tiny Cogs level", data: "account.research.gridSquares.89.level"}, {name: "Research level", data: "account.research.researchLevel"}, {name: "Grid points free", data: "account.research.gridPTSavailable"}]}
+  - {stage: "Late W7", label: "Observations 22 -> 43", note: "Ladder r4; use the 9 daily rolls", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "Observations found", data: "account.research.totalOccurrencesFound", target: 43}]}
+```
+<!-- STAGES:END -->
