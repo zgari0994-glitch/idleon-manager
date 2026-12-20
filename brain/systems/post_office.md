@@ -57,3 +57,19 @@ tasks:
 
 ## History and lessons (moved from Project memory 2026-11-21; dated state is history, live data wins)
 - Zemo boxes (11-14): core 400, Scurvy/Gaming 800, Myriad 1,000; new points to Myriad. 11-21 rule: just say when a character has points.
+
+<!-- STAGES:START -->
+```yaml
+# T250 queue 96 stages block. Stage tag per row = my read (no creator named stages; Griffy rates PO low, F/D tier); rows from the approved GOAL ladder above. Page is flag only (Zack spends points)
+# Save 20261220T1548: 8 chars have every box maxed but Myriad Crate (546 to 4066 of 100K). Matic, Naut, Tachio have 8-9 boxes at 0 (Potion Package included) and 11.3K unspent points each
+# FLAGS for spec review (ladder not changed): objective line stale (Tacular and Topher now at 400 Potion Package); r2 Scurvy/Gaming 800 already done on all 11 chars
+# Myriad driver = Autistastic (highest Myriad, 4066) as the slow burn marker; target 100K = AutoReview per ladder r3
+stages:
+  - {stage: "Mid W7", label: "Potion Package 400 everywhere", note: "Ladder r1: +30s Cranium duration; open on Matic, Naut, Tachio", source: "Griffy 2025-06-07 yCkTzQzeLn8 00:01:32", date: "2025-06-07",
+     drivers: [{name: "Matic Potion Package", data: "characters.7.postOffice.boxes.9.level", target: 400}, {name: "Naut Potion Package", data: "characters.8.postOffice.boxes.9.level", target: 400}, {name: "Tachio Potion Package", data: "characters.10.postOffice.boxes.9.level", target: 400}]}
+  - {stage: "Mid W7", label: "Core boxes 400, Scurvy/Gaming 800", note: "Ladder r2 (Zack history 2026-11-14): Scurvy and Gaming at 800 on all 11; core boxes open only on Matic, Naut, Tachio (no single driver)", source: "Zack history 2026-11-14", date: "2026-11-14",
+     drivers: [{name: "Matic unspent PO points", data: "characters.7.postOffice.unspentPoints"}, {name: "Tachio unspent PO points", data: "characters.10.postOffice.unspentPoints"}]}
+  - {stage: "True Max", label: "Myriad Crate toward 100K", note: "Ladder r3 slow burn; Myriad gives base stats, efficiency and skill EXP", source: "Nocturne 2022-11-17 ngC28VobGpE 00:14:08", date: "2022-11-17",
+     drivers: [{name: "Autistastic Myriad Crate", data: "characters.3.postOffice.boxes.20.level", target: 100000}]}
+```
+<!-- STAGES:END -->
