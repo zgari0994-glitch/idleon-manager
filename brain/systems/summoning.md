@@ -58,3 +58,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T257 queue 96 stages block. Stage tag per row = my read (no creator named stages; AutoReview does not rate Summoning here); rows from the approved GOAL ladder above
+# Save 20261220T1548: Teal 9 of 18 won (next Maple and her Nostalgic Spearfish, 18.50x DMG, difficulty 400; then Mr. K 1.81x artifact find); all 11 Teal upgrades at level 1+ (Teal Tirade 285, Teal Knowledge 254, Glombolic Units 88); endless 114; army DMG 4.49e13, HP 1.01e13; 212 wins total
+# FLAGS for spec review (ladder not changed): r2 passed (no Teal upgrade still locked); objective still matches (9/18). Endless target 350 is Pulse's number for 1-3 shells (11-12, 11-16), not in the ladder
+stages:
+  - {stage: "Late W7", label: "Teal battles: win all 18, artifact find + damage first", note: "Ladder r1; fight the battles you can win (Nocturne 2024-06-02)", source: "AutoReview", date: "2026-11-27",
+     drivers: [{name: "Teal wins", data: "account.summoning.careerWins.7", target: 18}, {name: "Maple (next Teal battle) won", data: "account.summoning.allBattles.7.9.won"}, {name: "Mr. K (1.81x artifact find) won", data: "account.summoning.allBattles.7.10.won"}, {name: "Army damage", data: "account.summoning.armyDamage"}, {name: "Army health", data: "account.summoning.armyHealth"}]}
+  - {stage: "Mid W7", label: "Unlock the locked Teal upgrades (Teal Tirade, Teal Knowledge, Glombolic Units...)", note: "Ladder r2; Slime Splits first (Griffy 07-19)", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "Teal Tirade level", data: "account.summoning.upgrades.7[name=Teal_Tirade].level"}, {name: "Teal Knowledge level", data: "account.summoning.upgrades.7[name=Teal_Knowledge].level"}, {name: "Glombolic Units level", data: "account.summoning.upgrades.7[name=Glombolic_Units].level"}]}
+  - {stage: "Late W7", label: "Endless 100 -> more (toward 350)", note: "Ladder r3 (Griffy pushed from 357); Pulse 11-12: 350 gives 1-3 shells", source: "Griffy", date: "2026-07-29",
+     drivers: [{name: "Highest endless level", data: "account.summoning.highestEndlessLevel", target: 350}]}
+```
+<!-- STAGES:END -->
