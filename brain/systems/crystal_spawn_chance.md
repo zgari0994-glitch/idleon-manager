@@ -57,4 +57,16 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T260 queue 96 stages block. Stage tag per row = my read (no creator names crystal stages; AutoReview does not rate it); rows from the approved GOAL ladder above
+# Save 20261220T2226: crystal % Tastic 9.62, Totle 7.04, Tachio 5.94, Bish 1.18, everyone else 2.25. Poop card 0 on all 11; Demon Genie only on Tastic (367.5) + Tachio (183.75)
+# FLAGS for spec review (ladder not changed): r1 passed for Ticles/Naut/Tachio (2.25/2.25/5.94 vs 1.46) but Bish 1.18 is the only one under 1.46, not on the r1 list; objective stale (3 below -> 1 below); GOAL comment "Totle 4.46% best farmer" stale (Tastic 9.62 now best); r2 drop rate has no save path (dropRate not in parsed save), no drivers
+stages:
+  - {stage: "Late W6", label: "Ticles, Naut, Tachio: Non Predatory Loot Box points, Poop + Demon Genie equipped (doubled), picnic star talent; lift 0.674% to 1.46%", note: "Ladder r1", source: "Griffy", date: "2025-06-07",
+     drivers: [{name: "Ticles crystal chance %", data: "characters[name=Autisticles].crystalSpawnChance.breakdown.totalValue", target: 1.46}, {name: "Naut crystal chance %", data: "characters[name=Autistronaut].crystalSpawnChance.breakdown.totalValue", target: 1.46}, {name: "Tachio crystal chance %", data: "characters[name=Autistachio].crystalSpawnChance.breakdown.totalValue", target: 1.46}, {name: "Bish crystal chance % (not on r1 list, flag)", data: "characters[name=Autistabish].crystalSpawnChance.breakdown.totalValue", target: 1.46}]}
+  - {stage: "Early W7", label: "Monolith farmer: ~30x drop rate + solid crystal chance (minimum ~10-15x)", note: "Ladder r2; drop rate not in parsed save, no drivers", source: "Griffy", date: "2026-11-07"}
+```
+<!-- STAGES:END -->
 # gap: WAITING CREATOR: no creator breakdown (Batch 3 search).
