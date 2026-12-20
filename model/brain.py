@@ -53,7 +53,9 @@ STAT = {'credited-kills-per-hour': 'kills', 'drop-rate': 'drop rate', 'class-exp
         'monster-exp': 'monster EXP', 'coin-multi': 'coins', 'crit-damage': 'crit damage', 'multikill-total': 'multikill',
         'skill-exp': 'EXP', 'skill-efficiency': 'efficiency', 'skill-afk': 'AFK gains'}
 MIN_GAIN = 0.1   # % : upgrade lines show only when the best gain is at least 0.1% (A: Zack T105)
-ADAPTERS_TODO = ['statengine (on demand)']
+try:  # queue 103 (T254): name the stat engine's save age instead of a bare 'on demand'
+    import se_latest as _se; ADAPTERS_TODO = [_se.line()]
+except Exception as _e: ADAPTERS_TODO = [f'statengine (on demand, age unreadable: {_e})']
 
 
 def short(n):

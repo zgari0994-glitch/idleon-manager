@@ -42,6 +42,11 @@ if args and args[0] == 'needs':  # queue 60b Part 2 (T119): links between system
     if not _r: print('no links for', _q, '| nodes:', ' '.join(sorted({l['from'] for l in _L} | {l['to'] for l in _L}))); sys.exit(1)
     for l in _r: print(f"{l['from']} -> {l['to']} [{l['kind']}{', at ' + l['at'] if l.get('at') else ''}] {l['what']} ({l['source']})")
     sys.exit(0)
+if args and args[0] in ('statengine', 'stat'):  # queue 103 (T254): newest on-demand result with its save age
+    sys.path.insert(0, str(ROOT / 'model')); import se_latest as _se
+    print(_se.line()); _s = _se.latest()
+    if _s: print(f"file results/statengine/{_s['file']}, engine {_s['engine']}, ask: {_s['ask']}")
+    sys.exit(0)
 if args and args[0] == 'levers':  # queue 60b (Thread 107): lever map Part 1, results/corgan/levers.json from the runner
     import json as _j
     _lf = ROOT / 'results' / 'corgan' / 'levers.json'

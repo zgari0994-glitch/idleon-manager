@@ -20,6 +20,7 @@ print(f"save {b.get('snapshot')} (latest save {latest}{', CARDS OLDER THAN LATES
 print(f"Main goal: {mg.get('section', 'none')} (score {mg.get('score', '?')}). {mg.get('why', '')}")
 if b.get('failed'): print(f"Optimizers failed on save {b['failed']['save']}: {', '.join(b['failed']['systems'])}")
 if b.get('adapter_errors'): print('Not on the cards (read error): ' + '; '.join(b['adapter_errors']))
+import se_latest; print(se_latest.line())  # queue 103 (T254)
 print()
 if q in ('global', 'g'): print(C.global_text(b))
 elif q == 'all': print('\n\n'.join([C.card_text(b, n) for n in C.ORDER] + [C.global_text(b)]))

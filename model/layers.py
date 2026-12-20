@@ -54,6 +54,13 @@ def stages_block(key):
     return (yaml.safe_load(m.group(1)) or {}).get('stages') or []
 
 
+def stall_tracked(key, rows):
+    """Queue 102 (T254): same rule as model/goals.py stall_src: GOAL now_path, else any stages driver with a data path."""
+    if any(d.get('data') for r in rows for d in (r.get('drivers') or []) if isinstance(d, dict)): return True
+    p = ROOT / 'brain' / 'systems' / f'{key}.md'
+    return p.exists() and 'now_path' in p.read_text()
+
+
 def read_drivers(rows, D):
     out = []
     for r in rows:
@@ -173,6 +180,7 @@ def build():
         kept, dropped = steps(acts.get(k, []))
         b5 = [{'kind': 'next unlock', 'text': d['text'].split(':', 1)[1].strip()} for d in dropped if re.match(r'\s*next unlock', d['text'].split(':', 1)[-1], re.I)]
         b5 += [{'kind': 'ranked list', 'text': t} for t in (brain.get('page_lists') or {}).get(k, [])]  # T251: Prisma, ribbons
+        if not stall_tracked(k, rows): b5.append({'kind': 'stall', 'text': 'stall not tracked: no live value or stages driver for this system yet'})  # queue 102 (T254)
         if k in gaps: b5.append({'kind': 'active goal cost', 'text': f"active goal pushes back {gaps[k]['moved_up']} lines, biggest: {gaps[k]['jumped_top']}"})
         systems.append({'key': k, 'owners': v.get('owners') or [], 'behind': b1, 'creators': b2, 'creator_gap': not rows,
                         'data': read_drivers(rows, D), 'steps': kept, 'dropped_non_moves': dropped, 'consider': b5})

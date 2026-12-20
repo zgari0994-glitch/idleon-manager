@@ -69,10 +69,35 @@ def live_now(y):
     except Exception: return None
 
 
+def stage_paths(slug):
+    """Queue 102 (T254, A: Zack 12-20 "Approved"): data paths of the system's stages-block drivers (queue 96)."""
+    p = SYS / f'{slug}.md'
+    m = re.search(r'<!-- STAGES:START -->\s*```yaml\n(.*?)```', p.read_text(), re.S) if p.exists() else None
+    if not m: return []
+    try: rows = (yaml.safe_load(m.group(1)) or {}).get('stages') or []
+    except Exception: return []
+    return [d['data'] for r in rows if isinstance(r, dict) for d in (r.get('drivers') or []) if isinstance(d, dict) and d.get('data')]
+
+
+def stage_now(slug):
+    ps = stage_paths(slug); D = data()
+    if not ps or not D: return None
+    vals = []
+    for q in ps:
+        try: vals.append(D.get(q))
+        except Exception: vals.append(None)
+    return None if all(v is None for v in vals) else vals
+
+
+def stall_src(slug, y):
+    return 'now' if now_spec(y) else ('stages' if stage_paths(slug) else None)
+
+
 def fingerprint(slug, y=None):
-    """Stall fingerprint = the live now value only (Phase C A, 2026-11-28), so timers can't fake progress. No now_path = None."""
+    """Stall fingerprint = the live now value only (Phase C A, 2026-11-28), so timers can't fake progress.
+    No now_path = the stages-block driver values (queue 102, T254); neither = None (site says 'stall not tracked')."""
     if y is None: y = parse()[0].get(slug) or {}
-    v = live_now(y)
+    v = live_now(y) if now_spec(y) else stage_now(slug)
     return None if v is None else hashlib.sha1(json.dumps(v, sort_keys=True, default=str).encode()).hexdigest()[:12]
 
 
@@ -124,7 +149,7 @@ def evaluate(slug, y, H):
         else: flags.append(f"TARGET HIT (live {LP.fmt(now)} {op} {LP.fmt(target)}): last rung done, confirm maintained")
     eta, over = num(obj.get('eta_days')), num(stall.get('eta_over_days'))
     if eta is not None and over is not None and eta > over: flags.append(f'STALL: ETA {eta:g}d > {over:g}d')
-    n = int(stall.get('pulls_no_progress') or 0); fp = [x[1] for x in H.get(slug, [])][-(n + 1):] if n and spec else []
+    n = int(stall.get('pulls_no_progress') or 0); ss = stall_src(slug, y); fp = [x[1] for x in H.get(slug, [])][-(n + 1):] if n and ss else []
     if n and len(fp) == n + 1 and fp[0] is not None and len(set(fp)) == 1: flags.append(f'STALL: live now unchanged {n} pulls')
     trig = []
     for t in (y.get('triggers') or []):
@@ -135,7 +160,7 @@ def evaluate(slug, y, H):
     finished = cur is None
     return {'slug': slug, 'title': slug.replace('_', ' ').title(), 'role': str(y.get('role') or '?'), 'goal': y.get('goal'),
             'section': (IDX.get(slug, {}).get('autoreview') or [slug.replace('_', ' ').title()])[0],
-            'rung': (cur or {}).get('tier'), 'rungs': len(lad), 'now': now, 'now_src': now_src, 'now_path': spec, 'op': op,
+            'rung': (cur or {}).get('tier'), 'rungs': len(lad), 'now': now, 'now_src': now_src, 'now_path': spec, 'stall_src': ss, 'op': op,
             'target': target, 'src': (cur or {}).get('source'),
             'finished': finished, 'flags': flags, 'cadence': str(chk.get('cadence') or 'daily'), 'look_at': chk.get('look_at'),
             'who': chk.get('who'), 'owner_kind': kind, 'owners': names, 'minigame': slug in MINI,
