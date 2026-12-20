@@ -51,3 +51,17 @@ tasks: []
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T253 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder + objective above, then guidance claims
+# Save 20261220T1548: 80 of 81 signs infinite (account.starSigns isInfiniteStar), all 80 unlocked ones; #81 Glimmer of Beyond locked (cost 999); breeding shiny passive Infinite Star Signs = 78; rift 66
+# Toolbox alert: Tachio missingStarSigns 2 (empty equip slots); Griffy 2026-07-29 _maMoJLg6YE 02:48:54: infinite signs work without equipping, so not a move
+# FLAG for spec review (ladder not changed): r1 passed (80/80 reachable infinite); objective "80/81" still matches
+stages:
+  - {stage: "Late W6", label: "All reachable signs infinite (shiny pets)", note: "Ladder r1: shiny pets in Breeding give more Infinite Star Signs after the Rift unlock; done at 80/80", source: "Griffy 2026-10-16 yxgmoZQ59mY 01:04:18", date: "2026-10-16",
+     drivers: [{name: "Seraph Cosmos (#80) infinite", data: "account.starSigns.79.isInfiniteStar", target: true}, {name: "Infinite Star Signs from shiny pets", data: "account.breeding.passivesTotals.+{_Infinite_Star_Signs"}]}
+  - {stage: "True Max", label: "Glimmer of Beyond (#81)", note: "GOAL objective: 81st sign unreachable for now; trigger: when it unlocks, make it a shiny-pet target on Tacular's breeding card", source: "GOAL objective (Zack 2026-11-28)", date: "2026-11-28",
+     drivers: [{name: "Glimmer of Beyond unlocked", data: "account.starSigns.80.unlocked", target: true}, {name: "Glimmer of Beyond infinite", data: "account.starSigns.80.isInfiniteStar", target: true}]}
+```
+<!-- STAGES:END -->
