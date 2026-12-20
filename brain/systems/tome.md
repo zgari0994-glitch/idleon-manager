@@ -53,3 +53,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T257 queue 96 stages block. Stage tag per row = my read (no creator names Tome stages; Griffy 04-23 says Tome follows account progress); rows from the approved GOAL ladder above, targets are the in-game max points the ladder names
+# Save 20261220T2226: 40,724 total points, rank 1 of tops list; top gaps Total Bubble LV 412/1750, Arcade Gold Ball shop 215/1200, Lumi Menagerie Rank 216/1200, Menagerie boosts 178/1088, Royal Statue LV 56/870, Resource Grade 181/870; Gaming rows Bits 298/480, Plants 129/290
+# FLAGS for spec review (ladder not changed): objective stale (36,230 vs 40,724 points); r3 numbers stale (310, 144, 155, 139, 0 on 11-28; now 412, 216, 215, 178, 181); r3 misses Total Royal Statue LV 56/870, now a bigger gap than Resource Grade
+stages:
+  - {stage: "Any", label: "No Tome-only pushes; rank follows account progress", note: "Ladder r1; total points tracked, no target", source: "Griffy", date: "2026-04-23",
+     drivers: [{name: "Tome total points", data: "account.tome.totalPoints"}]}
+  - {stage: "Late W7", label: "Gaming is the main live score driver while others near caps", note: "Ladder r2", source: "Griffy", date: "2026-07-29",
+     drivers: [{name: "Most Gaming Bits Owned points", data: "account.tome.tome[name=Most_Gaming_Bits_Owned].points", target: 480}, {name: "Gaming Plants Evolved points", data: "account.tome.tome[name=Total_Gaming_Plants_Evolved].points", target: 290}]}
+  - {stage: "Late W7", label: "Close the biggest gaps when the owning system is worked: Bubbles, Lumi Menagerie, Arcade Gold Ball shop, Menagerie boosts, Resource Grade", note: "Ladder r3; Pulse 10-19: the two Menagerie rows are worth almost 1,000 points", source: "data", date: "2026-11-28",
+     drivers: [{name: "Total Bubble LV points", data: "account.tome.tome[name=Total_Bubble_LV].points", target: 1750}, {name: "Lumi Menagerie Rank points", data: "account.tome.tome[name=Luminous_Menagerie_Rank_].points", target: 1200}, {name: "Arcade Gold Ball shop points", data: "account.tome.tome[name=Total_Arcade_Gold_Ball_Shop_Upgrade_LV].points", target: 1200}, {name: "Menagerie boosts points", data: "account.tome.tome[name=Total_Menagerie_Boosts_Upg_LV_].points", target: 1088}, {name: "Resource Grade points", data: "account.tome.tome[name=Total_Resource_Grade_].points", target: 870}]}
+```
+<!-- STAGES:END -->
