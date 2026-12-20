@@ -5,9 +5,10 @@
 // Daily optimizers run on the first pull of each ET day only (PLAN 5.7), so later pulls reading older results is normal: no banner.
 (function () {
   var RAW = "https://raw.githubusercontent.com/zgari0994-glitch/idleon-manager/main/";
+  // queue 100 (T256): results/ + snapshots/ are read from the data branch
   var GRACE_MIN = 75; // runner chain ~25-40 min, job limit 60; past this a missing daily run is a failure
   function get(p, json) {
-    return fetch(RAW + p + "?t=" + Date.now(), { cache: "no-store" })
+    return fetch((/^(results|snapshots)\//.test(p) ? RAW.replace("/main/", "/data/") : RAW) + p + "?t=" + Date.now(), { cache: "no-store" })
       .then(function (r) { if (!r.ok) throw new Error(p + " " + r.status); return json ? r.json() : r.text(); });
   }
   function etDay(iso) {

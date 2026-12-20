@@ -14,6 +14,7 @@ Main goal = biggest account need, recomputed every pull (model/goalpick.py = top
 Built in zack-pull by model/checklist.py. GLOBAL section = jobs anyone can do (table in model/scope.py, Zack approves), done on whichever character Zack is on. Character cards = class, masterclass and personal jobs only. Order: Zack's one-day intent, then scored tasks. Overnight and parks decided in the moment from the latest save.
 
 ## Usage (the weekly limit is the #1 constraint)
+- Data (queue 100, T256): results/ and snapshots/ live on the `data` branch (squashed weekly). Right after cloning, run `tools/data_mount.sh` (same call as the clone) so results/ and snapshots/ exist; pulls save them with tools/data_save.sh.
 - Normal question: at most 2 tool calls. Call 1 = read plans/brief.md (small, rebuilt every pull: save age, main goal, Global list, one line per character). Drill down only if needed: `python3 tools/card.py <nickname>` (Global + that card) or `python3 tools/lookup.py <system> [terms]`.
 - Repo blocked? Read ONLY https://idleon-brother.pages.dev/cards.html and give its save age. Never answer from Project docs (legacy, weeks old).
 - Bigger work: ask Zack first with a call estimate. Answer follow-ups from what's loaded. Recommend a fresh thread at ~15 calls or 20 turns.

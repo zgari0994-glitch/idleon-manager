@@ -4,8 +4,8 @@
 # No loop: this pushes plans/ only, with GITHUB_TOKEN (does not trigger workflows).
 name: zack-rescore
 on:
-  push:
-    paths: ['results/corgan/**']
+  repository_dispatch:
+    types: [rescore]   # queue 100 (T256): the runner pushes to the data branch (no workflows there), then dispatches this
   workflow_dispatch:
 permissions:
   contents: write
@@ -19,6 +19,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {fetch-depth: 1}
+      - uses: actions/checkout@v4
+        with: {ref: data, path: .data, fetch-depth: 1}
+      - name: Mount data branch
+        run: tools/data_mount.sh
       - name: Results match the stored save?
         run: |
           python3 - <<'PY'
