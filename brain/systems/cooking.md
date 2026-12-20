@@ -82,3 +82,21 @@ tasks:
 
 ## History and lessons (moved from Project memory 2026-11-21; dated state is history, live data wins)
 - 11-16: mastery factored in, but no mastery picks until a creator source and a choosing method exist.
+
+<!-- STAGES:START -->
+```yaml
+# T250 queue 96 stages block. Stage tag per row = my read (no creator named stages; AutoReview has Cooking at Mid W7 tier 10, next tier Late W7); rows from the approved GOAL ladder above
+# Save 20261220T1548: 68 of 74 meals at 111 (ladder objective said 60 on 11-30). Below 111: Woahtermelon 107, Cookies 103, Divorce Cake 97, Singing Seed 98, Tasty Treat 96, Giga Chip 94
+# r2 (all 74 at 150) and r4 (all 74 at 180) have no driver: they are counts over 74 meals, not one data path
+# Ladder r3 says plate cap 120 -> 180, but the save reads max meal level 150: flagged for spec review, ladder not changed
+stages:
+  - {stage: "Mid W7", label: "Every meal to 111", note: "Kitchens on the cheapest next meal levels, No Meal Left Behind lifts the lowest meal +1 a day you play (ladder r1). 6 meals left, all Spelunking-era meals", source: "Toolbox", date: "2026-11-30",
+     drivers: [{name: "Woahtermelon level", data: "account.cooking.meals.68.level", target: 111}, {name: "Cookies level", data: "account.cooking.meals.69.level", target: 111},
+               {name: "Singing Seed level", data: "account.cooking.meals.70.level", target: 111}, {name: "Tasty Treat level", data: "account.cooking.meals.71.level", target: 111},
+               {name: "Giga Chip level", data: "account.cooking.meals.72.level", target: 111}, {name: "Divorce Cake level", data: "account.cooking.meals.73.level", target: 111}]}
+  - {stage: "Mid W7", label: "All 74 meals at 150", note: "No Meal Left Behind cap is 150; past 111 only NMLB moves meals at current speed (ladder r2)", source: "Pulse 2026-10-16 NEQ-qRLEfC4 00:05:39", date: "2026-10-16"}
+  - {stage: "Late W7", label: "Plate cap to 180", note: "Causticolumn +70, Lore ch6 +30, Supreme Head Chef +20, Papa Blob +10, Geustloaf +10, Menagerie 21 +10 (ladder r3)", source: "wiki", date: "2026-11-30",
+     drivers: [{name: "Max meal level (plate cap)", data: "account.cooking.mealMaxLevel", target: 180}]}
+  - {stage: "Late W7", label: "All 74 meals at 180", note: "Cooking speed + Blue Jellyfish ladles once that map is reached (ladder r4)", source: "Toolbox", date: "2026-11-30"}
+```
+<!-- STAGES:END -->
