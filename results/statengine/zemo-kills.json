@@ -1,0 +1,72 @@
+{
+ "account": "zack",
+ "snapshot": "20261205T1917",
+ "save_utc": "2026-12-05T19:17:56.343000+00:00",
+ "corgan_commit": "17adcff64e3e2422cb865a38a61555d13921651f",
+ "corgan_fallback": false,
+ "ran_utc": "2026-12-05T21:01:53.843Z",
+ "seconds": 16.301,
+ "engine": "stat-engine v1 (cards)",
+ "swap_sources": [
+  "cards"
+ ],
+ "search": "greedy best single swap per step until no gain (my read of Idleoneer's step-by-step output)",
+ "owned_rule": "cards with Cards0 count > 0, not already equipped on this character",
+ "on_demand": {
+  "char": "Autiszemo",
+  "stats": [
+   "raw-combat-kills-per-hour",
+   "credited-kills-per-hour",
+   "multikill-total"
+  ],
+  "skill": null,
+  "map_override": null
+ },
+ "characters": [
+  {
+   "idx": 0,
+   "name": "Autiszemo",
+   "class": "DEATH BRINGER",
+   "map": 317,
+   "cards_now": [
+    "wolfB",
+    "mini6a",
+    "poopD",
+    "Boss6C",
+    "w5a1",
+    "w6a5",
+    "w4c1",
+    "Boss6B"
+   ],
+   "stats": [
+    {
+     "stat": "raw-combat-kills-per-hour",
+     "skill": null,
+     "steps": [],
+     "now": 3157,
+     "best": 3157,
+     "gain_pct": 0,
+     "relevant_cards": 0
+    },
+    {
+     "stat": "credited-kills-per-hour",
+     "skill": null,
+     "steps": [],
+     "now": 17268700,
+     "best": 17268700,
+     "gain_pct": 0,
+     "relevant_cards": 3
+    },
+    {
+     "stat": "multikill-total",
+     "skill": null,
+     "steps": [],
+     "now": 224,
+     "best": 224,
+     "gain_pct": 0,
+     "relevant_cards": 4
+    }
+   ]
+  }
+ ]
+}
