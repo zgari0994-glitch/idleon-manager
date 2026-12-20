@@ -2,7 +2,7 @@
  "snapshot": "20261220T1548",
  "account_stage": "Late W7",
  "n": 107,
- "creator_gaps": 102,
+ "creator_gaps": 101,
  "unmatched_action_systems": {},
  "systems": [
   {
@@ -834,12 +834,86 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "Respawn pair",
+     "note": "W1 Two-Time Savior + W2 Two Desserts, 5% faster respawn each (order = my read, reward = game data)",
+     "source": "Toolbox",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Two-Time Savior done",
+       "data": "account.achievements.44.completed"
+      },
+      {
+       "name": "Two Desserts done",
+       "data": "account.achievements.109.completed"
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Legendary Wormhole",
+     "note": "+10% Divinity points",
+     "source": "Pulse 2026-11-09 HBSm_S8tUEY 00:10:44",
+     "date": "2026-11-09",
+     "drivers": [
+      {
+       "name": "Legendary Wormhole done",
+       "data": "account.achievements.304.completed"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "W5 shop + sailing pair",
+     "note": "Sneaky Stealing (+25% town shop capacity; run behind the W5 merchant / underground computer area) + Perfect Trade Deal (+1 sailing treasure per chest, no creator claim)",
+     "source": "Griffy 2026-01-08 Rh_Oj08oB8A 00:21:32",
+     "date": "2026-01-08",
+     "drivers": [
+      {
+       "name": "Sneaky Stealing done",
+       "data": "account.achievements.306.completed"
+      },
+      {
+       "name": "Perfect Trade Deal done",
+       "data": "account.achievements.300.completed"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Two-Time Savior done",
+     "now": false,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Two Desserts done",
+     "now": false,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Legendary Wormhole done",
+     "now": true,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Sneaky Stealing done",
+     "now": true,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Perfect Trade Deal done",
+     "now": false,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
    "consider": []

@@ -58,3 +58,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T249 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above
+# Save 20261220T1548: 225 of 420 achievements done (count only, no single data path, so not a driver); r2 Legendary Wormhole DONE, r3 Sneaky Stealing DONE, Perfect Trade Deal open; r1 open
+# Griffy 2026-10-16 trigger "achievements become major priority once Gaming Superbits unlock" is MET (35 superbits owned): flagged for spec review, ladder not changed
+stages:
+  - {stage: "Late W6", label: "Respawn pair", note: "W1 Two-Time Savior + W2 Two Desserts, 5% faster respawn each (order = my read, reward = game data)", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "Two-Time Savior done", data: "account.achievements.44.completed"}, {name: "Two Desserts done", data: "account.achievements.109.completed"}]}
+  - {stage: "Late W6", label: "Legendary Wormhole", note: "+10% Divinity points", source: "Pulse 2026-11-09 HBSm_S8tUEY 00:10:44", date: "2026-11-09",
+     drivers: [{name: "Legendary Wormhole done", data: "account.achievements.304.completed"}]}
+  - {stage: "Early W7", label: "W5 shop + sailing pair", note: "Sneaky Stealing (+25% town shop capacity; run behind the W5 merchant / underground computer area) + Perfect Trade Deal (+1 sailing treasure per chest, no creator claim)", source: "Griffy 2026-01-08 Rh_Oj08oB8A 00:21:32", date: "2026-01-08",
+     drivers: [{name: "Sneaky Stealing done", data: "account.achievements.306.completed"}, {name: "Perfect Trade Deal done", data: "account.achievements.300.completed"}]}
+```
+<!-- STAGES:END -->
