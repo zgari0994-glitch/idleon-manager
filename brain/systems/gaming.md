@@ -68,3 +68,21 @@ tasks:
 
 ## History and lessons (moved from Project memory 2026-11-21; dated state is history, live data wins)
 - 11-14: wants exact buy lists from live currency (what, how many levels, costs).
+
+<!-- STAGES:START -->
+```yaml
+# T253 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above
+# Save 20261220T1548: Sprout Speed 667, Sprout Value 553, sprout grow time 2,751s (45.85 min); 37 of 72 Superbits unlocked; cheapest locked is Lucky Snail (6e65 bits, 4.41e65 owned); Lumi Gainz (Zuper, 1.25x lumi) locked; Snail 18
+# Superbits count has no single save path, so r2 drivers are bits owned + the cheapest locked Superbit (pick = my read, by cost)
+# FLAGS for spec review (ladder not changed): r2 passed (37 Superbits, ladder 27 -> 28); objective stale (37, not 27); r1 "~0.1s" doesn't match the save scale (grow time 2,751s), no target set; r1 and r4 now-numbers stale (Speed 667 / Value 553, not 528 / 452; Snail 18, not 14)
+stages:
+  - {stage: "Late W6", label: "Sprout time down by pushing speed and base value about equally", note: "Ladder r1; alternate growth-time and base-value buys (Griffy 2026-10-16)", source: "Pulse 2026-11-07", date: "2026-11-07",
+     drivers: [{name: "Sprout Speed level", data: "account.gaming.fertilizerUpgrades.1.level"}, {name: "Sprout Value level", data: "account.gaming.fertilizerUpgrades.0.level"}, {name: "Sprout grow seconds", data: "account.gaming.sproutGrowSeconds"}]}
+  - {stage: "Early W7", label: "Next Superbits (extra bits matter while W7 Superbits are unfinished)", note: "Ladder r2", source: "Griffy 2026-02-14; Toolbox", date: "2026-11-28",
+     drivers: [{name: "Bits owned", data: "account.gaming.bits"}, {name: "Lucky Snail unlocked (cheapest locked)", data: "account.gaming.superbitsUpgrades.28.unlocked"}]}
+  - {stage: "Late W7", label: "Zuper Bits node: +25% lumi gains", note: "Ladder r3; takes substantial time", source: "Pulse 2026-10-16; Griffy 2026-02-21", date: "2026-10-16",
+     drivers: [{name: "Lumi Gainz unlocked", data: "account.gaming.superbitsUpgrades.69.unlocked", target: true}]}
+  - {stage: "Mid W7", label: "Snail 14 -> 25", note: "Ladder r4; 25 is a 2024 bingo square (older), Griffy recommends Snail 2026-07-29", source: "Griffy 2024-10-17", date: "2024-10-17",
+     drivers: [{name: "Snail level", data: "account.gaming.snailLevel", target: 25}]}
+```
+<!-- STAGES:END -->
