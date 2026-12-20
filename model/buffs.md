@@ -1,5 +1,5 @@
-# Buff sources · save 20261220T0311 vs 20261219T2339
-25 stats, 230 sources owned, 181 missing
+# Buff sources · save 20261220T1548 vs 20261220T0311
+25 stats, 231 sources owned, 180 missing
 
 ## Active: Sources of Crystal Spawn Chance  (12 owned / 3 missing)
 - [x] Chocolatey Chip for more Crystal Mobs
@@ -18,7 +18,7 @@
 - [x] Best Crystal Spawn Chance on Non-Jman: 7.0930% (1 in 14.10)
 - [x] Best Crystal Spawn Chance on Jman: 24.4461% (1 in 4.09)
 
-## Drop Rate: Account wide sources of Drop Rate (+7909.1%)  (39 owned / 40 missing)
+## Drop Rate: Account wide sources of Drop Rate (+7970.0%)  (39 owned / 40 missing)
 - [ ] Bosses n Nightmares- Domeo Magmus card:+6/10.5% Total Drop Rate (Passive) 4 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Ancient Golem card:+12/28% Total Drop Rate (Passive) 3 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Crystal Glunko card:+0/42% Total Drop Rate (Passive) 0 -> 7 · Autistronaut
@@ -37,7 +37,7 @@
 - [ ] Alchemy Bubbles - Droppin Loads: +32.57/39.6% Drop RateNext breakpoint: 90% value at level 630 307 -> 6930 · Autistocat
 - [ ] Sigils - Level 3 Trove: +180/1200% 3 -> 5 · Autistocat
 - [x] Weekly Ballot - Drop Rate: +0.0/96.9%(Buff is Inactive)
-- [ ] Equinox: Faux Jewels: +105/180% Drop Rate 21 -> 36 · Autistopher
+- [ ] Equinox: Faux Jewels: +115/180% Drop Rate 23 -> 36 · Autistopher
 - [x] Armor Set - Efaunt Set: +25.0% Drop Rate
 - [x] Hat Rack - Drop Rate: +181.35%45 hats, 1.55x multi
 - [x] Hat Rack - Drop Rate Multi: +3.1%45 hats, 1.55x multi
@@ -45,7 +45,7 @@
 - [ ] Breeding - Shiny Xylobone: +10/20% Drop Rate 10 -> 20 · Autistacular
 - [ ] Breeding - Shiny Choccie: +5/20% Drop Rate 5 -> 20 · Autistacular
 - [ ] Grey Tome Book: 1.81x higher bonuses from the Tome(1.00 per level: Not scaled by Writhing Grimoire) 81 -> 150 · Autistopher
-- [x] Tome- Red Pages:+236.2% Drop Rate40,561 Total Tome PointsIncreases every 100 points over 8000
+- [x] Tome- Red Pages:+236.7% Drop Rate40,624 Total Tome PointsIncreases every 100 points over 8000
 - [x] Cape Vine - Chains of the Gilded Vaultguard+11.6% Drop Rate MultiPlain Vine: 0.29x
 - [ ] Cape Vine - Lovely Balloon+250% Drop RateNot deposited 0 -> 1 · Autistachio
 - [x] Cape Vine - Molten Cloak+8.7% Drop RatePlain Vine: 0.29x
@@ -57,7 +57,7 @@
 - [x] Achievements - Big Big Hampter: +4/4% Drop Rate
 - [x] Achievements - Summoning GM: +6/6% Drop Rate
 - [ ] Farming Crop Depot - Highlighter:+632.57/749.95% DR 294 -> 330 · Autiszemo
-- [ ] Land Ranks - Seed of Loot:Increases the Drop Rate of all characters by +1,184.82/1417.14% 51 -> 61 · Autiszemo
+- [ ] Land Ranks - Seed of Loot:Increases the Drop Rate of all characters by +1,235.2/1477.4% 51 -> 61 · Autiszemo
 - [ ] Exotic Market - POMMELION SEED:+3.41/25% Drop Rate 158 -> ∞ · Autiszemo
 - [x] Summoning Bonus:+460.69% Drop Rate
 - [ ] Emperor Showdown:+54% Drop Rate 3 -> ∞ · Autistocat
@@ -240,7 +240,7 @@
 
 ## Sampling: Sources of Printer Sample Rate (90% Hardcap)  (15 owned / 13 missing)
 - [x] Vial - Snow Slurry: +32.76/30%
-- [ ] Sample It bubble: +9.62/10% 162 -> 200 · Autistocat
+- [ ] Sample It bubble: +9.70/10% 169 -> 200 · Autistocat
 - [x] Salt Lick bonus: +10/10%
 - [x] W3 merit: +5/5%
 - [x] Maestro Family Bonus: 5.46/4.5% at Class Level 1035
@@ -256,29 +256,29 @@
 - [x] Squire only: Super Samples: +7.37% at max book level 339
 - [x] Prayer: Royal Sampler: +43.5% Printer Sample Rate
 - [x] Character's Printer Sample Rate below is calculated WITHOUT the prayer's bonus.
-- [ ] Autiszemo: Prayer not needed. You may remove if desired. 👍 98.8% -> 90% · Autiszemo
-- [ ] Autistocat: Prayer not needed. You may remove if desired. 👍 98.8% -> 90% · Autiszemo
-- [ ] Autisticles: Prayer not needed. You may remove if desired. 👍 98.8% -> 90% · Autiszemo
-- [ ] Autistastic: Prayer not needed. You may remove if desired. 👍 106.1% -> 90% · Autiszemo
-- [ ] Autistabish: Prayer not needed. You may remove if desired. 👍 98.8% -> 90% · Autiszemo
-- [ ] Autistacular: Prayer not needed. You may remove if desired. 👍 98.8% -> 90% · Autiszemo
-- [ ] Autistotle: Prayer not needed. You may remove if desired. 👍 98.8% -> 90% · Autiszemo
-- [ ] Autistomatic: Prayer not needed. You may remove if desired. 👍 106.1% -> 90% · Autiszemo
-- [ ] Autistronaut: Prayer not needed. You may remove if desired. 👍 98.8% -> 90% · Autiszemo
-- [ ] Autistopher: Prayer not needed. You may remove if desired. 👍 98.8% -> 90% · Autiszemo
-- [ ] Autistachio: Prayer not needed, not worn. 👍 98.8% -> 90% · Autiszemo
+- [ ] Autiszemo: Prayer not needed. You may remove if desired. 👍 98.9% -> 90% · Autiszemo
+- [ ] Autistocat: Prayer not needed. You may remove if desired. 👍 98.9% -> 90% · Autiszemo
+- [ ] Autisticles: Prayer not needed. You may remove if desired. 👍 98.9% -> 90% · Autiszemo
+- [ ] Autistastic: Prayer not needed. You may remove if desired. 👍 106.2% -> 90% · Autiszemo
+- [ ] Autistabish: Prayer not needed. You may remove if desired. 👍 98.9% -> 90% · Autiszemo
+- [ ] Autistacular: Prayer not needed. You may remove if desired. 👍 98.9% -> 90% · Autiszemo
+- [ ] Autistotle: Prayer not needed. You may remove if desired. 👍 98.9% -> 90% · Autiszemo
+- [ ] Autistomatic: Prayer not needed. You may remove if desired. 👍 106.2% -> 90% · Autiszemo
+- [ ] Autistronaut: Prayer not needed. You may remove if desired. 👍 98.9% -> 90% · Autiszemo
+- [ ] Autistopher: Prayer not needed. You may remove if desired. 👍 98.9% -> 90% · Autiszemo
+- [ ] Autistachio: Prayer not needed, not worn. 👍 98.9% -> 90% · Autiszemo
 
-## Sampling: Sources of Printer Output. Grand Total: 94.311 - 565.867x  (9 owned / 5 missing)
+## Sampling: Sources of Printer Output. Grand Total: 99.675 - 598.051x  (9 owned / 5 missing)
 - [x] Blue Dot before your sample = Only 2x from Lab is active
 - [x] Yellow Star = Only 3x from Harriep is active
 - [x] Purple Swirl = 6x total from Lab and Harriep
 - [x] Lab Bonus: Wired In: 2x (Thanks Doot!)
 - [x] Divinity: Harriep Major Link bonus: 3x (Thanks Doot!)
 - [x] DK's King of the Remembered: 1.242xNot max booked!Not max leveled in any preset!
-- [ ] Sailing: Level 6 Gold Relic:1.77x (11/140 days) 11 -> 140 · Autisticles
+- [ ] Sailing: Level 6 Gold Relic:1.84x (12/140 days) 12 -> 140 · Autisticles
 - [ ] Event Shop: Supreme Wiring:1.00x (0/50 days) 0 -> 50 · Autistotle
 - [x] Companions - Biggole Mole:3d Printer samples grow +1%/day for 100 days
-- [ ] Compass: Nomadic-3: Moon of Print: 2.40x (35/100 days) 35 -> 100 · Autistacular
+- [ ] Compass: Nomadic-3: Moon of Print: 2.44x (36/100 days) 36 -> 100 · Autistacular
 - [ ] Legend Talent: Yet Another Printer Multi (Lv 0/2):1.00x (0/20 days) 0 -> 20 · Autisticles
 - [x] Weekly Ballot - 1.000/1.510x(Buff is Inactive)
 - [ ] Rift: Skill Mastery: base 7%Additional 1% per Skill at 750: 17/18% 24% -> 25% · Autiszemo
@@ -356,13 +356,13 @@
 - [x] W5 Taskboard Merit: 28/28%The in-game display is incorrect. Don't @ me.
 - [ ] Neon - Damage N' Cheapener: 56/64% 56 -> 64 · Autistastic
 - [x] Superbit: Atom Redux: 10/10%
-- [ ] Atom Collider building: 15.9/20.0% 159 -> 200 · Autistastic
+- [ ] Atom Collider building: 16.0/20.0% 160 -> 200 · Autistastic
 - [x] Atom Split bubble: 10.59/14%
 - [x] Stamps - Atomic Stamp: +13.1% lower Atom upgrade costs
 - [ ] Death of the Atom Price: All Atoms are +0.0% cheaper to upgrade(1.50 per level after Writhing Grimoire)Require 0 -> 999999 · Autistastic
 - [ ] Nomadic-15: Atomic Cost Crash: All Atoms are +45.00% cheaper to upgrade(1.00 per level) 45 -> 999999 · Autistastic
-- [x] Remaining cost: 35.90%
-- [x] Total discount: 64.10% off
+- [x] Remaining cost: 35.88%
+- [x] Total discount: 64.12% off
 
 ## Breeding: Sources of Shiny Pet Level Rate  (5 owned / 5 missing)
 - [x] Summoning Bonus:18.51x Shiny EXP
@@ -376,8 +376,8 @@
 - [x] Silkrode Nanochip: 2 owned. Doubles star signs when equipped.
 - [ ] Shiny OverLV (Shiny LVs above 20): 1.0xNeeds Menagerie Unlock 12 0 -> 680 · Autistacular
 
-## Breeding: Sources of Pet Damage  (6 owned / 6 missing)
-- [x] Total Pet Damage bonus: 61.41x
+## Breeding: Sources of Pet Damage  (7 owned / 5 missing)
+- [x] Total Pet Damage bonus: 60.91x
 - [ ] Breeding Upgrade - Blooming Axe: +12% 2 -> 10 · Autistacular
 - [ ] Shiny OverLV (Shiny LVs above 20): 1.0xNeeds Menagerie Unlock 12 0 -> 680 · Autistacular
 - [x] Unique Sushi #11: All your breeding Mobs deal 2x damage when fighting
@@ -385,7 +385,7 @@
 - [x] Achievement - Barley Lost: +5%
 - [ ] Meal - Croissant: +530.900% Mob Fighting Damage 111 -> 180 · Autiszemo
 - [ ] Meal - Wedding Cake: +1,061.800% Mob Fighting Damage 111 -> 180 · Autiszemo
-- [ ] Beast Master Talent passive- Arena Spirit: +21.96% 273 -> 459 · Autistacular
+- [x] Beast Master Talent passive- Arena Spirit: +0.00%
 - [x] Star Sign - Power Bowower: +128.62%
 - [ ] Arcade Bonus 30: +0/80.4% Breeding Mob DMG 0 -> 101 · Autistacular
 - [x] Upgrade Vault - Pet Punchies: +762.00% Mob Damage for all Mobs, so you can win Mob battles easier and collect 
@@ -452,7 +452,7 @@
 - [x] Gem Shop - More Coral (W7): x3.0/x3.0 Daily Corals
 - [ ] You now generate 0% more Daily Coral for the Coral Reef back in W7 town! 0 -> ∞ · Autistachio
 - [x] +2% Daily Reef Coral per Woodular Shrine level above 200Total Bonus: +108% Daily Reef Coral
-- [ ] Clam Work: +0% Daily Corals past level 5 3 -> 6 · Autistachio
+- [ ] Clam Work: +0% Daily Corals past level 5 4 -> 6 · Autistachio
 - [ ] Killroy - Daily Coral: Permanently boosts daily coral gain by +0%0 purchase 0.00% -> 100% · Autistachio
 - [ ] Stamps - Unlock Corale Stamp 0 -> 1 · Autistopher
 - [ ] Vial - Scale On Ice: +4.03% Daily Corals 8 -> 13 · Autistocat

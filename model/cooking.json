@@ -1,30 +1,18 @@
 {
- "snapshot": "20261220T0311",
+ "snapshot": "20261220T1548",
  "cap": 150,
  "cap_parts": {},
  "cap_missing": [],
  "meals_open": [
   {
    "name": "Giga Chip",
-   "lv": 93,
+   "lv": 94,
    "bonus": "+{% Research EXP",
    "next_h": null,
    "next": null,
    "ladles": null,
-   "short": 0,
-   "work": 0.0,
-   "cost": 1.7628289312907046e+75,
-   "walled": false
-  },
-  {
-   "name": "Divorce Cake",
-   "lv": 94,
-   "bonus": "+{% Mine Currency gain",
-   "next_h": null,
-   "next": null,
-   "ladles": null,
-   "short": 2.3422978619733608e+76,
-   "work": 2.3422978619733605e+142,
+   "short": 2.2634194863112645e+76,
+   "work": 2.2634194863112647e+140,
    "cost": 2.3444119585639682e+76,
    "walled": false
   },
@@ -35,45 +23,57 @@
    "next_h": null,
    "next": null,
    "ladles": null,
-   "short": 3.100942070021506e+78,
-   "work": 3.100942070021506e+139,
+   "short": 2.857476068132256e+78,
+   "work": 2.857476068132256e+139,
    "cost": 4.272051212309026e+78,
    "walled": false
   },
   {
-   "name": "Singing Seed",
+   "name": "Divorce Cake",
    "lv": 97,
-   "bonus": "+{% Amber from Spelunking",
+   "bonus": "+{% Mine Currency gain",
    "next_h": null,
    "next": null,
    "ladles": null,
-   "short": 0,
-   "work": 0.0,
+   "short": 5.8523852397224264e+79,
+   "work": 5.852385239722426e+145,
    "cost": 5.852387708298037e+79,
    "walled": false
   },
   {
+   "name": "Singing Seed",
+   "lv": 98,
+   "bonus": "+{% Amber from Spelunking",
+   "next_h": null,
+   "next": null,
+   "ladles": null,
+   "short": 5.900464306740921e+80,
+   "work": 5.900464306740921e+139,
+   "cost": 8.09542809442604e+80,
+   "walled": false
+  },
+  {
    "name": "Cookies",
-   "lv": 102,
+   "lv": 103,
    "bonus": "+{% Spelunking POW",
    "next_h": null,
    "next": null,
    "ladles": null,
-   "short": 3.5000539806270534e+84,
-   "work": 3.1111279822997756e+138,
-   "cost": 3.2598223762953854e+85,
+   "short": 4.711099453350723e+86,
+   "work": 4.187602082094391e+140,
+   "cost": 4.726904442098692e+86,
    "walled": false
   },
   {
    "name": "Woahtermelon",
-   "lv": 106,
+   "lv": 107,
    "bonus": "+{% lower Spelunk costs",
    "next_h": null,
    "next": null,
    "ladles": null,
-   "short": 0,
-   "work": 0.0,
-   "cost": 1.522283364483384e+90,
+   "short": 2.0308357614283765e+91,
+   "work": 1.0154178807141882e+140,
+   "cost": 2.2888092603847644e+91,
    "walled": false
   },
   {
@@ -897,23 +897,23 @@
   {
    "k": 1,
    "meal": "Singing Seed",
-   "meal_lv": 97,
+   "meal_lv": 98,
    "spice": "Grasslands",
    "rate": null,
    "speed": [
     419,
     null,
-    3623.619086846136
+    3614.2163762924592
    ],
    "fire": [
     433,
     null,
-    4972.981367490901
+    4960.076311630477
    ],
    "luck": [
     333,
     null,
-    501.1763758253473
+    499.8781400531268
    ],
    "speed_ok": true
   },
@@ -926,40 +926,40 @@
    "speed": [
     411,
     null,
-    3022.1875440535314
+    3014.345882723955
    ],
    "fire": [
     423,
     null,
-    3967.161626241857
+    3956.867231803297
    ],
    "luck": [
     160,
     null,
-    7.530577737421493
+    7.513627257467301
    ],
    "speed_ok": true
   },
   {
    "k": 3,
    "meal": "Woahtermelon",
-   "meal_lv": 106,
+   "meal_lv": 107,
    "spice": "Stinky Sewers",
    "rate": null,
    "speed": [
     387,
     null,
-    1748.3118198815016
+    1743.776574277287
    ],
    "fire": [
     404,
     null,
-    2578.142743036123
+    2571.453624835354
    ],
    "luck": [
     168,
     null,
-    9.14709704956257
+    9.125950803276863
    ],
    "speed_ok": true
   },
@@ -972,155 +972,155 @@
    "speed": [
     378,
     null,
-    1422.6507010428788
+    1418.9607270958873
    ],
    "fire": [
     392,
     null,
-    1960.7554217837271
+    1955.6687669229002
    ],
    "luck": [
-    42,
+    43,
     null,
-    1.1223252930269196
+    1.126639494411825
    ],
    "speed_ok": true
   },
   {
    "k": 5,
    "meal": "Cookies",
-   "meal_lv": 102,
+   "meal_lv": 103,
    "spice": "Twilight Desert",
    "rate": null,
    "speed": [
     367,
     null,
-    1104.05925023924
+    1101.1961982304833
    ],
    "fire": [
     379,
     null,
-    1455.2747024738962
+    1451.5000511056232
    ],
    "luck": [
     106,
     null,
-    2.2970971075823408
+    2.29373041945692
    ],
    "speed_ok": true
   },
   {
    "k": 6,
    "meal": "Giga Chip",
-   "meal_lv": 93,
+   "meal_lv": 94,
    "spice": "Frosty Peaks",
    "rate": null,
    "speed": [
     359,
     null,
-    917.7326636550774
+    915.3532327282245
    ],
    "fire": [
     369,
     null,
-    1156.1717370070437
+    1153.1734241227816
    ],
    "luck": [
     75,
     null,
-    1.4273485626693212
+    1.4262393555614308
    ],
    "speed_ok": true
   },
   {
    "k": 7,
    "meal": "Cookies",
-   "meal_lv": 102,
+   "meal_lv": 103,
    "spice": "Crystal Caverns",
    "rate": null,
    "speed": [
     340,
     null,
-    590.4148839022383
+    588.8850245887143
    ],
    "fire": [
     352,
     null,
-    780.5560608445847
+    778.5326794664263
    ],
    "luck": [
     59,
     null,
-    1.2188868723866517
+    1.218318739260946
    ],
    "speed_ok": true
   },
   {
    "k": 8,
    "meal": "Divorce Cake",
-   "meal_lv": 94,
+   "meal_lv": 97,
    "spice": "Nebulon Mantle",
    "rate": null,
    "speed": [
     326,
     null,
-    425.50245686493366
+    424.4006369839203
    ],
    "fire": [
     332,
     null,
-    489.753274384706
+    488.4846879114862
    ],
    "luck": [
     43,
     null,
-    1.1269690496851905
+    1.126639494411825
    ],
    "speed_ok": true
   },
   {
    "k": 9,
    "meal": "Divorce Cake",
-   "meal_lv": 94,
+   "meal_lv": 97,
    "spice": "Shores of Eternity",
    "rate": null,
    "speed": [
     317,
     null,
-    344.2024560199495
+    343.3116548404979
    ],
    "fire": [
     325,
     null,
-    415.48206109283876
+    414.40624970977115
    ],
    "luck": [
-    43,
+    44,
     null,
-    1.1269690496851905
+    1.1328688181656092
    ],
    "speed_ok": true
   },
   {
    "k": 10,
    "meal": "Giga Chip",
-   "meal_lv": 93,
+   "meal_lv": 94,
    "spice": "Smokey Lake",
    "rate": null,
    "speed": [
     294,
     null,
-    199.63179578720448
+    199.11623584624198
    ],
    "fire": [
     302,
     null,
-    241.4792163114576
+    240.85503904883512
    ],
    "luck": [
-    39,
+    40,
     null,
-    1.105608551107745
+    1.1113512482293437
    ],
    "speed_ok": true
   }
@@ -1128,10 +1128,10 @@
  "spice_claims": null,
  "mastery": {
   "lv": 9,
-  "rate": 1552.5666552130015,
+  "rate": 3346.128731533692,
   "ttl": null
  },
- "divorce_cake": 94,
+ "divorce_cake": 97,
  "ribbons": [
   4,
   19
@@ -1140,7 +1140,7 @@
  "speed_x1": [],
  "causticolumn": [
   "Causticolumn Omnipotent->Transcendent",
-  865
+  858
  ],
  "wall": null,
  "kitchen_targets": [
