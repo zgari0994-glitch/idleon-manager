@@ -55,3 +55,18 @@ tasks:
 
 ## Today (written by the decision layer each pull)
 # gap: WAITING CREATOR: no Griffy/Pulse order (Batch 3 search); Spelunk-first stays my read.
+
+<!-- STAGES:START -->
+```yaml
+# T253 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above (r1 + r2 order = my read, Zack-approved 2026-11-28); no newer guidance claims give targets
+# Save 20261220T1548: Life and Death 107, Being Tired 43, Sleeping 6, Murder One 11; Being Smart, Materialism, Settlement at 0 (no creator row for them)
+# FLAGS for spec review (ladder not changed): r2 passed (Sleeping 6 vs 0 -> 1); r1 now-number stale (Being Tired 43, ladder says 4); r3 "69" doesn't match the save (Life and Death 107), reads like the 11-28 level, so no target set
+stages:
+  - {stage: "Mid W7", label: "Advice on Being Tired up (stamina)", note: "Ladder r1: Spelunking max stamina while Spelunking is the goal; no target given", source: "my read (approved ladder)", date: "2026-11-28",
+     drivers: [{name: "Being Tired level", data: "account.adviceFish.upgrades.1.level"}]}
+  - {stage: "Mid W7", label: "Advice on Sleeping 1 (AFK gains)", note: "Ladder r2: Spelunking AFK gains", source: "my read (approved ladder)", date: "2026-11-28",
+     drivers: [{name: "Sleeping level", data: "account.adviceFish.upgrades.2.level", target: 1}]}
+  - {stage: "Late W7", label: "Advice on Life and Death as funds allow", note: "Ladder r3: helps clearing and militia, not production; upgrades are very expensive", source: "Griffy 2026-08-29 IbKDBxBJRzQ 00:20:09", date: "2026-08-29",
+     drivers: [{name: "Life and Death level", data: "account.adviceFish.upgrades.0.level"}]}
+```
+<!-- STAGES:END -->
