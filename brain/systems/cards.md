@@ -65,3 +65,23 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T259 queue 96 stages block. Stage tag per row = my read (no creator names card stages; AutoReview does not rate it here); rows from the approved GOAL ladder above
+# Save 20261220T2226: Coralcave Guardian 42,282 / 400,001 (0 stars); Mantaray 2,467 / 6,000,001; Ancientfish 0 / 20,000,001; Wood Mushroom 14,939 / 151,291 (5 stars); Bloodbone 66,110 / 226,936 (5 stars); Naut (owner) slot 1 Chaotic Amarok, slot 8 Chaotic Emperor, set Easy Resources 5 stars
+# Doubled slots = equippedCards index 0 (top left) and 7 (bottom right) is my read
+# FLAGS for spec review (ladder not changed): objective stale (321, now 42,282, still under 1 star); r2 half (Mantaray started, Ancientfish still 0); r3 can't apply yet (no Drop Rate Multi card at 1 star, doubled slots hold Chaotic Amarok + Chaotic Emperor on most characters); r5 counts stale (14.4K and 30.5K, now 14.9K and 66.1K)
+stages:
+  - {stage: "Mid W7", label: "Coralcave Guardian 321 / 400,001 -> 1 star, then double it (~7% DR multi doubled)", note: "Ladder r1", source: "Pulse", date: "2026-09-07",
+     drivers: [{name: "Coralcave Guardian cards", data: "account.cards.Coralcave_Guardian.amount", target: 400001}, {name: "Coralcave Guardian stars", data: "account.cards.Coralcave_Guardian.stars"}]}
+  - {stage: "Late W7", label: "Mantaray 0 / 6,000,001 and Ancientfish 0 / 20,000,001 started; Ancientfish replaces the lowest additive DR card even at base", note: "Ladder r2", source: "Pulse", date: "2026-09-13",
+     drivers: [{name: "Mantaray cards", data: "account.cards.Mantaray.amount"}, {name: "Ancientfish cards", data: "account.cards.Ancientfish.amount"}]}
+  - {stage: "Late W7", label: "doubled slots (top left, bottom right) hold whichever multi gives the most DR", note: "Ladder r3; slot index 0 and 7 = my read", source: "Pulse", date: "2026-09-13",
+     drivers: [{name: "Naut doubled slot top left", data: "characters.8.cards.equippedCards.0.cardName"}, {name: "Naut doubled slot bottom right", data: "characters.8.cards.equippedCards.7.cardName"}]}
+  - {stage: "Mid W7", label: "improve card collection to build card sets before buying more exaltations", note: "Ladder r4", source: "Griffy", date: "2026-10-28",
+     drivers: [{name: "Naut card set", data: "characters.8.cards.cardSet.name"}, {name: "Naut card set stars", data: "characters.8.cards.cardSet.stars"}]}
+  - {stage: "Early W7", label: "accuracy/damage cards: Wood Mushroom 5 -> 6 (14.4K of 151K), Bloodbone 5 -> 6 (30.5K of 227K)", note: "Ladder r5", source: "Griffy", date: "2026-05-03",
+     drivers: [{name: "Wood Mushroom cards", data: "account.cards.Wood_Mushroom.amount", target: 151291}, {name: "Bloodbone cards", data: "account.cards.Bloodbone.amount", target: 226936}]}
+```
+<!-- STAGES:END -->
