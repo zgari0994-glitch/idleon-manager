@@ -57,3 +57,17 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T261 queue 96 stages block. Stage tag per row = my read (no creator names gem shop stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: 31,529 gems. The Toolbox systems export (snapshots/<save>/systems.json.gz, not model/data.py) shows More Sample Spaces 6 of 6, Conjuror Pts 12 of 12, Opal 0 of 60, Extra Card Slot 4 of 4
+# model/data.py only has account.gemShopPurchases as a raw index list with no name map, so per-item drivers would be guesses; only r3 (the open rung) drives, on gem balance
+# FLAGS for spec review (ladder not changed): r1 passed (sample spaces maxed), r2 passed (Conjuror Pts 12, the ladder's top step), both from the systems export; r3 Opal 0 of 20; objective null; per-item gem shop counts need a name map in data.py
+stages:
+  - {stage: "Early W6", label: "Extra sample slot", note: "Ladder r1; no data.py path for the count, no driver", source: "Griffy", date: "2026-10-28"}
+  - {stage: "Mid W6", label: "Conjuror Pts (Caverns) 0 -> 1 -> 3 -> 6 -> 12", note: "Ladder r2; Griffy 2026-03-10 optional cavern speed-up; no data.py path for the count, no driver", source: "Griffy", date: "2026-03-10"}
+  - {stage: "Early W7", label: "Opal (Caverns) 0 -> 8 -> 20", note: "Ladder r3; Pulse 2026-09-04 invest opals", source: "Pulse", date: "2026-09-04",
+     drivers: [{name: "Gems", data: "account.currencies.gems"}]}
+```
+<!-- STAGES:END -->
