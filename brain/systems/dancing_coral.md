@@ -57,3 +57,18 @@ tasks:
 
 ## Today (written by the decision layer each pull)
 # gap: WAITING CREATOR: dancing coral order (Batch 3 search).
+
+<!-- STAGES:START -->
+```yaml
+# T261 queue 96 stages block. Stage tag per row = my read (no creator names Dancing Coral stages; AutoReview rates it, the GOAL gives no stage); rows from the approved GOAL ladder above
+# Save 20261220T2226: 4 of 9 corals unlocked (Reef, Vibrant, Glowing, Char); Char Coral Class EXP bonus unlocked (Pantheon 230, bonus 120); next locked Neon (Research EXP, Clover 210, cost 2,970), then Aegean (Minehead, Summereading 210, cost 24,752), Gilded (Lumi, Crescent 210, cost 495,050); Isaccian 246, Crystal 268
+# FLAGS for spec review (ladder not changed): r1 passed (Char Coral bonus unlocked; objective 159 of 991 stale); r3 passed (Isaccian 246, Crystal 268, both past 200); Char Coral and other coral item counts have no D.get path here, so r2 drives on unlock flags only
+stages:
+  - {stage: "Early W7", label: "Unlock 1.04x Class EXP per Pantheon Shrine level above 200 (991 Char Coral)", note: "Ladder r1", source: "AutoReview", date: "2026-11-28",
+     drivers: [{name: "Char Coral bonus unlocked", data: "account.coralReef.dancingCoral[coralName=Char_Coral].unlocked", target: true}, {name: "Pantheon Shrine level", data: "account.coralReef.dancingCoral[coralName=Char_Coral].level"}]}
+  - {stage: "Mid W7", label: "Then Research EXP (Clover), Minehead DMG/Money (Summereading), Lumi (Crescent), in game order", note: "Ladder r2; Gilded Coral from Magni Puffin on the side", source: "Pulse", date: "2026-10-16",
+     drivers: [{name: "Corals unlocked", data: "account.coralReef.unlockedCorals"}, {name: "Neon Coral (Research EXP) unlocked", data: "account.coralReef.dancingCoral[coralName=Neon_Coral].unlocked", target: true}, {name: "Aegean Coral (Minehead) unlocked", data: "account.coralReef.dancingCoral[coralName=Aegean_Coral].unlocked", target: true}, {name: "Gilded Coral (Lumi) unlocked", data: "account.coralReef.dancingCoral[coralName=Gilded_Coral].unlocked", target: true}]}
+  - {stage: "Late W7", label: "Push Isaccian + Crystal shrines past 200 for POW/amber", note: "Ladder r3 (my read in the GOAL)", source: "my_read", date: "2026-11-28",
+     drivers: [{name: "Isaccian Shrine level", data: "account.coralReef.dancingCoral[coralName=Vibrant_Coral].level", target: 200}, {name: "Crystal Shrine level", data: "account.coralReef.dancingCoral[coralName=Glowing_Coral].level", target: 200}]}
+```
+<!-- STAGES:END -->
