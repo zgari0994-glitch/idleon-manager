@@ -2,7 +2,7 @@
 Main goal: Spelunking (its next 4 caves unlock things other systems are waiting on (Teal Summoning, +30 meal levels, Ethereal Sigils))
 Active goals: sailing_boats_400_600
 - goal sailing_boats_400_600: 2 sailing lines first (2 moved up); efficiency gap: 3 higher-ranked lines pushed back, biggest Ticles: Glimbo: trade Char Coral for Monster Tax x15 (need 0); % cost not computed (target is not an optimizer input)
-Not read yet (adapters to build): statengine (on demand), cooking yellow points (goal pick = Zack), spec 2 Super Talents where-to-spend, spec 20 wish ranking, spec 21 Slab shortest grinds, spec 22 land rank reset compare + bean trade lose/get/buy-after, spec 25 Beanstalk drop maps, spec 45 card parks, spec 47 Storage sources, spec 51 new cogs, spec 8/15/39 earnable list + golden vine
+Not read yet (adapters to build): statengine (on demand), killroy (run results shape unseen), cooking yellow points (goal pick = Zack), spec 2 Super Talents where-to-spend, spec 20 wish ranking, spec 21 Slab shortest grinds, spec 22 land rank reset compare + bean trade lose/get/buy-after, spec 25 Beanstalk drop maps, spec 45 card parks, spec 47 Storage sources, spec 51 new cogs, spec 8/15/39 earnable list + golden vine
 
 ## Main-goal chain: Spelunking
 - how: All characters on the final cavern (after the Pit of Pages fix) [Pulse 2026-11-01 7EkdEAkWYng 00:05:39]
@@ -24,7 +24,7 @@ Not read yet (adapters to build): statengine (on demand), cooking yellow points 
     -   Account LV: 11.4K of 12K
     -   Best Waves: 1.21K of 1.3K
     -   Turkey Meal LVs: 111 of 120
-- T0 Refinery: what to do with each salt (no salt runs dry in the next day) [feeds salt lick: salts pay for Salt Lick levels] [save 22.5h older]
+- T0 Refinery: what to do with each salt (no salt runs dry in the next day) [feeds salt lick: salts pay for Salt Lick levels]
     - Redox Salts: let it fill, then rank up
     - Explosive Salts: let it fill, then rank up
     - Spontaneity Salts: let it fill, then rank up
@@ -44,19 +44,13 @@ Not read yet (adapters to build): statengine (on demand), cooking yellow points 
     - Level Skelefish Stamp 22 -> 23 (+0.51% Fishing efficiency on Totle, costs 4.99Q coins)
     - Level Sashe Sidestamp 70 -> 71 (+0.35% accuracy on Naut, costs 11.8Q coins)
     - Level Stat Wallstreet Stamp 70 -> 71 (+0.1% coins on Totle, costs 2.79e+26 coins)
-- T2 Cooking: 3 things to do () [save 22.5h older]
-    - Set No Meal Left Behind to Divorce Cake (94 to 97) (corgan floor rotation day 1; next 30 days: +90 meal levels from No Meal Left Behind, +200 from kitchens/ladles/jelly; 200 buys in plan)
-    - Spend all 17.6K ladles on Mutton (corgan plan: +142 levels)
-    - Cooking mastery: set Salty 8 to 5, Sweet 1 to 5 (corgan optimal points: 1.57K to 4.35K mastery/hr (+177%))
+- T2 Cooking mastery: set Salty 8 to 5, Sweet 1 to 5 (corgan optimal points: 3.39K to 9.53K mastery/hr (+182%))
 - T2 Alchemy: 89 particle bubble upgrades left today (unused ones are lost at the daily reset; no particle-eligible bubble moves a stat 0.1%+, spend on any 100M+ bubble)
 - T2 Atom Collider: level Aluminium - Stamp Supercharger (#12) 9 -> 10 (+1.35% Laboratory EXP on Tastic, +0.31% Laboratory efficiency on Tacular, +0.19% Cooking efficiency on Naut, costs 18.7M particles, you have 8.21B) [save 22.5h older]
-- T2 Clamworks: buy Multi-Scalping (12.3K), Encystation Up (48.4M) (corgan rank on Tastic (best pearls/hr): Multi-Scalping +1% pearls/kill, Encystation Up +7% pearls/kill; 93.9M pearls owned) [save 22.5h older]
+- T2 Clamworks: buy Pearl Value (5.2) (corgan rank on Tastic (best pearls/hr): Pearl Value +100% pearls/kill; 9 pearls owned)
 - T2 Dungeons: 216 boosted runs unused (boosted runs are banked; spend them on dungeon runs for credits/flurbos)
-- T2 Farming: spend 356 land rank points (Soil EXP Boost +148, Soil EXP Superboost +122, Soil EXP Megaboost +86) (corgan rankXp: +47.2% rank XP) [save 22.5h older]
-- T2 Fountain: buy Water Bender to 11 (corgan 24h sim, 1 affordable now; bronze 296 -> 391/hr over the day) [save 22.5h older]
-- T2 Jar: 2 things to do () [save 22.5h older]
-    - Buy jar type 9 (380M Crimson) (affordable now, 8 of 9 owned)
-    - Make 9 more Opal (to 10) (corgan next-tier pick, ~2 min on all slots, bonus 0 -> 10)
+- T2 Farming: spend 387 land rank points (Soil EXP Boost +161, Soil EXP Superboost +133, Soil EXP Megaboost +93) (corgan rankXp: +50.1% rank XP)
+- T2 Fountain: buy Fountain Filling to 21 (corgan 24h sim, 1 affordable now; bronze 318 -> 402/hr over the day)
 - T2 Legend Talents: level Midusian Appetite 0 -> 1 (+10.3% accuracy on Naut, +10.2% max-hp on Tastic, +7.83% Mining efficiency on Totle, costs 1 Legend Points, you have 1) [save 22.5h older]
 - T2 Obols: 24 things to do ()
     - Glacial Guild: W3 Snowfield Outskirts, Sun 4pm ET (Knight obol for the Slab drops there (Ice Guard, 1 in 60, Griffy))
@@ -87,15 +81,15 @@ Not read yet (adapters to build): statengine (on demand), cooking yellow points 
     - Hyper Obol of Rare Drops (from Hyper Obol Stack Square Edition; Slab 92 of 109)
     - Hyper Obol of All Statisticals (from Hyper Obol Stack Square Edition; Slab 92 of 109)
     - Hyper Obol of Mega Damagio (from Hyper Obol Stack Square Edition; Slab 92 of 109)
-- T2 The Hole: next 10 opals go to Conjuror (has 30, corgan's best split is 42) [save 22.5h older]
+- T2 The Hole: next 10 opals go to Engineer (has 40, corgan's best split is 44)
 - T2 Zenith Market: level TRUE ZEN 10 -> 11 (+5.23% accuracy on Tacular, +4.58% Fishing efficiency on Tachio, +4.58% Catching efficiency on Tachio, costs 13 Zenith Clusters, you have 16) [save 22.5h older]
 - T3 Advice Fish: Advice on Sleeping 6 -> 33, Advice on Being Tired 43 -> 57 (cheaper per gain than the next Vault buys) [boosts spelunking: Advice on Being Tired when affordable (my read)]
-- T3 Death Note: 5 of 13 eclipses left, quickest first (corgan's AFK kill credit, not yet checked against a real claim; 4 have no safe AFK map yet) [save 22.5h older]
-    - Eamsy Earl (W7 Seaweed Street): Cat, 11 days, 21M kills left
-    - Pufferblob (W7 Puffpuff Overpass): Cat, 117 days, 231M kills left
-    - Balloonfish (W7 Balloon Bay): Cat, 194 days, 582M kills left
-    - Trench Fish (W7 Deep End of the Koipond): Cat, 344 days, 605M kills left
-    - Boomy Mine (W7 Minefield): Cat, 486 days, 906M kills left
+- T3 Death Note: 5 of 12 eclipses left, quickest first (corgan's AFK kill credit, not yet checked against a real claim; 4 have no safe AFK map yet)
+    - Eamsy Earl (W7 Seaweed Street): Cat, 11 min, 21M kills left
+    - Pufferblob (W7 Puffpuff Overpass): Cat, 2.1h, 231M kills left
+    - Trench Fish (W7 Deep End of the Koipond): Cat, 6.1h, 605M kills left
+    - Boomy Mine (W7 Minefield): Cat, 8.7h, 906M kills left
+    - Shellslug (W7 Barnacle Curb): Cat, 10h, 909M kills left
 - T3 Beanstalk: 5 golden foods still need deposits (amount left for each tier) [save 22.5h older]
     - Golden Peanut (Mining Efficiency): 100K + 1M = 1.1M
     - Golden Bread (Coins from Monsters): 100K + 1M = 1.1M
@@ -103,7 +97,7 @@ Not read yet (adapters to build): statengine (on demand), cooking yellow points 
     - Golden Saltwater Taffy (Spelunking EXP): 100K + 1M = 1.1M
     - Golden Sugar Cookie (Drop Rate): 10K + 100K + 1M = 1.11M
 - T3 Armor Smithy: finish the Prehistoric set (reminder: 2.00x EXP Gain in all World 7 Skills)
-- T3 Cogs: rearrange the board for construction EXP (33 moves) (+32% construction EXP, build speed drops 52%) [save 22.5h older]
+- T3 Cogs: rearrange the board for construction EXP (33 moves) (+32% construction EXP, build speed drops 52%)
 - T3 Coral Reef: next Dancing Coral is +3% Research EXP (1.01K of 2.97K Neon Coral)
 - T3 Gaming: bits and palette plan (palette order is my read)
     - Next Superbit: Lucky Snail, 6e65 bits, you have 4.4e65 (1x short)
@@ -115,7 +109,8 @@ Not read yet (adapters to build): statengine (on demand), cooking yellow points 
     - Best Black Star picks: Minty Blue, Pair Green, Offwhite
     - Missing colors closest to dropping: Chartreuse (1 in 2,753 plants), Lime Green (1 in 3,029 plants), Ocean Blue (1 in 4,130 plants)
     - Palette luck is 36x. Sources still at 0: Gamer Luck, Lucky Snail, Exotic shop, Arcade
-- T3 Jelly: save for Another Unlock (56B bloodcells) (corgan step 1; 5.21B free now, ~5.7 days of his projected wait; boss 21 clear ~7 days out) [save 22.5h older]
+- T3 Jar: make 1 more Master Rupie (to 1) (corgan next-tier pick, ~1 min on all slots, bonus 0 -> 5)
+- T3 Jelly: save for Another Unlock (56B bloodcells) (corgan step 1; 6.69B free now, ~5.7 days of his projected wait; boss 21 clear ~7 days out)
 - T3 Rift 67: DEFEAT ALL MOBS BEFORE THEY RESPAWN ON 3 CHARACTERS. YOU'VE DONE { SO FAR... (progress 0)
 - T3 Sushi: buy these for bucks per hour (32% more bucks an hour, each pays itself back within 2 days)
     - 1. Customer Surcharge I 221 -> 265
@@ -165,7 +160,7 @@ Not read yet (adapters to build): statengine (on demand), cooking yellow points 
 - T3 Retool 2x Platinum Obol of Yahtzee Sixes (+4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread))
 - T3 Retool 4x Golden Obol of Triple Sixes (+3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread))
 - T3 Retool Golden Obol of Triple Sixes (+2 LUK still open (about 1 in 211 retools for the best roll, my read on the spread))
-- Park AFK: W7 The Clamworks, nothing finishes here, stay parked (138K credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
+- Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (863M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Cat
 - T2 Emperor: 10 of 11 fights banked () [feeds compass: Emperor dust bonus] [save 22.5h older]
@@ -199,13 +194,13 @@ Not read yet (adapters to build): statengine (on demand), cooking yellow points 
     - 5. Fractal Tesseract 12 -> 13
     - 6. Arcanist Damage IV 202 -> 210
     - Next unlock: Astrology Cultism at 2,850 total levels (now 2,773)
-- Park AFK: W7 Balloon Bay, good until Balloonfish is eclipsed, about 194 days (1M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
+- Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (1.86B credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Ticles
-- T1 Sailing: re-send the fleet (corgan's boat/captain/island plan, 20 captain swaps) (artifact finds x2.9, treasure 260M -> 320M/hr, all to island 16) [save 22.5h older]
-- T1 Sailing: buy 6 boat upgrades (cheapest first) (all affordable now across 5 currencies (51.3B gold bars); loot = more treasure, speed = more trips) [save 22.5h older]
-- T2 Glimbo: trade Char Coral for Monster Tax x15 (220 owned covers 15 trades (next 3)) [save 22.5h older]
-- T2 Minehead: buy Base Damage II to 19 (corgan path: avg damage 25.7K -> 28.5K vs Clownhead 154K HP, win 0.0% -> 0.0%; uses 1.56K of 2K) [save 22.5h older]
+- T1 Sailing: re-send the fleet (corgan's boat/captain/island plan, 20 captain swaps) (artifact finds x4.2, treasure 473M -> 1.8B/hr, all to island 16)
+- T1 Sailing: buy 4 boat upgrades (cheapest first) (all affordable now across 4 currencies; loot = more treasure, speed = more trips)
+- T2 Glimbo: trade Char Coral for Monster Tax x15 (220 owned covers 15 trades (next 3))
+- T2 Minehead: buy Base Damage II to 30, Golden Tiles to 2, Big Hit Combos to 4, Base Damage I to 59 (corgan path: avg damage 25.7K -> 41.9K vs Clownhead 154K HP, win 0.0% -> 0.0%; uses 15K of 15.5K)
 - T2 Super Talents: you have 2 points to spend (unspent on the save)
 - T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored) [save 22.5h older]
     - #5 High Polymer Limbs, book to 339: +36.3% damage, takes 178 points
@@ -217,11 +212,11 @@ Not read yet (adapters to build): statengine (on demand), cooking yellow points 
 - T3 Retool 12x Silver Obol of Pop Pop (+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
 - T3 Retool 2x Platinum Obol of Yahtzee Sixes (+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread))
 - T3 Retool Molten Obol of Dead Divine (+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table)))
-- Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (340K credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
+- Park AFK: W7 Balloon Bay, nothing finishes here, stay parked (774M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Tastic
-- T2 Refinery: use Refinery Throttle (daily, your call) [feeds salt lick: salts pay for Salt Lick levels] [save 22.5h older]
-- T3 Spelunking: dive W7 Bizarrio (sim avg depth 62 from 1 (record 1), 61 new depths, ~1.89e+25 amber; next: Pebble Cove 47 new depths; stamina refills in ~47h) [save 22.5h older]
+- T0 Spelunking: dive W7 Bizarrio (sim avg depth 63 from 1 (record 1), 62 new depths, ~1.97e+25 amber; next: Pebble Cove 40 new depths; stamina full, regen is wasted; stamina refills in ~45h)
+- T2 Refinery: use Refinery Throttle (daily, your call) [feeds salt lick: salts pay for Salt Lick levels]
 - T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored) [save 22.5h older]
     - #2 Spelunking Specialty, book to 339: +82.2% Spelunking EXP (other preset), takes 239 points
     - #3 Pit O' Pages, book to 339: +62.3% Spelunking efficiency (other preset), takes 239 points
@@ -234,16 +229,16 @@ Not read yet (adapters to build): statengine (on demand), cooking yellow points 
 - T3 Retool Golden Obol of Triple Sixes (+4 LUK still open (about 1 in 211 retools for the best roll, my read on the spread))
 - T3 Retool 2x Silver Obol of Pop Pop (+1 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
 - T3 Retool Platinum Obol of Yahtzee Sixes (+4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread))
-- T3 Royal Guardian: corgan's low-attention plan, 4 check-ins a day (about 10.3M currency over 24h) [save 22.5h older]
+- T3 Royal Guardian: corgan's low-attention plan, 4 check-ins a day (about 11.2M currency over 24h)
     - Now: set the layout (list below)
     - 3h later: collect, change 23 outposts
-    - 12h later: collect, change 24 outposts
+    - 12h later: collect, change 25 outposts
     - 24h later: collect
     - Level-up points: put them in Expanded Barracks at every outpost (most collection per point)
-- Park AFK: W7 The Clamworks, nothing finishes here, stay parked (107K credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
+- Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (531M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Bish
-- T2 Worship: run corgan's 'Tower refinement: wall:5:4' plan on Glublin - Forest Outskirts (souls 34.8M -> 38.2M/hr (+10%), best wave 197.5) [gates breeding: Menagerie rank 6 -> 7 needs 3 shells] [save 22.5h older]
+- T2 Worship: run corgan's 'Tower refinement: wall:5:4' plan on Glublin - Forest Outskirts (souls 2.71M -> 2.97M/hr (+10%), best wave 197.5) [gates breeding: Menagerie rank 6 -> 7 needs 3 shells]
 - T2 Divinity: level Snehebatu blessing 140 -> 141 (now +364% Divinity PTS Gain; costs 1.86e+35 bits, you have 4.41e+65)
 - T2 Divinity: level Arctis blessing 140 -> 141 (now +546% Divinity PTS Gain; costs 3.62B gold, you have 34.6B)
 - T2 Divinity: level Nobisect blessing 168 -> 169 (now +8,400 All Skill Efficiency; costs 3.30e+63 bits, you have 4.41e+65)
@@ -253,8 +248,8 @@ Not read yet (adapters to build): statengine (on demand), cooking yellow points 
 - T2 Divinity: level Flutterbis blessing 130 -> 131 (now +169% Total Damage; costs 894M particles, you have 17.3B)
 - T2 Divinity: level Kattlekruk blessing 114 -> 115 (now +148% Total Damage; costs 7.40e+63 bits, you have 4.41e+65)
 - T2 Divinity: level Bagur blessing 80 -> 81 (now +520% Sailing Speed; costs 13.3M particles, you have 17.3B)
-- T2 God Rank: make offering 1 for rank 7, 4.71B points a try at 1% (a sure rank costs 471B; you have 54.9B above corgan's spiral reserve (394B kept); rank up = +3.3% class factor) [save 22.5h older]
-- T3 Coral Kid: buy Class EXP 5 -> 6 (+3.2% claim; costs 580M points, you have 54.9B above the spiral reserve) [save 22.5h older]
+- T2 God Rank: make offering 1 for rank 7, 4.71B points a try at 1% (a sure rank costs 471B; you have 55.9B above corgan's spiral reserve (393B kept); rank up = +3.3% class factor)
+- T3 Coral Kid: buy Class EXP 5 -> 6 (+3.2% claim; costs 580M points, you have 55.9B above the spiral reserve)
 - T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 32 talents can't be scored) [save 22.5h older]
     - #7 Power Overwhelming, book to 339: +26.1% damage (other preset), takes 134 points
     - #17 Unt'wis'ted Robes, book to 339: +11.7% coins, takes 105 points
@@ -264,15 +259,15 @@ Not read yet (adapters to build): statengine (on demand), cooking yellow points 
 - T3 Retool 6x Golden Obol of Triple Sixes (+3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread))
 - T3 Retool 12x Silver Obol of Pop Pop (+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
 - T3 Retool 2x Platinum Obol of Yahtzee Sixes (+4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread))
-- Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (501K credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
+- Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (217M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Tacular
-- T1 W7 Meritocracy: vote shiny critters (+700%), then short boxes on shiny targets (rare shiny week; every trap already hits the shiny cap, so the multiplier is pure gain per collection) [save 22.5h older]
+- T1 W7 Meritocracy: vote shiny critters (+700%), then short boxes on shiny targets (rare shiny week; every trap already hits the shiny cap, so the multiplier is pure gain per collection)
 - T2 Breeding: put Quenchie on the shiny fence (next level is +3% shiny speed for 24.1K EXP. After that: Crescent Spud (27.9K), Wode Board (28K)) [save 22.5h older]
-- T2 Put 1 trap on Bunny (40h) for Bunny Brew 8 -> 9 (needs 622k more, one 40h box of 1 covers it) [save 22.5h older]
-- T2 Put 1 trap on Honker (40h) for Goosey Glug 8 -> 9 (needs 960k more, one 40h box of 1 covers it) [save 22.5h older]
-- T2 Put 2 traps on Mousey (40h) for Bubonic Burp 12 -> 13 (needs 887M more, one 40h box of 2 covers it) [save 22.5h older]
-- T2 Totle: switch EXP-only traps to critter traps (trapping 120 is past Royal Traps (48), EXP traps add no critters) [save 22.5h older]
+- T2 Put 1 trap on Bunny (40h) for Bunny Brew 8 -> 9 (needs 622k more, one 40h box of 1 covers it)
+- T2 Put 1 trap on Honker (40h) for Goosey Glug 8 -> 9 (needs 960k more, one 40h box of 1 covers it)
+- T2 Put 14 traps on Mousey (40h) for Bubonic Burp 12 -> 13 (needs 887M more, one 40h box of 14 covers it)
+- T2 Totle: switch EXP-only traps to critter traps (trapping 120 is past Royal Traps (48), EXP traps add no critters)
 - T3 Compass: spend your dust, 468 levels (+39% form damage, +18% dust)
     - 1. Tempest Damage 168 -> 214
     - 2. Tempest Damage III 162 -> 265
@@ -293,12 +288,13 @@ Not read yet (adapters to build): statengine (on demand), cooking yellow points 
 - T3 Retool 12x Silver Obol of Pop Pop (+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
 - T3 Retool 2x Platinum Obol of Yahtzee Sixes (+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread))
 - T3 Retool Molten Obol of Dead Divine (+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table)))
-- T3 Traps for Poison Tincture 6 -> 7: 32.5k more shiny Froge (all 80 traps on it at 40h: 45 days; 20-min boxes: 9h (re-placed by hand)) [save 22.5h older]
-- T3 Traps on Dung Beat for bubble Premigreen 103 -> 104 (needs 52.5M, you hold 1.33M) [save 22.5h older]
-- T3 Traps on Honker for Gargantuan Critta Pouch (anvil craft, not on your Slab yet) (needs 1.5M Honker (hold 39.8k)) [save 22.5h older]
-- Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (493K credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
+- T3 Traps for Poison Tincture 6 -> 7: 32.5k more shiny Froge (all 80 traps on it at 40h: 45 days; 20-min boxes: 9h (re-placed by hand))
+- T3 Traps on Dung Beat for bubble Premigreen 103 -> 104 (needs 52.5M, you hold 1.33M)
+- T3 Traps on Honker for Gargantuan Critta Pouch (anvil craft, not on your Slab yet) (needs 1.5M Honker (hold 39.8k))
+- Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (225M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Totle
+- T3 Research: move 16 shapes/lenses (corgan +45.0% research exp/hr; level 55, 2.7M -> 3.92M exp/hr; next level in ~13.6h) [gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)]
 - T3 Lab: swap Conductive Processor for Silkrode Nanochip (+11.2% damage while fighting, nothing that counts drops; spare chip from the Repository) [save 22.5h older]
 - T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored) [save 22.5h older]
     - #21 Lucky Hit, book to 339: +10.6% damage (other preset), takes 194 points
@@ -306,10 +302,10 @@ Not read yet (adapters to build): statengine (on demand), cooking yellow points 
     - #32 F'luk'ey Fabrics, book to 339: +4.14% damage (other preset), takes 149 points
     - #33 Eternal Luk, book to 339: +3.87% damage, takes 239 points
     - #34 Gilded Sword, book to 339: +3.64% damage (other preset), takes 169 points
-- Park AFK: W7 Balloon Bay, good until Balloonfish is eclipsed, about 659 days (294K credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
+- Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (353M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Matic
-- T2 Refinery: use Refinery Throttle (daily, your call) [feeds salt lick: salts pay for Salt Lick levels] [save 22.5h older]
+- T2 Refinery: use Refinery Throttle (daily, your call) [feeds salt lick: salts pay for Salt Lick levels]
 - T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 30 talents can't be scored) [save 22.5h older]
     - #1 Spelunking Specialty, book to 339: +82.2% Spelunking EXP, takes 239 points
     - #4 Pit O' Pages, book to 339: +62.3% Spelunking efficiency, takes 239 points
@@ -320,7 +316,7 @@ Not read yet (adapters to build): statengine (on demand), cooking yellow points 
 - T3 Retool 12x Silver Obol of Pop Pop (+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
 - T3 Retool 2x Platinum Obol of Yahtzee Sixes (+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread))
 - T3 Retool Molten Obol of Dead Divine (+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table)))
-- Park AFK: W7 Balloon Bay, good until Balloonfish is eclipsed, about 598 days (324K credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
+- Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (413M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Naut
 - T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored) [save 22.5h older]
@@ -333,7 +329,7 @@ Not read yet (adapters to build): statengine (on demand), cooking yellow points 
 - T3 Retool 12x Silver Obol of Pop Pop (+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
 - T3 Retool 2x Platinum Obol of Yahtzee Sixes (+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread))
 - T3 Retool Molten Obol of Dead Divine (+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table)))
-- Park AFK: W7 Balloon Bay, good until Balloonfish is eclipsed, about 600 days (323K credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
+- Park AFK: W7 Balloon Bay, nothing finishes here, stay parked (297M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Topher
 - T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 39 talents can't be scored) [save 22.5h older]
@@ -346,7 +342,7 @@ Not read yet (adapters to build): statengine (on demand), cooking yellow points 
 - T3 Retool 12x Silver Obol of Pop Pop (+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
 - T3 Retool 2x Platinum Obol of Yahtzee Sixes (+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread))
 - T3 Retool Molten Obol of Dead Divine (+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table)))
-- Park AFK: W7 Balloon Bay, good until Balloonfish is eclipsed, about 580 days (334K credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
+- Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (462M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Tachio
 - T2 Super Talents: you have 3 points to spend (unspent on the save)
@@ -356,4 +352,4 @@ Not read yet (adapters to build): statengine (on demand), cooking yellow points 
     - #30 Gilded Sword, book to 339: +4.85% damage (other preset), takes 239 points
     - #37 Sharpened Axe, book to 339: +2.26% damage (other preset), takes 239 points
     - #46 Lucky Clover, book to 339: +1.09% damage (other preset), takes 239 points
-- Park AFK: W7 Balloon Bay, good until Balloonfish is eclipsed, about 1411 days (137K credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
+- Park AFK: W7 Balloon Bay, nothing finishes here, stay parked (780M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
