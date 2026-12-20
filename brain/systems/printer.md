@@ -60,3 +60,21 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T252 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above, then guidance claims
+# Save 20261220T1548: sample size (printerSample) 142.3 on 9 chars, 124.8 on Zemo + Cat, 89.8 on Tachio; Tachio's 2 print slots are Blank. Sample values below = active slot 10 (first active print)
+# Items: OakTree = Oak Logs, Copper, Fish1 = Goldfish, Grasslands1 = Spore Cap, Bug1 = Fly (game raw names)
+# FLAGS for spec review (ladder not changed): r2 all passed (Oak 1.17T vs 10B on Cat, Copper 1.98T vs 8B on Tastic, Goldfish 26.7B vs 150M on Zemo); r3 Fly passed (27.8B vs 454M on Ticles), Spore Cap past 10M, 13.5M of 20M; r1 objective now = null
+stages:
+  - {stage: "Late W6", label: "Sample size toward 90%", note: "Ladder r1: island stamp moves sample size toward 90%; only Tachio is under", source: "Griffy 2026-10-28 C2oiRVIpmq8 00:03:56", date: "2026-10-28",
+     drivers: [{name: "Tachio sample size %", data: "characters.10.printerSample", target: 90}, {name: "Zemo sample size %", data: "characters.0.printerSample", target: 90}]}
+  - {stage: "Early W7", label: "Oak 10B, Copper 8B, Goldfish 150M", note: "Ladder r2: keep copper on miners, oak on log chars (Griffy 2026-03-27 0qlwJ8Qm-4w 00:44:15); targets my read", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "Cat Oak Logs sample", data: "account.printer.1.10.value", target: 10000000000}, {name: "Tastic Copper sample", data: "account.printer.3.10.value", target: 8000000000}, {name: "Zemo Goldfish sample", data: "account.printer.0.10.value", target: 150000000}]}
+  - {stage: "Mid W7", label: "Spore Cap 20M, Fly 454M", note: "Ladder r3 (targets my read): Spore Cap 10M -> 20M, Fly 131M -> 454M", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "Totle Spore Cap sample", data: "account.printer.6.10.value", target: 20000000}, {name: "Ticles Fly sample", data: "account.printer.2.10.value", target: 454000000}]}
+  - {stage: "Late W7", label: "Print every refinery input", note: "Sample sand, cereals, lenses, fibers, giga frogs, flies, wispy woods and flutes so the refinery runs forever; Tachio's slots are empty", source: "Pulse 2026-10-31 6JgdYbiEKus 00:04:06", date: "2026-10-31",
+     drivers: [{name: "Tacular print slot 2 item", data: "account.printer.5.11.item"}, {name: "Tachio print slot 1 item", data: "account.printer.10.10.item"}]}
+```
+<!-- STAGES:END -->
