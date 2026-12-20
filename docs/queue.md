@@ -3,6 +3,8 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
+
+Side thread 2026-12-19 (transcripts, A: Zack "easiest, least resource dependent"): added 47 new creator transcripts via Apify (griffybit 6 = NC Ep.7/8 + 4 Twitch VODs; pulseidle 24; will309 17 = 12 guides/patch breakdowns + 5 reviews newer than notes.md, new folder will309/transcripts). YouTube ones have no timestamps. transcript_index.json.gz rebuilt (331 videos). Not tagged yet: tag only where a card needs it. Readable copies of all 164 pulled files also in Zack's Google Drive 'IdleOn VOD transcripts'. 3 Pulse members-only videos unavailable.
 Thread 230, 2026-12-19 (~13 calls).
 - DONE: queue 92 (chat reads the new cards; detail in the queue line).
 - Not checkable yet: first pull of Dec 20 ET.
