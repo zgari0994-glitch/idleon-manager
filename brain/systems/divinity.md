@@ -58,3 +58,22 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T252 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above, then guidance claims
+# Save 20261220T1548: god cap reads 220 (deities.N.maxLevel), not 134; Harriep 220, Purrmep 199, Nobisect 168, Goharut 138, Snehebatu/Arctis/Omniphau 140, Flutterbis 130, Kattlekruk 114, Bagur 80
+# FLAGS for spec review (ladder not changed): r1 Flutterbis + Kattlekruk passed 100 (only Bagur open); r2 Goharut 138 + Omniphau 140 passed 134; r3 "all 10 at 134 = max" no longer matches the save (max 220); objective line stale (Bagur 63 / Flutterbis 75 / Kattlekruk 88)
+stages:
+  - {stage: "Late W7", label: "Bagur to 100", note: "Ladder r1: Flutterbis, Kattlekruk, Bagur to 100 (target 100 = my read in the audit); level gods with gaming bits while abundant", source: "Pulse 2026-11-07 pj3l9w3oOp8 00:37:46", date: "2026-11-07",
+     drivers: [{name: "Bagur level", data: "account.divinity.deities.9.level", target: 100}, {name: "Kattlekruk level", data: "account.divinity.deities.8.level", target: 100}, {name: "Flutterbis level", data: "account.divinity.deities.7.level", target: 100}]}
+  - {stage: "Late W7", label: "Goharut + Omniphau to 134", note: "Ladder r2: Goharut + Hole Omniphau link while training", source: "Griffy 2026-07-19 aUdMKlRf_v4 00:18:27", date: "2026-07-19",
+     drivers: [{name: "Goharut level", data: "account.divinity.deities.4.level", target: 134}, {name: "Omniphau level", data: "account.divinity.deities.5.level", target: 134}]}
+  - {stage: "True Max", label: "All 10 deities 134", note: "Ladder r3 (game data max when written); lowest three shown, game cap read beside them", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "Bagur level", data: "account.divinity.deities.9.level", target: 134}, {name: "Kattlekruk level", data: "account.divinity.deities.8.level", target: 134}, {name: "Flutterbis level", data: "account.divinity.deities.7.level", target: 134}, {name: "God level cap (game)", data: "account.divinity.deities.0.maxLevel"}]}
+  - {stage: "Late W7", label: "High offering only at 100%", note: "GOAL check + task: low offering and pray until the high offering is 100%, then take it", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "High offering chance (1 = 100%)", data: "account.divinity.offerings.1.chance", target: 1}]}
+  - {stage: "Early W6", label: "Divinity 50 on every character", note: "Level 50 Divinity on Vitalic for the Multitool Stamp; Tachio is the lowest (every other char 260+)", source: "Griffy 2026-09-21 KHuU392EW-4 01:02:15", date: "2026-09-21",
+     drivers: [{name: "Tachio Divinity level", data: "characters.10.skillsInfo.divinity.level", target: 50}]}
+```
+<!-- STAGES:END -->
