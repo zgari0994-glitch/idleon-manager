@@ -55,3 +55,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T257 queue 96 stages block. Stage tag per row = my read (no creator named stages; AutoReview lists Button press tasks inside W7, not a stage here); rows from the approved GOAL ladder above
+# Save 20261220T1548: unlocked, 74 total presses; current task "total Palette Multi 47x in Gaming", 36.3 of 46.5; 0 insta skips per week, 0 left; bonus multi 1.5x (reads as the Manta Ray 1.5x, my read)
+# FLAGS for spec review (ladder not changed): r1 passed (74 presses, not 0); objective stale (unlocked); r3 looks passed (bonus multi 1.5); r2 can't be used yet: 0 insta skips per week in the save (the skip comes from a Research grid square per Pulse 09-02)
+stages:
+  - {stage: "Early W7", label: "Unlock The Button (W7 map push + Totle Research level)", note: "Ladder r1", source: "Toolbox/cards4", date: "2026-11-28",
+     drivers: [{name: "Total presses", data: "account.button.totalPresses"}]}
+  - {stage: "Mid W7", label: "Use both weekly insta skips on the walls (S tier, only way through some walls)", note: "Ladder r2; presses are time-gated (Pulse 11-16)", source: "Pulse", date: "2026-09-02",
+     drivers: [{name: "Insta skips per week", data: "account.button.instaSkipsPerWeek", target: 2}, {name: "Insta skips left", data: "account.button.instaSkipsLeft"}, {name: "Current task progress", data: "account.button.currentTask.progress"}, {name: "Current task requirement", data: "account.button.currentTask.requirement"}]}
+  - {stage: "Late W7", label: "Manta Ray (1.5x all Button bonuses) when it fits", note: "Ladder r3", source: "Griffy", date: "2026-07-19",
+     drivers: [{name: "Button bonus multi", data: "account.button.bonusMulti", target: 1.5}]}
+```
+<!-- STAGES:END -->
