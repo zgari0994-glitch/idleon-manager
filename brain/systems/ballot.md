@@ -57,3 +57,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T259 queue 96 stages block. Stage tag per row = my read except r3 (Griffy: consider Poppy around W7); rows from the approved GOAL ladder above
+# Save 20261220T2226: vote multi 2.55x (Crystal Cuttlefish 40% in the breakdown, Poppy x1), meritocracy 1.75x; selected vote #29 crop value / farming EXP / next crop chance; Poppy not acquired, Crystal Cuttlefish acquired
+# Rule kept: pros/cons only, never "vote X" (Zack 2026-11-21)
+# FLAGS for spec review (ladder not changed): objective stale (Sailing Artifact Find x1.84, votes carried from 20261127T1704; now crop vote x2.55, nothing carried this pull); r2 has no save field (pre-stacking is a habit), no driver; r3 Mashed Potato +5% not read, Poppy still the one missing lever
+stages:
+  - {stage: "Late W6", label: "Every reset: card shows the options with Griffy's tier (S: kills per kill, nuggets, shrine XP; A top: refinery; F: guild points) + pros/cons, never 'vote X'", note: "Ladder r1", source: "Griffy + Zack rule", date: "2026-01-29",
+     drivers: [{name: "Selected vote index", data: "account.voteBallot.selectedBonus.index"}, {name: "Selected vote text", data: "account.voteBallot.selectedBonus.0"}, {name: "Vote multi", data: "account.voteBallot.voteMulti"}]}
+  - {stage: "Early W7", label: "Pre-stack for strong weeks: bank AFK 24h before kills-per-kill week; pre-stack divinity before divinity week", note: "Ladder r2; no save field, no driver", source: "Griffy / Pulse", date: "2026-07-29"}
+  - {stage: "Early W7", label: "Vote multi up: Crystal Cuttlefish +40%, Mashed Potato +5%, Poppy doubles Ballot + Meritocracy (consider around W7)", note: "Ladder r3; stage from Griffy's 'around W7'", source: "Griffy", date: "2026-09-21",
+     drivers: [{name: "Crystal Cuttlefish acquired", data: "account.companions.list[name=Crystal_Cuttlefish].acquired"}, {name: "Poppy acquired", data: "account.companions.list[name=Poppy].acquired", target: true}, {name: "Vote multi", data: "account.voteBallot.voteMulti"}, {name: "Meritocracy multi", data: "account.voteBallot.meritocracyMult"}]}
+```
+<!-- STAGES:END -->
