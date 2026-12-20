@@ -62,3 +62,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T258 queue 96 stages block. Stage tag per row = my read (no creator names Zenith Market stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: 16 clusters; TRUE_ZEN 10 (next 13), KRUK_BUBBLES 2/5 (74), LAMP_BOOST 3 (9), DOUBLE_CLUSTER 21 (237), BUBBLE_BOOST 1 (23), SUPER_DUPERS 1 (86), MOST_GRANDIOSE..LUMILICIOUS 0 (250 to 10M); 29 of 32 statues are Zenith statues
+# FLAGS for spec review (ladder not changed): r1 numbers read as cluster costs, not levels (the task line says "Lamp Boost (6 clusters)"), so r1 has no level target; drivers carry no target there. r2 Super Dupers Lv1 met; Kruk Lv3 not met (74 clusters vs 16). r3 True Zen max is 250 (x3). objective stale (now line says 11 clusters, TRUE ZEN 8). No rung for the 6 rows past Super Dupers (Most Grandiose 250 .. Lumilicious 10M) or the Pulse 2026-10-16 new row (Griffy 2026-08-29: bottom row = Kingdomercial, Royal Guardian resource gains)
+stages:
+  - {stage: "Early W7", label: "Cheap levels: Lamp Boost, True Zen, Double Cluster, Bubble Boost (cheapest high value first)", note: "Ladder r1; numbers in the ladder are cluster costs (my read), no level target", source: "Pulse", date: "2026-11-15",
+     drivers: [{name: "Zenith Clusters on hand", data: "account.zenith.clusters"}, {name: "Lamp Boost level", data: "account.zenith.market[name=LAMP_BOOST].level"}, {name: "Double Cluster level", data: "account.zenith.market[name=DOUBLE_CLUSTER].level"}, {name: "Bubble Boost level", data: "account.zenith.market[name=BUBBLE_BOOST].level"}]}
+  - {stage: "Mid W7", label: "Super Dupers Lv1 (50), then Kruk Bubbles Lv3 (74)", note: "Ladder r2; order my read", source: "Griffy", date: "2026-02-14",
+     drivers: [{name: "Super Dupers level", data: "account.zenith.market[name=SUPER_DUPERS].level", target: 1}, {name: "Kruk Bubbles level", data: "account.zenith.market[name=KRUK_BUBBLES].level", target: 3}]}
+  - {stage: "Late W7", label: "True Zen toward 250 (Pulse pushes his very high)", note: "Ladder r3; 250 = row max in the save", source: "Pulse", date: "2026-11-15",
+     drivers: [{name: "True Zen level", data: "account.zenith.market[name=TRUE_ZEN].level", target: 250}]}
+```
+<!-- STAGES:END -->
