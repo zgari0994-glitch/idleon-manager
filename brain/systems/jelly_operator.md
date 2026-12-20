@@ -58,3 +58,19 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T254 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above
+# Save 20261220T1548: Research 55; cells unlocked 4 of 8 (Amoeba, Plasmid, Ribosome, Organelle); Organelle Cell Cultivation bought; Cell Mutilation 3/20, Immuno Weakening 1, Critical Status 1, Feverizer 2/6, Bloodletting II 13; Immunoid Cell Cultivation 0/1 (gate Research 55 open, cost 489M vs 6.69B bloodcells on hand)
+# Research gates (lvReq) = game data; creator claims per rung in the GOAL audit lines (Pulse 2026-09-18, 10-16, 10-21, 10-31)
+# FLAGS for spec review (ladder not changed): r1 passed (Organelle bought); r2 passed (Research 55, all five r2 upgrades bought); objective stale (4/8 cells, not 3/8; Research 55, not 41)
+stages:
+  - {stage: "Early W7", label: "Buy Organelle Cell Cultivation", note: "Ladder r1; organelle boosts adjacent cell speed + DPS, keep cells together (Pulse 2026-09-18)", source: "Toolbox", date: "2026-11-28",
+     drivers: [{name: "Organelle Cell Cultivation level", data: "account.jellyOperator.upgrades.14.level", target: 1}]}
+  - {stage: "Mid W7", label: "Research 42 and 45-53 upgrades (Cell Mutilation, Immuno Weakening, Critical Status, Feverizer, Bloodletting II)", note: "Ladder r2; Cell Mutilation = best doubler by far (Pulse 2026-10-16)", source: "Toolbox", date: "2026-11-28",
+     drivers: [{name: "Research level", data: "account.research.researchLevel", target: 53}, {name: "Cell Mutilation level", data: "account.jellyOperator.upgrades.15.level"}, {name: "Bloodletting II level", data: "account.jellyOperator.upgrades.19.level"}]}
+  - {stage: "Late W7", label: "Research 55/64/75/82 for Immunoid, Virus, Mitochondria, Gigacyst", note: "Ladder r3; meta board 9 plasmids, 3 organelles, 2 mitochondria (Pulse 2026-10-31)", source: "Toolbox", date: "2026-11-28",
+     drivers: [{name: "Research level", data: "account.research.researchLevel", target: 82}, {name: "Bloodcells", data: "account.jellyOperator.bloodcells"}, {name: "Immunoid unlocked", data: "account.jellyOperator.cells.4.unlocked", target: true}, {name: "Virus unlocked", data: "account.jellyOperator.cells.5.unlocked", target: true}, {name: "Mitochondria unlocked", data: "account.jellyOperator.cells.6.unlocked", target: true}, {name: "Gigacyst unlocked", data: "account.jellyOperator.cells.7.unlocked", target: true}]}
+```
+<!-- STAGES:END -->
