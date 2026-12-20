@@ -38,6 +38,20 @@ tasks:
 ```
 <!-- GOAL:END -->
 
+<!-- STAGES:START -->
+```yaml
+# T246 queue 96 stages block. Stage tag per row = my read (creators named no AutoReview stage); rows from the approved GOAL ladder above
+# Ladder targets 950 / 630 (my read on Toolbox, 11-27) are already passed on 20261220T1548 (Warriors Rule 2328, Stronk Tools 1332), so targets null until a sourced number exists
+stages:
+  - {stage: "Early W6", label: "Unlock every bubble", note: "All bubbles unlocked, W8 colors 5/5 each", source: "Griffy", date: "2026-10-04",
+     drivers: [{name: "Bubble levels up to 100 (all cauldrons)", data: "account.alchemy.totalBubbleLevelsTill100"}]}
+  - {stage: "Early W6", label: "Kill bubbles before the W6 push", note: "Kill per Kill + Mr Massacre before pushing W6", source: "Griffy", date: "2026-11-07",
+     drivers: [{name: "Kill per Kill level", data: "account.alchemy.bubbles.quicc.18.level"}, {name: "Mr Massacre level", data: "account.alchemy.bubbles.kazam.15.level"}]}
+  - {stage: "Mid W6", label: "Big multi-resource bubbles", note: "Warriors Rule drives print output (2.5x orange bubbles on warriors); Stronk Tools beside it", source: "Griffy 2026-09-21; Nocturne 2023-08-28 (older)", date: "2026-09-21",
+     drivers: [{name: "Warriors Rule level", data: "account.alchemy.bubbles.power.1.level"}, {name: "Stronk Tools level", data: "account.alchemy.bubbles.power.7.level"}]}
+```
+<!-- STAGES:END -->
+
 ## How it works (mechanics, multipliers, formulas; cite source)
 
 ## Links
