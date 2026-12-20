@@ -57,3 +57,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T254 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above (Pulse tier list 2026-09-25)
+# Save 20261220T1548: Inevitable Builder 3/3, Picasso Gaming 5/5, Best Story Ever Told 3/3; legend points 90 owned, 89 spent, 1 left (parser now adds up)
+# FLAGS for spec review (ladder not changed): r1, r2, r3 all passed; objective stale (Inevitable Builder 3, not 2); buff "now 58" stale (90 owned). The ladder has no rung past Best Story Ever Told, so the 1 spare point has no sourced row here
+stages:
+  - {stage: "Early W7", label: "Inevitable Builder 2 -> 3 (Pulse A)", note: "Ladder r1; Construction slot, 2.5x faster", source: "Pulse", date: "2026-09-25",
+     drivers: [{name: "Inevitable Builder level", data: "account.legendTalents.talents.13.level", target: 3}]}
+  - {stage: "Mid W7", label: "Picasso Gaming 4 -> 5 (Pulse A)", note: "Ladder r2", source: "Pulse", date: "2026-09-25",
+     drivers: [{name: "Picasso Gaming level", data: "account.legendTalents.talents.35.level", target: 5}]}
+  - {stage: "Late W7", label: "Best Story Ever Told 0 -> 3 (Pulse A)", note: "Ladder r3; skip D tier (Superb Gallerium)", source: "Pulse", date: "2026-09-25",
+     drivers: [{name: "Best Story Ever Told level", data: "account.legendTalents.talents.28.level", target: 3}, {name: "Legend points spent", data: "account.legendTalents.pointsSpent"}, {name: "Legend points left", data: "account.legendTalents.pointsLeftToSpend"}]}
+```
+<!-- STAGES:END -->
