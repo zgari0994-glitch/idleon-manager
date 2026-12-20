@@ -4,10 +4,10 @@ Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules;
 
 ## Last handoff
 
-Thread 235, 2026-12-20.
-- Pull check on 20261220T1548: PASS (runs green, 0 adapter errors, ready.py lines live).
-- Queue 95 audit done (docs/audit-95.md), then Zack approved a full card/site reset: queue 96 replaces 95. PLAN 5.8 updated.
-- NEXT TODO: queue 96 step 1, write the design spec (template, stage scale, card + site layout, optimizer -> layer map) for Zack's approval. Nothing built before he approves it.
+Thread 236, 2026-12-20.
+- Run check: runner cogs run 50646686798 green (34m), manager zack-pull + rescores green, save 20261220T1548.
+- Queue 96 step 1 drafted: docs/spec-96.md, sent to Zack in chat with open questions. Waiting on his approval; nothing built.
+- NEXT TODO: queue 96 step 1, apply Zack's answers to docs/spec-96.md and get approval; on approval start step 2 (shared engine: model/layers.py, validator, page template, card writer).
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.
