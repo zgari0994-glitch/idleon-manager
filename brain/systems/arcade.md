@@ -58,3 +58,19 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T259 queue 96 stages block. Stage tag per row = my read (no creator names Arcade stages; AutoReview does not rate it here); rows from the approved GOAL ladder above, then Pulse 11-11 omega picks
+# Save 20261220T2226: 80 balls, 2,600 gold balls, 83 cosmic, 20 omega; gold ball multi 7.70x; 1,217 total shop levels; Tab 1 Talent Pt row Lv 0, Base Damage row Lv 11; Spirit Reindeer acquired; Research XP Lv 31, Multikill per Tier Lv 59, Cooking Speed Lv 102
+# The parser has no per-row super/omega flag, so the omega row has no targets
+# FLAGS for spec review (ladder not changed): r1 objective stale (292 balls now 80) and the Tab 1 Talent Pt row it names first is still Lv 0; tier list is Griffy 2025-01, Pulse 11-11 now ranks omega/super picks (ladder trigger "Pulse posts updated tier list" met); r2 passed (Spirit Reindeer acquired); r3 passed (20 omega balls owned), which rows got them not readable; check line stale (gold 47, cosmic 53)
+stages:
+  - {stage: "Late W6", label: "Spend 292 balls on S tier (Tab 1 talent points first)", note: "Ladder r1; Griffy tier list ~2025-01", source: "Griffy", date: "2025-01-02",
+     drivers: [{name: "Arcade balls", data: "account.arcade.balls"}, {name: "Tab 1 Talent Pt row level", data: "account.arcade.shop.16.level"}, {name: "Base Damage row level (Griffy F tier)", data: "account.arcade.shop.0.level"}]}
+  - {stage: "Early W7", label: "Spirit Reindeer companion: 2x gold ball shop bonuses (0 -> 1)", note: "Ladder r2", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "Spirit Reindeer acquired", data: "account.companions.list[name=Spirit_Reindeer].acquired"}, {name: "Gold ball multi", data: "account.arcade.goldBallMulti.value"}, {name: "Gold balls", data: "account.arcade.goldBalls"}]}
+  - {stage: "Late W7", label: "First omega ball -> S tier bonus", note: "Ladder r3; Pulse 11-11: Research EXP best omega, then Multikill and Cooking speed", source: "Pulse", date: "2026-11-11",
+     drivers: [{name: "Omega balls", data: "account.arcade.omegaBalls"}, {name: "Research XP row level", data: "account.arcade.shop.63.level"}, {name: "Multikill per Tier row level", data: "account.arcade.shop.8.level"}, {name: "Cooking Speed row level", data: "account.arcade.shop.28.level"}]}
+```
+<!-- STAGES:END -->
