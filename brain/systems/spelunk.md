@@ -60,3 +60,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T257 queue 96 stages block. Stage tag per row = my read (no creator named stages; AutoReview does not rate Spelunking here); rows from the approved GOAL ladder above (r1 + r2 marked done), then Pulse claims
+# Save 20261220T1548: 6 caves unlocked; best cave levels 50/105/110/125/107/84, cave 7 at 0; lore bosses 1-6 defeated (Lunarheim's +30 meal LV / +1 super talent pt / +2 gallery slots is live), boss 7 (Ethereal sigils) not; POW 8.13e18; amber 1.18e24, +7.99e14 amber gain
+# FLAGS for spec review (ladder not changed): r3 passed (Lunarheim boss defeated); objective stale (6 caves with bests 50-125, not 5 with 29-60); GAP still open: Bizarrio boss POW requirement not in the parser
+stages:
+  - {stage: "Mid W7", label: "Lunarheim boss: +30 meal max LV, +1 super talent pt, +2 gallery slots", note: "Ladder r3", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "Lunarheim boss (lore boss 6) defeated", data: "account.spelunking.loreBosses.5.defeated"}, {name: "Cave 6 best level", data: "account.spelunking.bestCaveLevels.5"}]}
+  - {stage: "Late W7", label: "Bizarrio boss: Ethereal sigils, +0.2% Prisma bubble mult each", note: "Ladder r4; all characters on the final cavern (Pulse 11-01)", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "Bizarrio boss (lore boss 7) defeated", data: "account.spelunking.loreBosses.6.defeated"}, {name: "Cave 7 best level", data: "account.spelunking.bestCaveLevels.6"}, {name: "Caves unlocked", data: "account.spelunking.cavesUnlocked"}, {name: "Spelunking POW", data: "account.spelunking.power.value"}]}
+  - {stage: "Late W7", label: "Amber runs: go deep, punch out before getting trapped; daily amber over extra depth", note: "Pulse 11-10 Final Cavern run then amber runs; Pulse 11-14 amber income far above depth", source: "Pulse", date: "2026-11-14",
+     drivers: [{name: "Amber gain", data: "account.spelunking.amberGain.value"}, {name: "Amber owned", data: "account.spelunking.currentAmber"}]}
+```
+<!-- STAGES:END -->
