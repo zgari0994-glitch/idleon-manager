@@ -62,3 +62,19 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T250 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above
+# Save 20261220T1548: 31 dreams done (ladder objective said 21), 5 active. Symbols 0/24, Voter Rights 0/30, Nonstop Studies locked, Lab Fuse 0/10, Metal Detector 0/21, Slow Roast Wiz 11/26, Matching Scims 37/38
+# Dream N = challenges index N-1 (dream 22 = Bobjoepickle vial, +5 Faux Jewels cap). Done = not locked and not active
+# FLAGS for spec review (ladder not changed): r2 Matching Scims 27 passed (37), Slow Roast cap is 26 not 19; r3 dreams 27, 29, 32, 33 already done; Griffy 2026-04-23 kD7KZ5zX6Ss 00:22:27 says do not prioritize Lab Fuse (r2 lists it)
+stages:
+  - {stage: "Mid W7", label: "Symbols, Voter Rights, Nonstop Studies", note: "Ladder r1; voters and non-stop first if not maxed, then Symbols. Targets = save caps", source: "Pulse 2026-09-04 ofuB4YV8gkM 00:18:06", date: "2026-09-04",
+     drivers: [{name: "Equinox Symbols level", data: "account.equinox.upgrades.10.lvl", target: 24}, {name: "Voter Rights level", data: "account.equinox.upgrades.11.lvl", target: 30}, {name: "Nonstop Studies unlocked", data: "account.equinox.upgrades.12.unlocked", target: true}]}
+  - {stage: "Mid W7", label: "Lab Fuse, Metal Detector, Slow Roast, Scims", note: "Ladder r2 levels (AutoReview); Slow Roast Wiz is a main reason for Equinox", source: "Griffy 2026-03-10 UGgnjvIRdms 00:32:46", date: "2026-03-10",
+     drivers: [{name: "Laboratory Fuse level", data: "account.equinox.upgrades.6.lvl", target: 10}, {name: "Metal Detector level", data: "account.equinox.upgrades.7.lvl", target: 20}, {name: "Slow Roast Wiz level", data: "account.equinox.upgrades.5.lvl", target: 19}, {name: "Matching Scims level", data: "account.equinox.upgrades.4.lvl", target: 27}]}
+  - {stage: "Late W7", label: "Cap-raising dreams, then all 76", note: "Ladder r3: dreams 22 and 35 still open (27, 29, 32, 33 done); Nightmares need Research: Equinox Nightmares (no driver)", source: "Griffy 2026-03-10 UGgnjvIRdms 00:30:12", date: "2026-03-10",
+     drivers: [{name: "Dream 22 (Bobjoepickle vial Lv 2)", data: "account.equinox.challenges.21.current", target: 2}, {name: "Dream 35 (all sneaking hats)", data: "account.equinox.challenges.34.current", target: 15}, {name: "Dreams done", data: "account.equinox.completedClouds", target: 76}]}
+```
+<!-- STAGES:END -->
