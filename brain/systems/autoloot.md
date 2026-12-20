@@ -49,3 +49,14 @@ tasks: []
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T259 queue 96 stages block. Stage tag = my read (no creator names a stage; Griffy calls it the one pack to buy, so it sits at the bottom of the scale); row from the approved GOAL ladder above
+# Save 20261220T2226: serverVars.AutoLoot = 1 (the path the GOAL comment names)
+# FLAGS for spec review (ladder not changed): r1 met; serverVars may be a server-side switch rather than proof of purchase and pulls can carry serverVars from an older save (model/data.py carried()), so ownership = my read; source is Griffy 2024-05, old
+stages:
+  - {stage: "Early W6", label: "Autoloot owned", note: "Ladder r1; only later use is turning it off for coin-walk quests (Griffy 2026-04-16)", source: "Griffy", date: "2024-05-11",
+     drivers: [{name: "AutoLoot flag (serverVars)", data: "account.serverVars.AutoLoot", target: 1}]}
+```
+<!-- STAGES:END -->
