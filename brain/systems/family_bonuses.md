@@ -51,3 +51,17 @@ tasks: []   # no direct action; Family Guy only buffs the character using it (Gr
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T261 queue 96 stages block. Stage tag per row = my read (no creator names family bonus stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: family values Shaman 1.36, Wind Walker 1.76, Voidwalker 3.97, Bubonic Conjuror 4.22, Beast Master 4.24, Royal Guardian 5.47, Maestro 5.46, Arcane Cultist 6.40
+# Family bonuses rise passively with level, so no targets
+# FLAGS for spec review (ladder not changed): r2 lowest-values list stale (Voidwalker 3.76 -> 3.97, Beast Master 4.09 -> 4.24, Bubonic 4.09 -> 4.22, Royal Guardian 4.96 -> 5.47) and misses Wind Walker 1.76, now second lowest; owner still unassigned
+stages:
+  - {stage: "Early W6", label: "Keep every character leveling (talent points + family bonus)", note: "Ladder r1", source: "Griffy", date: "2026-10-04",
+     drivers: [{name: "Shaman family value", data: "characters.0.familyBonuses.Shaman"}, {name: "Wind Walker family value", data: "characters.0.familyBonuses.Wind_Walker"}]}
+  - {stage: "Mid W7", label: "Lowest family values: Shaman, Voidwalker, Beast Master, Bubonic Conjuror, Royal Guardian", note: "Ladder r2; gain per level not known", source: "Toolbox", date: "2026-11-28",
+     drivers: [{name: "Voidwalker family value", data: "characters.0.familyBonuses.Voidwalker"}, {name: "Beast Master family value", data: "characters.0.familyBonuses.Beast_Master"}, {name: "Bubonic Conjuror family value", data: "characters.0.familyBonuses.Bubonic_Conjuror"}, {name: "Royal Guardian family value", data: "characters.0.familyBonuses.Royal_Guardian"}]}
+```
+<!-- STAGES:END -->
