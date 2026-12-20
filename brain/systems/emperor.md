@@ -55,3 +55,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T261 queue 96 stages block. Stage tag per row = my read (no creator names Emperor stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: highest showdown 94; attempts 4 of 11 banked, 1 daily, noWasteAttempts 9; bonus multi 3.856
+# FLAGS for spec review (ladder not changed): r2 passed (94, ladder tops out at 85); objective stale (77, 2/11); r3 has no save field for statue week, so it drives on showdown only
+stages:
+  - {stage: "Early W7", label: "Use attempts before the 11 cap (0 wasted)", note: "Ladder r1", source: "data", date: "2026-11-28",
+     drivers: [{name: "Emperor attempts banked", data: "account.emperor.attempts"}, {name: "Emperor attempt cap", data: "account.emperor.maxAttempts"}]}
+  - {stage: "Mid W7", label: "Showdown 78 (WW dust) -> 79 (+10% drop rate) -> 83 (AC tachyons) -> 85 (farming 20% cheaper)", note: "Ladder r2", source: "data", date: "2026-11-28",
+     drivers: [{name: "Highest Emperor showdown", data: "account.emperor.highestEmperorShowdown", target: 85}]}
+  - {stage: "Late W7", label: "Big pushes in statue week with boost foods (Feasty + dragon statue multiply foods)", note: "Ladder r3", source: "Pulse", date: "2026-11-16",
+     drivers: [{name: "Highest Emperor showdown", data: "account.emperor.highestEmperorShowdown"}]}
+```
+<!-- STAGES:END -->
