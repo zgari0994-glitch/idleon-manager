@@ -1,16 +1,16 @@
 {
  "account": "zack",
- "snapshot": "20261219T1718",
- "save_utc": "2026-12-19T17:18:08.089000+00:00",
- "ran_utc": "2026-12-19T17:42:51.234Z",
+ "snapshot": "20261220T1548",
+ "save_utc": "2026-12-20T15:48:08.391000+00:00",
+ "ran_utc": "2026-12-20T16:15:47.673Z",
  "engine": "deathnote v1",
- "seconds": 0.14,
+ "seconds": 0.119,
  "rift_level": 66,
  "note": "Kills = all characters summed (kill req - kills left per map). Ranks 1,2,3,4,5,7,10 at 25k/100k/250k/500k/1M/5M/100M; Eclipse = 20 at over 1B with rift 20+. Minibosses: 1-10 at 100/250/1k/5k/25k/100k/1M. Raw list, no pick; closest lists are sorted by kills needed only.",
  "totals": {
-  "rank_sum": 1899,
+  "rank_sum": 1909,
   "mobs": 104,
-  "eclipsed": 91
+  "eclipsed": 92
  },
  "closest_next": [
   {
@@ -92,13 +92,6 @@
   },
   {
    "world": 7,
-   "name": "Balloonfish",
-   "rank": 10,
-   "next_rank": 20,
-   "kills_to_next": 581710063
-  },
-  {
-   "world": 7,
    "name": "Trench Fish",
    "rank": 10,
    "next_rank": 20,
@@ -123,12 +116,6 @@
    "name": "Pufferblob",
    "kills": 768933106,
    "kills_to_eclipse": 231066896
-  },
-  {
-   "world": 7,
-   "name": "Balloonfish",
-   "kills": 418289938,
-   "kills_to_eclipse": 581710063
   },
   {
    "world": 7,
@@ -1084,7 +1071,7 @@
      "name": "Mamooth",
      "map": "ySnowB2",
      "map_idx": 106,
-     "kills": 3126530866,
+     "kills": 3126713335,
      "rank": 20,
      "next_rank": null,
      "next_at": null,
@@ -1883,7 +1870,7 @@
      "name": "Stiltmole",
      "map": "wLavaA5",
      "map_idx": 205,
-     "kills": 12450161866,
+     "kills": 12450183952,
      "rank": 20,
      "next_rank": null,
      "next_at": null,
@@ -1970,7 +1957,7 @@
      "name": "Citringe",
      "map": "wLavaB3",
      "map_idx": 208,
-     "kills": 8358173338,
+     "kills": 12367354412,
      "rank": 20,
      "next_rank": null,
      "next_at": null,
@@ -1981,7 +1968,7 @@
      "top_killers": [
       {
        "name": "Autisticles",
-       "kills": 6771419076
+       "kills": 10780600150
       },
       {
        "name": "Autistastic",
@@ -2529,7 +2516,7 @@
      "name": "Samurai Guardian",
      "map": "vSpiritD3",
      "map_idx": 264,
-     "kills": 4868478612,
+     "kills": 4869248146,
      "rank": 20,
      "next_rank": null,
      "next_at": null,
@@ -2544,7 +2531,7 @@
       },
       {
        "name": "Autistocat",
-       "kills": 848380844
+       "kills": 849150378
       },
       {
        "name": "Autiszemo",
@@ -2556,9 +2543,9 @@
   },
   {
    "world": 7,
-   "rank_sum": 298,
+   "rank_sum": 308,
    "mobs": 24,
-   "eclipsed": 11,
+   "eclipsed": 12,
    "rows": [
     {
      "world": 7,
@@ -2682,15 +2669,19 @@
      "name": "Balloonfish",
      "map": "uAquaA5",
      "map_idx": 305,
-     "kills": 418289938,
-     "rank": 10,
-     "next_rank": 20,
-     "next_at": 1000000001,
-     "kills_to_next": 581710063,
-     "eclipsed": false,
-     "kills_to_eclipse": 581710063,
+     "kills": 2073197790,
+     "rank": 20,
+     "next_rank": null,
+     "next_at": null,
+     "kills_to_next": null,
+     "eclipsed": true,
+     "kills_to_eclipse": 0,
      "eclipse_needs_rift20": false,
      "top_killers": [
+      {
+       "name": "Autistocat",
+       "kills": 1687860400
+      },
       {
        "name": "Autiszemo",
        "kills": 134229215
@@ -2698,10 +2689,6 @@
       {
        "name": "Autistachio",
        "kills": 73505086
-      },
-      {
-       "name": "Autistocat",
-       "kills": 32993446
       }
      ]
     },
@@ -2711,7 +2698,7 @@
      "name": "Noble Clam",
      "map": "uAquaA6",
      "map_idx": 306,
-     "kills": 1674771695,
+     "kills": 1993380307,
      "rank": 20,
      "next_rank": null,
      "next_at": null,
@@ -2722,7 +2709,7 @@
      "top_killers": [
       {
        "name": "Autistachio",
-       "kills": 1089215486
+       "kills": 1285683525
       },
       {
        "name": "Autistotle",
@@ -2730,7 +2717,7 @@
       },
       {
        "name": "Autiszemo",
-       "kills": 51615529
+       "kills": 173740329
       }
      ]
     },
@@ -2885,7 +2872,7 @@
      "name": "Coralcave Guardian",
      "map": "uAquaA12",
      "map_idx": 312,
-     "kills": 4396500113,
+     "kills": 5270208913,
      "rank": 20,
      "next_rank": null,
      "next_at": null,
@@ -2896,15 +2883,15 @@
      "top_killers": [
       {
        "name": "Autiszemo",
-       "kills": 3808205847
+       "kills": 4388253048
       },
       {
        "name": "Autistacular",
-       "kills": 302141558
+       "kills": 302158161
       },
       {
-       "name": "Autistopher",
-       "kills": 219758490
+       "name": "Autisticles",
+       "kills": 293642921
       }
      ]
     },
@@ -3046,7 +3033,7 @@
      "name": "Eggroll",
      "map": "uAquaB4",
      "map_idx": 318,
-     "kills": 3276904755,
+     "kills": 3416476355,
      "rank": 20,
      "next_rank": null,
      "next_at": null,
@@ -3057,7 +3044,7 @@
      "top_killers": [
       {
        "name": "Autistastic",
-       "kills": 2065314239
+       "kills": 2204885839
       },
       {
        "name": "Autistocat",

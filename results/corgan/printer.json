@@ -1,10 +1,10 @@
 {
  "account": "zack",
- "snapshot": "20261219T1718",
- "save_utc": "2026-12-19T17:18:08.089000+00:00",
- "ran_utc": "2026-12-19T17:42:47.765Z",
+ "snapshot": "20261220T1548",
+ "save_utc": "2026-12-20T15:48:08.391000+00:00",
+ "ran_utc": "2026-12-20T16:15:44.092Z",
  "engine": "printer-sample v1",
- "seconds": 0.14,
+ "seconds": 0.148,
  "note": "Sample = sample_size_pct of the character's gather rate when the sample is taken (cap 90%). Higher = better sampler. inactive_sources = terms at 0 on that character. headroom_pct = additive points above the cap (negative = below cap). Raw, no pick.",
  "ranked": [
   {
@@ -49,7 +49,7 @@
   },
   {
    "name": "Autistachio",
-   "sample_size_pct": 89.82
+   "sample_size_pct": 89.9
   }
  ],
  "chars": [
@@ -89,7 +89,7 @@
     ]
    ],
    "sample_size_pct": 90,
-   "additive_pct": 124.81619480867005,
+   "additive_pct": 124.89578171472907,
    "capped": true,
    "terms": [
     {
@@ -106,7 +106,7 @@
     },
     {
      "source": "Bubble: Sample Size",
-     "pct": 9.62
+     "pct": 9.7
     },
     {
      "source": "Talent: Super Samples",
@@ -151,7 +151,7 @@
     "Talent: Super Samples",
     "Arcade: Sample Size"
    ],
-   "headroom_pct": 34.82
+   "headroom_pct": 34.9
   },
   {
    "ci": 1,
@@ -189,402 +189,7 @@
     ]
    ],
    "sample_size_pct": 90,
-   "additive_pct": 142.31619480867008,
-   "capped": true,
-   "terms": [
-    {
-     "source": "Talent: Printer Sampling",
-     "pct": 17.5
-    },
-    {
-     "source": "SaltLick: Refinery1",
-     "pct": 10
-    },
-    {
-     "source": "Combined Item Sources: SAMPLE SIZE",
-     "pct": 0
-    },
-    {
-     "source": "Bubble: Sample Size",
-     "pct": 9.62
-    },
-    {
-     "source": "Talent: Super Samples",
-     "pct": 0
-    },
-    {
-     "source": "Achievement: Saharan Skull",
-     "pct": 1
-    },
-    {
-     "source": "Vial: Sample Size",
-     "pct": 32.76
-    },
-    {
-     "source": "Prayer: The Royal Sampler",
-     "pct": 44
-    },
-    {
-     "source": "Stamps: Sample Size",
-     "pct": 14.1
-    },
-    {
-     "source": "W3 Task Bonus",
-     "pct": 5
-    },
-    {
-     "source": "Family Bonus: Sample Size",
-     "pct": 5
-    },
-    {
-     "source": "Arcade: Sample Size",
-     "pct": 0
-    },
-    {
-     "source": "Post Office: Sample Size",
-     "pct": 3.33
-    }
-   ],
-   "inactive_sources": [
-    "Combined Item Sources: SAMPLE SIZE",
-    "Talent: Super Samples",
-    "Arcade: Sample Size"
-   ],
-   "headroom_pct": 52.32
-  },
-  {
-   "ci": 2,
-   "name": "Autisticles",
-   "samples": [
-    [
-     "Bug1",
-     27753973999.2467
-    ],
-    [
-     "Bug2",
-     63279854.4363081
-    ],
-    [
-     "Bug3",
-     35959684.8920923
-    ],
-    [
-     "Bug4",
-     20449916.6478991
-    ],
-    [
-     "Bug7",
-     7904237.44592956
-    ]
-   ],
-   "printing": [
-    [
-     "Bug1",
-     27753973999.2467
-    ],
-    [
-     "Bug1",
-     27753973999.2467
-    ]
-   ],
-   "sample_size_pct": 90,
-   "additive_pct": 142.31619480867008,
-   "capped": true,
-   "terms": [
-    {
-     "source": "Talent: Printer Sampling",
-     "pct": 17.5
-    },
-    {
-     "source": "SaltLick: Refinery1",
-     "pct": 10
-    },
-    {
-     "source": "Combined Item Sources: SAMPLE SIZE",
-     "pct": 0
-    },
-    {
-     "source": "Bubble: Sample Size",
-     "pct": 9.62
-    },
-    {
-     "source": "Talent: Super Samples",
-     "pct": 0
-    },
-    {
-     "source": "Achievement: Saharan Skull",
-     "pct": 1
-    },
-    {
-     "source": "Vial: Sample Size",
-     "pct": 32.76
-    },
-    {
-     "source": "Prayer: The Royal Sampler",
-     "pct": 44
-    },
-    {
-     "source": "Stamps: Sample Size",
-     "pct": 14.1
-    },
-    {
-     "source": "W3 Task Bonus",
-     "pct": 5
-    },
-    {
-     "source": "Family Bonus: Sample Size",
-     "pct": 5
-    },
-    {
-     "source": "Arcade: Sample Size",
-     "pct": 0
-    },
-    {
-     "source": "Post Office: Sample Size",
-     "pct": 3.33
-    }
-   ],
-   "inactive_sources": [
-    "Combined Item Sources: SAMPLE SIZE",
-    "Talent: Super Samples",
-    "Arcade: Sample Size"
-   ],
-   "headroom_pct": 52.32
-  },
-  {
-   "ci": 3,
-   "name": "Autistastic",
-   "samples": [
-    [
-     "Copper",
-     1984163227548.87
-    ],
-    [
-     "Iron",
-     714262962.308138
-    ],
-    [
-     "Gold",
-     339783475533.267
-    ],
-    [
-     "Dementia",
-     97198671.159458
-    ],
-    [
-     "Void",
-     70395401.233668
-    ]
-   ],
-   "printing": [
-    [
-     "Copper",
-     1984163227548.87
-    ],
-    [
-     "Copper",
-     1984163227548.87
-    ]
-   ],
-   "sample_size_pct": 90,
-   "additive_pct": 149.39858117230642,
-   "capped": true,
-   "terms": [
-    {
-     "source": "Talent: Printer Sampling",
-     "pct": 17.5
-    },
-    {
-     "source": "SaltLick: Refinery1",
-     "pct": 10
-    },
-    {
-     "source": "Combined Item Sources: SAMPLE SIZE",
-     "pct": 0
-    },
-    {
-     "source": "Bubble: Sample Size",
-     "pct": 9.62
-    },
-    {
-     "source": "Talent: Super Samples",
-     "pct": 7.08
-    },
-    {
-     "source": "Achievement: Saharan Skull",
-     "pct": 1
-    },
-    {
-     "source": "Vial: Sample Size",
-     "pct": 32.76
-    },
-    {
-     "source": "Prayer: The Royal Sampler",
-     "pct": 44
-    },
-    {
-     "source": "Stamps: Sample Size",
-     "pct": 14.1
-    },
-    {
-     "source": "W3 Task Bonus",
-     "pct": 5
-    },
-    {
-     "source": "Family Bonus: Sample Size",
-     "pct": 5
-    },
-    {
-     "source": "Arcade: Sample Size",
-     "pct": 0
-    },
-    {
-     "source": "Post Office: Sample Size",
-     "pct": 3.33
-    }
-   ],
-   "inactive_sources": [
-    "Combined Item Sources: SAMPLE SIZE",
-    "Arcade: Sample Size"
-   ],
-   "headroom_pct": 59.4
-  },
-  {
-   "ci": 4,
-   "name": "Autistabish",
-   "samples": [
-    [
-     "OakTree",
-     1116557123570.07
-    ],
-    [
-     "BirchTree",
-     1407648608.37931
-    ],
-    [
-     "ForestTree",
-     624666984.359284
-    ],
-    [
-     "ToiletTree",
-     290610966.553722
-    ],
-    [
-     "PalmTree",
-     452130604.950134
-    ]
-   ],
-   "printing": [
-    [
-     "OakTree",
-     1116557123570.07
-    ],
-    [
-     "OakTree",
-     1116557123570.07
-    ]
-   ],
-   "sample_size_pct": 90,
-   "additive_pct": 142.31619480867008,
-   "capped": true,
-   "terms": [
-    {
-     "source": "Talent: Printer Sampling",
-     "pct": 17.5
-    },
-    {
-     "source": "SaltLick: Refinery1",
-     "pct": 10
-    },
-    {
-     "source": "Combined Item Sources: SAMPLE SIZE",
-     "pct": 0
-    },
-    {
-     "source": "Bubble: Sample Size",
-     "pct": 9.62
-    },
-    {
-     "source": "Talent: Super Samples",
-     "pct": 0
-    },
-    {
-     "source": "Achievement: Saharan Skull",
-     "pct": 1
-    },
-    {
-     "source": "Vial: Sample Size",
-     "pct": 32.76
-    },
-    {
-     "source": "Prayer: The Royal Sampler",
-     "pct": 44
-    },
-    {
-     "source": "Stamps: Sample Size",
-     "pct": 14.1
-    },
-    {
-     "source": "W3 Task Bonus",
-     "pct": 5
-    },
-    {
-     "source": "Family Bonus: Sample Size",
-     "pct": 5
-    },
-    {
-     "source": "Arcade: Sample Size",
-     "pct": 0
-    },
-    {
-     "source": "Post Office: Sample Size",
-     "pct": 3.33
-    }
-   ],
-   "inactive_sources": [
-    "Combined Item Sources: SAMPLE SIZE",
-    "Talent: Super Samples",
-    "Arcade: Sample Size"
-   ],
-   "headroom_pct": 52.32
-  },
-  {
-   "ci": 5,
-   "name": "Autistacular",
-   "samples": [
-    [
-     "Grasslands1",
-     12896229.0996
-    ],
-    [
-     "Forest3",
-     237556.3491
-    ],
-    [
-     "DesertA1",
-     13475147.6079
-    ],
-    [
-     "SnowA1",
-     172975.12848
-    ],
-    [
-     "SnowB4",
-     189002.87856
-    ]
-   ],
-   "printing": [
-    [
-     "Grasslands1",
-     12896229.0996
-    ],
-    [
-     "DesertA1",
-     13475147.6079
-    ]
-   ],
-   "sample_size_pct": 90,
-   "additive_pct": 124.81619480867005,
+   "additive_pct": 124.89578171472907,
    "capped": true,
    "terms": [
     {
@@ -601,7 +206,7 @@
     },
     {
      "source": "Bubble: Sample Size",
-     "pct": 9.62
+     "pct": 9.7
     },
     {
      "source": "Talent: Super Samples",
@@ -646,41 +251,45 @@
     "Talent: Super Samples",
     "Arcade: Sample Size"
    ],
-   "headroom_pct": 34.82
+   "headroom_pct": 34.9
   },
   {
-   "ci": 6,
-   "name": "Autistotle",
+   "ci": 2,
+   "name": "Autisticles",
    "samples": [
     [
-     "Grasslands1",
-     13525597.8
+     "Bug1",
+     27753973999.2467
     ],
     [
-     "Forest1",
-     27068.7672733113
+     "Bug2",
+     63279854.4363081
     ],
     [
-     "Bug15",
-     1482176.5418696
+     "Bug3",
+     35959684.8920923
     ],
     [
-     "Jungle2",
-     29572.2508156335
+     "Bug4",
+     20449916.6478991
+    ],
+    [
+     "Bug7",
+     7904237.44592956
     ]
    ],
    "printing": [
     [
-     "Grasslands1",
-     13525597.8
+     "Bug1",
+     27753973999.2467
     ],
     [
-     "Grasslands1",
-     13525597.8
+     "Bug1",
+     27753973999.2467
     ]
    ],
    "sample_size_pct": 90,
-   "additive_pct": 142.31619480867008,
+   "additive_pct": 142.39578171472908,
    "capped": true,
    "terms": [
     {
@@ -697,7 +306,7 @@
     },
     {
      "source": "Bubble: Sample Size",
-     "pct": 9.62
+     "pct": 9.7
     },
     {
      "source": "Talent: Super Samples",
@@ -741,7 +350,398 @@
     "Talent: Super Samples",
     "Arcade: Sample Size"
    ],
-   "headroom_pct": 52.32
+   "headroom_pct": 52.4
+  },
+  {
+   "ci": 3,
+   "name": "Autistastic",
+   "samples": [
+    [
+     "Copper",
+     1984163227548.87
+    ],
+    [
+     "Iron",
+     714262962.308138
+    ],
+    [
+     "Gold",
+     339783475533.267
+    ],
+    [
+     "Dementia",
+     97198671.159458
+    ],
+    [
+     "Void",
+     70395401.233668
+    ]
+   ],
+   "printing": [
+    [
+     "Copper",
+     1984163227548.87
+    ],
+    [
+     "Copper",
+     1984163227548.87
+    ]
+   ],
+   "sample_size_pct": 90,
+   "additive_pct": 149.53114083075118,
+   "capped": true,
+   "terms": [
+    {
+     "source": "Talent: Printer Sampling",
+     "pct": 17.5
+    },
+    {
+     "source": "SaltLick: Refinery1",
+     "pct": 10
+    },
+    {
+     "source": "Combined Item Sources: SAMPLE SIZE",
+     "pct": 0
+    },
+    {
+     "source": "Bubble: Sample Size",
+     "pct": 9.7
+    },
+    {
+     "source": "Talent: Super Samples",
+     "pct": 7.14
+    },
+    {
+     "source": "Achievement: Saharan Skull",
+     "pct": 1
+    },
+    {
+     "source": "Vial: Sample Size",
+     "pct": 32.76
+    },
+    {
+     "source": "Prayer: The Royal Sampler",
+     "pct": 44
+    },
+    {
+     "source": "Stamps: Sample Size",
+     "pct": 14.1
+    },
+    {
+     "source": "W3 Task Bonus",
+     "pct": 5
+    },
+    {
+     "source": "Family Bonus: Sample Size",
+     "pct": 5
+    },
+    {
+     "source": "Arcade: Sample Size",
+     "pct": 0
+    },
+    {
+     "source": "Post Office: Sample Size",
+     "pct": 3.33
+    }
+   ],
+   "inactive_sources": [
+    "Combined Item Sources: SAMPLE SIZE",
+    "Arcade: Sample Size"
+   ],
+   "headroom_pct": 59.53
+  },
+  {
+   "ci": 4,
+   "name": "Autistabish",
+   "samples": [
+    [
+     "OakTree",
+     1116557123570.07
+    ],
+    [
+     "BirchTree",
+     1407648608.37931
+    ],
+    [
+     "ForestTree",
+     624666984.359284
+    ],
+    [
+     "ToiletTree",
+     290610966.553722
+    ],
+    [
+     "PalmTree",
+     452130604.950134
+    ]
+   ],
+   "printing": [
+    [
+     "OakTree",
+     1116557123570.07
+    ],
+    [
+     "OakTree",
+     1116557123570.07
+    ]
+   ],
+   "sample_size_pct": 90,
+   "additive_pct": 142.39578171472908,
+   "capped": true,
+   "terms": [
+    {
+     "source": "Talent: Printer Sampling",
+     "pct": 17.5
+    },
+    {
+     "source": "SaltLick: Refinery1",
+     "pct": 10
+    },
+    {
+     "source": "Combined Item Sources: SAMPLE SIZE",
+     "pct": 0
+    },
+    {
+     "source": "Bubble: Sample Size",
+     "pct": 9.7
+    },
+    {
+     "source": "Talent: Super Samples",
+     "pct": 0
+    },
+    {
+     "source": "Achievement: Saharan Skull",
+     "pct": 1
+    },
+    {
+     "source": "Vial: Sample Size",
+     "pct": 32.76
+    },
+    {
+     "source": "Prayer: The Royal Sampler",
+     "pct": 44
+    },
+    {
+     "source": "Stamps: Sample Size",
+     "pct": 14.1
+    },
+    {
+     "source": "W3 Task Bonus",
+     "pct": 5
+    },
+    {
+     "source": "Family Bonus: Sample Size",
+     "pct": 5
+    },
+    {
+     "source": "Arcade: Sample Size",
+     "pct": 0
+    },
+    {
+     "source": "Post Office: Sample Size",
+     "pct": 3.33
+    }
+   ],
+   "inactive_sources": [
+    "Combined Item Sources: SAMPLE SIZE",
+    "Talent: Super Samples",
+    "Arcade: Sample Size"
+   ],
+   "headroom_pct": 52.4
+  },
+  {
+   "ci": 5,
+   "name": "Autistacular",
+   "samples": [
+    [
+     "Grasslands1",
+     12896229.0996
+    ],
+    [
+     "Forest3",
+     237556.3491
+    ],
+    [
+     "DesertA1",
+     13475147.6079
+    ],
+    [
+     "SnowA1",
+     172975.12848
+    ],
+    [
+     "SnowB4",
+     189002.87856
+    ]
+   ],
+   "printing": [
+    [
+     "Grasslands1",
+     12896229.0996
+    ],
+    [
+     "DesertA1",
+     13475147.6079
+    ]
+   ],
+   "sample_size_pct": 90,
+   "additive_pct": 142.39578171472908,
+   "capped": true,
+   "terms": [
+    {
+     "source": "Talent: Printer Sampling",
+     "pct": 17.5
+    },
+    {
+     "source": "SaltLick: Refinery1",
+     "pct": 10
+    },
+    {
+     "source": "Combined Item Sources: SAMPLE SIZE",
+     "pct": 0
+    },
+    {
+     "source": "Bubble: Sample Size",
+     "pct": 9.7
+    },
+    {
+     "source": "Talent: Super Samples",
+     "pct": 0
+    },
+    {
+     "source": "Achievement: Saharan Skull",
+     "pct": 1
+    },
+    {
+     "source": "Vial: Sample Size",
+     "pct": 32.76
+    },
+    {
+     "source": "Prayer: The Royal Sampler",
+     "pct": 44
+    },
+    {
+     "source": "Stamps: Sample Size",
+     "pct": 14.1
+    },
+    {
+     "source": "W3 Task Bonus",
+     "pct": 5
+    },
+    {
+     "source": "Family Bonus: Sample Size",
+     "pct": 5
+    },
+    {
+     "source": "Arcade: Sample Size",
+     "pct": 0
+    },
+    {
+     "source": "Post Office: Sample Size",
+     "pct": 3.33
+    }
+   ],
+   "inactive_sources": [
+    "Combined Item Sources: SAMPLE SIZE",
+    "Talent: Super Samples",
+    "Arcade: Sample Size"
+   ],
+   "headroom_pct": 52.4
+  },
+  {
+   "ci": 6,
+   "name": "Autistotle",
+   "samples": [
+    [
+     "Grasslands1",
+     13525597.8
+    ],
+    [
+     "Forest1",
+     27068.7672733113
+    ],
+    [
+     "Bug15",
+     1482176.5418696
+    ],
+    [
+     "Jungle2",
+     29572.2508156335
+    ]
+   ],
+   "printing": [
+    [
+     "Grasslands1",
+     13525597.8
+    ],
+    [
+     "Grasslands1",
+     13525597.8
+    ]
+   ],
+   "sample_size_pct": 90,
+   "additive_pct": 142.39578171472908,
+   "capped": true,
+   "terms": [
+    {
+     "source": "Talent: Printer Sampling",
+     "pct": 17.5
+    },
+    {
+     "source": "SaltLick: Refinery1",
+     "pct": 10
+    },
+    {
+     "source": "Combined Item Sources: SAMPLE SIZE",
+     "pct": 0
+    },
+    {
+     "source": "Bubble: Sample Size",
+     "pct": 9.7
+    },
+    {
+     "source": "Talent: Super Samples",
+     "pct": 0
+    },
+    {
+     "source": "Achievement: Saharan Skull",
+     "pct": 1
+    },
+    {
+     "source": "Vial: Sample Size",
+     "pct": 32.76
+    },
+    {
+     "source": "Prayer: The Royal Sampler",
+     "pct": 44
+    },
+    {
+     "source": "Stamps: Sample Size",
+     "pct": 14.1
+    },
+    {
+     "source": "W3 Task Bonus",
+     "pct": 5
+    },
+    {
+     "source": "Family Bonus: Sample Size",
+     "pct": 5
+    },
+    {
+     "source": "Arcade: Sample Size",
+     "pct": 0
+    },
+    {
+     "source": "Post Office: Sample Size",
+     "pct": 3.33
+    }
+   ],
+   "inactive_sources": [
+    "Combined Item Sources: SAMPLE SIZE",
+    "Talent: Super Samples",
+    "Arcade: Sample Size"
+   ],
+   "headroom_pct": 52.4
   },
   {
    "ci": 7,
@@ -779,7 +779,7 @@
     ]
    ],
    "sample_size_pct": 90,
-   "additive_pct": 149.80949838009863,
+   "additive_pct": 149.92198258809154,
    "capped": true,
    "terms": [
     {
@@ -796,11 +796,11 @@
     },
     {
      "source": "Bubble: Sample Size",
-     "pct": 9.62
+     "pct": 9.7
     },
     {
      "source": "Talent: Super Samples",
-     "pct": 7.49
+     "pct": 7.53
     },
     {
      "source": "Achievement: Saharan Skull",
@@ -839,7 +839,7 @@
     "Combined Item Sources: SAMPLE SIZE",
     "Arcade: Sample Size"
    ],
-   "headroom_pct": 59.81
+   "headroom_pct": 59.92
   },
   {
    "ci": 8,
@@ -877,7 +877,7 @@
     ]
    ],
    "sample_size_pct": 90,
-   "additive_pct": 142.31619480867008,
+   "additive_pct": 142.39578171472908,
    "capped": true,
    "terms": [
     {
@@ -894,7 +894,7 @@
     },
     {
      "source": "Bubble: Sample Size",
-     "pct": 9.62
+     "pct": 9.7
     },
     {
      "source": "Talent: Super Samples",
@@ -938,7 +938,7 @@
     "Talent: Super Samples",
     "Arcade: Sample Size"
    ],
-   "headroom_pct": 52.32
+   "headroom_pct": 52.4
   },
   {
    "ci": 9,
@@ -968,7 +968,7 @@
     ]
    ],
    "sample_size_pct": 90,
-   "additive_pct": 142.31619480867008,
+   "additive_pct": 142.39578171472908,
    "capped": true,
    "terms": [
     {
@@ -985,7 +985,7 @@
     },
     {
      "source": "Bubble: Sample Size",
-     "pct": 9.62
+     "pct": 9.7
     },
     {
      "source": "Talent: Super Samples",
@@ -1029,15 +1029,15 @@
     "Talent: Super Samples",
     "Arcade: Sample Size"
    ],
-   "headroom_pct": 52.32
+   "headroom_pct": 52.4
   },
   {
    "ci": 10,
    "name": "Autistachio",
    "samples": [],
    "printing": [],
-   "sample_size_pct": 89.82,
-   "additive_pct": 89.81619480867005,
+   "sample_size_pct": 89.9,
+   "additive_pct": 89.89578171472907,
    "capped": false,
    "terms": [
     {
@@ -1054,7 +1054,7 @@
     },
     {
      "source": "Bubble: Sample Size",
-     "pct": 9.62
+     "pct": 9.7
     },
     {
      "source": "Talent: Super Samples",
@@ -1099,7 +1099,7 @@
     "Talent: Super Samples",
     "Arcade: Sample Size"
    ],
-   "headroom_pct": -0.18
+   "headroom_pct": -0.1
   }
  ],
  "toolbox": {
