@@ -693,6 +693,7 @@ def adapt_glimbo(latest_utc):
 
 
 PRISMA_COST = 10      # fragments per Prisma bubble (Griffy 2026-09-21 KHuU392EW-4 [00:25:17] "10 fragments, you get one prisma bubble")
+PAGE = {}   # T251: system key -> ranked list shown on that system's site page (layers block 5), never on cards
 PRISMA_FIRST = 'Diamond Chef'   # Griffy's first Prisma pick, same video [00:25:40]
 PRISMA_STATS = {'damage': 'damage', 'afk-drop': 'drop rate', 'coin-multi': 'coins', 'crit-damage': 'crit damage',
                 'skill-exp': 'EXP', 'skill-efficiency': 'efficiency', 'skill-afk': 'AFK gains'}
@@ -730,11 +731,67 @@ def adapt_prisma(latest_utc):
     by = {}
     for lab, (g, rid) in tops.items(): by.setdefault(rid, []).append((g, lab))
     if not by: return [], []
-    rid, gl = sorted(by.items(), key=lambda kv: (-len(kv[1]), -max(kv[1])[0]))[0]
+    ranked = sorted(by.items(), key=lambda kv: (-len(kv[1]), -max(kv[1])[0]))
+    flag = {'Laaarrrryyyy': 'fan tier list S', 'Multorange': 'fan tier list tier 1', 'Premigreen': 'fan tier list tier 1'}
+    PAGE['alchemy_bubbles'] = [f"Prisma: {frags:.0f} fragments = {n} Prisma ({PRISMA_COST} each); calc run on save {str(d.get('save_utc'))[:10]}. Used Prismas can't be refunded (DigitalTQ, fan site)"] + [
+        f"Prisma #{i + 1}: {ready[r]['name']}, tops {len(g)} stats: " + ', '.join(f"+{x:.3g}% {lab}" for x, lab in sorted(g, reverse=True)[:3])
+        + (f" ({flag[ready[r]['name']]})" if ready[r]['name'] in flag else '') for i, (r, g) in enumerate(ranked[:5])] + [
+        "Prisma, not scored by the calc: Dust / Bones / Tachyon multi bubbles (Pulse 2025-09-09: '100% worth a prisma')"]
+    rid, gl = ranked[0]
     gl.sort(reverse=True)
     return [act(OWNER['bubbles'], 'Prisma', f"Prisma: make {ready[rid]['name']} prismatic",
                 f"tops {len(gl)} stats in corgan's calc: " + ', '.join(f"{pct(g)} {lab}" for g, lab in gl[:3])
                 + f"; {short(d['fragments'])} fragments = {n} Prisma", 2, 0, 'prisma.json', d['save_utc'])], []
+
+
+def adapt_ribbons(latest_utc):
+    """T251 (A: Zack 12-20 "Approve"): meals block = one ribbon reminder line on the Global card + meals ranked on the meals page.
+    Order: creator rows first (brain/systems/meals.md stages 'ribbons', skipping meals already at the creator's target), then the upgrade
+    engine's ribbons system (+1 rank re-scored through corgan's descriptors): most stats topped, then biggest gain.
+    Meals no descriptor reads (cooking speed, breed odds, library points...) can't be ranked by the engine and are listed as such."""
+    import layers, data as _DATA
+    try: D = _DATA.load()
+    except Exception: D = None
+    rk = lambda i: int(D.get(f'account.grimoire.ribbons.{28 + i}', allow_empty=True) or 0) if D else None
+    names = {}
+    try:
+        for m in D.get('account.cooking.meals'): names[str(m['name']).replace('_', ' ')] = m['index']
+    except Exception: pass
+    order, seen = [], set()
+    for row in layers.stages_block('meals'):
+        for r in row.get('ribbons') or []:
+            i = names.get(r['meal']); now = rk(i) if i is not None else None
+            if r['meal'] in seen or now is None or (r.get('target') and now >= r['target']): continue
+            seen.add(r['meal']); order.append((r['meal'], now, f"{row.get('source')}" + (f", to T{r['target']}" if r.get('target') else '')))
+    u = load('upgrades'); s = ((u or {}).get('systems') or {}).get('ribbons')
+    miss = [] if s else ['ribbons (upgrade engine: lands with the next daily optimizer run)']
+    eng = []
+    if s:
+        rows = {r['key']: r for r in s.get('rows') or []}
+        best, tops = {}, {}
+        for c in s.get('characters') or []:
+            for st in c.get('stats') or []:
+                lab = STAT.get(st['stat'], st['stat']) if not st.get('skill') else f"{st['skill']} {STAT.get(st['stat'], st['stat'])}"
+                lst = [x for x in _ranked_lists(st) if (x.get('gain_pct') or 0) >= MIN_GAIN]
+                if lst: tops.setdefault(lst[0]['key'], set()).add(lab)
+                for x in lst:
+                    b = best.setdefault(x['key'], {}); b[lab] = max(b.get(lab, 0), x['gain_pct'])
+        for k in sorted(best, key=lambda k: (-len(tops.get(k, ())), -max(best[k].values()))):
+            r = rows.get(k) or {}
+            if r.get('name') in seen: continue
+            g = sorted(best[k].items(), key=lambda kv: -kv[1])[:3]
+            eng.append((r.get('name'), r.get('level'), ', '.join(f"+{v:.3g}% {lab}" for lab, v in g)))
+    top = order[0] if order else (eng[0][:2] + (eng[0][2],) if eng else None)
+    acts = []
+    if top:
+        acts.append(act('Global', 'Meals', f"Ribbons: put today's shelf ribbons on {top[0]} ({top[1]} -> {top[1] + 1})",
+                        f"daily ribbon check; top pick ({top[2]}). Full order on the meals page", 3, 0,
+                        'upgrades.json:ribbons' if s else 'meals.md', (u or {}).get('save_utc') or latest_utc))
+    PAGE['meals'] = ([f"Ribbon #{i + 1}: {m} (now T{n}), creator pick: {src}" for i, (m, n, src) in enumerate(order)]
+                     + [f"Ribbon #{len(order) + i + 1}: {m} (now T{n}): {g}" for i, (m, n, g) in enumerate(eng[:8])]
+                     + ([f"Ribbons, not rankable (no stat the engine reads): {len(s.get('no_stat_effect') or [])} meals, e.g. "
+                         + ', '.join(x['name'] for x in (s.get('no_stat_effect') or [])[:6])] if s else []))
+    return acts, miss
 
 
 def adapt_minehead(latest_utc):
@@ -1018,7 +1075,7 @@ def build():
               adapt_royal, adapt_dropdmg, adapt_fountain, adapt_jar,
               adapt_statues, adapt_clamworks, adapt_cglunko, adapt_opal, adapt_monument, adapt_glimbo,
               adapt_prisma, adapt_minehead, adapt_fishing, adapt_coinmulti, adapt_pickle,
-              adapt_traps, adapt_deathnote, adapt_printer,
+              adapt_traps, adapt_deathnote, adapt_printer, adapt_ribbons,
               adapt_coralkid, adapt_worship, adapt_cards, adapt_obols):
         try:                                          # T154 queue 67: one crashed adapter no longer takes down the rest
             a2, m2 = f(latest_utc); acts += a2; missing += m2
@@ -1067,7 +1124,7 @@ def build():
     if bc: cards['Global']['before_claim'] = bc
     return {'snapshot': snap, 'latest_utc': latest_utc, 'main_goal': top, 'chain': ch_info,
             'levers_json': lev is not None,
-            'active_goals': [g['id'] for g in goals], 'goal_gaps': goal_info,
+            'active_goals': [g['id'] for g in goals], 'goal_gaps': goal_info, 'page_lists': PAGE,
             'adapters_todo': ADAPTERS_TODO + missing, 'cards': cards,
             'adapter_errors': [m.removeprefix('ERROR ') for m in missing if m.startswith('ERROR ')]}
 

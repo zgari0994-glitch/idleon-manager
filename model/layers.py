@@ -172,6 +172,7 @@ def build():
         b2 = rows or [{'label': 'my read', 'note': 'no creator rows yet: on the creator gap list'}]
         kept, dropped = steps(acts.get(k, []))
         b5 = [{'kind': 'next unlock', 'text': d['text'].split(':', 1)[1].strip()} for d in dropped if re.match(r'\s*next unlock', d['text'].split(':', 1)[-1], re.I)]
+        b5 += [{'kind': 'ranked list', 'text': t} for t in (brain.get('page_lists') or {}).get(k, [])]  # T251: Prisma, ribbons
         if k in gaps: b5.append({'kind': 'active goal cost', 'text': f"active goal pushes back {gaps[k]['moved_up']} lines, biggest: {gaps[k]['jumped_top']}"})
         systems.append({'key': k, 'owners': v.get('owners') or [], 'behind': b1, 'creators': b2, 'creator_gap': not rows,
                         'data': read_drivers(rows, D), 'steps': kept, 'dropped_non_moves': dropped, 'consider': b5})
