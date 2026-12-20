@@ -58,3 +58,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T254 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above
+# Save 20261220T1548: 22 of 24 jewels acquired; North Winds Jewel acquired; Eternal Energy Jewel and Pure Opal Rhombol not acquired
+# Material counts (Dark Lantern, Sticky Bun, Bamboo Forest spice, Tottoise, Bill Jack Pep, Lullaby Airway spice) have no single D.get path, so no drivers for them
+# r1 priority is my read (no creator claim on North Winds / Eternal Energy, per GOAL audit); r2: Pure Opal Rhombol fantastic, well worth the farm (Pulse 2026-10-28)
+# FLAGS for spec review (ladder not changed): r1 half passed (North Winds acquired, Eternal Energy not); objective stale (22/24, not 21/24)
+stages:
+  - {stage: "Early W7", label: "North Winds Jewel + Eternal Energy Jewel (lab-wide)", note: "Ladder r1; 1000 Dark Lantern, 10M Sticky Bun, 10K Bamboo Forest spice each", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "North Winds Jewel acquired", data: "account.lab.jewels.22.acquired", target: true}, {name: "Eternal Energy Jewel acquired", data: "account.lab.jewels.23.acquired", target: true}]}
+  - {stage: "Mid W7", label: "Pure Opal Rhombol (boosts Depot Studies PhD)", note: "Ladder r2; 5000 Tottoise, 100M Bill Jack Pep, 10K Lullaby Airway spice", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "Pure Opal Rhombol acquired", data: "account.lab.jewels.20.acquired", target: true}]}
+```
+<!-- STAGES:END -->
