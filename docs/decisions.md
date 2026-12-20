@@ -512,3 +512,6 @@ model/ready.py: Global W2 Alchemy line from accountOptions[135] (Toolbox OPT.alt
 - 2026-12-20 (Thread 235): Zack approved ("Approve") full reset of card look + delivery: 5-layer template per system (behind vs stage, creators, data, steps to next tier, levers), daily cards = moves only most-behind first, one site page per system; data/optimizers stay. Queue 96 replaces 95.
 
 - 2026-12-20 T236: queue 96 step 1 design spec (docs/spec-96.md) approved whole, A: Zack "I approve everything". Account stage = most common stage group; sailing boat by boat as docks; anything that progresses goes on cards; one page per system for all 105.
+
+## T240 (2026-12-20): queue 96 step 2 (d) card writer
+model/cards96.py (spec-96 'Daily cards'): per character in creation order, then Global; block 4 moves only from layers.json, most-behind system first, brain gain order inside; consecutive same-system lines grouped, why once; links to system pages; park + switch from brain.json. layers.INFO drops 'Next unlock' and indented progress rows from moves; Next unlock shown in block 5. Outputs plans/cards96.{json,html,md}. Not wired yet (96 e). Bug 99 queued (Rift placeholder text).

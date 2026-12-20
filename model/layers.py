@@ -70,6 +70,12 @@ def read_drivers(rows, D):
 VAGUE = [r'^\s*spend\b(?!.*\d+\s*(x|->|levels?\b.*:))', r'\b\d+ of \d+ \w+ (banked|done)\b', r'\breview\b', r'\bcheck\b']
 
 
+def INFO(t):
+    """T240 (96 d): info lines are never moves: 'Next unlock: X at N', indented progress rows '  Crops Discovered: 294 of 300'."""
+    body = t.split(':', 1)[1] if ':' in t else t
+    return bool(re.match(r'\s*next unlock\b', body, re.I) or re.match(r'\s{2,}\S', body))
+
+
 VERBS = r'(swap|put|place|claim|buy|equip|move|vote|switch|craft|make|fire|hire|collect|delete|deposit|trade|unlock|turn in|traps?|use|finish|kill)'
 
 
@@ -85,6 +91,7 @@ def named_move(t):
 def is_move(text):
     """A move = an action verb with a named target and a number, or a named move (named_move). Drops 'spend land rank points', '4 of 11 fights banked'."""
     t = text or ''
+    if INFO(t): return False
     if not re.search(r'\d', t): return named_move(t)
     if any(re.search(v, t, re.I) for v in VAGUE) and not re.search(r'->|\bx\d', t): return False
     return True
@@ -164,7 +171,7 @@ def build():
         rows = stages_block(k)
         b2 = rows or [{'label': 'my read', 'note': 'no creator rows yet: on the creator gap list'}]
         kept, dropped = steps(acts.get(k, []))
-        b5 = []
+        b5 = [{'kind': 'next unlock', 'text': d['text'].split(':', 1)[1].strip()} for d in dropped if re.match(r'\s*next unlock', d['text'].split(':', 1)[-1], re.I)]
         if k in gaps: b5.append({'kind': 'active goal cost', 'text': f"active goal pushes back {gaps[k]['moved_up']} lines, biggest: {gaps[k]['jumped_top']}"})
         systems.append({'key': k, 'owners': v.get('owners') or [], 'behind': b1, 'creators': b2, 'creator_gap': not rows,
                         'data': read_drivers(rows, D), 'steps': kept, 'dropped_non_moves': dropped, 'consider': b5})
