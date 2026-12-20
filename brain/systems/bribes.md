@@ -53,3 +53,16 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T252 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above
+# Save 20261220T1548: 40 of 41 bought; #41 The Art of the Flail is "available" at 99,999,999 coins but its text is the game's "no more bribes" filler (queue 28, T65 runner adapter flags it as a placeholder)
+# FLAG for spec review (ladder not changed): r2 "41/41: buy The Art of the Flail" points at a placeholder row, not a real bribe; GOAL task "buy it now" likely moot
+stages:
+  - {stage: "Late W6", label: "40/41 bought", note: "Ladder r1 (done); last real bribe = Loot Table Tampering", source: "Toolbox", date: "2026-11-28",
+     drivers: [{name: "Loot Table Tampering bought", data: "account.bribes.39.done", target: true}]}
+  - {stage: "True Max", label: "41/41: The Art of the Flail", note: "Ladder r2; the Art of the Bail came via Trash Island expeditions", source: "Griffy 2026-10-28 C2oiRVIpmq8 00:03:25", date: "2026-10-28",
+     drivers: [{name: "The Art of the Flail bought", data: "account.bribes.40.done", target: true}, {name: "The Art of the Flail state", data: "account.bribes.40.state"}]}
+```
+<!-- STAGES:END -->
