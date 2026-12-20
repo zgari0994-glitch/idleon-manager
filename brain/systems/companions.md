@@ -54,3 +54,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T259 queue 96 stages block. Stage tag per row = my read (no creator names companion stages; AutoReview does not rate it here); rows from the approved GOAL ladder above
+# Save 20261220T2226: the parse now carries companion data (account.companions.list, 180 entries, 68 acquired); King Doot, Rift Slug, Ancient Golem all acquired; current companion RIP Tide
+# Doot = King Doot (babaMummy) is my read; PLAN 7.6 ignore list names companions, so this page feeds no card moves unless Zack changes that
+# FLAGS for spec review (ladder not changed): GOAL says the save has no pet data, it does now; r1 has no count field in the parse (68 acquired counts every companion, not base pets), no driver; r2 and r3 passed (all three acquired)
+stages:
+  - {stage: "Early W6", label: "Every base pet owned (Zack 2026-11-28; Toolbox raw copy carries no companion data, tournament block has no team)", note: "Ladder r1, my read, done per Zack; no count field, no driver", source: "my_read", date: "2026-11-28"}
+  - {stage: "Mid W6", label: "Doot owned (S, early-to-late power, falls off endgame)", note: "Ladder r2; Doot = King Doot is my read", source: "Griffy", date: "2026-07-19",
+     drivers: [{name: "King Doot acquired", data: "account.companions.list[name=King_Doot].acquired", target: true}]}
+  - {stage: "Late W6", label: "Rift Slug + Ancient Golem (A)", note: "Ladder r3", source: "Griffy", date: "2026-07-19",
+     drivers: [{name: "Rift Slug acquired", data: "account.companions.list[name=Rift_Slug].acquired", target: true}, {name: "Ancient Golem acquired", data: "account.companions.list[name=Ancient_Golem].acquired", target: true}]}
+```
+<!-- STAGES:END -->
