@@ -1,4 +1,4 @@
-# Queue 96 step 1: card/site reset design spec (T236, save 20261220T1548). DRAFT, needs Zack's approval.
+# Queue 96 step 1: card/site reset design spec (T236, save 20261220T1548). APPROVED (A: Zack T236 12-20 "I approve everything").
 
 ## Template: one code path for every system (model/layers.py)
 Each of the 105 systems in model/system_index.yaml returns the same 5 blocks. No hand-written per-system card text.
@@ -30,3 +30,9 @@ Systems with no optimizer <- creator rows in the stages block turned into steps.
 
 ## Build (step 2+)
 Shared engine first (layers.py, validator, page template, card writer), then systems in live most-behind order, a batch per thread. Then one pull, review all 11 cards with Zack.
+
+## Zack's answers (T236)
+1. Account stage = stage group where most systems sit: yes.
+2. Sailing fleet moves boat by boat as each docks, captain letter -> boat number: yes (now his call, not my read).
+3. Systems not behind: anything that progresses the account goes on cards (sorted below most-behind): yes.
+4. One generated page for all 105 systems: yes.

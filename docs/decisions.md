@@ -510,3 +510,5 @@ model/ready.py: Global W2 Alchemy line from accountOptions[135] (Toolbox OPT.alt
 - 2026-12-19 (Thread 233): Queue 93 (f) DONE. model/ready.py _gilded_target: Gilded Stamps = accountOptions[154] (Toolbox OPT.gildedStamps), 95% off one max-level raise's material (Toolbox getMaterialCost gilded x0.05). Target (my read of the item's "costliest material"): max-level stamp with a 0.1%+ engine gain, largest raise cost / owned material. 20261219T2339: 1 gilded, Maxo Slappo (88.2M Maple Logs vs 73.1M owned -> ~4.4M), +0.32% accuracy on Totle; stamp ranking from upgrades.json 20261219T1718 (age shown on the line).
 
 - 2026-12-20 (Thread 235): Zack approved ("Approve") full reset of card look + delivery: 5-layer template per system (behind vs stage, creators, data, steps to next tier, levers), daily cards = moves only most-behind first, one site page per system; data/optimizers stay. Queue 96 replaces 95.
+
+- 2026-12-20 T236: queue 96 step 1 design spec (docs/spec-96.md) approved whole, A: Zack "I approve everything". Account stage = most common stage group; sailing boat by boat as docks; anything that progresses goes on cards; one page per system for all 105.
