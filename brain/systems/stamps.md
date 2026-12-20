@@ -42,6 +42,20 @@ tasks:
 ```
 <!-- GOAL:END -->
 
+<!-- STAGES:START -->
+```yaml
+# T248 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above
+# Save 20261220T1548: total stamp levels 10,533 (code sum, no single data path, so not a driver); rung 1 open; rung 4 (Crystallin exalted) DONE, Multitool also exalted
+stages:
+  - {stage: "Early W6", label: "Ladle + Multitool", note: "Ladle 160 -> 180 (feeds cooking), Multitool 180 -> 210 (one of the strongest stamps)", source: "Toolbox (ladder r1); Griffy 2026-04-23 Multitool", date: "2026-11-27",
+     drivers: [{name: "Ladle Stamp level", data: "account.stamps.skills.38.level", target: 180}, {name: "Multitool Stamp level", data: "account.stamps.skills.45.level", target: 210}]}
+  - {stage: "Mid W6", label: "Total stamp levels", note: "Total 11,000 then 13,000 without spending reserved materials; 15,000 total is a bingo square", source: "Toolbox (ladder r2-r3); Griffy 2024-10-17 (15K bingo)", date: "2026-11-27",
+     drivers: []}
+  - {stage: "Late W6", label: "Exalt the strongest stamps", note: "Crystalline exalted first, Multitool an exalt candidate; more exalts come from Compass Moons", source: "Griffy", date: "2026-10-28",
+     drivers: [{name: "Crystallin exalted", data: "account.compass.exaltedStamps.misc.2"}, {name: "Multitool exalted", data: "account.compass.exaltedStamps.skills.45"}, {name: "Exalted Stamps left", data: "account.compass.remainingExaltedStamps"}]}
+```
+<!-- STAGES:END -->
+
 ## How it works (mechanics, multipliers, formulas; cite source)
 
 ## Links

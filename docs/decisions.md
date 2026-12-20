@@ -528,3 +528,4 @@ model/readynow.py builds plans/readynow.{json,html} from the latest parsed save 
 - 2026-12-20 T247: queue 96 grimoire stages block (brain/systems/grimoire.md). 3 rows: account-wide skulls (KB 28), damage + accuracy (Griffy 10-16), Grey Tome Book 90 + next unlock (AutoReview 11-28; Discord 03-08). 7 drivers read live on 20261220T1548. Stage tags my read.
 
 - 2026-12-20 T248: queue 96 death_note stages block (brain/systems/death_note.md). 3 rows: next skull/world ranks (ladder r1-r3, Toolbox 11-27), multikill + 100M last tier (Griffy 2025-11-14, undated), Eclipse 1B (Griffy 10-28). 11 drivers live on 20261220T1548. 92/104 mobs past 1B; ladder r1-r3 passed. Stage tags my read.
+- 2026-12-20 T248: queue 96 stamps stages block. 3 rows: Ladle 180 + Multitool 210 (ladder r1), totals 11K/13K (r2-r3, no driver: total is a code sum, 10,533), exalts (Griffy 10-28; Crystallin + Multitool exalted, 0 left). Stage tags my read.
