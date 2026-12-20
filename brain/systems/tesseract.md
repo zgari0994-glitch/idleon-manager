@@ -56,3 +56,20 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T257 queue 96 stages block. Stage tag per row = my read (no creator named stages; AutoReview rates The Tesseract inside the class sections, not as its own stage here); rows from the approved GOAL ladder above
+# Save 20261220T1548: 2,773 total levels; Jewel of the North Winds 1, Arcanist Damage IV 202, Eternal Stream 30, Fractal Tesseract 12/50 (all ladder unlocks open); Inviting a Plus One 86 (max 300); next unlocks Jewel of Eternal Energy at 3,700, Arcanist Damage V at 5,400; tachyons 1.74e10 total
+# FLAGS for spec review (ladder not changed): r1 passed (2,773 vs 2,000); r4 passed (2,050 / 2,350 / 2,600 / 2,750 all reached); objective stale (2,773, not 1,932); ladder has no rung past 2,750 (next unlock 3,700); r3 claim multi has no save path, left without drivers
+stages:
+  - {stage: "Mid W7", label: "2000 total levels (Jewel of the North Winds)", note: "Ladder r1", source: "data", date: "2026-11-28",
+     drivers: [{name: "Total Tesseract levels", data: "account.tesseract.totalUpgradeLevels", target: 2000}, {name: "Jewel of the North Winds level", data: "account.tesseract.upgrades[name=Jewel_of_the_North_Winds].level"}]}
+  - {stage: "Late W7", label: "Inviting a Plus One above 200 (extra mob spawn)", note: "Ladder r2; Pulse: 205-210", source: "Pulse", date: "2026-09-13",
+     drivers: [{name: "Inviting a Plus One level", data: "account.tesseract.upgrades[name=Inviting_a_Plus_One].level", target: 200}]}
+  - {stage: "Late W7", label: "2-min claims until claim multi ~50x, then the big claims", note: "Ladder r3; no save path for the claim multi", source: "Pulse", date: "2026-10-20",
+     drivers: []}
+  - {stage: "Late W7", label: "2050 (Arcanist Damage IV), 2350 (Eternal Stream), 2600, 2750 (Fractal Tesseract)", note: "Ladder r4", source: "data", date: "2026-11-28",
+     drivers: [{name: "Total Tesseract levels", data: "account.tesseract.totalUpgradeLevels", target: 2750}, {name: "Fractal Tesseract level", data: "account.tesseract.upgrades[name=Fractal_Tesseract].level"}, {name: "Eternal Stream level", data: "account.tesseract.upgrades[name=Eternal_Stream].level"}]}
+```
+<!-- STAGES:END -->
