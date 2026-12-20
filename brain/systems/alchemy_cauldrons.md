@@ -59,3 +59,19 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T259 queue 96 stages block. Stage tag per row = my read (no creator names cauldron stages; AutoReview does not rate it here); rows from the approved GOAL ladder above
+# Save 20261220T2226: no character brewing in any of the 4 cauldrons (brew speed 0 on Power, Quicc, High-IQ, Kazam); Quicc progress 697M / 716M, 0 attempts; boosts all Lv 163; liquids Water 93,623 / 93,624 (capped), others 66.8K / 78.1K, 55.9K / 68.5K, 63.2K / 64.3K; Liquidvestment 11/11
+# Bleach owned = my read from the capacity breakdown: liquid cauldron 1 is Dragonic (300%), 2-4 show 150% Bleach
+# FLAGS for spec review (ladder not changed): r1 not met and now wider (brew speed 0 on all 4 cauldrons, not just Quicc); r2 passed (Liquidvestment 11 of 11); r3 looks passed (all 4 liquid cauldrons bleached, Water Dragonic, my read); goal says liquids never capped but Water is at cap
+stages:
+  - {stage: "Late W6", label: "Quicc cauldron brew speed 0 -> brewing (697M/716M, 0 attempts)", note: "Ladder r1", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "Quicc brew speed", data: "account.alchemy.cauldrons.quicc.brewSpeed.value"}, {name: "Quicc progress", data: "account.alchemy.cauldrons.quicc.progress"}, {name: "Quicc next bubble req", data: "account.alchemy.cauldrons.quicc.req"}, {name: "Power brew speed", data: "account.alchemy.cauldrons.power.brewSpeed.value"}]}
+  - {stage: "Early W7", label: "Equinox Liquidvestment 5 -> 11", note: "Ladder r2; Zack's plan, no creator claim", source: "Zack", date: "2026-11-16",
+     drivers: [{name: "Liquidvestment level", data: "account.equinox.upgrades[name=Liquidvestment].lvl", target: 11}, {name: "Water Droplets now", data: "account.alchemy.liquids.0"}, {name: "Water Droplets cap", data: "account.alchemy.liquidCauldrons.0.maxLiquid"}]}
+  - {stage: "Mid W7", label: "Bleach cauldrons owned (Griffy S)", note: "Ladder r3; owned read from the capacity breakdown = my read", source: "Griffy", date: "2024-04-27",
+     drivers: [{name: "Liquid cauldron 1 Bleach/Dragonic %", data: "account.alchemy.liquidCauldrons.0.maxLiquidBreakdown.tree.1.children.1.children.0.value"}, {name: "Liquid cauldron 2 Bleach %", data: "account.alchemy.liquidCauldrons.1.maxLiquidBreakdown.tree.1.children.1.children.0.value"}, {name: "Liquid cauldron 3 Bleach %", data: "account.alchemy.liquidCauldrons.2.maxLiquidBreakdown.tree.1.children.1.children.0.value"}, {name: "Liquid cauldron 4 Bleach %", data: "account.alchemy.liquidCauldrons.3.maxLiquidBreakdown.tree.1.children.1.children.0.value"}]}
+```
+<!-- STAGES:END -->
