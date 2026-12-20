@@ -79,3 +79,23 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T253 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above, then the GOAL Gambit trigger and guidance claims
+# Save 20261220T1548: Explorer villager 17 (60 opals), Studies 117 (40 opals), 17 caverns unlocked; Evertree layer 13, Trench 6, Hive 15, Motherlode 11; Gambit 2.23M points, next unlock 2.88M; 0 of 12 lanterns used
+# Fountain: coin fill 1.57/s, next opal 100 (163 owned); Pulse's fill-time target (under 2 min) has no matching save field, so no target set
+# FLAGS for spec review (ladder not changed): r1 now-number stale (Explorer 17, ladder says 15); GOAL trigger "Gambit 710K" passed (2.23M)
+stages:
+  - {stage: "Mid W7", label: "Explorer 20 (caverns 16-20)", note: "Ladder r1: Explorer gets the most opals until caverns are found (Griffy 2024-11-09)", source: "Toolbox + Griffy", date: "2026-11-28",
+     drivers: [{name: "Explorer villager level", data: "account.hole.villagers.0.level", target: 20}, {name: "Caverns unlocked", data: "account.hole.unlockedCaverns"}]}
+  - {stage: "Mid W7", label: "Gambit next unlock", note: "GOAL trigger (710K, +2 bones on Deathbringer) passed; next unlock from the save", source: "Toolbox", date: "2026-11-28",
+     drivers: [{name: "Gambit points", data: "account.hole.caverns.gambit.points", target: 2883555}]}
+  - {stage: "Late W7", label: "Fountain pushed", note: "Ladder r2: study rate + Fountain EXP first, bucket a bit, treasure boost last; Pulse 2026-11-16 glvAam8Mol8 00:11:31: research EXP multiplier is very strong", source: "Pulse 2026-11-12 6sAjlzBW2sk 00:06:41", date: "2026-11-12",
+     drivers: [{name: "Fountain coin fill speed /s", data: "account.hole.caverns.theFountain.fountainBars.0.speedPerSecond"}]}
+  - {stage: "Late W7", label: "Explorer done, opals into Studies", note: "Ladder r3", source: "Griffy 2026-01-29", date: "2026-01-29",
+     drivers: [{name: "Studies opals", data: "account.hole.villagers.4.opalInvested"}, {name: "Explorer opals", data: "account.hole.villagers.0.opalInvested"}]}
+  - {stage: "Practical Max", label: "Evertree 29 + Trench layers", note: "Ladder r4: Pulse example account at Evertree 29; one character on each of Hive, Evertree, Trench (Pulse 2026-11-12 6sAjlzBW2sk 00:10:15)", source: "Pulse 2026-11-16 glvAam8Mol8 00:13:43", date: "2026-11-16",
+     drivers: [{name: "Evertree layer", data: "account.hole.caverns.evertree.layer", target: 29}, {name: "Trench layer", data: "account.hole.caverns.theBottomlessTrench.layer"}, {name: "Hive layer", data: "account.hole.caverns.theHive.layer"}]}
+```
+<!-- STAGES:END -->
