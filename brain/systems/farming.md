@@ -67,3 +67,19 @@ tasks:
 - Day Market plot method (Zack asked to remember): each upgrade costs a crop that shifts with level: crop = floor(cropId + cropIdIncrement x level) (Toolbox account.farming.market, nextUpgrades). Seed ranges: Basic 0-20, Earthy 21-45, Bulbo 46-60, Sushi 61-83, Mushie 84-106, Glassy 107-229, Medal 230-329. One locked plot per upgrade sits on its current crop; when it moves, unlock, climb one, relock. Give a plot -> target crop table.
 - Daily steps (11-14): plots (unlock any locked plot with no stockpile reason, flag plots at the top crop of their seed), land ranks from optimizer + new perk thresholds, Day Market, Crop Transfer Ticket daily, Night Market, Beanstalk foods, weekly land rank reset reminder.
 - Exotic Market not unlocked (only Day, Night, Crop Depot; fan: 4th Spelunking boss unlocks it). Skip until unlocked even though Toolbox lists it.
+
+<!-- STAGES:START -->
+```yaml
+# T250 queue 96 stages block. Stage tag per row = my read (no creator named stages; AutoReview has Farming at Mid W7 tier 8, next tier Late W7); rows from the approved GOAL ladder above
+# Save 20261220T1548: Overgrowth unlocked (1/1), 294 crops found (ladder said 208), Rank Boost 92, More Beenz 123, Stronger Vines 178, Nutritious Soil 175 (market levels, max 569)
+# Ladder r1 (OG unlock), r2 half (More Beenz 100) and r3 (Stronger Vines 170) already passed: flagged for spec review, ladder not changed. Only Rank Boost 100 is open
+# r3 target 170 = my read (ladder GAP); newest creator line puts Nutritious Soil above Stronger Vines (Griffy 2026-11-07)
+stages:
+  - {stage: "Early W7", label: "Crop discoveries to unlock OG", note: "Before Overgrowth, focus on crop discoveries (ladder r1, done: OG unlocked)", source: "Griffy 2026-10-16 yxgmoZQ59mY 00:22:14", date: "2026-10-16",
+     drivers: [{name: "Overgrowth unlocked", data: "account.farming.market.8.level", target: 1}, {name: "Crops found", data: "account.farming.cropsFound"}]}
+  - {stage: "Mid W7", label: "Rank Boost + More Beenz to 100", note: "Rank Boost = more land rank XP; production caps at 100x (ladder r2)", source: "Nocturne 2024-07-25 MgLk7zP1vh8 00:01:32", date: "2024-07-25",
+     drivers: [{name: "Rank Boost level", data: "account.farming.market.7.level", target: 100}, {name: "More Beenz level", data: "account.farming.market.6.level", target: 100}]}
+  - {stage: "Mid W7", label: "Nutritious Soil, Stronger Vines", note: "Both help, Nutritious Soil is the main focus; Stronger Vines 170 (ladder r3, target my read)", source: "Griffy 2026-11-07 __0_dvPFI_E 00:17:48", date: "2026-11-07",
+     drivers: [{name: "Nutritious Soil level", data: "account.farming.market.2.level"}, {name: "Stronger Vines level", data: "account.farming.market.1.level", target: 170}]}
+```
+<!-- STAGES:END -->
