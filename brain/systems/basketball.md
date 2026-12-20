@@ -54,3 +54,17 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T259 queue 96 stages block. Stage tag per row = my read (no creator covers Swishy Hoops; AutoReview does not rate it here); rows from the approved GOAL ladder above
+# Save 20261220T2226: high score 26, 380 total points; upgrades Damage Lv 105 (next 10), Coins Lv 105 (next 423), Class EXP Lv 20 (next 3), Skill Efficiency Lv 150 (next 3,005); all 4 unlocked
+# Spendable points not in the parser (only total points)
+# FLAGS for spec review (ladder not changed): r1 passed and its level list stale (80/100/20/117, now 105/105/20/150); r2 my read: Class EXP still Lv 20 at cost 3 since 11-28 while the others moved, so it may be capped (my read), and Damage cost is now 10 not 8; objective stale (317 total points, now 380); no creator coverage
+stages:
+  - {stage: "Early W6", label: "All 4 upgrades unlocked (done: 80/100/20/117)", note: "Ladder r1", source: "Toolbox (parser)", date: "2026-11-28",
+     drivers: [{name: "Skill Efficiency unlocked (last unlock, 200 pts)", data: "account.highscores.minigameHighscores[name=hoops].upgrades.3.unlocked", target: true}, {name: "Total hoops points", data: "account.highscores.minigameHighscores[name=hoops].totalPoints"}, {name: "Hoops high score", data: "account.highscores.minigameHighscores[name=hoops].score"}]}
+  - {stage: "Mid W6", label: "my read: cheapest-gain first: Class EXP (cost 3), Damage (8), then Coins (403), Skill Eff (2,345)", note: "Ladder r2, my read, no creator order", source: "my_read", date: "2026-11-28",
+     drivers: [{name: "Class EXP level", data: "account.highscores.minigameHighscores[name=hoops].upgrades.2.level"}, {name: "Damage level", data: "account.highscores.minigameHighscores[name=hoops].upgrades.0.level"}, {name: "Coins level", data: "account.highscores.minigameHighscores[name=hoops].upgrades.1.level"}, {name: "Skill Efficiency level", data: "account.highscores.minigameHighscores[name=hoops].upgrades.3.level"}]}
+```
+<!-- STAGES:END -->
