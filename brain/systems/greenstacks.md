@@ -55,3 +55,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T261 queue 96 stages block. Stage tag per row = my read (no creator names greenstack stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: 229 greenstacks (looty.greenStackedCount) of 472 stackable items
+# FLAGS for spec review (ladder not changed): r1 passed (229 of 200); objective stale (182); now_path storage.greenStacks|len differs from the parser's looty.greenStackedCount (both 229 here)
+stages:
+  - {stage: "Late W6", label: "200 greenstacks", note: "Ladder r1", source: "AutoReview", date: "2026-11-28",
+     drivers: [{name: "Greenstacks", data: "account.looty.greenStackedCount", target: 200}]}
+  - {stage: "Early W7", label: "250 greenstacks (Griffy bingo square 230+)", note: "Ladder r2", source: "Griffy", date: "2024-10-17",
+     drivers: [{name: "Greenstacks", data: "account.looty.greenStackedCount", target: 250}]}
+  - {stage: "Late W7", label: "400 greenstacks", note: "Ladder r3", source: "Pulse", date: "2026-11-16",
+     drivers: [{name: "Greenstacks", data: "account.looty.greenStackedCount", target: 400}, {name: "Greenstackable items", data: "account.looty.greenstackableCount"}]}
+```
+<!-- STAGES:END -->
