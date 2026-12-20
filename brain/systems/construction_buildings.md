@@ -55,3 +55,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T259 queue 96 stages block. Stage tag per row = my read (no creator names building stages; AutoReview does not rate it here); rows from the approved GOAL ladder above
+# Save 20261220T2226: Talent Book Library 201, Death Note 51 (its max), Trapper Drone 45, Voidinator 77, shrine buildings Undead/Clover/Crescent/Summereading/Primordial 210, Pantheon 230, Woodular 254, Isaccian 246, Crystal 268
+# FLAGS for spec review (ladder not changed): r1 passed (Library 201); r2 Death Note done (51 = its max), Trapper Drone 45 of 50; r3 shrines passed (all 210+), Voidinator 77 of 240; objective stale (Library 132)
+stages:
+  - {stage: "Mid W6", label: "Talent Book Library 132 -> 201 (checkout speed)", note: "Ladder r1", source: "Griffy", date: "2026-10-28",
+     drivers: [{name: "Talent Book Library level", data: "account.towers.data[name=Talent_Book_Library].level", target: 201}]}
+  - {stage: "Late W6", label: "Death Note building while cheap; Trapper Drone 27 -> 50", note: "Ladder r2", source: "Griffy", date: "2026-11-07",
+     drivers: [{name: "Death Note building level", data: "account.towers.data[name=Death_Note].level"}, {name: "Death Note building max", data: "account.towers.data[name=Death_Note].maxLevel"}, {name: "Trapper Drone level", data: "account.towers.data[name=Trapper_Drone].level", target: 50}]}
+  - {stage: "Early W7", label: "Shrines to 200 (Undead 72, Clover 100, Crescent 102, Pantheon 100, Summereading 100); Voidinator 67 -> 240", note: "Ladder r3", source: "AutoReview", date: "2026-11-28",
+     drivers: [{name: "Undead Shrine building level", data: "account.towers.data[name=Undead_Shrine].level", target: 200}, {name: "Clover Shrine building level", data: "account.towers.data[name=Clover_Shrine].level", target: 200}, {name: "Crescent Shrine building level", data: "account.towers.data[name=Crescent_Shrine].level", target: 200}, {name: "Pantheon Shrine building level", data: "account.towers.data[name=Pantheon_Shrine].level", target: 200}, {name: "Summereading Shrine building level", data: "account.towers.data[name=Summereading_Shrine].level", target: 200}, {name: "Voidinator level", data: "account.towers.data[name=Voidinator].level", target: 240}]}
+```
+<!-- STAGES:END -->
