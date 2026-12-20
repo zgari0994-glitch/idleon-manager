@@ -56,3 +56,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T253 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above
+# Save 20261220T1548: Coral Restoration 2/2 (+60% daily coral), 4 corals unlocked, 978 coral owned, reef day gains 205.6, Divinity PTS 449.4B
+# FLAGS for spec review (ladder not changed): r1 passed (Coral Restoration maxed 2/2); r2 looks passed (ladder saw 3 corals unlocked, save shows 4, my read); objective now-numbers stale (978 coral, not 336)
+stages:
+  - {stage: "Late W6", label: "Coral Restoration Legend Talent point (mid priority)", note: "Ladder r1; Pulse C tier, older Griffy said must", source: "Pulse 2026-09-25 (older Griffy 2025-11-10 GIs09k2bhkY 00:12:52)", date: "2026-09-25",
+     drivers: [{name: "Coral Restoration level", data: "account.legendTalents.talents.19.level", target: 2}]}
+  - {stage: "Mid W7", label: "Rescue the new Lil' Fishy", note: "Ladder r2: new reef fish are on the new map 15 away from World 7 town; no target set (ladder gives no count)", source: "Pulse 2026-10-16 NEQ-qRLEfC4 00:01:32", date: "2026-10-16",
+     drivers: [{name: "Corals unlocked", data: "account.coralReef.unlockedCorals"}]}
+  - {stage: "Late W7", label: "Stack Divinity PTS ahead of Divinity ballot weeks", note: "Ladder r3 (W2 ballot); no target in the ladder", source: "Pulse 2026-10-16 R2Tm1pY_1Ls 00:16:51", date: "2026-10-16",
+     drivers: [{name: "Divinity PTS", data: "account.divinity.divinityPoints"}, {name: "Coral owned", data: "account.coralReef.ownedCorals"}]}
+```
+<!-- STAGES:END -->
