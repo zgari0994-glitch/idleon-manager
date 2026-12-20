@@ -57,3 +57,19 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T253 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above
+# Save 20261220T1548: total build rate 81.9T, players build rate 5.77T, player con EXP rate 2.85T, flaggy 7.61T; spareCogs holds 30 real cogs (cog_plan.json spares 30)
+# r1 has no driver: the save has no count field for real spare cogs (spareCogs mixes empty slots and shelf characters); r2 gain lives in snapshots/<save>/cog_plan.json, not the save
+# FLAGS for spec review (ladder not changed): r1 doesn't match the save (30 real spares now, ladder says 2 after the 2026-11-28 scrap); r3 "6.62T" doesn't match the save (total 81.9T, players 5.77T), no target set
+stages:
+  - {stage: "Early W6", label: "Scrap spare cogs the board doesn't use", note: "Ladder r1; Griffy rates cog inventory F, just scrap cogs (OLD video). No save count for real spares", source: "Griffy 2024-04-27 25bteJumfjg 00:08:43", date: "2024-04-27",
+     drivers: []}
+  - {stage: "Late W6", label: "Board at Toolbox optimizer's best every week", note: "Ladder r2: best plan under +1%. The gain is in cog_plan.json; these are the totals it moves", source: "Toolbox 2026-11-28", date: "2026-11-28",
+     drivers: [{name: "Total build rate", data: "account.construction.totalBuildRate"}, {name: "Player con EXP rate", data: "account.construction.totalPlayerExpRate"}]}
+  - {stage: "Early W7", label: "Build rate up to the next building tier need", note: "Ladder r3 (my read); tier need comes from buildings.py, no number in the ladder that matches the save", source: "my read (approved ladder)", date: "2026-11-28",
+     drivers: [{name: "Players build rate", data: "account.construction.playersBuildRate"}]}
+```
+<!-- STAGES:END -->
