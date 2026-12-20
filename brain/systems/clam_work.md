@@ -60,3 +60,21 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T253 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above (r1 order = my read, approved), then guidance claims
+# Save 20261220T1548: worker class 4 (promotion 1B pearls, 8.3% chance), 9 pearls owned, all 9 first-page upgrades at 0; Scurge level 0 (10 of 50 EXP), all Scurge upgrades 0, only Reckoning open
+# Pollen Faction (ladder r2 long-term top) is not in the parsed Scurge list, so no driver for it
+# FLAGS for spec review (ladder not changed): r1 doesn't match the save (Multi-Scalping 0, not 23; 9 pearls vs 331K; first page looks reset after promotions to class 4, my read); objective now-numbers stale (class 4, not 2; Scurge 0, not 1)
+stages:
+  - {stage: "Early W7", label: "Multi-Scalping 23, then Frugality", note: "Ladder r1 (order my read; no creator first-page order)", source: "my read (approved ladder)", date: "2026-11-28",
+     drivers: [{name: "Multi-Scalping level", data: "account.clamWork.upgrades.3.level", target: 23}, {name: "Frugality level", data: "account.clamWork.upgrades.4.level"}]}
+  - {stage: "Mid W7", label: "Scurge 100 on Reckoning", note: "Ladder r2: most green pearls into Reckoning, Self Affliction as high as still one-shots, 1 in Cost Dissolving; hold Pearl Infection until about 100 (50 if drop rate is low)", source: "Pulse 2026-10-16 wL0qRyP7GGU 00:15:53", date: "2026-10-16",
+     drivers: [{name: "Scurge level", data: "account.clamWork.scurge.level", target: 100}, {name: "Reckoning level", data: "account.clamWork.scurge.upgrades.0.level"}]}
+  - {stage: "Late W7", label: "Even Better, most currency into it", note: "Ladder r2: Reckoning + Even Better together once Even Better opens (Scurge 50)", source: "Pulse 2026-10-19 DiimMepKdIs 00:13:37", date: "2026-10-19",
+     drivers: [{name: "Even Better unlocked", data: "account.clamWork.scurge.upgrades.4.unlocked", target: true}, {name: "Even Better level", data: "account.clamWork.scurge.upgrades.4.level"}]}
+  - {stage: "Late W7", label: "Worker class 9 (Menagerie boost), then 10", note: "Ladder r3; 11-12 slower, 12 is the hidden top (Pulse 2026-10-19 DiimMepKdIs 00:12:49)", source: "Pulse 2026-11-12 6sAjlzBW2sk 00:18:38", date: "2026-11-12",
+     drivers: [{name: "Worker class", data: "account.clamWork.workerClass", target: 9}]}
+```
+<!-- STAGES:END -->
