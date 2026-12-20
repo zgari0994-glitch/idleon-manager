@@ -2,7 +2,7 @@
 Main goal: Spelunking (its next 4 caves unlock things other systems are waiting on (Teal Summoning, +30 meal levels, Ethereal Sigils))
 Active goals: sailing_boats_400_600
 - goal sailing_boats_400_600: 2 sailing lines first (2 moved up); efficiency gap: 3 higher-ranked lines pushed back, biggest Ticles: Glimbo: trade Char Coral for Monster Tax x15 (need 0); % cost not computed (target is not an optimizer input)
-Not read yet (adapters to build): statengine (on demand), killroy (run results shape unseen), cooking yellow points (goal pick = Zack), spec 2 Super Talents where-to-spend, spec 20 wish ranking, spec 21 Slab shortest grinds, spec 22 land rank reset compare + bean trade lose/get/buy-after, spec 25 Beanstalk drop maps, spec 45 card parks, spec 47 Storage sources, spec 51 new cogs, spec 8/15/39 earnable list + golden vine
+Not read yet (adapters to build): statengine (on demand), killroy (run results shape unseen), cooking yellow points (goal pick = Zack), ribbons (upgrade engine: lands with the next daily optimizer run), spec 2 Super Talents where-to-spend, spec 20 wish ranking, spec 21 Slab shortest grinds, spec 22 land rank reset compare + bean trade lose/get/buy-after, spec 25 Beanstalk drop maps, spec 45 card parks, spec 47 Storage sources, spec 51 new cogs, spec 8/15/39 earnable list + golden vine
 
 ## Main-goal chain: Spelunking
 - how: All characters on the final cavern (after the Pit of Pages fix) [Pulse 2026-11-01 7EkdEAkWYng 00:05:39]
@@ -95,6 +95,7 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
     - Golden Cake (Drop Rate): 100K + 1M = 1.1M
     - Golden Saltwater Taffy (Spelunking EXP): 100K + 1M = 1.1M
     - Golden Sugar Cookie (Drop Rate): 10K + 100K + 1M = 1.11M
+- T3 Ribbons: put today's shelf ribbons on Yumi Peachring (19 -> 20) (daily ribbon check; top pick (Griffy 2026-08-03 ypb7kpQov30 08:21, to T20). Full order on the meals page) [boosts cooking: shelf ribbons on Yumi Peachring (T20), then cauliflower T8-9]
 - T3 Armor Smithy: finish the Prehistoric set (reminder: 2.00x EXP Gain in all World 7 Skills)
 - T3 Cogs: rearrange the board for construction EXP (33 moves) (+32% construction EXP, build speed drops 52%)
 - T3 Coral Reef: next Dancing Coral is +3% Research EXP (1.01K of 2.97K Neon Coral)
@@ -110,7 +111,7 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
     - Palette luck is 36x. Sources still at 0: Gamer Luck, Lucky Snail, Exotic shop, Arcade
 - T3 Jar: make 1 more Master Rupie (to 1) (corgan next-tier pick, ~1 min on all slots, bonus 0 -> 5)
 - T3 Jelly: save for Another Unlock (56B bloodcells) (corgan step 1; 6.69B free now, ~5.7 days of his projected wait; boss 21 clear ~7 days out)
-- T3 Rift 67: DEFEAT ALL MOBS BEFORE THEY RESPAWN ON 3 CHARACTERS. YOU'VE DONE { SO FAR... (progress 0)
+- T3 Rift 67: Defeat all mobs before they respawn on 3 characters. (0 of 3 characters done)
 - T3 Sushi: buy these for bucks per hour (32% more bucks an hour, each pays itself back within 2 days)
     - 1. Customer Surcharge I 221 -> 265
     - 2. Customer Surcharge II 157 -> 192
@@ -158,6 +159,7 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
 
 ## Cat
 - T2 Emperor: 4 of 11 fights banked () [feeds compass: Emperor dust bonus]
+- T2 Prisma: make Warriors Rule prismatic (tops 21 stats in corgan's calc: +244% Mining efficiency, +226% coins, +216% damage; 55 fragments = 5 Prisma)
 - T2 Super Talents: you have 2 points to spend (Griffy/Pulse picks, in their order: preset 1 (skilling): Skill Wiz; preset 2 (fighting): Arcane Crystals)
 - T3 Lab: 2 jewels not owned yet (target list with what each needs; not scored (no jewel gain adapter))
     - Pure Opal Rhombol (Bolsters 'Depot Studies PhD'): needs 5K Tottoise (have 8.33K), 100M Bill Jack Pep, 10K Lullaby Airway spice

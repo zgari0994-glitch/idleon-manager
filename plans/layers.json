@@ -2,7 +2,7 @@
  "snapshot": "20261220T1548",
  "account_stage": "Late W7",
  "n": 107,
- "creator_gaps": 101,
+ "creator_gaps": 71,
  "unmatched_action_systems": {},
  "systems": [
   {
@@ -266,10 +266,45 @@
      "text": "Alchemy: 89 particle bubble upgrades left today",
      "why": "unused ones are lost at the daily reset; put them on Dollar Of Agility (+0.17% coins on Ticles, ~449 particles a level); Fmj (+0.14% defence on Zemo, ~1.23K particles a level)",
      "gain_rank": 0
+    },
+    {
+     "who": "Cat",
+     "text": "Prisma: make Warriors Rule prismatic",
+     "why": "tops 21 stats in corgan's calc: +244% Mining efficiency, +226% coins, +216% damage; 55 fragments = 5 Prisma",
+     "gain_rank": 0
     }
    ],
    "dropped_non_moves": [],
-   "consider": []
+   "consider": [
+    {
+     "kind": "ranked list",
+     "text": "Prisma: 55 fragments = 5 Prisma (10 each); calc run on save 2026-12-20. Used Prismas can't be refunded (DigitalTQ, fan site)"
+    },
+    {
+     "kind": "ranked list",
+     "text": "Prisma #1: Warriors Rule, tops 21 stats: +244% Mining efficiency, +226% coins, +216% damage"
+    },
+    {
+     "kind": "ranked list",
+     "text": "Prisma #2: Endgame Eff II, tops 2 stats: +17.5% Catching efficiency, +8.75% Trapping efficiency"
+    },
+    {
+     "kind": "ranked list",
+     "text": "Prisma #3: Stable Jenius, tops 2 stats: +1.35% Laboratory EXP, +1.06% Laboratory efficiency"
+    },
+    {
+     "kind": "ranked list",
+     "text": "Prisma #4: Spapunkie, tops 1 stats: +50.5% Spelunking efficiency"
+    },
+    {
+     "kind": "ranked list",
+     "text": "Prisma #5: Le Brain Tools, tops 1 stats: +24.1% Worship efficiency"
+    },
+    {
+     "kind": "ranked list",
+     "text": "Prisma, not scored by the calc: Dust / Bones / Tachyon multi bubbles (Pulse 2025-09-09: '100% worth a prisma')"
+    }
+   ]
   },
   {
    "key": "grimoire",
@@ -940,12 +975,146 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W7",
+     "label": "Every owned food at 10K",
+     "note": "Stack golden food on the active farmer and deposit at 10K: the bonus goes account-wide. Only Golden Sugar Cookie is short",
+     "source": "Griffy 2026-11-07 __0_dvPFI_E 00:20:30",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Golden Sugar Cookie tier",
+       "data": "account.sneaking.beanstalkData.16",
+       "target": 1
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Griffy's 5 to 100K",
+     "note": "Ham, Cheese, Grilled Cheese, Hampter Gummy Candy, Dumplings to 100K (ladder r2; already past it, all at 1M)",
+     "source": "Griffy 2026-04-23 kD7KZ5zX6Ss 00:54:36",
+     "date": "2026-04-23",
+     "drivers": [
+      {
+       "name": "Golden Ham tier",
+       "data": "account.sneaking.beanstalkData.6",
+       "target": 2
+      },
+      {
+       "name": "Golden Cheese tier",
+       "data": "account.sneaking.beanstalkData.9",
+       "target": 2
+      },
+      {
+       "name": "Golden Grilled Cheese Nomwich tier",
+       "data": "account.sneaking.beanstalkData.10",
+       "target": 2
+      },
+      {
+       "name": "Golden Hampter Gummy Candy tier",
+       "data": "account.sneaking.beanstalkData.11",
+       "target": 2
+      },
+      {
+       "name": "Golden Dumpling tier",
+       "data": "account.sneaking.beanstalkData.13",
+       "target": 2
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Every food to 100K, then 1M",
+     "note": "Tiers go 10K -> 100K -> 1M for every golden food. Open: Peanut (mining), Bread (coins), Cake (drop rate), Saltwater Taffy (spelunking EXP)",
+     "source": "Griffy 2026-11-07 __0_dvPFI_E 00:20:46",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Golden Peanut tier",
+       "data": "account.sneaking.beanstalkData.0",
+       "target": 3
+      },
+      {
+       "name": "Golden Bread tier",
+       "data": "account.sneaking.beanstalkData.7",
+       "target": 3
+      },
+      {
+       "name": "Golden Cake tier",
+       "data": "account.sneaking.beanstalkData.14",
+       "target": 3
+      },
+      {
+       "name": "Golden Saltwater Taffy tier",
+       "data": "account.sneaking.beanstalkData.15",
+       "target": 3
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Golden Sugar Cookie tier",
+     "now": 0,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Golden Ham tier",
+     "now": 3,
+     "target": 2,
+     "note": null
+    },
+    {
+     "driver": "Golden Cheese tier",
+     "now": 3,
+     "target": 2,
+     "note": null
+    },
+    {
+     "driver": "Golden Grilled Cheese Nomwich tier",
+     "now": 3,
+     "target": 2,
+     "note": null
+    },
+    {
+     "driver": "Golden Hampter Gummy Candy tier",
+     "now": 3,
+     "target": 2,
+     "note": null
+    },
+    {
+     "driver": "Golden Dumpling tier",
+     "now": 3,
+     "target": 2,
+     "note": null
+    },
+    {
+     "driver": "Golden Peanut tier",
+     "now": 1,
+     "target": 3,
+     "note": null
+    },
+    {
+     "driver": "Golden Bread tier",
+     "now": 1,
+     "target": 3,
+     "note": null
+    },
+    {
+     "driver": "Golden Cake tier",
+     "now": 1,
+     "target": 3,
+     "note": null
+    },
+    {
+     "driver": "Golden Saltwater Taffy tier",
+     "now": 1,
+     "target": 3,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Global",
@@ -1003,12 +1172,126 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W7",
+     "label": "Faster-shiny pets to Lv 24-25",
+     "note": "Faster-shiny-rate shinies to about Lv 24-25 on every critter, then level critter by critter (ladder r1). Past 20 needs shiny over-levels",
+     "source": "Pulse 2026-10-31 _wJJ9siUFLk 00:02:32",
+     "date": "2026-10-31",
+     "drivers": [
+      {
+       "name": "Max shiny level",
+       "data": "account.breeding.maxShinyLevel",
+       "target": 24
+      },
+      {
+       "name": "Shiny over-levels",
+       "data": "account.breeding.shinyOverLevels"
+      },
+      {
+       "name": "Faster Shiny Lv Up %",
+       "data": "account.breeding.passivesTotals.+{%_Faster_Shiny_Mob_Lv_Up_Rate"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Meal-bonus shinies",
+     "note": "After faster shinies: meal-bonus shinies (meals = strongest shiny bonus; drop rate shinies negligible)",
+     "source": "Pulse 2026-10-19 DiimMepKdIs 00:20:01",
+     "date": "2026-10-19",
+     "drivers": [
+      {
+       "name": "Meal bonus % from shinies",
+       "data": "account.breeding.passivesTotals.+{%_Bonuses_from_All_Meals"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Shinies for Infinite Star Signs",
+     "note": "Get more Infinite Star Signs from shiny pets (ladder r4)",
+     "source": "Griffy 2026-10-16 yxgmoZQ59mY 01:04:18",
+     "date": "2026-10-16",
+     "drivers": [
+      {
+       "name": "Infinite Star Signs from shinies",
+       "data": "account.breeding.passivesTotals.+{_Infinite_Star_Signs"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Crucible to round 250",
+     "note": "Run Crucible 0 -> 250 once (max bonuses, about 3 min). Gated by Luminous Menagerie (Ticles); cheese team in GOAL method",
+     "source": "Pulse 2026-10-19 DiimMepKdIs",
+     "date": "2026-10-19",
+     "drivers": [
+      {
+       "name": "Crucible round",
+       "data": "account.breeding.maxCrucibleLevel",
+       "target": 250
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Fleeters + Pet Arena",
+     "note": "Replace weak Fleeters and keep pushing Pet Arena (ladder r5)",
+     "source": "Griffy 2026-10-16 yxgmoZQ59mY 00:19:06",
+     "date": "2026-10-16",
+     "drivers": [
+      {
+       "name": "Max Pet Arena round",
+       "data": "account.breeding.maxArenaLevel"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Max shiny level",
+     "now": 20,
+     "target": 24,
+     "note": null
+    },
+    {
+     "driver": "Shiny over-levels",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Faster Shiny Lv Up %",
+     "now": 177,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Meal bonus % from shinies",
+     "now": 10,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Infinite Star Signs from shinies",
+     "now": 78,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Crucible round",
+     "now": 0,
+     "target": 250,
+     "note": null
+    },
+    {
+     "driver": "Max Pet Arena round",
+     "now": 247,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Tacular",
@@ -1060,12 +1343,69 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W7",
+     "label": "Refinery Speed line to 100",
+     "note": "Explosive Salts Refinery Speed line to max 100 (ladder r1). Buy only when salts aren't reserved for Refinery",
+     "source": "Toolbox",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Refinery Speed line level",
+       "data": "account.saltLick.2.level",
+       "target": 100
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Cooking Mastery line to 100",
+     "note": "Nullo Salt Cooking Mastery EXP line to max 100 (ladder r2)",
+     "source": "Toolbox",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Cooking Mastery line level",
+       "data": "account.saltLick.10.level",
+       "target": 100
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Damage line to 250",
+     "note": "Purple Salt Total Damage line to 250 (25% total damage at 250, costs a lot of salt) (ladder r3)",
+     "source": "Griffy 2022-07-21 KUN1a7SnUyQ 00:08:11",
+     "date": "2022-07-21",
+     "drivers": [
+      {
+       "name": "Total Damage line level",
+       "data": "account.saltLick.9.level",
+       "target": 250
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Refinery Speed line level",
+     "now": 80,
+     "target": 100,
+     "note": null
+    },
+    {
+     "driver": "Cooking Mastery line level",
+     "now": 37,
+     "target": 100,
+     "note": null
+    },
+    {
+     "driver": "Total Damage line level",
+     "now": 205,
+     "target": 250,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
    "consider": []
@@ -1092,12 +1432,118 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Mid W7",
+     "label": "Every meal to 111",
+     "note": "Kitchens on the cheapest next meal levels, No Meal Left Behind lifts the lowest meal +1 a day you play (ladder r1). 6 meals left, all Spelunking-era meals",
+     "source": "Toolbox",
+     "date": "2026-11-30",
+     "drivers": [
+      {
+       "name": "Woahtermelon level",
+       "data": "account.cooking.meals.68.level",
+       "target": 111
+      },
+      {
+       "name": "Cookies level",
+       "data": "account.cooking.meals.69.level",
+       "target": 111
+      },
+      {
+       "name": "Singing Seed level",
+       "data": "account.cooking.meals.70.level",
+       "target": 111
+      },
+      {
+       "name": "Tasty Treat level",
+       "data": "account.cooking.meals.71.level",
+       "target": 111
+      },
+      {
+       "name": "Giga Chip level",
+       "data": "account.cooking.meals.72.level",
+       "target": 111
+      },
+      {
+       "name": "Divorce Cake level",
+       "data": "account.cooking.meals.73.level",
+       "target": 111
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "All 74 meals at 150",
+     "note": "No Meal Left Behind cap is 150; past 111 only NMLB moves meals at current speed (ladder r2)",
+     "source": "Pulse 2026-10-16 NEQ-qRLEfC4 00:05:39",
+     "date": "2026-10-16"
+    },
+    {
+     "stage": "Late W7",
+     "label": "Plate cap to 180",
+     "note": "Causticolumn +70, Lore ch6 +30, Supreme Head Chef +20, Papa Blob +10, Geustloaf +10, Menagerie 21 +10 (ladder r3)",
+     "source": "wiki",
+     "date": "2026-11-30",
+     "drivers": [
+      {
+       "name": "Max meal level (plate cap)",
+       "data": "account.cooking.mealMaxLevel",
+       "target": 180
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "All 74 meals at 180",
+     "note": "Cooking speed + Blue Jellyfish ladles once that map is reached (ladder r4)",
+     "source": "Toolbox",
+     "date": "2026-11-30"
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Woahtermelon level",
+     "now": 107,
+     "target": 111,
+     "note": null
+    },
+    {
+     "driver": "Cookies level",
+     "now": 103,
+     "target": 111,
+     "note": null
+    },
+    {
+     "driver": "Singing Seed level",
+     "now": 98,
+     "target": 111,
+     "note": null
+    },
+    {
+     "driver": "Tasty Treat level",
+     "now": 96,
+     "target": 111,
+     "note": null
+    },
+    {
+     "driver": "Giga Chip level",
+     "now": 94,
+     "target": 111,
+     "note": null
+    },
+    {
+     "driver": "Divorce Cake level",
+     "now": 97,
+     "target": 111,
+     "note": null
+    },
+    {
+     "driver": "Max meal level (plate cap)",
+     "now": 150,
+     "target": 180,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Global",
@@ -1131,15 +1577,100 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Mid W7",
+     "label": "Yumi Peachring ribbon to T20",
+     "note": "Combine shelf ribbons and put them on Yumi Peachring first, to T20 (ladder r1)",
+     "source": "Griffy 2026-08-03 ypb7kpQov30 08:21",
+     "date": "2026-08-03",
+     "ribbons": [
+      {
+       "meal": "Yumi Peachring",
+       "target": 20
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Cauliflower, then Cannoli + Giga Chip",
+     "note": "Cauliflower ribbon T8-9 (attack speed), then Cannoli (worship points) and Giga Chip (research EXP) (ladder r2)",
+     "source": "Griffy 2026-10-16 yxgmoZQ59mY 57:11",
+     "date": "2026-10-16",
+     "ribbons": [
+      {
+       "meal": "Cauliflower",
+       "target": 9
+      },
+      {
+       "meal": "Cannoli"
+      },
+      {
+       "meal": "Giga Chip"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Speed meals",
+     "note": "Then ribbons on the speed meals, Egg and Turkey (ladder r3, my read: no creator source)",
+     "source": "my read",
+     "date": "2026-11-28",
+     "ribbons": [
+      {
+       "meal": "Egg"
+      },
+      {
+       "meal": "Turkey of Thank"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "74 meals at 150",
+     "note": "Every meal to 150 (ladder r4)",
+     "source": "Toolbox",
+     "date": "2026-11-27"
+    },
+    {
+     "stage": "Late W7",
+     "label": "74 meals at 180",
+     "note": "Every meal to 180 (ladder r5)",
+     "source": "Toolbox",
+     "date": "2026-11-27"
     }
    ],
-   "creator_gap": true,
+   "creator_gap": false,
    "data": [],
-   "steps": [],
+   "steps": [
+    {
+     "who": "Global",
+     "text": "Ribbons: put today's shelf ribbons on Yumi Peachring (19 -> 20)",
+     "why": "daily ribbon check; top pick (Griffy 2026-08-03 ypb7kpQov30 08:21, to T20). Full order on the meals page",
+     "gain_rank": 0
+    }
+   ],
    "dropped_non_moves": [],
-   "consider": []
+   "consider": [
+    {
+     "kind": "ranked list",
+     "text": "Ribbon #1: Yumi Peachring (now T19), creator pick: Griffy 2026-08-03 ypb7kpQov30 08:21, to T20"
+    },
+    {
+     "kind": "ranked list",
+     "text": "Ribbon #2: Cannoli (now T9), creator pick: Griffy 2026-10-16 yxgmoZQ59mY 57:11"
+    },
+    {
+     "kind": "ranked list",
+     "text": "Ribbon #3: Giga Chip (now T11), creator pick: Griffy 2026-10-16 yxgmoZQ59mY 57:11"
+    },
+    {
+     "kind": "ranked list",
+     "text": "Ribbon #4: Egg (now T12), creator pick: my read"
+    },
+    {
+     "kind": "ranked list",
+     "text": "Ribbon #5: Turkey of Thank (now T12), creator pick: my read"
+    }
+   ]
   },
   {
    "key": "alchemy_vials",
@@ -1163,12 +1694,89 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Mid W7",
+     "label": "Every vial to level 4",
+     "note": "Raise every unlocked vial to level 4 (ladder r1: 83 at 4+). 2 left below 4",
+     "source": "Griffy 2026-03-27 0qlwJ8Qm-4w 00:34:25",
+     "date": "2026-03-27",
+     "drivers": [
+      {
+       "name": "Pickle Jar level",
+       "data": "account.alchemy.vials.20.level",
+       "target": 4
+      },
+      {
+       "name": "Canteen Read level",
+       "data": "account.alchemy.vials.85.level",
+       "target": 4
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Unlock every vial",
+     "note": "Unlock by dropping the vial's item in the cauldron, once (ladder r2: 86). 3 locked",
+     "source": "Griffy 2025-11-02 Sn28VbELcLw 01:04:42",
+     "date": "2025-11-02",
+     "drivers": [
+      {
+       "name": "Ball Pickle Jar level",
+       "data": "account.alchemy.vials.41.level",
+       "target": 1
+      },
+      {
+       "name": "Shipinabottle level",
+       "data": "account.alchemy.vials.84.level",
+       "target": 1
+      },
+      {
+       "name": "Spiked Drink level",
+       "data": "account.alchemy.vials.86.level",
+       "target": 1
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Max vials 60 -> 65",
+     "note": "Each maxed vial adds vial mastery (+2% to all vials) (ladder r3; step counts my read)",
+     "source": "Nocturne 2023-08-20 0WwgOEjn99s 00:24:06",
+     "date": "2023-08-20"
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Pickle Jar level",
+     "now": 1,
+     "target": 4,
+     "note": null
+    },
+    {
+     "driver": "Canteen Read level",
+     "now": 2,
+     "target": 4,
+     "note": null
+    },
+    {
+     "driver": "Ball Pickle Jar level",
+     "now": 0,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Shipinabottle level",
+     "now": 0,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Spiked Drink level",
+     "now": 0,
+     "target": 1,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
    "consider": []
@@ -1195,12 +1803,100 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W7",
+     "label": "Lustre set bonus",
+     "note": "Get the Lustre set bonus (+75% total damage) even if Lustre isn't worn (ladder r1, done)",
+     "source": "Griffy 2026-11-07",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Lustre Set unlocked",
+       "data": "account.armorSmithy.sets.9.unlocked",
+       "target": true
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Prehistoric Set",
+     "note": "Prehistoric Set: 2x EXP in all W7 skills, needs 6 tools + 1 weapon of the set (ladder r2). Griffy's order puts it after Emperor",
+     "source": "Griffy 2026-10-28 C2oiRVIpmq8 01:04:18",
+     "date": "2026-10-28",
+     "drivers": [
+      {
+       "name": "Prehistoric Set unlocked",
+       "data": "account.armorSmithy.sets.18.unlocked",
+       "target": true
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Emperor Set",
+     "note": "Emperor Set: ribbons and exalted stamps give 1.20x more (ladder r3, done)",
+     "source": "Pulse 2026-10-16 R2Tm1pY_1Ls 00:05:05",
+     "date": "2026-10-16",
+     "drivers": [
+      {
+       "name": "Emperor Set unlocked",
+       "data": "account.armorSmithy.sets.17.unlocked",
+       "target": true
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "All 19 sets",
+     "note": "Secret Set (1.25x gold food) and Godshard Set (summoning winners) to finish 19/19; set bonuses running asap (ladder r4, both done; Secret/Godshard priority my read)",
+     "source": "Griffy 2026-11-07 __0_dvPFI_E 00:09:39",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Secret Set unlocked",
+       "data": "account.armorSmithy.sets.12.unlocked",
+       "target": true
+      },
+      {
+       "name": "Godshard Set unlocked",
+       "data": "account.armorSmithy.sets.16.unlocked",
+       "target": true
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Lustre Set unlocked",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Prehistoric Set unlocked",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Emperor Set unlocked",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Secret Set unlocked",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Godshard Set unlocked",
+     "now": true,
+     "target": true,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Global",
@@ -1234,12 +1930,100 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W7",
+     "label": "Crop discoveries to unlock OG",
+     "note": "Before Overgrowth, focus on crop discoveries (ladder r1, done: OG unlocked)",
+     "source": "Griffy 2026-10-16 yxgmoZQ59mY 00:22:14",
+     "date": "2026-10-16",
+     "drivers": [
+      {
+       "name": "Overgrowth unlocked",
+       "data": "account.farming.market.8.level",
+       "target": 1
+      },
+      {
+       "name": "Crops found",
+       "data": "account.farming.cropsFound"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Rank Boost + More Beenz to 100",
+     "note": "Rank Boost = more land rank XP; production caps at 100x (ladder r2)",
+     "source": "Nocturne 2024-07-25 MgLk7zP1vh8 00:01:32",
+     "date": "2024-07-25",
+     "drivers": [
+      {
+       "name": "Rank Boost level",
+       "data": "account.farming.market.7.level",
+       "target": 100
+      },
+      {
+       "name": "More Beenz level",
+       "data": "account.farming.market.6.level",
+       "target": 100
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Nutritious Soil, Stronger Vines",
+     "note": "Both help, Nutritious Soil is the main focus; Stronger Vines 170 (ladder r3, target my read)",
+     "source": "Griffy 2026-11-07 __0_dvPFI_E 00:17:48",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Nutritious Soil level",
+       "data": "account.farming.market.2.level"
+      },
+      {
+       "name": "Stronger Vines level",
+       "data": "account.farming.market.1.level",
+       "target": 170
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Overgrowth unlocked",
+     "now": 1,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Crops found",
+     "now": 294,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Rank Boost level",
+     "now": 92,
+     "target": 100,
+     "note": null
+    },
+    {
+     "driver": "More Beenz level",
+     "now": 123,
+     "target": 100,
+     "note": null
+    },
+    {
+     "driver": "Nutritious Soil level",
+     "now": 175,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Stronger Vines level",
+     "now": 178,
+     "target": 170,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Global",
@@ -1273,12 +2057,146 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Mid W7",
+     "label": "Symbols, Voter Rights, Nonstop Studies",
+     "note": "Ladder r1; voters and non-stop first if not maxed, then Symbols. Targets = save caps",
+     "source": "Pulse 2026-09-04 ofuB4YV8gkM 00:18:06",
+     "date": "2026-09-04",
+     "drivers": [
+      {
+       "name": "Equinox Symbols level",
+       "data": "account.equinox.upgrades.10.lvl",
+       "target": 24
+      },
+      {
+       "name": "Voter Rights level",
+       "data": "account.equinox.upgrades.11.lvl",
+       "target": 30
+      },
+      {
+       "name": "Nonstop Studies unlocked",
+       "data": "account.equinox.upgrades.12.unlocked",
+       "target": true
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Lab Fuse, Metal Detector, Slow Roast, Scims",
+     "note": "Ladder r2 levels (AutoReview); Slow Roast Wiz is a main reason for Equinox",
+     "source": "Griffy 2026-03-10 UGgnjvIRdms 00:32:46",
+     "date": "2026-03-10",
+     "drivers": [
+      {
+       "name": "Laboratory Fuse level",
+       "data": "account.equinox.upgrades.6.lvl",
+       "target": 10
+      },
+      {
+       "name": "Metal Detector level",
+       "data": "account.equinox.upgrades.7.lvl",
+       "target": 20
+      },
+      {
+       "name": "Slow Roast Wiz level",
+       "data": "account.equinox.upgrades.5.lvl",
+       "target": 19
+      },
+      {
+       "name": "Matching Scims level",
+       "data": "account.equinox.upgrades.4.lvl",
+       "target": 27
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Cap-raising dreams, then all 76",
+     "note": "Ladder r3: dreams 22 and 35 still open (27, 29, 32, 33 done); Nightmares need Research: Equinox Nightmares (no driver)",
+     "source": "Griffy 2026-03-10 UGgnjvIRdms 00:30:12",
+     "date": "2026-03-10",
+     "drivers": [
+      {
+       "name": "Dream 22 (Bobjoepickle vial Lv 2)",
+       "data": "account.equinox.challenges.21.current",
+       "target": 2
+      },
+      {
+       "name": "Dream 35 (all sneaking hats)",
+       "data": "account.equinox.challenges.34.current",
+       "target": 15
+      },
+      {
+       "name": "Dreams done",
+       "data": "account.equinox.completedClouds",
+       "target": 76
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Equinox Symbols level",
+     "now": 0,
+     "target": 24,
+     "note": null
+    },
+    {
+     "driver": "Voter Rights level",
+     "now": 0,
+     "target": 30,
+     "note": null
+    },
+    {
+     "driver": "Nonstop Studies unlocked",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Laboratory Fuse level",
+     "now": 0,
+     "target": 10,
+     "note": null
+    },
+    {
+     "driver": "Metal Detector level",
+     "now": 0,
+     "target": 20,
+     "note": null
+    },
+    {
+     "driver": "Slow Roast Wiz level",
+     "now": 11,
+     "target": 19,
+     "note": null
+    },
+    {
+     "driver": "Matching Scims level",
+     "now": 37,
+     "target": 27,
+     "note": null
+    },
+    {
+     "driver": "Dream 22 (Bobjoepickle vial Lv 2)",
+     "now": 1,
+     "target": 2,
+     "note": null
+    },
+    {
+     "driver": "Dream 35 (all sneaking hats)",
+     "now": 12,
+     "target": 15,
+     "note": null
+    },
+    {
+     "driver": "Dreams done",
+     "now": 31,
+     "target": 76,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
    "consider": []
@@ -1305,12 +2223,100 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Mid W7",
+     "label": "Potion Package 400 everywhere",
+     "note": "Ladder r1: +30s Cranium duration; open on Matic, Naut, Tachio",
+     "source": "Griffy 2025-06-07 yCkTzQzeLn8 00:01:32",
+     "date": "2025-06-07",
+     "drivers": [
+      {
+       "name": "Matic Potion Package",
+       "data": "characters.7.postOffice.boxes.9.level",
+       "target": 400
+      },
+      {
+       "name": "Naut Potion Package",
+       "data": "characters.8.postOffice.boxes.9.level",
+       "target": 400
+      },
+      {
+       "name": "Tachio Potion Package",
+       "data": "characters.10.postOffice.boxes.9.level",
+       "target": 400
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Core boxes 400, Scurvy/Gaming 800",
+     "note": "Ladder r2 (Zack history 2026-11-14): Scurvy and Gaming at 800 on all 11; core boxes open only on Matic, Naut, Tachio (no single driver)",
+     "source": "Zack history 2026-11-14",
+     "date": "2026-11-14",
+     "drivers": [
+      {
+       "name": "Matic unspent PO points",
+       "data": "characters.7.postOffice.unspentPoints"
+      },
+      {
+       "name": "Tachio unspent PO points",
+       "data": "characters.10.postOffice.unspentPoints"
+      }
+     ]
+    },
+    {
+     "stage": "True Max",
+     "label": "Myriad Crate toward 100K",
+     "note": "Ladder r3 slow burn; Myriad gives base stats, efficiency and skill EXP",
+     "source": "Nocturne 2022-11-17 ngC28VobGpE 00:14:08",
+     "date": "2022-11-17",
+     "drivers": [
+      {
+       "name": "Autistastic Myriad Crate",
+       "data": "characters.3.postOffice.boxes.20.level",
+       "target": 100000
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Matic Potion Package",
+     "now": 0,
+     "target": 400,
+     "note": null
+    },
+    {
+     "driver": "Naut Potion Package",
+     "now": 0,
+     "target": 400,
+     "note": null
+    },
+    {
+     "driver": "Tachio Potion Package",
+     "now": 0,
+     "target": 400,
+     "note": null
+    },
+    {
+     "driver": "Matic unspent PO points",
+     "now": 11268,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Tachio unspent PO points",
+     "now": 11327,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Autistastic Myriad Crate",
+     "now": 4066,
+     "target": 100000,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
    "consider": []
@@ -1337,12 +2343,174 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W7",
+     "label": "Bagur to 100",
+     "note": "Ladder r1: Flutterbis, Kattlekruk, Bagur to 100 (target 100 = my read in the audit); level gods with gaming bits while abundant",
+     "source": "Pulse 2026-11-07 pj3l9w3oOp8 00:37:46",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Bagur level",
+       "data": "account.divinity.deities.9.level",
+       "target": 100
+      },
+      {
+       "name": "Kattlekruk level",
+       "data": "account.divinity.deities.8.level",
+       "target": 100
+      },
+      {
+       "name": "Flutterbis level",
+       "data": "account.divinity.deities.7.level",
+       "target": 100
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Goharut + Omniphau to 134",
+     "note": "Ladder r2: Goharut + Hole Omniphau link while training",
+     "source": "Griffy 2026-07-19 aUdMKlRf_v4 00:18:27",
+     "date": "2026-07-19",
+     "drivers": [
+      {
+       "name": "Goharut level",
+       "data": "account.divinity.deities.4.level",
+       "target": 134
+      },
+      {
+       "name": "Omniphau level",
+       "data": "account.divinity.deities.5.level",
+       "target": 134
+      }
+     ]
+    },
+    {
+     "stage": "True Max",
+     "label": "All 10 deities 134",
+     "note": "Ladder r3 (game data max when written); lowest three shown, game cap read beside them",
+     "source": "Toolbox",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Bagur level",
+       "data": "account.divinity.deities.9.level",
+       "target": 134
+      },
+      {
+       "name": "Kattlekruk level",
+       "data": "account.divinity.deities.8.level",
+       "target": 134
+      },
+      {
+       "name": "Flutterbis level",
+       "data": "account.divinity.deities.7.level",
+       "target": 134
+      },
+      {
+       "name": "God level cap (game)",
+       "data": "account.divinity.deities.0.maxLevel"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "High offering only at 100%",
+     "note": "GOAL check + task: low offering and pray until the high offering is 100%, then take it",
+     "source": "Toolbox",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "High offering chance (1 = 100%)",
+       "data": "account.divinity.offerings.1.chance",
+       "target": 1
+      }
+     ]
+    },
+    {
+     "stage": "Early W6",
+     "label": "Divinity 50 on every character",
+     "note": "Level 50 Divinity on Vitalic for the Multitool Stamp; Tachio is the lowest (every other char 260+)",
+     "source": "Griffy 2026-09-21 KHuU392EW-4 01:02:15",
+     "date": "2026-09-21",
+     "drivers": [
+      {
+       "name": "Tachio Divinity level",
+       "data": "characters.10.skillsInfo.divinity.level",
+       "target": 50
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Bagur level",
+     "now": 80,
+     "target": 100,
+     "note": null
+    },
+    {
+     "driver": "Kattlekruk level",
+     "now": 114,
+     "target": 100,
+     "note": null
+    },
+    {
+     "driver": "Flutterbis level",
+     "now": 130,
+     "target": 100,
+     "note": null
+    },
+    {
+     "driver": "Goharut level",
+     "now": 138,
+     "target": 134,
+     "note": null
+    },
+    {
+     "driver": "Omniphau level",
+     "now": 140,
+     "target": 134,
+     "note": null
+    },
+    {
+     "driver": "Bagur level",
+     "now": 80,
+     "target": 134,
+     "note": null
+    },
+    {
+     "driver": "Kattlekruk level",
+     "now": 114,
+     "target": 134,
+     "note": null
+    },
+    {
+     "driver": "Flutterbis level",
+     "now": 130,
+     "target": 134,
+     "note": null
+    },
+    {
+     "driver": "God level cap (game)",
+     "now": 220,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "High offering chance (1 = 100%)",
+     "now": 1,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Tachio Divinity level",
+     "now": 54,
+     "target": 50,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Bish",
@@ -1424,12 +2592,138 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "Island stamps first",
+     "note": "Ladder r1: collect trash, buy missing island stamps before duplicates (Golden Sixes first)",
+     "source": "Griffy 2026-09-21 KHuU392EW-4 00:58:30",
+     "date": "2026-09-21",
+     "drivers": [
+      {
+       "name": "Golden Sixes Stamp level",
+       "data": "account.stamps.combat.37.level"
+      },
+      {
+       "name": "Stat Wallstreet Stamp level",
+       "data": "account.stamps.combat.38.level"
+      },
+      {
+       "name": "Amplestample Stamp level",
+       "data": "account.stamps.skills.31.level"
+      },
+      {
+       "name": "Skelefish Stamp level",
+       "data": "account.stamps.skills.46.level"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Unlock Fractal (570 bottles)",
+     "note": "Ladder r2; never spend bottles on Rando (Griffy 2026-04-23 kD7KZ5zX6Ss 00:15:16)",
+     "source": "data",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Islands unlocked",
+       "data": "account.islands.islandsUnlocked",
+       "target": 6
+      },
+      {
+       "name": "Fractal unlocked",
+       "data": "account.islands.list.5.unlocked",
+       "target": true
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Shimmer points -> skill efficiency",
+     "note": "Ladder r3: weekly Shimmer challenge points into skill efficiency first, artifacts multiply it later",
+     "source": "Griffy 2026-04-23 kD7KZ5zX6Ss 00:15:16",
+     "date": "2026-04-23",
+     "drivers": [
+      {
+       "name": "Shimmer Skill Eff bonus %",
+       "data": "account.islands.list.4.shop.6.bonus"
+      },
+      {
+       "name": "Shimmer points unspent",
+       "data": "account.islands.list.4.shimmerCurrency"
+      }
+     ]
+    },
+    {
+     "stage": "True Max",
+     "label": "Fractal to 40,000 hours",
+     "note": "Pulse: push Fractal Island to 40K; it was his Sneaking mastery 8 -> 9 breakpoint",
+     "source": "Pulse 2026-11-16 glvAam8Mol8 00:01:44",
+     "date": "2026-11-16",
+     "drivers": [
+      {
+       "name": "Fractal Nothing hours",
+       "data": "account.islands.list.5.hoursAfk",
+       "target": 40000
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Golden Sixes Stamp level",
+     "now": 131,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Stat Wallstreet Stamp level",
+     "now": 70,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Amplestample Stamp level",
+     "now": 44,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Skelefish Stamp level",
+     "now": 22,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Islands unlocked",
+     "now": 6,
+     "target": 6,
+     "note": null
+    },
+    {
+     "driver": "Fractal unlocked",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Shimmer Skill Eff bonus %",
+     "now": 2,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Shimmer points unspent",
+     "now": 3,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Fractal Nothing hours",
+     "now": 47,
+     "target": 40000,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Global",
@@ -1463,12 +2757,141 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Mid W7",
+     "label": "Clear salt deficits",
+     "note": "Ladder r1: AutoReview deficits on Red, Orange, Green, Purple; ranks read live, deficits come from the runner refinery result",
+     "source": "AutoReview",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Redox rank",
+       "data": "account.refinery.salts.0.rank"
+      },
+      {
+       "name": "Explosive rank",
+       "data": "account.refinery.salts.1.rank"
+      },
+      {
+       "name": "Dioxide rank",
+       "data": "account.refinery.salts.3.rank"
+      },
+      {
+       "name": "Purple rank",
+       "data": "account.refinery.salts.4.rank"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Auto-refine off: Red, Green, Purple",
+     "note": "Ladder r2: red and green auto-refine always off; purple off to rank toward the next salt",
+     "source": "Griffy 2026-10-04 N5yJ4-tZLbY 00:19:26",
+     "date": "2026-10-04",
+     "drivers": [
+      {
+       "name": "Redox auto-refine %",
+       "data": "account.refinery.salts.0.autoRefinePercentage",
+       "target": 0
+      },
+      {
+       "name": "Dioxide auto-refine %",
+       "data": "account.refinery.salts.3.autoRefinePercentage",
+       "target": 0
+      },
+      {
+       "name": "Purple auto-refine %",
+       "data": "account.refinery.salts.4.autoRefinePercentage",
+       "target": 0
+      }
+     ]
+    },
+    {
+     "stage": "True Max",
+     "label": "Salt 8 then 9",
+     "note": "Ladder r3: push toward void salts as gear approaches void and troll tiers",
+     "source": "Griffy 2026-10-04 N5yJ4-tZLbY 00:17:53",
+     "date": "2026-10-04",
+     "drivers": [
+      {
+       "name": "Propagated Salt (8) unlocked",
+       "data": "account.refinery.salts.7.unlocked",
+       "target": true
+      },
+      {
+       "name": "Anionic Salt (9) unlocked",
+       "data": "account.refinery.salts.8.unlocked",
+       "target": true
+      },
+      {
+       "name": "Crosslink rank (salt 7)",
+       "data": "account.refinery.salts.6.rank"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Redox rank",
+     "now": 56,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Explosive rank",
+     "now": 40,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Dioxide rank",
+     "now": 22,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Purple rank",
+     "now": 19,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Redox auto-refine %",
+     "now": 0,
+     "target": 0,
+     "note": null
+    },
+    {
+     "driver": "Dioxide auto-refine %",
+     "now": 0,
+     "target": 0,
+     "note": null
+    },
+    {
+     "driver": "Purple auto-refine %",
+     "now": 0,
+     "target": 0,
+     "note": null
+    },
+    {
+     "driver": "Propagated Salt (8) unlocked",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Anionic Salt (9) unlocked",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Crosslink rank (salt 7)",
+     "now": 5,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Tastic",
@@ -1551,17 +2974,93 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W7",
+     "label": "Rift 65 cleared",
+     "note": "Ladder r1 (marked done)",
+     "source": "Toolbox",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Current rift",
+       "data": "account.rift.currentRift",
+       "target": 65
+      }
+     ]
+    },
+    {
+     "stage": "True Max",
+     "label": "Push the current rift",
+     "note": "New rift content teased; push the current rift as far as possible. Not on the ladder (new rows since it was written)",
+     "source": "Pulse 2026-11-11 IuEcS10Ay0k 00:06:09",
+     "date": "2026-11-11",
+     "drivers": [
+      {
+       "name": "Current rift",
+       "data": "account.rift.currentRift"
+      },
+      {
+       "name": "Current rift progress",
+       "data": "account.rift.currentProgress"
+      }
+     ]
+    },
+    {
+     "stage": "True Max",
+     "label": "Super CHOW on The Rift",
+     "note": "Ladder r2: Topher fits The Rift into his Super CHOW rotation",
+     "source": "AutoReview",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Topher The Rift Super CHOW done",
+       "data": "characters.9.chow.list.72.done.1",
+       "target": true
+      },
+      {
+       "name": "Topher The Rift kills",
+       "data": "characters.9.chow.list.72.kills"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Current rift",
+     "now": 66,
+     "target": 65,
+     "note": null
+    },
+    {
+     "driver": "Current rift",
+     "now": 66,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Current rift progress",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Topher The Rift Super CHOW done",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Topher The Rift kills",
+     "now": 40861731.4758719,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Global",
-     "text": "Rift 67: DEFEAT ALL MOBS BEFORE THEY RESPAWN ON 3 CHARACTERS. YOU'VE DONE { SO FAR...",
-     "why": "progress 0",
+     "text": "Rift 67: Defeat all mobs before they respawn on 3 characters.",
+     "why": "0 of 3 characters done",
      "gain_rank": 0
     }
    ],
@@ -1590,12 +3089,116 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W6",
+     "label": "Nature traps on every character",
+     "note": "Ladder r1: every character equipped with their own Nature traps; trap box type read per character",
+     "source": "Griffy 2026-09-27 GgGwaPlW90M 00:43:34",
+     "date": "2026-09-27",
+     "drivers": [
+      {
+       "name": "Tacular trap box type",
+       "data": "account.traps.5.0.trapType"
+      },
+      {
+       "name": "Totle trap box type",
+       "data": "account.traps.6.0.trapType"
+      },
+      {
+       "name": "Tachio trap box type",
+       "data": "account.traps.10.0.trapType"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "150K bunnies, then Dung Beetles",
+     "note": "Ladder r2: stock 150,000 bunnies (Lustre weapons, Lord of the Hunt) before switching traps to Dung Beetles",
+     "source": "Griffy 2026-11-07 __0_dvPFI_E 00:56:34",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Bunnies in storage",
+       "data": "account.storage.list[rawName=Critter7].amount",
+       "target": 150000
+      },
+      {
+       "name": "Dung Beetles in storage",
+       "data": "account.storage.list[rawName=Critter8].amount"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Penguins for Anvil Tab 4",
+     "note": "Ladder r3: Penguins feed Anvil Tab 4 and two more gear pieces (no count given)",
+     "source": "Griffy 2026-09-27 GgGwaPlW90M 00:45:56",
+     "date": "2026-09-27",
+     "drivers": [
+      {
+       "name": "Penguins in storage",
+       "data": "account.storage.list[rawName=Critter6].amount"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Meaty Traps",
+     "note": "Meaty Traps need Jade Scarabs and 1,000 salts each (salt name unclear in the captions); count per trap not given",
+     "source": "Griffy 2026-11-07 __0_dvPFI_E 00:56:52",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Jade Scarabs in storage",
+       "data": "account.storage.list[rawName=Critter8A].amount"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Tacular trap box type",
+     "now": 6,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Totle trap box type",
+     "now": 3,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Tachio trap box type",
+     "now": 6,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Bunnies in storage",
+     "now": 377699,
+     "target": 150000,
+     "note": null
+    },
+    {
+     "driver": "Dung Beetles in storage",
+     "now": 1330881,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Penguins in storage",
+     "now": 2424373,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Jade Scarabs in storage",
+     "now": 176,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Tacular",
@@ -1665,12 +3268,108 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "All P2W maxed",
+     "note": "Ladder r1 (done): cauldron, liquid and vial P2W",
+     "source": "Zack",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Power cauldron speed cost to max",
+       "data": "account.alchemy.p2w.cauldrons.0.speed.costToMax",
+       "target": 0
+      },
+      {
+       "name": "Water liquid regen cost to max",
+       "data": "account.alchemy.p2w.liquids.0.regen.costToMax",
+       "target": 0
+      }
+     ]
+    },
+    {
+     "stage": "True Max",
+     "label": "New P2W level when alchemy rises",
+     "note": "Ladder r2: buy the new player P2W level each time the highest alchemy level sets a new high (minor)",
+     "source": "Zack",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "P2W player speed level",
+       "data": "account.alchemy.p2w.player.speedLv"
+      },
+      {
+       "name": "P2W player extra EXP level",
+       "data": "account.alchemy.p2w.player.extraExpLv"
+      },
+      {
+       "name": "Cat alchemy level (highest)",
+       "data": "characters.1.skillsInfo.alchemy.level"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Daily Bargain Tag + Dense Water, spend liquid",
+     "note": "GOAL task: 90% Bargain Tag and Dense Water daily, spend most liquid each day while Cranium Cooking is weak (Griffy 00:26:29)",
+     "source": "Griffy 2026-11-07 __0_dvPFI_E 00:24:41",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Water drops held",
+       "data": "account.alchemy.liquids.0"
+      },
+      {
+       "name": "Liquid N2 held",
+       "data": "account.alchemy.liquids.1"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Power cauldron speed cost to max",
+     "now": 0,
+     "target": 0,
+     "note": null
+    },
+    {
+     "driver": "Water liquid regen cost to max",
+     "now": 0,
+     "target": 0,
+     "note": null
+    },
+    {
+     "driver": "P2W player speed level",
+     "now": 178,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "P2W player extra EXP level",
+     "now": 178,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Cat alchemy level (highest)",
+     "now": 178,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Water drops held",
+     "now": 93097.1558871884,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Liquid N2 held",
+     "now": 65700.7541042757,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
    "consider": []
@@ -1697,12 +3396,59 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "40/41 bought",
+     "note": "Ladder r1 (done); last real bribe = Loot Table Tampering",
+     "source": "Toolbox",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Loot Table Tampering bought",
+       "data": "account.bribes.39.done",
+       "target": true
+      }
+     ]
+    },
+    {
+     "stage": "True Max",
+     "label": "41/41: The Art of the Flail",
+     "note": "Ladder r2; the Art of the Bail came via Trash Island expeditions",
+     "source": "Griffy 2026-10-28 C2oiRVIpmq8 00:03:25",
+     "date": "2026-10-28",
+     "drivers": [
+      {
+       "name": "The Art of the Flail bought",
+       "data": "account.bribes.40.done",
+       "target": true
+      },
+      {
+       "name": "The Art of the Flail state",
+       "data": "account.bribes.40.state"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Loot Table Tampering bought",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "The Art of the Flail bought",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "The Art of the Flail state",
+     "now": "available",
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
    "consider": []
@@ -1729,12 +3475,118 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W7",
+     "label": "Forge Stamp 100 -> 240",
+     "note": "Ladder r1: +34.29% cap at 100",
+     "source": "AutoReview",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Forge Stamp level",
+       "data": "account.stamps.misc.9.level",
+       "target": 240
+      },
+      {
+       "name": "Forge Stamp max level now",
+       "data": "account.stamps.misc.9.maxLevel"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Arcade forge capacity 0 -> 101",
+     "note": "Ladder r2: Arcade Bonus 26 (+% Forge Capacity); only buyable while in rotation",
+     "source": "AutoReview",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Arcade 26 forge capacity level",
+       "data": "account.arcade.shop.26.level",
+       "target": 101
+      }
+     ]
+    },
+    {
+     "stage": "True Max",
+     "label": "Godshard card 7 stars, Beeg Beeg Forge 5",
+     "note": "Ladder r3",
+     "source": "AutoReview",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Godshard card stars",
+       "data": "account.cards.Godshard.stars",
+       "target": 7
+      },
+      {
+       "name": "Beeg Beeg Forge multiplier (cap breakdown)",
+       "data": "account.forge.oreCapacity.breakdown.tree.0.value"
+      }
+     ]
+    },
+    {
+     "stage": "True Max",
+     "label": "Capacity keeps rising",
+     "note": "Ladder r4: forge cap is S tier; new bars and Godshard/Dreadlo vials need more",
+     "source": "Griffy 2025-01-02 6Xx0tTVFLBE 00:09:47",
+     "date": "2025-01-02",
+     "drivers": [
+      {
+       "name": "Ore capacity",
+       "data": "account.forge.oreCapacity.value"
+      },
+      {
+       "name": "Ore capacity ceiling",
+       "data": "account.forge.oreCapacity.breakdown.max"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Forge Stamp level",
+     "now": 130,
+     "target": 240,
+     "note": null
+    },
+    {
+     "driver": "Forge Stamp max level now",
+     "now": 130,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Arcade 26 forge capacity level",
+     "now": 0,
+     "target": 101,
+     "note": null
+    },
+    {
+     "driver": "Godshard card stars",
+     "now": 4,
+     "target": 7,
+     "note": null
+    },
+    {
+     "driver": "Beeg Beeg Forge multiplier (cap breakdown)",
+     "now": 243,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Ore capacity",
+     "now": 184406103.82894734,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Ore capacity ceiling",
+     "now": 2000000000,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
    "consider": []
@@ -1761,12 +3613,119 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W6",
+     "label": "On/off per card",
+     "note": "Ladder r1: trapper runs Skilled Dimwit + Unending Energy while placing traps, then off; skillers Skilled Dimwit (+ Royal Sampler for bigger prints); Shiny Snitch only after it unlocks",
+     "source": "Griffy 2022-06-16 IDdtbGoXI1o 00:02:06",
+     "date": "2022-06-16",
+     "drivers": [
+      {
+       "name": "Tacular prayer 1",
+       "data": "characters.5.activePrayers.0.name"
+      },
+      {
+       "name": "Tacular prayer 2",
+       "data": "characters.5.activePrayers.1.name"
+      },
+      {
+       "name": "Tacular prayer 3",
+       "data": "characters.5.activePrayers.2.name"
+      },
+      {
+       "name": "Totle prayer 1",
+       "data": "characters.6.activePrayers.0.name"
+      },
+      {
+       "name": "Totle prayer 2",
+       "data": "characters.6.activePrayers.1.name"
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Midas Minded + Unending Energy 50",
+     "note": "Ladder r2",
+     "source": "Toolbox",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Midas Minded level",
+       "data": "account.prayers.7.level",
+       "target": 50
+      },
+      {
+       "name": "Unending Energy level",
+       "data": "account.prayers.2.level",
+       "target": 50
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Shiny Snitch unlocked",
+     "note": "Ladder r3: Goblin Gorefest wave 81 unlocks it (Griffy believes); more shiny quantity for less shiny chance",
+     "source": "Griffy 2026-11-07 __0_dvPFI_E 00:21:19",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Shiny Snitch level",
+       "data": "account.prayers.3.level",
+       "target": 50
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Tacular prayer 1",
+     "now": "The_Royal_Sampler",
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Tacular prayer 2",
+     "now": "Shiny_Snitch",
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Tacular prayer 3",
+     "now": "Skilled_Dimwit",
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Totle prayer 1",
+     "now": "The_Royal_Sampler",
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Totle prayer 2",
+     "now": "Skilled_Dimwit",
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Midas Minded level",
+     "now": 50,
+     "target": 50,
+     "note": null
+    },
+    {
+     "driver": "Unending Energy level",
+     "now": 50,
+     "target": 50,
+     "note": null
+    },
+    {
+     "driver": "Shiny Snitch level",
+     "now": 50,
+     "target": 50,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
    "consider": []
@@ -1796,12 +3755,142 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "Sample size toward 90%",
+     "note": "Ladder r1: island stamp moves sample size toward 90%; only Tachio is under",
+     "source": "Griffy 2026-10-28 C2oiRVIpmq8 00:03:56",
+     "date": "2026-10-28",
+     "drivers": [
+      {
+       "name": "Tachio sample size %",
+       "data": "characters.10.printerSample",
+       "target": 90
+      },
+      {
+       "name": "Zemo sample size %",
+       "data": "characters.0.printerSample",
+       "target": 90
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Oak 10B, Copper 8B, Goldfish 150M",
+     "note": "Ladder r2: keep copper on miners, oak on log chars (Griffy 2026-03-27 0qlwJ8Qm-4w 00:44:15); targets my read",
+     "source": "Toolbox",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Cat Oak Logs sample",
+       "data": "account.printer.1.10.value",
+       "target": 10000000000
+      },
+      {
+       "name": "Tastic Copper sample",
+       "data": "account.printer.3.10.value",
+       "target": 8000000000
+      },
+      {
+       "name": "Zemo Goldfish sample",
+       "data": "account.printer.0.10.value",
+       "target": 150000000
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Spore Cap 20M, Fly 454M",
+     "note": "Ladder r3 (targets my read): Spore Cap 10M -> 20M, Fly 131M -> 454M",
+     "source": "Toolbox",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Totle Spore Cap sample",
+       "data": "account.printer.6.10.value",
+       "target": 20000000
+      },
+      {
+       "name": "Ticles Fly sample",
+       "data": "account.printer.2.10.value",
+       "target": 454000000
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Print every refinery input",
+     "note": "Sample sand, cereals, lenses, fibers, giga frogs, flies, wispy woods and flutes so the refinery runs forever; Tachio's slots are empty",
+     "source": "Pulse 2026-10-31 6JgdYbiEKus 00:04:06",
+     "date": "2026-10-31",
+     "drivers": [
+      {
+       "name": "Tacular print slot 2 item",
+       "data": "account.printer.5.11.item"
+      },
+      {
+       "name": "Tachio print slot 1 item",
+       "data": "account.printer.10.10.item"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Tachio sample size %",
+     "now": 89.8,
+     "target": 90,
+     "note": null
+    },
+    {
+     "driver": "Zemo sample size %",
+     "now": 124.8,
+     "target": 90,
+     "note": null
+    },
+    {
+     "driver": "Cat Oak Logs sample",
+     "now": 1167785911556.52,
+     "target": 10000000000,
+     "note": null
+    },
+    {
+     "driver": "Tastic Copper sample",
+     "now": 1984163227548.87,
+     "target": 8000000000,
+     "note": null
+    },
+    {
+     "driver": "Zemo Goldfish sample",
+     "now": 26727685145.2191,
+     "target": 150000000,
+     "note": null
+    },
+    {
+     "driver": "Totle Spore Cap sample",
+     "now": 13525597.8,
+     "target": 20000000,
+     "note": null
+    },
+    {
+     "driver": "Ticles Fly sample",
+     "now": 27753973999.2467,
+     "target": 454000000,
+     "note": null
+    },
+    {
+     "driver": "Tacular print slot 2 item",
+     "now": "DesertA1",
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Tachio print slot 1 item",
+     "now": "Blank",
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
    "consider": []
@@ -1828,12 +3917,70 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "All reachable signs infinite (shiny pets)",
+     "note": "Ladder r1: shiny pets in Breeding give more Infinite Star Signs after the Rift unlock; done at 80/80",
+     "source": "Griffy 2026-10-16 yxgmoZQ59mY 01:04:18",
+     "date": "2026-10-16",
+     "drivers": [
+      {
+       "name": "Seraph Cosmos (#80) infinite",
+       "data": "account.starSigns.79.isInfiniteStar",
+       "target": true
+      },
+      {
+       "name": "Infinite Star Signs from shiny pets",
+       "data": "account.breeding.passivesTotals.+{_Infinite_Star_Signs"
+      }
+     ]
+    },
+    {
+     "stage": "True Max",
+     "label": "Glimmer of Beyond (#81)",
+     "note": "GOAL objective: 81st sign unreachable for now; trigger: when it unlocks, make it a shiny-pet target on Tacular's breeding card",
+     "source": "GOAL objective (Zack 2026-11-28)",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Glimmer of Beyond unlocked",
+       "data": "account.starSigns.80.unlocked",
+       "target": true
+      },
+      {
+       "name": "Glimmer of Beyond infinite",
+       "data": "account.starSigns.80.isInfiniteStar",
+       "target": true
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Seraph Cosmos (#80) infinite",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Infinite Star Signs from shiny pets",
+     "now": 78,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Glimmer of Beyond unlocked",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Glimmer of Beyond infinite",
+     "now": false,
+     "target": true,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
    "consider": []
@@ -1863,12 +4010,131 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "Kachow to Onyx, then up to the pack",
+     "note": "Ladder r1: 100K statue quest pays 10,000 Kachow per character; deposit 20K to onyx it, hold the rest for deposit multipliers; objective 240",
+     "source": "Griffy 2023-08-24 a027FWpMQbc 00:06:53",
+     "date": "2023-08-24",
+     "drivers": [
+      {
+       "name": "Kachow onyx",
+       "data": "account.statues.5.onyxStatue",
+       "target": true
+      },
+      {
+       "name": "Kachow level",
+       "data": "account.statues.5.level",
+       "target": 240
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Startue Exp bubble 240",
+     "note": "Ladder r2",
+     "source": "Toolbox",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Startue Exp bubble level",
+       "data": "account.alchemy.bubbles.kazam.2.level",
+       "target": 240
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Onyx Lantern artifact tier 7",
+     "note": "Ladder r3: Onyx statues give 2.30x now",
+     "source": "Toolbox",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Onyx Lantern tier",
+       "data": "account.sailing.artifacts.30.acquired",
+       "target": 7
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Dragon Statue 800",
+     "note": "Dragon statue multiplies every statue; farm W4 golems in the hole for it",
+     "source": "Pulse 2026-11-10 rsgOxkgDcNg 00:00:32",
+     "date": "2026-11-10",
+     "drivers": [
+      {
+       "name": "Dragon statue level",
+       "data": "account.statues.29.level",
+       "target": 800
+      }
+     ]
+    },
+    {
+     "stage": "Practical Max",
+     "label": "Statues 700-800 via Double Ain't Nothing",
+     "note": "Ladder r4: statue drops in bundles; Pulse S tier",
+     "source": "Pulse 2026-09-25 UrAwekQpjOE 00:03:34",
+     "date": "2026-09-25",
+     "drivers": [
+      {
+       "name": "Double Aint Enough level",
+       "data": "account.legendTalents.talents.5.level",
+       "target": 5
+      },
+      {
+       "name": "Power statue level",
+       "data": "account.statues.0.level",
+       "target": 700
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Kachow onyx",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Kachow level",
+     "now": 36,
+     "target": 240,
+     "note": null
+    },
+    {
+     "driver": "Startue Exp bubble level",
+     "now": 200,
+     "target": 240,
+     "note": null
+    },
+    {
+     "driver": "Onyx Lantern tier",
+     "now": 4,
+     "target": 7,
+     "note": null
+    },
+    {
+     "driver": "Dragon statue level",
+     "now": 202,
+     "target": 800,
+     "note": null
+    },
+    {
+     "driver": "Double Aint Enough level",
+     "now": 5,
+     "target": 5,
+     "note": null
+    },
+    {
+     "driver": "Power statue level",
+     "now": 448,
+     "target": 700,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
    "consider": []
@@ -1895,12 +4161,174 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W7",
+     "label": "Boron 50",
+     "note": "Ladder r1: Boron first, it makes alchemy upgrading easier; spend daily buys, level Boron, repeat",
+     "source": "Griffy 2026-04-23 kD7KZ5zX6Ss 00:19:52",
+     "date": "2026-04-23",
+     "drivers": [
+      {
+       "name": "Boron level",
+       "data": "account.atoms.atoms.4.level",
+       "target": 50
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "AutoReview atoms to 50",
+     "note": "Ladder r3: Neon, Carbon, Fluoride, Oxygen, Magnesium to 50",
+     "source": "AutoReview",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Carbon level",
+       "data": "account.atoms.atoms.5.level",
+       "target": 50
+      },
+      {
+       "name": "Fluoride level",
+       "data": "account.atoms.atoms.8.level",
+       "target": 50
+      },
+      {
+       "name": "Oxygen level",
+       "data": "account.atoms.atoms.7.level",
+       "target": 50
+      },
+      {
+       "name": "Magnesium level",
+       "data": "account.atoms.atoms.11.level",
+       "target": 50
+      },
+      {
+       "name": "Neon level",
+       "data": "account.atoms.atoms.9.level",
+       "target": 50
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Aluminium Stamp Supercharger 50",
+     "note": "Ladder r2: printer output feeds it; Pulse 2026-09-15 r43UqKC2axI 00:11:22: supercharger can be maxed now and feeds tome",
+     "source": "Griffy",
+     "date": "2026-01-29",
+     "drivers": [
+      {
+       "name": "Aluminium level",
+       "data": "account.atoms.atoms.12.level",
+       "target": 50
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Unlock Sulfur, push it to the 40s",
+     "note": "New atom unlocks from a Jelly Operator obstruction bonus (Pulse 2026-09-18 1r5m4CvmZ-0 00:02:33); bottom W3 blood cell atom is easy to push to the 40s-50s",
+     "source": "Pulse 2026-09-22 s5M5dcdwXc4 00:07:42",
+     "date": "2026-09-22",
+     "drivers": [
+      {
+       "name": "Sulfur locked",
+       "data": "account.atoms.atoms.15.locked",
+       "target": false
+      },
+      {
+       "name": "Sulfur level",
+       "data": "account.atoms.atoms.15.level",
+       "target": 40
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Unlock Chlorine (Lumi)",
+     "note": "New atom is very expensive but a big additive Lumi gain, worth it early",
+     "source": "Pulse 2026-10-19 DiimMepKdIs 00:27:44",
+     "date": "2026-10-19",
+     "drivers": [
+      {
+       "name": "Chlorine locked",
+       "data": "account.atoms.atoms.16.locked",
+       "target": false
+      },
+      {
+       "name": "Chlorine level",
+       "data": "account.atoms.atoms.16.level"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Boron level",
+     "now": 45,
+     "target": 50,
+     "note": null
+    },
+    {
+     "driver": "Carbon level",
+     "now": 45,
+     "target": 50,
+     "note": null
+    },
+    {
+     "driver": "Fluoride level",
+     "now": 40,
+     "target": 50,
+     "note": null
+    },
+    {
+     "driver": "Oxygen level",
+     "now": 43,
+     "target": 50,
+     "note": null
+    },
+    {
+     "driver": "Magnesium level",
+     "now": 10,
+     "target": 50,
+     "note": null
+    },
+    {
+     "driver": "Neon level",
+     "now": 56,
+     "target": 50,
+     "note": null
+    },
+    {
+     "driver": "Aluminium level",
+     "now": 9,
+     "target": 50,
+     "note": null
+    },
+    {
+     "driver": "Sulfur locked",
+     "now": true,
+     "target": false,
+     "note": null
+    },
+    {
+     "driver": "Sulfur level",
+     "now": 0,
+     "target": 40,
+     "note": null
+    },
+    {
+     "driver": "Chlorine locked",
+     "now": true,
+     "target": false,
+     "note": null
+    },
+    {
+     "driver": "Chlorine level",
+     "now": 0,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Global",
@@ -1927,12 +4355,67 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Mid W7",
+     "label": "Advice on Being Tired up (stamina)",
+     "note": "Ladder r1: Spelunking max stamina while Spelunking is the goal; no target given",
+     "source": "my read (approved ladder)",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Being Tired level",
+       "data": "account.adviceFish.upgrades.1.level"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Advice on Sleeping 1 (AFK gains)",
+     "note": "Ladder r2: Spelunking AFK gains",
+     "source": "my read (approved ladder)",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Sleeping level",
+       "data": "account.adviceFish.upgrades.2.level",
+       "target": 1
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Advice on Life and Death as funds allow",
+     "note": "Ladder r3: helps clearing and militia, not production; upgrades are very expensive",
+     "source": "Griffy 2026-08-29 IbKDBxBJRzQ 00:20:09",
+     "date": "2026-08-29",
+     "drivers": [
+      {
+       "name": "Life and Death level",
+       "data": "account.adviceFish.upgrades.0.level"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Being Tired level",
+     "now": 43,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Sleeping level",
+     "now": 6,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Life and Death level",
+     "now": 107,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Global",
@@ -1959,12 +4442,147 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Mid W7",
+     "label": "Explorer 20 (caverns 16-20)",
+     "note": "Ladder r1: Explorer gets the most opals until caverns are found (Griffy 2024-11-09)",
+     "source": "Toolbox + Griffy",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Explorer villager level",
+       "data": "account.hole.villagers.0.level",
+       "target": 20
+      },
+      {
+       "name": "Caverns unlocked",
+       "data": "account.hole.unlockedCaverns"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Gambit next unlock",
+     "note": "GOAL trigger (710K, +2 bones on Deathbringer) passed; next unlock from the save",
+     "source": "Toolbox",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Gambit points",
+       "data": "account.hole.caverns.gambit.points",
+       "target": 2883555
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Fountain pushed",
+     "note": "Ladder r2: study rate + Fountain EXP first, bucket a bit, treasure boost last; Pulse 2026-11-16 glvAam8Mol8 00:11:31: research EXP multiplier is very strong",
+     "source": "Pulse 2026-11-12 6sAjlzBW2sk 00:06:41",
+     "date": "2026-11-12",
+     "drivers": [
+      {
+       "name": "Fountain coin fill speed /s",
+       "data": "account.hole.caverns.theFountain.fountainBars.0.speedPerSecond"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Explorer done, opals into Studies",
+     "note": "Ladder r3",
+     "source": "Griffy 2026-01-29",
+     "date": "2026-01-29",
+     "drivers": [
+      {
+       "name": "Studies opals",
+       "data": "account.hole.villagers.4.opalInvested"
+      },
+      {
+       "name": "Explorer opals",
+       "data": "account.hole.villagers.0.opalInvested"
+      }
+     ]
+    },
+    {
+     "stage": "Practical Max",
+     "label": "Evertree 29 + Trench layers",
+     "note": "Ladder r4: Pulse example account at Evertree 29; one character on each of Hive, Evertree, Trench (Pulse 2026-11-12 6sAjlzBW2sk 00:10:15)",
+     "source": "Pulse 2026-11-16 glvAam8Mol8 00:13:43",
+     "date": "2026-11-16",
+     "drivers": [
+      {
+       "name": "Evertree layer",
+       "data": "account.hole.caverns.evertree.layer",
+       "target": 29
+      },
+      {
+       "name": "Trench layer",
+       "data": "account.hole.caverns.theBottomlessTrench.layer"
+      },
+      {
+       "name": "Hive layer",
+       "data": "account.hole.caverns.theHive.layer"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Explorer villager level",
+     "now": 17,
+     "target": 20,
+     "note": null
+    },
+    {
+     "driver": "Caverns unlocked",
+     "now": 17,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Gambit points",
+     "now": 2226565.5533085424,
+     "target": 2883555,
+     "note": null
+    },
+    {
+     "driver": "Fountain coin fill speed /s",
+     "now": 1.568,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Studies opals",
+     "now": 40,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Explorer opals",
+     "now": 60,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Evertree layer",
+     "now": 13,
+     "target": 29,
+     "note": null
+    },
+    {
+     "driver": "Trench layer",
+     "now": 6,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Hive layer",
+     "now": 15,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Global",
@@ -2003,12 +4621,119 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W7",
+     "label": "Multi-Scalping 23, then Frugality",
+     "note": "Ladder r1 (order my read; no creator first-page order)",
+     "source": "my read (approved ladder)",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Multi-Scalping level",
+       "data": "account.clamWork.upgrades.3.level",
+       "target": 23
+      },
+      {
+       "name": "Frugality level",
+       "data": "account.clamWork.upgrades.4.level"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Scurge 100 on Reckoning",
+     "note": "Ladder r2: most green pearls into Reckoning, Self Affliction as high as still one-shots, 1 in Cost Dissolving; hold Pearl Infection until about 100 (50 if drop rate is low)",
+     "source": "Pulse 2026-10-16 wL0qRyP7GGU 00:15:53",
+     "date": "2026-10-16",
+     "drivers": [
+      {
+       "name": "Scurge level",
+       "data": "account.clamWork.scurge.level",
+       "target": 100
+      },
+      {
+       "name": "Reckoning level",
+       "data": "account.clamWork.scurge.upgrades.0.level"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Even Better, most currency into it",
+     "note": "Ladder r2: Reckoning + Even Better together once Even Better opens (Scurge 50)",
+     "source": "Pulse 2026-10-19 DiimMepKdIs 00:13:37",
+     "date": "2026-10-19",
+     "drivers": [
+      {
+       "name": "Even Better unlocked",
+       "data": "account.clamWork.scurge.upgrades.4.unlocked",
+       "target": true
+      },
+      {
+       "name": "Even Better level",
+       "data": "account.clamWork.scurge.upgrades.4.level"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Worker class 9 (Menagerie boost), then 10",
+     "note": "Ladder r3; 11-12 slower, 12 is the hidden top (Pulse 2026-10-19 DiimMepKdIs 00:12:49)",
+     "source": "Pulse 2026-11-12 6sAjlzBW2sk 00:18:38",
+     "date": "2026-11-12",
+     "drivers": [
+      {
+       "name": "Worker class",
+       "data": "account.clamWork.workerClass",
+       "target": 9
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Multi-Scalping level",
+     "now": 0,
+     "target": 23,
+     "note": null
+    },
+    {
+     "driver": "Frugality level",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Scurge level",
+     "now": 0,
+     "target": 100,
+     "note": null
+    },
+    {
+     "driver": "Reckoning level",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Even Better unlocked",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Even Better level",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Worker class",
+     "now": 4,
+     "target": 9,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Global",
@@ -2035,12 +4760,65 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W6",
+     "label": "Scrap spare cogs the board doesn't use",
+     "note": "Ladder r1; Griffy rates cog inventory F, just scrap cogs (OLD video). No save count for real spares",
+     "source": "Griffy 2024-04-27 25bteJumfjg 00:08:43",
+     "date": "2024-04-27",
+     "drivers": []
+    },
+    {
+     "stage": "Late W6",
+     "label": "Board at Toolbox optimizer's best every week",
+     "note": "Ladder r2: best plan under +1%. The gain is in cog_plan.json; these are the totals it moves",
+     "source": "Toolbox 2026-11-28",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Total build rate",
+       "data": "account.construction.totalBuildRate"
+      },
+      {
+       "name": "Player con EXP rate",
+       "data": "account.construction.totalPlayerExpRate"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Build rate up to the next building tier need",
+     "note": "Ladder r3 (my read); tier need comes from buildings.py, no number in the ladder that matches the save",
+     "source": "my read (approved ladder)",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Players build rate",
+       "data": "account.construction.playersBuildRate"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Total build rate",
+     "now": 81947122109861.4,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Player con EXP rate",
+     "now": 2850279786483.7266,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Players build rate",
+     "now": 5767982885162.406,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Global",
@@ -2105,12 +4883,77 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "Coral Restoration Legend Talent point (mid priority)",
+     "note": "Ladder r1; Pulse C tier, older Griffy said must",
+     "source": "Pulse 2026-09-25 (older Griffy 2025-11-10 GIs09k2bhkY 00:12:52)",
+     "date": "2026-09-25",
+     "drivers": [
+      {
+       "name": "Coral Restoration level",
+       "data": "account.legendTalents.talents.19.level",
+       "target": 2
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Rescue the new Lil' Fishy",
+     "note": "Ladder r2: new reef fish are on the new map 15 away from World 7 town; no target set (ladder gives no count)",
+     "source": "Pulse 2026-10-16 NEQ-qRLEfC4 00:01:32",
+     "date": "2026-10-16",
+     "drivers": [
+      {
+       "name": "Corals unlocked",
+       "data": "account.coralReef.unlockedCorals"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Stack Divinity PTS ahead of Divinity ballot weeks",
+     "note": "Ladder r3 (W2 ballot); no target in the ladder",
+     "source": "Pulse 2026-10-16 R2Tm1pY_1Ls 00:16:51",
+     "date": "2026-10-16",
+     "drivers": [
+      {
+       "name": "Divinity PTS",
+       "data": "account.divinity.divinityPoints"
+      },
+      {
+       "name": "Coral owned",
+       "data": "account.coralReef.ownedCorals"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Coral Restoration level",
+     "now": 2,
+     "target": 2,
+     "note": null
+    },
+    {
+     "driver": "Corals unlocked",
+     "now": 4,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Divinity PTS",
+     "now": 449409537280.806,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Coral owned",
+     "now": 977.849346757471,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Global",
@@ -2137,12 +4980,146 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "Dungeon rank 44 -> 45",
+     "note": "Ladder r1 (Toolbox rankReq); trigger says next rank target comes from rankReq",
+     "source": "Toolbox 2026-11-28",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Dungeon rank",
+       "data": "account.dungeons.rank",
+       "target": 45
+      },
+      {
+       "name": "Rank progress",
+       "data": "account.dungeons.progress"
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Flurbos into weapon power, then class XP and accuracy",
+     "note": "Ladder r2: not Mega Crit gambling",
+     "source": "Griffy 2026-10-04",
+     "date": "2026-10-04",
+     "drivers": [
+      {
+       "name": "Flurbos",
+       "data": "account.dungeons.flurbos"
+      },
+      {
+       "name": "Weapon Power level",
+       "data": "account.dungeons.upgrades.0.level"
+      },
+      {
+       "name": "Class Exp level",
+       "data": "account.dungeons.upgrades.2.level"
+      },
+      {
+       "name": "Accuracy level",
+       "data": "account.dungeons.upgrades.5.level"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "-7 keychain at 10% (ideal double-6 = 12%)",
+     "note": "Ladder r3: Diamond Hunk chain BiS with a skill speed roll (~4%); daily world boss in a full party for rolls",
+     "source": "Pulse 2026-09-08",
+     "date": "2026-09-08",
+     "drivers": []
+    },
+    {
+     "stage": "Early W7",
+     "label": "Happy Hour runs: Serrated Rex Rings for the characters",
+     "note": "Ladder r4",
+     "source": "Griffy 2026-09-27",
+     "date": "2026-09-27",
+     "drivers": []
+    },
+    {
+     "stage": "Mid W7",
+     "label": "S-tier RNG items: Tax Ledger 8, Sneaky Cap 5, Super Soda 5",
+     "note": "Ladder r5; tier list is 2022 (old)",
+     "source": "Griffy 2022-09-24",
+     "date": "2022-09-24",
+     "drivers": [
+      {
+       "name": "Tax Ledger",
+       "data": "account.dungeons.rngItems.6.level",
+       "target": 8
+      },
+      {
+       "name": "Sneaky Cap",
+       "data": "account.dungeons.rngItems.28.level",
+       "target": 5
+      },
+      {
+       "name": "Super Soda",
+       "data": "account.dungeons.rngItems.38.level",
+       "target": 5
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Dungeon rank",
+     "now": 45,
+     "target": 45,
+     "note": null
+    },
+    {
+     "driver": "Rank progress",
+     "now": 546773,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Flurbos",
+     "now": 2034,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Weapon Power level",
+     "now": 50,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Class Exp level",
+     "now": 24,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Accuracy level",
+     "now": 50,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Tax Ledger",
+     "now": 0,
+     "target": 8,
+     "note": null
+    },
+    {
+     "driver": "Sneaky Cap",
+     "now": 0,
+     "target": 5,
+     "note": null
+    },
+    {
+     "driver": "Super Soda",
+     "now": 0,
+     "target": 5,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Global",
@@ -2169,12 +5146,117 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "Sprout time down by pushing speed and base value about equally",
+     "note": "Ladder r1; alternate growth-time and base-value buys (Griffy 2026-10-16)",
+     "source": "Pulse 2026-11-07",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Sprout Speed level",
+       "data": "account.gaming.fertilizerUpgrades.1.level"
+      },
+      {
+       "name": "Sprout Value level",
+       "data": "account.gaming.fertilizerUpgrades.0.level"
+      },
+      {
+       "name": "Sprout grow seconds",
+       "data": "account.gaming.sproutGrowSeconds"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Next Superbits (extra bits matter while W7 Superbits are unfinished)",
+     "note": "Ladder r2",
+     "source": "Griffy 2026-02-14; Toolbox",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Bits owned",
+       "data": "account.gaming.bits"
+      },
+      {
+       "name": "Lucky Snail unlocked (cheapest locked)",
+       "data": "account.gaming.superbitsUpgrades.28.unlocked"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Zuper Bits node: +25% lumi gains",
+     "note": "Ladder r3; takes substantial time",
+     "source": "Pulse 2026-10-16; Griffy 2026-02-21",
+     "date": "2026-10-16",
+     "drivers": [
+      {
+       "name": "Lumi Gainz unlocked",
+       "data": "account.gaming.superbitsUpgrades.69.unlocked",
+       "target": true
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Snail 14 -> 25",
+     "note": "Ladder r4; 25 is a 2024 bingo square (older), Griffy recommends Snail 2026-07-29",
+     "source": "Griffy 2024-10-17",
+     "date": "2024-10-17",
+     "drivers": [
+      {
+       "name": "Snail level",
+       "data": "account.gaming.snailLevel",
+       "target": 25
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Sprout Speed level",
+     "now": 667,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Sprout Value level",
+     "now": 553,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Sprout grow seconds",
+     "now": 2751.065642637473,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Bits owned",
+     "now": "4.4099836581982898e+65",
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Lucky Snail unlocked (cheapest locked)",
+     "now": false,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Lumi Gainz unlocked",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Snail level",
+     "now": 18,
+     "target": 25,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Global",

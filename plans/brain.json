@@ -118,10 +118,29 @@
    "note": null
   }
  ],
+ "page_lists": {
+  "alchemy_bubbles": [
+   "Prisma: 55 fragments = 5 Prisma (10 each); calc run on save 2026-12-20. Used Prismas can't be refunded (DigitalTQ, fan site)",
+   "Prisma #1: Warriors Rule, tops 21 stats: +244% Mining efficiency, +226% coins, +216% damage",
+   "Prisma #2: Endgame Eff II, tops 2 stats: +17.5% Catching efficiency, +8.75% Trapping efficiency",
+   "Prisma #3: Stable Jenius, tops 2 stats: +1.35% Laboratory EXP, +1.06% Laboratory efficiency",
+   "Prisma #4: Spapunkie, tops 1 stats: +50.5% Spelunking efficiency",
+   "Prisma #5: Le Brain Tools, tops 1 stats: +24.1% Worship efficiency",
+   "Prisma, not scored by the calc: Dust / Bones / Tachyon multi bubbles (Pulse 2025-09-09: '100% worth a prisma')"
+  ],
+  "meals": [
+   "Ribbon #1: Yumi Peachring (now T19), creator pick: Griffy 2026-08-03 ypb7kpQov30 08:21, to T20",
+   "Ribbon #2: Cannoli (now T9), creator pick: Griffy 2026-10-16 yxgmoZQ59mY 57:11",
+   "Ribbon #3: Giga Chip (now T11), creator pick: Griffy 2026-10-16 yxgmoZQ59mY 57:11",
+   "Ribbon #4: Egg (now T12), creator pick: my read",
+   "Ribbon #5: Turkey of Thank (now T12), creator pick: my read"
+  ]
+ },
  "adapters_todo": [
   "statengine (on demand)",
   "killroy (run results shape unseen)",
   "cooking yellow points (goal pick = Zack)",
+  "ribbons (upgrade engine: lands with the next daily optimizer run)",
   "spec 2 Super Talents where-to-spend",
   "spec 20 wish ranking",
   "spec 21 Slab shortest grinds",
@@ -469,6 +488,19 @@
     },
     {
      "who": "Global",
+     "system": "Meals",
+     "text": "Ribbons: put today's shelf ribbons on Yumi Peachring (19 -> 20)",
+     "why": "daily ribbon check; top pick (Griffy 2026-08-03 ypb7kpQov30 08:21, to T20). Full order on the meals page",
+     "tier": 3,
+     "rank": 0,
+     "src": "meals.md",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "need": 12,
+     "serves": "boosts cooking: shelf ribbons on Yumi Peachring (T20), then cauliflower T8-9",
+     "age_h": -0.0
+    },
+    {
+     "who": "Global",
      "system": "Armor Smithy",
      "text": "Armor Smithy: finish the Prehistoric set",
      "why": "reminder: 2.00x EXP Gain in all World 7 Skills",
@@ -553,8 +585,8 @@
     {
      "who": "Global",
      "system": "Rift",
-     "text": "Rift 67: DEFEAT ALL MOBS BEFORE THEY RESPAWN ON 3 CHARACTERS. YOU'VE DONE { SO FAR...",
-     "why": "progress 0",
+     "text": "Rift 67: Defeat all mobs before they respawn on 3 characters.",
+     "why": "0 of 3 characters done",
      "tier": 3,
      "rank": 0,
      "src": "save",
@@ -720,6 +752,18 @@
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 42,
      "serves": "feeds compass: Emperor dust bonus",
+     "age_h": -0.0
+    },
+    {
+     "who": "Cat",
+     "system": "Prisma",
+     "text": "Prisma: make Warriors Rule prismatic",
+     "why": "tops 21 stats in corgan's calc: +244% Mining efficiency, +226% coins, +216% damage; 55 fragments = 5 Prisma",
+     "tier": 2,
+     "rank": 0,
+     "src": "prisma.json",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "need": 0,
      "age_h": -0.0
     },
     {
