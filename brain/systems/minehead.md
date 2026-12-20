@@ -54,3 +54,19 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T254 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above
+# Save 20261220T1548: 10 of 32 opponents beaten (Threadhead beaten; next Clownhead, max HP 154K); best hit 34.1K; tries left 3 of 3 at save time; 15.5K currency at 602/hr; Final Round Fury 4, Extra Lives 1/7, Grid Expansion 4/16, Golden Tiles 1/16
+# No creator push order (GOAL audit: Pulse 2026-11-12 says upgrades only if you care); r3 levels shown as now/max, no targets set
+# FLAGS for spec review (ladder not changed): r2 passed (Threadhead beaten); objective stale (10 beaten, best hit 34.1K; ladder says 9 / 2.85K / 1.18K currency); r1 can't be checked from one save (tries left is a point-in-time read)
+stages:
+  - {stage: "Early W7", label: "3 daily tries used every day", note: "Ladder r1", source: "my_read (Toolbox)", date: "2026-11-28",
+     drivers: [{name: "Daily tries left", data: "account.minehead.dailyTriesLeft"}, {name: "Daily tries max", data: "account.minehead.dailyTriesMax"}]}
+  - {stage: "Mid W7", label: "Final-life damage all in (A tier) to beat Threadhead", note: "Ladder r2; spend currency on Base Damage I / Mega Damage I, cheapest damage (Pulse 2026-09-02)", source: "Pulse", date: "2026-09-02",
+     drivers: [{name: "Threadhead beaten", data: "account.minehead.opponents.9.beaten", target: true}, {name: "Opponents beaten", data: "account.minehead.opponentsBeat"}, {name: "Best hit", data: "account.minehead.bestHit"}, {name: "Final Round Fury level", data: "account.minehead.upgrades.11.level"}]}
+  - {stage: "Late W7", label: "Extra Lives 1/7, Grid Expansion 4/16, Golden Tiles 1/16", note: "Ladder r3", source: "my_read (Toolbox)", date: "2026-11-28",
+     drivers: [{name: "Extra Lives level (max 7)", data: "account.minehead.upgrades.6.level"}, {name: "Grid Expansion level (max 16)", data: "account.minehead.upgrades.2.level"}, {name: "Golden Tiles level (max 16)", data: "account.minehead.upgrades.8.level"}, {name: "Minehead currency", data: "account.minehead.mineCurrency"}]}
+```
+<!-- STAGES:END -->
