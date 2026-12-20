@@ -45,7 +45,7 @@ jobs:
           # new cards (queue 61, T130): Layer 2 brain -> cards-new.html beside cards.html; non-fatal so the old page still ships
           { python3 model/brain.py && python3 model/cards_new.py; } || echo "::warning::new cards (brain/cards_new) failed"
           # queue 96 step 2 (e), T241: 5-layer system pages + moves-only cards (plans/systems/, plans/cards96.html); non-fatal
-          { python3 model/layers.py && python3 model/cards96.py; } || echo "::warning::queue 96 cards (layers/cards96) failed"
+          { python3 model/layers.py && python3 model/cards96.py && python3 model/readynow.py; } || echo "::warning::queue 96 cards (layers/cards96) failed"
       - name: Publish cards page
         if: env.GO == '1'
         env:

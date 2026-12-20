@@ -133,7 +133,7 @@ def write_html(o):
     nav = ' · '.join(f'<a href="#{c["who"]}">{c["who"]}</a>' for c in o['cards'])
     (ROOT / 'plans' / 'cards96.html').write_text(
         f'<!doctype html><meta name=viewport content="width=device-width"><title>Cards</title><style>{CSS}</style><body>'
-        f'<p>Save {E(o["snapshot"])} · account stage {E(o["account_stage"])} · <a href="systems/index.html">All systems</a></p><p>{nav}</p>{"".join(secs)}')
+        f'<p>Save {E(o["snapshot"])} · account stage {E(o["account_stage"])} · <a href="readynow.html">Ready now</a> · <a href="systems/index.html">All systems</a></p><p>{nav}</p>{"".join(secs)}')
 
 
 def write_md(o):

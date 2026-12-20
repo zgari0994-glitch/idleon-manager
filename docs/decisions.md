@@ -519,3 +519,6 @@ model/cards96.py (spec-96 'Daily cards'): per character in creation order, then 
 - 2026-12-20 T241 (queue 96 step 2 e, manager 1fdd474): layers.py + cards96.py wired into zack-pull and zack-rescore after brain/cards_new, non-fatal. site_build.sh copies plans/cards96.html -> cards96.html and plans/systems/ -> systems/ (cards.html, cards-new.html, cards-old.html unchanged), banner added to cards96.html; cards96.py emits <body> so the banner sed matches. Local on 20261220T1548: 107 pages, 85 links, 0 broken.
 
 - 2026-12-20 T242 (queue 97): cards96.py boss_lines(): weekly boss (rules only, shown while Toolbox alert weeklyBosses.daily true) + mini boss stored counts (alerts General.etc.miniBosses, max from jobs.yaml, run only at max) on Tastic, first. Lines without a system page render as plain text.
+
+## 2026-12-20 Thread 243: queue 98 Ready now page
+model/readynow.py builds plans/readynow.{json,html} from the latest parsed save (Toolbox alerts + account fields): wasted-now list (longest full first, counts next), then every timer soonest first, save time at top, link per line to its system page when one exists, guarded sources with DataMissing lines (exotic market, weekly reset clock not in save). Ignore list respected (guild, companions, owl). Wired after cards96 in zack-pull + zack-rescore; site_build copies it; cards96 header links it.

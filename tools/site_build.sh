@@ -17,7 +17,7 @@ else
   [ -f plans/checklist.html ] && sed '0,/<body[^>]*>/s//&<div style="background:#600;color:#fff;padding:10px;font:15px sans-serif"><b>New cards failed this pull.<\/b> Showing the old cards.<\/div>/' plans/checklist.html > "$OUT/cards.html"
 fi
 # queue 96 step 2 (e), T241: new 5-layer cards beside cards.html (old cards stay per PLAN 5.4) + one page per system
-if [ -f plans/cards96.html ] && [ -d plans/systems ]; then cp plans/cards96.html "$OUT/cards96.html"; cp -r plans/systems "$OUT/systems"; else echo "::warning::no queue 96 cards this pull (plans/cards96.html or plans/systems missing)"; fi
+if [ -f plans/cards96.html ] && [ -d plans/systems ]; then cp plans/cards96.html "$OUT/cards96.html"; [ -f plans/readynow.html ] && cp plans/readynow.html "$OUT/readynow.html"; cp -r plans/systems "$OUT/systems"; else echo "::warning::no queue 96 cards this pull (plans/cards96.html or plans/systems missing)"; fi
 # queue 91 (T228): red failure banner on Zack's pages (reads status from the public repo, so it works even if a pull failed)
 for f in cards.html cards-new.html cards-old.html cards96.html zack.html; do [ -f "$OUT/$f" ] && sed -i '0,/<body[^>]*>/s//&<script src="status-banner.js"><\/script>/' "$OUT/$f" || true; done
 cd accounts/brother/site   # wrangler picks up ./functions (the upload endpoints) from here
