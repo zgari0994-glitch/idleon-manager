@@ -4,10 +4,10 @@ Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules;
 
 ## Last handoff
 
-Thread 234, 2026-12-20 (~15 calls).
-- Zack checked captains by hand this thread (no build). New save 20261220T1548 landed with corgan results (rescore 16:29 UTC): the Thread 233 pull check is due on it.
-- Added queue 95 (card fixes: captain shop by letter, plain English, bubbles, park reasons). Zack approved ("Continue").
-- NEXT TODO: Thread 233 pull check on 20261220T1548, then queue 95 step 1: audit card by card (about 8 calls), then layout mockup for approval, then build. Queue 93 (c),(b),(g),(a) after.
+Thread 235, 2026-12-20 (~13 calls).
+- Thread 233 pull check on 20261220T1548: PASS. Runner + manager runs green, pull-status ok, brain snapshot matches, 0 adapter errors. ready.py lines live (particles 89 left, 216 boosted runs; Tachio AFK line cleared).
+- Queue 95 step 1 (audit) DONE: docs/audit-95.md.
+- NEXT TODO: queue 95 step 2, layout mockup (Do / Buy / Park, why folded) built from docs/audit-95.md, shown to Zack for approval. Then step 3 build. Queue 93 (c),(b),(g),(a) after.
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.
