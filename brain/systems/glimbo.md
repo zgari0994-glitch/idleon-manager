@@ -53,3 +53,19 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T254 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above
+# Save 20261220T1548: 280 Glimbo trades total (glimboTotalTrades). Cost-1 trades open with the item on hand: Neon Coral 0 trades (1,015 owned), Deepsea Soul 0 (19,594 owned), Pirate Anchor 0 (439 owned); Zenith Cluster and Chapter Five 0 owned, so no trade possible yet
+# r3 target 1800 = low end of Pulse's 1800-1900 range
+# FLAGS for spec review (ladder not changed): objective stale (280 trades by glimboTotalTrades, ladder says 167 by parser sum)
+stages:
+  - {stage: "Early W7", label: "Every cost-1 trade with the item on hand", note: "Ladder r1; Neon Coral, Deepsea Soul, Pirate Anchor are open now; skip reserved items (Dreadnought+, candy)", source: "data + Pulse spend rule", date: "2026-11-16",
+     drivers: [{name: "Neon Coral trades", data: "account.minehead.glimbo.7.trades"}, {name: "Deepsea Soul trades", data: "account.minehead.glimbo.13.trades"}, {name: "Pirate Anchor trades", data: "account.minehead.glimbo.15.trades"}]}
+  - {stage: "Mid W7", label: "1000 trades (drop rate, +50 Tome points)", note: "Ladder r2", source: "Pulse", date: "2026-09-04",
+     drivers: [{name: "Glimbo trades total", data: "account.minehead.glimboTotalTrades", target: 1000}]}
+  - {stage: "Late W7", label: "1800-1900 trades at late strength", note: "Ladder r3", source: "Pulse", date: "2026-11-16",
+     drivers: [{name: "Glimbo trades total", data: "account.minehead.glimboTotalTrades", target: 1800}]}
+```
+<!-- STAGES:END -->
