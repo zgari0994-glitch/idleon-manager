@@ -2,7 +2,7 @@
  "snapshot": "20261220T2226",
  "account_stage": "Late W7",
  "n": 107,
- "creator_gaps": 61,
+ "creator_gaps": 52,
  "unmatched_action_systems": {},
  "systems": [
   {
@@ -4820,8 +4820,8 @@
    "steps": [
     {
      "who": "Global",
-     "text": "Cogs: rearrange the board for construction EXP (33 moves)",
-     "why": "+32% construction EXP, build speed drops 52%",
+     "text": "Cogs: rearrange the board for construction EXP (34 moves)",
+     "why": "+34% construction EXP, build speed drops 52%",
      "gain_rank": 0
     }
    ],
@@ -7192,12 +7192,110 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W7",
+     "label": "Find the last missing artifact: Bloodclot",
+     "note": "Ladder r1; tier 0 = not found. Artifact find levers (Pulse 11-16: Black Star, ballot week)",
+     "source": "AutoReview",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Bloodclot tier",
+       "data": "account.sailing.artifacts[name=Bloodclot].acquired"
+      },
+      {
+       "name": "Artifact find chance, boat A before captain",
+       "data": "account.sailing.boats.0.artifactChance.additiveNoCaptain"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Artifacts at tier 4 -> 5 (Gummy Orb, Fury Relic, Weatherbook, Crystal Steak...)",
+     "note": "Ladder r2; Griffy 09-21 sailing speed + artifact chance first",
+     "source": "AutoReview",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Gummy Orb tier",
+       "data": "account.sailing.artifacts[name=Gummy_Orb].acquired",
+       "target": 5
+      },
+      {
+       "name": "Fury Relic tier",
+       "data": "account.sailing.artifacts[name=Fury_Relic].acquired",
+       "target": 5
+      },
+      {
+       "name": "Weatherbook tier",
+       "data": "account.sailing.artifacts[name=Weatherbook].acquired",
+       "target": 5
+      },
+      {
+       "name": "Crystal Steak tier",
+       "data": "account.sailing.artifacts[name=Crystal_Steak].acquired",
+       "target": 5
+      }
+     ]
+    },
+    {
+     "stage": "Practical Max",
+     "label": "Artifacts at tier 5 -> 6",
+     "note": "Ladder r3; Research unlocks the Transcendent tier (Griffy 02-21)",
+     "source": "AutoReview",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Transcendent tier unlocked",
+       "data": "account.research.transcendentArtifactsUnlocked"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Bloodclot tier",
+     "now": 2,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Artifact find chance, boat A before captain",
+     "now": 1861.8202247191011,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Gummy Orb tier",
+     "now": 4,
+     "target": 5,
+     "note": null
+    },
+    {
+     "driver": "Fury Relic tier",
+     "now": 4,
+     "target": 5,
+     "note": null
+    },
+    {
+     "driver": "Weatherbook tier",
+     "now": 4,
+     "target": 5,
+     "note": null
+    },
+    {
+     "driver": "Crystal Steak tier",
+     "now": 4,
+     "target": 5,
+     "note": null
+    },
+    {
+     "driver": "Transcendent tier unlocked",
+     "now": 1,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Ticles",
@@ -7214,10 +7312,6 @@
    ],
    "dropped_non_moves": [],
    "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    },
     {
      "kind": "active goal cost",
      "text": "active goal pushes back 2 lines, biggest: Ticles: Glimbo: trade Char Coral for Monster Tax x15"
@@ -7239,12 +7333,116 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Mid W7",
+     "label": "Lunarheim boss: +30 meal max LV, +1 super talent pt, +2 gallery slots",
+     "note": "Ladder r3",
+     "source": "Toolbox",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Lunarheim boss (lore boss 6) defeated",
+       "data": "account.spelunking.loreBosses.5.defeated"
+      },
+      {
+       "name": "Cave 6 best level",
+       "data": "account.spelunking.bestCaveLevels.5"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Bizarrio boss: Ethereal sigils, +0.2% Prisma bubble mult each",
+     "note": "Ladder r4; all characters on the final cavern (Pulse 11-01)",
+     "source": "Toolbox",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Bizarrio boss (lore boss 7) defeated",
+       "data": "account.spelunking.loreBosses.6.defeated"
+      },
+      {
+       "name": "Cave 7 best level",
+       "data": "account.spelunking.bestCaveLevels.6"
+      },
+      {
+       "name": "Caves unlocked",
+       "data": "account.spelunking.cavesUnlocked"
+      },
+      {
+       "name": "Spelunking POW",
+       "data": "account.spelunking.power.value"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Amber runs: go deep, punch out before getting trapped; daily amber over extra depth",
+     "note": "Pulse 11-10 Final Cavern run then amber runs; Pulse 11-14 amber income far above depth",
+     "source": "Pulse",
+     "date": "2026-11-14",
+     "drivers": [
+      {
+       "name": "Amber gain",
+       "data": "account.spelunking.amberGain.value"
+      },
+      {
+       "name": "Amber owned",
+       "data": "account.spelunking.currentAmber"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Lunarheim boss (lore boss 6) defeated",
+     "now": true,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Cave 6 best level",
+     "now": 84,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Bizarrio boss (lore boss 7) defeated",
+     "now": false,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Cave 7 best level",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Caves unlocked",
+     "now": 6,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Spelunking POW",
+     "now": 10924332502292466000,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Amber gain",
+     "now": 799662776138794.2,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Amber owned",
+     "now": 1.17818160784451e+24,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Tastic",
@@ -7271,12 +7469,128 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W7",
+     "label": "Teal battles: win all 18, artifact find + damage first",
+     "note": "Ladder r1; fight the battles you can win (Nocturne 2024-06-02)",
+     "source": "AutoReview",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Teal wins",
+       "data": "account.summoning.careerWins.7",
+       "target": 18
+      },
+      {
+       "name": "Maple (next Teal battle) won",
+       "data": "account.summoning.allBattles.7.9.won"
+      },
+      {
+       "name": "Mr. K (1.81x artifact find) won",
+       "data": "account.summoning.allBattles.7.10.won"
+      },
+      {
+       "name": "Army damage",
+       "data": "account.summoning.armyDamage"
+      },
+      {
+       "name": "Army health",
+       "data": "account.summoning.armyHealth"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Unlock the locked Teal upgrades (Teal Tirade, Teal Knowledge, Glombolic Units...)",
+     "note": "Ladder r2; Slime Splits first (Griffy 07-19)",
+     "source": "Toolbox",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Teal Tirade level",
+       "data": "account.summoning.upgrades.7[name=Teal_Tirade].level"
+      },
+      {
+       "name": "Teal Knowledge level",
+       "data": "account.summoning.upgrades.7[name=Teal_Knowledge].level"
+      },
+      {
+       "name": "Glombolic Units level",
+       "data": "account.summoning.upgrades.7[name=Glombolic_Units].level"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Endless 100 -> more (toward 350)",
+     "note": "Ladder r3 (Griffy pushed from 357); Pulse 11-12: 350 gives 1-3 shells",
+     "source": "Griffy",
+     "date": "2026-07-29",
+     "drivers": [
+      {
+       "name": "Highest endless level",
+       "data": "account.summoning.highestEndlessLevel",
+       "target": 350
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Teal wins",
+     "now": 9,
+     "target": 18,
+     "note": null
+    },
+    {
+     "driver": "Maple (next Teal battle) won",
+     "now": false,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Mr. K (1.81x artifact find) won",
+     "now": false,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Army damage",
+     "now": 44862020834216.984,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Army health",
+     "now": 10110563396540.008,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Teal Tirade level",
+     "now": 285,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Teal Knowledge level",
+     "now": 254,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Glombolic Units level",
+     "now": 88,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Highest endless level",
+     "now": 114,
+     "target": 350,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Cat",
@@ -7331,12 +7645,105 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W7",
+     "label": "Reset supers left from old classes",
+     "note": "Ladder r1; no save path, checked with model/supertalents.py (0 found)",
+     "source": "Zack rule",
+     "date": "2026-11-21",
+     "drivers": []
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Spend open super points in the planner's sourced order",
+     "note": "Ladder r2; super talents S+ (Pulse 09-25)",
+     "source": "Griffy + Pulse",
+     "date": "2025-11-28",
+     "drivers": [
+      {
+       "name": "Zemo super points left",
+       "data": "characters.0.superTalentLeftToSpend"
+      },
+      {
+       "name": "Cat super points left",
+       "data": "characters.1.superTalentLeftToSpend"
+      },
+      {
+       "name": "Ticles super points left",
+       "data": "characters.2.superTalentLeftToSpend"
+      },
+      {
+       "name": "Topher super points left",
+       "data": "characters.9.superTalentLeftToSpend"
+      },
+      {
+       "name": "Tachio super points left",
+       "data": "characters.10.superTalentLeftToSpend"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "More points: Lunarheim lore +1; RG own talents after more Royal Armory levels",
+     "note": "Ladder r3; RG talents need the lower armory shelves (Pulse 08-26)",
+     "source": "Toolbox + Griffy/Pulse",
+     "date": "2026-08",
+     "drivers": [
+      {
+       "name": "Lunarheim boss defeated",
+       "data": "account.spelunking.loreBosses.5.defeated"
+      },
+      {
+       "name": "Royal Armory total levels",
+       "data": "account.royalGuardian.armory.totalLevels"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Zemo super points left",
+     "now": 2,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Cat super points left",
+     "now": 2,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Ticles super points left",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Topher super points left",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Tachio super points left",
+     "now": 3,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Lunarheim boss defeated",
+     "now": true,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Royal Armory total levels",
+     "now": 467,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Zemo",
@@ -7358,12 +7765,7 @@
     }
    ],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "sushi_station",
@@ -7380,12 +7782,177 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Mid W7",
+     "label": "Fuel off cap: Fuel Capacity III 0 -> 1, then Fuel Capacity II/I, Fastburn I/II",
+     "note": "Ladder r1",
+     "source": "data + AutoReview",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Fuel now",
+       "data": "account.sushiStation.fuel.current"
+      },
+      {
+       "name": "Fuel cap",
+       "data": "account.sushiStation.fuel.cap"
+      },
+      {
+       "name": "Fuel Capacity III level",
+       "data": "account.sushiStation.upgrades[name=Fuel Capacity III].level",
+       "target": 1
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Bonus tiers: Bubba meat slices (Griffy's top pick), spelunking POW",
+     "note": "Ladder r2",
+     "source": "Griffy",
+     "date": "2026-04-01",
+     "drivers": [
+      {
+       "name": "Bubba meat bonus unlocked",
+       "data": "account.sushiStation.rogBonuses.39.unlocked"
+      },
+      {
+       "name": "Spelunking POW bonus unlocked",
+       "data": "account.sushiStation.rogBonuses.20.unlocked"
+      },
+      {
+       "name": "Unique sushi made",
+       "data": "account.sushiStation.uniqueSushi"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Griffy high-tier strategy (tier 54, Perfectos), needs Research 52 (Heat of the East Wind)",
+     "note": "Ladder r3",
+     "source": "Griffy",
+     "date": "2026-04-01",
+     "drivers": [
+      {
+       "name": "Research level",
+       "data": "account.research.researchLevel",
+       "target": 52
+      },
+      {
+       "name": "Heat of the East Wind level",
+       "data": "account.sushiStation.upgrades[name=Heat of the East Wind].level"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Upgrade picks: Bottomless Shakers, Wholesale Pricing, 3rd then 2nd Degree Searing, shakers",
+     "note": "Pulse 10-21: late sushi is about sushi EXP; buy the shakers and never look back",
+     "source": "Pulse",
+     "date": "2026-10-21",
+     "drivers": [
+      {
+       "name": "Bottomless Shakers level",
+       "data": "account.sushiStation.upgrades[name=Bottomless Shakers].level"
+      },
+      {
+       "name": "Wholesale Pricing level",
+       "data": "account.sushiStation.upgrades[name=Wholesale Pricing].level"
+      },
+      {
+       "name": "3rd Degree Searing level",
+       "data": "account.sushiStation.upgrades[name=3rd Degree Searing].level"
+      },
+      {
+       "name": "2nd Degree Searing level",
+       "data": "account.sushiStation.upgrades[name=2nd Degree Searing].level"
+      },
+      {
+       "name": "Saffron Shaker level",
+       "data": "account.sushiStation.upgrades[name=Saffron Shaker].level"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Fuel now",
+     "now": 28240481.43,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Fuel cap",
+     "now": 28240481.43,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Fuel Capacity III level",
+     "now": 146,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Bubba meat bonus unlocked",
+     "now": false,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Spelunking POW bonus unlocked",
+     "now": true,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Unique sushi made",
+     "now": 30,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Research level",
+     "now": 55,
+     "target": 52,
+     "note": null
+    },
+    {
+     "driver": "Heat of the East Wind level",
+     "now": 1,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Bottomless Shakers level",
+     "now": 1,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Wholesale Pricing level",
+     "now": 1,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "3rd Degree Searing level",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "2nd Degree Searing level",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Saffron Shaker level",
+     "now": 0,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Global",
@@ -7449,12 +8016,107 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Mid W7",
+     "label": "2000 total levels (Jewel of the North Winds)",
+     "note": "Ladder r1",
+     "source": "data",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Total Tesseract levels",
+       "data": "account.tesseract.totalUpgradeLevels",
+       "target": 2000
+      },
+      {
+       "name": "Jewel of the North Winds level",
+       "data": "account.tesseract.upgrades[name=Jewel_of_the_North_Winds].level"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Inviting a Plus One above 200 (extra mob spawn)",
+     "note": "Ladder r2; Pulse: 205-210",
+     "source": "Pulse",
+     "date": "2026-09-13",
+     "drivers": [
+      {
+       "name": "Inviting a Plus One level",
+       "data": "account.tesseract.upgrades[name=Inviting_a_Plus_One].level",
+       "target": 200
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "2-min claims until claim multi ~50x, then the big claims",
+     "note": "Ladder r3; no save path for the claim multi",
+     "source": "Pulse",
+     "date": "2026-10-20",
+     "drivers": []
+    },
+    {
+     "stage": "Late W7",
+     "label": "2050 (Arcanist Damage IV), 2350 (Eternal Stream), 2600, 2750 (Fractal Tesseract)",
+     "note": "Ladder r4",
+     "source": "data",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Total Tesseract levels",
+       "data": "account.tesseract.totalUpgradeLevels",
+       "target": 2750
+      },
+      {
+       "name": "Fractal Tesseract level",
+       "data": "account.tesseract.upgrades[name=Fractal_Tesseract].level"
+      },
+      {
+       "name": "Eternal Stream level",
+       "data": "account.tesseract.upgrades[name=Eternal_Stream].level"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Total Tesseract levels",
+     "now": 2773,
+     "target": 2000,
+     "note": null
+    },
+    {
+     "driver": "Jewel of the North Winds level",
+     "now": 1,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Inviting a Plus One level",
+     "now": 86,
+     "target": 200,
+     "note": null
+    },
+    {
+     "driver": "Total Tesseract levels",
+     "now": 2773,
+     "target": 2750,
+     "note": null
+    },
+    {
+     "driver": "Fractal Tesseract level",
+     "now": 12,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Eternal Stream level",
+     "now": 30,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Cat",
@@ -7523,12 +8185,98 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W7",
+     "label": "Unlock The Button (W7 map push + Totle Research level)",
+     "note": "Ladder r1",
+     "source": "Toolbox/cards4",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Total presses",
+       "data": "account.button.totalPresses"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Use both weekly insta skips on the walls (S tier, only way through some walls)",
+     "note": "Ladder r2; presses are time-gated (Pulse 11-16)",
+     "source": "Pulse",
+     "date": "2026-09-02",
+     "drivers": [
+      {
+       "name": "Insta skips per week",
+       "data": "account.button.instaSkipsPerWeek",
+       "target": 2
+      },
+      {
+       "name": "Insta skips left",
+       "data": "account.button.instaSkipsLeft"
+      },
+      {
+       "name": "Current task progress",
+       "data": "account.button.currentTask.progress"
+      },
+      {
+       "name": "Current task requirement",
+       "data": "account.button.currentTask.requirement"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Manta Ray (1.5x all Button bonuses) when it fits",
+     "note": "Ladder r3",
+     "source": "Griffy",
+     "date": "2026-07-19",
+     "drivers": [
+      {
+       "name": "Button bonus multi",
+       "data": "account.button.bonusMulti",
+       "target": 1.5
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Total presses",
+     "now": 74,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Insta skips per week",
+     "now": 0,
+     "target": 2,
+     "note": null
+    },
+    {
+     "driver": "Insta skips left",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Current task progress",
+     "now": 36.54332608285462,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Current task requirement",
+     "now": 46.54841680454262,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Button bonus multi",
+     "now": 1.5,
+     "target": 1.5,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Global",
@@ -7538,12 +8286,7 @@
     }
    ],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "tome",
@@ -7560,12 +8303,123 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Any",
+     "label": "No Tome-only pushes; rank follows account progress",
+     "note": "Ladder r1; total points tracked, no target",
+     "source": "Griffy",
+     "date": "2026-04-23",
+     "drivers": [
+      {
+       "name": "Tome total points",
+       "data": "account.tome.totalPoints"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Gaming is the main live score driver while others near caps",
+     "note": "Ladder r2",
+     "source": "Griffy",
+     "date": "2026-07-29",
+     "drivers": [
+      {
+       "name": "Most Gaming Bits Owned points",
+       "data": "account.tome.tome[name=Most_Gaming_Bits_Owned].points",
+       "target": 480
+      },
+      {
+       "name": "Gaming Plants Evolved points",
+       "data": "account.tome.tome[name=Total_Gaming_Plants_Evolved].points",
+       "target": 290
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Close the biggest gaps when the owning system is worked: Bubbles, Lumi Menagerie, Arcade Gold Ball shop, Menagerie boosts, Resource Grade",
+     "note": "Ladder r3; Pulse 10-19: the two Menagerie rows are worth almost 1,000 points",
+     "source": "data",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Total Bubble LV points",
+       "data": "account.tome.tome[name=Total_Bubble_LV].points",
+       "target": 1750
+      },
+      {
+       "name": "Lumi Menagerie Rank points",
+       "data": "account.tome.tome[name=Luminous_Menagerie_Rank_].points",
+       "target": 1200
+      },
+      {
+       "name": "Arcade Gold Ball shop points",
+       "data": "account.tome.tome[name=Total_Arcade_Gold_Ball_Shop_Upgrade_LV].points",
+       "target": 1200
+      },
+      {
+       "name": "Menagerie boosts points",
+       "data": "account.tome.tome[name=Total_Menagerie_Boosts_Upg_LV_].points",
+       "target": 1088
+      },
+      {
+       "name": "Resource Grade points",
+       "data": "account.tome.tome[name=Total_Resource_Grade_].points",
+       "target": 870
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Tome total points",
+     "now": 40724,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Most Gaming Bits Owned points",
+     "now": 298,
+     "target": 480,
+     "note": null
+    },
+    {
+     "driver": "Gaming Plants Evolved points",
+     "now": 129,
+     "target": 290,
+     "note": null
+    },
+    {
+     "driver": "Total Bubble LV points",
+     "now": 412,
+     "target": 1750,
+     "note": null
+    },
+    {
+     "driver": "Lumi Menagerie Rank points",
+     "now": 216,
+     "target": 1200,
+     "note": null
+    },
+    {
+     "driver": "Arcade Gold Ball shop points",
+     "now": 215,
+     "target": 1200,
+     "note": null
+    },
+    {
+     "driver": "Menagerie boosts points",
+     "now": 178,
+     "target": 1088,
+     "note": null
+    },
+    {
+     "driver": "Resource Grade points",
+     "now": 181,
+     "target": 870,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Global",
@@ -7623,12 +8477,128 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Mid W7",
+     "label": "Kitchen Dream-mare 315 to 327, Cooking Knowledge 400 to 428",
+     "note": "Ladder r1",
+     "source": "Griffy + AutoReview",
+     "date": "2026-03-27",
+     "drivers": [
+      {
+       "name": "Kitchen Dream-mare level",
+       "data": "account.upgradeVault.upgrades[name=Kitchen_Dream-mare].level",
+       "target": 327
+      },
+      {
+       "name": "Cooking Knowledge level",
+       "data": "account.upgradeVault.upgrades[name=Cooking_Knowledge].level",
+       "target": 428
+      },
+      {
+       "name": "Autistopher coins",
+       "data": "characters.9.money"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Glimbo VIP pass: +2 max vault level per trade (S tier)",
+     "note": "Ladder r2; VIP pass state not in parser",
+     "source": "Pulse",
+     "date": "2026-10-21",
+     "drivers": [
+      {
+       "name": "Glimbo trades total",
+       "data": "account.minehead.glimboTotalTrades"
+      },
+      {
+       "name": "Kitchen Dream-mare max level",
+       "data": "account.upgradeVault.upgrades[name=Kitchen_Dream-mare].maxLevel"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Rest of open rows by AutoReview target",
+     "note": "Ladder r3; goal names Bubba and Wicked Smart",
+     "source": "AutoReview",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Vault total levels",
+       "data": "account.upgradeVault.totalUpgradeLevels"
+      },
+      {
+       "name": "Go Go Bubba level",
+       "data": "account.upgradeVault.upgrades[name=Go_Go_Bubba_the_Seal].level"
+      },
+      {
+       "name": "Wicked Smart level",
+       "data": "account.upgradeVault.upgrades[name=Wicked_Smart].level"
+      },
+      {
+       "name": "Cheapest open row cost (Finders Keepers)",
+       "data": "account.upgradeVault.upgrades[name=Finders_Keepers].cost"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Kitchen Dream-mare level",
+     "now": 371,
+     "target": 327,
+     "note": null
+    },
+    {
+     "driver": "Cooking Knowledge level",
+     "now": 450,
+     "target": 428,
+     "note": null
+    },
+    {
+     "driver": "Autistopher coins",
+     "now": 1.89144527265696e+36,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Glimbo trades total",
+     "now": 280,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Kitchen Dream-mare max level",
+     "now": 532,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Vault total levels",
+     "now": 10772,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Go Go Bubba level",
+     "now": 266,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Wicked Smart level",
+     "now": 454,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Cheapest open row cost (Finders Keepers)",
+     "now": 2.2848104062654672e+33,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Global",

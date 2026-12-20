@@ -96,7 +96,7 @@ Not read yet (adapters to build): Stat engine: last run 2026-12-05 on save 20261
     - Golden Sugar Cookie (Drop Rate): 10K + 100K + 1M = 1.11M
 - T3 Ribbons: put today's shelf ribbons on Yumi Peachring (19 -> 20) (daily ribbon check; top pick (Griffy 2026-08-03 ypb7kpQov30 08:21, to T20). Full order on the meals page) [boosts cooking: shelf ribbons on Yumi Peachring (T20), then cauliflower T8-9] [save 6.6h older]
 - T3 Armor Smithy: finish the Prehistoric set (reminder: 2.00x EXP Gain in all World 7 Skills)
-- T3 Cogs: rearrange the board for construction EXP (33 moves) (+32% construction EXP, build speed drops 52%) [save 6.6h older]
+- T3 Cogs: rearrange the board for construction EXP (34 moves) (+34% construction EXP, build speed drops 52%)
 - T3 Coral Reef: next Dancing Coral is +3% Research EXP (1.03K of 2.97K Neon Coral)
 - T3 Gaming: bits and palette plan (palette order is my read)
     - Next Superbit: Slabby Research, 3e67 bits, you have 9.1e64 (329x short)

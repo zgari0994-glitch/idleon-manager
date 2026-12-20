@@ -106,7 +106,7 @@ Park: Park AFK: W7 Balloon Bay, nothing finishes here, stay parked
 13. The Hole: next 10 opals go to Engineer (Caverns, not rated: has 40, corgan's best split is 44)
 14. Jar: make 1 more Master Rupie (to 1) (Caverns, not rated: corgan next-tier pick, ~1 min on all slots, bonus 0 -> 5)
 15. Clamworks: buy Pearl Value (5.2) (Clam Work, not rated: corgan rank on Tastic (best pearls/hr): Pearl Value +100% pearls/kill; 9 pearls owned)
-16. Cogs: rearrange the board for construction EXP (33 moves) (Cog Board, not rated: +32% construction EXP, build speed drops 52%)
+16. Cogs: rearrange the board for construction EXP (34 moves) (Cog Board, not rated: +34% construction EXP, build speed drops 52%)
 17. Coral Reef: next Dancing Coral is +3% Research EXP (Coral Reef, not rated: 1.03K of 2.97K Neon Coral)
 18. Dungeons: 216 boosted runs unused (Dungeons, not rated: boosted runs are banked; spend them on dungeon runs for credits/flurbos)
 19. Gaming, in this order: Next Superbit: Slabby Research, 3e67 bits, you have 9.1e64 (329x short); Palette, run these 4: Lilac Purple, Periwinkle, Babby Blue, Heather Purple (most bonus gained per plant); Missing colors closest to dropping: Chartreuse (1 in 2,736 plants), Lime Green (1 in 3,010 plants), Ocean Blue (1 in 4,105 plants); Palette luck is 37x. Sources still at 0: Gamer Luck, Lucky Snail, Exotic shop, Arcade (Gaming, not rated: palette order is my read)
