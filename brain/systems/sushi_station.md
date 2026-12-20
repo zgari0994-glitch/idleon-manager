@@ -57,3 +57,20 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T257 queue 96 stages block. Stage tag per row = my read (no creator named stages; AutoReview rates Sushi Station inside W7, not as its own stage here); rows from the approved GOAL ladder above, then Pulse 10-21 upgrade picks
+# Save 20261220T1548: fuel 28.2M / 28.2M cap (at cap again, 231M over cap), Fuel Capacity III 146; 30 of 64 sushi bonuses unlocked, 3.00x Spelunking POW (Live Octopus) on, 2.00x Bubba meat (Bubba Grand Salmon) locked; Research 55, Heat of the East Wind bought; 16 Perfectos; bucks 3.61e18, +1.43e17/hr
+# FLAGS for spec review (ladder not changed): r1 passed (Fuel Capacity III 146, not 0) but fuel is capped again; r2 half passed (spelunking POW bonus on; Bubba meat bonus still locked, and the save says 2.00x, not triple); r3 passed (Research 55 >= 52, Heat of the East Wind bought); objective stale (cap 28.2M, bucks 3.61e18, 16 Perfectos)
+stages:
+  - {stage: "Mid W7", label: "Fuel off cap: Fuel Capacity III 0 -> 1, then Fuel Capacity II/I, Fastburn I/II", note: "Ladder r1", source: "data + AutoReview", date: "2026-11-28",
+     drivers: [{name: "Fuel now", data: "account.sushiStation.fuel.current"}, {name: "Fuel cap", data: "account.sushiStation.fuel.cap"}, {name: "Fuel Capacity III level", data: "account.sushiStation.upgrades[name=Fuel Capacity III].level", target: 1}]}
+  - {stage: "Late W7", label: "Bonus tiers: Bubba meat slices (Griffy's top pick), spelunking POW", note: "Ladder r2", source: "Griffy", date: "2026-04-01",
+     drivers: [{name: "Bubba meat bonus unlocked", data: "account.sushiStation.rogBonuses.39.unlocked"}, {name: "Spelunking POW bonus unlocked", data: "account.sushiStation.rogBonuses.20.unlocked"}, {name: "Unique sushi made", data: "account.sushiStation.uniqueSushi"}]}
+  - {stage: "Late W7", label: "Griffy high-tier strategy (tier 54, Perfectos), needs Research 52 (Heat of the East Wind)", note: "Ladder r3", source: "Griffy", date: "2026-04-01",
+     drivers: [{name: "Research level", data: "account.research.researchLevel", target: 52}, {name: "Heat of the East Wind level", data: "account.sushiStation.upgrades[name=Heat of the East Wind].level"}]}
+  - {stage: "Late W7", label: "Upgrade picks: Bottomless Shakers, Wholesale Pricing, 3rd then 2nd Degree Searing, shakers", note: "Pulse 10-21: late sushi is about sushi EXP; buy the shakers and never look back", source: "Pulse", date: "2026-10-21",
+     drivers: [{name: "Bottomless Shakers level", data: "account.sushiStation.upgrades[name=Bottomless Shakers].level"}, {name: "Wholesale Pricing level", data: "account.sushiStation.upgrades[name=Wholesale Pricing].level"}, {name: "3rd Degree Searing level", data: "account.sushiStation.upgrades[name=3rd Degree Searing].level"}, {name: "2nd Degree Searing level", data: "account.sushiStation.upgrades[name=2nd Degree Searing].level"}, {name: "Saffron Shaker level", data: "account.sushiStation.upgrades[name=Saffron Shaker].level"}]}
+```
+<!-- STAGES:END -->
