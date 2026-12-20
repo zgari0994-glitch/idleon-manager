@@ -54,3 +54,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T257 queue 96 stages block. Stage tag per row = my read (no creator names Vault stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: 75 of 90 rows maxed, 10,772 total levels; Kitchen Dream-mare 371/532, Cooking Knowledge 450/500, Wicked Smart 454/584, Go Go Bubba 266/500; Autistopher coins 1.89e36; cheapest open row Finders Keepers 2.28e33; 280 Glimbo trades
+# FLAGS for spec review (ladder not changed): r1 passed (Dream-mare 371 past 327, Cooking Knowledge 450 past 428); objective stale (73/90 and 10.1K levels, now 75/90 and 10,772); check line stale (bank 1.62e33 and Topheavy Charms row, now maxed); r2 VIP pass owned or not is not in the parser, drivers are trades and one row's max level, no target
+stages:
+  - {stage: "Mid W7", label: "Kitchen Dream-mare 315 to 327, Cooking Knowledge 400 to 428", note: "Ladder r1", source: "Griffy + AutoReview", date: "2026-03-27",
+     drivers: [{name: "Kitchen Dream-mare level", data: "account.upgradeVault.upgrades[name=Kitchen_Dream-mare].level", target: 327}, {name: "Cooking Knowledge level", data: "account.upgradeVault.upgrades[name=Cooking_Knowledge].level", target: 428}, {name: "Autistopher coins", data: "characters.9.money"}]}
+  - {stage: "Late W7", label: "Glimbo VIP pass: +2 max vault level per trade (S tier)", note: "Ladder r2; VIP pass state not in parser", source: "Pulse", date: "2026-10-21",
+     drivers: [{name: "Glimbo trades total", data: "account.minehead.glimboTotalTrades"}, {name: "Kitchen Dream-mare max level", data: "account.upgradeVault.upgrades[name=Kitchen_Dream-mare].maxLevel"}]}
+  - {stage: "Late W7", label: "Rest of open rows by AutoReview target", note: "Ladder r3; goal names Bubba and Wicked Smart", source: "AutoReview", date: "2026-11-28",
+     drivers: [{name: "Vault total levels", data: "account.upgradeVault.totalUpgradeLevels"}, {name: "Go Go Bubba level", data: "account.upgradeVault.upgrades[name=Go_Go_Bubba_the_Seal].level"}, {name: "Wicked Smart level", data: "account.upgradeVault.upgrades[name=Wicked_Smart].level"}, {name: "Cheapest open row cost (Finders Keepers)", data: "account.upgradeVault.upgrades[name=Finders_Keepers].cost"}]}
+```
+<!-- STAGES:END -->
