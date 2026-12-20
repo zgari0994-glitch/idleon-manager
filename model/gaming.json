@@ -1,35 +1,30 @@
 {
  "sprouts": [
-  20,
+  19,
   20
  ],
- "bits": "4.4099836581982898e+65",
+ "bits": 9.12759953295007e+64,
  "since": [
   [
    "Dirty Shovel",
-   "4d"
+   "4h"
   ],
   [
    "Autumn Squirrel",
-   "4d"
+   "4h"
   ]
  ],
- "acorns": 173,
+ "acorns": 11,
  "shop": [],
  "snail": [
   18,
   30,
-  0,
-  0.34558233191265025,
-  0.22888926957867195
+  13,
+  0.475630419974516,
+  0.17016110172624954
  ],
- "superbits_owned": 37,
+ "superbits_owned": 38,
  "superbits_next": [
-  [
-   "Lucky Snail",
-   6e+65,
-   "+20% Palette Luck per Snail LV over 25.        Total Bonus: +{% Luck"
-  ],
   [
    "Slabby Research",
    3e+67,
@@ -44,6 +39,11 @@
    "Prayers Begone",
    2e+69,
    "If no Prayers equipped, get 2/5th bonus of all prayers, and no curses"
+  ],
+  [
+   "Plant evo",
+   9.999999999999999e+69,
+   "+1 Max Evolution for all plants. This is 250Kx rarer than normal evolutions"
   ]
  ],
  "ar": [
@@ -57,7 +57,7 @@
   {
    "group": "Snail Ranks",
    "tab": "General",
-   "label": "Envelopes owned: 13",
+   "label": "Envelopes owned: 0",
    "cur": "",
    "goal": "",
    "completed": true
@@ -73,29 +73,30 @@
    "group": "Snail Ranks",
    "tab": "Current Rank 18 Info",
    "label": "Step 1: Encourage the snail 1 times.Game will display 36.02% success, 22.23% reset chance at 1 encourages.",
-   "cur": "0",
-   "goal": "1",
+   "cur": "",
+   "goal": "\u2714",
+   "completed": true,
    "res": "snail-envelope"
   },
   {
    "group": "Snail Ranks",
    "tab": "Current Rank 18 Info",
    "label": "Step 2: Choose a safety level. 90.0% safety = 18 unspent mail",
-   "cur": "12",
+   "cur": "0",
    "goal": "18"
   },
   {
    "group": "Snail Ranks",
    "tab": "Current Rank 18 Info",
    "label": "Step 2: Choose a safety level. 95.0% safety = 30 unspent mail",
-   "cur": "12",
+   "cur": "0",
    "goal": "30"
   },
   {
    "group": "Snail Ranks",
    "tab": "Current Rank 18 Info",
    "label": "Step 2: Choose a safety level. 99.0% safety = 60 unspent mail",
-   "cur": "12",
+   "cur": "0",
    "goal": "60"
   },
   {
@@ -129,8 +130,9 @@
    "group": "Snail Ranks",
    "tab": "Relevant Encouragement Info (for resets or advancement)",
    "label": "Current Rank 18: Encourage the snail 1 times.Game will display 36.02% success, 22.23% reset chance at 1 encourages.",
-   "cur": "0",
-   "goal": "1",
+   "cur": "",
+   "goal": "\u2714",
+   "completed": true,
    "res": "snail-envelope"
   },
   {
@@ -228,5 +230,5 @@
    "res": "snail-envelope"
   }
  ],
- "snapshot": "20261220T1548"
+ "snapshot": "20261220T2226"
 }

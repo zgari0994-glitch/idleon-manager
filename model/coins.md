@@ -1,22 +1,22 @@
-# Coins vs costs · save 20261220T1548
-Money: total 1.26e+38; richest Autistastic 1.01e+38
+# Coins vs costs · save 20261220T2226
+Money: total 3.45e+37; richest Autiszemo 9.18e+36
 
 ## Upgrade Vault (cheapest next first)
-- Finders Keepers 200/250: next 2.28e+33 (11 chars can) · Autistastic can buy +46 (9.75e+37) · to max 2.16e+38 (nobody)
-- Cooking Knowledge 443/500: next 2.71e+33 (11 chars can) · Autistastic can buy +57 (3.39e+37) · to max 3.39e+37 (Autistastic)
-- Teh TOM 268/500: next 2.93e+33 (11 chars can) · Autistastic can buy +40 (8.82e+37) · to max 3.57e+56 (nobody)
-- Rest of the Essentials 161/200: next 3.73e+33 (11 chars can) · Autistastic can buy +39 (2.28e+37) · to max 2.28e+37 (Autistastic)
-- Kitchen Dream-mare 342/500: next 8.40e+33 (11 chars can) · Autistastic can buy +42 (8.88e+37) · to max 1.36e+47 (nobody)
-- Vault Mastery III 22/50: next 1.10e+34 (11 chars can) · Autistastic can buy +8 (6.10e+37) · to max 1.05e+48 (nobody)
-- Croppius Evolvius 222/250: next 2.83e+34 (11 chars can) · Autistastic can buy +28 (4.03e+37) · to max 4.03e+37 (Autistastic)
-- Go Go Bubba the Seal 266/500: next 3.02e+34 (11 chars can) · Autistastic can buy +32 (9.89e+37) · to max 1.43e+56 (nobody)
-- Bigger Better Beans 40/50: next 5.69e+34 (11 chars can) · Autistastic can buy +8 (5.78e+37) · to max 3.62e+38 (nobody)
-- 24 Karat Foods 25/50: next 1.36e+35 (10 chars can) · Autistastic can buy +5 (4.65e+37) · to max 5.12e+49 (nobody)
-- Mega Bits 275/300: next 1.68e+35 (10 chars can) · Autistastic can buy +24 (8.95e+37) · to max 1.09e+38 (nobody)
-- Smarter Villagers 45/50: next 2.09e+35 (10 chars can) · Autistastic can buy +5 (3.01e+37) · to max 3.01e+37 (Autistastic)
-- Wicked Smart 431/500: next 2.68e+35 (10 chars can) · Autistastic can buy +23 (9.07e+37) · to max 4.44e+41 (nobody)
-- Super Slab 19/20: next 3.21e+35 (10 chars can) · Autistastic can buy +1 (3.21e+35) · to max 3.21e+35 (Autiszemo, Autistocat, Autisticles)
-- Raw Damage 117/500: next 1.37e+36 (7 chars can) · Autistastic can buy +8 (6.74e+37) · to max 7.59e+103 (nobody)
+- Finders Keepers 200/250: next 2.28e+33 (11 chars can) · Autiszemo can buy +34 (8.96e+36) · to max 2.16e+38 (nobody)
+- Rest of the Essentials 162/200: next 4.47e+33 (11 chars can) · Autiszemo can buy +33 (9.15e+36) · to max 2.28e+37 (nobody)
+- Cooking Knowledge 450/500: next 6.78e+33 (11 chars can) · Autiszemo can buy +40 (9.10e+36) · to max 3.39e+37 (nobody)
+- Vault Mastery III 22/50: next 1.10e+34 (11 chars can) · Autiszemo can buy +6 (5.77e+36) · to max 1.05e+48 (nobody)
+- Croppius Evolvius 222/250: next 2.83e+34 (11 chars can) · Autiszemo can buy +20 (7.60e+36) · to max 4.03e+37 (nobody)
+- Go Go Bubba the Seal 266/500: next 3.02e+34 (11 chars can) · Autiszemo can buy +20 (8.13e+36) · to max 1.43e+56 (nobody)
+- Bigger Better Beans 40/50: next 5.69e+34 (11 chars can) · Autiszemo can buy +5 (3.67e+36) · to max 3.62e+38 (nobody)
+- 24 Karat Foods 25/50: next 1.36e+35 (10 chars can) · Autiszemo can buy +3 (2.86e+36) · to max 5.12e+49 (nobody)
+- Mega Bits 275/300: next 1.68e+35 (10 chars can) · Autiszemo can buy +12 (7.54e+36) · to max 1.09e+38 (nobody)
+- Smarter Villagers 45/50: next 2.09e+35 (10 chars can) · Autiszemo can buy +3 (2.95e+36) · to max 3.01e+37 (nobody)
+- Super Slab 19/20: next 3.21e+35 (10 chars can) · Autiszemo can buy +1 (3.21e+35) · to max 3.21e+35 (Autiszemo, Autistocat, Autisticles)
+- Teh TOM 290/500: next 3.97e+35 (10 chars can) · Autiszemo can buy +8 (7.89e+36) · to max 3.57e+56 (nobody)
+- Raw Damage 117/500: next 1.37e+36 (7 chars can) · Autiszemo can buy +3 (6.50e+36) · to max 7.59e+103 (nobody)
+- Kitchen Dream-mare 371/500: next 1.66e+36 (7 chars can) · Autiszemo can buy +4 (8.91e+36) · to max 1.36e+47 (nobody)
+- Wicked Smart 454/500: next 1.86e+37 (0 chars can) · Autiszemo can buy +0 (0.00e+00) · to max 4.44e+41 (nobody)
 
 ## Advice Fish
 - Advice on Life and Death lv 107: next 3.21e+32 · Autiszemo, Autistocat, Autisticles · bonus 5.17/10.0

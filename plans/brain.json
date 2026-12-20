@@ -1,6 +1,6 @@
 {
- "snapshot": "20261220T1548",
- "latest_utc": "2026-12-20T15:48:00+00:00",
+ "snapshot": "20261220T2226",
+ "latest_utc": "2026-12-20T22:26:00+00:00",
  "main_goal": {
   "section": "Spelunking",
   "stage": "gate",
@@ -112,7 +112,7 @@
    "system": "sailing",
    "lines": 2,
    "moved_up": 2,
-   "jumped": 3,
+   "jumped": 2,
    "jumped_need": 0,
    "jumped_top": "Ticles: Glimbo: trade Char Coral for Monster Tax x15",
    "note": null
@@ -137,7 +137,7 @@
   ]
  },
  "adapters_todo": [
-  "statengine (on demand)",
+  "Stat engine: last run 2026-12-05 on save 20261205T1917 (15.1 days older than the latest save, STALE: ask to rerun before using it). On demand only.",
   "killroy (run results shape unseen)",
   "cooking yellow points (goal pick = Zack)",
   "ribbons (upgrade engine: lands with the next daily optimizer run)",
@@ -162,18 +162,18 @@
      "tier": 0,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "need": 21,
      "serves": "gates breeding: Crucible rounds 0 -> 250",
      "age_h": 0.0,
      "items": [
-      "Claim Worker Class (mission done)",
+      "Claim Successful Operations (mission done)",
       "Closest shell missions (closest by percent done, not by time)",
       "  Crops Discovered: 294 of 300",
-      "  Successful Operations: 21 of 22",
-      "  Account LV: 11.4K of 12K",
+      "  Account LV: 11.5K of 12K",
       "  Best Waves: 1.21K of 1.3K",
-      "  Turkey Meal LVs: 111 of 120"
+      "  Turkey Meal LVs: 111 of 120",
+      "  Minehead wins: 10 of 12"
      ]
     },
     {
@@ -196,7 +196,7 @@
      ],
      "need": 21,
      "serves": "feeds salt lick: salts pay for Salt Lick levels",
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Global",
@@ -208,7 +208,7 @@
      "src": "upgrades.json:islands",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Global",
@@ -229,10 +229,10 @@
       "n": 5
      },
      "need": 31,
-     "age_h": -0.0,
+     "age_h": 6.6,
      "items": [
       "Level Multitool Stamp 180 -> 181 (+1.35% Laboratory EXP on Tastic, +0.43% Laboratory efficiency on Ticles, +0.28% Trapping efficiency on Bish, costs 1.22e+19 coins)",
-      "2 Gilded Stamps unused (use it on the Multitool Stamp max raise: 95% off cuts 74.8M Dust Mote to ~3.74M (you have 747M); +1 level = +1.35% EXP on Tastic)",
+      "2 Gilded Stamps unused (use it on the Multitool Stamp max raise: 95% off cuts 74.8M Dust Mote to ~3.74M (you have 747M); +1 level = +1.35% EXP on Tastic (stamp ranking from save 20261220T1548))",
       "Level Maxo Slappo Stamp 98 -> 99 (+0.32% accuracy on Totle, +0.13% max-hp on Totle, costs 6.98e+18 coins)",
       "Level Intellectostampo 21 -> 22 (+0.39% accuracy on Topher, costs 27.8B coins)",
       "Level Summoner Stone Stamp 8 -> 9 (+0.39% Summoning EXP on Zemo, costs 78.7B coins)",
@@ -252,19 +252,7 @@
      "src": "cooking.json",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 12,
-     "age_h": -0.0
-    },
-    {
-     "who": "Global",
-     "system": "Alchemy",
-     "text": "Alchemy: 89 particle bubble upgrades left today",
-     "why": "unused ones are lost at the daily reset; put them on Dollar Of Agility (+0.17% coins on Ticles, ~449 particles a level); Fmj (+0.14% defence on Zemo, ~1.23K particles a level)",
-     "tier": 2,
-     "rank": 0,
-     "src": "ready.py",
-     "save_utc": "2026-12-20T15:48:08Z",
-     "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Global",
@@ -286,7 +274,7 @@
       "order": 0
      },
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Global",
@@ -298,7 +286,7 @@
      "src": "clamworks.json",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Global",
@@ -308,7 +296,7 @@
      "tier": 2,
      "rank": 0,
      "src": "ready.py",
-     "save_utc": "2026-12-20T15:48:08Z",
+     "save_utc": "2026-12-20T22:26:51Z",
      "need": 0,
      "age_h": -0.0
     },
@@ -322,7 +310,7 @@
      "src": "farming.json",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Global",
@@ -334,7 +322,7 @@
      "src": "fountain.json",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Global",
@@ -356,7 +344,7 @@
       "order": 0
      },
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Global",
@@ -366,13 +354,13 @@
      "tier": 2,
      "rank": 0,
      "src": "events.py",
-     "save_utc": "20261220T1548",
+     "save_utc": "20261220T2226",
      "items": [
-      "Glacial Guild: W3 Snowfield Outskirts, Sun 4pm ET (Knight obol for the Slab drops there (Ice Guard, 1 in 60, Griffy))",
-      "  W3 Wam Wonderland, Sun 6pm ET",
+      "Glacial Guild: W3 Wam Wonderland, Sun 6pm ET (Knight obol for the Slab drops there (Ice Guard, 1 in 60, Griffy))",
       "  W3 Mamooooth Mountain, Mon 2pm ET",
       "  W3 Signature Slopes, Mon 9pm ET",
       "  W3 Cryo Catacombs, Wed 11pm ET",
+      "  W3 Mamooooth Mountain, Thu 7am ET",
       "Retool Silver Obol of Pop Pop (+3 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))",
       "Retool 10x Silver Obol of Pop Pop (+2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))",
       "Retool 4x Golden Obol of Triple Sixes (+3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread))",
@@ -410,7 +398,7 @@
      "src": "opal.json",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Global",
@@ -432,17 +420,17 @@
       "order": 0
      },
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Global",
      "system": "Advice Fish",
-     "text": "Advice Fish: Advice on Sleeping 6 -> 33, Advice on Being Tired 43 -> 57",
+     "text": "Advice Fish: Advice on Sleeping 6 -> 36, Advice on Being Tired 43 -> 60",
      "why": "cheaper per gain than the next Vault buys",
      "tier": 3,
      "rank": 1,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "need": 54,
      "serves": "boosts spelunking: Advice on Being Tired when affordable (my read)",
      "chain": true,
@@ -465,7 +453,7 @@
       "Shellslug (W7 Barnacle Curb): Cat, 10h, 909M kills left"
      ],
      "need": 23,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Global",
@@ -484,7 +472,7 @@
       "Golden Sugar Cookie (Drop Rate): 10K + 100K + 1M = 1.11M"
      ],
      "need": 21,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Global",
@@ -497,7 +485,7 @@
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 12,
      "serves": "boosts cooking: shelf ribbons on Yumi Peachring (T20), then cauliflower T8-9",
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Global",
@@ -507,7 +495,7 @@
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -521,17 +509,17 @@
      "src": "cogs.json",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Global",
      "system": "Coral Reef",
      "text": "Coral Reef: next Dancing Coral is +3% Research EXP",
-     "why": "1.01K of 2.97K Neon Coral",
+     "why": "1.03K of 2.97K Neon Coral",
      "tier": 3,
      "rank": 2,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -543,17 +531,16 @@
      "tier": 3,
      "rank": 1,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "items": [
-      "Next Superbit: Lucky Snail, 6e65 bits, you have 4.4e65 (1x short)",
-      "It does nothing until the snail is past Lv 25 (it's 18 now), so the first one that helps is Slabby Research at 3e67",
+      "Next Superbit: Slabby Research, 3e67 bits, you have 9.1e64 (329x short)",
       "Days left can't be read yet: bits only bank when you harvest",
       "Bits sources giving nothing yet: Log Game (needs the Pro Log Flipper Superbit), Lamp, DJ Musto palette color, Meritocracy",
       "Palette, run these 4: Lilac Purple, Periwinkle, Babby Blue, Heather Purple (most bonus gained per plant)",
       "Running now: Pair Green, Light Cyan, Creamy Orange, Peachy Pink",
       "Best Black Star picks: Minty Blue, Pair Green, Offwhite",
-      "Missing colors closest to dropping: Chartreuse (1 in 2,753 plants), Lime Green (1 in 3,029 plants), Ocean Blue (1 in 4,130 plants)",
-      "Palette luck is 36x. Sources still at 0: Gamer Luck, Lucky Snail, Exotic shop, Arcade"
+      "Missing colors closest to dropping: Chartreuse (1 in 2,736 plants), Lime Green (1 in 3,010 plants), Ocean Blue (1 in 4,105 plants)",
+      "Palette luck is 37x. Sources still at 0: Gamer Luck, Lucky Snail, Exotic shop, Arcade"
      ],
      "need": 0,
      "age_h": 0.0
@@ -568,7 +555,7 @@
      "src": "jar.json",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Global",
@@ -580,7 +567,7 @@
      "src": "jelly.json",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Global",
@@ -590,7 +577,7 @@
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -598,18 +585,18 @@
      "who": "Global",
      "system": "Sushi",
      "text": "Sushi: buy these for bucks per hour",
-     "why": "32% more bucks an hour, each pays itself back within 2 days",
+     "why": "33% more bucks an hour, each pays itself back within 2 days",
      "tier": 3,
      "rank": 1,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "items": [
-      "1. Customer Surcharge I 221 -> 265",
-      "2. Customer Surcharge II 157 -> 192",
-      "3. Sushi Tier Vision 141 -> 169",
-      "4. Hourly Wage Meter 414 -> 467",
-      "5. Customer Surcharge III 93 -> 101",
-      "Also affordable, they don't raise bucks per hour directly so they can't be ranked: Fastburn Fuel II, Fastburn Fuel I, Shake N' Bake, Quickpay Fee, Wholesale Pricing, Fuel Capacity III, Milktoast Slot, Superior Sushi Skillz, Fastburn Fuel III, Fuel Capacity II, Quality Freshness, Hot Slot, Fuel Capacity IV, Fuel Capacity I, Bottomless Shakers, Fastburn Fuel IV, Charcoal Fireplace",
+      "1. Customer Surcharge I 221 -> 266",
+      "2. Customer Surcharge II 157 -> 193",
+      "3. Sushi Tier Vision 141 -> 170",
+      "4. Hourly Wage Meter 414 -> 469",
+      "5. Customer Surcharge III 93 -> 102",
+      "Also affordable, they don't raise bucks per hour directly so they can't be ranked: Fastburn Fuel II, Fastburn Fuel I, Shake N' Bake, Quickpay Fee, Wholesale Pricing, Fuel Capacity III, Milktoast Slot, Superior Sushi Skillz, Fastburn Fuel III, Fuel Capacity II, Quality Freshness, Hot Slot, Fuel Capacity IV, Fuel Capacity I, Bottomless Shakers, Fastburn Fuel IV, Charcoal Fireplace, Sushi Slot",
       "Locked by Research (you're at 55): 2nd Degree Searing at 56, Copper Firelighter at 57, Saffron Shaker at 58"
      ],
      "need": 0,
@@ -619,18 +606,18 @@
      "who": "Global",
      "system": "The Button",
      "text": "The Button: Have a total Palette Multi of 47x or higher in Gaming",
-     "why": "you have 36.3",
+     "why": "you have 36.5",
      "tier": 3,
      "rank": 8,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
     {
      "who": "Global",
      "system": "Tome",
-     "text": "Tome: 40,618 points, 7,350 to the next bracket",
+     "text": "Tome: 40,724 points, 7,244 to the next bracket",
      "why": "closest to their next step",
      "tier": 3,
      "rank": 9,
@@ -644,28 +631,28 @@
       "Total Research Grid Upgrades: 85 of 88"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Global",
      "system": "Vault",
      "text": "Vault: next 10 buys in order",
-     "why": "all 10 plus the Advice Fish buys take 0% of your coins; order is my read",
+     "why": "all 10 plus the Advice Fish buys take 1% of your coins; order is my read",
      "tier": 3,
      "rank": 1,
      "src": "books.json",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "items": [
       "1. Vault Mastery III to 23",
       "2. Vault Mastery III to 24",
-      "3. Cooking Knowledge to 444",
-      "4. Cooking Knowledge to 445",
-      "5. Finders Keepers to 201",
-      "6. Cooking Knowledge to 446",
-      "7. Finders Keepers to 202",
-      "8. Cooking Knowledge to 447",
-      "9. Cooking Knowledge to 448",
-      "10. Rest of the Essentials to 162"
+      "3. Finders Keepers to 201",
+      "4. Finders Keepers to 202",
+      "5. Vault Mastery III to 25",
+      "6. Finders Keepers to 203",
+      "7. Rest of the Essentials to 162",
+      "8. Finders Keepers to 204",
+      "9. Rest of the Essentials to 163",
+      "10. Cooking Knowledge to 444"
      ],
      "need": 0,
      "age_h": 0.0
@@ -683,7 +670,7 @@
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -695,7 +682,7 @@
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "items": [
       "1. Wraith Damage V 92 -> 98",
       "2. Bovinae Hoarding 46 -> 48",
@@ -725,7 +712,7 @@
       "#40 Apocalypse Zow, book to 339: +1.1% damage, takes 65 points"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     }
    ],
    "park": {
@@ -735,7 +722,7 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-20T15:48:08.391000+00:00",
-    "age_h": -0.0,
+    "age_h": 6.6,
     "good_until": "nothing finishes here, stay parked"
    }
   },
@@ -752,7 +739,7 @@
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 42,
      "serves": "feeds compass: Emperor dust bonus",
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Cat",
@@ -764,7 +751,7 @@
      "src": "prisma.json",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Cat",
@@ -774,7 +761,7 @@
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -786,7 +773,7 @@
      "tier": 3,
      "rank": -5,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "items": [
       "Pure Opal Rhombol (Bolsters 'Depot Studies PhD'): needs 5K Tottoise (have 8.33K), 100M Bill Jack Pep, 10K Lullaby Airway spice",
       "Eternal Energy Jewel (Boosts entire Lab): needs 1K Dark Lantern (have 1.23M), 10M Sticky Bun, 10K Bamboo Forest spice"
@@ -811,30 +798,30 @@
       "#44 Gilded Sword, book to 339: +0.951% damage, takes 102 points"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Cat",
      "system": "Summoning",
      "text": "Summoning: buy these for the next Teal fight (Maple and her Nostalgic Spearfish, win = 18.50x Total DMG)",
-     "why": "army health 10.1T to 11.7T, damage 44.9T to 46.1T, all affordable now",
+     "why": "army health 10.1T to 11.8T, damage 44.9T to 46.1T, all affordable now",
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "items": [
-      "1. Undying Units 140 -> 149",
+      "1. Undying Units 140 -> 153",
       "2. Glombolic Units 88 -> 93",
       "3. Infinite Health 151 -> 156",
-      "4. Unit Hitpoints 252 -> 263",
-      "5. Unit Wellness 207 -> 223",
-      "6. Unit Ache Pea 197 -> 205"
+      "4. Unit Hitpoints 252 -> 264",
+      "5. Unit Wellness 207 -> 224",
+      "6. Unit Ache Pea 197 -> 206"
      ],
      "more": [
       "7. Allstar 7 -> 8",
-      "8. Unit Constitution 212 -> 217",
-      "9. Unit Health 226 -> 238",
-      "10. Unit Blood 150 -> 159",
+      "8. Unit Constitution 212 -> 218",
+      "9. Unit Health 226 -> 239",
+      "10. Unit Blood 150 -> 160",
       "11. HP Laundering 91 -> 92"
      ],
      "more_title": "5 more buys",
@@ -849,7 +836,7 @@
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "items": [
       "1. Verdon Hoarding 43 -> 46",
       "2. Arcanist Cataclysm III 70 -> 78",
@@ -870,7 +857,7 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-20T15:48:08.391000+00:00",
-    "age_h": -0.0,
+    "age_h": 6.6,
     "good_until": "nothing finishes here, stay parked"
    }
   },
@@ -888,7 +875,7 @@
      "need": 0,
      "goal": "sailing_boats_400_600",
      "goal_from_tier": 3,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Ticles",
@@ -902,7 +889,7 @@
      "need": 0,
      "goal": "sailing_boats_400_600",
      "goal_from_tier": 2,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Ticles",
@@ -914,7 +901,7 @@
      "src": "glimbo.json",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Ticles",
@@ -926,31 +913,19 @@
      "src": "minehead.json",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": -0.0
-    },
-    {
-     "who": "Ticles",
-     "system": "Super Talents",
-     "text": "Super Talents: you have 2 points to spend",
-     "why": "unspent on the save",
-     "tier": 2,
-     "rank": 0,
-     "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
-     "need": 0,
-     "age_h": 0.0
+     "age_h": 6.6
     },
     {
      "who": "Ticles",
      "system": "Lab",
-     "text": "Lab: swap Chocolatey Chip for Conductive Processor",
-     "why": "+0.932% Catching afk while AFK on Catching, nothing that counts drops; spare chip from the Repository",
+     "text": "Lab: swap Chocolatey Chip for Wood Chip",
+     "why": "+1.55% kills while fighting, nothing that counts drops; spare chip from the Repository",
      "tier": 3,
      "rank": 1,
      "src": "books.json",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Ticles",
@@ -969,7 +944,7 @@
       "#52 Speedna, book to 339: +0.778% damage (other preset), takes 168 points"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     }
    ],
    "park": {
@@ -979,7 +954,7 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-20T15:48:08.391000+00:00",
-    "age_h": -0.0,
+    "age_h": 6.6,
     "good_until": "nothing finishes here, stay parked"
    }
   },
@@ -1002,7 +977,7 @@
      "need": 54,
      "chain": true,
      "main": true,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Tastic",
@@ -1015,7 +990,7 @@
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 21,
      "serves": "feeds salt lick: salts pay for Salt Lick levels",
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Tastic",
@@ -1034,7 +1009,7 @@
       "#48 Gamer Strength, book to 339: +0.842% damage, takes 139 points"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Tastic",
@@ -1141,7 +1116,7 @@
      ],
      "more_title": "Every layout change, outpost by outpost",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     }
    ],
    "park": {
@@ -1151,7 +1126,7 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-20T15:48:08.391000+00:00",
-    "age_h": -0.0,
+    "age_h": 6.6,
     "good_until": "nothing finishes here, stay parked"
    }
   },
@@ -1168,21 +1143,21 @@
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 21,
      "serves": "gates breeding: Menagerie rank 6 -> 7 needs 3 shells",
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Snehebatu blessing 140 -> 141",
-     "why": "now +364% Divinity PTS Gain; costs 1.86e+35 bits, you have 4.41e+65",
+     "why": "now +364% Divinity PTS Gain; costs 1.86e+35 bits, you have 9.13e+64",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "spend": {
       "res": "bits",
       "cost": 1.8550894892833458e+35,
-      "have": 4.40998365819829e+65,
+      "have": 9.12759953295007e+64,
       "gain": 0.5603448275862069,
       "n": 0,
       "order": 0
@@ -1194,15 +1169,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Arctis blessing 140 -> 141",
-     "why": "now +546% Divinity PTS Gain; costs 3.62B gold, you have 34.6B",
+     "why": "now +546% Divinity PTS Gain; costs 3.62B gold, you have 56.8B",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "spend": {
       "res": "gold",
       "cost": 3617391300.9004045,
-      "have": 34634085842.5903,
+      "have": 56765476052.7325,
       "gain": 0.6037151702786377,
       "n": 0,
       "order": 0
@@ -1214,15 +1189,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Nobisect blessing 168 -> 169",
-     "why": "now +8,400 All Skill Efficiency; costs 3.30e+63 bits, you have 4.41e+65",
+     "why": "now +8,400 All Skill Efficiency; costs 3.30e+63 bits, you have 9.13e+64",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "spend": {
       "res": "bits",
       "cost": 3.30252079424523e+63,
-      "have": 4.40998365819829e+65,
+      "have": 9.12759953295007e+64,
       "gain": 0,
       "n": 0,
       "order": 1
@@ -1234,15 +1209,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Goharut blessing 138 -> 139",
-     "why": "now +718% Sailing Speed; costs 4.80e+63 bits, you have 4.41e+65",
+     "why": "now +718% Sailing Speed; costs 4.80e+63 bits, you have 9.13e+64",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "spend": {
       "res": "bits",
       "cost": 4.800598310434211e+63,
-      "have": 4.40998365819829e+65,
+      "have": 9.12759953295007e+64,
       "gain": 0,
       "n": 0,
       "order": 2
@@ -1254,15 +1229,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Omniphau blessing 140 -> 141",
-     "why": "now +728% Divinity PTS Gain; costs 43.5M particles, you have 17.3B",
+     "why": "now +728% Divinity PTS Gain; costs 43.5M particles, you have 21B",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "spend": {
       "res": "particles",
       "cost": 43522236.12416758,
-      "have": 17313649564.67,
+      "have": 20950683704.0066,
       "gain": 0.6280193236714976,
       "n": 0,
       "order": 1
@@ -1274,15 +1249,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Purrmep blessing 199 -> 200",
-     "why": "now +776% Sailing Speed; costs 1.17e+35 coins, you have 1.26e+38",
+     "why": "now +776% Sailing Speed; costs 1.17e+35 coins, you have 3.45e+37",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "spend": {
       "res": "coins",
       "cost": 1.1661480730882475e+35,
-      "have": 1.2556035551922852e+38,
+      "have": 3.4490163476830386e+37,
       "gain": 0,
       "n": 0,
       "order": 0
@@ -1294,15 +1269,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Flutterbis blessing 130 -> 131",
-     "why": "now +169% Total Damage; costs 894M particles, you have 17.3B",
+     "why": "now +169% Total Damage; costs 894M particles, you have 21B",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "spend": {
       "res": "particles",
       "cost": 894163805.6408606,
-      "have": 17313649564.67,
+      "have": 20950683704.0066,
       "gain": 0,
       "n": 0,
       "order": 2
@@ -1314,15 +1289,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Kattlekruk blessing 114 -> 115",
-     "why": "now +148% Total Damage; costs 7.40e+63 bits, you have 4.41e+65",
+     "why": "now +148% Total Damage; costs 7.40e+63 bits, you have 9.13e+64",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "spend": {
       "res": "bits",
       "cost": 7.395104114874203e+63,
-      "have": 4.40998365819829e+65,
+      "have": 9.12759953295007e+64,
       "gain": 0,
       "n": 0,
       "order": 3
@@ -1334,15 +1309,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Bagur blessing 80 -> 81",
-     "why": "now +520% Sailing Speed; costs 13.3M particles, you have 17.3B",
+     "why": "now +520% Sailing Speed; costs 13.3M particles, you have 21B",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "spend": {
       "res": "particles",
       "cost": 13288396.785101194,
-      "have": 17313649564.67,
+      "have": 20950683704.0066,
       "gain": 0,
       "n": 0,
       "order": 3
@@ -1368,7 +1343,7 @@
       "order": 1
      },
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Bish",
@@ -1388,7 +1363,7 @@
       "order": 0
      },
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Bish",
@@ -1407,7 +1382,7 @@
       "#39 Symbols Of Beyond ~p, book to 339: +1.19% damage, takes 65 points"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     }
    ],
    "park": {
@@ -1417,7 +1392,7 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-20T15:48:08.391000+00:00",
-    "age_h": -0.0,
+    "age_h": 6.6,
     "good_until": "nothing finishes here, stay parked"
    }
   },
@@ -1433,7 +1408,7 @@
      "src": "traps.json",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Tacular",
@@ -1445,7 +1420,7 @@
      "src": "upgrades.json:breeding",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 21,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Tacular",
@@ -1457,7 +1432,7 @@
      "src": "traps.json",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Tacular",
@@ -1469,19 +1444,19 @@
      "src": "traps.json",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Tacular",
      "system": "Traps",
      "text": "Put 14 traps on Mousey (40h) for Bubonic Burp 12 -> 13",
-     "why": "needs 887M more, one 40h box of 14 covers it",
+     "why": "needs 888M more, one 40h box of 14 covers it",
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Tacular",
@@ -1493,7 +1468,7 @@
      "src": "traps.json",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Tacular",
@@ -1503,7 +1478,7 @@
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "items": [
       "1. Tempest Damage 168 -> 214",
       "2. Tempest Damage III 162 -> 265",
@@ -1537,19 +1512,19 @@
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "need": 21,
      "age_h": 0.0
     },
     {
      "who": "Tacular",
      "system": "Breeding",
-     "text": "Breeding: 5 territory pet swaps, about +4.5% spice",
-     "why": "The Beach Boys: Stilted Seeker (171K) out, stored Stilted Seeker (Borger gene, 270K) in; Mama Mia and the Babbies: Mafioso (269K) out, stored Whale (Badumdum gene, 220K) in; Branchial Heirarchy: Mafioso (189K) out, stored Mafioso (Forager gene, 269K) in; Dr. Def, phD MD: Stilted Seeker (165K) out, stored Stilted Seeker (Borger gene, 171K) in; The Sands of Time: Stilted Seeker (175K) out, stored Stilted Seeker (Borger gene, 271K) in (Toolbox forage formula; spice per bar fill is my read)",
+     "text": "Breeding: 5 territory pet swaps, about +5.2% spice",
+     "why": "The Beach Boys: Stilted Seeker (171K) out, stored Stilted Seeker (Borger gene, 270K) in; Mr Johnson's Pottery Class: Mafioso (362K) out, stored Whale (Badumdum gene, 220K) in; Branchial Heirarchy: Mafioso (189K) out, stored Mafioso (Forager gene, 362K) in; Dr. Def, phD MD: Stilted Seeker (165K) out, stored Stilted Seeker (Borger gene, 171K) in; The Sands of Time: Stilted Seeker (175K) out, stored Stilted Seeker (Borger gene, 284K) in (Toolbox forage formula; spice per bar fill is my read)",
      "tier": 3,
      "rank": 1,
      "src": "territory.py",
-     "save_utc": "20261220T1548",
+     "save_utc": "20261220T2226",
      "need": 21,
      "age_h": null
     },
@@ -1561,7 +1536,7 @@
      "tier": 3,
      "rank": 5,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "need": 21,
      "age_h": 0.0
     },
@@ -1582,7 +1557,7 @@
       "#53 Veins Of The Infernal, book to 339: +0.708% damage, takes 83 points"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Tacular",
@@ -1594,7 +1569,7 @@
      "src": "traps.json",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Tacular",
@@ -1606,7 +1581,7 @@
      "src": "traps.json",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     }
    ],
    "park": {
@@ -1616,7 +1591,7 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-20T15:48:08.391000+00:00",
-    "age_h": -0.0,
+    "age_h": 6.6,
     "good_until": "nothing finishes here, stay parked"
    }
   },
@@ -1634,7 +1609,7 @@
      "need": 54,
      "serves": "gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)",
      "chain": true,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Totle",
@@ -1646,7 +1621,7 @@
      "src": "books.json",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Totle",
@@ -1665,7 +1640,7 @@
       "#28 Gilded Sword, book to 339: +3.59% damage, takes 169 points"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     }
    ],
    "park": {
@@ -1675,7 +1650,7 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-20T15:48:08.391000+00:00",
-    "age_h": -0.0,
+    "age_h": 6.6,
     "good_until": "nothing finishes here, stay parked"
    }
   },
@@ -1692,19 +1667,7 @@
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 21,
      "serves": "feeds salt lick: salts pay for Salt Lick levels",
-     "age_h": -0.0
-    },
-    {
-     "who": "Matic",
-     "system": "Lab",
-     "text": "Lab: swap Chocolatey Chip for Wood Chip",
-     "why": "+0.168% kills while fighting, nothing that counts drops; spare chip from the Repository",
-     "tier": 3,
-     "rank": 1,
-     "src": "books.json",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
-     "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Matic",
@@ -1723,7 +1686,7 @@
       "#42 Absolute Unit, book to 339: +1.01% coins (other preset), takes 158 points"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     }
    ],
    "park": {
@@ -1733,7 +1696,7 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-20T15:48:08.391000+00:00",
-    "age_h": -0.0,
+    "age_h": 6.6,
     "good_until": "nothing finishes here, stay parked"
    }
   },
@@ -1756,7 +1719,7 @@
       "#49 Symbols Of Beyond ~p, book to 339: +0.829% damage, takes 42 points"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     }
    ],
    "park": {
@@ -1766,7 +1729,7 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-20T15:48:08.391000+00:00",
-    "age_h": -0.0,
+    "age_h": 6.6,
     "good_until": "nothing finishes here, stay parked"
    }
   },
@@ -1789,7 +1752,7 @@
       "#37 Built Different, book to 339: +1.52% coins (other preset), takes 51 points"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     }
    ],
    "park": {
@@ -1799,7 +1762,7 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-20T15:48:08.391000+00:00",
-    "age_h": -0.0,
+    "age_h": 6.6,
     "good_until": "nothing finishes here, stay parked"
    }
   },
@@ -1813,7 +1776,7 @@
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -1825,7 +1788,7 @@
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-20T15:48:00+00:00",
+     "save_utc": "2026-12-20T22:26:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -1839,7 +1802,7 @@
      "src": "books.json",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     },
     {
      "who": "Tachio",
@@ -1856,7 +1819,7 @@
       "#43 Lucky Clover, book to 339: +0.978% damage (other preset), takes 239 points"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 6.6
     }
    ],
    "park": {
@@ -1866,7 +1829,7 @@
     "before_claim": [],
     "src": "afk.json",
     "save_utc": "2026-12-20T15:48:08.391000+00:00",
-    "age_h": -0.0,
+    "age_h": 6.6,
     "good_until": "nothing finishes here, stay parked"
    }
   }

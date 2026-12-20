@@ -1,4 +1,4 @@
-# Buff sources · save 20261220T1548 vs 20261220T0311
+# Buff sources · save 20261220T2226 vs 20261220T1548
 25 stats, 231 sources owned, 180 missing
 
 ## Active: Sources of Crystal Spawn Chance  (12 owned / 3 missing)
@@ -18,8 +18,8 @@
 - [x] Best Crystal Spawn Chance on Non-Jman: 7.0930% (1 in 14.10)
 - [x] Best Crystal Spawn Chance on Jman: 24.4461% (1 in 4.09)
 
-## Drop Rate: Account wide sources of Drop Rate (+7970.0%)  (39 owned / 40 missing)
-- [ ] Bosses n Nightmares- Domeo Magmus card:+6/10.5% Total Drop Rate (Passive) 4 -> 7 · Autistronaut
+## Drop Rate: Account wide sources of Drop Rate (+7977.0%)  (39 owned / 40 missing)
+- [ ] Bosses n Nightmares- Domeo Magmus card:+7.5/10.5% Total Drop Rate (Passive) 5 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Ancient Golem card:+12/28% Total Drop Rate (Passive) 3 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Crystal Glunko card:+0/42% Total Drop Rate (Passive) 0 -> 7 · Autistronaut
 - [ ] Events- IdleOn 4th Anniversary card:+0/14% Drop Rate (Passive) 0 -> 7 · Autistronaut
@@ -37,7 +37,7 @@
 - [ ] Alchemy Bubbles - Droppin Loads: +32.57/39.6% Drop RateNext breakpoint: 90% value at level 630 307 -> 6930 · Autistocat
 - [ ] Sigils - Level 3 Trove: +180/1200% 3 -> 5 · Autistocat
 - [x] Weekly Ballot - Drop Rate: +0.0/96.9%(Buff is Inactive)
-- [ ] Equinox: Faux Jewels: +115/180% Drop Rate 23 -> 36 · Autistopher
+- [ ] Equinox: Faux Jewels: +120/180% Drop Rate 24 -> 36 · Autistopher
 - [x] Armor Set - Efaunt Set: +25.0% Drop Rate
 - [x] Hat Rack - Drop Rate: +181.35%45 hats, 1.55x multi
 - [x] Hat Rack - Drop Rate Multi: +3.1%45 hats, 1.55x multi
@@ -45,7 +45,7 @@
 - [ ] Breeding - Shiny Xylobone: +10/20% Drop Rate 10 -> 20 · Autistacular
 - [ ] Breeding - Shiny Choccie: +5/20% Drop Rate 5 -> 20 · Autistacular
 - [ ] Grey Tome Book: 1.81x higher bonuses from the Tome(1.00 per level: Not scaled by Writhing Grimoire) 81 -> 150 · Autistopher
-- [x] Tome- Red Pages:+236.7% Drop Rate40,624 Total Tome PointsIncreases every 100 points over 8000
+- [x] Tome- Red Pages:+237.2% Drop Rate40,720 Total Tome PointsIncreases every 100 points over 8000
 - [x] Cape Vine - Chains of the Gilded Vaultguard+11.6% Drop Rate MultiPlain Vine: 0.29x
 - [ ] Cape Vine - Lovely Balloon+250% Drop RateNot deposited 0 -> 1 · Autistachio
 - [x] Cape Vine - Molten Cloak+8.7% Drop RatePlain Vine: 0.29x
@@ -243,7 +243,7 @@
 - [ ] Sample It bubble: +9.70/10% 169 -> 200 · Autistocat
 - [x] Salt Lick bonus: +10/10%
 - [x] W3 merit: +5/5%
-- [x] Maestro Family Bonus: 5.46/4.5% at Class Level 1035
+- [x] Maestro Family Bonus: 5.46/4.5% at Class Level 1036
 - [x] Stamps - Amplestample Stamp: +7.43% Sample Size
 - [x] Stamps - Stample Stamp: +6.67% Sample Size
 - [x] Lab Bonus - Certified Stamp Book: 2/2x(Already applied to Stamps above)
@@ -268,7 +268,7 @@
 - [ ] Autistopher: Prayer not needed. You may remove if desired. 👍 98.9% -> 90% · Autiszemo
 - [ ] Autistachio: Prayer not needed, not worn. 👍 98.9% -> 90% · Autiszemo
 
-## Sampling: Sources of Printer Output. Grand Total: 99.675 - 598.051x  (9 owned / 5 missing)
+## Sampling: Sources of Printer Output. Grand Total: 99.701 - 598.207x  (9 owned / 5 missing)
 - [x] Blue Dot before your sample = Only 2x from Lab is active
 - [x] Yellow Star = Only 3x from Harriep is active
 - [x] Purple Swirl = 6x total from Lab and Harriep
@@ -296,7 +296,7 @@
 ## Library: Sources of bonus talent levels beyond book levels  (37 owned / 4 missing)
 - [x] Set bonus: Kattlekruk Set: +5/5
 - [x] Companion: Rift Slug: +35/35
-- [ ] ES Family Bonus: +14.Next increase at Class Level: 1022 -> 1118 · account
+- [ ] ES Family Bonus: +14.Next increase at Class Level: 1031 -> 1118 · account
 - [ ] Equinox: Equinox Symbols: +0/24 0 -> 24 · Autistopher
 - [x] W5 Achievement: Maroon Warship: +1/1
 - [ ] Rift: Sneaking Mastery: +0/5 (Mastery III) 2 -> 3 · Autistacular
@@ -396,7 +396,7 @@
 - [ ] Menagerie Unlock 21: Boost the Max Cooking LV by +10Costs 29.75M Lumi, needs a higher Menagerie Rank 0 -> 1 · Autiszemo
 
 ## Sailing: Sources of Sailing Speed  (11 owned / 11 missing)
-- [x] Total Sailing Speed bonus: 95550.23x
+- [x] Total Sailing Speed bonus: 95714.26x
 - [ ] Anyone Minor Linked to Purrmep: +0.00% 0 -> 1 · Autisticles
 - [ ] Smolderin' Plateau- Crawler card:+20/28% Sailing Speed (Passive) 5 -> 7 · Autistronaut
 - [ ] Bosses n Nightmares- Kattlekruk card:+24/42% Sailing Speed (Passive) 4 -> 7 · Autistronaut
@@ -405,7 +405,7 @@
 - [x] Purrmep Blessing: +597%
 - [x] Weekly Ballot - 1.000/2.275x(Buff is Inactive)
 - [ ] Bagur Blessing: +400% 80 -> 100 · Autisticles
-- [ ] Artifact - 10 AD Tablet: +4147.63/5806.68% 5 -> 7 · Autisticles
+- [ ] Artifact - 10 AD Tablet: +4184.99/5858.99% 5 -> 7 · Autisticles
 - [ ] Stamps - Sailboat Stamp: +237.5% Sailing Speed 95 -> 160 · Autistopher
 - [ ] Statues - Zenith Boat Statue: +12,631.74% Sailing Spd 372 -> ∞ · Autisticles
 - [ ] Meal - Popped Corn: +3,758.772% Sailing Speed 111 -> 180 · Autiszemo
