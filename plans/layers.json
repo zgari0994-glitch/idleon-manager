@@ -2,7 +2,7 @@
  "snapshot": "20261220T1548",
  "account_stage": "Late W7",
  "n": 107,
- "creator_gaps": 104,
+ "creator_gaps": 103,
  "unmatched_action_systems": {},
  "systems": [
   {
@@ -471,12 +471,150 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W6",
+     "label": "Next skull, closest mob first",
+     "note": "Push every mob to its next skull tier, closest first; world ranks rise with skulls",
+     "source": "Toolbox (ladder r1-r3); Griffy keep leveling Death Note",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "W1 rank",
+       "data": "account.deathNote.0.rank"
+      },
+      {
+       "name": "W2 rank",
+       "data": "account.deathNote.1.rank"
+      },
+      {
+       "name": "W3 rank",
+       "data": "account.deathNote.2.rank"
+      },
+      {
+       "name": "W4 rank",
+       "data": "account.deathNote.3.rank"
+      },
+      {
+       "name": "W5 rank",
+       "data": "account.deathNote.4.rank"
+      },
+      {
+       "name": "W6 rank",
+       "data": "account.deathNote.5.rank"
+      },
+      {
+       "name": "W7 rank",
+       "data": "account.deathNote.6.rank"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W6",
+     "label": "Multikill + last bonus tier",
+     "note": "Multikill (100% accuracy, damage 2x mob HP) is the best kill mechanic; Kill per Kill doubles Death Note kills. 100M = last bonus tier, 250M cap gives nothing",
+     "source": "Griffy 2025-11-14; Griffy (undated) 100M tier; KB Ultimate Combat Ep.2 (2022)",
+     "date": "2025-11-14",
+     "drivers": [
+      {
+       "name": "Boomy Mine kills (W7)",
+       "data": "account.deathNote.6.mobs.13.kills",
+       "target": 100000000
+      },
+      {
+       "name": "Shellslug kills (W7)",
+       "data": "account.deathNote.6.mobs.3.kills",
+       "target": 100000000
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Eclipse skulls",
+     "note": "1B kills per mob = Eclipse skull, multiplicative damage; slow without big multikill",
+     "source": "Griffy",
+     "date": "2026-10-28",
+     "drivers": [
+      {
+       "name": "Eamsy Earl kills (W7)",
+       "data": "account.deathNote.6.mobs.2.kills",
+       "target": 1000000000
+      },
+      {
+       "name": "Pirate Deckhand kills (W7)",
+       "data": "account.deathNote.6.mobs.15.kills",
+       "target": 1000000000
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "W1 rank",
+     "now": 300,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "W2 rank",
+     "now": 220,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "W3 rank",
+     "now": 280,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "W4 rank",
+     "now": 260,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "W5 rank",
+     "now": 260,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "W6 rank",
+     "now": 280,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "W7 rank",
+     "now": 308,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Boomy Mine kills (W7)",
+     "now": 94290779.52167612,
+     "target": 100000000,
+     "note": null
+    },
+    {
+     "driver": "Shellslug kills (W7)",
+     "now": 90913703.40676293,
+     "target": 100000000,
+     "note": null
+    },
+    {
+     "driver": "Eamsy Earl kills (W7)",
+     "now": 978989121.5020602,
+     "target": 1000000000,
+     "note": null
+    },
+    {
+     "driver": "Pirate Deckhand kills (W7)",
+     "now": 835836065,
+     "target": 1000000000,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Global",

@@ -42,6 +42,20 @@ tasks:
 ```
 <!-- GOAL:END -->
 
+<!-- STAGES:START -->
+```yaml
+# T248 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above + KB Ultimate Combat Ep.2
+# Ladder r1-r3 (Cuboid 90%, Fire Spirit 83%, Soda/Worm/Crawler ~62%) long passed: all now 2.4B-3.9B on 20261220T1548; 92 of 104 mobs past 1B. Eclipse (r4) is the live rung
+stages:
+  - {stage: "Early W6", label: "Next skull, closest mob first", note: "Push every mob to its next skull tier, closest first; world ranks rise with skulls", source: "Toolbox (ladder r1-r3); Griffy keep leveling Death Note", date: "2026-11-27",
+     drivers: [{name: "W1 rank", data: "account.deathNote.0.rank"}, {name: "W2 rank", data: "account.deathNote.1.rank"}, {name: "W3 rank", data: "account.deathNote.2.rank"}, {name: "W4 rank", data: "account.deathNote.3.rank"}, {name: "W5 rank", data: "account.deathNote.4.rank"}, {name: "W6 rank", data: "account.deathNote.5.rank"}, {name: "W7 rank", data: "account.deathNote.6.rank"}]}
+  - {stage: "Mid W6", label: "Multikill + last bonus tier", note: "Multikill (100% accuracy, damage 2x mob HP) is the best kill mechanic; Kill per Kill doubles Death Note kills. 100M = last bonus tier, 250M cap gives nothing", source: "Griffy 2025-11-14; Griffy (undated) 100M tier; KB Ultimate Combat Ep.2 (2022)", date: "2025-11-14",
+     drivers: [{name: "Boomy Mine kills (W7)", data: "account.deathNote.6.mobs.13.kills", target: 100000000}, {name: "Shellslug kills (W7)", data: "account.deathNote.6.mobs.3.kills", target: 100000000}]}
+  - {stage: "Late W6", label: "Eclipse skulls", note: "1B kills per mob = Eclipse skull, multiplicative damage; slow without big multikill", source: "Griffy", date: "2026-10-28",
+     drivers: [{name: "Eamsy Earl kills (W7)", data: "account.deathNote.6.mobs.2.kills", target: 1000000000}, {name: "Pirate Deckhand kills (W7)", data: "account.deathNote.6.mobs.15.kills", target: 1000000000}]}
+```
+<!-- STAGES:END -->
+
 ## How it works (mechanics, multipliers, formulas; cite source)
 
 ## Links
