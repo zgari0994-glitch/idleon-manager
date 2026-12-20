@@ -61,3 +61,21 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T261 queue 96 stages block. Stage tag per row = my read (no creator names gallery stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: 18 of 41 nametags acquired, all 18 in use (Balling Nametag among them); 17 of 24 trophies acquired, 15 in use; Nine Dart Finish not acquired; Reliquarium Nametag not acquired; podiums 15 (Lv2 14, Lv3 3, Lv4 1); bonus multi 1.556
+# Reliquarium Nametag = the GOAL's "relic aquarium nametag" is my read
+# FLAGS for spec review (ladder not changed): r1 passed (Balling Nametag in the gallery, 18 tags in); objective stale (11 Lv2, 2 Lv3, 0 Lv4, multi 1.16); r4 podium order still my read (no creator source)
+stages:
+  - {stage: "Mid W6", label: "Ballin nametag (40% drop) in the gallery, then any second tag", note: "Ladder r1", source: "Griffy", date: "2024-04-27",
+     drivers: [{name: "Balling Nametag acquired", data: "account.gallery.allNametags[displayName=Balling_Nametag].isAcquired", target: true}, {name: "Gallery bonus multi", data: "account.gallery.bonusMulti"}]}
+  - {stage: "Early W7", label: "Nine Dart Finish trophy (9% drop rate multi, x four-liner)", note: "Ladder r2", source: "Pulse", date: "2026-09-15",
+     drivers: [{name: "Nine Dart Finish acquired", data: "account.gallery.allTrophies[displayName=Nine_Dart_Finish].isAcquired", target: true}]}
+  - {stage: "Mid W7", label: "Relic aquarium nametags via Coral Cave Crab on an Arcane Cultist", note: "Ladder r3", source: "Pulse", date: "2026-09-04",
+     drivers: [{name: "Reliquarium Nametag acquired", data: "account.gallery.allNametags[displayName=Reliquarium_Nametag].isAcquired", target: true}]}
+  - {stage: "Late W7", label: "Podium upgrades: all Lv3, then Lv4", note: "Ladder r4 (my read in the GOAL)", source: "my_read", date: "2026-11-28",
+     drivers: [{name: "Podiums owned", data: "account.gallery.podiumsOwned"}, {name: "Lv3 podiums", data: "account.gallery.lv3PodiumsOwned"}, {name: "Lv4 podiums", data: "account.gallery.lv4PodiumsOwned"}]}
+```
+<!-- STAGES:END -->
