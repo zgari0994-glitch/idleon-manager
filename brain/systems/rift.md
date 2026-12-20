@@ -52,3 +52,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T252 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above, then guidance claims
+# Save 20261220T1548: currentRift 66, rift task list has 70 entries; entry 66 = Ceramic Spirit, "defeat all mobs before they respawn on 3 characters", progress 0. Topher The Rift CHOW done, Super CHOW not (40.9M kills)
+# FLAGS for spec review (ladder not changed): r1 says "Rift 65 complete, cannot progress further"; save shows rift 66 open with tasks up to 70, so the GOAL trigger "a game update adds rifts, re-open the ladder" has fired; goal line stale
+stages:
+  - {stage: "Late W7", label: "Rift 65 cleared", note: "Ladder r1 (marked done)", source: "Toolbox", date: "2026-11-28",
+     drivers: [{name: "Current rift", data: "account.rift.currentRift", target: 65}]}
+  - {stage: "True Max", label: "Push the current rift", note: "New rift content teased; push the current rift as far as possible. Not on the ladder (new rows since it was written)", source: "Pulse 2026-11-11 IuEcS10Ay0k 00:06:09", date: "2026-11-11",
+     drivers: [{name: "Current rift", data: "account.rift.currentRift"}, {name: "Current rift progress", data: "account.rift.currentProgress"}]}
+  - {stage: "True Max", label: "Super CHOW on The Rift", note: "Ladder r2: Topher fits The Rift into his Super CHOW rotation", source: "AutoReview", date: "2026-11-28",
+     drivers: [{name: "Topher The Rift Super CHOW done", data: "characters.9.chow.list.72.done.1", target: true}, {name: "Topher The Rift kills", data: "characters.9.chow.list.72.kills"}]}
+```
+<!-- STAGES:END -->
