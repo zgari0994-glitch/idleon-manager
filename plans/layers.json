@@ -1,24 +1,9 @@
 {
  "snapshot": "20261220T1548",
  "account_stage": "Late W7",
- "n": 105,
- "creator_gaps": 105,
- "unmatched_action_systems": {
-  "Alchemy": 1,
-  "Clamworks": 1,
-  "Fountain": 1,
-  "The Hole": 1,
-  "Armor Smithy": 1,
-  "Cogs": 1,
-  "Jar": 1,
-  "Jelly": 1,
-  "Sushi": 1,
-  "Super Talents": 4,
-  "Lab": 6,
-  "Royal Guardian": 1,
-  "God Rank": 1,
-  "Traps": 7
- },
+ "n": 107,
+ "creator_gaps": 107,
+ "unmatched_action_systems": {},
  "systems": [
   {
    "key": "compass",
@@ -34,7 +19,8 @@
     "next_tier": 6,
     "next_stage": "Late W6",
     "score": 8,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
     "sections": [
      "Compass"
     ]
@@ -89,6 +75,45 @@
    "consider": []
   },
   {
+   "key": "alchemy_bubbles",
+   "owners": [
+    "Autistocat"
+   ],
+   "behind": {
+    "rated": true,
+    "stage": "Late W6",
+    "account_stage": "Late W7",
+    "stage_gap": 3,
+    "tier": 7,
+    "next_tier": 9,
+    "next_stage": "Early W7",
+    "score": 6,
+    "days_to_next_tier": 13.3,
+    "time_weight": "about 13.3 days to next tier (trend over 6.7 days)",
+    "sections": [
+     "Bubbles"
+    ]
+   },
+   "creators": [
+    {
+     "label": "my read",
+     "note": "no creator rows yet: on the creator gap list"
+    }
+   ],
+   "creator_gap": true,
+   "data": [],
+   "steps": [
+    {
+     "who": "Global",
+     "text": "Alchemy: 89 particle bubble upgrades left today",
+     "why": "unused ones are lost at the daily reset; put them on Dollar Of Agility (+0.17% coins on Ticles, ~449 particles a level); Fmj (+0.14% defence on Zemo, ~1.23K particles a level)",
+     "gain_rank": 0
+    }
+   ],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
    "key": "grimoire",
    "owners": [
     "Autiszemo"
@@ -102,7 +127,8 @@
     "next_tier": 8,
     "next_stage": "Early W7",
     "score": 6,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
     "sections": [
      "The Grimoire"
     ]
@@ -163,37 +189,6 @@
    "consider": []
   },
   {
-   "key": "alchemy_bubbles",
-   "owners": [
-    "Autistocat"
-   ],
-   "behind": {
-    "rated": true,
-    "stage": "Late W6",
-    "account_stage": "Late W7",
-    "stage_gap": 3,
-    "tier": 7,
-    "next_tier": 9,
-    "next_stage": "Early W7",
-    "score": 6,
-    "time_weight": "not wired (flag)",
-    "sections": [
-     "Bubbles"
-    ]
-   },
-   "creators": [
-    {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
-    }
-   ],
-   "creator_gap": true,
-   "data": [],
-   "steps": [],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
    "key": "death_note",
    "owners": [
     "Autistopher",
@@ -208,7 +203,8 @@
     "next_tier": 21,
     "next_stage": "Mid W7",
     "score": 6,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
     "sections": [
      "Death Note"
     ]
@@ -270,7 +266,8 @@
     "next_tier": 16,
     "next_stage": "Early W7",
     "score": 3,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
     "sections": [
      "Stamps"
     ]
@@ -356,7 +353,8 @@
     "next_tier": 2,
     "next_stage": "Early W7",
     "score": 3,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
     "sections": [
      "Achievements"
     ]
@@ -387,7 +385,8 @@
     "next_tier": 3,
     "next_stage": "Mid W7",
     "score": 2,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
     "sections": [
      "Beanstalk"
     ]
@@ -449,7 +448,8 @@
     "next_tier": 9,
     "next_stage": "Mid W7",
     "score": 2,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
     "sections": [
      "Breeding"
     ]
@@ -465,6 +465,12 @@
    "steps": [
     {
      "who": "Tacular",
+     "text": "Breeding: put Quenchie on the shiny fence",
+     "why": "next level is +3% shiny speed for 24.1K EXP. After that: Crescent Spud (27.9K), Wode Board (28K)",
+     "gain_rank": 0
+    },
+    {
+     "who": "Tacular",
      "text": "Dead DNA: trash every pet you don't keep, 9 to 11 DNA each",
      "why": "game code: Rock Tumbler +6 per trash, Crucible x1; about 9 trashes for Grand Martial 53. Biggest lever: Crucible wave 5 (you're at 0) makes it 11 to 14 (Crucible opens from Luminous Menagerie)",
      "gain_rank": 0
@@ -474,14 +480,6 @@
      "text": "Breeding: 5 territory pet swaps, about +4.5% spice",
      "why": "The Beach Boys: Stilted Seeker (171K) out, stored Stilted Seeker (Borger gene, 270K) in; Mama Mia and the Babbies: Mafioso (269K) out, stored Whale (Badumdum gene, 220K) in; Branchial Heirarchy: Mafioso (189K) out, stored Mafioso (Forager gene, 269K) in; Dr. Def, phD MD: Stilted Seeker (165K) out, stored Stilted Seeker (Borger gene, 171K) in; The Sands of Time: Stilted Seeker (175K) out, stored Stilted Seeker (Borger gene, 271K) in (Toolbox forage formula; spice per bar fill is my read)",
      "gain_rank": 1
-    }
-   ],
-   "dropped_non_moves": [
-    {
-     "who": "Tacular",
-     "text": "Breeding: put Quenchie on the shiny fence",
-     "why": "next level is +3% shiny speed for 24.1K EXP. After that: Crescent Spud (27.9K), Wode Board (28K)",
-     "gain_rank": 0
     },
     {
      "who": "Tacular",
@@ -490,6 +488,7 @@
      "gain_rank": 5
     }
    ],
+   "dropped_non_moves": [],
    "consider": []
   },
   {
@@ -506,7 +505,8 @@
     "next_tier": 8,
     "next_stage": "Mid W7",
     "score": 2,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
     "sections": [
      "Salt Lick"
     ]
@@ -537,7 +537,8 @@
     "next_tier": 12,
     "next_stage": "Late W7",
     "score": 2,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
     "sections": [
      "Cooking"
     ]
@@ -575,7 +576,8 @@
     "next_tier": 12,
     "next_stage": "Late W7",
     "score": 2,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
     "sections": [
      "Cooking"
     ]
@@ -593,44 +595,6 @@
    "consider": []
   },
   {
-   "key": "farming",
-   "owners": [
-    "Autiszemo"
-   ],
-   "behind": {
-    "rated": true,
-    "stage": "Mid W7",
-    "account_stage": "Late W7",
-    "stage_gap": 1,
-    "tier": 8,
-    "next_tier": 9,
-    "next_stage": "Late W7",
-    "score": 1,
-    "time_weight": "not wired (flag)",
-    "sections": [
-     "Farming"
-    ]
-   },
-   "creators": [
-    {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
-    }
-   ],
-   "creator_gap": true,
-   "data": [],
-   "steps": [
-    {
-     "who": "Global",
-     "text": "Farming: spend 387 land rank points (Soil EXP Boost +161, Soil EXP Superboost +133, Soil EXP Megaboost +93)",
-     "why": "corgan rankXp: +50.1% rank XP",
-     "gain_rank": 0
-    }
-   ],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
    "key": "alchemy_vials",
    "owners": [
     "Autistocat"
@@ -644,7 +608,8 @@
     "next_tier": 26,
     "next_stage": "Late W7",
     "score": 1,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": 6.7,
+    "time_weight": "about 6.7 days to next tier (trend over 6.7 days)",
     "sections": [
      "Vials"
     ]
@@ -675,7 +640,8 @@
     "next_tier": 6,
     "next_stage": "Late W7",
     "score": 1,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
     "sections": [
      "Armor Sets"
     ]
@@ -688,7 +654,53 @@
    ],
    "creator_gap": true,
    "data": [],
-   "steps": [],
+   "steps": [
+    {
+     "who": "Global",
+     "text": "Armor Smithy: finish the Prehistoric set",
+     "why": "reminder: 2.00x EXP Gain in all World 7 Skills",
+     "gain_rank": 0
+    }
+   ],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
+   "key": "farming",
+   "owners": [
+    "Autiszemo"
+   ],
+   "behind": {
+    "rated": true,
+    "stage": "Mid W7",
+    "account_stage": "Late W7",
+    "stage_gap": 1,
+    "tier": 8,
+    "next_tier": 9,
+    "next_stage": "Late W7",
+    "score": 1,
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
+    "sections": [
+     "Farming"
+    ]
+   },
+   "creators": [
+    {
+     "label": "my read",
+     "note": "no creator rows yet: on the creator gap list"
+    }
+   ],
+   "creator_gap": true,
+   "data": [],
+   "steps": [
+    {
+     "who": "Global",
+     "text": "Farming: spend 387 land rank points (Soil EXP Boost +161, Soil EXP Superboost +133, Soil EXP Megaboost +93)",
+     "why": "corgan rankXp: +50.1% rank XP",
+     "gain_rank": 0
+    }
+   ],
    "dropped_non_moves": [],
    "consider": []
   },
@@ -706,7 +718,8 @@
     "next_tier": 12,
     "next_stage": "Late W7",
     "score": 1,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
     "sections": [
      "Equinox"
     ]
@@ -737,7 +750,8 @@
     "next_tier": 2,
     "next_stage": "Late W7",
     "score": 1,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
     "sections": [
      "Post Office"
     ]
@@ -768,7 +782,8 @@
     "next_tier": 0,
     "next_stage": null,
     "score": 0,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
     "sections": [
      "Divinity"
     ]
@@ -841,137 +856,6 @@
    "consider": []
   },
   {
-   "key": "rift",
-   "owners": [
-    "Autistopher"
-   ],
-   "behind": {
-    "rated": true,
-    "stage": "True Max",
-    "account_stage": "Late W7",
-    "stage_gap": -2,
-    "tier": 0,
-    "next_tier": 0,
-    "next_stage": null,
-    "score": 0,
-    "time_weight": "not wired (flag)",
-    "sections": [
-     "Rift"
-    ]
-   },
-   "creators": [
-    {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
-    }
-   ],
-   "creator_gap": true,
-   "data": [],
-   "steps": [
-    {
-     "who": "Global",
-     "text": "Rift 67: DEFEAT ALL MOBS BEFORE THEY RESPAWN ON 3 CHARACTERS. YOU'VE DONE { SO FAR...",
-     "why": "progress 0",
-     "gain_rank": 0
-    }
-   ],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
-   "key": "alchemy_p2w",
-   "owners": [
-    "Autistocat"
-   ],
-   "behind": {
-    "rated": true,
-    "stage": "True Max",
-    "account_stage": "Late W7",
-    "stage_gap": -2,
-    "tier": 0,
-    "next_tier": 0,
-    "next_stage": null,
-    "score": 0,
-    "time_weight": "not wired (flag)",
-    "sections": [
-     "Pay2Win"
-    ]
-   },
-   "creators": [
-    {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
-    }
-   ],
-   "creator_gap": true,
-   "data": [],
-   "steps": [],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
-   "key": "bribes",
-   "owners": [
-    "Autistopher"
-   ],
-   "behind": {
-    "rated": true,
-    "stage": "True Max",
-    "account_stage": "Late W7",
-    "stage_gap": -2,
-    "tier": 0,
-    "next_tier": 0,
-    "next_stage": null,
-    "score": 0,
-    "time_weight": "not wired (flag)",
-    "sections": [
-     "Bribes"
-    ]
-   },
-   "creators": [
-    {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
-    }
-   ],
-   "creator_gap": true,
-   "data": [],
-   "steps": [],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
-   "key": "forge_upgrades",
-   "owners": [
-    "unassigned in jobs.yaml"
-   ],
-   "behind": {
-    "rated": true,
-    "stage": "True Max",
-    "account_stage": "Late W7",
-    "stage_gap": -2,
-    "tier": 0,
-    "next_tier": 0,
-    "next_stage": null,
-    "score": 0,
-    "time_weight": "not wired (flag)",
-    "sections": [
-     "Smithing"
-    ]
-   },
-   "creators": [
-    {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
-    }
-   ],
-   "creator_gap": true,
-   "data": [],
-   "steps": [],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
    "key": "islands",
    "owners": [
     "Autistastic"
@@ -985,7 +869,8 @@
     "next_tier": 0,
     "next_stage": null,
     "score": 0,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
     "sections": [
      "Islands"
     ]
@@ -998,8 +883,7 @@
    ],
    "creator_gap": true,
    "data": [],
-   "steps": [],
-   "dropped_non_moves": [
+   "steps": [
     {
      "who": "Global",
      "text": "Islands: claim Crystal Island",
@@ -1007,70 +891,6 @@
      "gain_rank": 0
     }
    ],
-   "consider": []
-  },
-  {
-   "key": "prayers",
-   "owners": [
-    "unassigned in jobs.yaml"
-   ],
-   "behind": {
-    "rated": true,
-    "stage": "True Max",
-    "account_stage": "Late W7",
-    "stage_gap": -2,
-    "tier": 0,
-    "next_tier": 0,
-    "next_stage": null,
-    "score": 0,
-    "time_weight": "not wired (flag)",
-    "sections": [
-     "Prayers"
-    ]
-   },
-   "creators": [
-    {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
-    }
-   ],
-   "creator_gap": true,
-   "data": [],
-   "steps": [],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
-   "key": "printer",
-   "owners": [
-    "Autisticles",
-    "Autistomatic",
-    "Autistronaut",
-    "Autiszemo"
-   ],
-   "behind": {
-    "rated": true,
-    "stage": "True Max",
-    "account_stage": "Late W7",
-    "stage_gap": -2,
-    "tier": 0,
-    "next_tier": 0,
-    "next_stage": null,
-    "score": 0,
-    "time_weight": "not wired (flag)",
-    "sections": [
-     "Sampling"
-    ]
-   },
-   "creators": [
-    {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
-    }
-   ],
-   "creator_gap": true,
-   "data": [],
-   "steps": [],
    "dropped_non_moves": [],
    "consider": []
   },
@@ -1088,7 +908,8 @@
     "next_tier": 0,
     "next_stage": null,
     "score": 0,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
     "sections": [
      "Refinery"
     ]
@@ -1101,7 +922,20 @@
    ],
    "creator_gap": true,
    "data": [],
-   "steps": [],
+   "steps": [
+    {
+     "who": "Tastic",
+     "text": "Refinery: use Refinery Throttle",
+     "why": "daily, your call",
+     "gain_rank": 0
+    },
+    {
+     "who": "Matic",
+     "text": "Refinery: use Refinery Throttle",
+     "why": "daily, your call",
+     "gain_rank": 0
+    }
+   ],
    "dropped_non_moves": [
     {
      "who": "Global",
@@ -1144,20 +978,285 @@
      "text": "Refinery: Crosslink Salt: let it fill, then rank up",
      "why": "no salt runs dry in the next day",
      "gain_rank": 0
-    },
+    }
+   ],
+   "consider": []
+  },
+  {
+   "key": "rift",
+   "owners": [
+    "Autistopher"
+   ],
+   "behind": {
+    "rated": true,
+    "stage": "True Max",
+    "account_stage": "Late W7",
+    "stage_gap": -2,
+    "tier": 0,
+    "next_tier": 0,
+    "next_stage": null,
+    "score": 0,
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
+    "sections": [
+     "Rift"
+    ]
+   },
+   "creators": [
     {
-     "who": "Tastic",
-     "text": "Refinery: use Refinery Throttle",
-     "why": "daily, your call",
-     "gain_rank": 0
-    },
+     "label": "my read",
+     "note": "no creator rows yet: on the creator gap list"
+    }
+   ],
+   "creator_gap": true,
+   "data": [],
+   "steps": [
     {
-     "who": "Matic",
-     "text": "Refinery: use Refinery Throttle",
-     "why": "daily, your call",
+     "who": "Global",
+     "text": "Rift 67: DEFEAT ALL MOBS BEFORE THEY RESPAWN ON 3 CHARACTERS. YOU'VE DONE { SO FAR...",
+     "why": "progress 0",
      "gain_rank": 0
     }
    ],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
+   "key": "trapping",
+   "owners": [
+    "Autistacular"
+   ],
+   "behind": {
+    "rated": true,
+    "stage": "True Max",
+    "account_stage": "Late W7",
+    "stage_gap": -2,
+    "tier": 0,
+    "next_tier": 0,
+    "next_stage": null,
+    "score": 0,
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
+    "sections": [
+     "Trapping"
+    ]
+   },
+   "creators": [
+    {
+     "label": "my read",
+     "note": "no creator rows yet: on the creator gap list"
+    }
+   ],
+   "creator_gap": true,
+   "data": [],
+   "steps": [
+    {
+     "who": "Tacular",
+     "text": "W7 Meritocracy: vote shiny critters (+700%), then short boxes on shiny targets",
+     "why": "rare shiny week; every trap already hits the shiny cap, so the multiplier is pure gain per collection",
+     "gain_rank": 0
+    },
+    {
+     "who": "Tacular",
+     "text": "Put 1 trap on Bunny (40h) for Bunny Brew 8 -> 9",
+     "why": "needs 622k more, one 40h box of 1 covers it",
+     "gain_rank": 0
+    },
+    {
+     "who": "Tacular",
+     "text": "Put 1 trap on Honker (40h) for Goosey Glug 8 -> 9",
+     "why": "needs 960k more, one 40h box of 1 covers it",
+     "gain_rank": 0
+    },
+    {
+     "who": "Tacular",
+     "text": "Put 14 traps on Mousey (40h) for Bubonic Burp 12 -> 13",
+     "why": "needs 887M more, one 40h box of 14 covers it",
+     "gain_rank": 0
+    },
+    {
+     "who": "Tacular",
+     "text": "Totle: switch EXP-only traps to critter traps",
+     "why": "trapping 120 is past Royal Traps (48), EXP traps add no critters",
+     "gain_rank": 0
+    },
+    {
+     "who": "Tacular",
+     "text": "Traps for Poison Tincture 6 -> 7: 32.5k more shiny Froge",
+     "why": "all 80 traps on it at 40h: 45 days; 20-min boxes: 9h (re-placed by hand)",
+     "gain_rank": 0
+    },
+    {
+     "who": "Tacular",
+     "text": "Traps on Honker for Gargantuan Critta Pouch (anvil craft, not on your Slab yet)",
+     "why": "needs 1.5M Honker (hold 39.8k)",
+     "gain_rank": 0
+    }
+   ],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
+   "key": "alchemy_p2w",
+   "owners": [
+    "Autistocat"
+   ],
+   "behind": {
+    "rated": true,
+    "stage": "True Max",
+    "account_stage": "Late W7",
+    "stage_gap": -2,
+    "tier": 0,
+    "next_tier": 0,
+    "next_stage": null,
+    "score": 0,
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
+    "sections": [
+     "Pay2Win"
+    ]
+   },
+   "creators": [
+    {
+     "label": "my read",
+     "note": "no creator rows yet: on the creator gap list"
+    }
+   ],
+   "creator_gap": true,
+   "data": [],
+   "steps": [],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
+   "key": "bribes",
+   "owners": [
+    "Autistopher"
+   ],
+   "behind": {
+    "rated": true,
+    "stage": "True Max",
+    "account_stage": "Late W7",
+    "stage_gap": -2,
+    "tier": 0,
+    "next_tier": 0,
+    "next_stage": null,
+    "score": 0,
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
+    "sections": [
+     "Bribes"
+    ]
+   },
+   "creators": [
+    {
+     "label": "my read",
+     "note": "no creator rows yet: on the creator gap list"
+    }
+   ],
+   "creator_gap": true,
+   "data": [],
+   "steps": [],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
+   "key": "forge_upgrades",
+   "owners": [
+    "unassigned in jobs.yaml"
+   ],
+   "behind": {
+    "rated": true,
+    "stage": "True Max",
+    "account_stage": "Late W7",
+    "stage_gap": -2,
+    "tier": 0,
+    "next_tier": 0,
+    "next_stage": null,
+    "score": 0,
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
+    "sections": [
+     "Smithing"
+    ]
+   },
+   "creators": [
+    {
+     "label": "my read",
+     "note": "no creator rows yet: on the creator gap list"
+    }
+   ],
+   "creator_gap": true,
+   "data": [],
+   "steps": [],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
+   "key": "prayers",
+   "owners": [
+    "unassigned in jobs.yaml"
+   ],
+   "behind": {
+    "rated": true,
+    "stage": "True Max",
+    "account_stage": "Late W7",
+    "stage_gap": -2,
+    "tier": 0,
+    "next_tier": 0,
+    "next_stage": null,
+    "score": 0,
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
+    "sections": [
+     "Prayers"
+    ]
+   },
+   "creators": [
+    {
+     "label": "my read",
+     "note": "no creator rows yet: on the creator gap list"
+    }
+   ],
+   "creator_gap": true,
+   "data": [],
+   "steps": [],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
+   "key": "printer",
+   "owners": [
+    "Autisticles",
+    "Autistomatic",
+    "Autistronaut",
+    "Autiszemo"
+   ],
+   "behind": {
+    "rated": true,
+    "stage": "True Max",
+    "account_stage": "Late W7",
+    "stage_gap": -2,
+    "tier": 0,
+    "next_tier": 0,
+    "next_stage": null,
+    "score": 0,
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
+    "sections": [
+     "Sampling"
+    ]
+   },
+   "creators": [
+    {
+     "label": "my read",
+     "note": "no creator rows yet: on the creator gap list"
+    }
+   ],
+   "creator_gap": true,
+   "data": [],
+   "steps": [],
+   "dropped_non_moves": [],
    "consider": []
   },
   {
@@ -1174,7 +1273,8 @@
     "next_tier": 0,
     "next_stage": null,
     "score": 0,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
     "sections": [
      "Star Signs"
     ]
@@ -1208,7 +1308,8 @@
     "next_tier": 0,
     "next_stage": null,
     "score": 0,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
     "sections": [
      "Statues"
     ]
@@ -1226,22 +1327,23 @@
    "consider": []
   },
   {
-   "key": "trapping",
+   "key": "atom_collider",
    "owners": [
-    "Autistacular"
+    "Autistastic"
    ],
    "behind": {
     "rated": true,
-    "stage": "True Max",
+    "stage": "Late W7",
     "account_stage": "Late W7",
-    "stage_gap": -2,
-    "tier": 0,
-    "next_tier": 0,
-    "next_stage": null,
+    "stage_gap": 0,
+    "tier": 13,
+    "next_tier": 14,
+    "next_stage": "Practical Max",
     "score": 0,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": 3.3,
+    "time_weight": "about 3.3 days to next tier (trend over 6.7 days)",
     "sections": [
-     "Trapping"
+     "Atom Collider"
     ]
    },
    "creators": [
@@ -1252,7 +1354,14 @@
    ],
    "creator_gap": true,
    "data": [],
-   "steps": [],
+   "steps": [
+    {
+     "who": "Global",
+     "text": "Atom Collider: level Aluminium - Stamp Supercharger (#12) 9 -> 10",
+     "why": "+1.35% Laboratory EXP on Tastic, +0.31% Laboratory efficiency on Ticles, +0.2% Trapping efficiency on Bish, costs 18.6M particles, you have 17.3B",
+     "gain_rank": 0
+    }
+   ],
    "dropped_non_moves": [],
    "consider": []
   },
@@ -1289,23 +1398,17 @@
    "consider": []
   },
   {
-   "key": "atom_collider",
+   "key": "caverns",
    "owners": [
-    "Autistastic"
+    "Autistabish"
    ],
    "behind": {
-    "rated": true,
-    "stage": "Late W7",
+    "rated": false,
+    "stage": null,
     "account_stage": "Late W7",
-    "stage_gap": 0,
-    "tier": 13,
-    "next_tier": 14,
-    "next_stage": "Practical Max",
+    "stage_gap": null,
     "score": 0,
-    "time_weight": "not wired (flag)",
-    "sections": [
-     "Atom Collider"
-    ]
+    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
    },
    "creators": [
     {
@@ -1318,8 +1421,84 @@
    "steps": [
     {
      "who": "Global",
-     "text": "Atom Collider: level Aluminium - Stamp Supercharger (#12) 9 -> 10",
-     "why": "+1.35% Laboratory EXP on Tastic, +0.31% Laboratory efficiency on Ticles, +0.2% Trapping efficiency on Bish, costs 18.6M particles, you have 17.3B",
+     "text": "Fountain: buy Fountain Filling to 21",
+     "why": "corgan 24h sim, 1 affordable now; bronze 318 -> 402/hr over the day",
+     "gain_rank": 0
+    },
+    {
+     "who": "Global",
+     "text": "The Hole: next 10 opals go to Engineer",
+     "why": "has 40, corgan's best split is 44",
+     "gain_rank": 1
+    },
+    {
+     "who": "Global",
+     "text": "Jar: make 1 more Master Rupie (to 1)",
+     "why": "corgan next-tier pick, ~1 min on all slots, bonus 0 -> 5",
+     "gain_rank": 1
+    }
+   ],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
+   "key": "clam_work",
+   "owners": [
+    "Autisticles"
+   ],
+   "behind": {
+    "rated": false,
+    "stage": null,
+    "account_stage": "Late W7",
+    "stage_gap": null,
+    "score": 0,
+    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
+   },
+   "creators": [
+    {
+     "label": "my read",
+     "note": "no creator rows yet: on the creator gap list"
+    }
+   ],
+   "creator_gap": true,
+   "data": [],
+   "steps": [
+    {
+     "who": "Global",
+     "text": "Clamworks: buy Pearl Value (5.2)",
+     "why": "corgan rank on Tastic (best pearls/hr): Pearl Value +100% pearls/kill; 9 pearls owned",
+     "gain_rank": 0
+    }
+   ],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
+   "key": "cog_board",
+   "owners": [
+    "Autistastic"
+   ],
+   "behind": {
+    "rated": false,
+    "stage": null,
+    "account_stage": "Late W7",
+    "stage_gap": null,
+    "score": 0,
+    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
+   },
+   "creators": [
+    {
+     "label": "my read",
+     "note": "no creator rows yet: on the creator gap list"
+    }
+   ],
+   "creator_gap": true,
+   "data": [],
+   "steps": [
+    {
+     "who": "Global",
+     "text": "Cogs: rearrange the board for construction EXP (33 moves)",
+     "why": "+32% construction EXP, build speed drops 52%",
      "gain_rank": 0
     }
    ],
@@ -1348,6 +1527,12 @@
    "creator_gap": true,
    "data": [],
    "steps": [
+    {
+     "who": "Bish",
+     "text": "God Rank: make offering 1 for rank 7, 4.71B points a try at 1%",
+     "why": "a sure rank costs 471B; you have 55.9B above corgan's spiral reserve (393B kept); rank up = +3.3% class factor",
+     "gain_rank": 0
+    },
     {
      "who": "Bish",
      "text": "Coral Kid: buy Class EXP 5 -> 6",
@@ -1530,6 +1715,126 @@
      "text": "Glimbo: trade Char Coral for Monster Tax x15",
      "why": "220 owned covers 15 trades (next 3)",
      "gain_rank": 0
+    }
+   ],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
+   "key": "jelly_operator",
+   "owners": [
+    "Autisticles"
+   ],
+   "behind": {
+    "rated": false,
+    "stage": null,
+    "account_stage": "Late W7",
+    "stage_gap": null,
+    "score": 0,
+    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
+   },
+   "creators": [
+    {
+     "label": "my read",
+     "note": "no creator rows yet: on the creator gap list"
+    }
+   ],
+   "creator_gap": true,
+   "data": [],
+   "steps": [
+    {
+     "who": "Global",
+     "text": "Jelly: save for Another Unlock (56B bloodcells)",
+     "why": "corgan step 1; 6.69B free now, ~5.7 days of his projected wait; boss 21 clear ~7 days out",
+     "gain_rank": 1
+    }
+   ],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
+   "key": "lab_chips",
+   "owners": [
+    "Autistocat"
+   ],
+   "behind": {
+    "rated": false,
+    "stage": null,
+    "account_stage": "Late W7",
+    "stage_gap": null,
+    "score": 0,
+    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
+   },
+   "creators": [
+    {
+     "label": "my read",
+     "note": "no creator rows yet: on the creator gap list"
+    }
+   ],
+   "creator_gap": true,
+   "data": [],
+   "steps": [
+    {
+     "who": "Ticles",
+     "text": "Lab: swap Chocolatey Chip for Conductive Processor",
+     "why": "+0.932% Catching afk while AFK on Catching, nothing that counts drops; spare chip from the Repository",
+     "gain_rank": 1
+    },
+    {
+     "who": "Totle",
+     "text": "Lab: swap Conductive Processor for Silkrode Nanochip",
+     "why": "+9.3% damage while fighting, nothing that counts drops; spare chip from the Repository",
+     "gain_rank": 1
+    },
+    {
+     "who": "Matic",
+     "text": "Lab: swap Chocolatey Chip for Wood Chip",
+     "why": "+0.168% kills while fighting, nothing that counts drops; spare chip from the Repository",
+     "gain_rank": 1
+    },
+    {
+     "who": "Tachio",
+     "text": "Lab: swap Conductive Processor for Poker Chip",
+     "why": "+15% damage while fighting, nothing that counts drops; spare chip from the Repository",
+     "gain_rank": 1
+    }
+   ],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
+   "key": "lab_jewels",
+   "owners": [
+    "Autistocat"
+   ],
+   "behind": {
+    "rated": false,
+    "stage": null,
+    "account_stage": "Late W7",
+    "stage_gap": null,
+    "score": 0,
+    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
+   },
+   "creators": [
+    {
+     "label": "my read",
+     "note": "no creator rows yet: on the creator gap list"
+    }
+   ],
+   "creator_gap": true,
+   "data": [],
+   "steps": [
+    {
+     "who": "Cat",
+     "text": "Lab: Pure Opal Rhombol (Bolsters 'Depot Studies PhD'): needs 5K Tottoise (have 8.33K), 100M Bill Jack Pep, 10K Lullaby Airway spice",
+     "why": "target list with what each needs; not scored (no jewel gain adapter)",
+     "gain_rank": -5
+    },
+    {
+     "who": "Cat",
+     "text": "Lab: Eternal Energy Jewel (Boosts entire Lab): needs 1K Dark Lantern (have 1.23M), 10M Sticky Bun, 10K Bamboo Forest spice",
+     "why": "target list with what each needs; not scored (no jewel gain adapter)",
+     "gain_rank": -5
     }
    ],
    "dropped_non_moves": [],
@@ -1935,6 +2240,12 @@
    "steps": [
     {
      "who": "Global",
+     "text": "Menagerie: Claim Worker Class (mission done)",
+     "why": "",
+     "gain_rank": 0
+    },
+    {
+     "who": "Global",
      "text": "Menagerie:   Crops Discovered: 294 of 300",
      "why": "",
      "gain_rank": 0
@@ -1965,12 +2276,6 @@
     }
    ],
    "dropped_non_moves": [
-    {
-     "who": "Global",
-     "text": "Menagerie: Claim Worker Class (mission done)",
-     "why": "",
-     "gain_rank": 0
-    },
     {
      "who": "Global",
      "text": "Menagerie: Closest shell missions (closest by percent done, not by time)",
@@ -2239,6 +2544,64 @@
    "consider": []
   },
   {
+   "key": "royal_guardian",
+   "owners": [
+    "Tastic",
+    "Matic"
+   ],
+   "behind": {
+    "rated": false,
+    "stage": null,
+    "account_stage": "Late W7",
+    "stage_gap": null,
+    "score": 0,
+    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
+   },
+   "creators": [
+    {
+     "label": "my read",
+     "note": "no creator rows yet: on the creator gap list"
+    }
+   ],
+   "creator_gap": true,
+   "data": [],
+   "steps": [
+    {
+     "who": "Tastic",
+     "text": "Royal Guardian: 3h later: collect, change 23 outposts",
+     "why": "about 11.2M currency over 24h",
+     "gain_rank": 0
+    },
+    {
+     "who": "Tastic",
+     "text": "Royal Guardian: 12h later: collect, change 25 outposts",
+     "why": "about 11.2M currency over 24h",
+     "gain_rank": 0
+    },
+    {
+     "who": "Tastic",
+     "text": "Royal Guardian: 24h later: collect",
+     "why": "about 11.2M currency over 24h",
+     "gain_rank": 0
+    },
+    {
+     "who": "Tastic",
+     "text": "Royal Guardian: Level-up points: put them in Expanded Barracks at every outpost (most collection per point)",
+     "why": "about 11.2M currency over 24h",
+     "gain_rank": 0
+    }
+   ],
+   "dropped_non_moves": [
+    {
+     "who": "Tastic",
+     "text": "Royal Guardian: Now: set the layout (list below)",
+     "why": "about 11.2M currency over 24h",
+     "gain_rank": 0
+    }
+   ],
+   "consider": []
+  },
+  {
    "key": "sailing",
    "owners": [
     "Autisticles"
@@ -2252,7 +2615,8 @@
     "next_tier": 23,
     "next_stage": "Practical Max",
     "score": 0,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
     "sections": [
      "Sailing"
     ]
@@ -2379,6 +2743,123 @@
     }
    ],
    "dropped_non_moves": [],
+   "consider": []
+  },
+  {
+   "key": "super_talents",
+   "owners": [],
+   "behind": {
+    "rated": false,
+    "stage": null,
+    "account_stage": "Late W7",
+    "stage_gap": null,
+    "score": 0,
+    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
+   },
+   "creators": [
+    {
+     "label": "my read",
+     "note": "no creator rows yet: on the creator gap list"
+    }
+   ],
+   "creator_gap": true,
+   "data": [],
+   "steps": [
+    {
+     "who": "Zemo",
+     "text": "Super Talents: you have 2 points to spend",
+     "why": "Griffy/Pulse picks, in their order: preset 1 (skilling): Skill Strengthen",
+     "gain_rank": 0
+    },
+    {
+     "who": "Cat",
+     "text": "Super Talents: you have 2 points to spend",
+     "why": "Griffy/Pulse picks, in their order: preset 1 (skilling): Skill Wiz; preset 2 (fighting): Arcane Crystals",
+     "gain_rank": 0
+    },
+    {
+     "who": "Ticles",
+     "text": "Super Talents: you have 2 points to spend",
+     "why": "unspent on the save",
+     "gain_rank": 0
+    },
+    {
+     "who": "Tachio",
+     "text": "Super Talents: you have 3 points to spend",
+     "why": "unspent on the save",
+     "gain_rank": 0
+    }
+   ],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
+   "key": "sushi_station",
+   "owners": [
+    "Autisticles"
+   ],
+   "behind": {
+    "rated": false,
+    "stage": null,
+    "account_stage": "Late W7",
+    "stage_gap": null,
+    "score": 0,
+    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
+   },
+   "creators": [
+    {
+     "label": "my read",
+     "note": "no creator rows yet: on the creator gap list"
+    }
+   ],
+   "creator_gap": true,
+   "data": [],
+   "steps": [
+    {
+     "who": "Global",
+     "text": "Sushi: 1. Customer Surcharge I 221 -> 265",
+     "why": "32% more bucks an hour, each pays itself back within 2 days",
+     "gain_rank": 1
+    },
+    {
+     "who": "Global",
+     "text": "Sushi: 2. Customer Surcharge II 157 -> 192",
+     "why": "32% more bucks an hour, each pays itself back within 2 days",
+     "gain_rank": 1
+    },
+    {
+     "who": "Global",
+     "text": "Sushi: 3. Sushi Tier Vision 141 -> 169",
+     "why": "32% more bucks an hour, each pays itself back within 2 days",
+     "gain_rank": 1
+    },
+    {
+     "who": "Global",
+     "text": "Sushi: 4. Hourly Wage Meter 414 -> 467",
+     "why": "32% more bucks an hour, each pays itself back within 2 days",
+     "gain_rank": 1
+    },
+    {
+     "who": "Global",
+     "text": "Sushi: 5. Customer Surcharge III 93 -> 101",
+     "why": "32% more bucks an hour, each pays itself back within 2 days",
+     "gain_rank": 1
+    },
+    {
+     "who": "Global",
+     "text": "Sushi: Locked by Research (you're at 55): 2nd Degree Searing at 56, Copper Firelighter at 57, Saffron Shaker at 58",
+     "why": "32% more bucks an hour, each pays itself back within 2 days",
+     "gain_rank": 1
+    }
+   ],
+   "dropped_non_moves": [
+    {
+     "who": "Global",
+     "text": "Sushi: Also affordable, they don't raise bucks per hour directly so they can't be ranked: Fastburn Fuel II, Fastburn Fuel I, Shake N' Bake, Quickpay Fee, Wholesale Pricing, Fuel Capacity III, Milktoast Slot, Superior Sushi Skillz, Fastburn Fuel III, Fuel Capacity II, Quality Freshness, Hot Slot, Fuel Capacity IV, Fuel Capacity I, Bottomless Shakers, Fastburn Fuel IV, Charcoal Fireplace",
+     "why": "32% more bucks an hour, each pays itself back within 2 days",
+     "gain_rank": 1
+    }
+   ],
    "consider": []
   },
   {
@@ -2551,7 +3032,8 @@
     "next_tier": 7,
     "next_stage": "Practical Max",
     "score": 0,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
     "sections": [
      "Upgrade Vault"
     ]
@@ -2869,84 +3351,9 @@
    "consider": []
   },
   {
-   "key": "caverns",
-   "owners": [
-    "Autistabish"
-   ],
-   "behind": {
-    "rated": false,
-    "stage": null,
-    "account_stage": "Late W7",
-    "stage_gap": null,
-    "score": 0,
-    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
-   },
-   "creators": [
-    {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
-    }
-   ],
-   "creator_gap": true,
-   "data": [],
-   "steps": [],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
-   "key": "clam_work",
-   "owners": [
-    "Autisticles"
-   ],
-   "behind": {
-    "rated": false,
-    "stage": null,
-    "account_stage": "Late W7",
-    "stage_gap": null,
-    "score": 0,
-    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
-   },
-   "creators": [
-    {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
-    }
-   ],
-   "creator_gap": true,
-   "data": [],
-   "steps": [],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
    "key": "class_kill_talents",
    "owners": [
     "unassigned in jobs.yaml"
-   ],
-   "behind": {
-    "rated": false,
-    "stage": null,
-    "account_stage": "Late W7",
-    "stage_gap": null,
-    "score": 0,
-    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
-   },
-   "creators": [
-    {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
-    }
-   ],
-   "creator_gap": true,
-   "data": [],
-   "steps": [],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
-   "key": "cog_board",
-   "owners": [
-    "Autistastic"
    ],
    "behind": {
     "rated": false,
@@ -3339,7 +3746,8 @@
     "next_tier": 8,
     "next_stage": "Practical Max",
     "score": 0,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
     "sections": [
      "Greenstacks",
      "Endangered Greenstacks"
@@ -3483,31 +3891,6 @@
    "consider": []
   },
   {
-   "key": "jelly_operator",
-   "owners": [
-    "Autisticles"
-   ],
-   "behind": {
-    "rated": false,
-    "stage": null,
-    "account_stage": "Late W7",
-    "stage_gap": null,
-    "score": 0,
-    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
-   },
-   "creators": [
-    {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
-    }
-   ],
-   "creator_gap": true,
-   "data": [],
-   "steps": [],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
    "key": "killroy",
    "owners": [
     "Autistacular",
@@ -3560,56 +3943,6 @@
    "consider": []
   },
   {
-   "key": "lab_chips",
-   "owners": [
-    "Autistocat"
-   ],
-   "behind": {
-    "rated": false,
-    "stage": null,
-    "account_stage": "Late W7",
-    "stage_gap": null,
-    "score": 0,
-    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
-   },
-   "creators": [
-    {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
-    }
-   ],
-   "creator_gap": true,
-   "data": [],
-   "steps": [],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
-   "key": "lab_jewels",
-   "owners": [
-    "Autistocat"
-   ],
-   "behind": {
-    "rated": false,
-    "stage": null,
-    "account_stage": "Late W7",
-    "stage_gap": null,
-    "score": 0,
-    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
-   },
-   "creators": [
-    {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
-    }
-   ],
-   "creator_gap": true,
-   "data": [],
-   "steps": [],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
    "key": "lab_mainframe",
    "owners": [
     "Autistocat"
@@ -3631,7 +3964,14 @@
    "creator_gap": true,
    "data": [],
    "steps": [],
-   "dropped_non_moves": [],
+   "dropped_non_moves": [
+    {
+     "who": "Tachio",
+     "text": "Lab: Tachio needs time in the lab",
+     "why": "Lab 61, gets souped up at 75",
+     "gain_rank": 0
+    }
+   ],
    "consider": []
   },
   {
@@ -3798,7 +4138,8 @@
     "next_tier": 4,
     "next_stage": "Practical Max",
     "score": 0,
-    "time_weight": "not wired (flag)",
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 6.7 days: unweighted",
     "sections": [
      "Owl"
     ]
@@ -3969,31 +4310,6 @@
    "key": "storage",
    "owners": [
     "Autistotle"
-   ],
-   "behind": {
-    "rated": false,
-    "stage": null,
-    "account_stage": "Late W7",
-    "stage_gap": null,
-    "score": 0,
-    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
-   },
-   "creators": [
-    {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
-    }
-   ],
-   "creator_gap": true,
-   "data": [],
-   "steps": [],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
-   "key": "sushi_station",
-   "owners": [
-    "Autisticles"
    ],
    "behind": {
     "rated": false,

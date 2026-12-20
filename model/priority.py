@@ -8,8 +8,11 @@ from tbhelp import SNAP, ROOT
 STAGE_W = {'Early W6': 6, 'Mid W6': 5, 'Late W6': 4, 'Early W7': 3, 'Mid W7': 2, 'Late W7': 1}
 
 
+_review_file = None  # T239: layers.trend() points this at an older AutoReview
+
+
 def _groups():
-    r = json.load(gzip.open(SNAP / 'review.json.gz'))
+    r = json.load(gzip.open(_review_file or SNAP / 'review.json.gz'))
     out, seen = [], set()
     def walk(o):
         if isinstance(o, dict):

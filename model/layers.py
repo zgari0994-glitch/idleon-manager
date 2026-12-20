@@ -5,7 +5,9 @@ Block 2 Creators = `stages:` yaml block in brain/systems/<key>.md (none yet = cr
 Block 3 Data     = each driver's `data:` path read through model/data.py (DataMissing shown, never guessed).
 Block 4 Steps    = brain.json action lines for the system, kept only if they pass the move validator.
 Block 5 Consider = active-goal cost (brain goal_gaps); shared resources + rare windows = later batches.
-Time weight on block 1 (Zack 12-10) needs per-tier time from each optimizer: not wired yet, score is unweighted (flagged)."""
+Time weight on block 1 (Zack 12-10; T239 A: Zack "A"): days to next tier measured from the AutoReview trend over up to
+30 days of saves (snapshots + state/review_history). Sections that moved sort faster-first within the same behind score;
+sections that did not move stay unweighted and say so."""
 import json, re, sys, html
 from collections import Counter
 from pathlib import Path
@@ -98,11 +100,36 @@ def steps(acts):
     return kept, dropped
 
 
+def trend():
+    """Section -> (days to next tier or None, days of history). Oldest AutoReview within 30 days vs now."""
+    from datetime import datetime, timedelta
+    ts = lambda n: datetime.strptime(n[:13], '%Y%m%dT%H%M')
+    now = ts(SNAP.name); cands = []
+    for d in (ROOT / 'snapshots').iterdir():
+        if re.match(r'\d{8}T\d{4}$', d.name) and (d / 'review.json.gz').exists(): cands.append((ts(d.name), d / 'review.json.gz'))
+    h = ROOT / 'state' / 'review_history'
+    for f in (h.iterdir() if h.exists() else []): cands.append((ts(f.name), f))
+    cands = [c for c in cands if now - timedelta(days=30) <= c[0] < now]
+    if not cands: return {}, 0
+    t0, f0 = min(cands); span = (now - t0).total_seconds() / 86400
+    keep = priority._review_file
+    try:
+        priority._review_file = f0; old = ar_sections()
+    finally:
+        priority._review_file = keep
+    new = ar_sections(); out = {}
+    for k, b in new.items():
+        if b['next'] is None or k not in old: continue
+        d = b['cur'] - old[k]['cur']
+        out[k] = round((b['goal'] - b['cur']) / (d / span), 1) if d > 0 else None
+    return out, round(span, 1)
+
+
 # ---------- build ----------
 def build():
     idx = yaml.safe_load(open(ROOT / 'model' / 'system_index.yaml'))
     brain = json.load(open(ROOT / 'plans' / 'brain.json'))
-    sec = ar_sections(); acc = account_stage(sec)
+    sec = ar_sections(); acc = account_stage(sec); tr, span = trend()
     try:
         import data; D = data.load()
     except Exception: D = None
@@ -126,10 +153,11 @@ def build():
     for k, v in idx.items():
         ars = [a for a in v.get('autoreview') or [] if a in sec]
         if ars:
-            w = min((sec[a] for a in ars), key=lambda s: (s['stage_i'], s['cur'] - s['goal']))
+            w_name = min(ars, key=lambda a: (sec[a]['stage_i'], sec[a]['cur'] - sec[a]['goal'])); w = sec[w_name]
             sg = acc - w['stage_i']; tg = max(w['goal'] - w['cur'], 0)
             b1 = {'rated': True, 'stage': w['stage'], 'account_stage': STAGES[acc], 'stage_gap': sg, 'tier': w['cur'], 'next_tier': w['goal'],
-                  'next_stage': w['next'], 'score': max(sg, 0) * max(tg, 1) if sg > 0 else 0, 'time_weight': 'not wired (flag)', 'sections': ars}
+                  'next_stage': w['next'], 'score': max(sg, 0) * max(tg, 1) if sg > 0 else 0, 'days_to_next_tier': tr.get(w_name),
+                  'time_weight': (f'about {tr[w_name]} days to next tier (trend over {span} days)' if tr.get(w_name) is not None else f'no tier movement in {span} days: unweighted'), 'sections': ars}
         else:
             b1 = {'rated': False, 'stage': None, 'account_stage': STAGES[acc], 'stage_gap': None, 'score': 0,
                   'note': 'AutoReview does not rate it: needs a creator ladder in the stages block, else my read'}
@@ -140,7 +168,8 @@ def build():
         if k in gaps: b5.append({'kind': 'active goal cost', 'text': f"active goal pushes back {gaps[k]['moved_up']} lines, biggest: {gaps[k]['jumped_top']}"})
         systems.append({'key': k, 'owners': v.get('owners') or [], 'behind': b1, 'creators': b2, 'creator_gap': not rows,
                         'data': read_drivers(rows, D), 'steps': kept, 'dropped_non_moves': dropped, 'consider': b5})
-    systems.sort(key=lambda s: (-(s['behind']['score']), -(s['behind']['stage_gap'] or -99), not s['steps'], s['key']))
+    systems.sort(key=lambda s: (-(s['behind']['score']), -(s['behind']['stage_gap'] or -99), s['behind'].get('days_to_next_tier') is None,
+                                s['behind'].get('days_to_next_tier') or 0, not s['steps'], s['key']))
     out = {'snapshot': SNAP.name, 'account_stage': STAGES[acc], 'n': len(systems),
            'creator_gaps': sum(s['creator_gap'] for s in systems), 'unmatched_action_systems': dict(unmatched), 'systems': systems}
     json.dump(out, open(ROOT / 'plans' / 'layers.json', 'w'), indent=1, default=str)
