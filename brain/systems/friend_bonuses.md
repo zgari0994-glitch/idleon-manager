@@ -53,3 +53,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T261 queue 96 stages block. Stage tag per row = my read (no creator names friend bonus stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: 6 slots, multiplier 2 (doubling on); 5 bonuses filled, all IdleOnLech: Total Damage 116.6%, Class EXP 27.0%, Drop Rate 22.5%, Skill EXP 35.0%, Coins 46.6%; Skill Efficiency 0, Extra Kills 0
+# FLAGS for spec review (ladder not changed): r1 stale (3 slots and Damage 0 then; now 6 slots, Damage filled, values doubled); r3 looks passed (6 slots and multiplier 2, so Piggy doubling is on, my read), Slot of Friendship not readable; Skill Efficiency (Griffy's other pick) still 0 with 5 of 6 slots used
+stages:
+  - {stage: "Early W6", label: "Fill the slots: Total Damage + Skill Efficiency first", note: "Ladder r1 (counts stale)", source: "Toolbox", date: "2026-11-28",
+     drivers: [{name: "Friend bonus slots", data: "account.friendBonusStats.slots"}, {name: "Total Damage friend bonus", data: "account.friendBonusStats.bonuses[statIndex=0].value"}]}
+  - {stage: "Mid W6", label: "Pick which bonuses the slots hold; Griffy values damage + skill efficiency", note: "Ladder r2", source: "Griffy", date: "2026-09-27",
+     drivers: [{name: "Skill Efficiency friend bonus", data: "account.friendBonusStats.bonuses[statIndex=2].value"}, {name: "Extra Kills friend bonus", data: "account.friendBonusStats.bonuses[statIndex=6].value"}]}
+  - {stage: "Late W6", label: "More slots: Spearfish +1; Piggy doubles bonuses + 2 slots; Slot of Friendship (200) = D tier", note: "Ladder r3", source: "Griffy", date: "2026-07-19",
+     drivers: [{name: "Friend bonus multiplier", data: "account.friendBonusStats.multiplier", target: 2}, {name: "Friend bonus slots", data: "account.friendBonusStats.slots"}]}
+```
+<!-- STAGES:END -->
