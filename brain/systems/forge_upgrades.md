@@ -56,3 +56,21 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T252 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above
+# Save 20261220T1548: all 6 forge upgrades maxed (16/16 slots, costToMaxAll 0); ore cap 185M of a 2B ceiling (oreCapacity breakdown max)
+# Forge Stamp = StampC10 (stamps.misc.9), matched by its cap %: 41.05% at 130 vs ladder 34.29% at 100 (my read). Its maxLevel reads 130 now, so 240 is gated
+# FLAGS for spec review (ladder not changed): r1 objective stale (100 -> now 130, max 130); r3 Godshard card reads 4 of 6 max stars (ladder says 5 -> 7) and Beeg Beeg Forge reads x243 in the cap breakdown (ladder says 1 -> 5)
+stages:
+  - {stage: "Late W7", label: "Forge Stamp 100 -> 240", note: "Ladder r1: +34.29% cap at 100", source: "AutoReview", date: "2026-11-28",
+     drivers: [{name: "Forge Stamp level", data: "account.stamps.misc.9.level", target: 240}, {name: "Forge Stamp max level now", data: "account.stamps.misc.9.maxLevel"}]}
+  - {stage: "Late W7", label: "Arcade forge capacity 0 -> 101", note: "Ladder r2: Arcade Bonus 26 (+% Forge Capacity); only buyable while in rotation", source: "AutoReview", date: "2026-11-28",
+     drivers: [{name: "Arcade 26 forge capacity level", data: "account.arcade.shop.26.level", target: 101}]}
+  - {stage: "True Max", label: "Godshard card 7 stars, Beeg Beeg Forge 5", note: "Ladder r3", source: "AutoReview", date: "2026-11-28",
+     drivers: [{name: "Godshard card stars", data: "account.cards.Godshard.stars", target: 7}, {name: "Beeg Beeg Forge multiplier (cap breakdown)", data: "account.forge.oreCapacity.breakdown.tree.0.value"}]}
+  - {stage: "True Max", label: "Capacity keeps rising", note: "Ladder r4: forge cap is S tier; new bars and Godshard/Dreadlo vials need more", source: "Griffy 2025-01-02 6Xx0tTVFLBE 00:09:47", date: "2025-01-02",
+     drivers: [{name: "Ore capacity", data: "account.forge.oreCapacity.value"}, {name: "Ore capacity ceiling", data: "account.forge.oreCapacity.breakdown.max"}]}
+```
+<!-- STAGES:END -->
