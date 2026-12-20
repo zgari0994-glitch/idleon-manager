@@ -61,3 +61,18 @@ tasks:
 
 ## History and lessons (moved from Project memory 2026-11-21; dated state is history, live data wins)
 - Autisticles card: read boat/captain assignments, confirm vs artifact targets, say only what changes; captain swaps from verified info only (Toolbox formulas). Goal: artifacts only, as efficiently as possible; accepts short slowdowns (new captain from 1) if better overall.
+
+<!-- STAGES:START -->
+```yaml
+# T257 queue 96 stages block. Stage tag per row = my read (no creator named stages; AutoReview rates Sailing Late W7, tier 18, next Practical Max); rows from the approved GOAL ladder above
+# Save 20261220T1548: 40 of 41 artifacts found (Bloodclot 0); tiers 17 at 4, 15 at 5, 8 at 6, 0 at 7; Fang of the Gods / Nomenclature / Me First Dollar found at 4; boat A artifact find 1,843% before captain; transcendent tier unlocked (Research)
+# FLAGS for spec review (ladder not changed): r1 3 of 4 passed (only Bloodclot left); objective stale (40/41, not 37/41); r2 count stale (17 at tier 4 now, not 18; the 4 named still at 4); r3 counts stale (15 at 5, 8 at 6, not 11/8); ladder has no rung for the tier 7 (Verisimilitude) Pulse names 2026-10-19
+stages:
+  - {stage: "Late W7", label: "Find the last missing artifact: Bloodclot", note: "Ladder r1; tier 0 = not found. Artifact find levers (Pulse 11-16: Black Star, ballot week)", source: "AutoReview", date: "2026-11-27",
+     drivers: [{name: "Bloodclot tier", data: "account.sailing.artifacts[name=Bloodclot].acquired"}, {name: "Artifact find chance, boat A before captain", data: "account.sailing.boats.0.artifactChance.additiveNoCaptain"}]}
+  - {stage: "Late W7", label: "Artifacts at tier 4 -> 5 (Gummy Orb, Fury Relic, Weatherbook, Crystal Steak...)", note: "Ladder r2; Griffy 09-21 sailing speed + artifact chance first", source: "AutoReview", date: "2026-11-27",
+     drivers: [{name: "Gummy Orb tier", data: "account.sailing.artifacts[name=Gummy_Orb].acquired", target: 5}, {name: "Fury Relic tier", data: "account.sailing.artifacts[name=Fury_Relic].acquired", target: 5}, {name: "Weatherbook tier", data: "account.sailing.artifacts[name=Weatherbook].acquired", target: 5}, {name: "Crystal Steak tier", data: "account.sailing.artifacts[name=Crystal_Steak].acquired", target: 5}]}
+  - {stage: "Practical Max", label: "Artifacts at tier 5 -> 6", note: "Ladder r3; Research unlocks the Transcendent tier (Griffy 02-21)", source: "AutoReview", date: "2026-11-27",
+     drivers: [{name: "Transcendent tier unlocked", data: "account.research.transcendentArtifactsUnlocked"}]}
+```
+<!-- STAGES:END -->
