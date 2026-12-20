@@ -66,3 +66,23 @@ tasks:
 
 ## Today (written by the decision layer each pull)
 # gap: WAITING CREATOR: Kachow rule Griffy 2023 only; Onyx mechanics fan-only (Batch 3 search).
+
+<!-- STAGES:START -->
+```yaml
+# T253 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above, then guidance claims
+# Save 20261220T1548: 31 of 32 statues onyx (Coral not), 29 zenith (not Kachow, Spelunky, Coral); top levels Speed 478, Power 448; lowest Kachow 36, Coral 38, Spelunky 138; Dragon 202
+# Double Aint Enough (legend talent 5, the Double Ain't Nothing row) reads 5 of 5; Pulse 2026-09-25 UrAwekQpjOE 00:03:34 says 6 with the research node
+# FLAGS for spec review (ladder not changed): r1 passed (Kachow is onyx, Lv 36); objective now 27 is stale (36)
+stages:
+  - {stage: "Late W6", label: "Kachow to Onyx, then up to the pack", note: "Ladder r1: 100K statue quest pays 10,000 Kachow per character; deposit 20K to onyx it, hold the rest for deposit multipliers; objective 240", source: "Griffy 2023-08-24 a027FWpMQbc 00:06:53", date: "2023-08-24",
+     drivers: [{name: "Kachow onyx", data: "account.statues.5.onyxStatue", target: true}, {name: "Kachow level", data: "account.statues.5.level", target: 240}]}
+  - {stage: "Early W7", label: "Startue Exp bubble 240", note: "Ladder r2", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "Startue Exp bubble level", data: "account.alchemy.bubbles.kazam.2.level", target: 240}]}
+  - {stage: "Mid W7", label: "Onyx Lantern artifact tier 7", note: "Ladder r3: Onyx statues give 2.30x now", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "Onyx Lantern tier", data: "account.sailing.artifacts.30.acquired", target: 7}]}
+  - {stage: "Late W7", label: "Dragon Statue 800", note: "Dragon statue multiplies every statue; farm W4 golems in the hole for it", source: "Pulse 2026-11-10 rsgOxkgDcNg 00:00:32", date: "2026-11-10",
+     drivers: [{name: "Dragon statue level", data: "account.statues.29.level", target: 800}]}
+  - {stage: "Practical Max", label: "Statues 700-800 via Double Ain't Nothing", note: "Ladder r4: statue drops in bundles; Pulse S tier", source: "Pulse 2026-09-25 UrAwekQpjOE 00:03:34", date: "2026-09-25",
+     drivers: [{name: "Double Aint Enough level", data: "account.legendTalents.talents.5.level", target: 5}, {name: "Power statue level", data: "account.statues.0.level", target: 700}]}
+```
+<!-- STAGES:END -->
