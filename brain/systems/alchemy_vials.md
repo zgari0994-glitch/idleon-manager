@@ -56,3 +56,19 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T250 queue 96 stages block. Stage tag per row = my read (no creator named stages; AutoReview has Vials at Mid W7 tier 25, next tier Late W7); rows from the approved GOAL ladder above
+# Save 20261220T1548: 87 vials, max level 13; 61 maxed, 84 unlocked, 82 at level 4+. Below 4: Pickle Jar 1, Canteen Read 2. Locked: Ball Pickle Jar, Shipinabottle, Spiked Drink
+# Ladder r2 middle step (82 unlocked) and r3 steps 56 + 60 maxed already passed (84 unlocked, 61 maxed); ladder "now" numbers (77/80/52) are from 11-27. Flagged for spec review, ladder not changed
+# r3 (maxed count) has no driver: a count over 87 vials, not one data path. Which vial is Griffy's "Krabbo" / library vial is not named in the save: not guessed
+stages:
+  - {stage: "Mid W7", label: "Every vial to level 4", note: "Raise every unlocked vial to level 4 (ladder r1: 83 at 4+). 2 left below 4", source: "Griffy 2026-03-27 0qlwJ8Qm-4w 00:34:25", date: "2026-03-27",
+     drivers: [{name: "Pickle Jar level", data: "account.alchemy.vials.20.level", target: 4}, {name: "Canteen Read level", data: "account.alchemy.vials.85.level", target: 4}]}
+  - {stage: "Mid W7", label: "Unlock every vial", note: "Unlock by dropping the vial's item in the cauldron, once (ladder r2: 86). 3 locked", source: "Griffy 2025-11-02 Sn28VbELcLw 01:04:42", date: "2025-11-02",
+     drivers: [{name: "Ball Pickle Jar level", data: "account.alchemy.vials.41.level", target: 1}, {name: "Shipinabottle level", data: "account.alchemy.vials.84.level", target: 1},
+               {name: "Spiked Drink level", data: "account.alchemy.vials.86.level", target: 1}]}
+  - {stage: "Late W7", label: "Max vials 60 -> 65", note: "Each maxed vial adds vial mastery (+2% to all vials) (ladder r3; step counts my read)", source: "Nocturne 2023-08-20 0WwgOEjn99s 00:24:06", date: "2023-08-20"}
+```
+<!-- STAGES:END -->
