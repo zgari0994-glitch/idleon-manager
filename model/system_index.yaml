@@ -25,6 +25,8 @@ advice_fish:
     slug: advice_fish
     tagged_rows: 68
 alchemy_bubbles:
+  actions:
+  - Alchemy
   autoreview:
   - Bubbles
   findings: []
@@ -90,6 +92,8 @@ arcade:
     slug: arcade
     tagged_rows: 221
 armor_sets:
+  actions:
+  - Armor Smithy
   autoreview:
   - Armor Sets
   findings: []
@@ -208,6 +212,10 @@ cards:
     slug: cards
     tagged_rows: 788
 caverns:
+  actions:
+  - The Hole
+  - Fountain
+  - Jar
   autoreview:
   - Villagers
   - Shallow Caverns
@@ -225,6 +233,8 @@ caverns:
     slug: hole
     tagged_rows: 717
 clam_work:
+  actions:
+  - Clamworks
   autoreview:
   - Clam Work
   findings: []
@@ -248,6 +258,8 @@ class_kill_talents:
   - 'GAP: no Toolbox page mapped'
   transcripts: 'GAP: no slug'
 cog_board:
+  actions:
+  - Cogs
   autoreview:
   - none (AutoReview does not rate it)
   findings: []
@@ -318,6 +330,8 @@ cooking:
     slug: cooking
     tagged_rows: 646
 coral_kid:
+  actions:
+  - God Rank
   autoreview:
   - Coral Kid
   findings: []
@@ -661,6 +675,8 @@ item_filter:
   - 'GAP: no Toolbox page mapped'
   transcripts: 'GAP: no slug'
 jelly_operator:
+  actions:
+  - Jelly
   autoreview:
   - Jelly Operator
   findings: []
@@ -728,6 +744,8 @@ lab_jewels:
     slug: lab
     tagged_rows: 623
 lab_mainframe:
+  actions:
+  - Lab
   autoreview:
   - none (AutoReview does not rate it)
   findings: []
@@ -1152,6 +1170,8 @@ summoning:
     slug: summoning
     tagged_rows: 416
 sushi_station:
+  actions:
+  - Sushi
   autoreview:
   - Sushi Station
   findings: []
@@ -1215,6 +1235,8 @@ tome:
     slug: tome
     tagged_rows: 114
 trapping:
+  actions:
+  - Traps
   autoreview:
   - Trapping
   findings: []
@@ -1292,3 +1314,21 @@ zenith_market:
     index_chunks: 26
     slug: zenith_market
     tagged_rows: 39
+super_talents:
+  actions:
+  - Super Talents
+  autoreview: []
+  findings: []
+  owners: []
+  raw_key: super_talents
+  note: no AutoReview section or Toolbox page mapped yet (T238); action lines only
+royal_guardian:
+  actions:
+  - Royal Guardian
+  autoreview: []
+  findings: []
+  owners:
+  - Tastic
+  - Matic
+  raw_key: royal_guardian
+  note: corgan Royal Guardian plan (T32); no AutoReview section (T238); action lines only

@@ -68,10 +68,22 @@ def read_drivers(rows, D):
 VAGUE = [r'^\s*spend\b(?!.*\d+\s*(x|->|levels?\b.*:))', r'\b\d+ of \d+ \w+ (banked|done)\b', r'\breview\b', r'\bcheck\b']
 
 
+VERBS = r'(swap|put|place|claim|buy|equip|move|vote|switch|craft|make|fire|hire|collect|delete|deposit|trade|unlock|turn in|traps?|use|finish|kill)'
+
+
+def named_move(t):
+    """T238 (queue 96 2b): numberless line kept when it is a concrete verb + a named target ('swap Chocolatey Chip for Wood Chip',
+    'claim Crystal Island', 'put Quenchie on the shiny fence', 'Traps on Honker for ...'). Vague verbs (spend/review/check) never pass."""
+    body = t.split(':', 1)[1] if ':' in t else t
+    body = re.sub(r'^\s*[\w\- ]+:\s*', '', body.strip())  # 'Totle: switch ...', 'Level-up points: put ...'
+    body = re.sub(r'^to [^,]+,\s*', '', body, flags=re.I)  # 'to push it, kill ...'
+    return bool(re.match(rf'{VERBS}\b', body, re.I) and re.search(r'\b[A-Z][A-Za-z]+', body[1:]))
+
+
 def is_move(text):
-    """A move = an action verb with a named target and a number. Drops 'spend land rank points', '4 of 11 fights banked'."""
+    """A move = an action verb with a named target and a number, or a named move (named_move). Drops 'spend land rank points', '4 of 11 fights banked'."""
     t = text or ''
-    if not re.search(r'\d', t): return False
+    if not re.search(r'\d', t): return named_move(t)
     if any(re.search(v, t, re.I) for v in VAGUE) and not re.search(r'->|\bx\d', t): return False
     return True
 
@@ -99,10 +111,14 @@ def build():
     for k, v in idx.items():
         alias[norm(k)] = k
         for a in v.get('autoreview') or []: alias.setdefault(norm(a), k)
+        for a in v.get('actions') or []: alias[norm(a)] = k
     acts, unmatched = {}, Counter()
     for who, c in brain['cards'].items():
         for a in c.get('actions') or []:
             k = alias.get(norm(a.get('system')))
+            if k == 'lab_mainframe':  # T238: Lab lines split by what they touch
+                tx = str(a.get('text') or '').lower()
+                k = 'lab_jewels' if 'jewel' in tx else 'lab_chips' if 'chip' in tx else k
             if k: acts.setdefault(k, []).append({**a, 'who': a.get('who') or who})
             else: unmatched[a.get('system')] += 1
     gaps = {g['system']: g for g in brain.get('goal_gaps') or []}
