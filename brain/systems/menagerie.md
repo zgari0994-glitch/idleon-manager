@@ -60,3 +60,19 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T254 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above
+# Save 20261220T1548: Menagerie rank 9, shells 0 of 4 needed for the next rank; Best Waves mission 1,211 of 1,300 (claims 4); Black Stars 3 owned, 1 left; lumi 40.5K at 648/hr
+# r1: Pink Jellyfish gives 7 shells, push coins (Pulse 2026-11-12); r2: good time for TD best waves now (Pulse 2026-11-12), 1100 = game data; r3: Black Star strongest, scales hard, 1-2 more (Pulse)
+# FLAGS for spec review (ladder not changed): r1 passed (rank 9 vs 7); r2 passed (best waves 1,211 vs 1,100; mission now asks 1,300); r3 passed (3 Black Stars vs owned 2); objective stale (rank 6 -> 7, 3 shells)
+stages:
+  - {stage: "Early W7", label: "Rank 6 -> 7 (needs 3 shells)", note: "Ladder r1", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "Menagerie rank", data: "account.menagerie.rank", target: 7}, {name: "Shells", data: "account.menagerie.shells"}, {name: "Shells needed for next rank", data: "account.menagerie.shellReq"}]}
+  - {stage: "Mid W7", label: "Mission 6: Worship best waves 961 -> 1100", note: "Ladder r2; Bish drives Worship, Tacular runs totem waves", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "Best Waves mission progress", data: "account.menagerie.missions.5.progress", target: 1100}, {name: "Best Waves mission requirement", data: "account.menagerie.missions.5.requirement"}]}
+  - {stage: "Late W7", label: "Buy next Black Star", note: "Ladder r3 (owned 2 then)", source: "Pulse", date: "2026-11-16",
+     drivers: [{name: "Black Stars owned", data: "account.menagerie.doublers.blackStars.owned", target: 3}, {name: "Black Stars left", data: "account.menagerie.doublers.blackStars.left"}, {name: "Lumi", data: "account.menagerie.lumi"}]}
+```
+<!-- STAGES:END -->
