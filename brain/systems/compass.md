@@ -37,6 +37,20 @@ tasks:
 ```
 <!-- GOAL:END -->
 
+<!-- STAGES:START -->
+```yaml
+# T245 queue 96 stages block. Stage tag per row = my read (Griffy named no AutoReview stage); rows from the approved GOAL ladder above
+stages:
+  - {stage: "Mid W6", label: "Dust first", note: "Buy dust-gain upgrades before pushing further (Elemental path to 24)", source: "Griffy", date: "2026-11-07",
+     drivers: [{name: "Compass levels bought", data: "account.compass.totalUpgradeLevels"}, {name: "Dust collected all time", data: "account.compass.totalDustsCollected"}]}
+  - {stage: "Late W6", label: "Damage + accuracy", note: "Push damage and accuracy to reach Walking Sticks; hold the 62K-cost upgrade", source: "Griffy", date: "2026-11-07",
+     drivers: [{name: "Abominations killed", data: "account.compass.totalKilledAbominations"}, {name: "Medallions found", data: "account.compass.totalAcquiredMedallions"}]}
+  - {stage: "Early W7", label: "Moons -> Exalted Stamp", note: "Moons feed another Exalted Stamp buy for the Crystalline Stamp", source: "Griffy", date: "2026-11-07",
+     drivers: [{name: "Exalted Stamps used", data: "account.compass.usedExaltedStamps"}, {name: "Exalted Stamps left", data: "account.compass.remainingExaltedStamps"}]}
+```
+<!-- STAGES:END -->
+
+
 ## How it works (mechanics, multipliers, formulas; cite source)
 
 ## Links
