@@ -54,3 +54,19 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T252 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above
+# Save 20261220T1548: 7 of 9 salts unlocked; ranks Redox 56, Explosive 40, Spontaneity 35, Dioxide 22, Purple 19, Nullo 16, Crosslink 5; every auto-refine at 0%
+# FLAGS for spec review (ladder not changed): r1 deficits gone (runner refinery.json on 20261220T1548: 0 deficits, every unlocked salt "hold"); r1 rank numbers stale (Red 39 / Orange 29 / Green 20 / Purple 17 now 56 / 40 / 22 / 19); objective line stale
+# Salt colours by index = my read (Redox red, Explosive orange, Dioxide green, Purple purple)
+stages:
+  - {stage: "Mid W7", label: "Clear salt deficits", note: "Ladder r1: AutoReview deficits on Red, Orange, Green, Purple; ranks read live, deficits come from the runner refinery result", source: "AutoReview", date: "2026-11-28",
+     drivers: [{name: "Redox rank", data: "account.refinery.salts.0.rank"}, {name: "Explosive rank", data: "account.refinery.salts.1.rank"}, {name: "Dioxide rank", data: "account.refinery.salts.3.rank"}, {name: "Purple rank", data: "account.refinery.salts.4.rank"}]}
+  - {stage: "Late W7", label: "Auto-refine off: Red, Green, Purple", note: "Ladder r2: red and green auto-refine always off; purple off to rank toward the next salt", source: "Griffy 2026-10-04 N5yJ4-tZLbY 00:19:26", date: "2026-10-04",
+     drivers: [{name: "Redox auto-refine %", data: "account.refinery.salts.0.autoRefinePercentage", target: 0}, {name: "Dioxide auto-refine %", data: "account.refinery.salts.3.autoRefinePercentage", target: 0}, {name: "Purple auto-refine %", data: "account.refinery.salts.4.autoRefinePercentage", target: 0}]}
+  - {stage: "True Max", label: "Salt 8 then 9", note: "Ladder r3: push toward void salts as gear approaches void and troll tiers", source: "Griffy 2026-10-04 N5yJ4-tZLbY 00:17:53", date: "2026-10-04",
+     drivers: [{name: "Propagated Salt (8) unlocked", data: "account.refinery.salts.7.unlocked", target: true}, {name: "Anionic Salt (9) unlocked", data: "account.refinery.salts.8.unlocked", target: true}, {name: "Crosslink rank (salt 7)", data: "account.refinery.salts.6.rank"}]}
+```
+<!-- STAGES:END -->
