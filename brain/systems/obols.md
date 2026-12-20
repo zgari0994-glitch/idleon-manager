@@ -56,3 +56,19 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T254 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above
+# Save 20261220T1548: family obol drop rate 127%; family board 24 obols (12 Silver Pop, 4 Gold Luck, 4 Kruk, 3 Platinum Luck, 1 Lava); 44 loose obols in the obol inventory; 750 obol fragments
+# r1 (Glacial Guard event) and r3 (keep rare obols, skip Chizoar upgrade) have no save path, so r1 carries family drop rate and r3 has no driver
+# FLAGS for spec review (ladder not changed): objective stale (family DR 127%, not 124%); goal numbers stale (750 fragments, not 6,009; 44 loose obols, not 116); r2's 12 Silver Pop still matches
+stages:
+  - {stage: "Mid W7", label: "Glacial Guard random event every time it shows (1/60 BiS drop-rate obol)", note: "Ladder r1", source: "Griffy", date: "2026-10-28",
+     drivers: [{name: "Family obol drop rate %", data: "account.obols.stats.%_DROP_RATE.familyBonus"}]}
+  - {stage: "Early W7", label: "Reroll bronze POP obols for +1% before upgrading (POP stops at silver)", note: "Ladder r2; family board has 12 Silver POP", source: "Griffy", date: "2026-10-16",
+     drivers: [{name: "Obol fragments", data: "account.currencies.ObolFragments"}]}
+  - {stage: "Late W7", label: "Keep rare non-droppable obols; skip Chizoar obol upgrade (expensive)", note: "Ladder r3", source: "Griffy", date: "2026-11-07",
+     drivers: []}
+```
+<!-- STAGES:END -->
