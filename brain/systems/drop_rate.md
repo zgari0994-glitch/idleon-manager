@@ -58,3 +58,20 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T261 queue 96 stages block. Stage tag per row = my read (no creator names drop rate stages; Griffy ties 30x to Marble statues); rows from the approved GOAL ladder above
+# Save 20261220T2226: DR cards (parser stars 0-6) Crystal Glunko 0 (0 cards), Ancient Golem 2 (65,645 of 90,001), Domeo Magmus 4; Guild Gold Charm 0 of 50 (every guild bonus 0); drop rate (Toolbox formula, %) Tastic 2,369, everyone else 1,144-1,205
+# Card target 6 = parser max (maxStars 6); reading the ladder's "7" as tier 7 = parser 6 is my read
+# FLAGS for spec review (ladder not changed): r1 Ancient Golem reads 2 (ladder says 3) and Domeo 4 (ladder says 3), so the star scale differs or moved; r2 Gold Charm 0 not 25 (guild is dropped, every guild bonus 0), rung can't move; r3 Golden Cakes have no D.get path (item count only), no driver; r4 unit unclear (Toolbox % vs x), no target; owner still unassigned
+stages:
+  - {stage: "Late W6", label: "DR cards: Crystal Glunko, Ancient Golem, Domeo Magmus to 7 stars", note: "Ladder r1; Nocturne 2025-04-27 passive DR cards", source: "Nocturne", date: "2025-04-27",
+     drivers: [{name: "Crystal Glunko card stars", data: "account.cards.Crystal_Glunko.stars", target: 6}, {name: "Ancient Golem card stars", data: "account.cards.Ancient_Golem.stars", target: 6}, {name: "Domeo Magmus card stars", data: "account.cards.Domeo_Magmus.stars", target: 6}]}
+  - {stage: "Late W6", label: "Guild Gold Charm 25 -> 50", note: "Ladder r2; guild dropped, passive only", source: "Nocturne", date: "2025-04-27",
+     drivers: [{name: "Gold Charm level", data: "account.guild.guildBonuses[name=Gold_Charm].level", target: 50}]}
+  - {stage: "Early W7", label: "Golden Cakes (one of the largest sources)", note: "Ladder r3; no save path for the stack, no driver", source: "Griffy", date: "2026-11-07"}
+  - {stage: "Mid W7", label: "30x total drop rate (then Marble statues)", note: "Ladder r4", source: "Griffy", date: "2026-09-27",
+     drivers: [{name: "Tastic drop rate (Toolbox formula)", data: "account._zack.web.dropRate[name=Autistastic].dropRate"}, {name: "Tachio drop rate (Toolbox formula)", data: "account._zack.web.dropRate[name=Autistachio].dropRate"}]}
+```
+<!-- STAGES:END -->
