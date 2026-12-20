@@ -515,3 +515,5 @@ model/ready.py: Global W2 Alchemy line from accountOptions[135] (Toolbox OPT.alt
 
 ## T240 (2026-12-20): queue 96 step 2 (d) card writer
 model/cards96.py (spec-96 'Daily cards'): per character in creation order, then Global; block 4 moves only from layers.json, most-behind system first, brain gain order inside; consecutive same-system lines grouped, why once; links to system pages; park + switch from brain.json. layers.INFO drops 'Next unlock' and indented progress rows from moves; Next unlock shown in block 5. Outputs plans/cards96.{json,html,md}. Not wired yet (96 e). Bug 99 queued (Rift placeholder text).
+
+- 2026-12-20 T241 (queue 96 step 2 e, manager 1fdd474): layers.py + cards96.py wired into zack-pull and zack-rescore after brain/cards_new, non-fatal. site_build.sh copies plans/cards96.html -> cards96.html and plans/systems/ -> systems/ (cards.html, cards-new.html, cards-old.html unchanged), banner added to cards96.html; cards96.py emits <body> so the banner sed matches. Local on 20261220T1548: 107 pages, 85 links, 0 broken.
