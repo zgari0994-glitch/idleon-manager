@@ -1,7 +1,7 @@
 """Queue 93 (A: Zack 2026-12-19 "add their checks to ours"): ready-to-claim checks, our own code on model/data.py.
 Idea source: sharkebu/idleon-advisor (GPL-3.0), ideas only, no code copied. Missing field = DataMissing -> listed missing.
-Built so far: (b) boosted dungeon runs (Global, W2 Dungeons), (e) 20+ h unclaimed AFK (character card).
-TODO in queue 93: (a) crafts, (b) Equinox dungeon dreams, (c) statue stacks, (d) cauldron particle upgrades, (f) Gilded Stamp, (g) Tome pace."""
+Built so far: (b) boosted dungeon runs (Global, W2 Dungeons), (d) Boron particle uses (Global, W2 Alchemy), (e) 20+ h unclaimed AFK (character card).
+TODO in queue 93: (a) crafts, (b) Equinox dungeon dreams, (c) statue stacks, (f) Gilded Stamp, (g) Tome pace."""
 import data as Dm
 
 AFK_HOURS = 20   # Zack's bar (queue 93 e)
@@ -31,4 +31,35 @@ def build(act, full):
             out.append(act('Global', 'Dungeons', f"Dungeons: {n} boosted runs unused",
                            'boosted runs are banked; spend them on dungeon runs for credits/flurbos', 2, 0, 'ready.py', save_utc))
     except Dm.DataMissing as e: missing.append(f"ready dungeons: {e}")
+    try:                                               # (d) Boron particle bubble upgrades left today
+        left = D.get('account.accountOptions')[135]            # Toolbox OPT.alternateParticles (bubbles page "Particle upgrades")
+        if left:
+            out.append(act('Global', 'Alchemy', f"Alchemy: {left} particle bubble upgrades left today",
+                           'unused ones are lost at the daily reset; ' + _particle_targets(D), 2, 0, 'ready.py', save_utc))
+    except (Dm.DataMissing, IndexError, TypeError) as e: missing.append(f"ready particles: {e}")
     return out, missing
+
+
+def _particle_targets(D):
+    """(d) targets: bubbles whose FIRST ingredient costs 100M+ per level (not Bits / W6 items), ranked by the
+    upgrade engine's best gain; particle cost = Toolbox getBubbleAtomCost floor(cost/1e9 x (i+1) x 1.04^i x 100)."""
+    import json, pathlib, brain
+    f = pathlib.Path(__file__).resolve().parent.parent / 'results' / 'corgan' / 'upgrades.json'
+    u = json.load(open(f)); s = u['systems']['bubbles']
+    rows = {r['key']: r for r in s.get('rows') or []}
+    best = {}
+    for ch in s.get('characters') or []:
+        for st in ch.get('stats') or []:
+            for x in brain._ranked_lists(st):
+                g = x.get('gain_pct') or 0
+                if g >= brain.MIN_GAIN and g > best.get(x['key'], (0,))[0]:
+                    best[x['key']] = (g, brain.STAT.get(st['stat'], st['stat']), brain.FULL.get(ch.get('name'), ch.get('name')))
+    picks = []
+    for k, (g, lab, who) in sorted(best.items(), key=lambda kv: -kv[1][0]):
+        r = rows.get(k) or {}; c = (r.get('cost') or [{}])[0]; amt = c.get('amount') or 0
+        if amt < 1e8 or c.get('item') == 'Bits' or str(c.get('item', '')).startswith('W6item'): continue
+        i = int(k.rsplit('_', 1)[1]); pc = int(amt / 1e9 * (i + 1) * 1.04 ** i * 100)
+        picks.append(f"{r.get('name', k).title()} ({brain.pct(g)} {lab} on {who}, ~{brain.short(pc)} particles a level)")
+        if len(picks) == 3: break
+    age = '' if u.get('snapshot') == D.stamp else f" (bubble ranking from save {u.get('snapshot')})"
+    return ('put them on ' + '; '.join(picks) + age) if picks else 'no particle-eligible bubble moves a stat 0.1%+, spend on any 100M+ bubble'

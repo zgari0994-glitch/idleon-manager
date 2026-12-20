@@ -503,3 +503,6 @@ Runner ae7e99c: 'obols' swap adapter in run-upgrades.mjs (perChar, swap). Row = 
 - zack-pull.yml last step (if: always()): writes + pushes state/pull-status.json (ok = job success and publish success). state/ is outside the inbox/zack/** trigger, so no loop. Seeded with run 50516731826.
 - Engine job failures (upgrades/obols/books) are not in run-status yet: they surface as a red runner run, which the run watch already catches.
 - 2026-12-19 T231 queue 93 half: model/ready.py (ready-to-claim checks, our code on data.py, ideas from sharkebu/idleon-advisor GPL, no code copied). (e) AFK >= 20h since afkTime -> tier 1 character line; (b) account.dungeons.boostedRuns > 0 -> Global W2 Dungeons tier 2. On 20261219T2339: Tachio 31h, 204 boosted runs.
+
+## T232 (2026-12-19): queue 93 (d) Boron particle bubble upgrades
+model/ready.py: Global W2 Alchemy line from accountOptions[135] (Toolbox OPT.alternateParticles; his 20261219T2339 save 200). Targets = upgrades.json bubble rows whose first ingredient costs 100M+ per level and is not Bits / W6 item (Toolbox getBubbleParticleCost rule), ranked by engine best gain_pct at the 0.1% bar, particle cost floor(cost/1e9 x (i+1) x 1.04^i x 100). Ranking file age shown when older than the save. This save: no eligible bubble at 0.1%+.
