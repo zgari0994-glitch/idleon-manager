@@ -57,3 +57,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T250 queue 96 stages block. Stage tag per row = my read (no creator named stages; AutoReview has Salt Lick at Early W7 tier 7, next tier Mid W7); rows from the approved GOAL ladder above
+# Rung order Refinery > Cooking Mastery > Damage = my read (ladder audit 2026-11-28: no creator Salt Lick order). Targets 100 / 100 = Toolbox max; 250 also Griffy 2022-07-21
+# Save 20261220T1548: Explosive Salts (Refinery Speed) 80/100, Nullo Salt (Cooking Mastery) 37/100, Purple Salt (Damage) 205/250; the other 8 lines maxed. No rung passed, nothing flagged
+stages:
+  - {stage: "Early W7", label: "Refinery Speed line to 100", note: "Explosive Salts Refinery Speed line to max 100 (ladder r1). Buy only when salts aren't reserved for Refinery", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "Refinery Speed line level", data: "account.saltLick.2.level", target: 100}]}
+  - {stage: "Early W7", label: "Cooking Mastery line to 100", note: "Nullo Salt Cooking Mastery EXP line to max 100 (ladder r2)", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "Cooking Mastery line level", data: "account.saltLick.10.level", target: 100}]}
+  - {stage: "Mid W7", label: "Damage line to 250", note: "Purple Salt Total Damage line to 250 (25% total damage at 250, costs a lot of salt) (ladder r3)", source: "Griffy 2022-07-21 KUN1a7SnUyQ 00:08:11", date: "2022-07-21",
+     drivers: [{name: "Total Damage line level", data: "account.saltLick.9.level", target: 250}]}
+```
+<!-- STAGES:END -->
