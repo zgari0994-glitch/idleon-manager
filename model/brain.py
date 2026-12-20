@@ -705,7 +705,12 @@ def adapt_prisma(latest_utc):
     Under 10 fragments = no line (target info lives in the stat engine / lever map)."""
     d = load('prisma')
     if not d: return [], ['prisma']
-    n = int((d.get('fragments') or 0) // PRISMA_COST)
+    frags = d.get('fragments') or 0
+    try:  # T251 sweep: live save count, not the weekly run's (prisma.json 12-14 said 4, save 12-20 had 55)
+        import data as _DATA; frags = _DATA.load().get('account.alchemy.prismaFragments', allow_empty=True) or 0
+    except Exception: pass
+    d = dict(d, fragments=frags)
+    n = int(frags // PRISMA_COST)
     if n < 1: return [], []
     ready = {r['id']: r for c in d.get('cauldrons') or [] for r in c.get('rows') or [] if r.get('status') == 'ready'}
     first = next((r for r in ready.values() if r.get('name') == PRISMA_FIRST), None)
