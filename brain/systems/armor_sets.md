@@ -62,3 +62,20 @@ tasks:
 
 ## History and lessons (moved from Project memory 2026-11-21; dated state is history, live data wins)
 - 11-14 (superseded goal): Breezy Souls for Tatters of the Gods + Crystal Skull to finish one Godshard set; Autistotle wears it to claim, armor back to Autistastic. Also wants to know each character's golden food/gear and whether upgrading matters now (old doc Gear-and-Food.md).
+
+<!-- STAGES:START -->
+```yaml
+# T250 queue 96 stages block. Stage tag per row = my read (no creator named stages; AutoReview has Armor Sets at Mid W7 tier 5, next tier Late W7); rows from the approved GOAL ladder above
+# Save 20261220T1548: 18 of 19 sets unlocked (ladder objective said 15 on 11-27). Only Prehistoric Set (2x W7 skill EXP) is missing
+# Ladder r1 (Lustre), r3 (Emperor) and r4 (Secret + Godshard) already passed: flagged for spec review, ladder not changed. Set bonus counts when unlocked, worn or not
+stages:
+  - {stage: "Early W7", label: "Lustre set bonus", note: "Get the Lustre set bonus (+75% total damage) even if Lustre isn't worn (ladder r1, done)", source: "Griffy 2026-11-07", date: "2026-11-07",
+     drivers: [{name: "Lustre Set unlocked", data: "account.armorSmithy.sets.9.unlocked", target: true}]}
+  - {stage: "Mid W7", label: "Prehistoric Set", note: "Prehistoric Set: 2x EXP in all W7 skills, needs 6 tools + 1 weapon of the set (ladder r2). Griffy's order puts it after Emperor", source: "Griffy 2026-10-28 C2oiRVIpmq8 01:04:18", date: "2026-10-28",
+     drivers: [{name: "Prehistoric Set unlocked", data: "account.armorSmithy.sets.18.unlocked", target: true}]}
+  - {stage: "Mid W7", label: "Emperor Set", note: "Emperor Set: ribbons and exalted stamps give 1.20x more (ladder r3, done)", source: "Pulse 2026-10-16 R2Tm1pY_1Ls 00:05:05", date: "2026-10-16",
+     drivers: [{name: "Emperor Set unlocked", data: "account.armorSmithy.sets.17.unlocked", target: true}]}
+  - {stage: "Late W7", label: "All 19 sets", note: "Secret Set (1.25x gold food) and Godshard Set (summoning winners) to finish 19/19; set bonuses running asap (ladder r4, both done; Secret/Godshard priority my read)", source: "Griffy 2026-11-07 __0_dvPFI_E 00:09:39", date: "2026-11-07",
+     drivers: [{name: "Secret Set unlocked", data: "account.armorSmithy.sets.12.unlocked", target: true}, {name: "Godshard Set unlocked", data: "account.armorSmithy.sets.16.unlocked", target: true}]}
+```
+<!-- STAGES:END -->
