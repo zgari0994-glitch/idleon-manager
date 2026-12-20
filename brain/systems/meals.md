@@ -63,3 +63,22 @@ tasks:
 
 ## Today (written by the decision layer each pull)
 # gap: WAITING CREATOR: Egg/Turkey speed meals after cannoli/giga chip.
+
+<!-- STAGES:START -->
+```yaml
+# T250 queue 96 stages block. Stage tag per row = my read (no creator named stages; AutoReview has meals under Cooking at Mid W7 tier 10, next tier Late W7); rows from the approved GOAL ladder above
+# Ribbon read = account.grimoire.ribbons slot 28 + meal index (slots 0-27 = shelf). Checked on save 20261220T1548: rank counts match cookingMastery.ribbons exactly (33 ribboned, highest 19, lowest 4)
+# Save: Yumi Peachring 19, Cauliflower 15, Cannoli 9, Giga Chip 11, Egg 12, Turkey 12
+# Ladder r2 target "cauliflower T8-9" already passed (15): flagged for spec review, ladder not changed. r4/r5 (74 meals at 150/180) are counts, no driver (cooking page carries the plate cap)
+stages:
+  - {stage: "Mid W7", label: "Yumi Peachring ribbon to T20", note: "Combine shelf ribbons and put them on Yumi Peachring first, to T20 (ladder r1)", source: "Griffy 2026-08-03 ypb7kpQov30 08:21", date: "2026-08-03",
+     drivers: [{name: "Yumi Peachring ribbon", data: "account.grimoire.ribbons.92", target: 20}]}
+  - {stage: "Mid W7", label: "Cauliflower, then Cannoli + Giga Chip", note: "Cauliflower ribbon T8-9 (attack speed), then Cannoli (worship points) and Giga Chip (research EXP) (ladder r2)", source: "Griffy 2026-10-16 yxgmoZQ59mY 57:11", date: "2026-10-16",
+     drivers: [{name: "Cauliflower ribbon", data: "account.grimoire.ribbons.56", target: 9}, {name: "Cannoli ribbon", data: "account.grimoire.ribbons.48"},
+               {name: "Giga Chip ribbon", data: "account.grimoire.ribbons.100"}]}
+  - {stage: "Late W7", label: "Speed meals", note: "Then ribbons on the speed meals, Egg and Turkey (ladder r3, my read: no creator source)", source: "my read", date: "2026-11-28",
+     drivers: [{name: "Egg ribbon", data: "account.grimoire.ribbons.29"}, {name: "Turkey of Thank ribbon", data: "account.grimoire.ribbons.28"}]}
+  - {stage: "Mid W7", label: "74 meals at 150", note: "Every meal to 150 (ladder r4)", source: "Toolbox", date: "2026-11-27"}
+  - {stage: "Late W7", label: "74 meals at 180", note: "Every meal to 180 (ladder r5)", source: "Toolbox", date: "2026-11-27"}
+```
+<!-- STAGES:END -->
