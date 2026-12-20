@@ -71,3 +71,23 @@ tasks:
 - Shiny fence plan (Zack asked to remember), checked on Autistacular: Toolbox Breeding > Shinies > On the fence. When a fence pet hits its phase target, move its copies to the next pet. Fence 26 slots; copies stack linearly; off-fence pets keep their days.
 - Order is from gameslikefinder (FAN, unverified; replace with creator source when found): S to 15 -> A to 10 -> B to 5 -> S to 20 -> rest to 20. 11-13 start: Green Mushroom 7, Wode Board 7, Crescent Spud 6, Quenchie 6. S queue: Red Mushroom, Sheepie, Squirrel, Mr Pig, Glublin, Bop Box, Sir Stache, Penguin. A-to-10: Bored Bean, Whale, Carrotman, Gigafrog, Mashed Potato, Sand Giant, Slime, Choccie, Bloque, Dedotated Ram. Mamooth/Soda Can (Artifact Find) wait for the last phase.
 - Daily: say exact swaps (pet out, pet in, copies) only when something changes; confirm fence matches plan.
+
+<!-- STAGES:START -->
+```yaml
+# T250 queue 96 stages block. Stage tag per row = my read (no creator named stages; AutoReview has Breeding at Early W7 tier 8, next tier Mid W7); rows from the approved GOAL ladder above, in ladder order
+# Save 20261220T1548: max shiny level 20, 0 shiny over-levels, Faster Shiny Lv Up +177% (ladder text says +168%, older save), Crucible 0, max arena 247, 78 Infinite Star Signs from breeding
+# r1 and r3 both wait on shiny over-levels / Crucible, gated by Luminous Menagerie (Ticles, GOAL buffs). No ladder rung passed, nothing flagged
+stages:
+  - {stage: "Early W7", label: "Faster-shiny pets to Lv 24-25", note: "Faster-shiny-rate shinies to about Lv 24-25 on every critter, then level critter by critter (ladder r1). Past 20 needs shiny over-levels", source: "Pulse 2026-10-31 _wJJ9siUFLk 00:02:32", date: "2026-10-31",
+     drivers: [{name: "Max shiny level", data: "account.breeding.maxShinyLevel", target: 24}, {name: "Shiny over-levels", data: "account.breeding.shinyOverLevels"},
+               {name: "Faster Shiny Lv Up %", data: "account.breeding.passivesTotals.+{%_Faster_Shiny_Mob_Lv_Up_Rate"}]}
+  - {stage: "Early W7", label: "Meal-bonus shinies", note: "After faster shinies: meal-bonus shinies (meals = strongest shiny bonus; drop rate shinies negligible)", source: "Pulse 2026-10-19 DiimMepKdIs 00:20:01", date: "2026-10-19",
+     drivers: [{name: "Meal bonus % from shinies", data: "account.breeding.passivesTotals.+{%_Bonuses_from_All_Meals"}]}
+  - {stage: "Early W7", label: "Shinies for Infinite Star Signs", note: "Get more Infinite Star Signs from shiny pets (ladder r4)", source: "Griffy 2026-10-16 yxgmoZQ59mY 01:04:18", date: "2026-10-16",
+     drivers: [{name: "Infinite Star Signs from shinies", data: "account.breeding.passivesTotals.+{_Infinite_Star_Signs"}]}
+  - {stage: "Mid W7", label: "Crucible to round 250", note: "Run Crucible 0 -> 250 once (max bonuses, about 3 min). Gated by Luminous Menagerie (Ticles); cheese team in GOAL method", source: "Pulse 2026-10-19 DiimMepKdIs", date: "2026-10-19",
+     drivers: [{name: "Crucible round", data: "account.breeding.maxCrucibleLevel", target: 250}]}
+  - {stage: "Mid W7", label: "Fleeters + Pet Arena", note: "Replace weak Fleeters and keep pushing Pet Arena (ladder r5)", source: "Griffy 2026-10-16 yxgmoZQ59mY 00:19:06", date: "2026-10-16",
+     drivers: [{name: "Max Pet Arena round", data: "account.breeding.maxArenaLevel"}]}
+```
+<!-- STAGES:END -->
