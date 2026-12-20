@@ -181,27 +181,15 @@
     },
     {
      "who": "Global",
-     "system": "Equinox",
-     "text": "Equinox: bar is full, spend it",
-     "why": "a full bar stops filling",
-     "tier": 0,
-     "rank": 0,
-     "src": "upgrades.json:equinox",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
-     "need": 0,
-     "age_h": 22.5
-    },
-    {
-     "who": "Global",
      "system": "Islands",
      "text": "Islands: claim Crystal Island",
      "why": "14 of 14 days banked, at cap",
      "tier": 0,
      "rank": 0,
      "src": "upgrades.json:islands",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": 22.5
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -211,28 +199,28 @@
      "tier": 2,
      "rank": 0,
      "src": "upgrades.json:stamps",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "key": "StampB46",
-     "n_stats": 4,
+     "n_stats": 5,
      "spend": {
       "res": "coins",
       "cost": 1.22316e+19,
       "have": null,
       "gain": 1.35135,
-      "n": 4
+      "n": 5
      },
      "need": 31,
-     "age_h": 22.5,
+     "age_h": -0.0,
      "items": [
-      "Level Multitool Stamp 180 -> 181 (+1.35% Laboratory EXP on Tastic, +0.43% Laboratory efficiency on Tacular, +0.12% Trapping efficiency on Naut, costs 1.22e+19 coins)",
-      "2 Gilded Stamps unused (use it on the Maxo Slappo Stamp max raise: 95% off cuts 17.6M Maple Logs to ~882K (you have 73.1M); +1 level = +0.32% accuracy on Totle (stamp ranking from save 20261219T1718))",
-      "Level Maxo Slappo Stamp 98 -> 99 (+0.32% accuracy on Totle, +0.11% max-hp on Totle, costs 6.98e+18 coins)",
-      "Level Intellectostampo 21 -> 22 (+0.37% accuracy on Topher, costs 27.8B coins)",
+      "Level Multitool Stamp 180 -> 181 (+1.35% Laboratory EXP on Tastic, +0.43% Laboratory efficiency on Ticles, +0.28% Trapping efficiency on Bish, costs 1.22e+19 coins)",
+      "2 Gilded Stamps unused (use it on the Multitool Stamp max raise: 95% off cuts 74.8M Dust Mote to ~3.74M (you have 747M); +1 level = +1.35% EXP on Tastic)",
+      "Level Maxo Slappo Stamp 98 -> 99 (+0.32% accuracy on Totle, +0.13% max-hp on Totle, costs 6.98e+18 coins)",
+      "Level Intellectostampo 21 -> 22 (+0.39% accuracy on Topher, costs 27.8B coins)",
       "Level Summoner Stone Stamp 8 -> 9 (+0.39% Summoning EXP on Zemo, costs 78.7B coins)",
-      "Level Ladle Stamp 160 -> 161 (+0.26% Cooking efficiency on Naut, costs 1.77Q coins)",
-      "Level Skelefish Stamp 22 -> 23 (+0.51% Fishing efficiency on Totle, costs 4.99Q coins)",
-      "Level Sashe Sidestamp 70 -> 71 (+0.35% accuracy on Naut, costs 11.8Q coins)",
-      "Level Stat Wallstreet Stamp 70 -> 71 (+0.1% coins on Totle, costs 2.79e+26 coins)"
+      "Level Ladle Stamp 160 -> 161 (+0.25% Cooking efficiency on Bish, costs 1.77Q coins)",
+      "Level Skelefish Stamp 22 -> 23 (+0.34% Fishing efficiency on Totle, costs 4.99Q coins)",
+      "Level Sashe Sidestamp 70 -> 71 (+0.37% accuracy on Naut, costs 11.8Q coins)",
+      "Level Stat Wallstreet Stamp 70 -> 71 (+0.1% coins on Tachio, costs 2.79e+26 coins)"
      ]
     },
     {
@@ -251,7 +239,7 @@
      "who": "Global",
      "system": "Alchemy",
      "text": "Alchemy: 89 particle bubble upgrades left today",
-     "why": "unused ones are lost at the daily reset; no particle-eligible bubble moves a stat 0.1%+, spend on any 100M+ bubble",
+     "why": "unused ones are lost at the daily reset; put them on Dollar Of Agility (+0.17% coins on Ticles, ~449 particles a level); Fmj (+0.14% defence on Zemo, ~1.23K particles a level)",
      "tier": 2,
      "rank": 0,
      "src": "ready.py",
@@ -263,23 +251,23 @@
      "who": "Global",
      "system": "Atom Collider",
      "text": "Atom Collider: level Aluminium - Stamp Supercharger (#12) 9 -> 10",
-     "why": "+1.35% Laboratory EXP on Tastic, +0.31% Laboratory efficiency on Tacular, +0.19% Cooking efficiency on Naut, costs 18.7M particles, you have 8.21B",
+     "why": "+1.35% Laboratory EXP on Tastic, +0.31% Laboratory efficiency on Ticles, +0.2% Trapping efficiency on Bish, costs 18.6M particles, you have 17.3B",
      "tier": 2,
      "rank": 0,
      "src": "upgrades.json:atom_collider",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "key": "atom_12",
-     "n_stats": 3,
+     "n_stats": 7,
      "spend": {
       "res": "particles",
-      "cost": 18653900.0,
-      "have": 8205570000.0,
+      "cost": 18647800.0,
+      "have": 17313600000.0,
       "gain": 1.35135,
-      "n": 3,
+      "n": 7,
       "order": 0
      },
      "need": 0,
-     "age_h": 22.5
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -333,23 +321,23 @@
      "who": "Global",
      "system": "Legend Talents",
      "text": "Legend Talents: level Midusian Appetite 0 -> 1",
-     "why": "+10.3% accuracy on Naut, +10.2% max-hp on Tastic, +7.83% Mining efficiency on Totle, costs 1 Legend Points, you have 1",
+     "why": "+10.1% max-hp on Tastic, +10.1% accuracy on Naut, +7.77% Mining efficiency on Totle, costs 1 Legend Points, you have 1",
      "tier": 2,
      "rank": 0,
      "src": "upgrades.json:legend_talents",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "key": "legend_25",
-     "n_stats": 23,
+     "n_stats": 32,
      "spend": {
       "res": "Legend Points",
       "cost": 1.0,
       "have": 1.0,
-      "gain": 10.2615,
-      "n": 23,
+      "gain": 10.0718,
+      "n": 32,
       "order": 0
      },
      "need": 0,
-     "age_h": 22.5
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -409,23 +397,23 @@
      "who": "Global",
      "system": "Zenith Market",
      "text": "Zenith Market: level TRUE ZEN 10 -> 11",
-     "why": "+5.23% accuracy on Tacular, +4.58% Fishing efficiency on Tachio, +4.58% Catching efficiency on Tachio, costs 13 Zenith Clusters, you have 16",
+     "why": "+4.76% accuracy on Tacular, +3.2% Fishing efficiency on Tachio, +3.19% Catching efficiency on Naut, costs 13 Zenith Clusters, you have 16",
      "tier": 2,
      "rank": 0,
      "src": "upgrades.json:zenith_market",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "key": "zenith_0",
      "n_stats": 23,
      "spend": {
       "res": "Zenith Clusters",
       "cost": 13.0,
       "have": 16.0,
-      "gain": 5.23418,
+      "gain": 4.75584,
       "n": 23,
       "order": 0
      },
      "need": 0,
-     "age_h": 22.5
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -468,7 +456,7 @@
      "tier": 3,
      "rank": 0,
      "src": "upgrades.json:beanstalk",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "items": [
       "Golden Peanut (Mining Efficiency): 100K + 1M = 1.1M",
       "Golden Bread (Coins from Monsters): 100K + 1M = 1.1M",
@@ -477,7 +465,7 @@
       "Golden Sugar Cookie (Drop Rate): 10K + 100K + 1M = 1.11M"
      ],
      "need": 21,
-     "age_h": 22.5
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -615,16 +603,16 @@
      "tier": 3,
      "rank": 9,
      "src": "upgrades.json:tome",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "items": [
       "Items Found: 1.62K of 1.62K",
       "Total Cooking Meals LV: 8.14K of 8.16K",
       "Highest Killroy Score on a Warrior: 1.09K of 1.09K",
       "Total Digits of all Deathnote Kills: 1.04K of 1.05K",
-      "Total Refinery Rank: 185 of 187"
+      "Total Research Grid Upgrades: 85 of 88"
      ],
      "need": 0,
-     "age_h": 22.5
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -692,80 +680,20 @@
      "who": "Zemo",
      "system": "Library",
      "text": "Library: top 5 books",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 37 talents can't be scored",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 35 talents can't be scored",
      "tier": 3,
      "rank": -5,
      "src": "books.json",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "items": [
-      "#9 Carry A Big Stick, book to 339: +23.8% damage, takes 115 points",
-      "#10 'str'ess Tested Garb, book to 339: +22.7% coins, takes 183 points",
-      "#31 Strength In Numbers, book to 339: +4.65% damage, takes 109 points",
-      "#36 Built Different, book to 339: +3% coins, takes 159 points",
-      "#44 Apocalypse Zow, book to 339: +1.23% damage, takes 65 points"
+      "#3 'str'ess Tested Garb, book to 339: +22.5% coins, takes 183 points",
+      "#4 Carry A Big Stick, book to 339: +21.6% damage, takes 115 points",
+      "#24 Strength In Numbers, book to 339: +5.83% damage, takes 109 points",
+      "#32 Built Different, book to 339: +2.97% coins (other preset), takes 159 points",
+      "#40 Apocalypse Zow, book to 339: +1.1% damage, takes 65 points"
      ],
      "need": 0,
-     "age_h": 22.5
-    },
-    {
-     "who": "Zemo",
-     "system": "Obols",
-     "text": "Retool Golden Obol of Triple Sixes",
-     "why": "+1 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 0,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Zemo",
-     "system": "Obols",
-     "text": "Retool 12x Silver Obol of Pop Pop",
-     "why": "+2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 1,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Zemo",
-     "system": "Obols",
-     "text": "Retool 2x Platinum Obol of Yahtzee Sixes",
-     "why": "+4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 2,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Zemo",
-     "system": "Obols",
-     "text": "Retool 4x Golden Obol of Triple Sixes",
-     "why": "+3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 3,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Zemo",
-     "system": "Obols",
-     "text": "Retool Golden Obol of Triple Sixes",
-     "why": "+2 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 4,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
+     "age_h": -0.0
     }
    ],
    "park": {
@@ -784,15 +712,15 @@
     {
      "who": "Cat",
      "system": "Emperor",
-     "text": "Emperor: 10 of 11 fights banked",
+     "text": "Emperor: 4 of 11 fights banked",
      "why": "",
      "tier": 2,
      "rank": -1,
      "src": "upgrades.json:emperor",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 42,
      "serves": "feeds compass: Emperor dust bonus",
-     "age_h": 22.5
+     "age_h": -0.0
     },
     {
      "who": "Cat",
@@ -824,82 +752,22 @@
     },
     {
      "who": "Cat",
-     "system": "Lab",
-     "text": "Lab: swap Chocolatey Chip for Wood Chip",
-     "why": "+0.224% kills while fighting, nothing that counts drops; spare chip from the Repository",
-     "tier": 3,
-     "rank": 1,
-     "src": "books.json",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
-     "need": 0,
-     "age_h": 22.5
-    },
-    {
-     "who": "Cat",
      "system": "Library",
      "text": "Library: top 5 books",
      "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 41 talents can't be scored",
      "tier": 3,
      "rank": -5,
      "src": "books.json",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "items": [
-      "#6 Power Overwhelming, book to 339: +32.7% damage (other preset), takes 161 points",
-      "#18 Unt'wis'ted Robes, book to 339: +11.2% coins, takes 95 points",
-      "#24 Knowledge Is Power, book to 339: +9.24% damage (other preset), takes 111 points",
-      "#35 Individuality, book to 339: +3.04% coins, takes 163 points",
-      "#47 Sharpened Axe, book to 339: +1.07% damage, takes 177 points"
+      "#13 Unt'wis'ted Robes, book to 339: +11.1% coins (other preset), takes 95 points",
+      "#18 Knowledge Is Power, book to 339: +8.35% damage, takes 111 points",
+      "#31 Individuality, book to 339: +3.03% coins (other preset), takes 163 points",
+      "#41 Sharpened Axe, book to 339: +1.1% damage (other preset), takes 177 points",
+      "#44 Gilded Sword, book to 339: +0.951% damage, takes 102 points"
      ],
      "need": 0,
-     "age_h": 22.5
-    },
-    {
-     "who": "Cat",
-     "system": "Obols",
-     "text": "Retool 6x Golden Obol of Triple Sixes",
-     "why": "+1 % DROP RATE and +3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 0,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Cat",
-     "system": "Obols",
-     "text": "Retool 12x Silver Obol of Pop Pop",
-     "why": "+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 1,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Cat",
-     "system": "Obols",
-     "text": "Retool 2x Platinum Obol of Yahtzee Sixes",
-     "why": "+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 2,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Cat",
-     "system": "Obols",
-     "text": "Retool Molten Obol of Dead Divine",
-     "why": "+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table))",
-     "tier": 3,
-     "rank": 3,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
+     "age_h": -0.0
     },
     {
      "who": "Cat",
@@ -1030,70 +898,34 @@
     },
     {
      "who": "Ticles",
+     "system": "Lab",
+     "text": "Lab: swap Chocolatey Chip for Conductive Processor",
+     "why": "+0.932% Catching afk while AFK on Catching, nothing that counts drops; spare chip from the Repository",
+     "tier": 3,
+     "rank": 1,
+     "src": "books.json",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "need": 0,
+     "age_h": -0.0
+    },
+    {
+     "who": "Ticles",
      "system": "Library",
      "text": "Library: top 5 books",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 25 talents can't be scored",
      "tier": 3,
      "rank": -5,
      "src": "books.json",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "items": [
-      "#5 High Polymer Limbs, book to 339: +36.3% damage, takes 178 points",
-      "#39 Stacked Skulls, book to 339: +2.11% kills, takes 144 points",
-      "#48 Symbols Of Beyond ~g, book to 339: +0.938% damage, takes 70 points",
-      "#50 Speedna, book to 339: +0.902% damage, takes 168 points",
-      "#51 Veins Of The Infernal, book to 339: +0.833% damage, takes 91 points"
+      "#30 Stacked Skulls, book to 339: +3.03% kills (other preset), takes 144 points",
+      "#46 Archlord Of The Pirates, book to 339: +0.919% class EXP, takes 116 points",
+      "#50 Symbols Of Beyond ~g, book to 339: +0.824% damage (other preset), takes 70 points",
+      "#51 Veins Of The Infernal, book to 339: +0.795% damage (other preset), takes 91 points",
+      "#52 Speedna, book to 339: +0.778% damage (other preset), takes 168 points"
      ],
      "need": 0,
-     "age_h": 22.5
-    },
-    {
-     "who": "Ticles",
-     "system": "Obols",
-     "text": "Retool 6x Golden Obol of Triple Sixes",
-     "why": "+1 % DROP RATE and +3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 0,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Ticles",
-     "system": "Obols",
-     "text": "Retool 12x Silver Obol of Pop Pop",
-     "why": "+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 1,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Ticles",
-     "system": "Obols",
-     "text": "Retool 2x Platinum Obol of Yahtzee Sixes",
-     "why": "+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 2,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Ticles",
-     "system": "Obols",
-     "text": "Retool Molten Obol of Dead Divine",
-     "why": "+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table))",
-     "tier": 3,
-     "rank": 3,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
+     "age_h": -0.0
     }
    ],
    "park": {
@@ -1145,92 +977,20 @@
      "who": "Tastic",
      "system": "Library",
      "text": "Library: top 5 books",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 30 talents can't be scored",
      "tier": 3,
      "rank": -5,
      "src": "books.json",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "items": [
-      "#2 Spelunking Specialty, book to 339: +82.2% Spelunking EXP (other preset), takes 239 points",
-      "#3 Pit O' Pages, book to 339: +62.3% Spelunking efficiency (other preset), takes 239 points",
-      "#14 'str'ess Tested Garb, book to 339: +14.9% coins, takes 116 points",
-      "#16 Carry A Big Stick, book to 339: +11.7% damage, takes 72 points",
-      "#29 Strength In Numbers, book to 339: +6.62% damage, takes 112 points"
+      "#8 'str'ess Tested Garb, book to 339: +14.7% coins, takes 116 points",
+      "#11 Carry A Big Stick, book to 339: +11.7% damage, takes 72 points",
+      "#23 Strength In Numbers, book to 339: +6.93% damage, takes 112 points",
+      "#45 Firmly Grasp It, book to 339: +0.927% coins (other preset), takes 154 points",
+      "#48 Gamer Strength, book to 339: +0.842% damage, takes 139 points"
      ],
      "need": 0,
-     "age_h": 22.5
-    },
-    {
-     "who": "Tastic",
-     "system": "Obols",
-     "text": "Retool 5x Golden Obol of Triple Sixes",
-     "why": "+3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 0,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Tastic",
-     "system": "Obols",
-     "text": "Retool 10x Silver Obol of Pop Pop",
-     "why": "+2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 1,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Tastic",
-     "system": "Obols",
-     "text": "Retool Dementia Obol of Infinisixes",
-     "why": "+1 % DROP RATE and +5 LUK still open (about 1 in 359 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 2,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Tastic",
-     "system": "Obols",
-     "text": "Retool Golden Obol of Triple Sixes",
-     "why": "+4 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 3,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Tastic",
-     "system": "Obols",
-     "text": "Retool 2x Silver Obol of Pop Pop",
-     "why": "+1 LUK still open (about 1 in 169 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 4,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Tastic",
-     "system": "Obols",
-     "text": "Retool Platinum Obol of Yahtzee Sixes",
-     "why": "+4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 5,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
+     "age_h": -0.0
     },
     {
      "who": "Tastic",
@@ -1590,56 +1350,20 @@
      "who": "Bish",
      "system": "Library",
      "text": "Library: top 5 books",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 32 talents can't be scored",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored",
      "tier": 3,
      "rank": -5,
      "src": "books.json",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "items": [
-      "#7 Power Overwhelming, book to 339: +26.1% damage (other preset), takes 134 points",
-      "#17 Unt'wis'ted Robes, book to 339: +11.7% coins, takes 105 points",
-      "#26 Knowledge Is Power, book to 339: +7.78% damage, takes 95 points",
-      "#43 Gilded Sword, book to 339: +1.27% damage, takes 138 points",
-      "#45 Symbols Of Beyond ~p, book to 339: +1.2% damage (other preset), takes 65 points"
+      "#1 Power Overwhelming, book to 339: +25.8% damage (other preset), takes 134 points",
+      "#12 Unt'wis'ted Robes, book to 339: +11.6% coins, takes 105 points",
+      "#20 Knowledge Is Power, book to 339: +7.97% damage, takes 95 points",
+      "#38 Gilded Sword, book to 339: +1.25% damage, takes 138 points",
+      "#39 Symbols Of Beyond ~p, book to 339: +1.19% damage, takes 65 points"
      ],
      "need": 0,
-     "age_h": 22.5
-    },
-    {
-     "who": "Bish",
-     "system": "Obols",
-     "text": "Retool 6x Golden Obol of Triple Sixes",
-     "why": "+3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 0,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Bish",
-     "system": "Obols",
-     "text": "Retool 12x Silver Obol of Pop Pop",
-     "why": "+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 1,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Bish",
-     "system": "Obols",
-     "text": "Retool 2x Platinum Obol of Yahtzee Sixes",
-     "why": "+4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 2,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
+     "age_h": -0.0
     }
    ],
    "park": {
@@ -1675,9 +1399,9 @@
      "tier": 2,
      "rank": 0,
      "src": "upgrades.json:breeding",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 21,
-     "age_h": 22.5
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
@@ -1801,86 +1525,26 @@
      "who": "Tacular",
      "system": "Library",
      "text": "Library: top 5 books",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 44 talents can't be scored",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 45 talents can't be scored",
      "tier": 3,
      "rank": -5,
      "src": "books.json",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
-     "items": [
-      "#12 High Polymer Limbs, book to 339: +18.2% damage (other preset), takes 99 points",
-      "#19 Garb Of Un'agi'ng Quality, book to 339: +11% coins (other preset), takes 101 points",
-      "#38 Unreal Agility, book to 339: +2.21% coins (other preset), takes 117 points",
-      "#49 Gilded Sword, book to 339: +0.928% damage (other preset), takes 99 points",
-      "#53 Veins Of The Infernal, book to 339: +0.741% damage (other preset), takes 83 points"
-     ],
-     "need": 0,
-     "age_h": 22.5
-    },
-    {
-     "who": "Tacular",
-     "system": "Obols",
-     "text": "Retool 6x Golden Obol of Triple Sixes",
-     "why": "+1 % DROP RATE and +3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 0,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Tacular",
-     "system": "Obols",
-     "text": "Retool 12x Silver Obol of Pop Pop",
-     "why": "+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 1,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Tacular",
-     "system": "Obols",
-     "text": "Retool 2x Platinum Obol of Yahtzee Sixes",
-     "why": "+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 2,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Tacular",
-     "system": "Obols",
-     "text": "Retool Molten Obol of Dead Divine",
-     "why": "+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table))",
-     "tier": 3,
-     "rank": 3,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Tacular",
-     "system": "Traps",
-     "text": "Traps for Poison Tincture 6 -> 7: 32.5k more shiny Froge",
-     "why": "all 80 traps on it at 40h: 45 days; 20-min boxes: 9h (re-placed by hand)",
-     "tier": 3,
-     "rank": 0,
-     "src": "traps.json",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "items": [
+      "#6 High Polymer Limbs, book to 339: +18.2% damage, takes 99 points",
+      "#14 Garb Of Un'agi'ng Quality, book to 339: +10.9% coins (other preset), takes 101 points",
+      "#34 Unreal Agility, book to 339: +2.19% coins (other preset), takes 117 points",
+      "#47 Gilded Sword, book to 339: +0.916% damage, takes 99 points",
+      "#53 Veins Of The Infernal, book to 339: +0.708% damage, takes 83 points"
+     ],
      "need": 0,
      "age_h": -0.0
     },
     {
      "who": "Tacular",
      "system": "Traps",
-     "text": "Traps on Dung Beat for bubble Premigreen 103 -> 104",
-     "why": "needs 52.5M, you hold 1.33M",
+     "text": "Traps for Poison Tincture 6 -> 7: 32.5k more shiny Froge",
+     "why": "all 80 traps on it at 40h: 45 days; 20-min boxes: 9h (re-placed by hand)",
      "tier": 3,
      "rank": 0,
      "src": "traps.json",
@@ -1932,32 +1596,32 @@
      "who": "Totle",
      "system": "Lab",
      "text": "Lab: swap Conductive Processor for Silkrode Nanochip",
-     "why": "+11.2% damage while fighting, nothing that counts drops; spare chip from the Repository",
+     "why": "+9.3% damage while fighting, nothing that counts drops; spare chip from the Repository",
      "tier": 3,
      "rank": 1,
      "src": "books.json",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": 22.5
+     "age_h": -0.0
     },
     {
      "who": "Totle",
      "system": "Library",
      "text": "Library: top 5 books",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 28 talents can't be scored",
      "tier": 3,
      "rank": -5,
      "src": "books.json",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "items": [
-      "#21 Lucky Hit, book to 339: +10.6% damage (other preset), takes 194 points",
-      "#25 Voodoo Statufication, book to 339: +8.04% Spelunking EXP, takes 59 points",
-      "#32 F'luk'ey Fabrics, book to 339: +4.14% damage (other preset), takes 149 points",
-      "#33 Eternal Luk, book to 339: +3.87% damage, takes 239 points",
-      "#34 Gilded Sword, book to 339: +3.64% damage (other preset), takes 169 points"
+      "#15 Lucky Hit, book to 339: +10.6% damage, takes 194 points",
+      "#19 Voodoo Statufication, book to 339: +8.03% Spelunking EXP (other preset), takes 59 points",
+      "#26 F'luk'ey Fabrics, book to 339: +3.98% damage, takes 149 points",
+      "#27 Eternal Luk, book to 339: +3.9% damage (other preset), takes 239 points",
+      "#28 Gilded Sword, book to 339: +3.59% damage, takes 169 points"
      ],
      "need": 0,
-     "age_h": 22.5
+     "age_h": -0.0
     }
    ],
    "park": {
@@ -1988,70 +1652,34 @@
     },
     {
      "who": "Matic",
+     "system": "Lab",
+     "text": "Lab: swap Chocolatey Chip for Wood Chip",
+     "why": "+0.168% kills while fighting, nothing that counts drops; spare chip from the Repository",
+     "tier": 3,
+     "rank": 1,
+     "src": "books.json",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "need": 0,
+     "age_h": -0.0
+    },
+    {
+     "who": "Matic",
      "system": "Library",
      "text": "Library: top 5 books",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 30 talents can't be scored",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored",
      "tier": 3,
      "rank": -5,
      "src": "books.json",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "items": [
-      "#1 Spelunking Specialty, book to 339: +82.2% Spelunking EXP, takes 239 points",
-      "#4 Pit O' Pages, book to 339: +62.3% Spelunking efficiency, takes 239 points",
-      "#11 'str'ess Tested Garb, book to 339: +20.9% coins (other preset), takes 179 points",
-      "#22 Carry A Big Stick, book to 339: +10.5% damage (other preset), takes 62 points",
-      "#28 Strength In Numbers, book to 339: +7.18% damage (other preset), takes 136 points"
+      "#5 'str'ess Tested Garb, book to 339: +20.8% coins, takes 179 points",
+      "#16 Carry A Big Stick, book to 339: +10.4% damage, takes 62 points",
+      "#21 Strength In Numbers, book to 339: +7.62% damage, takes 136 points",
+      "#25 Built Different, book to 339: +4.78% coins, takes 239 points",
+      "#42 Absolute Unit, book to 339: +1.01% coins (other preset), takes 158 points"
      ],
      "need": 0,
-     "age_h": 22.5
-    },
-    {
-     "who": "Matic",
-     "system": "Obols",
-     "text": "Retool 6x Golden Obol of Triple Sixes",
-     "why": "+1 % DROP RATE and +3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 0,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Matic",
-     "system": "Obols",
-     "text": "Retool 12x Silver Obol of Pop Pop",
-     "why": "+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 1,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Matic",
-     "system": "Obols",
-     "text": "Retool 2x Platinum Obol of Yahtzee Sixes",
-     "why": "+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 2,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Matic",
-     "system": "Obols",
-     "text": "Retool Molten Obol of Dead Divine",
-     "why": "+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table))",
-     "tier": 3,
-     "rank": 3,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
+     "age_h": -0.0
     }
    ],
    "park": {
@@ -2071,68 +1699,20 @@
      "who": "Naut",
      "system": "Library",
      "text": "Library: top 5 books",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 27 talents can't be scored",
      "tier": 3,
      "rank": -5,
      "src": "books.json",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "items": [
-      "#8 Power Overwhelming, book to 339: +25.4% damage (other preset), takes 135 points",
-      "#20 Unt'wis'ted Robes, book to 339: +10.9% coins (other preset), takes 100 points",
-      "#23 Knowledge Is Power, book to 339: +9.7% damage (other preset), takes 110 points",
-      "#40 Believer Strength, book to 339: +1.81% damage (other preset), takes 239 points",
-      "#52 Symbols Of Beyond ~p, book to 339: +0.823% damage (other preset), takes 42 points"
+      "#2 Power Overwhelming, book to 339: +25.6% damage, takes 135 points",
+      "#10 Unt'wis'ted Robes, book to 339: +12.1% coins, takes 100 points",
+      "#17 Knowledge Is Power, book to 339: +9.08% damage, takes 110 points",
+      "#35 Believer Strength, book to 339: +1.77% damage, takes 239 points",
+      "#49 Symbols Of Beyond ~p, book to 339: +0.829% damage, takes 42 points"
      ],
      "need": 0,
-     "age_h": 22.5
-    },
-    {
-     "who": "Naut",
-     "system": "Obols",
-     "text": "Retool 6x Golden Obol of Triple Sixes",
-     "why": "+1 % DROP RATE and +3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 0,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Naut",
-     "system": "Obols",
-     "text": "Retool 12x Silver Obol of Pop Pop",
-     "why": "+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 1,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Naut",
-     "system": "Obols",
-     "text": "Retool 2x Platinum Obol of Yahtzee Sixes",
-     "why": "+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 2,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Naut",
-     "system": "Obols",
-     "text": "Retool Molten Obol of Dead Divine",
-     "why": "+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table))",
-     "tier": 3,
-     "rank": 3,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
+     "age_h": -0.0
     }
    ],
    "park": {
@@ -2152,68 +1732,20 @@
      "who": "Topher",
      "system": "Library",
      "text": "Library: top 5 books",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 39 talents can't be scored",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 36 talents can't be scored",
      "tier": 3,
      "rank": -5,
      "src": "books.json",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "items": [
-      "#13 Carry A Big Stick, book to 339: +16.1% damage (other preset), takes 99 points",
-      "#15 'str'ess Tested Garb, book to 339: +12.7% coins (other preset), takes 132 points",
-      "#27 Strength In Numbers, book to 339: +7.3% damage (other preset), takes 121 points",
-      "#41 Gilded Sword, book to 339: +1.72% damage (other preset), takes 179 points",
-      "#42 Built Different, book to 339: +1.49% coins, takes 51 points"
+      "#7 Carry A Big Stick, book to 339: +16.2% damage, takes 99 points",
+      "#9 'str'ess Tested Garb, book to 339: +13.2% coins, takes 132 points",
+      "#22 Strength In Numbers, book to 339: +7.56% damage, takes 121 points",
+      "#36 Gilded Sword, book to 339: +1.7% damage, takes 179 points",
+      "#37 Built Different, book to 339: +1.52% coins (other preset), takes 51 points"
      ],
      "need": 0,
-     "age_h": 22.5
-    },
-    {
-     "who": "Topher",
-     "system": "Obols",
-     "text": "Retool 6x Golden Obol of Triple Sixes",
-     "why": "+1 % DROP RATE and +3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 0,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Topher",
-     "system": "Obols",
-     "text": "Retool 12x Silver Obol of Pop Pop",
-     "why": "+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 1,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Topher",
-     "system": "Obols",
-     "text": "Retool 2x Platinum Obol of Yahtzee Sixes",
-     "why": "+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread)",
-     "tier": 3,
-     "rank": 2,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
-    },
-    {
-     "who": "Topher",
-     "system": "Obols",
-     "text": "Retool Molten Obol of Dead Divine",
-     "why": "+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table))",
-     "tier": 3,
-     "rank": 3,
-     "src": "obols.py",
-     "save_utc": "20261220T1548",
-     "need": 0,
-     "age_h": null
+     "age_h": -0.0
     }
    ],
    "park": {
@@ -2257,13 +1789,13 @@
      "who": "Tachio",
      "system": "Lab",
      "text": "Lab: swap Conductive Processor for Poker Chip",
-     "why": "+14.3% damage while fighting, nothing that counts drops; spare chip from the Repository",
+     "why": "+15% damage while fighting, nothing that counts drops; spare chip from the Repository",
      "tier": 3,
      "rank": 1,
      "src": "books.json",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": 22.5
+     "age_h": -0.0
     },
     {
      "who": "Tachio",
@@ -2273,14 +1805,14 @@
      "tier": 3,
      "rank": -5,
      "src": "books.json",
-     "save_utc": "2026-12-19T17:18:08.089000+00:00",
+     "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "items": [
-      "#30 Gilded Sword, book to 339: +4.85% damage (other preset), takes 239 points",
-      "#37 Sharpened Axe, book to 339: +2.26% damage (other preset), takes 239 points",
-      "#46 Lucky Clover, book to 339: +1.09% damage (other preset), takes 239 points"
+      "#29 Gilded Sword, book to 339: +3.47% damage (other preset), takes 239 points",
+      "#33 Sharpened Axe, book to 339: +2.21% damage, takes 239 points",
+      "#43 Lucky Clover, book to 339: +0.978% damage (other preset), takes 239 points"
      ],
      "need": 0,
-     "age_h": 22.5
+     "age_h": -0.0
     }
    ],
    "park": {

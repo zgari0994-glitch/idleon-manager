@@ -32,26 +32,25 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
     - Purple Salt: let it fill, then rank up
     - Nullo Salt: let it fill, then rank up
     - Crosslink Salt: let it fill, then rank up
-- T0 Equinox: bar is full, spend it (a full bar stops filling) [save 22.5h older]
-- T0 Islands: claim Crystal Island (14 of 14 days banked, at cap) [save 22.5h older]
-- T2 Stamps: 9 things to do () [save 22.5h older]
-    - Level Multitool Stamp 180 -> 181 (+1.35% Laboratory EXP on Tastic, +0.43% Laboratory efficiency on Tacular, +0.12% Trapping efficiency on Naut, costs 1.22e+19 coins)
-    - 2 Gilded Stamps unused (use it on the Maxo Slappo Stamp max raise: 95% off cuts 17.6M Maple Logs to ~882K (you have 73.1M); +1 level = +0.32% accuracy on Totle (stamp ranking from save 20261219T1718))
-    - Level Maxo Slappo Stamp 98 -> 99 (+0.32% accuracy on Totle, +0.11% max-hp on Totle, costs 6.98e+18 coins)
-    - Level Intellectostampo 21 -> 22 (+0.37% accuracy on Topher, costs 27.8B coins)
+- T0 Islands: claim Crystal Island (14 of 14 days banked, at cap)
+- T2 Stamps: 9 things to do ()
+    - Level Multitool Stamp 180 -> 181 (+1.35% Laboratory EXP on Tastic, +0.43% Laboratory efficiency on Ticles, +0.28% Trapping efficiency on Bish, costs 1.22e+19 coins)
+    - 2 Gilded Stamps unused (use it on the Multitool Stamp max raise: 95% off cuts 74.8M Dust Mote to ~3.74M (you have 747M); +1 level = +1.35% EXP on Tastic)
+    - Level Maxo Slappo Stamp 98 -> 99 (+0.32% accuracy on Totle, +0.13% max-hp on Totle, costs 6.98e+18 coins)
+    - Level Intellectostampo 21 -> 22 (+0.39% accuracy on Topher, costs 27.8B coins)
     - Level Summoner Stone Stamp 8 -> 9 (+0.39% Summoning EXP on Zemo, costs 78.7B coins)
-    - Level Ladle Stamp 160 -> 161 (+0.26% Cooking efficiency on Naut, costs 1.77Q coins)
-    - Level Skelefish Stamp 22 -> 23 (+0.51% Fishing efficiency on Totle, costs 4.99Q coins)
-    - Level Sashe Sidestamp 70 -> 71 (+0.35% accuracy on Naut, costs 11.8Q coins)
-    - Level Stat Wallstreet Stamp 70 -> 71 (+0.1% coins on Totle, costs 2.79e+26 coins)
+    - Level Ladle Stamp 160 -> 161 (+0.25% Cooking efficiency on Bish, costs 1.77Q coins)
+    - Level Skelefish Stamp 22 -> 23 (+0.34% Fishing efficiency on Totle, costs 4.99Q coins)
+    - Level Sashe Sidestamp 70 -> 71 (+0.37% accuracy on Naut, costs 11.8Q coins)
+    - Level Stat Wallstreet Stamp 70 -> 71 (+0.1% coins on Tachio, costs 2.79e+26 coins)
 - T2 Cooking mastery: set Salty 8 to 5, Sweet 1 to 5 (corgan optimal points: 3.39K to 9.53K mastery/hr (+182%))
-- T2 Alchemy: 89 particle bubble upgrades left today (unused ones are lost at the daily reset; no particle-eligible bubble moves a stat 0.1%+, spend on any 100M+ bubble)
-- T2 Atom Collider: level Aluminium - Stamp Supercharger (#12) 9 -> 10 (+1.35% Laboratory EXP on Tastic, +0.31% Laboratory efficiency on Tacular, +0.19% Cooking efficiency on Naut, costs 18.7M particles, you have 8.21B) [save 22.5h older]
+- T2 Alchemy: 89 particle bubble upgrades left today (unused ones are lost at the daily reset; put them on Dollar Of Agility (+0.17% coins on Ticles, ~449 particles a level); Fmj (+0.14% defence on Zemo, ~1.23K particles a level))
+- T2 Atom Collider: level Aluminium - Stamp Supercharger (#12) 9 -> 10 (+1.35% Laboratory EXP on Tastic, +0.31% Laboratory efficiency on Ticles, +0.2% Trapping efficiency on Bish, costs 18.6M particles, you have 17.3B)
 - T2 Clamworks: buy Pearl Value (5.2) (corgan rank on Tastic (best pearls/hr): Pearl Value +100% pearls/kill; 9 pearls owned)
 - T2 Dungeons: 216 boosted runs unused (boosted runs are banked; spend them on dungeon runs for credits/flurbos)
 - T2 Farming: spend 387 land rank points (Soil EXP Boost +161, Soil EXP Superboost +133, Soil EXP Megaboost +93) (corgan rankXp: +50.1% rank XP)
 - T2 Fountain: buy Fountain Filling to 21 (corgan 24h sim, 1 affordable now; bronze 318 -> 402/hr over the day)
-- T2 Legend Talents: level Midusian Appetite 0 -> 1 (+10.3% accuracy on Naut, +10.2% max-hp on Tastic, +7.83% Mining efficiency on Totle, costs 1 Legend Points, you have 1) [save 22.5h older]
+- T2 Legend Talents: level Midusian Appetite 0 -> 1 (+10.1% max-hp on Tastic, +10.1% accuracy on Naut, +7.77% Mining efficiency on Totle, costs 1 Legend Points, you have 1)
 - T2 Obols: 24 things to do ()
     - Glacial Guild: W3 Snowfield Outskirts, Sun 4pm ET (Knight obol for the Slab drops there (Ice Guard, 1 in 60, Griffy))
     -   W3 Wam Wonderland, Sun 6pm ET
@@ -82,7 +81,7 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
     - Hyper Obol of All Statisticals (from Hyper Obol Stack Square Edition; Slab 92 of 109)
     - Hyper Obol of Mega Damagio (from Hyper Obol Stack Square Edition; Slab 92 of 109)
 - T2 The Hole: next 10 opals go to Engineer (has 40, corgan's best split is 44)
-- T2 Zenith Market: level TRUE ZEN 10 -> 11 (+5.23% accuracy on Tacular, +4.58% Fishing efficiency on Tachio, +4.58% Catching efficiency on Tachio, costs 13 Zenith Clusters, you have 16) [save 22.5h older]
+- T2 Zenith Market: level TRUE ZEN 10 -> 11 (+4.76% accuracy on Tacular, +3.2% Fishing efficiency on Tachio, +3.19% Catching efficiency on Naut, costs 13 Zenith Clusters, you have 16)
 - T3 Advice Fish: Advice on Sleeping 6 -> 33, Advice on Being Tired 43 -> 57 (cheaper per gain than the next Vault buys) [boosts spelunking: Advice on Being Tired when affordable (my read)]
 - T3 Death Note: 5 of 12 eclipses left, quickest first (corgan's AFK kill credit, not yet checked against a real claim; 4 have no safe AFK map yet)
     - Eamsy Earl (W7 Seaweed Street): Cat, 11 min, 21M kills left
@@ -90,7 +89,7 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
     - Trench Fish (W7 Deep End of the Koipond): Cat, 6.1h, 605M kills left
     - Boomy Mine (W7 Minefield): Cat, 8.7h, 906M kills left
     - Shellslug (W7 Barnacle Curb): Cat, 10h, 909M kills left
-- T3 Beanstalk: 5 golden foods still need deposits (amount left for each tier) [save 22.5h older]
+- T3 Beanstalk: 5 golden foods still need deposits (amount left for each tier)
     - Golden Peanut (Mining Efficiency): 100K + 1M = 1.1M
     - Golden Bread (Coins from Monsters): 100K + 1M = 1.1M
     - Golden Cake (Drop Rate): 100K + 1M = 1.1M
@@ -121,12 +120,12 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
     - Also affordable, they don't raise bucks per hour directly so they can't be ranked: Fastburn Fuel II, Fastburn Fuel I, Shake N' Bake, Quickpay Fee, Wholesale Pricing, Fuel Capacity III, Milktoast Slot, Superior Sushi Skillz, Fastburn Fuel III, Fuel Capacity II, Quality Freshness, Hot Slot, Fuel Capacity IV, Fuel Capacity I, Bottomless Shakers, Fastburn Fuel IV, Charcoal Fireplace
     - Locked by Research (you're at 55): 2nd Degree Searing at 56, Copper Firelighter at 57, Saffron Shaker at 58
 - T3 The Button: Have a total Palette Multi of 47x or higher in Gaming (you have 36.3)
-- T3 Tome: 40,618 points, 7,350 to the next bracket (closest to their next step) [save 22.5h older]
+- T3 Tome: 40,618 points, 7,350 to the next bracket (closest to their next step)
     - Items Found: 1.62K of 1.62K
     - Total Cooking Meals LV: 8.14K of 8.16K
     - Highest Killroy Score on a Warrior: 1.09K of 1.09K
     - Total Digits of all Deathnote Kills: 1.04K of 1.05K
-    - Total Refinery Rank: 185 of 187
+    - Total Research Grid Upgrades: 85 of 88
 - T3 Vault: next 10 buys in order (all 10 plus the Advice Fish buys take 0% of your coins; order is my read)
     - 1. Vault Mastery III to 23
     - 2. Vault Mastery III to 24
@@ -149,36 +148,26 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
     - 5. Femur Hoarding 130 -> 133
     - 6. Wraith Damage III 156 -> 157
     - Next unlock: Wraith Destruction IV at 7,200 total levels (now 7,136)
-- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 37 talents can't be scored) [save 22.5h older]
-    - #9 Carry A Big Stick, book to 339: +23.8% damage, takes 115 points
-    - #10 'str'ess Tested Garb, book to 339: +22.7% coins, takes 183 points
-    - #31 Strength In Numbers, book to 339: +4.65% damage, takes 109 points
-    - #36 Built Different, book to 339: +3% coins, takes 159 points
-    - #44 Apocalypse Zow, book to 339: +1.23% damage, takes 65 points
-- T3 Retool Golden Obol of Triple Sixes (+1 LUK still open (about 1 in 211 retools for the best roll, my read on the spread))
-- T3 Retool 12x Silver Obol of Pop Pop (+2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
-- T3 Retool 2x Platinum Obol of Yahtzee Sixes (+4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread))
-- T3 Retool 4x Golden Obol of Triple Sixes (+3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread))
-- T3 Retool Golden Obol of Triple Sixes (+2 LUK still open (about 1 in 211 retools for the best roll, my read on the spread))
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 35 talents can't be scored)
+    - #3 'str'ess Tested Garb, book to 339: +22.5% coins, takes 183 points
+    - #4 Carry A Big Stick, book to 339: +21.6% damage, takes 115 points
+    - #24 Strength In Numbers, book to 339: +5.83% damage, takes 109 points
+    - #32 Built Different, book to 339: +2.97% coins (other preset), takes 159 points
+    - #40 Apocalypse Zow, book to 339: +1.1% damage, takes 65 points
 - Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (863M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Cat
-- T2 Emperor: 10 of 11 fights banked () [feeds compass: Emperor dust bonus] [save 22.5h older]
+- T2 Emperor: 4 of 11 fights banked () [feeds compass: Emperor dust bonus]
 - T2 Super Talents: you have 2 points to spend (Griffy/Pulse picks, in their order: preset 1 (skilling): Skill Wiz; preset 2 (fighting): Arcane Crystals)
 - T3 Lab: 2 jewels not owned yet (target list with what each needs; not scored (no jewel gain adapter))
     - Pure Opal Rhombol (Bolsters 'Depot Studies PhD'): needs 5K Tottoise (have 8.33K), 100M Bill Jack Pep, 10K Lullaby Airway spice
     - Eternal Energy Jewel (Boosts entire Lab): needs 1K Dark Lantern (have 1.23M), 10M Sticky Bun, 10K Bamboo Forest spice
-- T3 Lab: swap Chocolatey Chip for Wood Chip (+0.224% kills while fighting, nothing that counts drops; spare chip from the Repository) [save 22.5h older]
-- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 41 talents can't be scored) [save 22.5h older]
-    - #6 Power Overwhelming, book to 339: +32.7% damage (other preset), takes 161 points
-    - #18 Unt'wis'ted Robes, book to 339: +11.2% coins, takes 95 points
-    - #24 Knowledge Is Power, book to 339: +9.24% damage (other preset), takes 111 points
-    - #35 Individuality, book to 339: +3.04% coins, takes 163 points
-    - #47 Sharpened Axe, book to 339: +1.07% damage, takes 177 points
-- T3 Retool 6x Golden Obol of Triple Sixes (+1 % DROP RATE and +3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread))
-- T3 Retool 12x Silver Obol of Pop Pop (+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
-- T3 Retool 2x Platinum Obol of Yahtzee Sixes (+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread))
-- T3 Retool Molten Obol of Dead Divine (+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table)))
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 41 talents can't be scored)
+    - #13 Unt'wis'ted Robes, book to 339: +11.1% coins (other preset), takes 95 points
+    - #18 Knowledge Is Power, book to 339: +8.35% damage, takes 111 points
+    - #31 Individuality, book to 339: +3.03% coins (other preset), takes 163 points
+    - #41 Sharpened Axe, book to 339: +1.1% damage (other preset), takes 177 points
+    - #44 Gilded Sword, book to 339: +0.951% damage, takes 102 points
 - T3 Summoning: buy these for the next Teal fight (Maple and her Nostalgic Spearfish, win = 18.50x Total DMG) (army health 10.1T to 11.7T, damage 44.9T to 46.1T, all affordable now)
     - 1. Undying Units 140 -> 149
     - 2. Glombolic Units 88 -> 93
@@ -202,33 +191,24 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
 - T2 Glimbo: trade Char Coral for Monster Tax x15 (220 owned covers 15 trades (next 3))
 - T2 Minehead: buy Base Damage II to 30, Golden Tiles to 2, Big Hit Combos to 4, Base Damage I to 59 (corgan path: avg damage 25.7K -> 41.9K vs Clownhead 154K HP, win 0.0% -> 0.0%; uses 15K of 15.5K)
 - T2 Super Talents: you have 2 points to spend (unspent on the save)
-- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored) [save 22.5h older]
-    - #5 High Polymer Limbs, book to 339: +36.3% damage, takes 178 points
-    - #39 Stacked Skulls, book to 339: +2.11% kills, takes 144 points
-    - #48 Symbols Of Beyond ~g, book to 339: +0.938% damage, takes 70 points
-    - #50 Speedna, book to 339: +0.902% damage, takes 168 points
-    - #51 Veins Of The Infernal, book to 339: +0.833% damage, takes 91 points
-- T3 Retool 6x Golden Obol of Triple Sixes (+1 % DROP RATE and +3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread))
-- T3 Retool 12x Silver Obol of Pop Pop (+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
-- T3 Retool 2x Platinum Obol of Yahtzee Sixes (+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread))
-- T3 Retool Molten Obol of Dead Divine (+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table)))
+- T3 Lab: swap Chocolatey Chip for Conductive Processor (+0.932% Catching afk while AFK on Catching, nothing that counts drops; spare chip from the Repository)
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 25 talents can't be scored)
+    - #30 Stacked Skulls, book to 339: +3.03% kills (other preset), takes 144 points
+    - #46 Archlord Of The Pirates, book to 339: +0.919% class EXP, takes 116 points
+    - #50 Symbols Of Beyond ~g, book to 339: +0.824% damage (other preset), takes 70 points
+    - #51 Veins Of The Infernal, book to 339: +0.795% damage (other preset), takes 91 points
+    - #52 Speedna, book to 339: +0.778% damage (other preset), takes 168 points
 - Park AFK: W7 Balloon Bay, nothing finishes here, stay parked (774M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Tastic
 - T0 Spelunking: dive W7 Bizarrio (sim avg depth 63 from 1 (record 1), 62 new depths, ~1.97e+25 amber; next: Pebble Cove 40 new depths; stamina full, regen is wasted; stamina refills in ~45h)
 - T2 Refinery: use Refinery Throttle (daily, your call) [feeds salt lick: salts pay for Salt Lick levels]
-- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored) [save 22.5h older]
-    - #2 Spelunking Specialty, book to 339: +82.2% Spelunking EXP (other preset), takes 239 points
-    - #3 Pit O' Pages, book to 339: +62.3% Spelunking efficiency (other preset), takes 239 points
-    - #14 'str'ess Tested Garb, book to 339: +14.9% coins, takes 116 points
-    - #16 Carry A Big Stick, book to 339: +11.7% damage, takes 72 points
-    - #29 Strength In Numbers, book to 339: +6.62% damage, takes 112 points
-- T3 Retool 5x Golden Obol of Triple Sixes (+3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread))
-- T3 Retool 10x Silver Obol of Pop Pop (+2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
-- T3 Retool Dementia Obol of Infinisixes (+1 % DROP RATE and +5 LUK still open (about 1 in 359 retools for the best roll, my read on the spread))
-- T3 Retool Golden Obol of Triple Sixes (+4 LUK still open (about 1 in 211 retools for the best roll, my read on the spread))
-- T3 Retool 2x Silver Obol of Pop Pop (+1 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
-- T3 Retool Platinum Obol of Yahtzee Sixes (+4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread))
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 30 talents can't be scored)
+    - #8 'str'ess Tested Garb, book to 339: +14.7% coins, takes 116 points
+    - #11 Carry A Big Stick, book to 339: +11.7% damage, takes 72 points
+    - #23 Strength In Numbers, book to 339: +6.93% damage, takes 112 points
+    - #45 Firmly Grasp It, book to 339: +0.927% coins (other preset), takes 154 points
+    - #48 Gamer Strength, book to 339: +0.842% damage, takes 139 points
 - T3 Royal Guardian: corgan's low-attention plan, 4 check-ins a day (about 11.2M currency over 24h)
     - Now: set the layout (list below)
     - 3h later: collect, change 23 outposts
@@ -250,20 +230,17 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
 - T2 Divinity: level Bagur blessing 80 -> 81 (now +520% Sailing Speed; costs 13.3M particles, you have 17.3B)
 - T2 God Rank: make offering 1 for rank 7, 4.71B points a try at 1% (a sure rank costs 471B; you have 55.9B above corgan's spiral reserve (393B kept); rank up = +3.3% class factor)
 - T3 Coral Kid: buy Class EXP 5 -> 6 (+3.2% claim; costs 580M points, you have 55.9B above the spiral reserve)
-- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 32 talents can't be scored) [save 22.5h older]
-    - #7 Power Overwhelming, book to 339: +26.1% damage (other preset), takes 134 points
-    - #17 Unt'wis'ted Robes, book to 339: +11.7% coins, takes 105 points
-    - #26 Knowledge Is Power, book to 339: +7.78% damage, takes 95 points
-    - #43 Gilded Sword, book to 339: +1.27% damage, takes 138 points
-    - #45 Symbols Of Beyond ~p, book to 339: +1.2% damage (other preset), takes 65 points
-- T3 Retool 6x Golden Obol of Triple Sixes (+3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread))
-- T3 Retool 12x Silver Obol of Pop Pop (+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
-- T3 Retool 2x Platinum Obol of Yahtzee Sixes (+4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread))
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored)
+    - #1 Power Overwhelming, book to 339: +25.8% damage (other preset), takes 134 points
+    - #12 Unt'wis'ted Robes, book to 339: +11.6% coins, takes 105 points
+    - #20 Knowledge Is Power, book to 339: +7.97% damage, takes 95 points
+    - #38 Gilded Sword, book to 339: +1.25% damage, takes 138 points
+    - #39 Symbols Of Beyond ~p, book to 339: +1.19% damage, takes 65 points
 - Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (217M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Tacular
 - T1 W7 Meritocracy: vote shiny critters (+700%), then short boxes on shiny targets (rare shiny week; every trap already hits the shiny cap, so the multiplier is pure gain per collection)
-- T2 Breeding: put Quenchie on the shiny fence (next level is +3% shiny speed for 24.1K EXP. After that: Crescent Spud (27.9K), Wode Board (28K)) [save 22.5h older]
+- T2 Breeding: put Quenchie on the shiny fence (next level is +3% shiny speed for 24.1K EXP. After that: Crescent Spud (27.9K), Wode Board (28K))
 - T2 Put 1 trap on Bunny (40h) for Bunny Brew 8 -> 9 (needs 622k more, one 40h box of 1 covers it)
 - T2 Put 1 trap on Honker (40h) for Goosey Glug 8 -> 9 (needs 960k more, one 40h box of 1 covers it)
 - T2 Put 14 traps on Mousey (40h) for Bubonic Burp 12 -> 13 (needs 887M more, one 40h box of 14 covers it)
@@ -278,78 +255,62 @@ Not read yet (adapters to build): statengine (on demand), killroy (run results s
 - T3 Dead DNA: trash every pet you don't keep, 9 to 11 DNA each (game code: Rock Tumbler +6 per trash, Crucible x1; about 9 trashes for Grand Martial 53. Biggest lever: Crucible wave 5 (you're at 0) makes it 11 to 14 (Crucible opens from Luminous Menagerie))
 - T3 Breeding: 5 territory pet swaps, about +4.5% spice (The Beach Boys: Stilted Seeker (171K) out, stored Stilted Seeker (Borger gene, 270K) in; Mama Mia and the Babbies: Mafioso (269K) out, stored Whale (Badumdum gene, 220K) in; Branchial Heirarchy: Mafioso (189K) out, stored Mafioso (Forager gene, 269K) in; Dr. Def, phD MD: Stilted Seeker (165K) out, stored Stilted Seeker (Borger gene, 171K) in; The Sands of Time: Stilted Seeker (175K) out, stored Stilted Seeker (Borger gene, 271K) in (Toolbox forage formula; spice per bar fill is my read))
 - T3 Breeding: to push it, kill actively with Whale Wallop (about 2,400 active kills = 1 extra hour on the fence, eggs and spices (idleon.wiki). AFK and candy kills don't count)
-- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 44 talents can't be scored) [save 22.5h older]
-    - #12 High Polymer Limbs, book to 339: +18.2% damage (other preset), takes 99 points
-    - #19 Garb Of Un'agi'ng Quality, book to 339: +11% coins (other preset), takes 101 points
-    - #38 Unreal Agility, book to 339: +2.21% coins (other preset), takes 117 points
-    - #49 Gilded Sword, book to 339: +0.928% damage (other preset), takes 99 points
-    - #53 Veins Of The Infernal, book to 339: +0.741% damage (other preset), takes 83 points
-- T3 Retool 6x Golden Obol of Triple Sixes (+1 % DROP RATE and +3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread))
-- T3 Retool 12x Silver Obol of Pop Pop (+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
-- T3 Retool 2x Platinum Obol of Yahtzee Sixes (+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread))
-- T3 Retool Molten Obol of Dead Divine (+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table)))
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 45 talents can't be scored)
+    - #6 High Polymer Limbs, book to 339: +18.2% damage, takes 99 points
+    - #14 Garb Of Un'agi'ng Quality, book to 339: +10.9% coins (other preset), takes 101 points
+    - #34 Unreal Agility, book to 339: +2.19% coins (other preset), takes 117 points
+    - #47 Gilded Sword, book to 339: +0.916% damage, takes 99 points
+    - #53 Veins Of The Infernal, book to 339: +0.708% damage, takes 83 points
 - T3 Traps for Poison Tincture 6 -> 7: 32.5k more shiny Froge (all 80 traps on it at 40h: 45 days; 20-min boxes: 9h (re-placed by hand))
-- T3 Traps on Dung Beat for bubble Premigreen 103 -> 104 (needs 52.5M, you hold 1.33M)
 - T3 Traps on Honker for Gargantuan Critta Pouch (anvil craft, not on your Slab yet) (needs 1.5M Honker (hold 39.8k))
 - Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (225M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Totle
 - T3 Research: move 16 shapes/lenses (corgan +45.0% research exp/hr; level 55, 2.7M -> 3.92M exp/hr; next level in ~13.6h) [gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)]
-- T3 Lab: swap Conductive Processor for Silkrode Nanochip (+11.2% damage while fighting, nothing that counts drops; spare chip from the Repository) [save 22.5h older]
-- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored) [save 22.5h older]
-    - #21 Lucky Hit, book to 339: +10.6% damage (other preset), takes 194 points
-    - #25 Voodoo Statufication, book to 339: +8.04% Spelunking EXP, takes 59 points
-    - #32 F'luk'ey Fabrics, book to 339: +4.14% damage (other preset), takes 149 points
-    - #33 Eternal Luk, book to 339: +3.87% damage, takes 239 points
-    - #34 Gilded Sword, book to 339: +3.64% damage (other preset), takes 169 points
+- T3 Lab: swap Conductive Processor for Silkrode Nanochip (+9.3% damage while fighting, nothing that counts drops; spare chip from the Repository)
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 28 talents can't be scored)
+    - #15 Lucky Hit, book to 339: +10.6% damage, takes 194 points
+    - #19 Voodoo Statufication, book to 339: +8.03% Spelunking EXP (other preset), takes 59 points
+    - #26 F'luk'ey Fabrics, book to 339: +3.98% damage, takes 149 points
+    - #27 Eternal Luk, book to 339: +3.9% damage (other preset), takes 239 points
+    - #28 Gilded Sword, book to 339: +3.59% damage, takes 169 points
 - Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (353M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Matic
 - T2 Refinery: use Refinery Throttle (daily, your call) [feeds salt lick: salts pay for Salt Lick levels]
-- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 30 talents can't be scored) [save 22.5h older]
-    - #1 Spelunking Specialty, book to 339: +82.2% Spelunking EXP, takes 239 points
-    - #4 Pit O' Pages, book to 339: +62.3% Spelunking efficiency, takes 239 points
-    - #11 'str'ess Tested Garb, book to 339: +20.9% coins (other preset), takes 179 points
-    - #22 Carry A Big Stick, book to 339: +10.5% damage (other preset), takes 62 points
-    - #28 Strength In Numbers, book to 339: +7.18% damage (other preset), takes 136 points
-- T3 Retool 6x Golden Obol of Triple Sixes (+1 % DROP RATE and +3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread))
-- T3 Retool 12x Silver Obol of Pop Pop (+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
-- T3 Retool 2x Platinum Obol of Yahtzee Sixes (+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread))
-- T3 Retool Molten Obol of Dead Divine (+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table)))
+- T3 Lab: swap Chocolatey Chip for Wood Chip (+0.168% kills while fighting, nothing that counts drops; spare chip from the Repository)
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored)
+    - #5 'str'ess Tested Garb, book to 339: +20.8% coins, takes 179 points
+    - #16 Carry A Big Stick, book to 339: +10.4% damage, takes 62 points
+    - #21 Strength In Numbers, book to 339: +7.62% damage, takes 136 points
+    - #25 Built Different, book to 339: +4.78% coins, takes 239 points
+    - #42 Absolute Unit, book to 339: +1.01% coins (other preset), takes 158 points
 - Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (413M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Naut
-- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored) [save 22.5h older]
-    - #8 Power Overwhelming, book to 339: +25.4% damage (other preset), takes 135 points
-    - #20 Unt'wis'ted Robes, book to 339: +10.9% coins (other preset), takes 100 points
-    - #23 Knowledge Is Power, book to 339: +9.7% damage (other preset), takes 110 points
-    - #40 Believer Strength, book to 339: +1.81% damage (other preset), takes 239 points
-    - #52 Symbols Of Beyond ~p, book to 339: +0.823% damage (other preset), takes 42 points
-- T3 Retool 6x Golden Obol of Triple Sixes (+1 % DROP RATE and +3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread))
-- T3 Retool 12x Silver Obol of Pop Pop (+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
-- T3 Retool 2x Platinum Obol of Yahtzee Sixes (+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread))
-- T3 Retool Molten Obol of Dead Divine (+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table)))
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 27 talents can't be scored)
+    - #2 Power Overwhelming, book to 339: +25.6% damage, takes 135 points
+    - #10 Unt'wis'ted Robes, book to 339: +12.1% coins, takes 100 points
+    - #17 Knowledge Is Power, book to 339: +9.08% damage, takes 110 points
+    - #35 Believer Strength, book to 339: +1.77% damage, takes 239 points
+    - #49 Symbols Of Beyond ~p, book to 339: +0.829% damage, takes 42 points
 - Park AFK: W7 Balloon Bay, nothing finishes here, stay parked (297M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Topher
-- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 39 talents can't be scored) [save 22.5h older]
-    - #13 Carry A Big Stick, book to 339: +16.1% damage (other preset), takes 99 points
-    - #15 'str'ess Tested Garb, book to 339: +12.7% coins (other preset), takes 132 points
-    - #27 Strength In Numbers, book to 339: +7.3% damage (other preset), takes 121 points
-    - #41 Gilded Sword, book to 339: +1.72% damage (other preset), takes 179 points
-    - #42 Built Different, book to 339: +1.49% coins, takes 51 points
-- T3 Retool 6x Golden Obol of Triple Sixes (+1 % DROP RATE and +3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread))
-- T3 Retool 12x Silver Obol of Pop Pop (+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
-- T3 Retool 2x Platinum Obol of Yahtzee Sixes (+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread))
-- T3 Retool Molten Obol of Dead Divine (+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table)))
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 36 talents can't be scored)
+    - #7 Carry A Big Stick, book to 339: +16.2% damage, takes 99 points
+    - #9 'str'ess Tested Garb, book to 339: +13.2% coins, takes 132 points
+    - #22 Strength In Numbers, book to 339: +7.56% damage, takes 121 points
+    - #36 Gilded Sword, book to 339: +1.7% damage, takes 179 points
+    - #37 Built Different, book to 339: +1.52% coins (other preset), takes 51 points
 - Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (462M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Tachio
 - T2 Super Talents: you have 3 points to spend (unspent on the save)
 - T3 Lab: Tachio needs time in the lab (Lab 61, gets souped up at 75)
-- T3 Lab: swap Conductive Processor for Poker Chip (+14.3% damage while fighting, nothing that counts drops; spare chip from the Repository) [save 22.5h older]
-- T3 Library: top 3 books (ranked out of 53 on the account, by what the full book gives once the points are in) [save 22.5h older]
-    - #30 Gilded Sword, book to 339: +4.85% damage (other preset), takes 239 points
-    - #37 Sharpened Axe, book to 339: +2.26% damage (other preset), takes 239 points
-    - #46 Lucky Clover, book to 339: +1.09% damage (other preset), takes 239 points
+- T3 Lab: swap Conductive Processor for Poker Chip (+15% damage while fighting, nothing that counts drops; spare chip from the Repository)
+- T3 Library: top 3 books (ranked out of 53 on the account, by what the full book gives once the points are in)
+    - #29 Gilded Sword, book to 339: +3.47% damage (other preset), takes 239 points
+    - #33 Sharpened Axe, book to 339: +2.21% damage, takes 239 points
+    - #43 Lucky Clover, book to 339: +0.978% damage (other preset), takes 239 points
 - Park AFK: W7 Balloon Bay, nothing finishes here, stay parked (780M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
