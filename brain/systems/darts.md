@@ -53,3 +53,17 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T261 queue 96 stages block. Stage tag per row = my read (no creator names a Darts stage; W7 minigame); rows from the approved GOAL ladder above
+# Save 20261220T2226: darts score 243 (GOAL 199), 279 total points; shop Damage Lv 178 (cost 16), Talent PTS Lv 15 (cost 63), Vault Lv 79 = 1.79x (cost 8), Move Lv 7 (cost 145); all 4 rows unlocked
+# Darter Trophy ownership is not in the parser, so r1 drives on score only
+# FLAGS for spec review (ladder not changed): r1 can't be checked (trophy not in save, requirement unknown); r2 shop levels match the 11-28 counts exactly, so nothing was bought since; objective stale (199, now 243); buy order is my read (gap in the GOAL)
+stages:
+  - {stage: "Early W7", label: "Darter Trophy", note: "Ladder r1; do the minigame on cooldown (Griffy 2025-11-11)", source: "Griffy", date: "2026-04-23",
+     drivers: [{name: "Darts high score", data: "account.highscores.minigameHighscores[name=darts].score"}, {name: "Darts total points", data: "account.highscores.minigameHighscores[name=darts].totalPoints"}]}
+  - {stage: "Mid W7", label: "Shop: Damage 178%, Talent PTS 15, Vault 1.79x cheaper, Move 7% -> keep raising", note: "Ladder r2", source: "Griffy", date: "2025-11-11",
+     drivers: [{name: "Damage row level", data: "account.highscores.minigameHighscores[name=darts].upgrades.0.level"}, {name: "Talent PTS row level", data: "account.highscores.minigameHighscores[name=darts].upgrades.1.level"}, {name: "Vault discount row level", data: "account.highscores.minigameHighscores[name=darts].upgrades.2.level"}, {name: "Move speed row level", data: "account.highscores.minigameHighscores[name=darts].upgrades.3.level"}]}
+```
+<!-- STAGES:END -->
