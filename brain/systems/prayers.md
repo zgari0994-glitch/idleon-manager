@@ -59,3 +59,18 @@ tasks:
 
 ## Today (written by the decision layer each pull)
 # gap: WAITING CREATOR: no post-2022 on/off list (Batch 3 search).
+
+<!-- STAGES:START -->
+```yaml
+# T252 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above
+# Save 20261220T1548: all 19 prayers at max level. Equipped: Tacular Royal Sampler + Shiny Snitch + Skilled Dimwit; 10 of 11 chars carry Skilled Dimwit + Royal Sampler; Tachio none
+# FLAGS for spec review (ladder not changed): r2 passed (Midas Minded 50, Unending Energy 50); r3 passed (Shiny Snitch 50, equipped on Tacular); objective line stale (Midas 35, Unending 40)
+stages:
+  - {stage: "Early W6", label: "On/off per card", note: "Ladder r1: trapper runs Skilled Dimwit + Unending Energy while placing traps, then off; skillers Skilled Dimwit (+ Royal Sampler for bigger prints); Shiny Snitch only after it unlocks", source: "Griffy 2022-06-16 IDdtbGoXI1o 00:02:06", date: "2022-06-16",
+     drivers: [{name: "Tacular prayer 1", data: "characters.5.activePrayers.0.name"}, {name: "Tacular prayer 2", data: "characters.5.activePrayers.1.name"}, {name: "Tacular prayer 3", data: "characters.5.activePrayers.2.name"}, {name: "Totle prayer 1", data: "characters.6.activePrayers.0.name"}, {name: "Totle prayer 2", data: "characters.6.activePrayers.1.name"}]}
+  - {stage: "Late W6", label: "Midas Minded + Unending Energy 50", note: "Ladder r2", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "Midas Minded level", data: "account.prayers.7.level", target: 50}, {name: "Unending Energy level", data: "account.prayers.2.level", target: 50}]}
+  - {stage: "Early W7", label: "Shiny Snitch unlocked", note: "Ladder r3: Goblin Gorefest wave 81 unlocks it (Griffy believes); more shiny quantity for less shiny chance", source: "Griffy 2026-11-07 __0_dvPFI_E 00:21:19", date: "2026-11-07",
+     drivers: [{name: "Shiny Snitch level", data: "account.prayers.3.level", target: 50}]}
+```
+<!-- STAGES:END -->
