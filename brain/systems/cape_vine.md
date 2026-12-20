@@ -55,3 +55,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T259 queue 96 stages block. Stage tag per row = my read (no creator names Cape Vine stages; AutoReview does not rate it here); rows from the approved GOAL ladder above
+# Save 20261220T2226: 16 of 24 eligible capes on the vine (bonus multi 1.16x); 1 golden vine, on Radiant Amarok Backstabber (Defence, slot 0); next golden vine at class level 1000; the 8 not acquired are the same pack/event capes the GOAL lists
+# FLAGS for spec review (ladder not changed): r1 count stale (15/23, now 16/24: one more cape deposited and one more eligible); r2 not met (golden vine still on the Defence cape that Pulse puts last); r3 open (next golden vine needs class level 1000)
+stages:
+  - {stage: "Early W7", label: "Every non-pack cape deposited (15 now; pack/event capes = Zack's call)", note: "Ladder r1", source: "Pulse", date: "2026-11-01",
+     drivers: [{name: "Capes on the vine", data: "account.capeVine.totalCapes"}, {name: "Eligible capes", data: "account.capeVine.totalEligibleCapes"}, {name: "Vine bonus multi", data: "account.capeVine.bonusMulti"}]}
+  - {stage: "Mid W7", label: "Golden vine on the strongest damage cape, drop multi second, Defence last", note: "Ladder r2; which owned cape = my read", source: "Pulse", date: "2026-11-05",
+     drivers: [{name: "Golden slot cape", data: "account.capeVine.capesUsed.0.displayName"}, {name: "Golden slot cape bonus", data: "account.capeVine.capesUsed.0.UQ1txt"}, {name: "Golden slot is golden", data: "account.capeVine.capesUsed.0.golden"}]}
+  - {stage: "Late W7", label: "More golden vines: Ask Cathy button, class level 1000", note: "Ladder r3; +1 per 500 class levels after 1000 is a fan source", source: "Pulse", date: "2026-11-01",
+     drivers: [{name: "Golden vines", data: "account.capeVine.goldenVines"}, {name: "Class level for next golden vine", data: "account.capeVine.nextGoldenVineClassLevel"}]}
+```
+<!-- STAGES:END -->
