@@ -54,3 +54,22 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T250 queue 96 stages block. Stage tag per row = my read, lined up with the AutoReview Beanstalk tiers (no creator named stages); rows from the approved GOAL ladder above
+# Tier read = account.sneaking.beanstalkData slot value: 0 none, 1 = 10K deposited, 2 = 100K, 3 = 1M. Slot -> food checked against runner upgrades.json beanstalk_<slot> names on the same save
+# Save 20261220T1548: 17 foods in slots 0-16; 12 at 1M, Peanut/Bread/Cake/Taffy at 10K, Sugar Cookie at 0. Slots 17-34 are 0 and unnamed (not known if they are foods he owns), so not drivers
+# Ladder r2 (Griffy's 5 to 100K) already passed: all 5 at 1M. GOAL objective line (2 at 1M, 10 at 100K, 21 at 0) does not match the save. Both flagged for spec review, ladder not changed
+stages:
+  - {stage: "Early W7", label: "Every owned food at 10K", note: "Stack golden food on the active farmer and deposit at 10K: the bonus goes account-wide. Only Golden Sugar Cookie is short", source: "Griffy 2026-11-07 __0_dvPFI_E 00:20:30", date: "2026-11-07",
+     drivers: [{name: "Golden Sugar Cookie tier", data: "account.sneaking.beanstalkData.16", target: 1}]}
+  - {stage: "Early W7", label: "Griffy's 5 to 100K", note: "Ham, Cheese, Grilled Cheese, Hampter Gummy Candy, Dumplings to 100K (ladder r2; already past it, all at 1M)", source: "Griffy 2026-04-23 kD7KZ5zX6Ss 00:54:36", date: "2026-04-23",
+     drivers: [{name: "Golden Ham tier", data: "account.sneaking.beanstalkData.6", target: 2}, {name: "Golden Cheese tier", data: "account.sneaking.beanstalkData.9", target: 2},
+               {name: "Golden Grilled Cheese Nomwich tier", data: "account.sneaking.beanstalkData.10", target: 2}, {name: "Golden Hampter Gummy Candy tier", data: "account.sneaking.beanstalkData.11", target: 2},
+               {name: "Golden Dumpling tier", data: "account.sneaking.beanstalkData.13", target: 2}]}
+  - {stage: "Mid W7", label: "Every food to 100K, then 1M", note: "Tiers go 10K -> 100K -> 1M for every golden food. Open: Peanut (mining), Bread (coins), Cake (drop rate), Saltwater Taffy (spelunking EXP)", source: "Griffy 2026-11-07 __0_dvPFI_E 00:20:46", date: "2026-11-07",
+     drivers: [{name: "Golden Peanut tier", data: "account.sneaking.beanstalkData.0", target: 3}, {name: "Golden Bread tier", data: "account.sneaking.beanstalkData.7", target: 3},
+               {name: "Golden Cake tier", data: "account.sneaking.beanstalkData.14", target: 3}, {name: "Golden Saltwater Taffy tier", data: "account.sneaking.beanstalkData.15", target: 3}]}
+```
+<!-- STAGES:END -->
