@@ -4,9 +4,13 @@ Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules;
 
 ## Last handoff
 
+Thread 259, 2026-12-20 (A: Zack "Go"). Started at zenith_market, but T258 (another session) pushed zenith_market 4 minutes in, so this batch dropped its copy and ran from alchemy_cauldrons.
+- Queue 96 stages blocks, 10 pages: alchemy_cauldrons 095ade2, arcade b022ab7, autoloot ff8ded2, ballot 99a1b44, basketball 90918ef, cape_vine 10a8e2d, cards 8288cee, colo_scores 85129b9, companions 586ed40, construction_buildings 1a17f13. 67 of 107 pages done (creator gaps 50 -> 40). All 71 drivers live on 20261220T2226, creator_gap False on all 10. Commits are brain/systems/*.md only (plans/ touched by other commits in the last 2h). Skipped: class_kill_talents (GOAL status MERGED into talents, no ladder rows), royal_guardian + coral_kid (no page file). Ladders flagged for spec review (not changed): all 10 (detail in decisions.md T259). Rows with no save path left without drivers: ballot r2, companions r1. Stage tags my read (ballot r3 from Griffy's "around W7").
+- NEXT TODO: queue 96 stages blocks, next most-behind without a block: crystal_spawn_chance (live layers.py order after it: dancing_coral, darts, data_source, drop_rate, ...; class_kill_talents, royal_guardian, coral_kid skipped). Same method as the T257 line. After a fresh clone run tools/data_mount.sh first.
+
 Thread 258, 2026-12-20 (A: Zack "Continue"). Runs all green at start (runner cogs 22:33, zack-pull 22:30, rescore 22:36).
 - Queue 96 stages blocks, 1 page: zenith_market (this commit). 57 of 107 pages done. All 7 drivers live on 20261220T2226. Ladder flagged for spec review (not changed): r1 numbers are cluster costs not levels, objective stale, no rungs for Most Grandiose..Lumilicious (detail in decisions.md T258). Stage tags my read. Stopped at 1 page to keep the thread inside the call budget.
-- NEXT TODO: queue 96 stages blocks, next most-behind without a block: alchemy_cauldrons (then arcade, autoloot, ballot, basketball, ...; royal_guardian + coral_kid still skipped, no page file). Same method as the T257 line. After a fresh clone run tools/data_mount.sh first.
+- (superseded by T259) NEXT TODO was: alchemy_cauldrons (then arcade, autoloot, ballot, basketball, ...; royal_guardian + coral_kid still skipped, no page file).
 
 Thread 256, 2026-12-20 (sweep follow-up, A: Zack T254 "A"): queue 100 DONE (data branch, test pull 20261220T2226 green, runner + rescore green). Sweep follow-up items 100-104 all DONE. Sessions: run tools/data_mount.sh right after cloning (CLAUDE.md). NEXT TODO: queue 96 stages blocks, sailing (T255 line below).
 
