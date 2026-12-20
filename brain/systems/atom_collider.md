@@ -56,3 +56,22 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T253 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above, then guidance claims
+# Save 20261220T1548: 17.3B particles; atom max level 64 now (base 20 + superbit 10 + compass 14 + event shop 20), ladder targets say 50; 15 of 17 open, Sulfur + Chlorine locked; Boron next level 2.17B
+# FLAGS for spec review (ladder not changed): r3 Neon passed (56 vs 50); r1-r3 "now" numbers stale (Boron 45, Carbon 45, Fluoride 40, Oxygen 43, Aluminium 9)
+stages:
+  - {stage: "Early W7", label: "Boron 50", note: "Ladder r1: Boron first, it makes alchemy upgrading easier; spend daily buys, level Boron, repeat", source: "Griffy 2026-04-23 kD7KZ5zX6Ss 00:19:52", date: "2026-04-23",
+     drivers: [{name: "Boron level", data: "account.atoms.atoms.4.level", target: 50}]}
+  - {stage: "Mid W7", label: "AutoReview atoms to 50", note: "Ladder r3: Neon, Carbon, Fluoride, Oxygen, Magnesium to 50", source: "AutoReview", date: "2026-11-28",
+     drivers: [{name: "Carbon level", data: "account.atoms.atoms.5.level", target: 50}, {name: "Fluoride level", data: "account.atoms.atoms.8.level", target: 50}, {name: "Oxygen level", data: "account.atoms.atoms.7.level", target: 50}, {name: "Magnesium level", data: "account.atoms.atoms.11.level", target: 50}, {name: "Neon level", data: "account.atoms.atoms.9.level", target: 50}]}
+  - {stage: "Mid W7", label: "Aluminium Stamp Supercharger 50", note: "Ladder r2: printer output feeds it; Pulse 2026-09-15 r43UqKC2axI 00:11:22: supercharger can be maxed now and feeds tome", source: "Griffy", date: "2026-01-29",
+     drivers: [{name: "Aluminium level", data: "account.atoms.atoms.12.level", target: 50}]}
+  - {stage: "Late W7", label: "Unlock Sulfur, push it to the 40s", note: "New atom unlocks from a Jelly Operator obstruction bonus (Pulse 2026-09-18 1r5m4CvmZ-0 00:02:33); bottom W3 blood cell atom is easy to push to the 40s-50s", source: "Pulse 2026-09-22 s5M5dcdwXc4 00:07:42", date: "2026-09-22",
+     drivers: [{name: "Sulfur locked", data: "account.atoms.atoms.15.locked", target: false}, {name: "Sulfur level", data: "account.atoms.atoms.15.level", target: 40}]}
+  - {stage: "Late W7", label: "Unlock Chlorine (Lumi)", note: "New atom is very expensive but a big additive Lumi gain, worth it early", source: "Pulse 2026-10-19 DiimMepKdIs 00:27:44", date: "2026-10-19",
+     drivers: [{name: "Chlorine locked", data: "account.atoms.atoms.16.locked", target: false}, {name: "Chlorine level", data: "account.atoms.atoms.16.level"}]}
+```
+<!-- STAGES:END -->
