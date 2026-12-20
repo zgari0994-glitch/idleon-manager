@@ -388,7 +388,25 @@ def rift(act, full):                                                       # 13
     if i >= len(r['list']): return []
     t = _nice(r['list'][i]['task'])
     if 'CANNOT PROGRESS' in t.upper(): return []
-    return [act('Global', 'Rift', f"Rift {i + 1}: {t}", f"progress {r.get('currentProgress')}", 3, 0, 'save', D_utc())]
+    return [act('Global', 'Rift', f"Rift {i + 1}: {_rift_task(t)}", _rift_progress(t, r.get('currentProgress')), 3, 0, 'save', D_utc())]
+
+
+def _rift_task(t):
+    """Game task text -> plain sentence: drop the '@' line break and the 'YOU'VE ... { SO FAR' counter clause."""
+    t = re.split(r"\s*(?:YOU'VE|YOU HAVE|YOUR BEST IS)\b", t.replace('@', ' ').upper(), 1)[0].strip().rstrip('.').strip()
+    t = re.sub(r'\s+', ' ', t).lower()
+    return t[:1].upper() + t[1:] + '.'
+
+
+def _rift_progress(t, p):
+    """The game's '{' placeholder = Rift[1] (account.rift.currentProgress). Missing = DataMissing, never guessed."""
+    if p is None: return "progress DataMissing (not in the save)"
+    n = re.search(r'\bON (\d+) CHAR', t.upper())
+    if n: return f"{p:,} of {n.group(1)} characters done"
+    if 'YOUR BEST IS {' in t.upper(): return f"your best so far: {p:,}"
+    if 'YOU HAVE {' in t.upper(): return f"you have {p:,} so far"
+    m = re.search(r"YOU'VE (\w+) \{", t.upper())
+    return f"{m.group(1).lower() if m else 'done'} {p:,} so far"
 
 
 def tome(act, full):                                                       # 14
