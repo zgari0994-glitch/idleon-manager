@@ -61,3 +61,21 @@ tasks:
 
 ## Today (written by the decision layer each pull)
 # gap: WAITING CREATOR: T2 wave 28 = my read; Citric target (Batch 3 search).
+
+<!-- STAGES:START -->
+```yaml
+# T257 queue 96 stages block. Stage tag per row = my read (no creator names Worship stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: best waves (account.totems maxWave) Goblin Gorefest 190, Wakawaka War 161, Acorn Assault 170, Frosty Firefight 170, Clash of Cans 170, Citric Conflict (OJ Bay, Griffy 2023-02-08) 140, totem 7 Above the Clouds 110, totem 8 Puffpuff Overpass 100; top Worship level Bish 166, Tacular 133
+# Breezy Battle = totem 7 (Above the Clouds) is my read from soul order (Soul7 = Breezy Soul in model/prayers.py); the parser has no name for it
+# FLAGS for spec review (ladder not changed): r1, r2 and r3 passed (all totems at wave 100+, past 14, 28 and 81); objective stale (waves are in the save as account.totems maxWave, now null); open gap 39 wave numbers (Breezy 10, Citric 28) stale; no rung for the totem 8 Puffpuff Overpass; r4 no character above Worship 166, Equinox and Menagerie need still unread
+stages:
+  - {stage: "Mid W6", label: "Breezy Battle wave 14 (souls start dropping there), Nocturne Breezy setup", note: "Ladder r1; totem 7 = Breezy is my read", source: "Griffy + Nocturne", date: "2026-10-28",
+     drivers: [{name: "Breezy Battle best wave (totem 7, my read)", data: "account.totems.6.maxWave", target: 14}, {name: "Puffpuff Overpass totem best wave", data: "account.totems.7.maxWave"}]}
+  - {stage: "Late W6", label: "Citric Conflict: push as far as the setup allows; wave 28 finish line = my read", note: "Ladder r2", source: "Nocturne", date: "2026-11-28",
+     drivers: [{name: "Citric Conflict best wave", data: "account.totems[name=Tower_Defence_6].maxWave", target: 28}]}
+  - {stage: "Late W6", label: "Goblin Gorefest wave 10 (Big Brain Time), 25 (Skilled Dimwit), 81 (Shiny Snitch)", note: "Ladder r3; 10 and 25 fan source, verify in game", source: "Griffy", date: "2026-11-07",
+     drivers: [{name: "Goblin Gorefest best wave", data: "account.totems[name=Goblin_Gorefest].maxWave", target: 81}]}
+  - {stage: "Late W7", label: "Worship 500+ on the characters Equinox/Menagerie need", note: "Ladder r4, my read", source: "my_read", date: "2026-11-27",
+     drivers: [{name: "Bish Worship level", data: "characters.4.skillsInfo.worship.level", target: 500}, {name: "Tacular Worship level", data: "characters.5.skillsInfo.worship.level", target: 500}]}
+```
+<!-- STAGES:END -->
