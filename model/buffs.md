@@ -1,4 +1,4 @@
-# Buff sources · save 20261219T2339 vs 20261219T1718
+# Buff sources · save 20261220T0311 vs 20261219T2339
 25 stats, 230 sources owned, 181 missing
 
 ## Active: Sources of Crystal Spawn Chance  (12 owned / 3 missing)
@@ -16,9 +16,9 @@
 - [x] Non Predatory Loot Box: +39% at 400 crates
 - [x] Note: Crescent Shrine and PO Box are additive: 4.596xThe cards also add together. Everything else is a unique 
 - [x] Best Crystal Spawn Chance on Non-Jman: 7.0930% (1 in 14.10)
-- [x] Best Crystal Spawn Chance on Jman: 24.3723% (1 in 4.10)
+- [x] Best Crystal Spawn Chance on Jman: 24.4461% (1 in 4.09)
 
-## Drop Rate: Account wide sources of Drop Rate (+7903.2%)  (39 owned / 40 missing)
+## Drop Rate: Account wide sources of Drop Rate (+7909.1%)  (39 owned / 40 missing)
 - [ ] Bosses n Nightmares- Domeo Magmus card:+6/10.5% Total Drop Rate (Passive) 4 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Ancient Golem card:+12/28% Total Drop Rate (Passive) 3 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Crystal Glunko card:+0/42% Total Drop Rate (Passive) 0 -> 7 · Autistronaut
@@ -45,7 +45,7 @@
 - [ ] Breeding - Shiny Xylobone: +10/20% Drop Rate 10 -> 20 · Autistacular
 - [ ] Breeding - Shiny Choccie: +5/20% Drop Rate 5 -> 20 · Autistacular
 - [ ] Grey Tome Book: 1.81x higher bonuses from the Tome(1.00 per level: Not scaled by Writhing Grimoire) 81 -> 150 · Autistopher
-- [x] Tome- Red Pages:+236.2% Drop Rate40,560 Total Tome PointsIncreases every 100 points over 8000
+- [x] Tome- Red Pages:+236.2% Drop Rate40,561 Total Tome PointsIncreases every 100 points over 8000
 - [x] Cape Vine - Chains of the Gilded Vaultguard+11.6% Drop Rate MultiPlain Vine: 0.29x
 - [ ] Cape Vine - Lovely Balloon+250% Drop RateNot deposited 0 -> 1 · Autistachio
 - [x] Cape Vine - Molten Cloak+8.7% Drop RatePlain Vine: 0.29x
@@ -57,7 +57,7 @@
 - [x] Achievements - Big Big Hampter: +4/4% Drop Rate
 - [x] Achievements - Summoning GM: +6/6% Drop Rate
 - [ ] Farming Crop Depot - Highlighter:+632.57/749.95% DR 294 -> 330 · Autiszemo
-- [ ] Land Ranks - Seed of Loot:Increases the Drop Rate of all characters by +1,178.88/1410.03% 51 -> 61 · Autiszemo
+- [ ] Land Ranks - Seed of Loot:Increases the Drop Rate of all characters by +1,184.82/1417.14% 51 -> 61 · Autiszemo
 - [ ] Exotic Market - POMMELION SEED:+3.41/25% Drop Rate 158 -> ∞ · Autiszemo
 - [x] Summoning Bonus:+460.69% Drop Rate
 - [ ] Emperor Showdown:+54% Drop Rate 3 -> ∞ · Autistocat
@@ -85,7 +85,7 @@
 - [x] Companions - Crystal Glunko:1.50x Damage, 1.40x Class EXP, 1.30x Drop Rate, and 1.20x extra Kills
 - [x] Companions - Mallay:1.30x Drop Rate
 - [x] These bonuses are applied after the flat account-wide and character-specific bonuses in the shown order.
-- [ ] Siege Breaker Talent - Archlord of the Pirates: 1.19437/1.21853x Drop Rate MULTILevel 434/762 with your curren 0.02M -> 1.00M · account
+- [ ] Siege Breaker Talent - Archlord of the Pirates: 1.19751/1.22078x Drop Rate MULTILevel 444/762 with your curren 0.03M -> 1.00M · account
 - [x] Rift - Sneaking Mastery: +30/30% Drop Rate
 - [x] Gem Shop - Island Explorer Pack: 1.2/1.2x Drop Rate MULTI
 - [x] Map-specific: Drop Rate MULTI from Arcane Cultist's 'Overwhelming Energy' talent. See character-specific secti
@@ -268,13 +268,13 @@
 - [ ] Autistopher: Prayer not needed. You may remove if desired. 👍 98.8% -> 90% · Autiszemo
 - [ ] Autistachio: Prayer not needed, not worn. 👍 98.8% -> 90% · Autiszemo
 
-## Sampling: Sources of Printer Output. Grand Total: 94.192 - 565.153x  (9 owned / 5 missing)
+## Sampling: Sources of Printer Output. Grand Total: 94.311 - 565.867x  (9 owned / 5 missing)
 - [x] Blue Dot before your sample = Only 2x from Lab is active
 - [x] Yellow Star = Only 3x from Harriep is active
 - [x] Purple Swirl = 6x total from Lab and Harriep
 - [x] Lab Bonus: Wired In: 2x (Thanks Doot!)
 - [x] Divinity: Harriep Major Link bonus: 3x (Thanks Doot!)
-- [x] DK's King of the Remembered: 1.240xNot max booked!Not max leveled in any preset!
+- [x] DK's King of the Remembered: 1.242xNot max booked!Not max leveled in any preset!
 - [ ] Sailing: Level 6 Gold Relic:1.77x (11/140 days) 11 -> 140 · Autisticles
 - [ ] Event Shop: Supreme Wiring:1.00x (0/50 days) 0 -> 50 · Autistotle
 - [x] Companions - Biggole Mole:3d Printer samples grow +1%/day for 100 days
@@ -295,7 +295,7 @@
 
 ## Library: Sources of bonus talent levels beyond book levels  (37 owned / 4 missing)
 - [x] Set bonus: Kattlekruk Set: +5/5
-- [x] Companion: Rift Slug: +25/25
+- [x] Companion: Rift Slug: +35/35
 - [ ] ES Family Bonus: +14.Next increase at Class Level: 1022 -> 1118 · account
 - [ ] Equinox: Equinox Symbols: +0/24 0 -> 24 · Autistopher
 - [x] W5 Achievement: Maroon Warship: +1/1
@@ -304,37 +304,37 @@
 - [ ] Tesseract: Universe Talent: +0/5 0 -> 5 · Autistocat
 - [x] Divinity: Arctis Minor Link: +18/18
 - [x] Symbols of Beyond: +15/17
-- [x] Final talent level: 447
+- [x] Final talent level: 457
 - [x] Divinity: Arctis Minor Link: +18/18
 - [x] Symbols of Beyond: +15/17
-- [x] Final talent level: 447
+- [x] Final talent level: 457
 - [x] Divinity: Arctis Minor Link: +18/18
 - [x] Symbols of Beyond: +14/17
-- [x] Final talent level: 446
+- [x] Final talent level: 456
 - [x] Divinity: Arctis Minor Link: +18/18
 - [x] Symbols of Beyond: +17/17
-- [x] Final talent level: 449
+- [x] Final talent level: 459
 - [x] Divinity: Arctis Minor Link: +18/18
 - [x] Symbols of Beyond: +14/17
 - [x] ES Family Guy: +5
-- [x] Final talent level: 451
+- [x] Final talent level: 461
 - [x] Divinity: Arctis Minor Link: +18/18
 - [x] Symbols of Beyond: +15/17
-- [x] Final talent level: 447
+- [x] Final talent level: 457
 - [x] Divinity: Arctis Minor Link: +18/18
-- [x] Final talent level: 432
+- [x] Final talent level: 442
 - [x] Divinity: Arctis Minor Link: +18/18
 - [x] Symbols of Beyond: +15/17
-- [x] Final talent level: 447
+- [x] Final talent level: 457
 - [x] Divinity: Arctis Minor Link: +18/18
 - [x] Symbols of Beyond: +15/17
 - [x] ES Family Guy: +5
-- [x] Final talent level: 452
+- [x] Final talent level: 462
 - [x] Divinity: Arctis Minor Link: +18/18
 - [x] Symbols of Beyond: +16/17
-- [x] Final talent level: 448
+- [x] Final talent level: 458
 - [x] Divinity: Arctis Minor Link: +11/11
-- [x] Final talent level: 425
+- [x] Final talent level: 435
 
 ## Library: Sources of Checkout Speed  (6 owned / 2 missing)
 - [ ] Meal - Fortune Cookie: +2,123.600% Library Checkout Spd 111 -> 180 · Autiszemo
@@ -377,7 +377,7 @@
 - [ ] Shiny OverLV (Shiny LVs above 20): 1.0xNeeds Menagerie Unlock 12 0 -> 680 · Autistacular
 
 ## Breeding: Sources of Pet Damage  (6 owned / 6 missing)
-- [x] Total Pet Damage bonus: 61.4x
+- [x] Total Pet Damage bonus: 61.41x
 - [ ] Breeding Upgrade - Blooming Axe: +12% 2 -> 10 · Autistacular
 - [ ] Shiny OverLV (Shiny LVs above 20): 1.0xNeeds Menagerie Unlock 12 0 -> 680 · Autistacular
 - [x] Unique Sushi #11: All your breeding Mobs deal 2x damage when fighting
@@ -385,7 +385,7 @@
 - [x] Achievement - Barley Lost: +5%
 - [ ] Meal - Croissant: +530.900% Mob Fighting Damage 111 -> 180 · Autiszemo
 - [ ] Meal - Wedding Cake: +1,061.800% Mob Fighting Damage 111 -> 180 · Autiszemo
-- [ ] Beast Master Talent passive- Arena Spirit: +21.74% 263 -> 449 · Autistacular
+- [ ] Beast Master Talent passive- Arena Spirit: +21.96% 273 -> 459 · Autistacular
 - [x] Star Sign - Power Bowower: +128.62%
 - [ ] Arcade Bonus 30: +0/80.4% Breeding Mob DMG 0 -> 101 · Autistacular
 - [x] Upgrade Vault - Pet Punchies: +762.00% Mob Damage for all Mobs, so you can win Mob battles easier and collect 

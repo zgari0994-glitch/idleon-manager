@@ -1,5 +1,5 @@
-# Coins vs costs · save 20261219T2339
-Money: total 1.05e+38; richest Autistastic 8.32e+37
+# Coins vs costs · save 20261220T0311
+Money: total 1.08e+38; richest Autistastic 8.32e+37
 
 ## Upgrade Vault (cheapest next first)
 - Finders Keepers 200/250: next 2.28e+33 (11 chars can) · Autistastic can buy +45 (7.99e+37) · to max 2.16e+38 (nobody)

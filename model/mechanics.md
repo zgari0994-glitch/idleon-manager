@@ -1,10 +1,10 @@
-# Mechanics layer · game save 2026-12-19 06:39 PM ET
+# Mechanics layer · game save 2026-12-19 10:11 PM ET
 
 Rule-changers and account-wide buffs you own. Facts from the save; sources for missing items added separately.
 
 ## Companions (67 owned, 110 missing)
 - King Doot (upgraded): All Divinities count as Active, and 1.25x Divinity PTS gain
-- Rift Slug: +25 Lv for all Talents
+- Rift Slug (upgraded): +35 Lv for all Talents
 - Dedotated Ram (upgraded): Use Storage Chest from anywhere, and +30% Carry Capacity
 - Crystal Custard: +100% Drop Rate and Class Exp
 - Sheepie: All big bubbles in Alchemy count as equipped
@@ -17,7 +17,7 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Ancient Golem (upgraded): 15x Total Damage
 - Samurai Guardian: 3x Villager EXP and +25 Opals
 - Rift Jocund: 2x Kills for Opening Portals and Deathnote
-- Leek Spirit: 3.50x faster Equinox Bar Fill Rate
+- Leek Spirit (upgraded): 5.00x faster Equinox Bar Fill Rate
 - Crystal Capybara: 1.75x Lab EXP and Divinity EXP Gain
 - Biggole Mole: 3d Printer samples grow +1%/day for 100 days
 - Gigafrog: +25% Carry Capacity for all item types
@@ -178,12 +178,12 @@ Rule-changers and account-wide buffs you own. Facts from the save; sources for m
 - Smart Eye: Raises the minimum possible Roll by +1 for each failed Roll, up to +$. This resets back to 0 upon a successful Roll. Also +{% Research EXP Gain.
 
 ## Kill-count talents
-- Archlord of the Pirates (Drop Rate and Class EXP): 22868 kills, value 19.44. Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day
-- King of the Remembered (Printer Output): 3772343 kills, value 24.01. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
-- Wormhole Emperor (Damage): 784595 kills, value 6.22. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
+- Archlord of the Pirates (Drop Rate and Class EXP): 25347 kills, value 19.75. Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day
+- King of the Remembered (Printer Output): 3772343 kills, value 24.17. Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from
+- Wormhole Emperor (Damage): 784595 kills, value 6.27. Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns
 
 ## Family bonuses (top level of each class, account-wide)
-- Journeyman 1035; Maestro 1035; Voidwalker 1035; Warrior 1052; Barbarian 1048; Squire 1052; Blood Berserker 1048; Death Bringer 1048; Divine Knight 1052; Royal Guardian 1052; Archer 1074; Bowman 1052; Hunter 1074; Siege Breaker 1052; Wind Walker 1074; Beast Master 1074; Mage 1043; Wizard 1022; Shaman 1043; Elemental Sorcerer 1022; Bubonic Conjuror 1043; Arcane Cultist 1043
+- Journeyman 1035; Maestro 1035; Voidwalker 1035; Warrior 1053; Barbarian 1053; Squire 1052; Blood Berserker 1053; Death Bringer 1053; Divine Knight 1052; Royal Guardian 1052; Archer 1074; Bowman 1052; Hunter 1074; Siege Breaker 1052; Wind Walker 1074; Beast Master 1074; Mage 1043; Wizard 1022; Shaman 1043; Elemental Sorcerer 1022; Bubonic Conjuror 1043; Arcane Cultist 1043
 
 ## Divinity blessings
 - Snehebatu None; Arctis None; Nobisect None; Harriep None; Goharut None; Omniphau None; Purrmep None; Flutterbis None; Kattlekruk None; Bagur None
