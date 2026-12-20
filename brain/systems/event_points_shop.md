@@ -55,3 +55,19 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T261 queue 96 stages block. Stage tag per row = my read (no creator names event shop stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: current event Giftmas Event 2026, 975 stars to finish; tiers Regular 4/4, Blackmarket 2/4 (120 stars left), Forbidden Aisle 0/4 (855 left, locked by Blackmarket); off-rotation 15 of 61 owned; Smiley Statue (1.30x statues) not owned
+# Off-rotation owned count has no single field, so r2 drives on the Smiley Statue flag (first pick in the GOAL task, my read there)
+# FLAGS for spec review (ladder not changed): r1 names Halloween Event 2026, which ended 12-18, so the rung is stale (Giftmas now, 975 to finish); r2 count stale (14/56, now 15/61), Glimmerwick Candles not in the off-rotation list; r3 tiers 1/3 stale (now 6 of 12 bonuses across 3 tiers)
+stages:
+  - {stage: "Early W6", label: "Finish the current event (stars to finish -> 0)", note: "Ladder r1 (named Halloween 2026)", source: "Toolbox", date: "2026-11-28",
+     drivers: [{name: "Stars to finish current event", data: "account._zack.web.eventShop.starsToFinish", target: 0}]}
+  - {stage: "Late W6", label: "Off-rotation shop: own more; Glimmerwick Candles when offered", note: "Ladder r2", source: "Griffy", date: "2026-07-19",
+     drivers: [{name: "Smiley Statue owned", data: "account._zack.web.eventShop.offRotation[index=19].owned", target: true}]}
+  - {stage: "Early W7", label: "Event tiers 1/3 -> 3/3", note: "Ladder r3", source: "Toolbox", date: "2026-11-28",
+     drivers: [{name: "Regular tier owned", data: "account._zack.web.eventShop.tiers.0.owned", target: 4}, {name: "Blackmarket tier owned", data: "account._zack.web.eventShop.tiers.1.owned", target: 4}, {name: "Forbidden Aisle tier owned", data: "account._zack.web.eventShop.tiers.2.owned", target: 4}]}
+```
+<!-- STAGES:END -->
