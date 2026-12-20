@@ -55,3 +55,19 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T254 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above
+# Save 20261220T1548: book count 201; book level range 168-339 (max = base 125 + Fury Relic 100 + Summoning 68.8 + Salt Lick 20 + Oxygen 10 + Merit 10 + Checkout Takeout 5); checkout time 3,565s; Talent Library (Tower) bonus 1,005%
+# Per-talent rank list (#1-55) comes from AutoReview on the card, no single save path, so r1 drivers are the book level range + book count
+# FLAGS for spec review (ladder not changed): r1 target 328 stale (max book level now 339); r2 passed (Checkout Takeout already in max level, +5); r3 "1362" doesn't match the save (checkout time 3,565s, tower bonus 1,005%), no target set; objective stale (201 books, max 339, min 168; ladder says 58 / 328 / 153)
+stages:
+  - {stage: "Mid W7", label: "Book the card's #1-9 ranked talents to max book level", note: "Ladder r1 (says 328); work single-digit ranks first (Zack 2026-11-21)", source: "AutoReview", date: "2026-11-28",
+     drivers: [{name: "Max book level", data: "account.libraryTimes.bookLvRange.breakdowns[label=Max level].totalValue"}, {name: "Min book level", data: "account.libraryTimes.bookLvRange.breakdowns[label=Min level].totalValue"}, {name: "Book count", data: "account.libraryTimes.bookCount"}]}
+  - {stage: "Early W7", label: "1000 checkouts for Checkout Takeout: +5 max book Lv", note: "Ladder r2; Zack tracks checkouts himself (2026-11-27)", source: "Griffy", date: "2026-07-19",
+     drivers: [{name: "Checkout Takeout max-level bonus", data: "account.libraryTimes.bookLvRange.breakdowns[label=Max level].tree[name=Achievement (Checkout Takeout)].value", target: 5}]}
+  - {stage: "Late W7", label: "Talent Library building up for checkout speed", note: "Ladder r3", source: "Griffy", date: "2026-10-28",
+     drivers: [{name: "Talent Library (Tower) bonus %", data: "account.libraryTimes.breakdown.tree.1.children.2.children[name=Tower Bonus].value"}, {name: "Checkout time (s)", data: "account.libraryTimes.breakdown.totalValue"}]}
+```
+<!-- STAGES:END -->
