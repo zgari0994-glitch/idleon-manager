@@ -598,3 +598,8 @@ model/readynow.py builds plans/readynow.{json,html} from the latest parsed save 
 - 2026-12-20 T259: queue 96 companions stages block. 3 rows: every base pet owned (no count field, no driver), Doot, Rift Slug + Ancient Golem. 3 drivers live from account.companions.list (the parse carries companion data now; GOAL says it doesn't). Flags: r2 + r3 passed; Doot = King Doot is my read; PLAN 7.6 ignore list still names companions. Stage tags my read.
 - 2026-12-20 T259: queue 96 construction_buildings stages block. 3 rows: Talent Library 201, Death Note + Trapper Drone 50, shrines 200 + Voidinator 240. 10 drivers live from account.towers.data. Flags: r1 passed (201); Death Note at its max 51; Trapper Drone 45/50; shrines all 210+ (passed); Voidinator 77/240; objective stale (132). Stage tags my read.
 - 2026-12-20 T259: queue 96 class_kill_talents skipped: GOAL status MERGED into talents, no ladder rows to source a block. Stays a creator gap unless layers.py learns merged pages.
+
+
+## T260 2026-12-20 queue 96 stages block: crystal_spawn_chance (c74bc37)
+- Save 20261220T2226 crystal %: Tastic 9.62, Totle 7.04, Tachio 5.94, Bish 1.18, other 7 at 2.25. Poop card 0 on all; Demon Genie only Tastic 367.5, Tachio 183.75.
+- Flags (ladder not changed): r1 passed for its 3 named chars; Bish is the only one under 1.46 and is not on the list; objective (3 below) stale; GOAL comment naming Totle 4.46% best farmer stale; r2 (~30x drop rate) has no save path, row left without drivers. Driver values are strings from breakdown.totalValue.
