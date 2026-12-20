@@ -9,7 +9,7 @@ Anything missing or empty RAISES DataMissing instead of quietly returning nothin
     D.char('Autistocat')['level']
     D.age_hours                      # how old the game save is
 """
-import gzip, json, time
+import gzip, json, re, time
 from pathlib import Path
 
 import yaml
@@ -41,6 +41,13 @@ class Data:
     def get(self, path, allow_empty=False):
         node = self.raw
         for part in path.split('.'):
+            fm = re.fullmatch(r'(\w+)\[(\w+)=([^\]]+)\]', part)  # list filter, e.g. minigameHighscores[name=hoops]
+            if fm and isinstance(node, dict) and isinstance(node.get(fm[1]), list):
+                hit = [x for x in node[fm[1]] if isinstance(x, dict) and str(x.get(fm[2])) == fm[3]]
+                if not hit:
+                    raise DataMissing(f"{path}: no {fm[1]} entry with {fm[2]}={fm[3]} ({self.stamp})")
+                node = hit[0]
+                continue
             if isinstance(node, dict) and part in node:
                 node = node[part]
             elif isinstance(node, list) and part.isdigit() and int(part) < len(node):

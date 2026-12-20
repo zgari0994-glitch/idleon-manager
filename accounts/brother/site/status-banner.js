@@ -1,6 +1,7 @@
 // Loud failure banner (queue 91, T228, A: Zack T226 "124 and 5", layer 2).
 // Reads status straight from the public repo (not from this deploy), so it still shows when a pull failed before publishing.
 // Red when: the last pull failed, a due optimizer wrote nothing, or the daily optimizer run never landed for today's save.
+// Also red when the pull's data check (snapshots/<save>/check.json) has fails: a mapped system missing from the save (T251 sweep).
 // Daily optimizers run on the first pull of each ET day only (PLAN 5.7), so later pulls reading older results is normal: no banner.
 (function () {
   var RAW = "https://raw.githubusercontent.com/zgari0994-glitch/idleon-manager/main/";
@@ -40,7 +41,13 @@
           if ((Date.now() - pulledAt) / 60000 > GRACE_MIN)
             out.push("Today's optimizer run never landed: results are from save " + rs.snapshot + ", latest save is " + latest.trim() + ".");
         }
-        show(out);
+        if (!latest) { show(out); return; }
+        get("snapshots/" + latest.trim() + "/check.json", true).then(function (c) {
+          if (c.fails && c.fails.length)
+            out.push("Data check on save " + latest.trim() + ": " + c.fails.length + " missing (" +
+              c.fails.slice(0, 3).map(function (f) { return f.split(":")[0]; }).join(", ") + "). Cards may skip those systems.");
+        }).catch(function () { out.push("Data check missing for save " + latest.trim() + "."); })
+          .then(function () { show(out); });
       });
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run); else run();

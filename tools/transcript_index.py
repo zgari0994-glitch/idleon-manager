@@ -34,7 +34,7 @@ def build():
     out = []
     for f in sorted(glob.glob(os.path.join(ROOT, 'sources', 'creators', '*', 'transcripts', '*.txt'))):
         creator = f.split(os.sep)[-3]; stem = os.path.basename(f)[:-4]; date, vid = stem.split('_', 1)
-        head, chunk, start = {}, [], None
+        head, chunk, start, plain = {}, [], None, []
         with open(f, encoding='utf-8', errors='ignore') as fh:
             body = False
             for ln in fh:
@@ -44,13 +44,19 @@ def build():
                     elif ':' in ln: k, v = ln.split(':', 1); head[k.strip()] = v.strip()
                     continue
                 m = LINE.match(ln)
-                if not m: continue
+                if not m:
+                    if ln.strip(): plain.append(ln.strip())  # 'timestamps: none' transcripts (T251 sweep: were dropped)
+                    continue
                 sec = int(m[1]) * 3600 + int(m[2]) * 60 + int(m[3])
                 if start is None: start = sec
                 chunk.append(m[4])
                 if sec - start >= 60:
                     out.append(_mk(creator, date, vid, head.get('title', ''), start, chunk)); chunk, start = [], None
             if chunk: out.append(_mk(creator, date, vid, head.get('title', ''), start or 0, chunk))
+            if start is None and not any(c['v'] == vid for c in out[-1:]) and plain:
+                words = ' '.join(plain).split()  # no timestamps: ~150 words per chunk (about 60s of speech), t = -1
+                for i in range(0, len(words), 150):
+                    out.append(_mk(creator, date, vid, head.get('title', ''), -1, [' '.join(words[i:i + 150])]))
     with gzip.open(IDX, 'wt', encoding='utf-8') as g: json.dump(out, g)
     print(f'indexed {len(out)} chunks from {len(set(c["v"] for c in out))} videos -> {IDX}')
 
@@ -67,7 +73,7 @@ def find(system, creator=None, since=None, words=None, top=15):
     hits.sort(key=lambda c: (pr[c['c']], '\uffff' if c['d'] == 'nodate' else ''.join(chr(255 - ord(ch)) for ch in c['d']), c['t']))
     print(f'{len(hits)} chunks for {system}' + (f' ({creator})' if creator else ''))
     for c in hits[:top]:
-        s = int(c['t']); print(f"\n[{c['c']} {c['d']} {c['v']} {s//3600:02d}:{s%3600//60:02d}:{s%60:02d}] {c['ti'][:60]}\n  {c['x'][:600]}")
+        s = int(c['t']); tt = 'no time' if s < 0 else f"{s//3600:02d}:{s%3600//60:02d}:{s%60:02d}"; print(f"\n[{c['c']} {c['d']} {c['v']} {tt}] {c['ti'][:60]}\n  {c['x'][:600]}")
 
 if __name__ == '__main__':
     a = sys.argv[1:]
