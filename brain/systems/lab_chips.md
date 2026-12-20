@@ -57,3 +57,20 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T254 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above
+# Save 20261220T1548 field check vs playersChips: amount = slotted on players, repoAmount = spare in the repo, totalAmount = owned (both)
+# Owned (slotted): Chocolatey Chip 7 (7); Grounded Motherboard 3 (0), Grounded Processor 4 (1), Conductive Motherboard 5 (0), Silkrode Nanochip 2 (1); Grounded Nanochip 12 (8), Conductive Nanochip 7 (4); repo rotation indexes 8, 5, 2
+# r2: Omega Nanochip + Omega Motherboard on every character (Griffy 2026-04-23); r3: Conductive fine for live gains (Pulse 2026-09-23), Grounded basically useless, only for the extra chip (Pulse 2026-09-03)
+# FLAGS for spec review (ladder not changed): r1 passed (marked done, 7 owned); r2 + r3 counts don't match the save: all four "missing" chips are owned (2-5) with Grounded and Conductive Motherboard 0 slotted, and r3's 10 / 5 match neither owned (12 / 7) nor slotted (8 / 4); objective stale ("4 chip types at 0")
+stages:
+  - {stage: "Late W6", label: "Chocolatey Chip owned (statue/crystal farming)", note: "Ladder r1, marked done", source: "Griffy", date: "2026-11-07",
+     drivers: [{name: "Chocolatey Chip owned", data: "account.lab.chips.9.totalAmount", target: 1}]}
+  - {stage: "Early W7", label: "Missing chips owned: Grounded Motherboard, Grounded Processor, Conductive Motherboard, Silkrode Nanochip", note: "Ladder r2; buy a missing chip the week it enters rotation (Griffy)", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "Grounded Motherboard owned", data: "account.lab.chips.1.totalAmount", target: 1}, {name: "Grounded Motherboard slotted", data: "account.lab.chips.1.amount"}, {name: "Grounded Processor owned", data: "account.lab.chips.3.totalAmount", target: 1}, {name: "Conductive Motherboard owned", data: "account.lab.chips.6.totalAmount", target: 1}, {name: "Conductive Motherboard slotted", data: "account.lab.chips.6.amount"}, {name: "Silkrode Nanochip owned", data: "account.lab.chips.15.totalAmount", target: 1}, {name: "Chip repo rotation (indexes)", data: "account.lab.currentRotation"}]}
+  - {stage: "Mid W7", label: "Grounded Nanochip 10 -> 11, Conductive Nanochip 5 -> 6", note: "Ladder r3; Grounded 10 -> 11 flagged low value in the GOAL audit", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "Grounded Nanochip owned", data: "account.lab.chips.0.totalAmount", target: 11}, {name: "Conductive Nanochip owned", data: "account.lab.chips.5.totalAmount", target: 6}]}
+```
+<!-- STAGES:END -->
