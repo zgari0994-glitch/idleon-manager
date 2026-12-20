@@ -1,7 +1,8 @@
 """Queue 93 (A: Zack 2026-12-19 "add their checks to ours"): ready-to-claim checks, our own code on model/data.py.
 Idea source: sharkebu/idleon-advisor (GPL-3.0), ideas only, no code copied. Missing field = DataMissing -> listed missing.
-Built so far: (b) boosted dungeon runs (Global, W2 Dungeons), (d) Boron particle uses (Global, W2 Alchemy), (e) 20+ h unclaimed AFK (character card).
-TODO in queue 93: (a) crafts, (b) Equinox dungeon dreams, (c) statue stacks, (f) Gilded Stamp, (g) Tome pace."""
+Built so far: (b) boosted dungeon runs (Global, W2 Dungeons), (d) Boron particle uses (Global, W2 Alchemy), (e) 20+ h unclaimed AFK (character card),
+(f) unused Gilded Stamps (Global, W1 Stamps).
+TODO in queue 93: (a) crafts, (b) Equinox dungeon dreams, (c) statue stacks, (g) Tome pace."""
 import data as Dm
 
 AFK_HOURS = 20   # Zack's bar (queue 93 e)
@@ -37,7 +38,42 @@ def build(act, full):
             out.append(act('Global', 'Alchemy', f"Alchemy: {left} particle bubble upgrades left today",
                            'unused ones are lost at the daily reset; ' + _particle_targets(D), 2, 0, 'ready.py', save_utc))
     except (Dm.DataMissing, IndexError, TypeError) as e: missing.append(f"ready particles: {e}")
+    try:                                               # (f) Gilded Stamps banked: Toolbox OPT.gildedStamps = accountOptions[154]
+        g = D.get('account.accountOptions')[154]
+        if g:
+            out.append(act('Global', 'Stamps', f"Stamps: {g} Gilded Stamp{'s' if g > 1 else ''} unused",
+                           _gilded_target(D), 2, 0, 'ready.py', save_utc))
+    except (Dm.DataMissing, IndexError, TypeError) as e: missing.append(f"ready gilded: {e}")
     return out, missing
+
+
+def _gilded_target(D):
+    """(f) A Gilded Stamp cuts one max-level raise's material cost 95% (Toolbox getMaterialCost x0.05).
+    Target (my read of "costliest material"): a stamp at max level whose +1 moves a stat 0.1%+ in the upgrade engine,
+    picked by the biggest share of owned material the raise eats (the raise furthest from payable without it)."""
+    import json, pathlib, brain
+    f = pathlib.Path(__file__).resolve().parent.parent / 'results' / 'corgan' / 'upgrades.json'
+    u = json.load(open(f)); s = u['systems']['stamps']
+    rows = {r['key']: r for r in s.get('rows') or []}
+    best = {}
+    for ch in s.get('characters') or []:
+        for st in ch.get('stats') or []:
+            for x in brain._ranked_lists(st):
+                g = x.get('gain_pct') or 0
+                if g >= brain.MIN_GAIN and g > best.get(x['key'], (0,))[0]:
+                    best[x['key']] = (g, brain.STAT.get(st['stat'], st['stat']), brain.FULL.get(ch.get('name'), ch.get('name')))
+    live = {t['rawName']: t for tree in D.get('account.stamps').values() for t in tree}
+    cands = []
+    for k, (g, lab, who) in best.items():
+        m = (rows.get(k) or {}).get('max_raise_first'); t = live.get(k) or {}
+        if not m or t.get('level', 0) < t.get('maxLevel', 1): continue     # only stamps still at max on this save
+        cost = t.get('materialCost') or m.get('material_cost') or 0; own = m.get('owned') or 0
+        if cost > 0: cands.append((cost / max(own, 1), k, g, lab, who, m.get('material'), cost, own))
+    if not cands: return 'no max-level stamp raise moves a stat 0.1%+; keep it for the next raise that does'
+    _, k, g, lab, who, mat, cost, own = max(cands)
+    age = '' if u.get('snapshot') == D.stamp else f" (stamp ranking from save {u.get('snapshot')})"
+    return (f"use it on the {rows[k]['name']} max raise: 95% off cuts {brain.short(cost)} {mat} to ~{brain.short(cost * 0.05)} "
+            f"(you have {brain.short(own)}); +1 level = {brain.pct(g)} {lab} on {who}{age}")
 
 
 def _particle_targets(D):
