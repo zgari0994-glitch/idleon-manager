@@ -1024,6 +1024,11 @@ def build():
         acts, m3 = brain_spec.build(acts, act, FULL); missing += m3
     except Exception as e:
         missing.append(f"ERROR spec lines: {e}")
+    try:                                              # queue 93: ready-to-claim checks (model/ready.py)
+        import ready
+        a4, m4 = ready.build(act, FULL); acts += a4; missing += m4
+    except Exception as e:
+        missing.append(f"ERROR ready: {e}")
     links, how, lev = graph(), howto(), open_levers()
     ch_info = chain(top, links, how, lev)
     inh = inherited(need, links)

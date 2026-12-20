@@ -41,6 +41,7 @@ Not read yet (adapters to build): statengine (on demand), cooking yellow points 
     - Cooking mastery: set Salty 8 to 5, Sweet 1 to 5 (corgan optimal points: 1.57K to 4.35K mastery/hr (+177%))
 - T2 Atom Collider: level Aluminium - Stamp Supercharger (#12) 9 -> 10 (+1.35% Laboratory EXP on Tastic, +0.31% Laboratory efficiency on Tacular, +0.19% Cooking efficiency on Naut, costs 18.7M particles, you have 8.21B) [save 6.3h older]
 - T2 Clamworks: buy Multi-Scalping (12.3K), Encystation Up (48.4M) (corgan rank on Tastic (best pearls/hr): Multi-Scalping +1% pearls/kill, Encystation Up +7% pearls/kill; 93.9M pearls owned) [save 6.3h older]
+- T2 Dungeons: 204 boosted runs unused (boosted runs are banked; spend them on dungeon runs for credits/flurbos)
 - T2 Farming: spend 356 land rank points (Soil EXP Boost +148, Soil EXP Superboost +122, Soil EXP Megaboost +86) (corgan rankXp: +47.2% rank XP) [save 6.3h older]
 - T2 Fountain: buy Water Bender to 11 (corgan 24h sim, 1 affordable now; bronze 296 -> 391/hr over the day) [save 6.3h older]
 - T2 Jar: 2 things to do () [save 6.3h older]
@@ -347,6 +348,7 @@ Not read yet (adapters to build): statengine (on demand), cooking yellow points 
 - Park AFK: W7 Balloon Bay, good until Balloonfish is eclipsed, about 580 days (334K credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Tachio
+- T1 Claim AFK gains first: 31h unclaimed (over the 20h bar; on fighting at Noble Clam)
 - T2 Super Talents: you have 3 points to spend (unspent on the save)
 - T3 Lab: Tachio needs time in the lab (Lab 61, gets souped up at 75)
 - T3 Lab: swap Conductive Processor for Poker Chip (+14.3% damage while fighting, nothing that counts drops; spare chip from the Repository) [save 6.3h older]

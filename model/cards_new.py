@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 WORLD_ORDER = ['W1', 'W2', 'W3', 'W4', 'W5', 'W6', 'W7', 'Account-wide']
 GLOBAL_WORLD = {
     'Stamps': 'W1', 'Anvil': 'W1', 'Forge': 'W1', 'Bribes': 'W1', 'Post Office': 'W1', 'Statues': 'W1',
-    'Islands': 'W2', 'Bubbles': 'W2', 'Vials': 'W2', 'Arcade': 'W2', 'Killroy': 'W2', 'Sigils': 'W2', 'Alchemy': 'W2',
+    'Islands': 'W2', 'Bubbles': 'W2', 'Vials': 'W2', 'Arcade': 'W2', 'Killroy': 'W2', 'Sigils': 'W2', 'Alchemy': 'W2', 'Dungeons': 'W2',
     'Refinery': 'W3', 'Equinox': 'W3', 'Atom Collider': 'W3', 'Cogs': 'W3', 'Death Note': 'W3', 'Armor Smithy': 'W3',
     'Salt Lick': 'W3', 'Printer': 'W3', 'Prayers': 'W3', 'Worship': 'W3', 'Traps': 'W3', 'Hat Rack': 'W3',
     'Cooking': 'W4', 'Rift': 'W4', 'Tome': 'W4', 'Breeding': 'W4', 'Lab': 'W4', 'Cape Vine': 'W4',

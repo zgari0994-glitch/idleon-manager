@@ -4,9 +4,9 @@ Main goal: Spelunking: lore boss 7/10 in cave 7 (boss at depth 70; cave 7 not en
 Next needs: Compass 42, Sigils 41, The Grimoire 32
 Timers: Defecaus up; Baba up
 
-## Global (28 to do, any character)
+## Global (29 to do, any character)
 - **W1** (1): Stamps: 8 things to do
-- **W2** (1): Islands: claim Crystal Island
+- **W2** (2): Islands: claim Crystal Island | Dungeons: 204 boosted runs unused
 - **W3** (6): Refinery: what to do with each salt | Equinox: bar is full, spend it | Atom Collider: level Aluminium - Stamp Supercharger 9 -> 10 | Death Note: 5 of 13 eclipses left, quickest first | Armor Smithy: finish the Prehistoric set | Cogs: rearrange the board for construction EXP (33 moves)
 - **W4** (3): Cooking: 3 things to do | Rift 67: DEFEAT ALL MOBS BEFORE THEY RESPAWN ON 3 CHARACTERS | Tome: 40,549 points, 7,419 to the next bracket
 - **W5** (4): Fountain: buy Water Bender to 11 | Jar: 2 things to do | The Hole: next 10 opals go to Conjuror | Gaming: bits and palette plan
@@ -25,4 +25,4 @@ Timers: Defecaus up; Baba up
 - Matic (7 to do): Refinery: use Refinery Throttle | Super Talents: you have 2 points to spend | Library: top 5 books || Park AFK: W7 Balloon Bay
 - Naut (6 to do): Super Talents: you have 1 point to spend | Library: top 5 books | Retool 6x Golden Obol of Triple Sixes || Park AFK: W7 Balloon Bay
 - Topher (6 to do): Super Talents: you have 3 points to spend | Library: top 5 books | Retool 6x Golden Obol of Triple Sixes || Park AFK: W7 Balloon Bay
-- Tachio (4 to do): Super Talents: you have 3 points to spend | Lab: Tachio needs time in the lab | Lab: swap Conductive Processor for Poker Chip || Park AFK: W7 Balloon Bay
+- Tachio (5 to do): Claim AFK gains first: 31h unclaimed | Super Talents: you have 3 points to spend | Lab: Tachio needs time in the lab || Park AFK: W7 Balloon Bay
