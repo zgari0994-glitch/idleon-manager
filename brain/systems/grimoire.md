@@ -40,6 +40,20 @@ tasks:
 ```
 <!-- GOAL:END -->
 
+<!-- STAGES:START -->
+```yaml
+# T247 queue 96 stages block. Stage tag per row = my read (creators named no AutoReview stage); rows from the approved GOAL ladder above + KB section 28
+# Ladder totals 3,150 / 4,100 / 4,600 are long passed (7,136 total on 20261220T1548); Grey Tome Book 90 (AutoReview 11-28) still open at 81
+stages:
+  - {stage: "Early W6", label: "Account-wide skulls", note: "Total levels unlock the all-character skulls: Experience 1,475, Damage 3,750, Talent 4,600 (max 30), Droprate 5,600", source: "KB 28 (Toolbox game data)", date: "2026-11-13",
+     drivers: [{name: "Total Grimoire levels", data: "account.grimoire.totalUpgradeLevels"}, {name: "Skull of Major Talent level", data: "account.grimoire.upgrades.39.level", target: 30}]}
+  - {stage: "Mid W6", label: "Damage + accuracy", note: "Damage and accuracy first so AFK Info hits the target map", source: "Griffy", date: "2026-10-16",
+     drivers: [{name: "Wraith Damage level", data: "account.grimoire.upgrades.0.level"}, {name: "Wraith Accuracy level", data: "account.grimoire.upgrades.1.level"}, {name: "Skull of Major Damage level", data: "account.grimoire.upgrades.35.level"}]}
+  - {stage: "Late W6", label: "Grey Tome Book + next unlock", note: "Grey Tome Book 50 -> 90; buy cheap levels anywhere to reach the next unlock sooner (bones are the bottleneck)", source: "AutoReview 2026-11-28; Discord 2025-03-08 (older)", date: "2026-11-28",
+     drivers: [{name: "Grey Tome Book level", data: "account.grimoire.upgrades.17.level", target: 90}, {name: "Next unlock at total levels", data: "account.grimoire.nextUnlock.unlockLevel"}]}
+```
+<!-- STAGES:END -->
+
 ## How it works (mechanics, multipliers, formulas; cite source)
 
 ## Links

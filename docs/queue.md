@@ -4,10 +4,9 @@ Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules;
 
 ## Last handoff
 
-Thread 246, 2026-12-20.
-- Run check: runner cogs 15:54 + zack-pull 15:51 both green.
-- Queue 96 stages blocks: alchemy_bubbles DONE (2 of 107 pages now: compass, alchemy_bubbles). Rows from its approved GOAL ladder (Griffy 10-04, 11-07, 09-21); stage tags my read. All 5 drivers read live on 20261220T1548 (bubble levels to 100: 12923, Kill per Kill 109, Mr Massacre 109, Warriors Rule 2328, Stronk Tools 1332). Targets null: the ladder's 950 / 630 (my read, 11-27) are long passed, and its "155 of 160 unlocked" doesn't match the save (140 bubbles in bubblesFlat, all levelled). Flag for spec review, not changed.
-- NEXT TODO: queue 96 stages blocks, next most-behind: grimoire, death_note, stamps, achievements (then live layers.json order). Same method: GOAL ladder first, then IdleOn-Knowledge-Base.md + newer transcript Docs (project_search, one section), never invent; drivers = model/data.py D.get dotted paths (numeric list indexes work).
+Thread 247, 2026-12-20.
+- Queue 96 stages blocks: grimoire DONE (3 of 107 pages: compass, alchemy_bubbles, grimoire). Rows from its approved GOAL ladder (AutoReview 11-28, Griffy 10-16) + KB 28 (Toolbox data 11-13) + Discord 03-08 (older); stage tags my read. All 7 drivers live on 20261220T1548 (total 7,136; Skull of Major Talent 30/30; Wraith Damage 212, Accuracy 439; Skull of Major Damage 352; Grey Tome Book 81/90; next unlock at 7,200). Ladder totals 3,150/4,100/4,600 long passed: flag for spec review, not changed.
+- NEXT TODO: queue 96 stages blocks, next most-behind: death_note, stamps, achievements (then live layers.json order). Same method: GOAL ladder first, then IdleOn-Knowledge-Base.md + newer transcript Docs (project_search, one section), never invent; drivers = model/data.py D.get dotted paths (numeric list indexes work; driver target: allowed when sourced).
 
 ## Rules  [LOCKED 2026-12-05, Zack, Thread 41: "Go", "I don't want to pick, I want this list to be done faster"]
 One numbered list, each item DONE or TODO. Every thread takes the first TODO, works it to DONE, marks it DONE here (one line + commits; detail goes to decisions.md), and moves to the next TODO in the same thread while calls allow. Handoff never offers options, it only names the next TODO. New bugs get added as queue items (placed by what they block), never as "your call" notes. Queue items are pre-approved: no asking first (PLAN 2.10 exception). Still ask Zack only when an item needs a real design decision from him; then quote the exact text, and work the next TODO while waiting. Things only Zack can do in game are not queue items (Zack-only list below). Update this file with in-place edits, never a full rewrite.

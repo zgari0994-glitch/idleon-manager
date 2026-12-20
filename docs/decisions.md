@@ -524,3 +524,5 @@ model/cards96.py (spec-96 'Daily cards'): per character in creation order, then 
 model/readynow.py builds plans/readynow.{json,html} from the latest parsed save (Toolbox alerts + account fields): wasted-now list (longest full first, counts next), then every timer soonest first, save time at top, link per line to its system page when one exists, guarded sources with DataMissing lines (exotic market, weekly reset clock not in save). Ignore list respected (guild, companions, owl). Wired after cards96 in zack-pull + zack-rescore; site_build copies it; cards96 header links it.
 
 - 2026-12-20 T245 (queue 96): stages block format set on brain/systems/compass.md (Griffy 2026-11-07 ladder, 3 rows, 6 data.py drivers, stage tags my read). layers.py reads it: compass creator_gap False. 106 systems left, most-behind first.
+
+- 2026-12-20 T247: queue 96 grimoire stages block (brain/systems/grimoire.md). 3 rows: account-wide skulls (KB 28), damage + accuracy (Griffy 10-16), Grey Tome Book 90 + next unlock (AutoReview 11-28; Discord 03-08). 7 drivers read live on 20261220T1548. Stage tags my read.

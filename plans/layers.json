@@ -2,7 +2,7 @@
  "snapshot": "20261220T1548",
  "account_stage": "Late W7",
  "n": 107,
- "creator_gaps": 107,
+ "creator_gaps": 104,
  "unmatched_action_systems": {},
  "systems": [
   {
@@ -27,12 +27,96 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Mid W6",
+     "label": "Dust first",
+     "note": "Buy dust-gain upgrades before pushing further (Elemental path to 24)",
+     "source": "Griffy",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Compass levels bought",
+       "data": "account.compass.totalUpgradeLevels"
+      },
+      {
+       "name": "Dust collected all time",
+       "data": "account.compass.totalDustsCollected"
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Damage + accuracy",
+     "note": "Push damage and accuracy to reach Walking Sticks; hold the 62K-cost upgrade",
+     "source": "Griffy",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Abominations killed",
+       "data": "account.compass.totalKilledAbominations"
+      },
+      {
+       "name": "Medallions found",
+       "data": "account.compass.totalAcquiredMedallions"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Moons -> Exalted Stamp",
+     "note": "Moons feed another Exalted Stamp buy for the Crystalline Stamp",
+     "source": "Griffy",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Exalted Stamps used",
+       "data": "account.compass.usedExaltedStamps"
+      },
+      {
+       "name": "Exalted Stamps left",
+       "data": "account.compass.remainingExaltedStamps"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Compass levels bought",
+     "now": 8615,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Dust collected all time",
+     "now": 338770954081,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Abominations killed",
+     "now": 25,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Medallions found",
+     "now": 54,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Exalted Stamps used",
+     "now": 8,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Exalted Stamps left",
+     "now": 0,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Tacular",
@@ -96,12 +180,86 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W6",
+     "label": "Unlock every bubble",
+     "note": "All bubbles unlocked, W8 colors 5/5 each",
+     "source": "Griffy",
+     "date": "2026-10-04",
+     "drivers": [
+      {
+       "name": "Bubble levels up to 100 (all cauldrons)",
+       "data": "account.alchemy.totalBubbleLevelsTill100"
+      }
+     ]
+    },
+    {
+     "stage": "Early W6",
+     "label": "Kill bubbles before the W6 push",
+     "note": "Kill per Kill + Mr Massacre before pushing W6",
+     "source": "Griffy",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Kill per Kill level",
+       "data": "account.alchemy.bubbles.quicc.18.level"
+      },
+      {
+       "name": "Mr Massacre level",
+       "data": "account.alchemy.bubbles.kazam.15.level"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W6",
+     "label": "Big multi-resource bubbles",
+     "note": "Warriors Rule drives print output (2.5x orange bubbles on warriors); Stronk Tools beside it",
+     "source": "Griffy 2026-09-21; Nocturne 2023-08-28 (older)",
+     "date": "2026-09-21",
+     "drivers": [
+      {
+       "name": "Warriors Rule level",
+       "data": "account.alchemy.bubbles.power.1.level"
+      },
+      {
+       "name": "Stronk Tools level",
+       "data": "account.alchemy.bubbles.power.7.level"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Bubble levels up to 100 (all cauldrons)",
+     "now": 12923,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Kill per Kill level",
+     "now": 109,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Mr Massacre level",
+     "now": 109,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Warriors Rule level",
+     "now": 2328,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Stronk Tools level",
+     "now": 1332,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Global",
@@ -135,12 +293,108 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W6",
+     "label": "Account-wide skulls",
+     "note": "Total levels unlock the all-character skulls: Experience 1,475, Damage 3,750, Talent 4,600 (max 30), Droprate 5,600",
+     "source": "KB 28 (Toolbox game data)",
+     "date": "2026-11-13",
+     "drivers": [
+      {
+       "name": "Total Grimoire levels",
+       "data": "account.grimoire.totalUpgradeLevels"
+      },
+      {
+       "name": "Skull of Major Talent level",
+       "data": "account.grimoire.upgrades.39.level",
+       "target": 30
+      }
+     ]
+    },
+    {
+     "stage": "Mid W6",
+     "label": "Damage + accuracy",
+     "note": "Damage and accuracy first so AFK Info hits the target map",
+     "source": "Griffy",
+     "date": "2026-10-16",
+     "drivers": [
+      {
+       "name": "Wraith Damage level",
+       "data": "account.grimoire.upgrades.0.level"
+      },
+      {
+       "name": "Wraith Accuracy level",
+       "data": "account.grimoire.upgrades.1.level"
+      },
+      {
+       "name": "Skull of Major Damage level",
+       "data": "account.grimoire.upgrades.35.level"
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Grey Tome Book + next unlock",
+     "note": "Grey Tome Book 50 -> 90; buy cheap levels anywhere to reach the next unlock sooner (bones are the bottleneck)",
+     "source": "AutoReview 2026-11-28; Discord 2025-03-08 (older)",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Grey Tome Book level",
+       "data": "account.grimoire.upgrades.17.level",
+       "target": 90
+      },
+      {
+       "name": "Next unlock at total levels",
+       "data": "account.grimoire.nextUnlock.unlockLevel"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Total Grimoire levels",
+     "now": 7136,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Skull of Major Talent level",
+     "now": 30,
+     "target": 30,
+     "note": null
+    },
+    {
+     "driver": "Wraith Damage level",
+     "now": 212,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Wraith Accuracy level",
+     "now": 439,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Skull of Major Damage level",
+     "now": 352,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Grey Tome Book level",
+     "now": 81,
+     "target": 90,
+     "note": null
+    },
+    {
+     "driver": "Next unlock at total levels",
+     "now": 7200,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Zemo",
