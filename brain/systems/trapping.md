@@ -56,3 +56,20 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T252 queue 96 stages block. Stage tag per row = my read (no creator named stages); rows from the approved GOAL ladder above, then guidance claims
+# Save 20261220T1548: 10 of 11 chars run box 6 (Royal, per Toolbox traps.ts via model/trapplan.py) on Tuttle (Tachio on Froge); Totle runs box 3 with quantity 0 = EXP-only traps. Critter counts = storage chest only
+# FLAGS for spec review (ladder not changed): r1 "Nature traps on all 11" does not match the save (Royal on 10; the save does not show which box number Nature traps are); r2 passed (377.7K bunnies vs 150K); objective rung 1 now = null
+stages:
+  - {stage: "Early W6", label: "Nature traps on every character", note: "Ladder r1: every character equipped with their own Nature traps; trap box type read per character", source: "Griffy 2026-09-27 GgGwaPlW90M 00:43:34", date: "2026-09-27",
+     drivers: [{name: "Tacular trap box type", data: "account.traps.5.0.trapType"}, {name: "Totle trap box type", data: "account.traps.6.0.trapType"}, {name: "Tachio trap box type", data: "account.traps.10.0.trapType"}]}
+  - {stage: "Mid W7", label: "150K bunnies, then Dung Beetles", note: "Ladder r2: stock 150,000 bunnies (Lustre weapons, Lord of the Hunt) before switching traps to Dung Beetles", source: "Griffy 2026-11-07 __0_dvPFI_E 00:56:34", date: "2026-11-07",
+     drivers: [{name: "Bunnies in storage", data: "account.storage.list[rawName=Critter7].amount", target: 150000}, {name: "Dung Beetles in storage", data: "account.storage.list[rawName=Critter8].amount"}]}
+  - {stage: "Mid W7", label: "Penguins for Anvil Tab 4", note: "Ladder r3: Penguins feed Anvil Tab 4 and two more gear pieces (no count given)", source: "Griffy 2026-09-27 GgGwaPlW90M 00:45:56", date: "2026-09-27",
+     drivers: [{name: "Penguins in storage", data: "account.storage.list[rawName=Critter6].amount"}]}
+  - {stage: "Late W7", label: "Meaty Traps", note: "Meaty Traps need Jade Scarabs and 1,000 salts each (salt name unclear in the captions); count per trap not given", source: "Griffy 2026-11-07 __0_dvPFI_E 00:56:52", date: "2026-11-07",
+     drivers: [{name: "Jade Scarabs in storage", data: "account.storage.list[rawName=Critter8A].amount"}]}
+```
+<!-- STAGES:END -->
