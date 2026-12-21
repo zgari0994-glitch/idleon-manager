@@ -3,6 +3,15 @@
 Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
+Sweep T268, 2026-12-21 (A: Zack "Continue sweep"). Read-only pass, nothing changed in code. Save 20261220T2226 (no pull since).
+- Runs: manager pull/rescore/brother and runner cogs all green back to 12-19 (last fail runner 12-18, already handled).
+- New since T262, run locally on the latest save: layers -> parks -> cards96 -> readynow all exit 0. Parks: 10 of 11 on W7 Death Note mobs, Tachio on chain park, as T266 described. Crafts lines show nothing yet: results/corgan/crafts.json gets written on the first pull of an ET day, none since T265 (expected, not broken).
+- Data check: 109 OK, 1 not in parser (world_bosses, known). readynow DataMissing: mini bosses, exotic market, weekly reset clock (no save path, known).
+- "Unread" files: 27 model/*.json (batchc/syscheck2 dumps) have no file reader, but their modules export build/card_lines and are loaded in memory, so not broken (my read: the JSON dumps are debug output only). plans/talents_<save>.json read by growth.py/syscheck2.py by glob, pruned by tools/prune.py.
+- Flag for Zack (design, not a bug): Global card on cards96 = 88 moves on this save; he called the global list overwhelming in the spec review.
+- PLAN.md stat engine status line patched to the T265 "Daily pass" rule (gear crafts daily, rest on demand).
+- NEXT TODO unchanged: queue 96 leftovers; check the next daily run writes results/corgan/crafts.json.
+
 Thread 267, 2026-12-21 (A: Zack "Start queue 94"). Runs green at start (runner cogs 22:33, zack-pull 22:30, rescore 22:36). Save 20261220T2226.
 - Queue 94 DONE: Tesseract was missing from both the priority list and the most-behind list because AutoReview writes 'rated section' (singular) for a one-section stage. Regex fix in model/priority.py + model/layers.py. Tesseract now #2 need (51, behind the Spelunking gate 54) and #5 most behind. No weight changed; gate-vs-stage weight question is with Zack (detail in queue 94 + decisions T267).
 - NEXT TODO: queue 96 leftovers (ladder flags wait on Zack's spec review). Check the next daily run wrote results/corgan/crafts.json and the craft lines show. After a fresh clone run tools/data_mount.sh first.
