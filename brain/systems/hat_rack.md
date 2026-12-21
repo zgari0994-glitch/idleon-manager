@@ -61,3 +61,20 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T262 queue 96 stages block. Stage tag per row = my read (no creator names hat rack stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: 45 hats, multi 1.55x (hats 45%, Event shop 10%, Wild Boar 0, Minehead 0, Sushi 0)
+# FLAGS for spec review (ladder not changed): r1 passed (45 of 41); objective stale (1.51x, now 1.55x); r4 Sneaking hats have no save path
+stages:
+  - {stage: "Late W6", label: "41 hats + Event shop 10%", note: "Ladder r1", source: "Toolbox (parser)", date: "2026-11-28",
+     drivers: [{name: "Hats on rack", data: "account.hatRack.totalHats", target: 41}, {name: "Event shop %", data: "account.hatRack.bonusMultiBreakdown.tree.0.children[name=Event shop].value", target: 10}]}
+  - {stage: "Early W7", label: "Wild Boar companion +15%", note: "Ladder r2", source: "Griffy", date: "2026-07-19",
+     drivers: [{name: "Wild Boar %", data: "account.hatRack.bonusMultiBreakdown.tree.0.children[name=Wild Boar (Companion)].value", target: 15}, {name: "Hat multi", data: "account.hatRack.bonusMulti"}]}
+  - {stage: "Mid W7", label: "Minehead + Sushi Station multi", note: "Ladder r3", source: "Toolbox (parser)", date: "2026-11-28",
+     drivers: [{name: "Minehead %", data: "account.hatRack.bonusMultiBreakdown.tree.0.children[name=Minehead].value"}, {name: "Sushi Station %", data: "account.hatRack.bonusMultiBreakdown.tree.0.children[name=Sushi Station].value"}]}
+  - {stage: "Late W7", label: "Sneaking hats", note: "Ladder r4: once Sneaking is further along", source: "Griffy", date: "2026-09-21",
+     drivers: [{name: "Sneaking hats on rack"}]}
+```
+<!-- STAGES:END -->
