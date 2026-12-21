@@ -55,3 +55,16 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T262 queue 96 stages block. Stage tag per row = my read (no creator names lab stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: lab.connectedPlayers lists 11 players; Zemo range 5062
+# FLAGS for spec review (ladder not changed): r1 looks passed (11 listed, objective says 8); the parser list may be every uploaded player, not only connected ones, so in-game check; r1 is my_read in the ladder; driver reads the 11th entry's name as a stand-in for the count
+stages:
+  - {stage: "Late W6", label: "Connected players 8 -> 11", note: "Ladder r1", source: "my read (approved ladder, Toolbox counts)", date: "2026-11-27",
+     drivers: [{name: "11th connected player", data: "account.lab.connectedPlayers.10.name"}]}
+  - {stage: "Early W7", label: "More line width: summoning range, Wild Boar", note: "Ladder r2", source: "Griffy", date: "2026-11-07",
+     drivers: [{name: "Zemo lab range", data: "account.lab.connectedPlayers[name=Autiszemo].lineWidth"}, {name: "Cat lab range", data: "account.lab.connectedPlayers[name=Autistocat].lineWidth"}]}
+```
+<!-- STAGES:END -->
