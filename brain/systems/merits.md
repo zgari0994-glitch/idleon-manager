@@ -58,3 +58,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T262 queue 96 stages block. Stage tag per row = my read (no creator names merit stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: W5 Tab 4 TP 20/20, W6 Tab 5 TP 18/20, Emperor recipe 4/4; still open elsewhere: W3 miniboss star talents 0/5, Nautilus Shoes recipe 0/4
+# FLAGS for spec review (ladder not changed): r1 passed (20/20); r2 start stale (8, now 18); r3 "Emperor 4 -> 9" doesn't match the save (Emperor max is 4, already maxed; 9 is Kattle's max); goal "61/64" stale
+stages:
+  - {stage: "Late W6", label: "W5 Tab 4 Talent Points 20/20", note: "Ladder r1", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "Tab 4 TP merit", data: "account.meritsDescriptions.4.0.level", target: 20}]}
+  - {stage: "Early W7", label: "W6 Tab 5 Talent Points to 20", note: "Ladder r2", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "Tab 5 TP merit", data: "account.meritsDescriptions.5.0.level", target: 20}]}
+  - {stage: "Early W7", label: "W6 Emperor Recipes", note: "Ladder r3", source: "Toolbox", date: "2026-11-27",
+     drivers: [{name: "Emperor recipe merit", data: "account.meritsDescriptions.5.5.level"}]}
+```
+<!-- STAGES:END -->
