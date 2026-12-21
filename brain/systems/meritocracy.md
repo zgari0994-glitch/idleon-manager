@@ -87,3 +87,16 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T262 queue 96 stages block. Stage tag per row = my read (no creator names meritocracy stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: meritocracy multi 1.75x (Pufferblob 50%, Legend Talent 20%, Clam Work 5%, Demonflesh 0, Poppy multiplier 1); this week's selected option = index 12 Feather/Fish rate (selected, not active yet)
+# FLAGS for spec review (ladder not changed): objective stale ("1.00x", now 1.75x); r2 says Puffer Blob +25% (Pulse 2026-08-29) but the save reads 50% (matches older Griffy); r1 is a process step (pros/cons, never a vote pick)
+stages:
+  - {stage: "Early W7", label: "Weekly vote read and weighed", note: "Ladder r1: pros/cons only (Zack 2026-11-21)", source: "Zack", date: "2026-11-21",
+     drivers: [{name: "Selected option index", data: "account.voteBallot.selectedMeritocracyBonus.index"}, {name: "Selected option active", data: "account.voteBallot.selectedMeritocracyBonus.active"}]}
+  - {stage: "Mid W7", label: "Raise the multi: Poppy, Puffer Blob, Demon Blob map", note: "Ladder r2", source: "Griffy + Pulse", date: "2026-08-29",
+     drivers: [{name: "Meritocracy multi", data: "account.voteBallot.meritocracyMult"}, {name: "Poppy", data: "account.voteBallot.meritocracyMultBreakdown.tree[name=Poppy Companion].value"}, {name: "Pufferblob %", data: "account.voteBallot.meritocracyMultBreakdown.tree.2.children[name=Companion (Pufferblob)].value"}, {name: "Demonflesh %", data: "account.voteBallot.meritocracyMultBreakdown.tree.2.children[name=Demonflesh].value"}]}
+```
+<!-- STAGES:END -->
