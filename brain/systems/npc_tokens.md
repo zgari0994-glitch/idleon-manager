@@ -53,3 +53,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T262 queue 96 stages block. Stage tag per row = my read (no creator names quest stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: Bellows 3 and 4 done on all 11; Djonnut 2 and 3 done on 10, not started on Topher (-1)
+# FLAGS for spec review (ladder not changed): r1 passed (Bellows 3 on all 11); GOAL gap note stale (Bellows 4 now done on Cat, Bish, Matic); r3 (Follower stamps) has no save path
+stages:
+  - {stage: "Late W6", label: "Bellows quest 3 for daily Chizoar keys", note: "Ladder r1", source: "Griffy", date: "2026-11-07",
+     drivers: [{name: "Cat Bellows 3", data: "characters[name=Autistocat].questComplete.Bellows3", target: 1}, {name: "Matic Bellows 3", data: "characters[name=Autistomatic].questComplete.Bellows3", target: 1}]}
+  - {stage: "Late W6", label: "Djonnut quest 2 (AFK Moonmen, ghosts to inventory)", note: "Ladder r2", source: "Griffy", date: "2026-11-07",
+     drivers: [{name: "Topher Djonnut 2", data: "characters[name=Autistopher].questComplete.Djonnut2", target: 1}]}
+  - {stage: "Early W7", label: "Seven-figure Follower for Golden Apple + Steve Sword stamps", note: "Ladder r3", source: "Griffy", date: "2026-11-07",
+     drivers: [{name: "Follower quest"}]}
+```
+<!-- STAGES:END -->
