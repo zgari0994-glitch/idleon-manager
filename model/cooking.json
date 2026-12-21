@@ -1,79 +1,91 @@
 {
- "snapshot": "20261221T0025",
- "cap": 150,
+ "snapshot": "20261204T2102",
+ "cap": 120,
  "cap_parts": {},
  "cap_missing": [],
  "meals_open": [
   {
-   "name": "Giga Chip",
-   "lv": 94,
-   "bonus": "+{% Research EXP",
-   "next_h": null,
-   "next": null,
-   "ladles": null,
-   "short": 2.2634194819090227e+76,
-   "work": 2.263419481909023e+140,
-   "cost": 2.3444119585639682e+76,
-   "walled": false
-  },
-  {
    "name": "Tasty Treat",
-   "lv": 96,
+   "lv": 72,
    "bonus": "+{% Polymer Refinery Spd",
    "next_h": null,
    "next": null,
    "ladles": null,
-   "short": 2.857476039707686e+78,
-   "work": 2.857476039707686e+139,
-   "cost": 4.272051212309026e+78,
+   "short": 5.363610093884332e+52,
+   "work": 5.363610093884332e+113,
+   "cost": 5.363610850225458e+52,
+   "walled": false
+  },
+  {
+   "name": "Giga Chip",
+   "lv": 72,
+   "bonus": "+{% Research EXP",
+   "next_h": null,
+   "next": null,
+   "ladles": null,
+   "short": 5.363610849318028e+52,
+   "work": 5.3636108493180286e+116,
+   "cost": 5.363610850225458e+52,
    "walled": false
   },
   {
    "name": "Divorce Cake",
-   "lv": 97,
+   "lv": 73,
    "bonus": "+{% Mine Currency gain",
    "next_h": null,
    "next": null,
    "ladles": null,
-   "short": 5.8523852397223856e+79,
-   "work": 5.852385239722385e+145,
-   "cost": 5.852387708298037e+79,
-   "walled": false
-  },
-  {
-   "name": "Singing Seed",
-   "lv": 98,
-   "bonus": "+{% Amber from Spelunking",
-   "next_h": null,
-   "next": null,
-   "ladles": null,
-   "short": 5.90046426096049e+80,
-   "work": 5.90046426096049e+139,
-   "cost": 8.09542809442604e+80,
+   "short": 5.6378305773481015e+53,
+   "work": 5.6378305773481015e+119,
+   "cost": 5.637830577350922e+53,
    "walled": false
   },
   {
    "name": "Cookies",
-   "lv": 103,
+   "lv": 77,
    "bonus": "+{% Spelunking POW",
    "next_h": null,
    "next": null,
    "ladles": null,
-   "short": 4.711099447419172e+86,
-   "work": 4.187602076821954e+140,
-   "cost": 4.726904442098692e+86,
+   "short": 7.266128729422928e+57,
+   "work": 6.458716505009453e+111,
+   "cost": 7.786660818823786e+57,
+   "walled": false
+  },
+  {
+   "name": "Singing Seed",
+   "lv": 86,
+   "bonus": "+{% Amber from Spelunking",
+   "next_h": null,
+   "next": null,
+   "ladles": null,
+   "short": 3.1016911407611176e+66,
+   "work": 3.1016911407611173e+125,
+   "cost": 3.1944520975631316e+67,
    "walled": false
   },
   {
    "name": "Woahtermelon",
-   "lv": 107,
+   "lv": 96,
    "bonus": "+{% lower Spelunk costs",
    "next_h": null,
    "next": null,
    "ladles": null,
-   "short": 2.0308357546065112e+91,
-   "work": 1.0154178773032555e+140,
-   "cost": 2.2888092603847644e+91,
+   "short": 4.140096603932554e+78,
+   "work": 2.070048301966277e+127,
+   "cost": 4.272051212309026e+78,
+   "walled": false
+  },
+  {
+   "name": "Tempura Shrimp",
+   "lv": 100,
+   "bonus": "+{% Spelunking EXP",
+   "next_h": null,
+   "next": null,
+   "ladles": null,
+   "short": 6.722425839523804e+82,
+   "work": 1.680606459880951e+126,
+   "cost": 1.5941435277363114e+83,
    "walled": false
   },
   {
@@ -879,259 +891,247 @@
    "work": 1.0602255372742631e+151,
    "cost": 2.1204510745485263e+134,
    "walled": false
-  },
-  {
-   "name": "Tempura Shrimp",
-   "lv": 111,
-   "bonus": "+{% Spelunking EXP",
-   "next_h": null,
-   "next": null,
-   "ladles": null,
-   "short": 2.1204510745485263e+134,
-   "work": 5.301127686371316e+177,
-   "cost": 2.1204510745485263e+134,
-   "walled": false
   }
  ],
  "kitchens": [
   {
    "k": 1,
    "meal": "Singing Seed",
-   "meal_lv": 98,
+   "meal_lv": 86,
    "spice": "Grasslands",
    "rate": null,
    "speed": [
     419,
     null,
-    3614.2163762924592
+    5923.981147978758
    ],
    "fire": [
     433,
     null,
-    4960.076311630477
+    8130.188082368497
    ],
    "luck": [
     333,
     null,
-    499.8781400531268
+    818.7882282558896
    ],
    "speed_ok": true
   },
   {
    "k": 2,
    "meal": "Tempura Shrimp",
-   "meal_lv": 111,
+   "meal_lv": 100,
    "spice": "Encroaching Forest",
    "rate": null,
    "speed": [
     411,
     null,
-    3014.345882723955
+    4940.64075133173
    ],
    "fire": [
     423,
     null,
-    3956.867231803297
+    6485.673099461603
    ],
    "luck": [
     160,
     null,
-    7.513627257467301
+    11.677492691574326
    ],
    "speed_ok": true
   },
   {
    "k": 3,
    "meal": "Woahtermelon",
-   "meal_lv": 107,
+   "meal_lv": 96,
    "spice": "Stinky Sewers",
    "rate": null,
    "speed": [
     387,
     null,
-    1743.776574277287
+    2857.8543147076275
    ],
    "fire": [
     404,
     null,
-    2571.453624835354
+    4214.627631477653
    ],
    "luck": [
     168,
     null,
-    9.125950803276863
+    14.320501294361454
    ],
    "speed_ok": true
   },
   {
    "k": 4,
    "meal": "Tasty Treat",
-   "meal_lv": 96,
+   "meal_lv": 72,
    "spice": "Beach Docks",
    "rate": null,
    "speed": [
     378,
     null,
-    1418.9607270958873
+    2325.398480608292
    ],
    "fire": [
     392,
     null,
-    1955.6687669229002
+    3205.1995417132816
    ],
    "luck": [
-    43,
+    34,
     null,
-    1.126639494411825
+    1.1328129370848965
    ],
    "speed_ok": true
   },
   {
    "k": 5,
    "meal": "Cookies",
-   "meal_lv": 103,
+   "meal_lv": 77,
    "spice": "Twilight Desert",
    "rate": null,
    "speed": [
     367,
     null,
-    1101.1961982304833
+    1804.501551679451
    ],
    "fire": [
     379,
     null,
-    1451.5000511056232
+    2378.7387134109013
    ],
    "luck": [
     106,
     null,
-    2.29373041945692
+    3.1207533917115606
    ],
    "speed_ok": true
   },
   {
    "k": 6,
    "meal": "Giga Chip",
-   "meal_lv": 94,
+   "meal_lv": 72,
    "spice": "Frosty Peaks",
    "rate": null,
    "speed": [
     359,
     null,
-    915.3532327282245
+    1499.8576370839387
    ],
    "fire": [
     369,
     null,
-    1153.1734241227816
+    1889.7054523105592
    ],
    "luck": [
     75,
     null,
-    1.4262393555614308
+    1.6987147750358318
    ],
    "speed_ok": true
   },
   {
    "k": 7,
    "meal": "Cookies",
-   "meal_lv": 103,
+   "meal_lv": 77,
    "spice": "Crystal Caverns",
    "rate": null,
    "speed": [
     340,
     null,
-    588.8850245887143
+    964.6931628741578
    ],
    "fire": [
     352,
     null,
-    778.5326794664263
+    1275.5739315901662
    ],
    "luck": [
     59,
     null,
-    1.218318739260946
+    1.357879972364104
    ],
    "speed_ok": true
   },
   {
    "k": 8,
    "meal": "Divorce Cake",
-   "meal_lv": 97,
+   "meal_lv": 73,
    "spice": "Nebulon Mantle",
    "rate": null,
    "speed": [
     326,
     null,
-    424.4006369839203
+    695.0613928776717
    ],
    "fire": [
     332,
     null,
-    488.4846879114862
+    800.1114607398019
    ],
    "luck": [
-    43,
+    34,
     null,
-    1.126639494411825
+    1.1328129370848965
    ],
    "speed_ok": true
   },
   {
    "k": 9,
    "meal": "Divorce Cake",
-   "meal_lv": 97,
+   "meal_lv": 73,
    "spice": "Shores of Eternity",
    "rate": null,
    "speed": [
     317,
     null,
-    343.3116548404979
+    562.1359152628759
    ],
    "fire": [
     325,
     null,
-    414.40624970977115
+    678.6780487195988
    ],
    "luck": [
-    44,
+    34,
     null,
-    1.1328688181656092
+    1.1328129370848965
    ],
    "speed_ok": true
   },
   {
    "k": 10,
    "meal": "Giga Chip",
-   "meal_lv": 94,
+   "meal_lv": 72,
    "spice": "Smokey Lake",
    "rate": null,
    "speed": [
     294,
     null,
-    199.11623584624198
+    325.7629280452549
    ],
    "fire": [
     302,
     null,
-    240.85503904883512
+    394.1834483689855
    ],
    "luck": [
-    40,
+    26,
     null,
-    1.1113512482293437
+    1.0889179001555935
    ],
    "speed_ok": true
   }
  ],
  "spice_claims": null,
  "mastery": {
-  "lv": 9,
-  "rate": 3346.128731533692,
+  "lv": 6,
+  "rate": 202.51279241745263,
   "ttl": null
  },
- "divorce_cake": 97,
+ "divorce_cake": 73,
  "ribbons": [
   4,
   19
@@ -1140,20 +1140,20 @@
  "speed_x1": [],
  "causticolumn": [
   "Causticolumn Omnipotent->Transcendent",
-  846
+  6029
  ],
  "wall": null,
  "kitchen_targets": [
+  "Cookies 77",
+  "Tasty Treat 72",
+  "Giga Chip 72",
+  "Divorce Cake 73",
+  "Singing Seed 86",
+  "Tempura Shrimp 100",
+  "Woahtermelon 96",
   "Turkey of Thank 111",
   "Egg 111",
-  "Salad 111",
-  "Pie 111",
-  "Frenk Fries 111",
-  "Spaghetti 111",
-  "Corn 111",
-  "Garlic Bread 111",
-  "Garlicles Bread 111",
-  "Pizza 111"
+  "Salad 111"
  ],
  "walled_kitchens": []
 }

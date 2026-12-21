@@ -1,7 +1,7 @@
 {
  "Autiszemo": {
   "class": "Death Bringer",
-  "points": 6,
+  "points": 5,
   "presets": [
    {
     "preset": 1,
@@ -14,14 +14,8 @@
      "Waiting To Cool",
      "Worming Undercover"
     ],
-    "open": 1,
-    "picks": [
-     [
-      "Skill Strengthen",
-      "Griffy: larger prints"
-     ]
-    ],
-    "skipped": []
+    "open": 0,
+    "picks": []
    },
    {
     "preset": 2,
@@ -34,20 +28,19 @@
      "Graveyard Shift",
      "Wraith Overlord"
     ],
-    "open": 1,
-    "picks": [],
-    "skipped": []
+    "open": 0,
+    "picks": []
    }
   ]
  },
  "Autistocat": {
   "class": "Arcane Cultist",
-  "points": 6,
+  "points": 5,
   "presets": [
    {
     "preset": 1,
     "role": "skill",
-    "skill_share": 0.13,
+    "skill_share": 0.14,
     "have": [
      "Smart Efficiency",
      "Log On Logs",
@@ -55,19 +48,13 @@
      "Passion Of The Summon",
      "Leaf Thief"
     ],
-    "open": 1,
-    "picks": [
-     [
-      "Skill Wiz",
-      "Griffy: skilling output"
-     ]
-    ],
-    "skipped": []
+    "open": 0,
+    "picks": []
    },
    {
     "preset": 2,
     "role": "fight",
-    "skill_share": 0.07,
+    "skill_share": 0.06,
     "have": [
      "Cranium Cooking",
      "Tenteyecle",
@@ -75,20 +62,14 @@
      "Sizzling Skull",
      "Arcane Skulls"
     ],
-    "open": 1,
-    "picks": [
-     [
-      "Arcane Crystals",
-      "Griffy: more arcane monsters"
-     ]
-    ],
-    "skipped": []
+    "open": 0,
+    "picks": []
    }
   ]
  },
  "Autisticles": {
   "class": "Siege Breaker",
-  "points": 6,
+  "points": 5,
   "presets": [
    {
     "preset": 1,
@@ -101,9 +82,8 @@
      "Skill Ambidexterity",
      "Garb Of Un'Agi'Ng Quality"
     ],
-    "open": 1,
-    "picks": [],
-    "skipped": []
+    "open": 0,
+    "picks": []
    },
    {
     "preset": 2,
@@ -114,9 +94,7 @@
      "Suppressing Fire",
      "Pirate Flag",
      "Stacked Skulls",
-     "Archlord Of The Pirates",
-     "Garb Of Un'Agi'Ng Quality",
-     "Agi Again"
+     "Archlord Of The Pirates"
     ],
     "open": 0,
     "picks": []
@@ -125,12 +103,12 @@
  },
  "Autistastic": {
   "class": "Royal Guardian",
-  "points": 7,
+  "points": 5,
   "presets": [
    {
     "preset": 1,
     "role": "skill",
-    "skill_share": 0.15,
+    "skill_share": 0.16,
     "have": [
      "Big Pick",
      "Motherlode Miner",
@@ -138,22 +116,19 @@
      "Tool Proficiency",
      "Brute Efficiency"
     ],
-    "open": 2,
-    "picks": [],
-    "skipped": []
+    "open": 0,
+    "picks": []
    },
    {
     "preset": 2,
     "role": "fight",
-    "skill_share": 0.08,
+    "skill_share": 0.09,
     "have": [
      "Shockwave Slash",
      "Orb Of Remembrance",
      "Charred Skulls",
      "Knightly Disciple",
-     "Imbued Shockwaves",
-     "Mega Mongorang",
-     "Daggerang"
+     "Imbued Shockwaves"
     ],
     "open": 0,
     "picks": []
@@ -173,28 +148,28 @@
      "Tornado",
      "Meteor Shower",
      "Memorial Skulls",
-     "Radiant Chainbolt",
-     "Wormhole Emperor",
-     "Gods Chosen Children"
+     "Radiant Chainbolt"
     ],
-    "open": 0,
-    "picks": []
+    "open": 1,
+    "picks": [],
+    "skipped": [
+     "Shared Beliefs"
+    ]
    },
    {
     "preset": 2,
     "role": "skill",
-    "skill_share": 0.08,
+    "skill_share": 0.09,
     "have": [
      "Smart Efficiency",
      "Log On Logs",
      "Leaf Thief",
      "Skill Wiz",
-     "Unt'Wis'Ted Robes",
-     "Charge Syphon",
-     "Sooouls"
+     "Unt'Wis'Ted Robes"
     ],
-    "open": 0,
-    "picks": []
+    "open": 1,
+    "picks": [],
+    "skipped": []
    }
   ]
  },
@@ -205,18 +180,16 @@
    {
     "preset": 1,
     "role": "fight",
-    "skill_share": 0.05,
+    "skill_share": 0.06,
     "have": [
      "Eternal Hunt",
      "Price Recession",
      "Spirit Ballista",
-     "Smeltin' Erryday",
-     "Some Commandments",
-     "Whale Wallop",
-     "Compass"
+     "Smeltin' Erryday"
     ],
-    "open": 0,
-    "picks": []
+    "open": 2,
+    "picks": [],
+    "skipped": []
    },
    {
     "preset": 2,
@@ -236,23 +209,29 @@
  },
  "Autistotle": {
   "class": "Voidwalker",
-  "points": 6,
+  "points": 5,
   "presets": [
    {
     "preset": 1,
     "role": "fight",
     "skill_share": 0.1,
-    "have": [
-     "Quad Jab",
-     "Void Trial Rerun",
-     "Void Radius",
-     "Bossing Vain",
-     "One Step Ahead",
-     "Cmon Out Crystals",
-     "Triple Jab"
+    "have": [],
+    "open": 5,
+    "picks": [
+     [
+      "One Step Ahead",
+      "Griffy: more Voidwalker talent points"
+     ],
+     [
+      "Gimme Gimme",
+      "Griffy: more double loot"
+     ],
+     [
+      "Void Radius",
+      "Griffy: bigger range, multikill helps prints"
+     ]
     ],
-    "open": 0,
-    "picks": []
+    "skipped": []
    },
    {
     "preset": 2,
@@ -265,15 +244,14 @@
      "Right Hand Of Action",
      "Maestro Transfusion"
     ],
-    "open": 1,
-    "picks": [],
-    "skipped": []
+    "open": 0,
+    "picks": []
    }
   ]
  },
  "Autistomatic": {
   "class": "Royal Guardian",
-  "points": 6,
+  "points": 5,
   "presets": [
    {
     "preset": 1,
@@ -284,9 +262,7 @@
      "Orb Of Remembrance",
      "Knightly Disciple",
      "Charred Skulls",
-     "Mega Mongorang",
-     "Daggerang",
-     "Imbued Shockwaves"
+     "Mega Mongorang"
     ],
     "open": 0,
     "picks": []
@@ -302,9 +278,8 @@
      "Tool Proficiency",
      "Brute Efficiency"
     ],
-    "open": 1,
-    "picks": [],
-    "skipped": []
+    "open": 0,
+    "picks": []
    }
   ]
  },
@@ -322,8 +297,7 @@
      "Meteor Shower",
      "Memorial Skulls",
      "Radiant Chainbolt",
-     "Gods Chosen Children",
-     "Wormhole Emperor"
+     "Gods Chosen Children"
     ],
     "open": 0,
     "picks": []
@@ -331,7 +305,7 @@
    {
     "preset": 2,
     "role": "skill",
-    "skill_share": 0.13,
+    "skill_share": 0.14,
     "have": [
      "Smart Efficiency",
      "Leaf Thief",
@@ -347,43 +321,42 @@
  },
  "Autistopher": {
   "class": "Death Bringer",
-  "points": 6,
+  "points": 5,
   "presets": [
    {
     "preset": 1,
     "role": "fight",
-    "skill_share": 0.05,
+    "skill_share": 0.04,
     "have": [
      "Sentinel Axes",
      "Graveyard Shift",
      "Monster Decimator",
-     "Charred Skulls",
-     "Dank Ranks",
-     "Detonation",
-     "Wraith Form"
+     "Charred Skulls"
     ],
-    "open": 0,
-    "picks": []
+    "open": 1,
+    "picks": [
+     [
+      "Wraith Overlord",
+      "Griffy: multiplicative damage, when using Wraith Form"
+     ]
+    ],
+    "skipped": []
    },
    {
     "preset": 2,
     "role": "skill",
-    "skill_share": 0.2,
+    "skill_share": 0.21,
     "have": [
      "Apocalypse Chow",
      "Waiting To Cool",
      "Big Pick",
      "Brute Efficiency"
     ],
-    "open": 2,
+    "open": 1,
     "picks": [
      [
       "Worming Undercover",
       "Griffy: fishing efficiency"
-     ],
-     [
-      "Dank Ranks",
-      "Griffy: stronger land rank bonuses"
      ]
     ],
     "skipped": [
@@ -394,7 +367,7 @@
  },
  "Autistachio": {
   "class": "Beginner",
-  "points": 6,
+  "points": 4,
   "presets": [
    {
     "preset": 1,
@@ -406,7 +379,7 @@
      "Happy Dude",
      "Fist Of Rage"
     ],
-    "open": 2,
+    "open": 0,
     "picks": []
    },
    {
@@ -414,7 +387,7 @@
     "role": "fight",
     "skill_share": 0.04,
     "have": [],
-    "open": 6,
+    "open": 4,
     "picks": []
    }
   ]

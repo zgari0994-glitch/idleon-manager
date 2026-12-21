@@ -34,7 +34,7 @@
  "buildings": [
   {
    "name": "Trapper Drone",
-   "lv": 45,
+   "lv": 39,
    "max": 15,
    "slot": "building",
    "ready": false,
@@ -44,7 +44,7 @@
   },
   {
    "name": "Atom Collider",
-   "lv": 160,
+   "lv": 150,
    "max": 200,
    "slot": "building",
    "ready": false,
@@ -54,7 +54,7 @@
   },
   {
    "name": "Party Starter",
-   "lv": 131,
+   "lv": 128,
    "max": 50,
    "slot": "building",
    "ready": false,
@@ -64,7 +64,7 @@
   },
   {
    "name": "Voidinator",
-   "lv": 77,
+   "lv": 74,
    "max": 50,
    "slot": "building",
    "ready": false,
@@ -74,16 +74,6 @@
   },
   {
    "name": "Woodular Shrine",
-   "lv": 254,
-   "max": 100,
-   "slot": "building",
-   "ready": false,
-   "left": null,
-   "have": null,
-   "need": null
-  },
-  {
-   "name": "Isaccian Shrine",
    "lv": 246,
    "max": 100,
    "slot": "building",
@@ -93,8 +83,8 @@
    "need": null
   },
   {
-   "name": "Crystal Shrine",
-   "lv": 268,
+   "name": "Isaccian Shrine",
+   "lv": 237,
    "max": 100,
    "slot": "building",
    "ready": false,
@@ -103,10 +93,40 @@
    "need": null
   },
   {
-   "name": "Pantheon Shrine",
-   "lv": 231,
+   "name": "Crystal Shrine",
+   "lv": 260,
    "max": 100,
    "slot": "building",
+   "ready": false,
+   "left": null,
+   "have": null,
+   "need": null
+  },
+  {
+   "name": "Summereading Shrine",
+   "lv": 158,
+   "max": 100,
+   "slot": "building",
+   "ready": false,
+   "left": null,
+   "have": null,
+   "need": null
+  },
+  {
+   "name": "Undead Shrine",
+   "lv": 74,
+   "max": 100,
+   "slot": null,
+   "ready": false,
+   "left": null,
+   "have": null,
+   "need": null
+  },
+  {
+   "name": "Primordial Shrine",
+   "lv": 70,
+   "max": 100,
+   "slot": null,
    "ready": false,
    "left": null,
    "have": null,
@@ -114,6 +134,20 @@
   }
  ],
  "ar": [
+  {
+   "group": "A Tier",
+   "tab": "default",
+   "label": "Crescent Shrine",
+   "cur": "102",
+   "goal": "200"
+  },
+  {
+   "group": "A Tier",
+   "tab": "default",
+   "label": "Undead Shrine",
+   "cur": "74",
+   "goal": "200"
+  },
   {
    "group": "A Tier",
    "tab": "default",
@@ -136,24 +170,31 @@
    "goal": "240"
   },
   {
+   "group": "B Tier",
+   "tab": "default",
+   "label": "Summereading Shrine",
+   "cur": "158",
+   "goal": "200"
+  },
+  {
    "group": "C Tier",
    "tab": "default",
    "label": "Voidinator",
-   "cur": "77",
+   "cur": "74",
    "goal": "240"
   },
   {
    "group": "C Tier",
    "tab": "default",
    "label": "Atom Collider",
-   "cur": "160",
+   "cur": "150",
    "goal": "200"
   },
   {
    "group": "C Tier",
    "tab": "default",
    "label": "Trapper Drone",
-   "cur": "45",
+   "cur": "39",
    "goal": "50"
   },
   {
@@ -181,7 +222,7 @@
    "group": "C Tier",
    "tab": "default",
    "label": "Party Starter",
-   "cur": "131",
+   "cur": "128",
    "goal": "240"
   },
   {
@@ -190,7 +231,14 @@
    "label": "Frozone Malone",
    "cur": "112",
    "goal": "240"
+  },
+  {
+   "group": "C Tier",
+   "tab": "default",
+   "label": "Primordial Shrine",
+   "cur": "70",
+   "goal": "200"
   }
  ],
- "snapshot": "20261221T0025"
+ "snapshot": "20261204T2102"
 }

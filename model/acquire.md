@@ -2,16 +2,18 @@
 
 kind: in-game = obtainable by playing; paid = gem shop/bundle; event = limited-time; trophies/nametags count only in a Gallery showcase slot.
 
-## Trophies missing (7)
+## Trophies missing (9)
 - **Baller** [in-game] 3% All Stats, 3% All AFK Gain · Swishy Hoops minigame (40+ points)
+- **Heroic Spirit** [in-game] 10% AFK Gains Multi, 20% Damage Multi · Potti: Spirit of the Hero quest
 - **Idle Skiller** [in-game] 15% Skill Efficiency, +20 all stats · Idle Skilling crossover (Steam)
 - **Luckiest Lad** [in-game] 777% Drop Rate · Rare drop: Crystal Cuttlefish, Equinox Broadbass, Doodlefish, Eamsy Earl, Shellslug, Balloonfish and more
 - **Master of Nothing** [in-game] 10% All AFK Gain, 70% Skill Exp, +26 all stats · Island Expeditions (Fractal Island)
 - **Megalodon** [in-game] 15% Crit Chance, 10% Total Damage · Catch the Megalodon in the Fishing minigame
+- **Nebula Royal** [in-game] 50% Skill Exp, +10 all stats · Royal Worm: Royal Bidding quest
 - **Nine Dart Finish** [in-game] 9% Drop Rate Multi, 9% AFK Gains Multi · Throwy Darts minigame (9 bullseyes in a row)
 - **Ultra Unboxer** [in-game] 3% Drop Rate, +3 all stats · Guild Giftbox
 
-## Capes missing (8)
+## Capes missing (9)
 - **Beeg Egg** [paid] 300% Bigger Damage, 10% AFK Gains Multi · Gem Shop
 - **Bladed Rucksack** [paid] 500% Bigger Damage · Gem Shop
 - **Dragonroll Mantlepiece** [paid] 100% More Kills, 100% Bigger Damage · Gem Shop
@@ -19,9 +21,10 @@ kind: in-game = obtainable by playing; paid = gem shop/bundle; event = limited-t
 - **Giant Rose** [paid/event] 7% All AFK Gain · Choco Box, Gem Shop
 - **Giant Starflower** [paid/event] 13% All AFK Gain · Gem Shop, Choco Box
 - **Giant Violet** [paid/event] 10% All Stats · Gem Shop, Choco Box
+- **Haven Pickaxe** [unknown]  · 
 - **Lovely Balloon** [paid] 250% Drop Rate · Gem Shop
 
-## Nametags missing (23)
+## Nametags missing (25)
 - **Reliquarium Nametag** [in-game] 20% Drop Rate Multi, 20% AFK Gains Multi · Secrets
 - **Tome Elite Nametag** [in-game] 12% Damage Multi, 12% Multikill per Tier · Tome rank reward (Tome score tiers)
 - **Tome Expert Nametag** [in-game] 10% Total Damage, 10% Mob Respawn · Tome rank reward (Tome score tiers)
@@ -34,6 +37,7 @@ kind: in-game = obtainable by playing; paid = gem shop/bundle; event = limited-t
 - **All That Glitters Nametag** [event] 250% Monster XP, 50% Class Exp Multi · Events
 - **Deadbones Nametag** [paid/event] 25% Drop Rate Multi, 35% Drop Rate · Events, Gem Shop, Summer Event
 - **Emerald Nametag** [event] 25% Kills in World 6 · Edible Coin, Events, Potluck
+- **Evermine Nametag** [unknown]  · 
 - **Grand Egg Nametag** [paid] 25% AFK Gains Multi, 25% Bigger Damage · Gem Shop
 - **Lovely Day Nametag** [paid/event] 60% Damage, 200% Money · Events, Gem Shop
 - **Pot of Gold Nametag** [event] 30% Drop Rate Multi, 100% Money · Events, Potluck
@@ -45,8 +49,9 @@ kind: in-game = obtainable by playing; paid = gem shop/bundle; event = limited-t
 - **Sweet Chocolate Nametag** [event] 25% Monster XP, 10% Drop Rate · Choco Box, Events
 - **Treasure Nametag** [event] 25% Drop Rate, 25% Money · Summer Cooler, Events, Summer Event
 - **Wonderful 5th Year Nametag** [event] 25% Kills in World 7, 55% Class Exp Multi · Events
+- **Wreath Nametag** [unknown]  · 
 
-## Hats (rack) missing (56)
+## Hats (rack) missing (57)
 - **Festive Beast Mask** [in-game] 15% Bonus Money · Lantern Spirit
 - **Funky Hat** [in-game] 1% Afk Gains Multi · River Spirit
 - **Heiress Headdress** [in-game] 5% Masterclass Drops · Mama Troll
@@ -75,6 +80,7 @@ kind: in-game = obtainable by playing; paid = gem shop/bundle; event = limited-t
 - **Goldberry** [event] 10% Drop Rate · Anniversary Box, IdleOn 4th Anniversary
 - **Green Beanie** [paid/event] 3% Drop Rate · Edible Coin, Luckulyte, Gem Shop (Limited)
 - **Halloween Pumpkin (Premium Helmet)** [event]  · Halloween Treat, Halloween Grave
+- **Helper Elf Hat** [event] 2% Divinity Exp · Giftmas Gift, Big Ol Giftmas Box
 - **Hotdog Hero** [paid/event] 5% Skill Efficiency · Summer Cooler, Anniversary Box, Cropfall Basket, Gem Shop
 - **Husky Hat** [event] 2% Class Exp Multi · Giftmas Present, Anniversary Box, IdleOn 5th Anniversary
 - **Ice Cream Sundae** [event] 25% Money · Choco Box
@@ -104,7 +110,7 @@ kind: in-game = obtainable by playing; paid = gem shop/bundle; event = limited-t
 - **Witch Hat (Halloween 2026)** [event] 1% Class Exp Multi · Halloween Treat, Halloween Grave
 - **Yellow Beanie** [event] 2% Bonus Kills · Summer Cooler, Summer Spirit
 
-## Achievements open (43)
+## Achievements open (47)
 - **Hitting the Mark**: Chop 15 yellow sections in a row during the Choppin' Minigame → +5% Chopping EXP for all characters
 - **Minecart Maniac**: Slam on a yellow ore vein in the Mining Minigame, which gives 3 points! → +5% Mining EXP Bonus for all characters
 - **Spike Minigame Master**: Get a score of 13 in the spike minigame. Remember to say 'If u love me let me go' → 20 Gem , 4 HR Time Candy (Score means winning at least 13 Gems, not getting to round 13.)
@@ -138,13 +144,17 @@ kind: in-game = obtainable by playing; paid = gem shop/bundle; event = limited-t
 - **Space Party!!!**: Dance with at least 5 other people while you're all in World 4 town! → +2% Arcade balls/hr (Type '/dance' in chat to do a little jig.)
 - **The True Pirate**: Reach a total of 1 million Plunderous Kills. This one is the true challenge of the three. → +15 Tab 4 Talent Pts, +1% Total Dmg
 - **The True Emperor**: Reach a total of 1 million Wormhole Kills. → +12 Tab 4 Talent Pts
+- **Maple Logger**: Have a stack of exactly 200,000 Maple Logs in your Storage Chest. → +1% Damage for all characters
 - **No Krakens? ):**: Reach Wave 50 of Citric Conflict tower defence without placing a single Kraken Towers. Not even one. → +25% Class EXP
 - **POiNG Champion**: Get a POiNG score of 25,000 or more! My personal highscore is 38,323 at the time of coding this! → +10 'Tab 4' Talent Pts
 - **Chemical Collector**: Harvest a total of 1000 Chemical-type Plants in Gaming. → +3% Damage for all characters
 - **Perfect Trade Deal**: Make a trade deal with Blobby G worth exactly 777K Gold Bars. You get a bit of wiggle room, like within 500 Gold Bars. → +1 additional Treasure Per Chest for Sailing
 - **Legendary Flag**: On your Siege Breaker, get a Flag Score of 150 or more on Erruption River. This is the number above your Flag! → +2% Damage for all characters
+- **Legendary Wormhole**: On your Elemental Sorcerer, get a Wormhole Score of 83 or more on Niagrilled Falls. This is the number above your Wormhole! → +10% Divinity Points Gained
+- **Sneaky Stealing**: Walk to a uh... weird location? Well it's not that weird, but it's just like, what ya doin' back there? → +25% Shop Capacity for all Town Shops (Walk to the left of the W5 Shop mole.)
 - **Hug from Timmy**: The lil' fella REALLY likes icecream! → 10% Monument AFK (Complete Little Timmy's four Ice Cream Justice encounters.)
 - **That's MY Crown**: Have a stack of exactly 100000000 Royal Headpiece in your Storage Chest. → " >30px|link= Dharma Mesa BG
+- **Leet Lanterns**: Oh yea that's a good number. Sure it's no 69420 but it's vintage! → +4% Damage for all characters (Have a stack of exactly 1337 Dark Lantern in your storage)
 - **Legumulucky**: Make a crop trade with the Legumulyte worth exactly 777 magic beans. → +2% Damage for all characters
 - **Yellow Belt**: Find a +50 Yellow Belt Sneaking Charm. Yes exactly +50. → +10% Sneaking EXP gain
 - **Penta Defence**: Reach Wave 50 in Breezy Battle without placing more than 5 Towers in total. → " >30px|link= Lullaby Airways BG

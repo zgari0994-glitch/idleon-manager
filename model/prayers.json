@@ -1,11 +1,11 @@
 {
- "snapshot": "20261221T0025",
+ "snapshot": "20261204T2102",
  "souls": {
-  "Forest Soul": 324472769,
-  "Dune Soul": 13765115,
-  "Rooted Soul": 129188866,
-  "Frigid Soul": 65955864,
-  "Squishy Soul": 20045793
+  "Forest Soul": 327822443,
+  "Dune Soul": 8866144,
+  "Rooted Soul": 539844254,
+  "Frigid Soul": 528220,
+  "Squishy Soul": 420983921
  },
  "prayers": [
   {
@@ -265,14 +265,14 @@
   },
   {
    "name": "Beefy For Real",
-   "lv": 40,
+   "lv": 29,
    "max": 40,
-   "maxed": true,
+   "maxed": false,
    "bonus": "+{% Total Damage",
    "curse": "-{% Total Defence and Accuracy",
    "equipped_by": [],
    "to_max": null,
-   "next": 18743865,
+   "next": 3927470,
    "soul": "Frigid Soul",
    "unlock": "Wave 121 in Frosty Firefight",
    "wave_need": 121,
@@ -369,9 +369,8 @@
   "Autistabish": [
    "Skilled Dimwit",
    "The Royal Sampler",
-   "Midas Minded",
-   "Beefy For Real",
-   "Balance of Pain"
+   "Balance of Pain",
+   "Zerg Rushogen"
   ],
   "Autistacular": [
    "The Royal Sampler",
@@ -398,11 +397,33 @@
   ],
   "Autistachio": []
  },
- "ranked": {},
- "targets": {},
+ "ranked": {
+  "Frigid Soul": [
+   {
+    "item": "Beefy For Real 29/40",
+    "currency": "Frigid Soul",
+    "balance": 528220,
+    "cost": 3927470,
+    "gain_pct": null,
+    "stat": "+{% Total Damage",
+    "weight": 1,
+    "note": "AutoReview 29 -> 40",
+    "share": 7.435292113134679,
+    "afford": false,
+    "score": null
+   }
+  ]
+ },
+ "targets": {
+  "Beefy For Real": [
+   "29",
+   "40",
+   "Situational Prayer you may consider leveling"
+  ]
+ },
  "gold_relic": [
-  12,
+  2,
   140,
-  1.8399999999999999
+  1.1400000000000001
  ]
 }
