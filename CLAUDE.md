@@ -7,8 +7,8 @@ Read it whole at the start of every thread (it is rules only, ~10 KB), then docs
 ## Zack's goals (brain/goals.yaml)
 Only Zack adds, removes, or turns goals on/off. Inactive goals affect nothing. An active goal = a temporary target for that system; its optimizer still finds the most efficient way there, and the card shows roughly what it costs vs the optimizer's own path. Not wired into the pipeline yet.
 
-## Main goal (Laws retired, Zack 2026-12-03)
-Main goal = biggest account need, recomputed every pull (model/goalpick.py = top of model/priority.py). Changes fluidly, no confirm step. Switching cost not modeled yet (Layer 2 allocation, PLAN.md 2.2), so until then the pick is "my read". Every system is checked on every card. Exclusive resources (AFK slots, currencies, skill training) go to the highest-value use.
+## Main goal (Laws retired 2026-12-03; rule T267b/T267c/T269, Zack 2026-12-21)
+Main goal = the biggest thing holding progression back: the biggest measured push that takes real time (beat boss, farm, acquire), real lever named, picked every pull by model/mainpick.py (goalpick.py falls back to the old priority.py need, labeled "old pick", only when mainpick has no pick). Never by rating gap or a fixed gate score. Quick one-click buys = Global to-dos, never the main goal; gain unknown or no cost = never the main goal. Changes fluidly, no confirm step. Switching cost not modeled yet (Layer 2 allocation, PLAN.md 2.2), so until then the pick is "my read". Every system is checked on every card. Exclusive resources (AFK slots, currencies, skill training) go to the highest-value use.
 
 ## Cards (from the model, never hand-written)
 Built in zack-pull by model/checklist.py. GLOBAL section = jobs anyone can do (table in model/scope.py, Zack approves), done on whichever character Zack is on. Character cards = class, masterclass and personal jobs only. Order: Zack's one-day intent, then scored tasks. Overnight and parks decided in the moment from the latest save.
