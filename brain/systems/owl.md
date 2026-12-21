@@ -54,3 +54,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T262 queue 96 stages block. Stage tag per row = my read (no creator names owl stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: Feather Restart 18, Great Mega Reset 21, 10/10 megafeathers, Shiny Feathers 160, feathers 1.86e31; this week's selected meritocracy option = Feather/Fish rate (index 12, selected, not active yet)
+# FLAGS for spec review (ladder not changed): r1 "Restarts 24 -> 28" doesn't match the save (Feather_Restart reads 18; 21 is the Mega Reset count, "MF21" likely that); objective stale
+stages:
+  - {stage: "Early W7", label: "Feather restarts to 28, then 29-32", note: "Ladder r1", source: "AutoReview", date: "2026-11-28",
+     drivers: [{name: "Feather Restart", data: "account.owl.upgrades[name=Feather_Restart].level", target: 28}, {name: "Great Mega Reset", data: "account.owl.upgrades[name=The_Great_Mega_Reset].level"}]}
+  - {stage: "Early W7", label: "Shiny Feathers after each reset", note: "Ladder r2", source: "Griffy", date: "2026-09-21",
+     drivers: [{name: "Shiny Feathers", data: "account.owl.upgrades[name=Shiny_Feathers].level"}]}
+  - {stage: "Mid W7", label: "Feather/fish week: vote it, push clicker", note: "Ladder r3", source: "Griffy", date: "2026-01-29",
+     drivers: [{name: "Feather/Fish option selected", data: "account.voteBallot.meritocracyBonuses.12.selected"}]}
+```
+<!-- STAGES:END -->
