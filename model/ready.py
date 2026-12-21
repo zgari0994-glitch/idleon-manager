@@ -1,8 +1,10 @@
 """Queue 93 (A: Zack 2026-12-19 "add their checks to ours"): ready-to-claim checks, our own code on model/data.py.
 Idea source: sharkebu/idleon-advisor (GPL-3.0), ideas only, no code copied. Missing field = DataMissing -> listed missing.
-Built so far: (b) boosted dungeon runs (Global, W2 Dungeons), (d) Boron particle uses (Global, W2 Alchemy), (e) 20+ h unclaimed AFK (character card),
+Built so far: (b) boosted dungeon runs (Global, W2 Dungeons) + open Equinox dungeon dreams (Global, W3 Equinox), (d) Boron particle uses (Global, W2 Alchemy), (e) 20+ h unclaimed AFK (character card),
 (f) unused Gilded Stamps (Global, W1 Stamps).
-TODO in queue 93: (a) crafts, (b) Equinox dungeon dreams, (c) statue stacks, (g) Tome pace."""
+TODO in queue 93: (a) crafts, (c) statue stacks, (g) Tome pace."""
+import re
+
 import data as Dm
 
 AFK_HOURS = 20   # Zack's bar (queue 93 e)
@@ -32,6 +34,19 @@ def build(act, full):
             out.append(act('Global', 'Dungeons', f"Dungeons: {n} boosted runs unused",
                            'boosted runs are banked; spend them on dungeon runs for credits/flurbos', 2, 0, 'ready.py', save_utc))
     except Dm.DataMissing as e: missing.append(f"ready dungeons: {e}")
+    try:                                               # (b) open Equinox dreams that need dungeons (Toolbox equinox.challenges:
+        dr = D.get('account.equinox.challenges')        # active = open now, current -1 = done, locked = later)
+        for c in dr:
+            lab = str(c.get('label', '')).replace('_', ' ')
+            if not c.get('active') or not re.search(r'dungeon|flurbo', lab, re.I): continue
+            short = re.split(r'\. |, in a party| in a party', lab)[0].strip()
+            w = re.search(r'final (W\d) Dungeon boss', lab)
+            if w: short += f" (last {w[1]} dungeon boss)"
+            runs = D.get('account.dungeons.boostedRuns', allow_empty=True)
+            out.append(act('Global', 'Equinox', f"Equinox: open dream needs dungeons: {short}",
+                           f"{c.get('current', 0)}/{c.get('goal', '?')} done; clears it for {str(c.get('reward', '?')).replace('_', ' ')}"
+                           + (f"; {runs} boosted dungeon runs banked" if runs else ''), 2, 0, 'ready.py', save_utc))
+    except Dm.DataMissing as e: missing.append(f"ready equinox dreams: {e}")
     try:                                               # (d) Boron particle bubble upgrades left today
         left = D.get('account.accountOptions')[135]            # Toolbox OPT.alternateParticles (bubbles page "Particle upgrades")
         if left:
