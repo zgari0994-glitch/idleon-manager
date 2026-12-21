@@ -1,8 +1,8 @@
 {
- "snapshot": "20261220T2226",
+ "snapshot": "20261221T0025",
  "account_stage": "Late W7",
  "n": 107,
- "creator_gaps": 52,
+ "creator_gaps": 12,
  "unmatched_action_systems": {},
  "systems": [
   {
@@ -20,7 +20,7 @@
     "next_stage": "Late W6",
     "score": 8,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Compass"
     ]
@@ -172,8 +172,8 @@
     "next_tier": 9,
     "next_stage": "Early W7",
     "score": 6,
-    "days_to_next_tier": 13.9,
-    "time_weight": "about 13.9 days to next tier (trend over 6.9 days)",
+    "days_to_next_tier": 14.0,
+    "time_weight": "about 14.0 days to next tier (trend over 7.0 days)",
     "sections": [
      "Bubbles"
     ]
@@ -315,7 +315,7 @@
     "next_stage": "Early W7",
     "score": 6,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "The Grimoire"
     ]
@@ -493,7 +493,7 @@
     "next_stage": "Mid W7",
     "score": 6,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Death Note"
     ]
@@ -615,7 +615,7 @@
     },
     {
      "driver": "W7 rank",
-     "now": 308,
+     "now": 311,
      "target": null,
      "note": null
     },
@@ -627,13 +627,13 @@
     },
     {
      "driver": "Shellslug kills (W7)",
-     "now": 90913703.40676293,
+     "now": 90925584.72761765,
      "target": 100000000,
      "note": null
     },
     {
      "driver": "Eamsy Earl kills (W7)",
-     "now": 978989121.5020602,
+     "now": 979008012.249354,
      "target": 1000000000,
      "note": null
     },
@@ -680,6 +680,182 @@
    "consider": []
   },
   {
+   "key": "tesseract",
+   "owners": [
+    "Autistocat"
+   ],
+   "behind": {
+    "rated": true,
+    "stage": "Early W6",
+    "account_stage": "Late W7",
+    "stage_gap": 5,
+    "tier": 3,
+    "next_tier": 4,
+    "next_stage": "Mid W6",
+    "score": 5,
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 7.0 days: unweighted",
+    "sections": [
+     "The Tesseract"
+    ]
+   },
+   "creators": [
+    {
+     "stage": "Mid W7",
+     "label": "2000 total levels (Jewel of the North Winds)",
+     "note": "Ladder r1",
+     "source": "data",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Total Tesseract levels",
+       "data": "account.tesseract.totalUpgradeLevels",
+       "target": 2000
+      },
+      {
+       "name": "Jewel of the North Winds level",
+       "data": "account.tesseract.upgrades[name=Jewel_of_the_North_Winds].level"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Inviting a Plus One above 200 (extra mob spawn)",
+     "note": "Ladder r2; Pulse: 205-210",
+     "source": "Pulse",
+     "date": "2026-09-13",
+     "drivers": [
+      {
+       "name": "Inviting a Plus One level",
+       "data": "account.tesseract.upgrades[name=Inviting_a_Plus_One].level",
+       "target": 200
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "2-min claims until claim multi ~50x, then the big claims",
+     "note": "Ladder r3; no save path for the claim multi",
+     "source": "Pulse",
+     "date": "2026-10-20",
+     "drivers": []
+    },
+    {
+     "stage": "Late W7",
+     "label": "2050 (Arcanist Damage IV), 2350 (Eternal Stream), 2600, 2750 (Fractal Tesseract)",
+     "note": "Ladder r4",
+     "source": "data",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Total Tesseract levels",
+       "data": "account.tesseract.totalUpgradeLevels",
+       "target": 2750
+      },
+      {
+       "name": "Fractal Tesseract level",
+       "data": "account.tesseract.upgrades[name=Fractal_Tesseract].level"
+      },
+      {
+       "name": "Eternal Stream level",
+       "data": "account.tesseract.upgrades[name=Eternal_Stream].level"
+      }
+     ]
+    }
+   ],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Total Tesseract levels",
+     "now": 2773,
+     "target": 2000,
+     "note": null
+    },
+    {
+     "driver": "Jewel of the North Winds level",
+     "now": 1,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Inviting a Plus One level",
+     "now": 86,
+     "target": 200,
+     "note": null
+    },
+    {
+     "driver": "Total Tesseract levels",
+     "now": 2773,
+     "target": 2750,
+     "note": null
+    },
+    {
+     "driver": "Fractal Tesseract level",
+     "now": 12,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Eternal Stream level",
+     "now": 30,
+     "target": null,
+     "note": null
+    }
+   ],
+   "steps": [
+    {
+     "who": "Cat",
+     "text": "Tesseract: 1. Verdon Hoarding 43 -> 46",
+     "why": "+7% form damage, +5% tachyons",
+     "gain_rank": 0
+    },
+    {
+     "who": "Cat",
+     "text": "Tesseract: 2. Arcanist Cataclysm III 70 -> 78",
+     "why": "+7% form damage, +5% tachyons",
+     "gain_rank": 0
+    },
+    {
+     "who": "Cat",
+     "text": "Tesseract: 3. Arcanist Damage III 125 -> 133",
+     "why": "+7% form damage, +5% tachyons",
+     "gain_rank": 0
+    },
+    {
+     "who": "Cat",
+     "text": "Tesseract: 4. Ripple in Spacetime 58 -> 60",
+     "why": "+7% form damage, +5% tachyons",
+     "gain_rank": 0
+    },
+    {
+     "who": "Cat",
+     "text": "Tesseract: 5. Fractal Tesseract 12 -> 13",
+     "why": "+7% form damage, +5% tachyons",
+     "gain_rank": 0
+    },
+    {
+     "who": "Cat",
+     "text": "Tesseract: 6. Arcanist Damage IV 202 -> 210",
+     "why": "+7% form damage, +5% tachyons",
+     "gain_rank": 0
+    }
+   ],
+   "dropped_non_moves": [
+    {
+     "who": "Cat",
+     "text": "Tesseract: Next unlock: Astrology Cultism at 2,850 total levels (now 2,773)",
+     "why": "+7% form damage, +5% tachyons",
+     "gain_rank": 0
+    }
+   ],
+   "consider": [
+    {
+     "kind": "next unlock",
+     "text": "Next unlock: Astrology Cultism at 2,850 total levels (now 2,773)"
+    }
+   ]
+  },
+  {
    "key": "stamps",
    "owners": [
     "Autistopher"
@@ -694,7 +870,7 @@
     "next_stage": "Early W7",
     "score": 3,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Stamps"
     ]
@@ -856,7 +1032,7 @@
     "next_stage": "Early W7",
     "score": 3,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Achievements"
     ]
@@ -962,7 +1138,7 @@
     "next_stage": "Mid W7",
     "score": 2,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Beanstalk"
     ]
@@ -1159,7 +1335,7 @@
     "next_stage": "Mid W7",
     "score": 2,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Breeding"
     ]
@@ -1330,7 +1506,7 @@
     "next_stage": "Mid W7",
     "score": 2,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Salt Lick"
     ]
@@ -1419,7 +1595,7 @@
     "next_stage": "Late W7",
     "score": 2,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Cooking"
     ]
@@ -1564,7 +1740,7 @@
     "next_stage": "Late W7",
     "score": 2,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Cooking"
     ]
@@ -1684,8 +1860,8 @@
     "next_tier": 26,
     "next_stage": "Late W7",
     "score": 1,
-    "days_to_next_tier": 6.9,
-    "time_weight": "about 6.9 days to next tier (trend over 6.9 days)",
+    "days_to_next_tier": 7.0,
+    "time_weight": "about 7.0 days to next tier (trend over 7.0 days)",
     "sections": [
      "Vials"
     ]
@@ -1794,7 +1970,7 @@
     "next_stage": "Late W7",
     "score": 1,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Armor Sets"
     ]
@@ -1907,133 +2083,6 @@
    "consider": []
   },
   {
-   "key": "farming",
-   "owners": [
-    "Autiszemo"
-   ],
-   "behind": {
-    "rated": true,
-    "stage": "Mid W7",
-    "account_stage": "Late W7",
-    "stage_gap": 1,
-    "tier": 8,
-    "next_tier": 9,
-    "next_stage": "Late W7",
-    "score": 1,
-    "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
-    "sections": [
-     "Farming"
-    ]
-   },
-   "creators": [
-    {
-     "stage": "Early W7",
-     "label": "Crop discoveries to unlock OG",
-     "note": "Before Overgrowth, focus on crop discoveries (ladder r1, done: OG unlocked)",
-     "source": "Griffy 2026-10-16 yxgmoZQ59mY 00:22:14",
-     "date": "2026-10-16",
-     "drivers": [
-      {
-       "name": "Overgrowth unlocked",
-       "data": "account.farming.market.8.level",
-       "target": 1
-      },
-      {
-       "name": "Crops found",
-       "data": "account.farming.cropsFound"
-      }
-     ]
-    },
-    {
-     "stage": "Mid W7",
-     "label": "Rank Boost + More Beenz to 100",
-     "note": "Rank Boost = more land rank XP; production caps at 100x (ladder r2)",
-     "source": "Nocturne 2024-07-25 MgLk7zP1vh8 00:01:32",
-     "date": "2024-07-25",
-     "drivers": [
-      {
-       "name": "Rank Boost level",
-       "data": "account.farming.market.7.level",
-       "target": 100
-      },
-      {
-       "name": "More Beenz level",
-       "data": "account.farming.market.6.level",
-       "target": 100
-      }
-     ]
-    },
-    {
-     "stage": "Mid W7",
-     "label": "Nutritious Soil, Stronger Vines",
-     "note": "Both help, Nutritious Soil is the main focus; Stronger Vines 170 (ladder r3, target my read)",
-     "source": "Griffy 2026-11-07 __0_dvPFI_E 00:17:48",
-     "date": "2026-11-07",
-     "drivers": [
-      {
-       "name": "Nutritious Soil level",
-       "data": "account.farming.market.2.level"
-      },
-      {
-       "name": "Stronger Vines level",
-       "data": "account.farming.market.1.level",
-       "target": 170
-      }
-     ]
-    }
-   ],
-   "creator_gap": false,
-   "data": [
-    {
-     "driver": "Overgrowth unlocked",
-     "now": 1,
-     "target": 1,
-     "note": null
-    },
-    {
-     "driver": "Crops found",
-     "now": 294,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Rank Boost level",
-     "now": 92,
-     "target": 100,
-     "note": null
-    },
-    {
-     "driver": "More Beenz level",
-     "now": 123,
-     "target": 100,
-     "note": null
-    },
-    {
-     "driver": "Nutritious Soil level",
-     "now": 175,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Stronger Vines level",
-     "now": 178,
-     "target": 170,
-     "note": null
-    }
-   ],
-   "steps": [
-    {
-     "who": "Global",
-     "text": "Farming: spend 387 land rank points (Soil EXP Boost +161, Soil EXP Superboost +133, Soil EXP Megaboost +93)",
-     "why": "corgan rankXp: +50.1% rank XP",
-     "gain_rank": 0
-    }
-   ],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
    "key": "equinox",
    "owners": [
     "Autistopher"
@@ -2048,7 +2097,7 @@
     "next_stage": "Late W7",
     "score": 1,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Equinox"
     ]
@@ -2195,7 +2244,141 @@
      "note": null
     }
    ],
-   "steps": [],
+   "steps": [
+    {
+     "who": "Global",
+     "text": "Equinox: open dream needs dungeons: Defeat the Caustic Glaciaxus (last W3 dungeon boss)",
+     "why": "0/1 done; clears it for +25% Equinox Bar fill rate; 216 boosted dungeon runs banked",
+     "gain_rank": 0
+    }
+   ],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
+   "key": "farming",
+   "owners": [
+    "Autiszemo"
+   ],
+   "behind": {
+    "rated": true,
+    "stage": "Mid W7",
+    "account_stage": "Late W7",
+    "stage_gap": 1,
+    "tier": 8,
+    "next_tier": 9,
+    "next_stage": "Late W7",
+    "score": 1,
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 7.0 days: unweighted",
+    "sections": [
+     "Farming"
+    ]
+   },
+   "creators": [
+    {
+     "stage": "Early W7",
+     "label": "Crop discoveries to unlock OG",
+     "note": "Before Overgrowth, focus on crop discoveries (ladder r1, done: OG unlocked)",
+     "source": "Griffy 2026-10-16 yxgmoZQ59mY 00:22:14",
+     "date": "2026-10-16",
+     "drivers": [
+      {
+       "name": "Overgrowth unlocked",
+       "data": "account.farming.market.8.level",
+       "target": 1
+      },
+      {
+       "name": "Crops found",
+       "data": "account.farming.cropsFound"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Rank Boost + More Beenz to 100",
+     "note": "Rank Boost = more land rank XP; production caps at 100x (ladder r2)",
+     "source": "Nocturne 2024-07-25 MgLk7zP1vh8 00:01:32",
+     "date": "2024-07-25",
+     "drivers": [
+      {
+       "name": "Rank Boost level",
+       "data": "account.farming.market.7.level",
+       "target": 100
+      },
+      {
+       "name": "More Beenz level",
+       "data": "account.farming.market.6.level",
+       "target": 100
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Nutritious Soil, Stronger Vines",
+     "note": "Both help, Nutritious Soil is the main focus; Stronger Vines 170 (ladder r3, target my read)",
+     "source": "Griffy 2026-11-07 __0_dvPFI_E 00:17:48",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Nutritious Soil level",
+       "data": "account.farming.market.2.level"
+      },
+      {
+       "name": "Stronger Vines level",
+       "data": "account.farming.market.1.level",
+       "target": 170
+      }
+     ]
+    }
+   ],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Overgrowth unlocked",
+     "now": 1,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Crops found",
+     "now": 294,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Rank Boost level",
+     "now": 92,
+     "target": 100,
+     "note": null
+    },
+    {
+     "driver": "More Beenz level",
+     "now": 123,
+     "target": 100,
+     "note": null
+    },
+    {
+     "driver": "Nutritious Soil level",
+     "now": 175,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Stronger Vines level",
+     "now": 178,
+     "target": 170,
+     "note": null
+    }
+   ],
+   "steps": [
+    {
+     "who": "Global",
+     "text": "Farming: spend 387 land rank points (Soil EXP Boost +161, Soil EXP Superboost +133, Soil EXP Megaboost +93)",
+     "why": "corgan rankXp: +50.1% rank XP",
+     "gain_rank": 0
+    }
+   ],
    "dropped_non_moves": [],
    "consider": []
   },
@@ -2214,7 +2397,7 @@
     "next_stage": "Late W7",
     "score": 1,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Post Office"
     ]
@@ -2334,7 +2517,7 @@
     "next_stage": null,
     "score": 0,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Divinity"
     ]
@@ -2519,7 +2702,7 @@
     {
      "who": "Bish",
      "text": "Divinity: level Arctis blessing 140 -> 141",
-     "why": "now +546% Divinity PTS Gain; costs 3.62B gold, you have 56.8B",
+     "why": "now +546% Divinity PTS Gain; costs 3.62B gold, you have 80.8B",
      "gain_rank": 0
     },
     {
@@ -2537,19 +2720,19 @@
     {
      "who": "Bish",
      "text": "Divinity: level Omniphau blessing 140 -> 141",
-     "why": "now +728% Divinity PTS Gain; costs 43.5M particles, you have 21B",
+     "why": "now +728% Divinity PTS Gain; costs 43.5M particles, you have 24.7B",
      "gain_rank": 0
     },
     {
      "who": "Bish",
      "text": "Divinity: level Purrmep blessing 199 -> 200",
-     "why": "now +776% Sailing Speed; costs 1.17e+35 coins, you have 3.45e+37",
+     "why": "now +776% Sailing Speed; costs 1.17e+35 coins, you have 4.03e+37",
      "gain_rank": 0
     },
     {
      "who": "Bish",
      "text": "Divinity: level Flutterbis blessing 130 -> 131",
-     "why": "now +169% Total Damage; costs 894M particles, you have 21B",
+     "why": "now +169% Total Damage; costs 894M particles, you have 24.7B",
      "gain_rank": 0
     },
     {
@@ -2561,7 +2744,7 @@
     {
      "who": "Bish",
      "text": "Divinity: level Bagur blessing 80 -> 81",
-     "why": "now +520% Sailing Speed; costs 13.3M particles, you have 21B",
+     "why": "now +520% Sailing Speed; costs 13.3M particles, you have 24.7B",
      "gain_rank": 0
     }
    ],
@@ -2583,7 +2766,7 @@
     "next_stage": null,
     "score": 0,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Islands"
     ]
@@ -2748,7 +2931,7 @@
     "next_stage": null,
     "score": 0,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Refinery"
     ]
@@ -2831,13 +3014,13 @@
    "data": [
     {
      "driver": "Redox rank",
-     "now": 56,
+     "now": 57,
      "target": null,
      "note": null
     },
     {
      "driver": "Explosive rank",
-     "now": 40,
+     "now": 41,
      "target": null,
      "note": null
     },
@@ -2965,7 +3148,7 @@
     "next_stage": null,
     "score": 0,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Rift"
     ]
@@ -3037,7 +3220,7 @@
     },
     {
      "driver": "Current rift progress",
-     "now": 0,
+     "now": 1,
      "target": null,
      "note": null
     },
@@ -3058,7 +3241,174 @@
     {
      "who": "Global",
      "text": "Rift 67: Defeat all mobs before they respawn on 3 characters.",
-     "why": "0 of 3 characters done",
+     "why": "1 of 3 characters done",
+     "gain_rank": 0
+    }
+   ],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
+   "key": "statues",
+   "owners": [
+    "Autistabish",
+    "Autistastic",
+    "Autisticles",
+    "Autistomatic"
+   ],
+   "behind": {
+    "rated": true,
+    "stage": "True Max",
+    "account_stage": "Late W7",
+    "stage_gap": -2,
+    "tier": 0,
+    "next_tier": 0,
+    "next_stage": null,
+    "score": 0,
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 7.0 days: unweighted",
+    "sections": [
+     "Statues"
+    ]
+   },
+   "creators": [
+    {
+     "stage": "Late W6",
+     "label": "Kachow to Onyx, then up to the pack",
+     "note": "Ladder r1: 100K statue quest pays 10,000 Kachow per character; deposit 20K to onyx it, hold the rest for deposit multipliers; objective 240",
+     "source": "Griffy 2023-08-24 a027FWpMQbc 00:06:53",
+     "date": "2023-08-24",
+     "drivers": [
+      {
+       "name": "Kachow onyx",
+       "data": "account.statues.5.onyxStatue",
+       "target": true
+      },
+      {
+       "name": "Kachow level",
+       "data": "account.statues.5.level",
+       "target": 240
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Startue Exp bubble 240",
+     "note": "Ladder r2",
+     "source": "Toolbox",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Startue Exp bubble level",
+       "data": "account.alchemy.bubbles.kazam.2.level",
+       "target": 240
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Onyx Lantern artifact tier 7",
+     "note": "Ladder r3: Onyx statues give 2.30x now",
+     "source": "Toolbox",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Onyx Lantern tier",
+       "data": "account.sailing.artifacts.30.acquired",
+       "target": 7
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Dragon Statue 800",
+     "note": "Dragon statue multiplies every statue; farm W4 golems in the hole for it",
+     "source": "Pulse 2026-11-10 rsgOxkgDcNg 00:00:32",
+     "date": "2026-11-10",
+     "drivers": [
+      {
+       "name": "Dragon statue level",
+       "data": "account.statues.29.level",
+       "target": 800
+      }
+     ]
+    },
+    {
+     "stage": "Practical Max",
+     "label": "Statues 700-800 via Double Ain't Nothing",
+     "note": "Ladder r4: statue drops in bundles; Pulse S tier",
+     "source": "Pulse 2026-09-25 UrAwekQpjOE 00:03:34",
+     "date": "2026-09-25",
+     "drivers": [
+      {
+       "name": "Double Aint Enough level",
+       "data": "account.legendTalents.talents.5.level",
+       "target": 5
+      },
+      {
+       "name": "Power statue level",
+       "data": "account.statues.0.level",
+       "target": 700
+      }
+     ]
+    }
+   ],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Kachow onyx",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Kachow level",
+     "now": 36,
+     "target": 240,
+     "note": null
+    },
+    {
+     "driver": "Startue Exp bubble level",
+     "now": 200,
+     "target": 240,
+     "note": null
+    },
+    {
+     "driver": "Onyx Lantern tier",
+     "now": 4,
+     "target": 7,
+     "note": null
+    },
+    {
+     "driver": "Dragon statue level",
+     "now": 202,
+     "target": 800,
+     "note": null
+    },
+    {
+     "driver": "Double Aint Enough level",
+     "now": 5,
+     "target": 5,
+     "note": null
+    },
+    {
+     "driver": "Power statue level",
+     "now": 448,
+     "target": 700,
+     "note": null
+    }
+   ],
+   "steps": [
+    {
+     "who": "Ticles",
+     "text": "Statues: drop exactly 1,000,000 Spelunky statues at the Statue Man -> Zenith",
+     "why": "Zenith tier is ready: 1,275,202 on this character, 1,644,956 owned in all; drop the exact stack, not a deposit",
+     "gain_rank": 0
+    },
+    {
+     "who": "Ticles",
+     "text": "Statues: stop depositing Coral, build the 20,000 stack here",
+     "why": "10,306 / 20,000 owned (8,080 on this character); Onyx needs one exact stack, deposits eat it",
      "gain_rank": 0
     }
    ],
@@ -3080,7 +3430,7 @@
     "next_stage": null,
     "score": 0,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Trapping"
     ]
@@ -3259,7 +3609,7 @@
     "next_stage": null,
     "score": 0,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Pay2Win"
     ]
@@ -3363,7 +3713,7 @@
     },
     {
      "driver": "Liquid N2 held",
-     "now": 66761.490410401,
+     "now": 67088.338575011,
      "target": null,
      "note": null
     }
@@ -3387,7 +3737,7 @@
     "next_stage": null,
     "score": 0,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Bribes"
     ]
@@ -3466,7 +3816,7 @@
     "next_stage": null,
     "score": 0,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Smithing"
     ]
@@ -3604,7 +3954,7 @@
     "next_stage": null,
     "score": 0,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Prayers"
     ]
@@ -3746,7 +4096,7 @@
     "next_stage": null,
     "score": 0,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Sampling"
     ]
@@ -3908,7 +4258,7 @@
     "next_stage": null,
     "score": 0,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Star Signs"
     ]
@@ -3984,160 +4334,6 @@
    "consider": []
   },
   {
-   "key": "statues",
-   "owners": [
-    "Autistabish",
-    "Autistastic",
-    "Autisticles",
-    "Autistomatic"
-   ],
-   "behind": {
-    "rated": true,
-    "stage": "True Max",
-    "account_stage": "Late W7",
-    "stage_gap": -2,
-    "tier": 0,
-    "next_tier": 0,
-    "next_stage": null,
-    "score": 0,
-    "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
-    "sections": [
-     "Statues"
-    ]
-   },
-   "creators": [
-    {
-     "stage": "Late W6",
-     "label": "Kachow to Onyx, then up to the pack",
-     "note": "Ladder r1: 100K statue quest pays 10,000 Kachow per character; deposit 20K to onyx it, hold the rest for deposit multipliers; objective 240",
-     "source": "Griffy 2023-08-24 a027FWpMQbc 00:06:53",
-     "date": "2023-08-24",
-     "drivers": [
-      {
-       "name": "Kachow onyx",
-       "data": "account.statues.5.onyxStatue",
-       "target": true
-      },
-      {
-       "name": "Kachow level",
-       "data": "account.statues.5.level",
-       "target": 240
-      }
-     ]
-    },
-    {
-     "stage": "Early W7",
-     "label": "Startue Exp bubble 240",
-     "note": "Ladder r2",
-     "source": "Toolbox",
-     "date": "2026-11-27",
-     "drivers": [
-      {
-       "name": "Startue Exp bubble level",
-       "data": "account.alchemy.bubbles.kazam.2.level",
-       "target": 240
-      }
-     ]
-    },
-    {
-     "stage": "Mid W7",
-     "label": "Onyx Lantern artifact tier 7",
-     "note": "Ladder r3: Onyx statues give 2.30x now",
-     "source": "Toolbox",
-     "date": "2026-11-27",
-     "drivers": [
-      {
-       "name": "Onyx Lantern tier",
-       "data": "account.sailing.artifacts.30.acquired",
-       "target": 7
-      }
-     ]
-    },
-    {
-     "stage": "Late W7",
-     "label": "Dragon Statue 800",
-     "note": "Dragon statue multiplies every statue; farm W4 golems in the hole for it",
-     "source": "Pulse 2026-11-10 rsgOxkgDcNg 00:00:32",
-     "date": "2026-11-10",
-     "drivers": [
-      {
-       "name": "Dragon statue level",
-       "data": "account.statues.29.level",
-       "target": 800
-      }
-     ]
-    },
-    {
-     "stage": "Practical Max",
-     "label": "Statues 700-800 via Double Ain't Nothing",
-     "note": "Ladder r4: statue drops in bundles; Pulse S tier",
-     "source": "Pulse 2026-09-25 UrAwekQpjOE 00:03:34",
-     "date": "2026-09-25",
-     "drivers": [
-      {
-       "name": "Double Aint Enough level",
-       "data": "account.legendTalents.talents.5.level",
-       "target": 5
-      },
-      {
-       "name": "Power statue level",
-       "data": "account.statues.0.level",
-       "target": 700
-      }
-     ]
-    }
-   ],
-   "creator_gap": false,
-   "data": [
-    {
-     "driver": "Kachow onyx",
-     "now": true,
-     "target": true,
-     "note": null
-    },
-    {
-     "driver": "Kachow level",
-     "now": 36,
-     "target": 240,
-     "note": null
-    },
-    {
-     "driver": "Startue Exp bubble level",
-     "now": 200,
-     "target": 240,
-     "note": null
-    },
-    {
-     "driver": "Onyx Lantern tier",
-     "now": 4,
-     "target": 7,
-     "note": null
-    },
-    {
-     "driver": "Dragon statue level",
-     "now": 202,
-     "target": 800,
-     "note": null
-    },
-    {
-     "driver": "Double Aint Enough level",
-     "now": 5,
-     "target": 5,
-     "note": null
-    },
-    {
-     "driver": "Power statue level",
-     "now": 448,
-     "target": 700,
-     "note": null
-    }
-   ],
-   "steps": [],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
    "key": "atom_collider",
    "owners": [
     "Autistastic"
@@ -4152,7 +4348,7 @@
     "next_stage": "Practical Max",
     "score": 0,
     "days_to_next_tier": 3.5,
-    "time_weight": "about 3.5 days to next tier (trend over 6.9 days)",
+    "time_weight": "about 3.5 days to next tier (trend over 7.0 days)",
     "sections": [
      "Atom Collider"
     ]
@@ -4540,7 +4736,7 @@
     },
     {
      "driver": "Gambit points",
-     "now": 2226565.5533085424,
+     "now": 2227311.350323988,
      "target": 2883555,
      "note": null
     },
@@ -4800,19 +4996,19 @@
    "data": [
     {
      "driver": "Total build rate",
-     "now": 85612741644182.12,
+     "now": 86357790451255.48,
      "target": null,
      "note": null
     },
     {
      "driver": "Player con EXP rate",
-     "now": 3952311501415.3096,
+     "now": 3097846617816.5405,
      "target": null,
      "note": null
     },
     {
      "driver": "Players build rate",
-     "now": 6024483181922.218,
+     "now": 6074917233345.306,
      "target": null,
      "note": null
     }
@@ -5586,6 +5782,143 @@
    "consider": []
   },
   {
+   "key": "killroy",
+   "owners": [
+    "Autistacular",
+    "Autistastic",
+    "Autistocat"
+   ],
+   "behind": {
+    "rated": false,
+    "stage": null,
+    "account_stage": "Late W7",
+    "stage_gap": null,
+    "score": 0,
+    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
+   },
+   "creators": [
+    {
+     "stage": "Late W6",
+     "label": "Skulls upgrade to 16",
+     "note": "Ladder r1: AutoReview target ratio",
+     "source": "AutoReview",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Bonus Skulls level",
+       "data": "account.killroy.upgrades[upgrade=+1% Bonus Skulls].level",
+       "target": 16
+      },
+      {
+       "name": "Skulls",
+       "data": "account.killroy.skulls"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Dungeon Credits + Pearls 1 level each",
+     "note": "Ladder r2",
+     "source": "AutoReview",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Dungeon Drops level",
+       "data": "account.killroy.upgrades[upgrade=Dungeon Drops].level",
+       "target": 1
+      },
+      {
+       "name": "Pearl Drops level",
+       "data": "account.killroy.upgrades[upgrade=Pearl Drops].level",
+       "target": 1
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Permanent: Artifact Find, Masterclass Drops, then Jade/W7 EXP/Crop Evo",
+     "note": "Ladder r3",
+     "source": "AutoReview",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Perm Artifact Find",
+       "data": "account.killroy.permanentUpgrades.1.level"
+      },
+      {
+       "name": "Perm Masterclass Drops",
+       "data": "account.killroy.permanentUpgrades.6.level"
+      },
+      {
+       "name": "Perm W7 EXP",
+       "data": "account.killroy.permanentUpgrades.7.level"
+      }
+     ]
+    }
+   ],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Bonus Skulls level",
+     "now": 7,
+     "target": 16,
+     "note": null
+    },
+    {
+     "driver": "Skulls",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Dungeon Drops level",
+     "now": 0,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Pearl Drops level",
+     "now": 0,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Perm Artifact Find",
+     "now": 5,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Perm Masterclass Drops",
+     "now": 10,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Perm W7 EXP",
+     "now": 0,
+     "target": null,
+     "note": null
+    }
+   ],
+   "steps": [
+    {
+     "who": "Cat",
+     "text": "Killroy: run W3 Thermonuclear Climb this week (Mage slot)",
+     "why": "sim ~1.39K kills, ~69 skulls (best of 3 eligible; next best Naut 769)",
+     "gain_rank": 0
+    },
+    {
+     "who": "Tacular",
+     "text": "Killroy: run W1 The Base Of The Bark this week (Archer slot)",
+     "why": "sim ~1.35K kills, ~65 skulls (best of 2 eligible; next best Ticles 213)",
+     "gain_rank": 0
+    }
+   ],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
    "key": "lab_chips",
    "owners": [
     "Autistocat"
@@ -5943,7 +6276,7 @@
     },
     {
      "driver": "Legend points left",
-     "now": 1,
+     "now": 2,
      "target": null,
      "note": null
     }
@@ -6030,7 +6363,7 @@
    "data": [
     {
      "driver": "Max book level",
-     "now": 339,
+     "now": 364,
      "target": null,
      "note": null
     },
@@ -6042,7 +6375,7 @@
     },
     {
      "driver": "Book count",
-     "now": 188,
+     "now": 72,
      "target": null,
      "note": null
     },
@@ -6060,7 +6393,7 @@
     },
     {
      "driver": "Checkout time (s)",
-     "now": 3249,
+     "now": 863,
      "target": null,
      "note": null
     }
@@ -6475,7 +6808,7 @@
     },
     {
      "driver": "Shells",
-     "now": 1,
+     "now": 3,
      "target": null,
      "note": null
     },
@@ -6511,7 +6844,7 @@
     },
     {
      "driver": "Lumi",
-     "now": 7886.6996754785,
+     "now": 9149.8054417323,
      "target": null,
      "note": null
     }
@@ -6519,49 +6852,36 @@
    "steps": [
     {
      "who": "Global",
-     "text": "Menagerie: Claim Successful Operations (mission done)",
-     "why": "",
-     "gain_rank": 0
+     "text": "Menagerie: Crops Discovered: 294 of 300",
+     "why": "closest by percent done, not by time",
+     "gain_rank": 1
+    },
+    {
+     "who": "Global",
+     "text": "Menagerie: Account LV: 11.6K of 12K",
+     "why": "closest by percent done, not by time",
+     "gain_rank": 1
+    },
+    {
+     "who": "Global",
+     "text": "Menagerie: Best Waves: 1.21K of 1.3K",
+     "why": "closest by percent done, not by time",
+     "gain_rank": 1
+    },
+    {
+     "who": "Global",
+     "text": "Menagerie: Turkey Meal LVs: 111 of 120",
+     "why": "closest by percent done, not by time",
+     "gain_rank": 1
+    },
+    {
+     "who": "Global",
+     "text": "Menagerie: Successful Operations: 22 of 26",
+     "why": "closest by percent done, not by time",
+     "gain_rank": 1
     }
    ],
-   "dropped_non_moves": [
-    {
-     "who": "Global",
-     "text": "Menagerie: Closest shell missions (closest by percent done, not by time)",
-     "why": "",
-     "gain_rank": 0
-    },
-    {
-     "who": "Global",
-     "text": "Menagerie:   Crops Discovered: 294 of 300",
-     "why": "",
-     "gain_rank": 0
-    },
-    {
-     "who": "Global",
-     "text": "Menagerie:   Account LV: 11.5K of 12K",
-     "why": "",
-     "gain_rank": 0
-    },
-    {
-     "who": "Global",
-     "text": "Menagerie:   Best Waves: 1.21K of 1.3K",
-     "why": "",
-     "gain_rank": 0
-    },
-    {
-     "who": "Global",
-     "text": "Menagerie:   Turkey Meal LVs: 111 of 120",
-     "why": "",
-     "gain_rank": 0
-    },
-    {
-     "who": "Global",
-     "text": "Menagerie:   Minehead wins: 10 of 12",
-     "why": "",
-     "gain_rank": 0
-    }
-   ],
+   "dropped_non_moves": [],
    "consider": []
   },
   {
@@ -6705,7 +7025,7 @@
     },
     {
      "driver": "Minehead currency",
-     "now": 4042.99433831699,
+     "now": 5235.2657860166,
      "target": null,
      "note": null
     }
@@ -6788,7 +7108,7 @@
    "steps": [
     {
      "who": "Global",
-     "text": "Obols: Glacial Guild: W3 Wam Wonderland, Sun 6pm ET (Knight obol for the Slab drops there (Ice Guard, 1 in 60, Griffy))",
+     "text": "Obols: Glacial Guild: W3 Mamooooth Mountain, Mon 2pm ET (Knight obol for the Slab drops there (Ice Guard, 1 in 60, Griffy))",
      "why": "",
      "gain_rank": 0
     },
@@ -6934,12 +7254,6 @@
    "dropped_non_moves": [
     {
      "who": "Global",
-     "text": "Obols:   W3 Mamooooth Mountain, Mon 2pm ET",
-     "why": "",
-     "gain_rank": 0
-    },
-    {
-     "who": "Global",
      "text": "Obols:   W3 Signature Slopes, Mon 9pm ET",
      "why": "",
      "gain_rank": 0
@@ -6953,6 +7267,12 @@
     {
      "who": "Global",
      "text": "Obols:   W3 Mamooooth Mountain, Thu 7am ET",
+     "why": "",
+     "gain_rank": 0
+    },
+    {
+     "who": "Global",
+     "text": "Obols:   W3 Overpass of Sound, Fri 10am ET",
      "why": "",
      "gain_rank": 0
     }
@@ -7085,7 +7405,7 @@
     },
     {
      "driver": "Grid points free",
-     "now": 0,
+     "now": 1,
      "target": null,
      "note": null
     },
@@ -7185,7 +7505,7 @@
     "next_stage": "Practical Max",
     "score": 0,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Sailing"
     ]
@@ -7261,7 +7581,7 @@
     },
     {
      "driver": "Artifact find chance, boat A before captain",
-     "now": 1861.8202247191011,
+     "now": 1867.8202247191011,
      "target": null,
      "note": null
     },
@@ -7273,7 +7593,7 @@
     },
     {
      "driver": "Fury Relic tier",
-     "now": 4,
+     "now": 5,
      "target": 5,
      "note": null
     },
@@ -7314,7 +7634,7 @@
    "consider": [
     {
      "kind": "active goal cost",
-     "text": "active goal pushes back 2 lines, biggest: Ticles: Glimbo: trade Char Coral for Monster Tax x15"
+     "text": "active goal pushes back 2 lines, biggest: Ticles: Statues: drop exactly 1,000,000 Spelunky statues at the Statue Man -> Zenith"
     }
    ]
   },
@@ -7426,7 +7746,7 @@
     },
     {
      "driver": "Spelunking POW",
-     "now": 10924332502292466000,
+     "now": 11254347670933470000,
      "target": null,
      "note": null
     },
@@ -7595,37 +7915,37 @@
     {
      "who": "Cat",
      "text": "Summoning: 1. Undying Units 140 -> 153",
-     "why": "army health 10.1T to 11.8T, damage 44.9T to 46.1T, all affordable now",
+     "why": "army health 10.1T to 11.9T, damage 44.9T to 46.1T, all affordable now",
      "gain_rank": 0
     },
     {
      "who": "Cat",
-     "text": "Summoning: 2. Glombolic Units 88 -> 93",
-     "why": "army health 10.1T to 11.8T, damage 44.9T to 46.1T, all affordable now",
+     "text": "Summoning: 2. Glombolic Units 88 -> 94",
+     "why": "army health 10.1T to 11.9T, damage 44.9T to 46.1T, all affordable now",
      "gain_rank": 0
     },
     {
      "who": "Cat",
      "text": "Summoning: 3. Infinite Health 151 -> 156",
-     "why": "army health 10.1T to 11.8T, damage 44.9T to 46.1T, all affordable now",
+     "why": "army health 10.1T to 11.9T, damage 44.9T to 46.1T, all affordable now",
      "gain_rank": 0
     },
     {
      "who": "Cat",
      "text": "Summoning: 4. Unit Hitpoints 252 -> 264",
-     "why": "army health 10.1T to 11.8T, damage 44.9T to 46.1T, all affordable now",
+     "why": "army health 10.1T to 11.9T, damage 44.9T to 46.1T, all affordable now",
      "gain_rank": 0
     },
     {
      "who": "Cat",
      "text": "Summoning: 5. Unit Wellness 207 -> 224",
-     "why": "army health 10.1T to 11.8T, damage 44.9T to 46.1T, all affordable now",
+     "why": "army health 10.1T to 11.9T, damage 44.9T to 46.1T, all affordable now",
      "gain_rank": 0
     },
     {
      "who": "Cat",
      "text": "Summoning: 6. Unit Ache Pea 197 -> 206",
-     "why": "army health 10.1T to 11.8T, damage 44.9T to 46.1T, all affordable now",
+     "why": "army health 10.1T to 11.9T, damage 44.9T to 46.1T, all affordable now",
      "gain_rank": 0
     }
    ],
@@ -7755,6 +8075,12 @@
      "who": "Cat",
      "text": "Super Talents: you have 2 points to spend",
      "why": "Griffy/Pulse picks, in their order: preset 1 (skilling): Skill Wiz; preset 2 (fighting): Arcane Crystals",
+     "gain_rank": 0
+    },
+    {
+     "who": "Tastic",
+     "text": "Super Talents: you have 1 point to spend",
+     "why": "unspent on the save",
      "gain_rank": 0
     },
     {
@@ -8002,175 +8328,6 @@
    "consider": []
   },
   {
-   "key": "tesseract",
-   "owners": [
-    "Autistocat"
-   ],
-   "behind": {
-    "rated": false,
-    "stage": null,
-    "account_stage": "Late W7",
-    "stage_gap": null,
-    "score": 0,
-    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
-   },
-   "creators": [
-    {
-     "stage": "Mid W7",
-     "label": "2000 total levels (Jewel of the North Winds)",
-     "note": "Ladder r1",
-     "source": "data",
-     "date": "2026-11-28",
-     "drivers": [
-      {
-       "name": "Total Tesseract levels",
-       "data": "account.tesseract.totalUpgradeLevels",
-       "target": 2000
-      },
-      {
-       "name": "Jewel of the North Winds level",
-       "data": "account.tesseract.upgrades[name=Jewel_of_the_North_Winds].level"
-      }
-     ]
-    },
-    {
-     "stage": "Late W7",
-     "label": "Inviting a Plus One above 200 (extra mob spawn)",
-     "note": "Ladder r2; Pulse: 205-210",
-     "source": "Pulse",
-     "date": "2026-09-13",
-     "drivers": [
-      {
-       "name": "Inviting a Plus One level",
-       "data": "account.tesseract.upgrades[name=Inviting_a_Plus_One].level",
-       "target": 200
-      }
-     ]
-    },
-    {
-     "stage": "Late W7",
-     "label": "2-min claims until claim multi ~50x, then the big claims",
-     "note": "Ladder r3; no save path for the claim multi",
-     "source": "Pulse",
-     "date": "2026-10-20",
-     "drivers": []
-    },
-    {
-     "stage": "Late W7",
-     "label": "2050 (Arcanist Damage IV), 2350 (Eternal Stream), 2600, 2750 (Fractal Tesseract)",
-     "note": "Ladder r4",
-     "source": "data",
-     "date": "2026-11-28",
-     "drivers": [
-      {
-       "name": "Total Tesseract levels",
-       "data": "account.tesseract.totalUpgradeLevels",
-       "target": 2750
-      },
-      {
-       "name": "Fractal Tesseract level",
-       "data": "account.tesseract.upgrades[name=Fractal_Tesseract].level"
-      },
-      {
-       "name": "Eternal Stream level",
-       "data": "account.tesseract.upgrades[name=Eternal_Stream].level"
-      }
-     ]
-    }
-   ],
-   "creator_gap": false,
-   "data": [
-    {
-     "driver": "Total Tesseract levels",
-     "now": 2773,
-     "target": 2000,
-     "note": null
-    },
-    {
-     "driver": "Jewel of the North Winds level",
-     "now": 1,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Inviting a Plus One level",
-     "now": 86,
-     "target": 200,
-     "note": null
-    },
-    {
-     "driver": "Total Tesseract levels",
-     "now": 2773,
-     "target": 2750,
-     "note": null
-    },
-    {
-     "driver": "Fractal Tesseract level",
-     "now": 12,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Eternal Stream level",
-     "now": 30,
-     "target": null,
-     "note": null
-    }
-   ],
-   "steps": [
-    {
-     "who": "Cat",
-     "text": "Tesseract: 1. Verdon Hoarding 43 -> 46",
-     "why": "+7% form damage, +5% tachyons",
-     "gain_rank": 0
-    },
-    {
-     "who": "Cat",
-     "text": "Tesseract: 2. Arcanist Cataclysm III 70 -> 78",
-     "why": "+7% form damage, +5% tachyons",
-     "gain_rank": 0
-    },
-    {
-     "who": "Cat",
-     "text": "Tesseract: 3. Arcanist Damage III 125 -> 133",
-     "why": "+7% form damage, +5% tachyons",
-     "gain_rank": 0
-    },
-    {
-     "who": "Cat",
-     "text": "Tesseract: 4. Ripple in Spacetime 58 -> 60",
-     "why": "+7% form damage, +5% tachyons",
-     "gain_rank": 0
-    },
-    {
-     "who": "Cat",
-     "text": "Tesseract: 5. Fractal Tesseract 12 -> 13",
-     "why": "+7% form damage, +5% tachyons",
-     "gain_rank": 0
-    },
-    {
-     "who": "Cat",
-     "text": "Tesseract: 6. Arcanist Damage IV 202 -> 210",
-     "why": "+7% form damage, +5% tachyons",
-     "gain_rank": 0
-    }
-   ],
-   "dropped_non_moves": [
-    {
-     "who": "Cat",
-     "text": "Tesseract: Next unlock: Astrology Cultism at 2,850 total levels (now 2,773)",
-     "why": "+7% form damage, +5% tachyons",
-     "gain_rank": 0
-    }
-   ],
-   "consider": [
-    {
-     "kind": "next unlock",
-     "text": "Next unlock: Astrology Cultism at 2,850 total levels (now 2,773)"
-    }
-   ]
-  },
-  {
    "key": "the_button",
    "owners": [
     "Autisticles"
@@ -8373,7 +8530,7 @@
    "data": [
     {
      "driver": "Tome total points",
-     "now": 40724,
+     "now": 40721,
      "target": null,
      "note": null
     },
@@ -8424,31 +8581,31 @@
     {
      "who": "Global",
      "text": "Tome: Items Found: 1.62K of 1.62K",
-     "why": "closest to their next step",
+     "why": "Top 25%; pace needs 2 saves a day apart; closest to their next step",
      "gain_rank": 9
     },
     {
      "who": "Global",
      "text": "Tome: Total Cooking Meals LV: 8.14K of 8.16K",
-     "why": "closest to their next step",
+     "why": "Top 25%; pace needs 2 saves a day apart; closest to their next step",
      "gain_rank": 9
     },
     {
      "who": "Global",
      "text": "Tome: Highest Killroy Score on a Warrior: 1.09K of 1.09K",
-     "why": "closest to their next step",
+     "why": "Top 25%; pace needs 2 saves a day apart; closest to their next step",
      "gain_rank": 9
     },
     {
      "who": "Global",
      "text": "Tome: Total Digits of all Deathnote Kills: 1.04K of 1.05K",
-     "why": "closest to their next step",
+     "why": "Top 25%; pace needs 2 saves a day apart; closest to their next step",
      "gain_rank": 9
     },
     {
      "who": "Global",
      "text": "Tome: Total Research Grid Upgrades: 85 of 88",
-     "why": "closest to their next step",
+     "why": "Top 25%; pace needs 2 saves a day apart; closest to their next step",
      "gain_rank": 9
     }
    ],
@@ -8470,7 +8627,7 @@
     "next_stage": "Practical Max",
     "score": 0,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Upgrade Vault"
     ]
@@ -8558,7 +8715,7 @@
     },
     {
      "driver": "Autistopher coins",
-     "now": 1.89144527265696e+36,
+     "now": 2.661690047182121e+36,
      "target": null,
      "note": null
     },
@@ -8679,12 +8836,110 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Mid W6",
+     "label": "Breezy Battle wave 14 (souls start dropping there), Nocturne Breezy setup",
+     "note": "Ladder r1; totem 7 = Breezy is my read",
+     "source": "Griffy + Nocturne",
+     "date": "2026-10-28",
+     "drivers": [
+      {
+       "name": "Breezy Battle best wave (totem 7, my read)",
+       "data": "account.totems.6.maxWave",
+       "target": 14
+      },
+      {
+       "name": "Puffpuff Overpass totem best wave",
+       "data": "account.totems.7.maxWave"
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Citric Conflict: push as far as the setup allows; wave 28 finish line = my read",
+     "note": "Ladder r2",
+     "source": "Nocturne",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Citric Conflict best wave",
+       "data": "account.totems[name=Tower_Defence_6].maxWave",
+       "target": 28
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Goblin Gorefest wave 10 (Big Brain Time), 25 (Skilled Dimwit), 81 (Shiny Snitch)",
+     "note": "Ladder r3; 10 and 25 fan source, verify in game",
+     "source": "Griffy",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Goblin Gorefest best wave",
+       "data": "account.totems[name=Goblin_Gorefest].maxWave",
+       "target": 81
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Worship 500+ on the characters Equinox/Menagerie need",
+     "note": "Ladder r4, my read",
+     "source": "my_read",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Bish Worship level",
+       "data": "characters.4.skillsInfo.worship.level",
+       "target": 500
+      },
+      {
+       "name": "Tacular Worship level",
+       "data": "characters.5.skillsInfo.worship.level",
+       "target": 500
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Breezy Battle best wave (totem 7, my read)",
+     "now": 110,
+     "target": 14,
+     "note": null
+    },
+    {
+     "driver": "Puffpuff Overpass totem best wave",
+     "now": 100,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Citric Conflict best wave",
+     "now": 140,
+     "target": 28,
+     "note": null
+    },
+    {
+     "driver": "Goblin Gorefest best wave",
+     "now": 190,
+     "target": 81,
+     "note": null
+    },
+    {
+     "driver": "Bish Worship level",
+     "now": 166,
+     "target": 500,
+     "note": null
+    },
+    {
+     "driver": "Tacular Worship level",
+     "now": 133,
+     "target": 500,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Bish",
@@ -8694,12 +8949,7 @@
     }
    ],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "zenith_market",
@@ -8716,12 +8966,109 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W7",
+     "label": "Cheap levels: Lamp Boost, True Zen, Double Cluster, Bubble Boost (cheapest high value first)",
+     "note": "Ladder r1; numbers in the ladder are cluster costs (my read), no level target",
+     "source": "Pulse",
+     "date": "2026-11-15",
+     "drivers": [
+      {
+       "name": "Zenith Clusters on hand",
+       "data": "account.zenith.clusters"
+      },
+      {
+       "name": "Lamp Boost level",
+       "data": "account.zenith.market[name=LAMP_BOOST].level"
+      },
+      {
+       "name": "Double Cluster level",
+       "data": "account.zenith.market[name=DOUBLE_CLUSTER].level"
+      },
+      {
+       "name": "Bubble Boost level",
+       "data": "account.zenith.market[name=BUBBLE_BOOST].level"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Super Dupers Lv1 (50), then Kruk Bubbles Lv3 (74)",
+     "note": "Ladder r2; order my read",
+     "source": "Griffy",
+     "date": "2026-02-14",
+     "drivers": [
+      {
+       "name": "Super Dupers level",
+       "data": "account.zenith.market[name=SUPER_DUPERS].level",
+       "target": 1
+      },
+      {
+       "name": "Kruk Bubbles level",
+       "data": "account.zenith.market[name=KRUK_BUBBLES].level",
+       "target": 3
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "True Zen toward 250 (Pulse pushes his very high)",
+     "note": "Ladder r3; 250 = row max in the save",
+     "source": "Pulse",
+     "date": "2026-11-15",
+     "drivers": [
+      {
+       "name": "True Zen level",
+       "data": "account.zenith.market[name=TRUE_ZEN].level",
+       "target": 250
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Zenith Clusters on hand",
+     "now": 16,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Lamp Boost level",
+     "now": 3,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Double Cluster level",
+     "now": 21,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Bubble Boost level",
+     "now": 1,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Super Dupers level",
+     "now": 1,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Kruk Bubbles level",
+     "now": 2,
+     "target": 3,
+     "note": null
+    },
+    {
+     "driver": "True Zen level",
+     "now": 10,
+     "target": 250,
+     "note": null
+    }
+   ],
    "steps": [
     {
      "who": "Global",
@@ -8748,20 +9095,150 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "Quicc cauldron brew speed 0 -> brewing (697M/716M, 0 attempts)",
+     "note": "Ladder r1",
+     "source": "Toolbox",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Quicc brew speed",
+       "data": "account.alchemy.cauldrons.quicc.brewSpeed.value"
+      },
+      {
+       "name": "Quicc progress",
+       "data": "account.alchemy.cauldrons.quicc.progress"
+      },
+      {
+       "name": "Quicc next bubble req",
+       "data": "account.alchemy.cauldrons.quicc.req"
+      },
+      {
+       "name": "Power brew speed",
+       "data": "account.alchemy.cauldrons.power.brewSpeed.value"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Equinox Liquidvestment 5 -> 11",
+     "note": "Ladder r2; Zack's plan, no creator claim",
+     "source": "Zack",
+     "date": "2026-11-16",
+     "drivers": [
+      {
+       "name": "Liquidvestment level",
+       "data": "account.equinox.upgrades[name=Liquidvestment].lvl",
+       "target": 11
+      },
+      {
+       "name": "Water Droplets now",
+       "data": "account.alchemy.liquids.0"
+      },
+      {
+       "name": "Water Droplets cap",
+       "data": "account.alchemy.liquidCauldrons.0.maxLiquid"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Bleach cauldrons owned (Griffy S)",
+     "note": "Ladder r3; owned read from the capacity breakdown = my read",
+     "source": "Griffy",
+     "date": "2024-04-27",
+     "drivers": [
+      {
+       "name": "Liquid cauldron 1 Bleach/Dragonic %",
+       "data": "account.alchemy.liquidCauldrons.0.maxLiquidBreakdown.tree.1.children.1.children.0.value"
+      },
+      {
+       "name": "Liquid cauldron 2 Bleach %",
+       "data": "account.alchemy.liquidCauldrons.1.maxLiquidBreakdown.tree.1.children.1.children.0.value"
+      },
+      {
+       "name": "Liquid cauldron 3 Bleach %",
+       "data": "account.alchemy.liquidCauldrons.2.maxLiquidBreakdown.tree.1.children.1.children.0.value"
+      },
+      {
+       "name": "Liquid cauldron 4 Bleach %",
+       "data": "account.alchemy.liquidCauldrons.3.maxLiquidBreakdown.tree.1.children.1.children.0.value"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Quicc brew speed",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Quicc progress",
+     "now": 696774300.602707,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Quicc next bubble req",
+     "now": 716206175.1747787,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Power brew speed",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Liquidvestment level",
+     "now": 11,
+     "target": 11,
+     "note": null
+    },
+    {
+     "driver": "Water Droplets now",
+     "now": 93623.024585337,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Water Droplets cap",
+     "now": 93624,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Liquid cauldron 1 Bleach/Dragonic %",
+     "now": 300,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Liquid cauldron 2 Bleach %",
+     "now": 150,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Liquid cauldron 3 Bleach %",
+     "now": 150,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Liquid cauldron 4 Bleach %",
+     "now": 150,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "arcade",
@@ -8778,12 +9255,136 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "Spend 292 balls on S tier (Tab 1 talent points first)",
+     "note": "Ladder r1; Griffy tier list ~2025-01",
+     "source": "Griffy",
+     "date": "2025-01-02",
+     "drivers": [
+      {
+       "name": "Arcade balls",
+       "data": "account.arcade.balls"
+      },
+      {
+       "name": "Tab 1 Talent Pt row level",
+       "data": "account.arcade.shop.16.level"
+      },
+      {
+       "name": "Base Damage row level (Griffy F tier)",
+       "data": "account.arcade.shop.0.level"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Spirit Reindeer companion: 2x gold ball shop bonuses (0 -> 1)",
+     "note": "Ladder r2",
+     "source": "Toolbox",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Spirit Reindeer acquired",
+       "data": "account.companions.list[name=Spirit_Reindeer].acquired"
+      },
+      {
+       "name": "Gold ball multi",
+       "data": "account.arcade.goldBallMulti.value"
+      },
+      {
+       "name": "Gold balls",
+       "data": "account.arcade.goldBalls"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "First omega ball -> S tier bonus",
+     "note": "Ladder r3; Pulse 11-11: Research EXP best omega, then Multikill and Cooking speed",
+     "source": "Pulse",
+     "date": "2026-11-11",
+     "drivers": [
+      {
+       "name": "Omega balls",
+       "data": "account.arcade.omegaBalls"
+      },
+      {
+       "name": "Research XP row level",
+       "data": "account.arcade.shop.63.level"
+      },
+      {
+       "name": "Multikill per Tier row level",
+       "data": "account.arcade.shop.8.level"
+      },
+      {
+       "name": "Cooking Speed row level",
+       "data": "account.arcade.shop.28.level"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Arcade balls",
+     "now": 80,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Tab 1 Talent Pt row level",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Base Damage row level (Griffy F tier)",
+     "now": 11,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Spirit Reindeer acquired",
+     "now": true,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Gold ball multi",
+     "now": 7.7,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Gold balls",
+     "now": 2600,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Omega balls",
+     "now": 20,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Research XP row level",
+     "now": 31,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Multikill per Tier row level",
+     "now": 59,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Cooking Speed row level",
+     "now": 102,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
    "consider": []
@@ -8803,20 +9404,32 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W6",
+     "label": "Autoloot owned",
+     "note": "Ladder r1; only later use is turning it off for coin-walk quests (Griffy 2026-04-16)",
+     "source": "Griffy",
+     "date": "2024-05-11",
+     "drivers": [
+      {
+       "name": "AutoLoot flag (serverVars)",
+       "data": "account.serverVars.AutoLoot",
+       "target": 1
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "AutoLoot flag (serverVars)",
+     "now": 1,
+     "target": 1,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "ballot",
@@ -8833,20 +9446,108 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "Every reset: card shows the options with Griffy's tier (S: kills per kill, nuggets, shrine XP; A top: refinery; F: guild points) + pros/cons, never 'vote X'",
+     "note": "Ladder r1",
+     "source": "Griffy + Zack rule",
+     "date": "2026-01-29",
+     "drivers": [
+      {
+       "name": "Selected vote index",
+       "data": "account.voteBallot.selectedBonus.index"
+      },
+      {
+       "name": "Selected vote text",
+       "data": "account.voteBallot.selectedBonus.0"
+      },
+      {
+       "name": "Vote multi",
+       "data": "account.voteBallot.voteMulti"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Pre-stack for strong weeks: bank AFK 24h before kills-per-kill week; pre-stack divinity before divinity week",
+     "note": "Ladder r2; no save field, no driver",
+     "source": "Griffy / Pulse",
+     "date": "2026-07-29"
+    },
+    {
+     "stage": "Early W7",
+     "label": "Vote multi up: Crystal Cuttlefish +40%, Mashed Potato +5%, Poppy doubles Ballot + Meritocracy (consider around W7)",
+     "note": "Ladder r3; stage from Griffy's 'around W7'",
+     "source": "Griffy",
+     "date": "2026-09-21",
+     "drivers": [
+      {
+       "name": "Crystal Cuttlefish acquired",
+       "data": "account.companions.list[name=Crystal_Cuttlefish].acquired"
+      },
+      {
+       "name": "Poppy acquired",
+       "data": "account.companions.list[name=Poppy].acquired",
+       "target": true
+      },
+      {
+       "name": "Vote multi",
+       "data": "account.voteBallot.voteMulti"
+      },
+      {
+       "name": "Meritocracy multi",
+       "data": "account.voteBallot.meritocracyMult"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Selected vote index",
+     "now": 29,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Selected vote text",
+     "now": "Boosts_Crop_Value,_and_Farming_EXP_gain,_AND_Next_Crop_Chance_by_+{%",
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Vote multi",
+     "now": 2.55,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Crystal Cuttlefish acquired",
+     "now": true,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Poppy acquired",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Vote multi",
+     "now": 2.55,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Meritocracy multi",
+     "now": 1.75,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "basketball",
@@ -8863,20 +9564,101 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W6",
+     "label": "All 4 upgrades unlocked (done: 80/100/20/117)",
+     "note": "Ladder r1",
+     "source": "Toolbox (parser)",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Skill Efficiency unlocked (last unlock, 200 pts)",
+       "data": "account.highscores.minigameHighscores[name=hoops].upgrades.3.unlocked",
+       "target": true
+      },
+      {
+       "name": "Total hoops points",
+       "data": "account.highscores.minigameHighscores[name=hoops].totalPoints"
+      },
+      {
+       "name": "Hoops high score",
+       "data": "account.highscores.minigameHighscores[name=hoops].score"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W6",
+     "label": "my read: cheapest-gain first: Class EXP (cost 3), Damage (8), then Coins (403), Skill Eff (2,345)",
+     "note": "Ladder r2, my read, no creator order",
+     "source": "my_read",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Class EXP level",
+       "data": "account.highscores.minigameHighscores[name=hoops].upgrades.2.level"
+      },
+      {
+       "name": "Damage level",
+       "data": "account.highscores.minigameHighscores[name=hoops].upgrades.0.level"
+      },
+      {
+       "name": "Coins level",
+       "data": "account.highscores.minigameHighscores[name=hoops].upgrades.1.level"
+      },
+      {
+       "name": "Skill Efficiency level",
+       "data": "account.highscores.minigameHighscores[name=hoops].upgrades.3.level"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Skill Efficiency unlocked (last unlock, 200 pts)",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Total hoops points",
+     "now": 380,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Hoops high score",
+     "now": 26,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Class EXP level",
+     "now": 20,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Damage level",
+     "now": 105,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Coins level",
+     "now": 105,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Skill Efficiency level",
+     "now": 150,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "cape_vine",
@@ -8893,20 +9675,119 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W7",
+     "label": "Every non-pack cape deposited (15 now; pack/event capes = Zack's call)",
+     "note": "Ladder r1",
+     "source": "Pulse",
+     "date": "2026-11-01",
+     "drivers": [
+      {
+       "name": "Capes on the vine",
+       "data": "account.capeVine.totalCapes"
+      },
+      {
+       "name": "Eligible capes",
+       "data": "account.capeVine.totalEligibleCapes"
+      },
+      {
+       "name": "Vine bonus multi",
+       "data": "account.capeVine.bonusMulti"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Golden vine on the strongest damage cape, drop multi second, Defence last",
+     "note": "Ladder r2; which owned cape = my read",
+     "source": "Pulse",
+     "date": "2026-11-05",
+     "drivers": [
+      {
+       "name": "Golden slot cape",
+       "data": "account.capeVine.capesUsed.0.displayName"
+      },
+      {
+       "name": "Golden slot cape bonus",
+       "data": "account.capeVine.capesUsed.0.UQ1txt"
+      },
+      {
+       "name": "Golden slot is golden",
+       "data": "account.capeVine.capesUsed.0.golden"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "More golden vines: Ask Cathy button, class level 1000",
+     "note": "Ladder r3; +1 per 500 class levels after 1000 is a fan source",
+     "source": "Pulse",
+     "date": "2026-11-01",
+     "drivers": [
+      {
+       "name": "Golden vines",
+       "data": "account.capeVine.goldenVines"
+      },
+      {
+       "name": "Class level for next golden vine",
+       "data": "account.capeVine.nextGoldenVineClassLevel"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Capes on the vine",
+     "now": 16,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Eligible capes",
+     "now": 24,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Vine bonus multi",
+     "now": 1.16,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Golden slot cape",
+     "now": "Radiant_Amarok_Backstabber",
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Golden slot cape bonus",
+     "now": "%_DEFENCE",
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Golden slot is golden",
+     "now": true,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Golden vines",
+     "now": 1,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Class level for next golden vine",
+     "now": 1000,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "cards",
@@ -8923,12 +9804,157 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Mid W7",
+     "label": "Coralcave Guardian 321 / 400,001 -> 1 star, then double it (~7% DR multi doubled)",
+     "note": "Ladder r1",
+     "source": "Pulse",
+     "date": "2026-09-07",
+     "drivers": [
+      {
+       "name": "Coralcave Guardian cards",
+       "data": "account.cards.Coralcave_Guardian.amount",
+       "target": 400001
+      },
+      {
+       "name": "Coralcave Guardian stars",
+       "data": "account.cards.Coralcave_Guardian.stars"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Mantaray 0 / 6,000,001 and Ancientfish 0 / 20,000,001 started; Ancientfish replaces the lowest additive DR card even at base",
+     "note": "Ladder r2",
+     "source": "Pulse",
+     "date": "2026-09-13",
+     "drivers": [
+      {
+       "name": "Mantaray cards",
+       "data": "account.cards.Mantaray.amount"
+      },
+      {
+       "name": "Ancientfish cards",
+       "data": "account.cards.Ancientfish.amount"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "doubled slots (top left, bottom right) hold whichever multi gives the most DR",
+     "note": "Ladder r3; slot index 0 and 7 = my read",
+     "source": "Pulse",
+     "date": "2026-09-13",
+     "drivers": [
+      {
+       "name": "Naut doubled slot top left",
+       "data": "characters.8.cards.equippedCards.0.cardName"
+      },
+      {
+       "name": "Naut doubled slot bottom right",
+       "data": "characters.8.cards.equippedCards.7.cardName"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "improve card collection to build card sets before buying more exaltations",
+     "note": "Ladder r4",
+     "source": "Griffy",
+     "date": "2026-10-28",
+     "drivers": [
+      {
+       "name": "Naut card set",
+       "data": "characters.8.cards.cardSet.name"
+      },
+      {
+       "name": "Naut card set stars",
+       "data": "characters.8.cards.cardSet.stars"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "accuracy/damage cards: Wood Mushroom 5 -> 6 (14.4K of 151K), Bloodbone 5 -> 6 (30.5K of 227K)",
+     "note": "Ladder r5",
+     "source": "Griffy",
+     "date": "2026-05-03",
+     "drivers": [
+      {
+       "name": "Wood Mushroom cards",
+       "data": "account.cards.Wood_Mushroom.amount",
+       "target": 151291
+      },
+      {
+       "name": "Bloodbone cards",
+       "data": "account.cards.Bloodbone.amount",
+       "target": 226936
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Coralcave Guardian cards",
+     "now": 42282,
+     "target": 400001,
+     "note": null
+    },
+    {
+     "driver": "Coralcave Guardian stars",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Mantaray cards",
+     "now": 10396,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Ancientfish cards",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Naut doubled slot top left",
+     "now": "Chaotic_Amarok",
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Naut doubled slot bottom right",
+     "now": "Chaotic_Emperor",
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Naut card set",
+     "now": "Easy_Resources",
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Naut card set stars",
+     "now": 5,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Wood Mushroom cards",
+     "now": 14939,
+     "target": 151291,
+     "note": null
+    },
+    {
+     "driver": "Bloodbone cards",
+     "now": 66110,
+     "target": 226936,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
    "consider": []
@@ -8978,12 +10004,68 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "Stockpile tickets (W6 entry ~30 tickets)",
+     "note": "Ladder r1",
+     "source": "Griffy",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Colosseum tickets",
+       "data": "account.currencies.ColosseumTickets.totalAmount",
+       "target": 30
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Farm W5 + W6 colos for golden foods",
+     "note": "Ladder r2; W5 lagging behind W4 is my read",
+     "source": "Griffy",
+     "date": "2026-07-19",
+     "drivers": [
+      {
+       "name": "W5 colo high score",
+       "data": "account.highscores.coloHighscores[name=molten].score"
+      },
+      {
+       "name": "W6 colo high score",
+       "data": "account.highscores.coloHighscores[name=whimsical].score"
+      },
+      {
+       "name": "W4 colo high score",
+       "data": "account.highscores.coloHighscores[name=astro].score"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Colosseum tickets",
+     "now": 207,
+     "target": 30,
+     "note": null
+    },
+    {
+     "driver": "W5 colo high score",
+     "now": 26713692.1424889,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "W6 colo high score",
+     "now": 269024873.05361,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "W4 colo high score",
+     "now": 90705649.8926667,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
    "consider": []
@@ -9003,20 +10085,70 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W6",
+     "label": "Every base pet owned (Zack 2026-11-28; Toolbox raw copy carries no companion data, tournament block has no team)",
+     "note": "Ladder r1, my read, done per Zack; no count field, no driver",
+     "source": "my_read",
+     "date": "2026-11-28"
+    },
+    {
+     "stage": "Mid W6",
+     "label": "Doot owned (S, early-to-late power, falls off endgame)",
+     "note": "Ladder r2; Doot = King Doot is my read",
+     "source": "Griffy",
+     "date": "2026-07-19",
+     "drivers": [
+      {
+       "name": "King Doot acquired",
+       "data": "account.companions.list[name=King_Doot].acquired",
+       "target": true
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Rift Slug + Ancient Golem (A)",
+     "note": "Ladder r3",
+     "source": "Griffy",
+     "date": "2026-07-19",
+     "drivers": [
+      {
+       "name": "Rift Slug acquired",
+       "data": "account.companions.list[name=Rift_Slug].acquired",
+       "target": true
+      },
+      {
+       "name": "Ancient Golem acquired",
+       "data": "account.companions.list[name=Ancient_Golem].acquired",
+       "target": true
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "King Doot acquired",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Rift Slug acquired",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Ancient Golem acquired",
+     "now": true,
+     "target": true,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "construction_buildings",
@@ -9033,20 +10165,147 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Mid W6",
+     "label": "Talent Book Library 132 -> 201 (checkout speed)",
+     "note": "Ladder r1",
+     "source": "Griffy",
+     "date": "2026-10-28",
+     "drivers": [
+      {
+       "name": "Talent Book Library level",
+       "data": "account.towers.data[name=Talent_Book_Library].level",
+       "target": 201
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Death Note building while cheap; Trapper Drone 27 -> 50",
+     "note": "Ladder r2",
+     "source": "Griffy",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Death Note building level",
+       "data": "account.towers.data[name=Death_Note].level"
+      },
+      {
+       "name": "Death Note building max",
+       "data": "account.towers.data[name=Death_Note].maxLevel"
+      },
+      {
+       "name": "Trapper Drone level",
+       "data": "account.towers.data[name=Trapper_Drone].level",
+       "target": 50
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Shrines to 200 (Undead 72, Clover 100, Crescent 102, Pantheon 100, Summereading 100); Voidinator 67 -> 240",
+     "note": "Ladder r3",
+     "source": "AutoReview",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Undead Shrine building level",
+       "data": "account.towers.data[name=Undead_Shrine].level",
+       "target": 200
+      },
+      {
+       "name": "Clover Shrine building level",
+       "data": "account.towers.data[name=Clover_Shrine].level",
+       "target": 200
+      },
+      {
+       "name": "Crescent Shrine building level",
+       "data": "account.towers.data[name=Crescent_Shrine].level",
+       "target": 200
+      },
+      {
+       "name": "Pantheon Shrine building level",
+       "data": "account.towers.data[name=Pantheon_Shrine].level",
+       "target": 200
+      },
+      {
+       "name": "Summereading Shrine building level",
+       "data": "account.towers.data[name=Summereading_Shrine].level",
+       "target": 200
+      },
+      {
+       "name": "Voidinator level",
+       "data": "account.towers.data[name=Voidinator].level",
+       "target": 240
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Talent Book Library level",
+     "now": 201,
+     "target": 201,
+     "note": null
+    },
+    {
+     "driver": "Death Note building level",
+     "now": 51,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Death Note building max",
+     "now": 51,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Trapper Drone level",
+     "now": 45,
+     "target": 50,
+     "note": null
+    },
+    {
+     "driver": "Undead Shrine building level",
+     "now": 210,
+     "target": 200,
+     "note": null
+    },
+    {
+     "driver": "Clover Shrine building level",
+     "now": 210,
+     "target": 200,
+     "note": null
+    },
+    {
+     "driver": "Crescent Shrine building level",
+     "now": 210,
+     "target": 200,
+     "note": null
+    },
+    {
+     "driver": "Pantheon Shrine building level",
+     "now": 231,
+     "target": 200,
+     "note": null
+    },
+    {
+     "driver": "Summereading Shrine building level",
+     "now": 210,
+     "target": 200,
+     "note": null
+    },
+    {
+     "driver": "Voidinator level",
+     "now": 77,
+     "target": 240,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "crystal_spawn_chance",
@@ -9063,20 +10322,72 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "Ticles, Naut, Tachio: Non Predatory Loot Box points, Poop + Demon Genie equipped (doubled), picnic star talent; lift 0.674% to 1.46%",
+     "note": "Ladder r1",
+     "source": "Griffy",
+     "date": "2025-06-07",
+     "drivers": [
+      {
+       "name": "Ticles crystal chance %",
+       "data": "characters[name=Autisticles].crystalSpawnChance.breakdown.totalValue",
+       "target": 1.46
+      },
+      {
+       "name": "Naut crystal chance %",
+       "data": "characters[name=Autistronaut].crystalSpawnChance.breakdown.totalValue",
+       "target": 1.46
+      },
+      {
+       "name": "Tachio crystal chance %",
+       "data": "characters[name=Autistachio].crystalSpawnChance.breakdown.totalValue",
+       "target": 1.46
+      },
+      {
+       "name": "Bish crystal chance % (not on r1 list, flag)",
+       "data": "characters[name=Autistabish].crystalSpawnChance.breakdown.totalValue",
+       "target": 1.46
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Monolith farmer: ~30x drop rate + solid crystal chance (minimum ~10-15x)",
+     "note": "Ladder r2; drop rate not in parsed save, no drivers",
+     "source": "Griffy",
+     "date": "2026-11-07"
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Ticles crystal chance %",
+     "now": "2.25",
+     "target": 1.46,
+     "note": null
+    },
+    {
+     "driver": "Naut crystal chance %",
+     "now": "2.25",
+     "target": 1.46,
+     "note": null
+    },
+    {
+     "driver": "Tachio crystal chance %",
+     "now": "5.94",
+     "target": 1.46,
+     "note": null
+    },
+    {
+     "driver": "Bish crystal chance % (not on r1 list, flag)",
+     "now": "1.18",
+     "target": 1.46,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "dancing_coral",
@@ -9093,20 +10404,125 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W7",
+     "label": "Unlock 1.04x Class EXP per Pantheon Shrine level above 200 (991 Char Coral)",
+     "note": "Ladder r1",
+     "source": "AutoReview",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Char Coral bonus unlocked",
+       "data": "account.coralReef.dancingCoral[coralName=Char_Coral].unlocked",
+       "target": true
+      },
+      {
+       "name": "Pantheon Shrine level",
+       "data": "account.coralReef.dancingCoral[coralName=Char_Coral].level"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Then Research EXP (Clover), Minehead DMG/Money (Summereading), Lumi (Crescent), in game order",
+     "note": "Ladder r2; Gilded Coral from Magni Puffin on the side",
+     "source": "Pulse",
+     "date": "2026-10-16",
+     "drivers": [
+      {
+       "name": "Corals unlocked",
+       "data": "account.coralReef.unlockedCorals"
+      },
+      {
+       "name": "Neon Coral (Research EXP) unlocked",
+       "data": "account.coralReef.dancingCoral[coralName=Neon_Coral].unlocked",
+       "target": true
+      },
+      {
+       "name": "Aegean Coral (Minehead) unlocked",
+       "data": "account.coralReef.dancingCoral[coralName=Aegean_Coral].unlocked",
+       "target": true
+      },
+      {
+       "name": "Gilded Coral (Lumi) unlocked",
+       "data": "account.coralReef.dancingCoral[coralName=Gilded_Coral].unlocked",
+       "target": true
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Push Isaccian + Crystal shrines past 200 for POW/amber",
+     "note": "Ladder r3 (my read in the GOAL)",
+     "source": "my_read",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Isaccian Shrine level",
+       "data": "account.coralReef.dancingCoral[coralName=Vibrant_Coral].level",
+       "target": 200
+      },
+      {
+       "name": "Crystal Shrine level",
+       "data": "account.coralReef.dancingCoral[coralName=Glowing_Coral].level",
+       "target": 200
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Char Coral bonus unlocked",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Pantheon Shrine level",
+     "now": 231,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Corals unlocked",
+     "now": 4,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Neon Coral (Research EXP) unlocked",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Aegean Coral (Minehead) unlocked",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Gilded Coral (Lumi) unlocked",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Isaccian Shrine level",
+     "now": 246,
+     "target": 200,
+     "note": null
+    },
+    {
+     "driver": "Crystal Shrine level",
+     "now": 268,
+     "target": 200,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "darts",
@@ -9123,20 +10539,90 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W7",
+     "label": "Darter Trophy",
+     "note": "Ladder r1; do the minigame on cooldown (Griffy 2025-11-11)",
+     "source": "Griffy",
+     "date": "2026-04-23",
+     "drivers": [
+      {
+       "name": "Darts high score",
+       "data": "account.highscores.minigameHighscores[name=darts].score"
+      },
+      {
+       "name": "Darts total points",
+       "data": "account.highscores.minigameHighscores[name=darts].totalPoints"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Shop: Damage 178%, Talent PTS 15, Vault 1.79x cheaper, Move 7% -> keep raising",
+     "note": "Ladder r2",
+     "source": "Griffy",
+     "date": "2025-11-11",
+     "drivers": [
+      {
+       "name": "Damage row level",
+       "data": "account.highscores.minigameHighscores[name=darts].upgrades.0.level"
+      },
+      {
+       "name": "Talent PTS row level",
+       "data": "account.highscores.minigameHighscores[name=darts].upgrades.1.level"
+      },
+      {
+       "name": "Vault discount row level",
+       "data": "account.highscores.minigameHighscores[name=darts].upgrades.2.level"
+      },
+      {
+       "name": "Move speed row level",
+       "data": "account.highscores.minigameHighscores[name=darts].upgrades.3.level"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Darts high score",
+     "now": 243,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Darts total points",
+     "now": 279,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Damage row level",
+     "now": 178,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Talent PTS row level",
+     "now": 15,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Vault discount row level",
+     "now": 79,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Move speed row level",
+     "now": 7,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "data_source",
@@ -9183,20 +10669,110 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "DR cards: Crystal Glunko, Ancient Golem, Domeo Magmus to 7 stars",
+     "note": "Ladder r1; Nocturne 2025-04-27 passive DR cards",
+     "source": "Nocturne",
+     "date": "2025-04-27",
+     "drivers": [
+      {
+       "name": "Crystal Glunko card stars",
+       "data": "account.cards.Crystal_Glunko.stars",
+       "target": 6
+      },
+      {
+       "name": "Ancient Golem card stars",
+       "data": "account.cards.Ancient_Golem.stars",
+       "target": 6
+      },
+      {
+       "name": "Domeo Magmus card stars",
+       "data": "account.cards.Domeo_Magmus.stars",
+       "target": 6
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Guild Gold Charm 25 -> 50",
+     "note": "Ladder r2; guild dropped, passive only",
+     "source": "Nocturne",
+     "date": "2025-04-27",
+     "drivers": [
+      {
+       "name": "Gold Charm level",
+       "data": "account.guild.guildBonuses[name=Gold_Charm].level",
+       "target": 50
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Golden Cakes (one of the largest sources)",
+     "note": "Ladder r3; no save path for the stack, no driver",
+     "source": "Griffy",
+     "date": "2026-11-07"
+    },
+    {
+     "stage": "Mid W7",
+     "label": "30x total drop rate (then Marble statues)",
+     "note": "Ladder r4",
+     "source": "Griffy",
+     "date": "2026-09-27",
+     "drivers": [
+      {
+       "name": "Tastic drop rate (Toolbox formula)",
+       "data": "account._zack.web.dropRate[name=Autistastic].dropRate"
+      },
+      {
+       "name": "Tachio drop rate (Toolbox formula)",
+       "data": "account._zack.web.dropRate[name=Autistachio].dropRate"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Crystal Glunko card stars",
+     "now": 0,
+     "target": 6,
+     "note": null
+    },
+    {
+     "driver": "Ancient Golem card stars",
+     "now": 2,
+     "target": 6,
+     "note": null
+    },
+    {
+     "driver": "Domeo Magmus card stars",
+     "now": 4,
+     "target": 6,
+     "note": null
+    },
+    {
+     "driver": "Gold Charm level",
+     "now": 0,
+     "target": 50,
+     "note": null
+    },
+    {
+     "driver": "Tastic drop rate (Toolbox formula)",
+     "now": 2372.335974485153,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Tachio drop rate (Toolbox formula)",
+     "now": 1206.204493519907,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "emperor",
@@ -9213,12 +10789,77 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W7",
+     "label": "Use attempts before the 11 cap (0 wasted)",
+     "note": "Ladder r1",
+     "source": "data",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Emperor attempts banked",
+       "data": "account.emperor.attempts"
+      },
+      {
+       "name": "Emperor attempt cap",
+       "data": "account.emperor.maxAttempts"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Showdown 78 (WW dust) -> 79 (+10% drop rate) -> 83 (AC tachyons) -> 85 (farming 20% cheaper)",
+     "note": "Ladder r2",
+     "source": "data",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Highest Emperor showdown",
+       "data": "account.emperor.highestEmperorShowdown",
+       "target": 85
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Big pushes in statue week with boost foods (Feasty + dragon statue multiply foods)",
+     "note": "Ladder r3",
+     "source": "Pulse",
+     "date": "2026-11-16",
+     "drivers": [
+      {
+       "name": "Highest Emperor showdown",
+       "data": "account.emperor.highestEmperorShowdown"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Emperor attempts banked",
+     "now": 4,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Emperor attempt cap",
+     "now": 11,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Highest Emperor showdown",
+     "now": 94,
+     "target": 85,
+     "note": null
+    },
+    {
+     "driver": "Highest Emperor showdown",
+     "now": 94,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [
     {
@@ -9245,20 +10886,94 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W6",
+     "label": "Finish the current event (stars to finish -> 0)",
+     "note": "Ladder r1 (named Halloween 2026)",
+     "source": "Toolbox",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Stars to finish current event",
+       "data": "account._zack.web.eventShop.starsToFinish",
+       "target": 0
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Off-rotation shop: own more; Glimmerwick Candles when offered",
+     "note": "Ladder r2",
+     "source": "Griffy",
+     "date": "2026-07-19",
+     "drivers": [
+      {
+       "name": "Smiley Statue owned",
+       "data": "account._zack.web.eventShop.offRotation[index=19].owned",
+       "target": true
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Event tiers 1/3 -> 3/3",
+     "note": "Ladder r3",
+     "source": "Toolbox",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Regular tier owned",
+       "data": "account._zack.web.eventShop.tiers.0.owned",
+       "target": 4
+      },
+      {
+       "name": "Blackmarket tier owned",
+       "data": "account._zack.web.eventShop.tiers.1.owned",
+       "target": 4
+      },
+      {
+       "name": "Forbidden Aisle tier owned",
+       "data": "account._zack.web.eventShop.tiers.2.owned",
+       "target": 4
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Stars to finish current event",
+     "now": 975,
+     "target": 0,
+     "note": null
+    },
+    {
+     "driver": "Smiley Statue owned",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Regular tier owned",
+     "now": 4,
+     "target": 4,
+     "note": null
+    },
+    {
+     "driver": "Blackmarket tier owned",
+     "now": 2,
+     "target": 4,
+     "note": null
+    },
+    {
+     "driver": "Forbidden Aisle tier owned",
+     "now": 0,
+     "target": 4,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "family_bonuses",
@@ -9275,20 +10990,90 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W6",
+     "label": "Keep every character leveling (talent points + family bonus)",
+     "note": "Ladder r1",
+     "source": "Griffy",
+     "date": "2026-10-04",
+     "drivers": [
+      {
+       "name": "Shaman family value",
+       "data": "characters.0.familyBonuses.Shaman"
+      },
+      {
+       "name": "Wind Walker family value",
+       "data": "characters.0.familyBonuses.Wind_Walker"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Lowest family values: Shaman, Voidwalker, Beast Master, Bubonic Conjuror, Royal Guardian",
+     "note": "Ladder r2; gain per level not known",
+     "source": "Toolbox",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Voidwalker family value",
+       "data": "characters.0.familyBonuses.Voidwalker"
+      },
+      {
+       "name": "Beast Master family value",
+       "data": "characters.0.familyBonuses.Beast_Master"
+      },
+      {
+       "name": "Bubonic Conjuror family value",
+       "data": "characters.0.familyBonuses.Bubonic_Conjuror"
+      },
+      {
+       "name": "Royal Guardian family value",
+       "data": "characters.0.familyBonuses.Royal_Guardian"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Shaman family value",
+     "now": 1.3641255605381166,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Wind Walker family value",
+     "now": 1.7621867881548974,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Voidwalker family value",
+     "now": 3.972884141331142,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Beast Master family value",
+     "now": 4.247491638795987,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Bubonic Conjuror family value",
+     "now": 4.220779220779221,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Royal Guardian family value",
+     "now": 5.487873660462493,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "friend_bonuses",
@@ -9305,12 +11090,97 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W6",
+     "label": "Fill the slots: Total Damage + Skill Efficiency first",
+     "note": "Ladder r1 (counts stale)",
+     "source": "Toolbox",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Friend bonus slots",
+       "data": "account.friendBonusStats.slots"
+      },
+      {
+       "name": "Total Damage friend bonus",
+       "data": "account.friendBonusStats.bonuses[statIndex=0].value"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W6",
+     "label": "Pick which bonuses the slots hold; Griffy values damage + skill efficiency",
+     "note": "Ladder r2",
+     "source": "Griffy",
+     "date": "2026-09-27",
+     "drivers": [
+      {
+       "name": "Skill Efficiency friend bonus",
+       "data": "account.friendBonusStats.bonuses[statIndex=2].value"
+      },
+      {
+       "name": "Extra Kills friend bonus",
+       "data": "account.friendBonusStats.bonuses[statIndex=6].value"
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "More slots: Spearfish +1; Piggy doubles bonuses + 2 slots; Slot of Friendship (200) = D tier",
+     "note": "Ladder r3",
+     "source": "Griffy",
+     "date": "2026-07-19",
+     "drivers": [
+      {
+       "name": "Friend bonus multiplier",
+       "data": "account.friendBonusStats.multiplier",
+       "target": 2
+      },
+      {
+       "name": "Friend bonus slots",
+       "data": "account.friendBonusStats.slots"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Friend bonus slots",
+     "now": 6,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Total Damage friend bonus",
+     "now": 116.55210427339343,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Skill Efficiency friend bonus",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Extra Kills friend bonus",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Friend bonus multiplier",
+     "now": 2,
+     "target": 2,
+     "note": null
+    },
+    {
+     "driver": "Friend bonus slots",
+     "now": 6,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
    "consider": []
@@ -9330,20 +11200,121 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Mid W6",
+     "label": "Ballin nametag (40% drop) in the gallery, then any second tag",
+     "note": "Ladder r1",
+     "source": "Griffy",
+     "date": "2024-04-27",
+     "drivers": [
+      {
+       "name": "Balling Nametag acquired",
+       "data": "account.gallery.allNametags[displayName=Balling_Nametag].isAcquired",
+       "target": true
+      },
+      {
+       "name": "Gallery bonus multi",
+       "data": "account.gallery.bonusMulti"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Nine Dart Finish trophy (9% drop rate multi, x four-liner)",
+     "note": "Ladder r2",
+     "source": "Pulse",
+     "date": "2026-09-15",
+     "drivers": [
+      {
+       "name": "Nine Dart Finish acquired",
+       "data": "account.gallery.allTrophies[displayName=Nine_Dart_Finish].isAcquired",
+       "target": true
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Relic aquarium nametags via Coral Cave Crab on an Arcane Cultist",
+     "note": "Ladder r3",
+     "source": "Pulse",
+     "date": "2026-09-04",
+     "drivers": [
+      {
+       "name": "Reliquarium Nametag acquired",
+       "data": "account.gallery.allNametags[displayName=Reliquarium_Nametag].isAcquired",
+       "target": true
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Podium upgrades: all Lv3, then Lv4",
+     "note": "Ladder r4 (my read in the GOAL)",
+     "source": "my_read",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Podiums owned",
+       "data": "account.gallery.podiumsOwned"
+      },
+      {
+       "name": "Lv3 podiums",
+       "data": "account.gallery.lv3PodiumsOwned"
+      },
+      {
+       "name": "Lv4 podiums",
+       "data": "account.gallery.lv4PodiumsOwned"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Balling Nametag acquired",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Gallery bonus multi",
+     "now": 1.5562171628721542,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Nine Dart Finish acquired",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Reliquarium Nametag acquired",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Podiums owned",
+     "now": 15,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Lv3 podiums",
+     "now": 3,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Lv4 podiums",
+     "now": 1,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "gemshop",
@@ -9360,20 +11331,45 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W6",
+     "label": "Extra sample slot",
+     "note": "Ladder r1; no data.py path for the count, no driver",
+     "source": "Griffy",
+     "date": "2026-10-28"
+    },
+    {
+     "stage": "Mid W6",
+     "label": "Conjuror Pts (Caverns) 0 -> 1 -> 3 -> 6 -> 12",
+     "note": "Ladder r2; Griffy 2026-03-10 optional cavern speed-up; no data.py path for the count, no driver",
+     "source": "Griffy",
+     "date": "2026-03-10"
+    },
+    {
+     "stage": "Early W7",
+     "label": "Opal (Caverns) 0 -> 8 -> 20",
+     "note": "Ladder r3; Pulse 2026-09-04 invest opals",
+     "source": "Pulse",
+     "date": "2026-09-04",
+     "drivers": [
+      {
+       "name": "Gems",
+       "data": "account.currencies.gems"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Gems",
+     "now": 31537,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "greenstacks",
@@ -9390,7 +11386,7 @@
     "next_stage": "Practical Max",
     "score": 0,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Greenstacks",
      "Endangered Greenstacks"
@@ -9398,12 +11394,79 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "200 greenstacks",
+     "note": "Ladder r1",
+     "source": "AutoReview",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Greenstacks",
+       "data": "account.looty.greenStackedCount",
+       "target": 200
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "250 greenstacks (Griffy bingo square 230+)",
+     "note": "Ladder r2",
+     "source": "Griffy",
+     "date": "2024-10-17",
+     "drivers": [
+      {
+       "name": "Greenstacks",
+       "data": "account.looty.greenStackedCount",
+       "target": 250
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "400 greenstacks",
+     "note": "Ladder r3",
+     "source": "Pulse",
+     "date": "2026-11-16",
+     "drivers": [
+      {
+       "name": "Greenstacks",
+       "data": "account.looty.greenStackedCount",
+       "target": 400
+      },
+      {
+       "name": "Greenstackable items",
+       "data": "account.looty.greenstackableCount"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Greenstacks",
+     "now": 229,
+     "target": 200,
+     "note": null
+    },
+    {
+     "driver": "Greenstacks",
+     "now": 229,
+     "target": 250,
+     "note": null
+    },
+    {
+     "driver": "Greenstacks",
+     "now": 229,
+     "target": 400,
+     "note": null
+    },
+    {
+     "driver": "Greenstackable items",
+     "now": 472,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
    "consider": []
@@ -9423,20 +11486,80 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W6",
+     "label": "Join an active guild",
+     "note": "Ladder r1: join an existing guild, get every bonus it earned",
+     "source": "Griffy",
+     "date": "2026-01-29",
+     "drivers": [
+      {
+       "name": "Guild unlocked",
+       "data": "account.guild.unlocked",
+       "target": true
+      },
+      {
+       "name": "Guild level",
+       "data": "account.guild.level"
+      }
+     ]
+    },
+    {
+     "stage": "Early W6",
+     "label": "Daily login on every character for GP",
+     "note": "Ladder r2",
+     "source": "Griffy",
+     "date": "2026-01-29",
+     "drivers": [
+      {
+       "name": "Guild GP",
+       "data": "account.guild.totalGp"
+      }
+     ]
+    },
+    {
+     "stage": "Early W6",
+     "label": "Guild Gifts first, then GP into bonuses",
+     "note": "Ladder r3: if leading or in a small guild",
+     "source": "Griffy",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Guild Gifts level",
+       "data": "account.guild.guildBonuses[name=Guild_Gifts].level"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Guild unlocked",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Guild level",
+     "now": 1,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Guild GP",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Guild Gifts level",
+     "now": 0,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "hat_rack",
@@ -9453,20 +11576,120 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "41 hats + Event shop 10%",
+     "note": "Ladder r1",
+     "source": "Toolbox (parser)",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Hats on rack",
+       "data": "account.hatRack.totalHats",
+       "target": 41
+      },
+      {
+       "name": "Event shop %",
+       "data": "account.hatRack.bonusMultiBreakdown.tree.0.children[name=Event shop].value",
+       "target": 10
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Wild Boar companion +15%",
+     "note": "Ladder r2",
+     "source": "Griffy",
+     "date": "2026-07-19",
+     "drivers": [
+      {
+       "name": "Wild Boar %",
+       "data": "account.hatRack.bonusMultiBreakdown.tree.0.children[name=Wild Boar (Companion)].value",
+       "target": 15
+      },
+      {
+       "name": "Hat multi",
+       "data": "account.hatRack.bonusMulti"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Minehead + Sushi Station multi",
+     "note": "Ladder r3",
+     "source": "Toolbox (parser)",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Minehead %",
+       "data": "account.hatRack.bonusMultiBreakdown.tree.0.children[name=Minehead].value"
+      },
+      {
+       "name": "Sushi Station %",
+       "data": "account.hatRack.bonusMultiBreakdown.tree.0.children[name=Sushi Station].value"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Sneaking hats",
+     "note": "Ladder r4: once Sneaking is further along",
+     "source": "Griffy",
+     "date": "2026-09-21",
+     "drivers": [
+      {
+       "name": "Sneaking hats on rack"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Hats on rack",
+     "now": 45,
+     "target": 41,
+     "note": null
+    },
+    {
+     "driver": "Event shop %",
+     "now": 10,
+     "target": 10,
+     "note": null
+    },
+    {
+     "driver": "Wild Boar %",
+     "now": 0,
+     "target": 15,
+     "note": null
+    },
+    {
+     "driver": "Hat multi",
+     "now": 1.55,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Minehead %",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Sushi Station %",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Sneaking hats on rack",
+     "now": null,
+     "target": null,
+     "note": "no data path yet"
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "highest_dmg",
@@ -9513,12 +11736,67 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "Carry capacity to Void, then Marble",
+     "note": "Ladder r1",
+     "source": "Griffy",
+     "date": "2026-04-23",
+     "drivers": [
+      {
+       "name": "Ronaut Mining cap",
+       "data": "characters[name=Autistronaut].maxCarryCap.Mining"
+      },
+      {
+       "name": "Topher Materials cap",
+       "data": "characters[name=Autistopher].maxCarryCap.bCraft"
+      },
+      {
+       "name": "Matic Materials cap",
+       "data": "characters[name=Autistomatic].maxCarryCap.bCraft"
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Clear useful gear sitting in inventories",
+     "note": "Ladder r2",
+     "source": "Griffy",
+     "date": "2026-04-23",
+     "drivers": [
+      {
+       "name": "Tachio inventory slots",
+       "data": "characters[name=Autistachio].inventorySlots"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Ronaut Mining cap",
+     "now": 25,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Topher Materials cap",
+     "now": 50,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Matic Materials cap",
+     "now": 500,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Tachio inventory slots",
+     "now": 92,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
    "consider": []
@@ -9527,38 +11805,6 @@
    "key": "item_filter",
    "owners": [
     "unassigned in jobs.yaml"
-   ],
-   "behind": {
-    "rated": false,
-    "stage": null,
-    "account_stage": "Late W7",
-    "stage_gap": null,
-    "score": 0,
-    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
-   },
-   "creators": [
-    {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
-    }
-   ],
-   "creator_gap": true,
-   "data": [],
-   "steps": [],
-   "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
-  },
-  {
-   "key": "killroy",
-   "owners": [
-    "Autistacular",
-    "Autistastic",
-    "Autistocat"
    ],
    "behind": {
     "rated": false,
@@ -9600,20 +11846,136 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W6",
+     "label": "Viral Connection first",
+     "note": "Ladder r1: gates the others",
+     "source": "Griffy",
+     "date": "2026-10-16",
+     "drivers": [
+      {
+       "name": "Viral Connection",
+       "data": "account.lab.labBonuses[name=Viral_Connection].active",
+       "target": true
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Chemistry Set, Gilded Tubing, Animal Farm, Spiritual Growth, Depot PhD, Banking Fury",
+     "note": "Ladder r2: order inside = my read",
+     "source": "Nocturne + Griffy + idleon.wiki",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Chemistry Set",
+       "data": "account.lab.labBonuses[name=My_1st_Chemistry_Set].active",
+       "target": true
+      },
+      {
+       "name": "Gilded Tubing",
+       "data": "account.lab.labBonuses[name=Gilded_Cyclical_Tubing].active",
+       "target": true
+      },
+      {
+       "name": "Animal Farm",
+       "data": "account.lab.labBonuses[name=Animal_Farm].active",
+       "target": true
+      },
+      {
+       "name": "Spiritual Growth",
+       "data": "account.lab.labBonuses[name=Spiritual_Growth].active",
+       "target": true
+      },
+      {
+       "name": "Depot Studies PhD",
+       "data": "account.lab.labBonuses[name=Depot_Studies_PhD].active",
+       "target": true
+      },
+      {
+       "name": "Banking Fury",
+       "data": "account.lab.labBonuses[name=Unadulterated_Banking_Fury].active",
+       "target": true
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Viaduct off unless liquid cap is the limit; Sigils last",
+     "note": "Ladder r3",
+     "source": "Nocturne + idleon.wiki + Griffy",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Viaduct",
+       "data": "account.lab.labBonuses[name=Viaduct_of_the_Gods].active"
+      },
+      {
+       "name": "Sigils",
+       "data": "account.lab.labBonuses[name=Sigils_of_Olden_Alchemy].active"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Viral Connection",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Chemistry Set",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Gilded Tubing",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Animal Farm",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Spiritual Growth",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Depot Studies PhD",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Banking Fury",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Viaduct",
+     "now": true,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Sigils",
+     "now": true,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "lab_mainframe",
@@ -9630,12 +11992,57 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "Connected players 8 -> 11",
+     "note": "Ladder r1",
+     "source": "my read (approved ladder, Toolbox counts)",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "11th connected player",
+       "data": "account.lab.connectedPlayers.10.name"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "More line width: summoning range, Wild Boar",
+     "note": "Ladder r2",
+     "source": "Griffy",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Zemo lab range",
+       "data": "account.lab.connectedPlayers[name=Autiszemo].lineWidth"
+      },
+      {
+       "name": "Cat lab range",
+       "data": "account.lab.connectedPlayers[name=Autistocat].lineWidth"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "11th connected player",
+     "now": "Autistachio",
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Zemo lab range",
+     "now": 5062,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Cat lab range",
+     "now": 6998,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [
     {
@@ -9645,12 +12052,7 @@
      "gain_rank": 0
     }
    ],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "library_group_characters",
@@ -9757,20 +12159,90 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W7",
+     "label": "Weekly vote read and weighed",
+     "note": "Ladder r1: pros/cons only (Zack 2026-11-21)",
+     "source": "Zack",
+     "date": "2026-11-21",
+     "drivers": [
+      {
+       "name": "Selected option index",
+       "data": "account.voteBallot.selectedMeritocracyBonus.index"
+      },
+      {
+       "name": "Selected option active",
+       "data": "account.voteBallot.selectedMeritocracyBonus.active"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Raise the multi: Poppy, Puffer Blob, Demon Blob map",
+     "note": "Ladder r2",
+     "source": "Griffy + Pulse",
+     "date": "2026-08-29",
+     "drivers": [
+      {
+       "name": "Meritocracy multi",
+       "data": "account.voteBallot.meritocracyMult"
+      },
+      {
+       "name": "Poppy",
+       "data": "account.voteBallot.meritocracyMultBreakdown.tree[name=Poppy Companion].value"
+      },
+      {
+       "name": "Pufferblob %",
+       "data": "account.voteBallot.meritocracyMultBreakdown.tree.2.children[name=Companion (Pufferblob)].value"
+      },
+      {
+       "name": "Demonflesh %",
+       "data": "account.voteBallot.meritocracyMultBreakdown.tree.2.children[name=Demonflesh].value"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Selected option index",
+     "now": 12,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Selected option active",
+     "now": false,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Meritocracy multi",
+     "now": 1.75,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Poppy",
+     "now": 1,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Pufferblob %",
+     "now": 50,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Demonflesh %",
+     "now": 0,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "merits",
@@ -9787,20 +12259,71 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "W5 Tab 4 Talent Points 20/20",
+     "note": "Ladder r1",
+     "source": "Toolbox",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Tab 4 TP merit",
+       "data": "account.meritsDescriptions.4.0.level",
+       "target": 20
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "W6 Tab 5 Talent Points to 20",
+     "note": "Ladder r2",
+     "source": "Toolbox",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Tab 5 TP merit",
+       "data": "account.meritsDescriptions.5.0.level",
+       "target": 20
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "W6 Emperor Recipes",
+     "note": "Ladder r3",
+     "source": "Toolbox",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Emperor recipe merit",
+       "data": "account.meritsDescriptions.5.5.level"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Tab 4 TP merit",
+     "now": 20,
+     "target": 20,
+     "note": null
+    },
+    {
+     "driver": "Tab 5 TP merit",
+     "now": 18,
+     "target": 20,
+     "note": null
+    },
+    {
+     "driver": "Emperor recipe merit",
+     "now": 4,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "npc_tokens",
@@ -9817,12 +12340,78 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "Bellows quest 3 for daily Chizoar keys",
+     "note": "Ladder r1",
+     "source": "Griffy",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Cat Bellows 3",
+       "data": "characters[name=Autistocat].questComplete.Bellows3",
+       "target": 1
+      },
+      {
+       "name": "Matic Bellows 3",
+       "data": "characters[name=Autistomatic].questComplete.Bellows3",
+       "target": 1
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Djonnut quest 2 (AFK Moonmen, ghosts to inventory)",
+     "note": "Ladder r2",
+     "source": "Griffy",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Topher Djonnut 2",
+       "data": "characters[name=Autistopher].questComplete.Djonnut2",
+       "target": 1
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Seven-figure Follower for Golden Apple + Steve Sword stamps",
+     "note": "Ladder r3",
+     "source": "Griffy",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Follower quest"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Cat Bellows 3",
+     "now": 1,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Matic Bellows 3",
+     "now": 1,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Topher Djonnut 2",
+     "now": -1,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Follower quest",
+     "now": null,
+     "target": null,
+     "note": "no data path yet"
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
    "consider": []
@@ -9842,27 +12431,87 @@
     "next_stage": "Practical Max",
     "score": 0,
     "days_to_next_tier": null,
-    "time_weight": "no tier movement in 6.9 days: unweighted",
+    "time_weight": "no tier movement in 7.0 days: unweighted",
     "sections": [
      "Owl"
     ]
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W7",
+     "label": "Feather restarts to 28, then 29-32",
+     "note": "Ladder r1",
+     "source": "AutoReview",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Feather Restart",
+       "data": "account.owl.upgrades[name=Feather_Restart].level",
+       "target": 28
+      },
+      {
+       "name": "Great Mega Reset",
+       "data": "account.owl.upgrades[name=The_Great_Mega_Reset].level"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Shiny Feathers after each reset",
+     "note": "Ladder r2",
+     "source": "Griffy",
+     "date": "2026-09-21",
+     "drivers": [
+      {
+       "name": "Shiny Feathers",
+       "data": "account.owl.upgrades[name=Shiny_Feathers].level"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Feather/fish week: vote it, push clicker",
+     "note": "Ladder r3",
+     "source": "Griffy",
+     "date": "2026-01-29",
+     "drivers": [
+      {
+       "name": "Feather/Fish option selected",
+       "data": "account.voteBallot.meritocracyBonuses.12.selected"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Feather Restart",
+     "now": 18,
+     "target": 28,
+     "note": null
+    },
+    {
+     "driver": "Great Mega Reset",
+     "now": 21,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Shiny Feathers",
+     "now": 160,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Feather/Fish option selected",
+     "now": true,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "quests",
@@ -9879,20 +12528,129 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "Bellows quest 3 (giant Neyeptune) for daily Chizoar keys",
+     "note": "Ladder r1",
+     "source": "Griffy",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Zemo Bellows 3",
+       "data": "characters[name=Autiszemo].questComplete.Bellows3",
+       "target": 1
+      },
+      {
+       "name": "Topher Bellows 3",
+       "data": "characters[name=Autistopher].questComplete.Bellows3",
+       "target": 1
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Meel quest 2: 777 Bonemeal for Death Wish",
+     "note": "Ladder r2",
+     "source": "Griffy",
+     "date": "2026-10-28",
+     "drivers": [
+      {
+       "name": "Zemo Meel 2",
+       "data": "characters[name=Autiszemo].questComplete.Meel2",
+       "target": 1
+      },
+      {
+       "name": "Bish Meel 2",
+       "data": "characters[name=Autistabish].questComplete.Meel2",
+       "target": 1
+      },
+      {
+       "name": "Totle Meel 2",
+       "data": "characters[name=Autistotle].questComplete.Meel2",
+       "target": 1
+      },
+      {
+       "name": "Matic Meel 2",
+       "data": "characters[name=Autistomatic].questComplete.Meel2",
+       "target": 1
+      },
+      {
+       "name": "Naut Meel 2",
+       "data": "characters[name=Autistronaut].questComplete.Meel2",
+       "target": 1
+      },
+      {
+       "name": "Topher Meel 2",
+       "data": "characters[name=Autistopher].questComplete.Meel2",
+       "target": 1
+      },
+      {
+       "name": "Tachio Meel 2",
+       "data": "characters[name=Autistachio].questComplete.Meel2",
+       "target": 1
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Zemo Bellows 3",
+     "now": 1,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Topher Bellows 3",
+     "now": 1,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Zemo Meel 2",
+     "now": -1,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Bish Meel 2",
+     "now": -1,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Totle Meel 2",
+     "now": -1,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Matic Meel 2",
+     "now": -1,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Naut Meel 2",
+     "now": -1,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Topher Meel 2",
+     "now": -1,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Tachio Meel 2",
+     "now": -1,
+     "target": 1,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "reset_counters",
@@ -9939,12 +12697,78 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W7",
+     "label": "Armory levels to the next shelf",
+     "note": "Ladder r1",
+     "source": "Toolbox",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Armory total levels",
+       "data": "account.royalGuardian.armory.totalLevels",
+       "target": 260
+      },
+      {
+       "name": "Next shelf at",
+       "data": "account.royalGuardian.armory.nextShelfAt"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Unlock and buy Resource Grades (270 levels)",
+     "note": "Ladder r2",
+     "source": "Toolbox",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Resource Grades",
+       "data": "account.royalGuardian.armory.upgrades[name=Resource_Grades].level",
+       "target": 1
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Yumyum Outpost PTS (300 levels)",
+     "note": "Ladder r3",
+     "source": "Toolbox",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Yumyum Outpost PTS",
+       "data": "account.royalGuardian.armory.upgrades[name=Yumyum_Outpost_PTS].level"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Armory total levels",
+     "now": 467,
+     "target": 260,
+     "note": null
+    },
+    {
+     "driver": "Next shelf at",
+     "now": 480,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Resource Grades",
+     "now": 1,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Yumyum Outpost PTS",
+     "now": 6,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
    "consider": []
@@ -9964,12 +12788,115 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "All shrines on the farming map, World Tour on",
+     "note": "Ladder r1",
+     "source": "Griffy",
+     "date": "2026-09-27",
+     "drivers": [
+      {
+       "name": "Woodular map",
+       "data": "account.shrines[name=Woodular_Shrine].mapId"
+      },
+      {
+       "name": "World Tour",
+       "data": "account.shrines[name=Woodular_Shrine].worldTour"
+      },
+      {
+       "name": "Crystal level (lowest)",
+       "data": "account.shrines[name=Crystal_Shrine].shrineLevel"
+      },
+      {
+       "name": "Primordial level (lowest)",
+       "data": "account.shrines[name=Primordial_Shrine].shrineLevel"
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Place new shrines before large claims",
+     "note": "Ladder r2",
+     "source": "Griffy",
+     "date": "2026-09-21",
+     "drivers": [
+      {
+       "name": "Claim timing"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Shrine Collective Agreement: moves keep shrine XP",
+     "note": "Ladder r3",
+     "source": "Griffy",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Collective Agreement",
+       "data": "account.sneaking.jadeEmporium[name=Shrine_Collective_Bargaining_Agreement].unlocked",
+       "target": true
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Slow burn: Shrine XP ballot week (S tier)",
+     "note": "Ladder r4",
+     "source": "Griffy",
+     "date": "2026-01-29",
+     "drivers": [
+      {
+       "name": "Shrine EXP ballot selected",
+       "data": "account.voteBallot.bonuses.19.selected"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Woodular map",
+     "now": 300,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "World Tour",
+     "now": true,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Crystal level (lowest)",
+     "now": 25,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Primordial level (lowest)",
+     "now": 25,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Claim timing",
+     "now": null,
+     "target": null,
+     "note": "no data path yet"
+    },
+    {
+     "driver": "Collective Agreement",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Shrine EXP ballot selected",
+     "now": false,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
    "consider": []
@@ -9989,12 +12916,145 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "Slab items to the next 100 (Slabo bonuses)",
+     "note": "Ladder r1",
+     "source": "Griffy",
+     "date": "2026-09-21",
+     "drivers": [
+      {
+       "name": "Looted items",
+       "data": "account.looty.lootedItems",
+       "target": 1600
+      },
+      {
+       "name": "Missing items",
+       "data": "account.looty.missingItems"
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Easy grabs: marbles, Bone Meal, Icebreaker, fish, catching tool",
+     "note": "Ladder r2",
+     "source": "Griffy",
+     "date": "2026-10-28",
+     "drivers": [
+      {
+       "name": "Frosty Marble",
+       "data": "account.looty.slabItems[rawName=RGshard2].obtained",
+       "target": true
+      },
+      {
+       "name": "Sparkly Marble",
+       "data": "account.looty.slabItems[rawName=RGshard3].obtained",
+       "target": true
+      },
+      {
+       "name": "Toasty Marble",
+       "data": "account.looty.slabItems[rawName=RGshard4].obtained",
+       "target": true
+      },
+      {
+       "name": "Wispy Marble",
+       "data": "account.looty.slabItems[rawName=RGshard5].obtained",
+       "target": true
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Quest items: Walupiggy Treasure Hunts 1-4, Royal Worm, Whattso, Worldo",
+     "note": "Ladder r3",
+     "source": "AutoReview",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Ticles Treasure Hunt 1",
+       "data": "characters[name=Autisticles].questComplete.Walupiggy1",
+       "target": 1
+      },
+      {
+       "name": "Ticles Treasure Hunt 4",
+       "data": "characters[name=Autisticles].questComplete.Walupiggy4",
+       "target": 1
+      },
+      {
+       "name": "Cat Worldo 1",
+       "data": "characters[name=Autistocat].questComplete.Worldo1",
+       "target": 1
+      },
+      {
+       "name": "Whattso Token",
+       "data": "account.looty.slabItems[rawName=NPCtoken18].obtained",
+       "target": true
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Looted items",
+     "now": 1620,
+     "target": 1600,
+     "note": null
+    },
+    {
+     "driver": "Missing items",
+     "now": 361,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Frosty Marble",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Sparkly Marble",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Toasty Marble",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Wispy Marble",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Ticles Treasure Hunt 1",
+     "now": 0,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Ticles Treasure Hunt 4",
+     "now": -1,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Cat Worldo 1",
+     "now": 0,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Whattso Token",
+     "now": true,
+     "target": true,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
    "consider": []
@@ -10014,20 +13074,150 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Early W7",
+     "label": "Break the floor-5 door (flower stack, one breaker)",
+     "note": "Ladder r1",
+     "source": "Pulse",
+     "date": "2026-11-10",
+     "drivers": [
+      {
+       "name": "Door 5 HP dealt",
+       "data": "account.sneaking.doorsCurrentHp.4",
+       "target": 4e+23
+      },
+      {
+       "name": "Floors unlocked",
+       "data": "account.sneaking.unlockedFloors"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Fix charms on all equipment, symbols too",
+     "note": "Ladder r2",
+     "source": "Pulse",
+     "date": "2026-11-10",
+     "drivers": [
+      {
+       "name": "Charm max level",
+       "data": "account.sneaking.itemsMaxLevel[name=Charm].value"
+      },
+      {
+       "name": "Pristine rolls left",
+       "data": "account.sneaking.remainingPristineRolls"
+      },
+      {
+       "name": "Symbol rolls left",
+       "data": "account.sneaking.remainingSymbolRolls"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Ninja Mastery 2 -> 3, black belts at the new bottom floor",
+     "note": "Ladder r3",
+     "source": "Pulse",
+     "date": "2026-11-03",
+     "drivers": [
+      {
+       "name": "Ninja Mastery",
+       "data": "account.sneaking.ninjaMastery",
+       "target": 3
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Gemstones up, Moissanite leveled",
+     "note": "Ladder r4",
+     "source": "Pulse 2026-11-10; Griffy 2026-04-23",
+     "date": "2026-11-10",
+     "drivers": [
+      {
+       "name": "Moissanite bonus %",
+       "data": "account.sneaking.gemStones[name=Moissanite].bonus"
+      },
+      {
+       "name": "Aquamarine bonus %",
+       "data": "account.sneaking.gemStones[name=Aquamarine].bonus"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Jade Emporium 43 -> 52",
+     "note": "Ladder r5",
+     "source": "Griffy 2026-02-21 + 2026-01-29",
+     "date": "2026-02-21",
+     "drivers": [
+      {
+       "name": "Jade Emporium unlocked",
+       "data": "account.sneaking.totalJadeEmporiumUnlocked",
+       "target": 52
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Door 5 HP dealt",
+     "now": 0,
+     "target": 4e+23,
+     "note": null
+    },
+    {
+     "driver": "Floors unlocked",
+     "now": 36,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Charm max level",
+     "now": 1455,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Pristine rolls left",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Symbol rolls left",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Ninja Mastery",
+     "now": 3,
+     "target": 3,
+     "note": null
+    },
+    {
+     "driver": "Moissanite bonus %",
+     "now": 184.46977479257208,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Aquamarine bonus %",
+     "now": 25381.220035987444,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Jade Emporium unlocked",
+     "now": 45,
+     "target": 52,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "storage",
@@ -10044,20 +13234,144 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "Inventory Bag D on every character missing it (Baba Yaga)",
+     "note": "Ladder r1",
+     "source": "AutoReview",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Naut inventory slots",
+       "data": "characters[name=Autistronaut].inventorySlots"
+      },
+      {
+       "name": "Tachio inventory slots",
+       "data": "characters[name=Autistachio].inventorySlots"
+      },
+      {
+       "name": "Tastic Bag D",
+       "data": "characters[name=Autistastic].invBagsUsed[displayName=Inventory_Bag_D].acquired",
+       "target": true
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Vendor bags: Loot Luggage + Rucksack of Riches where missing",
+     "note": "Ladder r2",
+     "source": "AutoReview",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Tastic Loot Luggage",
+       "data": "characters[name=Autistastic].invBagsUsed[displayName=Loot_Luggage].acquired",
+       "target": true
+      },
+      {
+       "name": "Tacular inventory slots",
+       "data": "characters[name=Autistacular].inventorySlots"
+      },
+      {
+       "name": "Zemo inventory slots",
+       "data": "characters[name=Autiszemo].inventorySlots"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Storage chests 46 -> 50",
+     "note": "Ladder r3",
+     "source": "Toolbox",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Storage slots",
+       "data": "account.storage.slots.breakdown.totalValue"
+      },
+      {
+       "name": "Holiday Chest",
+       "data": "account.storage.storageChests[displayName=Holiday_Chest].unlocked",
+       "target": true
+      },
+      {
+       "name": "Valenslime Chest",
+       "data": "account.storage.storageChests[displayName=Valenslime_Chest].unlocked",
+       "target": true
+      },
+      {
+       "name": "Buried Treasure Chest",
+       "data": "account.storage.storageChests[displayName=Buried_Treasure_Chest].unlocked",
+       "target": true
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Naut inventory slots",
+     "now": 94,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Tachio inventory slots",
+     "now": 92,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Tastic Bag D",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Tastic Loot Luggage",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Tacular inventory slots",
+     "now": 95,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Zemo inventory slots",
+     "now": 96,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Storage slots",
+     "now": 545,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Holiday Chest",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Valenslime Chest",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Buried Treasure Chest",
+     "now": false,
+     "target": true,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   },
   {
    "key": "tabbed_advice_groups",
@@ -10134,20 +13448,139 @@
    },
    "creators": [
     {
-     "label": "my read",
-     "note": "no creator rows yet: on the creator gap list"
+     "stage": "Late W6",
+     "label": "W1-W6 finished",
+     "note": "Ladder r1",
+     "source": "Toolbox (parser)",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "World 6 finished",
+       "data": "account.finishedWorlds.World6",
+       "target": true
+      },
+      {
+       "name": "World 7 finished",
+       "data": "account.finishedWorlds.World7"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Push W7, void tools on everyone first",
+     "note": "Ladder r2",
+     "source": "Griffy",
+     "date": "2026-01-29",
+     "drivers": [
+      {
+       "name": "Zemo pickaxe",
+       "data": "characters[name=Autiszemo].tools.0.name"
+      },
+      {
+       "name": "Cat pickaxe",
+       "data": "characters[name=Autistocat].tools.0.name"
+      },
+      {
+       "name": "Ticles pickaxe",
+       "data": "characters[name=Autisticles].tools.0.name"
+      },
+      {
+       "name": "Zemo AFK map",
+       "data": "characters[name=Autiszemo].mapIndex"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Push to Litterfish (Billy), maybe Demon Blob, then pause",
+     "note": "Ladder r3",
+     "source": "Griffy",
+     "date": "2026-04-23",
+     "drivers": [
+      {
+       "name": "Litterfish cards",
+       "data": "account.cards.Litterfish.amount"
+      },
+      {
+       "name": "Mantaray cards",
+       "data": "account.cards.Mantaray.amount"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Later map goals: spelunking, Glimbo trades, research mining",
+     "note": "Ladder r4",
+     "source": "Griffy",
+     "date": "2026-04-23",
+     "drivers": [
+      {
+       "name": "Bish AFK map",
+       "data": "characters[name=Autistabish].mapIndex"
+      }
+     ]
     }
    ],
-   "creator_gap": true,
-   "data": [],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "World 6 finished",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "World 7 finished",
+     "now": false,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Zemo pickaxe",
+     "now": "Void_Imperium_Pik",
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Cat pickaxe",
+     "now": "Platinum_Pickaxe",
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Ticles pickaxe",
+     "now": "Platinum_Pickaxe",
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Zemo AFK map",
+     "now": 306,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Litterfish cards",
+     "now": 4786,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Mantaray cards",
+     "now": 10396,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Bish AFK map",
+     "now": 321,
+     "target": null,
+     "note": null
+    }
+   ],
    "steps": [],
    "dropped_non_moves": [],
-   "consider": [
-    {
-     "kind": "stall",
-     "text": "stall not tracked: no live value or stages driver for this system yet"
-    }
-   ]
+   "consider": []
   }
  ]
 }

@@ -1,12 +1,12 @@
-# Material ledger · save 20261220T2226 vs 20261220T1548 (6.6 h)
+# Material ledger · save 20261221T0025 vs 20261220T2226 (2.0 h)
 
 ## Watchlist
 - Tangled Cords: 13,246,102, +0/hr · Autistocat: Dream of Ironfish 68 -> 70 (exact cost: check bubble cost)
-- Void Bar: 36,507,247, -69,006/hr, RUNS OUT 22.0 d · Autistastic: ran out before (Zack); construction/printer use
+- Void Bar: 36,426,607, -40,727/hr, RUNS OUT 37.3 d · Autistastic: ran out before (Zack); construction/printer use
 - Copper Bar: 60,594,722 / target 1,000,000,000, short 939,405,278, +0/hr · no net income: change producer · Autistocat: Barium Mixture 12 -> 13 needs 1B Copper Bars (Toolbox map finding)
 
 ## Falling, out within 7 days
-- Magma Barrel: 0 at -47,591/hr -> 0.0 d
+- none
 
 ## Stamp material needs (AutoReview targets; vial cap applied, sigil/atom reducers not)
 - Bag o Heads Stamp 120 (max 120) -> 224: next raise 33,368,016 Butterfly (own 1,049,997,800) READY · to target 1,771,693,458,572

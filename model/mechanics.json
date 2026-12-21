@@ -327,7 +327,7 @@
   },
   {
    "name": "Guppy",
-   "effect": "Guppy got memory of goldfish... Guppy forgot what his bonus is, for now...",
+   "effect": "Omega Balls now give 7x Arcade Bonus, and gives you +10 Omega Balls",
    "upgraded": false
   },
   {
@@ -488,7 +488,8 @@
   "Crystal Glunko Pack",
   "Armadillo Pack",
   "Dig Dug Pack",
-  "Ore Muncher Pack"
+  "Ore Muncher Pack",
+  "Cozy Giftmas Pack"
  ],
  "packs_missing": [
   "Starter Pack",
@@ -965,7 +966,7 @@
   },
   {
    "name": "Golden Registrant",
-   "effect": "Registering for Grand Tournament gives 1000 Gold Balls"
+   "effect": "Registering for Tournament gives 1000 Gold Balls"
   },
   {
    "name": "Glass Dice",
@@ -978,6 +979,14 @@
   {
    "name": "Extra Lumi",
    "effect": "+50% Lumi Gains for the Menagerie in World 7"
+  },
+  {
+   "name": "Sharp Pickaxe",
+   "effect": "Boosts Mining Efficiency by 2x"
+  },
+  {
+   "name": "Lil Sack",
+   "effect": "All Ore Muncher costs are reduced by 3x"
   }
  ],
  "event_shop_missing": [
@@ -1128,7 +1137,7 @@
   },
   {
    "name": "Research Registrant",
-   "cost": "150",
+   "cost": "180",
    "effect": "Registering for Tournament gives 12hrs Research gains"
   },
   {
@@ -1225,6 +1234,21 @@
    "name": "Slot of Friendship",
    "cost": "200",
    "effect": "Adds +1 more slot for your Friend Bonuses"
+  },
+  {
+   "name": "Golden Vine",
+   "cost": "60",
+   "effect": "+1 Golden Vine slot for the Cape Vine in W4"
+  },
+  {
+   "name": "Omega Balls",
+   "cost": "200",
+   "effect": "Instantly get +10 Omega Balls for the Arcade"
+  },
+  {
+   "name": "Nametag Opus",
+   "cost": "300",
+   "effect": "Having 5 of the same nametag now gives 3.00x bonus"
   }
  ],
  "legend_talents": [
@@ -1726,67 +1750,67 @@
   },
   {
    "class": "Warrior",
-   "level": 1096,
+   "level": 1102,
    "value": null
   },
   {
    "class": "Barbarian",
-   "level": 1054,
+   "level": 1060,
    "value": null
   },
   {
    "class": "Squire",
-   "level": 1096,
+   "level": 1102,
    "value": null
   },
   {
    "class": "Blood Berserker",
-   "level": 1054,
+   "level": 1060,
    "value": null
   },
   {
    "class": "Death Bringer",
-   "level": 1054,
+   "level": 1060,
    "value": null
   },
   {
    "class": "Divine Knight",
-   "level": 1096,
+   "level": 1102,
    "value": null
   },
   {
    "class": "Royal Guardian",
-   "level": 1096,
-   "value": 5.472552348613469
+   "level": 1102,
+   "value": 5.487873660462493
   },
   {
    "class": "Archer",
-   "level": 1078,
+   "level": 1085,
    "value": null
   },
   {
    "class": "Bowman",
-   "level": 1055,
+   "level": 1062,
    "value": null
   },
   {
    "class": "Hunter",
-   "level": 1078,
+   "level": 1085,
    "value": null
   },
   {
    "class": "Siege Breaker",
-   "level": 1055,
+   "level": 1062,
    "value": null
   },
   {
    "class": "Wind Walker",
-   "level": 1078,
+   "level": 1085,
    "value": null
   },
   {
    "class": "Beast Master",
-   "level": 1078,
+   "level": 1085,
    "value": null
   },
   {
@@ -1796,7 +1820,7 @@
   },
   {
    "class": "Wizard",
-   "level": 1031,
+   "level": 1034,
    "value": 168
   },
   {
@@ -1806,8 +1830,8 @@
   },
   {
    "class": "Elemental Sorcerer",
-   "level": 1031,
-   "value": 14.664634146341463
+   "level": 1034,
+   "value": 14.67680608365019
   },
   {
    "class": "Bubonic Conjuror",
@@ -1825,21 +1849,21 @@
    "name": "Archlord of the Pirates",
    "type": "Drop Rate and Class EXP",
    "kills": 25349,
-   "value": 19.75105497084383,
+   "value": 19.806753248860243,
    "how": "Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day"
   },
   {
    "name": "King of the Remembered",
    "type": "Printer Output",
-   "kills": 3850180,
-   "value": 24.201009468189635,
+   "kills": 3874452,
+   "value": 24.28748352958926,
    "how": "Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from"
   },
   {
    "name": "Wormhole Emperor",
    "type": "Damage",
    "kills": 784595,
-   "value": 6.6923669342417185,
+   "value": 6.709646536549261,
    "how": "Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns"
   }
  ],

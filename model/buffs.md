@@ -1,5 +1,5 @@
-# Buff sources · save 20261220T2226 vs 20261220T1548
-25 stats, 231 sources owned, 180 missing
+# Buff sources · save 20261221T0025 vs 20261220T2226
+25 stats, 232 sources owned, 179 missing
 
 ## Active: Sources of Crystal Spawn Chance  (12 owned / 3 missing)
 - [x] Chocolatey Chip for more Crystal Mobs
@@ -11,14 +11,14 @@
 - [ ] Level 26 Crescent Shrine: +321%Shrines have no Max level. Goal of 32 is arbitrary 26 -> 32 · Autistastic
 - [x] Chaotic Chizoar card to increase Shrine (1.35x multi already included)
 - [x] Artifact - Moai Head: Shrines apply everywhere
-- [ ] Level 185/339 booked Cmon Out Crystals talent (Jman only) 185 -> 339 · Autistopher
+- [ ] Level 185/364 booked Cmon Out Crystals talent (Jman only) 185 -> 364 · Autistopher
 - [x] Crystals 4 Dayys star talent: 2.16x at level 100
 - [x] Non Predatory Loot Box: +39% at 400 crates
 - [x] Note: Crescent Shrine and PO Box are additive: 4.596xThe cards also add together. Everything else is a unique 
 - [x] Best Crystal Spawn Chance on Non-Jman: 7.0930% (1 in 14.10)
-- [x] Best Crystal Spawn Chance on Jman: 24.4461% (1 in 4.09)
+- [x] Best Crystal Spawn Chance on Jman: 24.6520% (1 in 4.06)
 
-## Drop Rate: Account wide sources of Drop Rate (+7977.0%)  (39 owned / 40 missing)
+## Drop Rate: Account wide sources of Drop Rate (+7984.2%)  (39 owned / 40 missing)
 - [ ] Bosses n Nightmares- Domeo Magmus card:+7.5/10.5% Total Drop Rate (Passive) 5 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Ancient Golem card:+12/28% Total Drop Rate (Passive) 3 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Crystal Glunko card:+0/42% Total Drop Rate (Passive) 0 -> 7 · Autistronaut
@@ -37,7 +37,7 @@
 - [ ] Alchemy Bubbles - Droppin Loads: +32.57/39.6% Drop RateNext breakpoint: 90% value at level 630 307 -> 6930 · Autistocat
 - [ ] Sigils - Level 3 Trove: +180/1200% 3 -> 5 · Autistocat
 - [x] Weekly Ballot - Drop Rate: +0.0/96.9%(Buff is Inactive)
-- [ ] Equinox: Faux Jewels: +120/180% Drop Rate 24 -> 36 · Autistopher
+- [ ] Equinox: Faux Jewels: +125/180% Drop Rate 25 -> 36 · Autistopher
 - [x] Armor Set - Efaunt Set: +25.0% Drop Rate
 - [x] Hat Rack - Drop Rate: +181.35%45 hats, 1.55x multi
 - [x] Hat Rack - Drop Rate Multi: +3.1%45 hats, 1.55x multi
@@ -45,7 +45,7 @@
 - [ ] Breeding - Shiny Xylobone: +10/20% Drop Rate 10 -> 20 · Autistacular
 - [ ] Breeding - Shiny Choccie: +5/20% Drop Rate 5 -> 20 · Autistacular
 - [ ] Grey Tome Book: 1.81x higher bonuses from the Tome(1.00 per level: Not scaled by Writhing Grimoire) 81 -> 150 · Autistopher
-- [x] Tome- Red Pages:+237.2% Drop Rate40,720 Total Tome PointsIncreases every 100 points over 8000
+- [x] Tome- Red Pages:+237.2% Drop Rate40,731 Total Tome PointsIncreases every 100 points over 8000
 - [x] Cape Vine - Chains of the Gilded Vaultguard+11.6% Drop Rate MultiPlain Vine: 0.29x
 - [ ] Cape Vine - Lovely Balloon+250% Drop RateNot deposited 0 -> 1 · Autistachio
 - [x] Cape Vine - Molten Cloak+8.7% Drop RatePlain Vine: 0.29x
@@ -57,7 +57,7 @@
 - [x] Achievements - Big Big Hampter: +4/4% Drop Rate
 - [x] Achievements - Summoning GM: +6/6% Drop Rate
 - [ ] Farming Crop Depot - Highlighter:+632.57/749.95% DR 294 -> 330 · Autiszemo
-- [ ] Land Ranks - Seed of Loot:Increases the Drop Rate of all characters by +1,235.2/1477.4% 51 -> 61 · Autiszemo
+- [ ] Land Ranks - Seed of Loot:Increases the Drop Rate of all characters by +1,237.32/1479.93% 51 -> 61 · Autiszemo
 - [ ] Exotic Market - POMMELION SEED:+3.41/25% Drop Rate 158 -> ∞ · Autiszemo
 - [x] Summoning Bonus:+460.69% Drop Rate
 - [ ] Emperor Showdown:+54% Drop Rate 3 -> ∞ · Autistocat
@@ -85,7 +85,7 @@
 - [x] Companions - Crystal Glunko:1.50x Damage, 1.40x Class EXP, 1.30x Drop Rate, and 1.20x extra Kills
 - [x] Companions - Mallay:1.30x Drop Rate
 - [x] These bonuses are applied after the flat account-wide and character-specific bonuses in the shown order.
-- [ ] Siege Breaker Talent - Archlord of the Pirates: 1.19751/1.22078x Drop Rate MULTILevel 444/762 with your curren 0.03M -> 1.00M · account
+- [ ] Siege Breaker Talent - Archlord of the Pirates: 1.19807/1.22078x Drop Rate MULTILevel 449/762 with your curren 0.03M -> 1.00M · account
 - [x] Rift - Sneaking Mastery: +30/30% Drop Rate
 - [x] Gem Shop - Island Explorer Pack: 1.2/1.2x Drop Rate MULTI
 - [x] Map-specific: Drop Rate MULTI from Arcane Cultist's 'Overwhelming Energy' talent. See character-specific secti
@@ -253,28 +253,28 @@
 - [x] Star Talent: Printer Sampling: 10.075% at minimum level 1
 - [x] Star Talent: Printer Sampling: Additional 7.43% at max level 100
 - [x] Post Office: Utilitarian Capsule: +3.33% at max 400 crates
-- [x] Squire only: Super Samples: +7.37% at max book level 339
+- [x] Squire only: Super Samples: +7.46% at max book level 364
 - [x] Prayer: Royal Sampler: +43.5% Printer Sample Rate
 - [x] Character's Printer Sample Rate below is calculated WITHOUT the prayer's bonus.
 - [ ] Autiszemo: Prayer not needed. You may remove if desired. 👍 98.9% -> 90% · Autiszemo
 - [ ] Autistocat: Prayer not needed. You may remove if desired. 👍 98.9% -> 90% · Autiszemo
 - [ ] Autisticles: Prayer not needed. You may remove if desired. 👍 98.9% -> 90% · Autiszemo
-- [ ] Autistastic: Prayer not needed. You may remove if desired. 👍 106.2% -> 90% · Autiszemo
+- [ ] Autistastic: Prayer not needed. You may remove if desired. 👍 106.3% -> 90% · Autiszemo
 - [ ] Autistabish: Prayer not needed. You may remove if desired. 👍 98.9% -> 90% · Autiszemo
 - [ ] Autistacular: Prayer not needed. You may remove if desired. 👍 98.9% -> 90% · Autiszemo
 - [ ] Autistotle: Prayer not needed. You may remove if desired. 👍 98.9% -> 90% · Autiszemo
-- [ ] Autistomatic: Prayer not needed. You may remove if desired. 👍 106.2% -> 90% · Autiszemo
+- [ ] Autistomatic: Prayer not needed. You may remove if desired. 👍 106.3% -> 90% · Autiszemo
 - [ ] Autistronaut: Prayer not needed. You may remove if desired. 👍 98.9% -> 90% · Autiszemo
 - [ ] Autistopher: Prayer not needed. You may remove if desired. 👍 98.9% -> 90% · Autiszemo
 - [ ] Autistachio: Prayer not needed, not worn. 👍 98.9% -> 90% · Autiszemo
 
-## Sampling: Sources of Printer Output. Grand Total: 99.701 - 598.207x  (9 owned / 5 missing)
+## Sampling: Sources of Printer Output. Grand Total: 99.771 - 598.624x  (9 owned / 5 missing)
 - [x] Blue Dot before your sample = Only 2x from Lab is active
 - [x] Yellow Star = Only 3x from Harriep is active
 - [x] Purple Swirl = 6x total from Lab and Harriep
 - [x] Lab Bonus: Wired In: 2x (Thanks Doot!)
 - [x] Divinity: Harriep Major Link bonus: 3x (Thanks Doot!)
-- [x] DK's King of the Remembered: 1.242xNot max booked!Not max leveled in any preset!
+- [x] DK's King of the Remembered: 1.243xNot max booked!Not max leveled in any preset!
 - [ ] Sailing: Level 6 Gold Relic:1.84x (12/140 days) 12 -> 140 · Autisticles
 - [ ] Event Shop: Supreme Wiring:1.00x (0/50 days) 0 -> 50 · Autistotle
 - [x] Companions - Biggole Mole:3d Printer samples grow +1%/day for 100 days
@@ -284,57 +284,57 @@
 - [ ] Rift: Skill Mastery: base 7%Additional 1% per Skill at 750: 17/18% 24% -> 25% · Autiszemo
 - [x] Pristine Charms - Lolly Flower:+25% Printer Output
 
-## Library: Sources of Max Book Levels (339/441)  (5 owned / 2 missing)
+## Library: Sources of Max Book Levels (364/441)  (5 owned / 2 missing)
 - [x] Construction: Talent Book Library built: +25/25
 - [x] W3 Achievement: Checkout Takeout: +5/5
 - [x] Atom Collider: Oxygen: +10/10
-- [ ] Artifact - Fury Relic: +100/175 4 -> 7 · Autisticles
+- [ ] Artifact - Fury Relic: +125/175 5 -> 7 · Autisticles
 - [x] W3 Max Book level Merit: +10/10
 - [x] Salt Lick: +20/20
 - [ ] Summoning Bonus:+69 Library Max 69 -> 96 · Autistocat
 
-## Library: Sources of bonus talent levels beyond book levels  (37 owned / 4 missing)
+## Library: Sources of bonus talent levels beyond book levels  (38 owned / 3 missing)
 - [x] Set bonus: Kattlekruk Set: +5/5
 - [x] Companion: Rift Slug: +35/35
-- [ ] ES Family Bonus: +14.Next increase at Class Level: 1031 -> 1118 · account
+- [ ] ES Family Bonus: +14.Next increase at Class Level: 1034 -> 1118 · account
 - [ ] Equinox: Equinox Symbols: +0/24 0 -> 24 · Autistopher
 - [x] W5 Achievement: Maroon Warship: +1/1
-- [ ] Rift: Sneaking Mastery: +0/5 (Mastery III) 2 -> 3 · Autistacular
+- [x] Rift: Sneaking Mastery: +5/5 (Mastery III)
 - [x] Grimoire: Skull of Major Talent: +30/30
 - [ ] Tesseract: Universe Talent: +0/5 0 -> 5 · Autistocat
 - [x] Divinity: Arctis Minor Link: +18/18
-- [x] Symbols of Beyond: +15/17
-- [x] Final talent level: 457
+- [x] Symbols of Beyond: +15/19
+- [x] Final talent level: 487
 - [x] Divinity: Arctis Minor Link: +18/18
-- [x] Symbols of Beyond: +15/17
-- [x] Final talent level: 457
+- [x] Symbols of Beyond: +15/19
+- [x] Final talent level: 487
 - [x] Divinity: Arctis Minor Link: +18/18
-- [x] Symbols of Beyond: +14/17
-- [x] Final talent level: 456
+- [x] Symbols of Beyond: +14/19
+- [x] Final talent level: 486
 - [x] Divinity: Arctis Minor Link: +18/18
-- [x] Symbols of Beyond: +17/17
-- [x] Final talent level: 459
+- [x] Symbols of Beyond: +17/19
+- [x] Final talent level: 489
 - [x] Divinity: Arctis Minor Link: +18/18
-- [x] Symbols of Beyond: +14/17
+- [x] Symbols of Beyond: +14/19
 - [x] ES Family Guy: +5
-- [x] Final talent level: 461
+- [x] Final talent level: 491
 - [x] Divinity: Arctis Minor Link: +18/18
-- [x] Symbols of Beyond: +15/17
-- [x] Final talent level: 457
+- [x] Symbols of Beyond: +15/19
+- [x] Final talent level: 487
 - [x] Divinity: Arctis Minor Link: +18/18
-- [x] Final talent level: 442
+- [x] Final talent level: 472
 - [x] Divinity: Arctis Minor Link: +18/18
-- [x] Symbols of Beyond: +15/17
-- [x] Final talent level: 457
+- [x] Symbols of Beyond: +15/19
+- [x] Final talent level: 487
 - [x] Divinity: Arctis Minor Link: +18/18
-- [x] Symbols of Beyond: +15/17
+- [x] Symbols of Beyond: +15/19
 - [x] ES Family Guy: +5
-- [x] Final talent level: 462
+- [x] Final talent level: 492
 - [x] Divinity: Arctis Minor Link: +18/18
-- [x] Symbols of Beyond: +16/17
-- [x] Final talent level: 458
+- [x] Symbols of Beyond: +16/19
+- [x] Final talent level: 488
 - [x] Divinity: Arctis Minor Link: +11/11
-- [x] Final talent level: 435
+- [x] Final talent level: 465
 
 ## Library: Sources of Checkout Speed  (6 owned / 2 missing)
 - [ ] Meal - Fortune Cookie: +2,123.600% Library Checkout Spd 111 -> 180 · Autiszemo
