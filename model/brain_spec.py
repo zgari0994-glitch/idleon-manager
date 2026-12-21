@@ -418,8 +418,12 @@ def tome(act, full):                                                       # 14
         if isinstance(q, (int, float)) and isinstance(nq, (int, float)) and nq > q > 0 and not r.get('lower_is_better'): near.append((q / nq, r, q, nq))
     near.sort(key=lambda x: -x[0])
     items = [f"{_nice(r['name'])}: {_short(q)} of {_short(nq)}" for _, r, q, nq in near[:5]]
+    try:                                                                   # queue 93 (g): pace + days to next bracket
+        import ready; pace = ready.tome_pace(_data())
+    except Exception as e: pace = f"pace not readable ({e})"
+    why = 'closest to their next step' if items else 'next steps not readable this pull'
     return [act('Global', 'Tome', f"Tome: {pts:,.0f} points" + (f", {up[0] - pts:,.0f} to the next bracket" if up else ''),
-                'closest to their next step' if items else 'next steps not readable this pull', 3, 9, 'upgrades.json:tome', u['save_utc'], items=items)]
+                (pace + '; ' if pace else '') + why, 3, 9, 'upgrades.json:tome', u['save_utc'], items=items)]
 
 
 def opals(act, full):                                                      # 20

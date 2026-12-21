@@ -1,8 +1,8 @@
 """Queue 93 (A: Zack 2026-12-19 "add their checks to ours"): ready-to-claim checks, our own code on model/data.py.
 Idea source: sharkebu/idleon-advisor (GPL-3.0), ideas only, no code copied. Missing field = DataMissing -> listed missing.
 Built so far: (b) boosted dungeon runs (Global, W2 Dungeons) + open Equinox dungeon dreams (Global, W3 Equinox), (d) Boron particle uses (Global, W2 Alchemy), (e) 20+ h unclaimed AFK (character card),
-(f) unused Gilded Stamps (Global, W1 Stamps), (c) statue Onyx/Zenith stacks (character card, biggest holder).
-TODO in queue 93: (a) crafts, (g) Tome pace."""
+(f) unused Gilded Stamps (Global, W1 Stamps), (c) statue Onyx/Zenith stacks (character card, biggest holder), (g) Tome pace (tome_pace, on the Tome line in brain_spec.tome).
+TODO in queue 93: (a) crafts."""
 import re
 
 import data as Dm
@@ -96,6 +96,37 @@ def _statue_stacks(D, act, full, save_utc):
                            f"{f(total)} / {f(need)} owned ({f(top)} on this character); {to} needs one exact stack, deposits eat it",
                            2, 0, 'ready.py', save_utc))
     return out
+
+
+TOME_RANKS = ['0.1%', '0.5%', '1%', '5%', '10%', '25%', '50%', '60%', '70%', '80%', '90%', '95%']   # Toolbox tome.ts, best first
+
+
+def tome_pace(D):
+    """(g) Tome pace for the Tome line (brain_spec.tome): points/day and the next bracket's cut-off creep, both from the kept
+    snapshots (tools/prune.py keeps 8 days), window cut at any drop in points. Rank = Toolbox getTomeRankIndex on sorted tops.
+    Returns a short sentence, or None when fewer than 2 saves a day apart."""
+    T = D.get('account.tome'); pts = T['totalPoints']; tops = sorted((t for t in T['tops'] if t), reverse=True)
+    i = next((k for k, t in enumerate(tops) if pts >= t), len(tops))
+    rank = f"Top {TOME_RANKS[i]}" if i < len(tops) else 'below Top 95%'
+    if i == 0: return f"{rank}, the best bracket"
+    goal, label = tops[i - 1], f"Top {TOME_RANKS[i - 1]}"
+    hist = []
+    for d in sorted(p.name for p in Dm.SNAPS.iterdir() if p.name[:1].isdigit()):
+        try:
+            X = Dm.load(d); t = X.get('account.tome')
+            hist.append((X.save_time, t['totalPoints'], sorted((v for v in t['tops'] if v), reverse=True)))
+        except Exception: continue
+    hist = [h for h in hist if h[0] <= D.save_time]
+    for k in range(len(hist) - 1, 0, -1):                       # keep only the run since the last drop
+        if hist[k][1] < hist[k - 1][1]: hist = hist[k:]; break
+    if len(hist) < 2 or hist[-1][0] - hist[0][0] < 86400: return f"{rank}; pace needs 2 saves a day apart"
+    days = (hist[-1][0] - hist[0][0]) / 86400
+    rate = (hist[-1][1] - hist[0][1]) / days
+    old = hist[0][2][i - 1] if len(hist[0][2]) == len(tops) else goal
+    creep = (goal - old) / days; net = rate - creep
+    eta = f"~{(goal - pts) / net:.0f} days at this pace" if net > 0 else 'not closing at this pace'
+    return (f"{rank}; {rate:.0f} pts/day over {days:.0f} days, {label} cut-off rising {creep:.0f}/day, "
+            f"{goal - pts:,.0f} short: {eta}")
 
 
 def _gilded_target(D):
