@@ -56,3 +56,18 @@ tasks:
 
 ## Today (written by the decision layer each pull)
 # gap: WAITING CREATOR: T2 order + Banking Fury (Batch 3 search).
+
+<!-- STAGES:START -->
+```yaml
+# T262 queue 96 stages block. Stage tag per row = my read (no creator names lab stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: all 18 lab bonuses read active, Viaduct and Sigils included
+# FLAGS for spec review (ladder not changed): r1 + r2 passed (all on); objective stale ("9/18 on"); r3 says Viaduct stays off unless liquid cap is the limit, but it reads on; "Light Chemistry Set" mapped to My_1st_Chemistry_Set (my read)
+stages:
+  - {stage: "Early W6", label: "Viral Connection first", note: "Ladder r1: gates the others", source: "Griffy", date: "2026-10-16",
+     drivers: [{name: "Viral Connection", data: "account.lab.labBonuses[name=Viral_Connection].active", target: true}]}
+  - {stage: "Late W6", label: "Chemistry Set, Gilded Tubing, Animal Farm, Spiritual Growth, Depot PhD, Banking Fury", note: "Ladder r2: order inside = my read", source: "Nocturne + Griffy + idleon.wiki", date: "2026-11-28",
+     drivers: [{name: "Chemistry Set", data: "account.lab.labBonuses[name=My_1st_Chemistry_Set].active", target: true}, {name: "Gilded Tubing", data: "account.lab.labBonuses[name=Gilded_Cyclical_Tubing].active", target: true}, {name: "Animal Farm", data: "account.lab.labBonuses[name=Animal_Farm].active", target: true}, {name: "Spiritual Growth", data: "account.lab.labBonuses[name=Spiritual_Growth].active", target: true}, {name: "Depot Studies PhD", data: "account.lab.labBonuses[name=Depot_Studies_PhD].active", target: true}, {name: "Banking Fury", data: "account.lab.labBonuses[name=Unadulterated_Banking_Fury].active", target: true}]}
+  - {stage: "Early W7", label: "Viaduct off unless liquid cap is the limit; Sigils last", note: "Ladder r3", source: "Nocturne + idleon.wiki + Griffy", date: "2026-11-28",
+     drivers: [{name: "Viaduct", data: "account.lab.labBonuses[name=Viaduct_of_the_Gods].active"}, {name: "Sigils", data: "account.lab.labBonuses[name=Sigils_of_Olden_Alchemy].active"}]}
+```
+<!-- STAGES:END -->
