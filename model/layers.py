@@ -28,7 +28,7 @@ def ar_sections():
     """AutoReview section -> stage it sits at. A section listed under group G (not met) sits one stage below G."""
     out = {}
     for g in priority._groups():
-        name = g['name'].replace(' rated sections', '')
+        name = re.sub(r' rated sections?$', '', g['name'])  # T267: AutoReview says 'rated section' when a stage holds one section
         if name not in STAGES: continue
         gi = STAGES.index(name)
         for tab in g['items']:

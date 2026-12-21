@@ -16,7 +16,7 @@ def _groups():
     out, seen = [], set()
     def walk(o):
         if isinstance(o, dict):
-            if isinstance(o.get('name'), str) and o['name'].endswith('rated sections') and 'items' in o and o['name'] not in seen:
+            if isinstance(o.get('name'), str) and re.search(r' rated sections?$', o['name']) and 'items' in o and o['name'] not in seen:
                 seen.add(o['name']); out.append(o)
             for v in o.values(): walk(v)
         elif isinstance(o, list):
@@ -40,7 +40,7 @@ def _t(s):
 def build():
     own = _owners(); needs = []
     for g in _groups():
-        stage = g['name'].replace(' rated sections', '')
+        stage = re.sub(r' rated sections?$', '', g['name'])
         w = STAGE_W.get(stage)
         if not w: continue
         for t in g['items']:
