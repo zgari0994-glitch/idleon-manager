@@ -53,3 +53,16 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T264 queue 96 stages block. Stage tag per row = my read (no creator names quest stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: Bellows 3 done on all 11; Meel 2 (777 Bonemeal -> Death Wish) done on Cat, Ticles, Tastic, Tacular, not started (-1) on the other 7; Bonemeal owned 26.3M; 1 Death Wish in storage/bags
+# FLAGS for spec review (ladder not changed): r1 passed (Bellows 3 on all 11), objective stale (rung 1, now null); r2 doesn't say how many characters need Death Wish (4 of 11 done)
+stages:
+  - {stage: "Late W6", label: "Bellows quest 3 (giant Neyeptune) for daily Chizoar keys", note: "Ladder r1", source: "Griffy", date: "2026-11-07",
+     drivers: [{name: "Zemo Bellows 3", data: "characters[name=Autiszemo].questComplete.Bellows3", target: 1}, {name: "Topher Bellows 3", data: "characters[name=Autistopher].questComplete.Bellows3", target: 1}]}
+  - {stage: "Late W6", label: "Meel quest 2: 777 Bonemeal for Death Wish", note: "Ladder r2", source: "Griffy", date: "2026-10-28",
+     drivers: [{name: "Zemo Meel 2", data: "characters[name=Autiszemo].questComplete.Meel2", target: 1}, {name: "Bish Meel 2", data: "characters[name=Autistabish].questComplete.Meel2", target: 1}, {name: "Totle Meel 2", data: "characters[name=Autistotle].questComplete.Meel2", target: 1}, {name: "Matic Meel 2", data: "characters[name=Autistomatic].questComplete.Meel2", target: 1}, {name: "Naut Meel 2", data: "characters[name=Autistronaut].questComplete.Meel2", target: 1}, {name: "Topher Meel 2", data: "characters[name=Autistopher].questComplete.Meel2", target: 1}, {name: "Tachio Meel 2", data: "characters[name=Autistachio].questComplete.Meel2", target: 1}]}
+```
+<!-- STAGES:END -->
