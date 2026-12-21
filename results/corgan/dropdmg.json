@@ -1,11 +1,11 @@
 {
  "account": "zack",
- "snapshot": "20261220T1548",
- "save_utc": "2026-12-20T15:48:08.391000+00:00",
+ "snapshot": "20261221T0025",
+ "save_utc": "2026-12-21T00:25:39.224000+00:00",
  "corgan_commit": "572304c599cbb36eb184f3de3973abb2432c6041",
  "corgan_fallback": false,
- "ran_utc": "2026-12-20T16:05:44.849Z",
- "seconds": 0.717,
+ "ran_utc": "2026-12-21T17:05:31.208Z",
+ "seconds": 0.878,
  "map_rule": "current map per character (page default)",
  "characters": [
   {
@@ -16,17 +16,17 @@
    "map_name": "The Clamworks",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1170.86,
+    "total_x": 1174.46,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1170.86,
+     "val": 1174.46,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6648.59,
+       "val": 6652.22,
        "fmt": "+",
        "children": [
         {
@@ -49,7 +49,7 @@
         },
         {
          "name": "Farming: Rank 9",
-         "val": 1234.78,
+         "val": 1236.9,
          "fmt": "+",
          "note": "farm rank9",
          "children": [
@@ -65,13 +65,13 @@
           },
           {
            "name": "Talent: Dank Ranks Bonus",
-           "val": 2.42113,
+           "val": 2.42529,
            "fmt": "x",
-           "note": "decayMulti(2,200,491)",
+           "note": "decayMulti(2,200,496)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 491,
+             "val": 496,
              "fmt": "raw"
             },
             {
@@ -81,7 +81,7 @@
             },
             {
              "name": "Bonus Level",
-             "val": 219,
+             "val": 224,
              "fmt": "+"
             },
             {
@@ -216,12 +216,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 489.167,
+         "val": 489.182,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 489.167,
+           "val": 489.182,
            "fmt": "raw",
            "children": [
             {
@@ -243,7 +243,7 @@
           },
           {
            "name": "GFood Multi",
-           "val": 106.556,
+           "val": 106.559,
            "fmt": "x",
            "children": [
             {
@@ -353,13 +353,13 @@
             },
             {
              "name": "Talent: Haungry For Gold",
-             "val": 43.5117,
+             "val": 43.6598,
              "fmt": "raw",
-             "note": "decay(55,80,303)",
+             "note": "decay(55,80,308)",
              "children": [
               {
                "name": "Effective Lv",
-               "val": 303,
+               "val": 308,
                "fmt": "raw"
               },
               {
@@ -369,7 +369,7 @@
               },
               {
                "name": "Bonus Lv",
-               "val": 118,
+               "val": 123,
                "fmt": "+"
               }
              ]
@@ -393,7 +393,7 @@
             },
             {
              "name": "Talent: Apocalypse Wow × Maps",
-             "val": 34.7793,
+             "val": 34.8943,
              "fmt": "raw",
              "children": [
               {
@@ -410,13 +410,13 @@
               },
               {
                "name": "Talent: Apocalypse Wow",
-               "val": 1.39117,
+               "val": 1.39577,
                "fmt": "raw",
-               "note": "decayMulti(2,200,457)",
+               "note": "decayMulti(2,200,462)",
                "children": [
                 {
                  "name": "Effective Lv",
-                 "val": 457,
+                 "val": 462,
                  "fmt": "raw"
                 },
                 {
@@ -426,7 +426,7 @@
                 },
                 {
                  "name": "Bonus Lv",
-                 "val": 118,
+                 "val": 123,
                  "fmt": "+"
                 },
                 {
@@ -509,12 +509,12 @@
               },
               {
                "name": "Talent: The Family Guy ×",
-               "val": 1.29583,
+               "val": 1.29717,
                "fmt": "x",
                "children": [
                 {
                  "name": "Talent Value",
-                 "val": 29.5833,
+                 "val": 29.7172,
                  "fmt": "raw"
                 }
                ]
@@ -803,12 +803,12 @@
         },
         {
          "name": "Card: Domeo Magmus",
-         "val": 6,
+         "val": 7.5,
          "fmt": "+",
          "children": [
           {
            "name": "Card Qty",
-           "val": 51,
+           "val": 162,
            "fmt": "raw"
           },
           {
@@ -818,12 +818,12 @@
           },
           {
            "name": "Uncapped",
-           "val": 6,
+           "val": 7.5,
            "fmt": "raw"
           },
           {
            "name": "Card Lv",
-           "val": 4,
+           "val": 5,
            "fmt": "raw"
           },
           {
@@ -1020,7 +1020,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3070.13,
+       "val": 3080.64,
        "fmt": "+",
        "children": [
         {
@@ -1904,24 +1904,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 236.673,
+         "val": 237.181,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 40633,
+           "val": 40737,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 326,
+           "val": 327,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 114.89,
+           "val": 115.137,
            "fmt": "raw"
           },
           {
@@ -2016,6 +2016,24 @@
          ]
         },
         {
+         "name": "Dream: Faux Jewels",
+         "val": 125,
+         "fmt": "+",
+         "note": "dream 10",
+         "children": [
+          {
+           "name": "Dream Upgrade Level",
+           "val": 25,
+           "fmt": "raw"
+          },
+          {
+           "name": "Per Level",
+           "val": 5,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Shrine: Clover Shrine",
          "val": 121.5,
          "fmt": "+",
@@ -2079,24 +2097,6 @@
           {
            "name": "Equipped",
            "val": 1,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
-         "name": "Dream: Faux Jewels",
-         "val": 115,
-         "fmt": "+",
-         "note": "dream 10",
-         "children": [
-          {
-           "name": "Dream Upgrade Level",
-           "val": 23,
-           "fmt": "raw"
-          },
-          {
-           "name": "Per Level",
-           "val": 5,
            "fmt": "raw"
           }
          ]
@@ -2555,13 +2555,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 99.2926,
+       "val": 99.434,
        "fmt": "x",
-       "note": "(1.11 + 9718.7/100 + 1)"
+       "note": "(1.11 + 9732.9/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.792,
+       "val": 11.8115,
        "fmt": "x",
        "children": [
         {
@@ -2760,7 +2760,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.35963,
+         "val": 5.48787,
          "fmt": "+"
         },
         {
@@ -2882,7 +2882,7 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.19729,
+         "val": 1.19785,
          "fmt": "x",
          "children": [
           {
@@ -2892,23 +2892,18 @@
           },
           {
            "name": "Talent Value",
-           "val": 4.47973,
+           "val": 4.49246,
            "fmt": "raw",
-           "note": "decay(6,150,442)",
+           "note": "decay(6,150,447)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 442,
-             "fmt": "raw"
-            },
-            {
-             "name": "Base Level",
-             "val": 223,
+             "val": 447,
              "fmt": "raw"
             },
             {
              "name": "Bonus Levels",
-             "val": 219,
+             "val": 224,
              "fmt": "+",
              "children": [
               {
@@ -2973,15 +2968,21 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1022,
+                 "val": 1034,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1022 - 69)",
-                 "val": 953,
+                 "name": "N = max(0, 1034 - 69)",
+                 "val": 965,
                  "fmt": "raw"
                 }
                ]
+              },
+              {
+               "name": "Sneaking Completions",
+               "val": 5,
+               "fmt": "raw",
+               "note": "raw=3"
               },
               {
                "name": "Kattlekruk Set",
@@ -2994,6 +2995,11 @@
                "fmt": "raw"
               }
              ]
+            },
+            {
+             "name": "Base Level",
+             "val": 223,
+             "fmt": "raw"
             }
            ]
           },
@@ -3126,7 +3132,7 @@
          "children": [
           {
            "name": "Value",
-           "val": 2,
+           "val": 3,
            "fmt": "raw"
           },
           {
@@ -3149,7 +3155,7 @@
          "children": [
           {
            "name": "Cap",
-           "val": 44.9339,
+           "val": 45.2355,
            "fmt": "raw"
           },
           {
@@ -3238,18 +3244,18 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.1054,
+       "val": 1.10541,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.78957,
+       "val": 0.789577,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 233021,
+         "val": 233266,
          "fmt": "full"
         },
         {
@@ -4151,7 +4157,7 @@
         },
         {
          "name": "Flat Base",
-         "val": 1361,
+         "val": 1366,
          "fmt": "raw",
          "children": [
           {
@@ -4181,7 +4187,7 @@
           },
           {
            "name": "Talent: Lucky Clover",
-           "val": 218,
+           "val": 223,
            "fmt": "raw"
           },
           {
@@ -4228,22 +4234,22 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 34.667,
+         "val": 34.678,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3300.3,
+           "val": 3301.4,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2511.78,
+             "val": 2511.86,
              "fmt": "raw"
             },
             {
              "name": "Farming Rank 19",
-             "val": 617.388,
+             "val": 618.448,
              "fmt": "raw",
              "children": [
               {
@@ -4258,13 +4264,13 @@
               },
               {
                "name": "Talent: Dank Ranks Bonus",
-               "val": 2.42113,
+               "val": 2.42529,
                "fmt": "x",
-               "note": "decayMulti(2,200,491)",
+               "note": "decayMulti(2,200,496)",
                "children": [
                 {
                  "name": "Effective Level",
-                 "val": 491,
+                 "val": 496,
                  "fmt": "raw"
                 },
                 {
@@ -4274,7 +4280,7 @@
                 },
                 {
                  "name": "Bonus Level",
-                 "val": 219,
+                 "val": 224,
                  "fmt": "+"
                 },
                 {
@@ -4375,7 +4381,7 @@
              "children": [
               {
                "name": "Mastery Progress",
-               "val": 2,
+               "val": 3,
                "fmt": "raw"
               }
              ]
@@ -4499,9 +4505,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.78957,
+         "val": 0.789577,
          "fmt": "raw",
-         "note": "(233021-1000)/(233021+2500)*0.5+0.297"
+         "note": "(233266-1000)/(233266+2500)*0.5+0.297"
         }
        ]
       },
@@ -4523,47 +4529,47 @@
     }
    },
    "damage": {
-    "max": 3.85037e+25,
-    "min": 1.92566e+25,
+    "max": 3.94786e+25,
+    "min": 1.97442e+25,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 658210,
-    "pct_mult": 6075830,
+    "base": 665217,
+    "pct_mult": 6138000,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 3.85037e+25,
+     "val": 3.94786e+25,
      "children": [
       {
        "name": "Max Damage",
-       "val": 3.85037e+25,
+       "val": 3.94786e+25,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 1.92566e+25,
+       "val": 1.97442e+25,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 9627910000000,
+       "val": 9668770000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 6075830,
+       "val": 6138000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 3478710,
+       "val": 3543190,
        "fmt": "raw",
-       "note": "raw=830315"
+       "note": "raw=838205"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 658210,
+       "val": 665217,
        "fmt": "raw"
       },
       {
@@ -4602,21 +4608,21 @@
    "idx": 1,
    "name": "Autistocat",
    "class": "ARCANE CULTIST",
-   "map": 305,
-   "map_name": "Balloon Bay",
+   "map": 304,
+   "map_name": "Barnacle Curb",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1173.91,
+    "total_x": 1177.55,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1173.91,
+     "val": 1177.55,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6641.61,
+       "val": 6645.24,
        "fmt": "+",
        "children": [
         {
@@ -4639,7 +4645,7 @@
         },
         {
          "name": "Farming: Rank 9",
-         "val": 1234.78,
+         "val": 1236.9,
          "fmt": "+",
          "note": "farm rank9",
          "children": [
@@ -4655,13 +4661,13 @@
           },
           {
            "name": "Talent: Dank Ranks Bonus",
-           "val": 2.42113,
+           "val": 2.42529,
            "fmt": "x",
-           "note": "decayMulti(2,200,491)",
+           "note": "decayMulti(2,200,496)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 491,
+             "val": 496,
              "fmt": "raw"
             },
             {
@@ -4671,7 +4677,7 @@
             },
             {
              "name": "Bonus Level",
-             "val": 219,
+             "val": 224,
              "fmt": "+"
             },
             {
@@ -4806,12 +4812,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 482.186,
+         "val": 482.201,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 482.186,
+           "val": 482.201,
            "fmt": "raw",
            "children": [
             {
@@ -4833,7 +4839,7 @@
           },
           {
            "name": "GFood Multi",
-           "val": 105.035,
+           "val": 105.038,
            "fmt": "x",
            "children": [
             {
@@ -4946,7 +4952,7 @@
             },
             {
              "name": "Talent: Apocalypse Wow × Maps",
-             "val": 34.7793,
+             "val": 34.8943,
              "fmt": "raw",
              "children": [
               {
@@ -4963,13 +4969,13 @@
               },
               {
                "name": "Talent: Apocalypse Wow",
-               "val": 1.39117,
+               "val": 1.39577,
                "fmt": "raw",
-               "note": "decayMulti(2,200,457)",
+               "note": "decayMulti(2,200,462)",
                "children": [
                 {
                  "name": "Effective Lv",
-                 "val": 457,
+                 "val": 462,
                  "fmt": "raw"
                 },
                 {
@@ -4979,7 +4985,7 @@
                 },
                 {
                  "name": "Bonus Lv",
-                 "val": 118,
+                 "val": 123,
                  "fmt": "+"
                 },
                 {
@@ -5046,7 +5052,7 @@
             },
             {
              "name": "Family: Gold Food",
-             "val": 1.78258,
+             "val": 1.78405,
              "fmt": "raw",
              "children": [
               {
@@ -5062,12 +5068,12 @@
               },
               {
                "name": "Talent: The Family Guy ×",
-               "val": 1.30676,
+               "val": 1.30783,
                "fmt": "x",
                "children": [
                 {
                  "name": "Talent Value",
-                 "val": 30.676,
+                 "val": 30.7834,
                  "fmt": "raw"
                 }
                ]
@@ -5356,12 +5362,12 @@
         },
         {
          "name": "Card: Domeo Magmus",
-         "val": 6,
+         "val": 7.5,
          "fmt": "+",
          "children": [
           {
            "name": "Card Qty",
-           "val": 51,
+           "val": 162,
            "fmt": "raw"
           },
           {
@@ -5371,12 +5377,12 @@
           },
           {
            "name": "Uncapped",
-           "val": 6,
+           "val": 7.5,
            "fmt": "raw"
           },
           {
            "name": "Card Lv",
-           "val": 4,
+           "val": 5,
            "fmt": "raw"
           },
           {
@@ -5573,7 +5579,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2965.83,
+       "val": 2976.34,
        "fmt": "+",
        "children": [
         {
@@ -6493,24 +6499,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 236.673,
+         "val": 237.181,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 40633,
+           "val": 40737,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 326,
+           "val": 327,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 114.89,
+           "val": 115.137,
            "fmt": "raw"
           },
           {
@@ -6605,6 +6611,24 @@
          ]
         },
         {
+         "name": "Dream: Faux Jewels",
+         "val": 125,
+         "fmt": "+",
+         "note": "dream 10",
+         "children": [
+          {
+           "name": "Dream Upgrade Level",
+           "val": 25,
+           "fmt": "raw"
+          },
+          {
+           "name": "Per Level",
+           "val": 5,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Shrine: Clover Shrine",
          "val": 121.5,
          "fmt": "+",
@@ -6641,24 +6665,6 @@
           {
            "name": "Moai Head: Global Shrine Effects",
            "val": 1,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
-         "name": "Dream: Faux Jewels",
-         "val": 115,
-         "fmt": "+",
-         "note": "dream 10",
-         "children": [
-          {
-           "name": "Dream Upgrade Level",
-           "val": 23,
-           "fmt": "raw"
-          },
-          {
-           "name": "Per Level",
-           "val": 5,
            "fmt": "raw"
           }
          ]
@@ -7145,13 +7151,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 98.18,
+       "val": 98.3214,
        "fmt": "x",
-       "note": "(1.11 + 9607.4/100 + 1)"
+       "note": "(1.11 + 9621.6/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.9567,
+       "val": 11.9765,
        "fmt": "x",
        "children": [
         {
@@ -7356,7 +7362,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.35963,
+         "val": 5.48787,
          "fmt": "+"
         },
         {
@@ -7478,7 +7484,7 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.19729,
+         "val": 1.19785,
          "fmt": "x",
          "children": [
           {
@@ -7488,23 +7494,18 @@
           },
           {
            "name": "Talent Value",
-           "val": 4.47973,
+           "val": 4.49246,
            "fmt": "raw",
-           "note": "decay(6,150,442)",
+           "note": "decay(6,150,447)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 442,
-             "fmt": "raw"
-            },
-            {
-             "name": "Base Level",
-             "val": 223,
+             "val": 447,
              "fmt": "raw"
             },
             {
              "name": "Bonus Levels",
-             "val": 219,
+             "val": 224,
              "fmt": "+",
              "children": [
               {
@@ -7569,15 +7570,21 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1022,
+                 "val": 1034,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1022 - 69)",
-                 "val": 953,
+                 "name": "N = max(0, 1034 - 69)",
+                 "val": 965,
                  "fmt": "raw"
                 }
                ]
+              },
+              {
+               "name": "Sneaking Completions",
+               "val": 5,
+               "fmt": "raw",
+               "note": "raw=3"
               },
               {
                "name": "Kattlekruk Set",
@@ -7590,6 +7597,11 @@
                "fmt": "raw"
               }
              ]
+            },
+            {
+             "name": "Base Level",
+             "val": 223,
+             "fmt": "raw"
             }
            ]
           },
@@ -7722,7 +7734,7 @@
          "children": [
           {
            "name": "Value",
-           "val": 2,
+           "val": 3,
            "fmt": "raw"
           },
           {
@@ -7745,7 +7757,7 @@
          "children": [
           {
            "name": "Cap",
-           "val": 44.9339,
+           "val": 45.2355,
            "fmt": "raw"
           },
           {
@@ -7834,18 +7846,18 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.1056,
+       "val": 1.10561,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.789714,
+       "val": 0.789721,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 237673,
+         "val": 237919,
          "fmt": "full"
         },
         {
@@ -8753,7 +8765,7 @@
         },
         {
          "name": "Flat Base",
-         "val": 1492,
+         "val": 1497,
          "fmt": "raw",
          "children": [
           {
@@ -8783,7 +8795,7 @@
           },
           {
            "name": "Talent: Lucky Clover",
-           "val": 349,
+           "val": 354,
            "fmt": "raw"
           },
           {
@@ -8830,22 +8842,22 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 34.28,
+         "val": 34.291,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3260.3,
+           "val": 3261.4,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2470.49,
+             "val": 2470.56,
              "fmt": "raw"
             },
             {
              "name": "Farming Rank 19",
-             "val": 617.388,
+             "val": 618.448,
              "fmt": "raw",
              "children": [
               {
@@ -8860,13 +8872,13 @@
               },
               {
                "name": "Talent: Dank Ranks Bonus",
-               "val": 2.42113,
+               "val": 2.42529,
                "fmt": "x",
-               "note": "decayMulti(2,200,491)",
+               "note": "decayMulti(2,200,496)",
                "children": [
                 {
                  "name": "Effective Level",
-                 "val": 491,
+                 "val": 496,
                  "fmt": "raw"
                 },
                 {
@@ -8876,7 +8888,7 @@
                 },
                 {
                  "name": "Bonus Level",
-                 "val": 219,
+                 "val": 224,
                  "fmt": "+"
                 },
                 {
@@ -8977,7 +8989,7 @@
              "children": [
               {
                "name": "Mastery Progress",
-               "val": 2,
+               "val": 3,
                "fmt": "raw"
               }
              ]
@@ -8989,7 +9001,7 @@
             },
             {
              "name": "Family Bonus: All Stats",
-             "val": 5.51555,
+             "val": 5.52008,
              "fmt": "raw"
             },
             {
@@ -9101,9 +9113,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.789714,
+         "val": 0.789721,
          "fmt": "raw",
-         "note": "(237673-1000)/(237673+2500)*0.5+0.297"
+         "note": "(237919-1000)/(237919+2500)*0.5+0.297"
         }
        ]
       },
@@ -9125,47 +9137,47 @@
     }
    },
    "damage": {
-    "max": 1.92894e+25,
-    "min": 9.64708e+24,
+    "max": 1.96834e+25,
+    "min": 9.84416e+24,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 686427,
-    "pct_mult": 5185070,
+    "base": 693710,
+    "pct_mult": 5213860,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.92894e+25,
+     "val": 1.96834e+25,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.92894e+25,
+       "val": 1.96834e+25,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 9.64708e+24,
+       "val": 9.84416e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 5419620000000,
+       "val": 5442060000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (WIS)",
-       "val": 5539410,
+       "val": 5650620,
        "fmt": "raw",
-       "note": "raw=809940"
+       "note": "raw=817238"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 5185070,
+       "val": 5213860,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 686427,
+       "val": 693710,
        "fmt": "raw"
       },
       {
@@ -9204,21 +9216,21 @@
    "idx": 2,
    "name": "Autisticles",
    "class": "SIEGE BREAKER",
-   "map": 205,
-   "map_name": "The Great Molehill",
+   "map": 304,
+   "map_name": "Barnacle Curb",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1158.31,
+    "total_x": 1161.08,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1158.31,
+     "val": 1161.08,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6638.78,
+       "val": 6642.41,
        "fmt": "+",
        "children": [
         {
@@ -9241,7 +9253,7 @@
         },
         {
          "name": "Farming: Rank 9",
-         "val": 1234.35,
+         "val": 1236.47,
          "fmt": "+",
          "note": "farm rank9",
          "children": [
@@ -9257,13 +9269,13 @@
           },
           {
            "name": "Talent: Dank Ranks Bonus",
-           "val": 2.42029,
+           "val": 2.42446,
            "fmt": "x",
-           "note": "decayMulti(2,200,490)",
+           "note": "decayMulti(2,200,495)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 490,
+             "val": 495,
              "fmt": "raw"
             },
             {
@@ -9273,7 +9285,7 @@
             },
             {
              "name": "Bonus Level",
-             "val": 218,
+             "val": 223,
              "fmt": "+"
             },
             {
@@ -9408,12 +9420,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 479.783,
+         "val": 479.79,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 479.783,
+           "val": 479.79,
            "fmt": "raw",
            "children": [
             {
@@ -9435,7 +9447,7 @@
           },
           {
            "name": "GFood Multi",
-           "val": 104.511,
+           "val": 104.513,
            "fmt": "x",
            "children": [
             {
@@ -9548,7 +9560,7 @@
             },
             {
              "name": "Talent: Apocalypse Wow × Maps",
-             "val": 34.7561,
+             "val": 34.8714,
              "fmt": "raw",
              "children": [
               {
@@ -9565,13 +9577,13 @@
               },
               {
                "name": "Talent: Apocalypse Wow",
-               "val": 1.39024,
+               "val": 1.39486,
                "fmt": "raw",
-               "note": "decayMulti(2,200,456)",
+               "note": "decayMulti(2,200,461)",
                "children": [
                 {
                  "name": "Effective Lv",
-                 "val": 456,
+                 "val": 461,
                  "fmt": "raw"
                 },
                 {
@@ -9581,7 +9593,7 @@
                 },
                 {
                  "name": "Bonus Lv",
-                 "val": 117,
+                 "val": 122,
                  "fmt": "+"
                 },
                 {
@@ -9664,12 +9676,12 @@
               },
               {
                "name": "Talent: The Family Guy ×",
-               "val": 1.29362,
+               "val": 1.29501,
                "fmt": "x",
                "children": [
                 {
                  "name": "Talent Value",
-                 "val": 29.3617,
+                 "val": 29.5013,
                  "fmt": "raw"
                 }
                ]
@@ -9958,12 +9970,12 @@
         },
         {
          "name": "Card: Domeo Magmus",
-         "val": 6,
+         "val": 7.5,
          "fmt": "+",
          "children": [
           {
            "name": "Card Qty",
-           "val": 51,
+           "val": 162,
            "fmt": "raw"
           },
           {
@@ -9973,12 +9985,12 @@
           },
           {
            "name": "Uncapped",
-           "val": 6,
+           "val": 7.5,
            "fmt": "raw"
           },
           {
            "name": "Card Lv",
-           "val": 4,
+           "val": 5,
            "fmt": "raw"
           },
           {
@@ -10175,7 +10187,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2964.83,
+       "val": 2975.44,
        "fmt": "+",
        "children": [
         {
@@ -11059,24 +11071,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 236.673,
+         "val": 237.181,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 40633,
+           "val": 40737,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 326,
+           "val": 327,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 114.89,
+           "val": 115.137,
            "fmt": "raw"
           },
           {
@@ -11171,6 +11183,24 @@
          ]
         },
         {
+         "name": "Dream: Faux Jewels",
+         "val": 125,
+         "fmt": "+",
+         "note": "dream 10",
+         "children": [
+          {
+           "name": "Dream Upgrade Level",
+           "val": 25,
+           "fmt": "raw"
+          },
+          {
+           "name": "Per Level",
+           "val": 5,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Shrine: Clover Shrine",
          "val": 121.5,
          "fmt": "+",
@@ -11207,24 +11237,6 @@
           {
            "name": "Moai Head: Global Shrine Effects",
            "val": 1,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
-         "name": "Dream: Faux Jewels",
-         "val": 115,
-         "fmt": "+",
-         "note": "dream 10",
-         "children": [
-          {
-           "name": "Dream Upgrade Level",
-           "val": 23,
-           "fmt": "raw"
-          },
-          {
-           "name": "Per Level",
-           "val": 5,
            "fmt": "raw"
           }
          ]
@@ -11496,12 +11508,12 @@
         },
         {
          "name": "Talent: Robbinghood",
-         "val": 32.6966,
+         "val": 32.7978,
          "fmt": "+",
          "children": [
           {
            "name": "Effective Level",
-           "val": 291,
+           "val": 296,
            "fmt": "raw"
           },
           {
@@ -11511,7 +11523,7 @@
           },
           {
            "name": "Bonus Levels",
-           "val": 117,
+           "val": 122,
            "fmt": "+",
            "children": [
             {
@@ -11553,15 +11565,21 @@
              "children": [
               {
                "name": "Best Mage Lv",
-               "val": 1022,
+               "val": 1034,
                "fmt": "raw"
               },
               {
-               "name": "N = max(0, 1022 - 69)",
-               "val": 953,
+               "name": "N = max(0, 1034 - 69)",
+               "val": 965,
                "fmt": "raw"
               }
              ]
+            },
+            {
+             "name": "Sneaking Completions",
+             "val": 5,
+             "fmt": "raw",
+             "note": "raw=3"
             },
             {
              "name": "Kattlekruk Set",
@@ -11790,13 +11808,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 98.1415,
+       "val": 98.2843,
        "fmt": "x",
-       "note": "(1.11 + 9603.6/100 + 1)"
+       "note": "(1.11 + 9617.8/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.8024,
+       "val": 11.8135,
        "fmt": "x",
        "children": [
         {
@@ -11995,7 +12013,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.35963,
+         "val": 5.48787,
          "fmt": "+"
         },
         {
@@ -12117,7 +12135,7 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.19717,
+         "val": 1.19773,
          "fmt": "x",
          "children": [
           {
@@ -12127,13 +12145,13 @@
           },
           {
            "name": "Talent Value",
-           "val": 4.47716,
+           "val": 4.48993,
            "fmt": "raw",
-           "note": "decay(6,150,441)",
+           "note": "decay(6,150,446)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 441,
+             "val": 446,
              "fmt": "raw"
             },
             {
@@ -12143,7 +12161,7 @@
             },
             {
              "name": "Bonus Levels",
-             "val": 218,
+             "val": 223,
              "fmt": "+",
              "children": [
               {
@@ -12208,15 +12226,21 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1022,
+                 "val": 1034,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1022 - 69)",
-                 "val": 953,
+                 "name": "N = max(0, 1034 - 69)",
+                 "val": 965,
                  "fmt": "raw"
                 }
                ]
+              },
+              {
+               "name": "Sneaking Completions",
+               "val": 5,
+               "fmt": "raw",
+               "note": "raw=3"
               },
               {
                "name": "Kattlekruk Set",
@@ -12361,7 +12385,7 @@
          "children": [
           {
            "name": "Value",
-           "val": 2,
+           "val": 3,
            "fmt": "raw"
           },
           {
@@ -12378,28 +12402,28 @@
         },
         {
          "name": "Arcane Map Bonus",
-         "val": 0.072,
+         "val": 0,
          "fmt": "+",
          "note": "arcane map",
          "children": [
           {
-           "name": "Map Kills",
-           "val": 72,
+           "name": "Cap",
+           "val": 45.1754,
            "fmt": "raw"
           },
           {
-           "name": "Cap",
-           "val": 44.8732,
+           "name": "Map Kills",
+           "val": 0,
            "fmt": "raw"
           },
           {
            "name": "Raw Bonus",
-           "val": 0.072,
+           "val": 0,
            "fmt": "+"
           },
           {
            "name": "Capped Bonus",
-           "val": 0.072,
+           "val": 0,
            "fmt": "+"
           }
          ]
@@ -12473,18 +12497,18 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10552,
+       "val": 1.10589,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.789656,
+       "val": 0.78992,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 235792,
+         "val": 244668,
          "fmt": "full"
         },
         {
@@ -12529,7 +12553,7 @@
         },
         {
          "name": "Flat Add",
-         "val": 3753.64,
+         "val": 4008.64,
          "fmt": "raw",
          "children": [
           {
@@ -12598,6 +12622,23 @@
            ]
           },
           {
+           "name": "Talent: Quest Chungus Quest Scaling",
+           "val": 297,
+           "fmt": "raw",
+           "children": [
+            {
+             "name": "Completed Quests",
+             "val": 297,
+             "fmt": "raw"
+            },
+            {
+             "name": "Talent: Quest Chungus Eff",
+             "val": 297,
+             "fmt": "raw"
+            }
+           ]
+          },
+          {
            "name": "Family Bonus: LUK",
            "val": 206,
            "fmt": "raw"
@@ -12655,26 +12696,15 @@
            ]
           },
           {
-           "name": "Talent: Quest Chungus Quest Scaling",
-           "val": 92,
-           "fmt": "raw",
-           "children": [
-            {
-             "name": "Completed Quests",
-             "val": 297,
-             "fmt": "raw"
-            },
-            {
-             "name": "Talent: Quest Chungus Eff",
-             "val": 92,
-             "fmt": "raw"
-            }
-           ]
-          },
-          {
            "name": "Sigil: Good Fortune",
            "val": 60,
            "fmt": "raw"
+          },
+          {
+           "name": "Talent: Will Of The Eldest",
+           "val": 50,
+           "fmt": "raw",
+           "note": "Capped by highest class level"
           },
           {
            "name": "Shared Base Stats",
@@ -12712,12 +12742,6 @@
            "name": "Breeding: Base LUK",
            "val": 42,
            "fmt": "raw"
-          },
-          {
-           "name": "Talent: Will Of The Eldest",
-           "val": 0,
-           "fmt": "raw",
-           "note": "Capped by highest class level"
           },
           {
            "name": "Cards: Base LUK",
@@ -13397,7 +13421,7 @@
         },
         {
          "name": "Flat Base",
-         "val": 1409,
+         "val": 1414,
          "fmt": "raw",
          "children": [
           {
@@ -13427,7 +13451,7 @@
           },
           {
            "name": "Talent: Lucky Clover",
-           "val": 266,
+           "val": 271,
            "fmt": "raw"
           },
           {
@@ -13474,22 +13498,22 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 33.841,
+         "val": 33.852,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3242.7,
+           "val": 3243.8,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2454.43,
+             "val": 2454.47,
              "fmt": "raw"
             },
             {
              "name": "Farming Rank 19",
-             "val": 617.174,
+             "val": 618.237,
              "fmt": "raw",
              "children": [
               {
@@ -13504,13 +13528,13 @@
               },
               {
                "name": "Talent: Dank Ranks Bonus",
-               "val": 2.42029,
+               "val": 2.42446,
                "fmt": "x",
-               "note": "decayMulti(2,200,490)",
+               "note": "decayMulti(2,200,495)",
                "children": [
                 {
                  "name": "Effective Level",
-                 "val": 490,
+                 "val": 495,
                  "fmt": "raw"
                 },
                 {
@@ -13520,7 +13544,7 @@
                 },
                 {
                  "name": "Bonus Level",
-                 "val": 218,
+                 "val": 223,
                  "fmt": "+"
                 },
                 {
@@ -13621,7 +13645,7 @@
              "children": [
               {
                "name": "Mastery Progress",
-               "val": 2,
+               "val": 3,
                "fmt": "raw"
               }
              ]
@@ -13745,9 +13769,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.789656,
+         "val": 0.78992,
          "fmt": "raw",
-         "note": "(235792-1000)/(235792+2500)*0.5+0.297"
+         "note": "(244668-1000)/(244668+2500)*0.5+0.297"
         }
        ]
       },
@@ -13769,47 +13793,47 @@
     }
    },
    "damage": {
-    "max": 1.45841e+24,
-    "min": 1.12366e+24,
+    "max": 1.61408e+25,
+    "min": 1.2436e+25,
     "mastery_pct": 77.0469,
     "mastery_cap_pct": 80,
-    "base": 192069,
-    "pct_mult": 3690090,
+    "base": 541882,
+    "pct_mult": 8026890,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.45841e+24,
+     "val": 1.61408e+25,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.45841e+24,
+       "val": 1.61408e+25,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 1.12366e+24,
+       "val": 1.2436e+25,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 2057720000000,
+       "val": 3710860000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 3690090,
+       "val": 8026890,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (AGI)",
-       "val": 1908100,
+       "val": 1978990,
        "fmt": "raw",
-       "note": "raw=920763"
+       "note": "raw=954968"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 192069,
+       "val": 541882,
        "fmt": "raw"
       },
       {
@@ -13848,21 +13872,21 @@
    "idx": 3,
    "name": "Autistastic",
    "class": "ROYAL GUARDIAN",
-   "map": 306,
-   "map_name": "The Clamworks",
+   "map": 318,
+   "map_name": "Sushi Perimeter",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 2358.77,
+    "total_x": 2366.79,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 2358.77,
+     "val": 2366.79,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6649.53,
+       "val": 6653.15,
        "fmt": "+",
        "children": [
         {
@@ -13885,7 +13909,7 @@
         },
         {
          "name": "Farming: Rank 9",
-         "val": 1235.63,
+         "val": 1237.74,
          "fmt": "+",
          "note": "farm rank9",
          "children": [
@@ -13901,13 +13925,13 @@
           },
           {
            "name": "Talent: Dank Ranks Bonus",
-           "val": 2.4228,
+           "val": 2.42693,
            "fmt": "x",
-           "note": "decayMulti(2,200,493)",
+           "note": "decayMulti(2,200,498)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 493,
+             "val": 498,
              "fmt": "raw"
             },
             {
@@ -13917,7 +13941,7 @@
             },
             {
              "name": "Bonus Level",
-             "val": 221,
+             "val": 226,
              "fmt": "+"
             },
             {
@@ -14052,12 +14076,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 489.254,
+         "val": 489.267,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 489.254,
+           "val": 489.267,
            "fmt": "raw",
            "children": [
             {
@@ -14079,7 +14103,7 @@
           },
           {
            "name": "GFood Multi",
-           "val": 106.575,
+           "val": 106.577,
            "fmt": "x",
            "children": [
             {
@@ -14189,13 +14213,13 @@
             },
             {
              "name": "Talent: Haungry For Gold",
-             "val": 44.9772,
+             "val": 45.0901,
              "fmt": "raw",
-             "note": "decay(55,80,359)",
+             "note": "decay(55,80,364)",
              "children": [
               {
                "name": "Effective Lv",
-               "val": 359,
+               "val": 364,
                "fmt": "raw"
               },
               {
@@ -14205,7 +14229,7 @@
               },
               {
                "name": "Bonus Lv",
-               "val": 120,
+               "val": 125,
                "fmt": "+"
               }
              ]
@@ -14229,7 +14253,7 @@
             },
             {
              "name": "Talent: Apocalypse Wow × Maps",
-             "val": 34.8255,
+             "val": 34.9398,
              "fmt": "raw",
              "children": [
               {
@@ -14246,13 +14270,13 @@
               },
               {
                "name": "Talent: Apocalypse Wow",
-               "val": 1.39302,
+               "val": 1.39759,
                "fmt": "raw",
-               "note": "decayMulti(2,200,459)",
+               "note": "decayMulti(2,200,464)",
                "children": [
                 {
                  "name": "Effective Lv",
-                 "val": 459,
+                 "val": 464,
                  "fmt": "raw"
                 },
                 {
@@ -14262,7 +14286,7 @@
                 },
                 {
                  "name": "Bonus Lv",
-                 "val": 120,
+                 "val": 125,
                  "fmt": "+"
                 },
                 {
@@ -14345,12 +14369,12 @@
               },
               {
                "name": "Talent: The Family Guy ×",
-               "val": 1.29247,
+               "val": 1.2939,
                "fmt": "x",
                "children": [
                 {
                  "name": "Talent Value",
-                 "val": 29.2473,
+                 "val": 29.3899,
                  "fmt": "raw"
                 }
                ]
@@ -14639,12 +14663,12 @@
         },
         {
          "name": "Card: Domeo Magmus",
-         "val": 6,
+         "val": 7.5,
          "fmt": "+",
          "children": [
           {
            "name": "Card Qty",
-           "val": 51,
+           "val": 162,
            "fmt": "raw"
           },
           {
@@ -14654,12 +14678,12 @@
           },
           {
            "name": "Uncapped",
-           "val": 6,
+           "val": 7.5,
            "fmt": "raw"
           },
           {
            "name": "Card Lv",
-           "val": 4,
+           "val": 5,
            "fmt": "raw"
           },
           {
@@ -14856,7 +14880,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3689.96,
+       "val": 3700.46,
        "fmt": "+",
        "children": [
         {
@@ -15857,7 +15881,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 35357200,
+             "val": 35365500,
              "fmt": "raw"
             },
             {
@@ -16038,24 +16062,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 236.673,
+         "val": 237.181,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 40633,
+           "val": 40737,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 326,
+           "val": 327,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 114.89,
+           "val": 115.137,
            "fmt": "raw"
           },
           {
@@ -16150,6 +16174,24 @@
          ]
         },
         {
+         "name": "Dream: Faux Jewels",
+         "val": 125,
+         "fmt": "+",
+         "note": "dream 10",
+         "children": [
+          {
+           "name": "Dream Upgrade Level",
+           "val": 25,
+           "fmt": "raw"
+          },
+          {
+           "name": "Per Level",
+           "val": 5,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Shrine: Clover Shrine",
          "val": 121.5,
          "fmt": "+",
@@ -16186,24 +16228,6 @@
           {
            "name": "Moai Head: Global Shrine Effects",
            "val": 1,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
-         "name": "Dream: Faux Jewels",
-         "val": 115,
-         "fmt": "+",
-         "note": "dream 10",
-         "children": [
-          {
-           "name": "Dream Upgrade Level",
-           "val": 23,
-           "fmt": "raw"
-          },
-          {
-           "name": "Per Level",
-           "val": 5,
            "fmt": "raw"
           }
          ]
@@ -16693,13 +16717,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 105.501,
+       "val": 105.642,
        "fmt": "x",
-       "note": "(1.11 + 10339.5/100 + 1)"
+       "note": "(1.11 + 10353.6/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 22.3578,
+       "val": 22.4038,
        "fmt": "x",
        "children": [
         {
@@ -16956,7 +16980,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 6.92718,
+         "val": 7.10076,
          "fmt": "+"
         },
         {
@@ -17078,7 +17102,7 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.19751,
+         "val": 1.19807,
          "fmt": "x",
          "children": [
           {
@@ -17088,23 +17112,18 @@
           },
           {
            "name": "Talent Value",
-           "val": 4.48485,
+           "val": 4.4975,
            "fmt": "raw",
-           "note": "decay(6,150,444)",
+           "note": "decay(6,150,449)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 444,
-             "fmt": "raw"
-            },
-            {
-             "name": "Base Level",
-             "val": 223,
+             "val": 449,
              "fmt": "raw"
             },
             {
              "name": "Bonus Levels",
-             "val": 221,
+             "val": 226,
              "fmt": "+",
              "children": [
               {
@@ -17169,15 +17188,21 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1022,
+                 "val": 1034,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1022 - 69)",
-                 "val": 953,
+                 "name": "N = max(0, 1034 - 69)",
+                 "val": 965,
                  "fmt": "raw"
                 }
                ]
+              },
+              {
+               "name": "Sneaking Completions",
+               "val": 5,
+               "fmt": "raw",
+               "note": "raw=3"
               },
               {
                "name": "Kattlekruk Set",
@@ -17190,6 +17215,11 @@
                "fmt": "raw"
               }
              ]
+            },
+            {
+             "name": "Base Level",
+             "val": 223,
+             "fmt": "raw"
             }
            ]
           },
@@ -17322,7 +17352,7 @@
          "children": [
           {
            "name": "Value",
-           "val": 2,
+           "val": 3,
            "fmt": "raw"
           },
           {
@@ -17345,7 +17375,7 @@
          "children": [
           {
            "name": "Cap",
-           "val": 45.0549,
+           "val": 45.3552,
            "fmt": "raw"
           },
           {
@@ -17429,18 +17459,18 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10627,
+       "val": 1.10628,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.79019,
+       "val": 0.790197,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 254481,
+         "val": 254737,
          "fmt": "full"
         },
         {
@@ -18348,7 +18378,7 @@
         },
         {
          "name": "Flat Base",
-         "val": 1595,
+         "val": 1600,
          "fmt": "raw",
          "children": [
           {
@@ -18378,7 +18408,7 @@
           },
           {
            "name": "Talent: Lucky Clover",
-           "val": 452,
+           "val": 457,
            "fmt": "raw"
           },
           {
@@ -18425,22 +18455,22 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 36.045,
+         "val": 36.056,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3426.8,
+           "val": 3427.9,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2637.86,
+             "val": 2637.93,
              "fmt": "raw"
             },
             {
              "name": "Farming Rank 19",
-             "val": 617.814,
+             "val": 618.868,
              "fmt": "raw",
              "children": [
               {
@@ -18455,13 +18485,13 @@
               },
               {
                "name": "Talent: Dank Ranks Bonus",
-               "val": 2.4228,
+               "val": 2.42693,
                "fmt": "x",
-               "note": "decayMulti(2,200,493)",
+               "note": "decayMulti(2,200,498)",
                "children": [
                 {
                  "name": "Effective Level",
-                 "val": 493,
+                 "val": 498,
                  "fmt": "raw"
                 },
                 {
@@ -18471,7 +18501,7 @@
                 },
                 {
                  "name": "Bonus Level",
-                 "val": 221,
+                 "val": 226,
                  "fmt": "+"
                 },
                 {
@@ -18572,7 +18602,7 @@
              "children": [
               {
                "name": "Mastery Progress",
-               "val": 2,
+               "val": 3,
                "fmt": "raw"
               }
              ]
@@ -18696,9 +18726,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.79019,
+         "val": 0.790197,
          "fmt": "raw",
-         "note": "(254481-1000)/(254481+2500)*0.5+0.297"
+         "note": "(254737-1000)/(254737+2500)*0.5+0.297"
         }
        ]
       },
@@ -18720,58 +18750,58 @@
     }
    },
    "damage": {
-    "max": 9.80373e+24,
-    "min": 6.47511e+24,
-    "mastery_pct": 66.0474,
+    "max": 1.00852e+25,
+    "min": 6.66314e+24,
+    "mastery_pct": 66.0686,
     "mastery_cap_pct": 80,
-    "base": 533830,
-    "pct_mult": 6434050,
+    "base": 539545,
+    "pct_mult": 6479230,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 9.80373e+24,
+     "val": 1.00852e+25,
      "children": [
       {
        "name": "Max Damage",
-       "val": 9.80373e+24,
+       "val": 1.00852e+25,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 6.47511e+24,
+       "val": 6.66314e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 2854330000000,
+       "val": 2884910000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 6434050,
+       "val": 6479230,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 4264340,
+       "val": 4354370,
        "fmt": "raw",
-       "note": "raw=1019659"
+       "note": "raw=1031934"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 533830,
+       "val": 539545,
        "fmt": "raw"
       },
       {
        "name": "Mastery (min/max ratio)",
-       "val": 0.660474,
+       "val": 0.660686,
        "fmt": "raw",
        "note": "cap 0.8",
        "children": [
         {
          "name": "Talent: Mastery Up",
-         "val": 0.160349,
+         "val": 0.160562,
          "fmt": "raw"
         },
         {
@@ -18799,21 +18829,21 @@
    "idx": 4,
    "name": "Autistabish",
    "class": "ELEMENTAL SORCERER",
-   "map": 312,
-   "map_name": "Coralcave Perimeter",
+   "map": 321,
+   "map_name": "Trench Precipice",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1179.91,
+    "total_x": 1184.33,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1179.91,
+     "val": 1184.33,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6638.78,
+       "val": 6644.51,
        "fmt": "+",
        "children": [
         {
@@ -18836,7 +18866,7 @@
         },
         {
          "name": "Farming: Rank 9",
-         "val": 1234.35,
+         "val": 1238.57,
          "fmt": "+",
          "note": "farm rank9",
          "children": [
@@ -18852,13 +18882,13 @@
           },
           {
            "name": "Talent: Dank Ranks Bonus",
-           "val": 2.42029,
+           "val": 2.42857,
            "fmt": "x",
-           "note": "decayMulti(2,200,490)",
+           "note": "decayMulti(2,200,500)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 490,
+             "val": 500,
              "fmt": "raw"
             },
             {
@@ -18868,7 +18898,7 @@
             },
             {
              "name": "Bonus Level",
-             "val": 218,
+             "val": 228,
              "fmt": "+"
             },
             {
@@ -19003,12 +19033,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 479.783,
+         "val": 479.796,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 479.783,
+           "val": 479.796,
            "fmt": "raw",
            "children": [
             {
@@ -19030,7 +19060,7 @@
           },
           {
            "name": "GFood Multi",
-           "val": 104.511,
+           "val": 104.514,
            "fmt": "x",
            "children": [
             {
@@ -19143,7 +19173,7 @@
             },
             {
              "name": "Talent: Apocalypse Wow × Maps",
-             "val": 34.7561,
+             "val": 34.985,
              "fmt": "raw",
              "children": [
               {
@@ -19160,13 +19190,13 @@
               },
               {
                "name": "Talent: Apocalypse Wow",
-               "val": 1.39024,
+               "val": 1.3994,
                "fmt": "raw",
-               "note": "decayMulti(2,200,456)",
+               "note": "decayMulti(2,200,466)",
                "children": [
                 {
                  "name": "Effective Lv",
-                 "val": 456,
+                 "val": 466,
                  "fmt": "raw"
                 },
                 {
@@ -19176,7 +19206,7 @@
                 },
                 {
                  "name": "Bonus Lv",
-                 "val": 117,
+                 "val": 127,
                  "fmt": "+"
                 },
                 {
@@ -19259,12 +19289,12 @@
               },
               {
                "name": "Talent: The Family Guy ×",
-               "val": 1.3115,
+               "val": 1.31247,
                "fmt": "x",
                "children": [
                 {
                  "name": "Talent Value",
-                 "val": 31.1504,
+                 "val": 31.2473,
                  "fmt": "raw"
                 }
                ]
@@ -19553,12 +19583,12 @@
         },
         {
          "name": "Card: Domeo Magmus",
-         "val": 6,
+         "val": 7.5,
          "fmt": "+",
          "children": [
           {
            "name": "Card Qty",
-           "val": 51,
+           "val": 162,
            "fmt": "raw"
           },
           {
@@ -19568,12 +19598,12 @@
           },
           {
            "name": "Uncapped",
-           "val": 6,
+           "val": 7.5,
            "fmt": "raw"
           },
           {
            "name": "Card Lv",
-           "val": 4,
+           "val": 5,
            "fmt": "raw"
           },
           {
@@ -19770,7 +19800,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3159.53,
+       "val": 3170.04,
        "fmt": "+",
        "children": [
         {
@@ -20691,24 +20721,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 236.673,
+         "val": 237.181,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 40633,
+           "val": 40737,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 326,
+           "val": 327,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 114.89,
+           "val": 115.137,
            "fmt": "raw"
           },
           {
@@ -20803,6 +20833,24 @@
          ]
         },
         {
+         "name": "Dream: Faux Jewels",
+         "val": 125,
+         "fmt": "+",
+         "note": "dream 10",
+         "children": [
+          {
+           "name": "Dream Upgrade Level",
+           "val": 25,
+           "fmt": "raw"
+          },
+          {
+           "name": "Per Level",
+           "val": 5,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Shrine: Clover Shrine",
          "val": 121.5,
          "fmt": "+",
@@ -20866,24 +20914,6 @@
           {
            "name": "Equipped",
            "val": 1,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
-         "name": "Dream: Faux Jewels",
-         "val": 115,
-         "fmt": "+",
-         "note": "dream 10",
-         "children": [
-          {
-           "name": "Dream Upgrade Level",
-           "val": 23,
-           "fmt": "raw"
-          },
-          {
-           "name": "Per Level",
-           "val": 5,
            "fmt": "raw"
           }
          ]
@@ -21314,13 +21344,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 100.088,
+       "val": 100.25,
        "fmt": "x",
-       "note": "(1.10 + 9798.3/100 + 1)"
+       "note": "(1.10 + 9814.6/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.7888,
+       "val": 11.8137,
        "fmt": "x",
        "children": [
         {
@@ -21519,7 +21549,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.35963,
+         "val": 5.48787,
          "fmt": "+"
         },
         {
@@ -21641,7 +21671,7 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.19717,
+         "val": 1.19829,
          "fmt": "x",
          "children": [
           {
@@ -21651,23 +21681,18 @@
           },
           {
            "name": "Talent Value",
-           "val": 4.47716,
+           "val": 4.5025,
            "fmt": "raw",
-           "note": "decay(6,150,441)",
+           "note": "decay(6,150,451)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 441,
-             "fmt": "raw"
-            },
-            {
-             "name": "Base Level",
-             "val": 223,
+             "val": 451,
              "fmt": "raw"
             },
             {
              "name": "Bonus Levels",
-             "val": 218,
+             "val": 228,
              "fmt": "+",
              "children": [
               {
@@ -21704,6 +21729,23 @@
                "fmt": "raw"
               },
               {
+               "name": "Family Bonus 68 (Mage)",
+               "val": 19,
+               "fmt": "raw",
+               "children": [
+                {
+                 "name": "Best Mage Lv",
+                 "val": 1034,
+                 "fmt": "raw"
+                },
+                {
+                 "name": "N = max(0, 1034 - 69)",
+                 "val": 965,
+                 "fmt": "raw"
+                }
+               ]
+              },
+              {
                "name": "Divinity Minor 2 (Arctis)",
                "val": 18,
                "fmt": "raw"
@@ -21726,21 +21768,10 @@
                ]
               },
               {
-               "name": "Family Bonus 68 (Mage)",
-               "val": 14,
+               "name": "Sneaking Completions",
+               "val": 5,
                "fmt": "raw",
-               "children": [
-                {
-                 "name": "Best Mage Lv",
-                 "val": 1022,
-                 "fmt": "raw"
-                },
-                {
-                 "name": "N = max(0, 1022 - 69)",
-                 "val": 953,
-                 "fmt": "raw"
-                }
-               ]
+               "note": "raw=3"
               },
               {
                "name": "Kattlekruk Set",
@@ -21753,6 +21784,11 @@
                "fmt": "raw"
               }
              ]
+            },
+            {
+             "name": "Base Level",
+             "val": 223,
+             "fmt": "raw"
             }
            ]
           },
@@ -21885,7 +21921,7 @@
          "children": [
           {
            "name": "Value",
-           "val": 2,
+           "val": 3,
            "fmt": "raw"
           },
           {
@@ -21908,7 +21944,7 @@
          "children": [
           {
            "name": "Cap",
-           "val": 44.8732,
+           "val": 45.4744,
            "fmt": "raw"
           },
           {
@@ -21997,18 +22033,18 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10463,
+       "val": 1.10469,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.789019,
+       "val": 0.789063,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 216772,
+         "val": 217990,
          "fmt": "full"
         },
         {
@@ -22898,7 +22934,7 @@
         },
         {
          "name": "Flat Base",
-         "val": 1432,
+         "val": 1442,
          "fmt": "raw",
          "children": [
           {
@@ -22928,7 +22964,7 @@
           },
           {
            "name": "Talent: Lucky Clover",
-           "val": 289,
+           "val": 299,
            "fmt": "raw"
           },
           {
@@ -22975,22 +23011,22 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 33.747,
+         "val": 33.888,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3230.3,
+           "val": 3244.4,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2442.06,
+             "val": 2454.02,
              "fmt": "raw"
             },
             {
              "name": "Farming Rank 19",
-             "val": 617.174,
+             "val": 619.286,
              "fmt": "raw",
              "children": [
               {
@@ -23005,13 +23041,13 @@
               },
               {
                "name": "Talent: Dank Ranks Bonus",
-               "val": 2.42029,
+               "val": 2.42857,
                "fmt": "x",
-               "note": "decayMulti(2,200,490)",
+               "note": "decayMulti(2,200,500)",
                "children": [
                 {
                  "name": "Effective Level",
-                 "val": 490,
+                 "val": 500,
                  "fmt": "raw"
                 },
                 {
@@ -23021,7 +23057,7 @@
                 },
                 {
                  "name": "Bonus Level",
-                 "val": 218,
+                 "val": 228,
                  "fmt": "+"
                 },
                 {
@@ -23122,7 +23158,7 @@
              "children": [
               {
                "name": "Mastery Progress",
-               "val": 2,
+               "val": 3,
                "fmt": "raw"
               }
              ]
@@ -23246,9 +23282,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.789019,
+         "val": 0.789063,
          "fmt": "raw",
-         "note": "(216772-1000)/(216772+2500)*0.5+0.297"
+         "note": "(217990-1000)/(217990+2500)*0.5+0.297"
         }
        ]
       },
@@ -23270,47 +23306,47 @@
     }
    },
    "damage": {
-    "max": 3.70524e+25,
-    "min": 1.85308e+25,
+    "max": 3.90331e+25,
+    "min": 1.95214e+25,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 542913,
-    "pct_mult": 5061800,
+    "base": 558147,
+    "pct_mult": 5148130,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 3.70524e+25,
+     "val": 3.90331e+25,
      "children": [
       {
        "name": "Max Damage",
-       "val": 3.70524e+25,
+       "val": 3.90331e+25,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 1.85308e+25,
+       "val": 1.95214e+25,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 13482800000000,
+       "val": 13584200000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (WIS)",
-       "val": 5875470,
+       "val": 6109400,
        "fmt": "raw",
-       "note": "raw=831715"
+       "note": "raw=846848"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 5061800,
+       "val": 5148130,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 542913,
+       "val": 558147,
        "fmt": "raw"
       },
       {
@@ -23349,21 +23385,21 @@
    "idx": 5,
    "name": "Autistacular",
    "class": "WIND WALKER",
-   "map": 312,
-   "map_name": "Coralcave Perimeter",
+   "map": 321,
+   "map_name": "Trench Precipice",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1168.96,
+    "total_x": 1172.57,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1168.96,
+     "val": 1172.57,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6639.2,
+       "val": 6642.83,
        "fmt": "+",
        "children": [
         {
@@ -23386,7 +23422,7 @@
         },
         {
          "name": "Farming: Rank 9",
-         "val": 1234.78,
+         "val": 1236.9,
          "fmt": "+",
          "note": "farm rank9",
          "children": [
@@ -23402,13 +23438,13 @@
           },
           {
            "name": "Talent: Dank Ranks Bonus",
-           "val": 2.42113,
+           "val": 2.42529,
            "fmt": "x",
-           "note": "decayMulti(2,200,491)",
+           "note": "decayMulti(2,200,496)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 491,
+             "val": 496,
              "fmt": "raw"
             },
             {
@@ -23418,7 +23454,7 @@
             },
             {
              "name": "Bonus Level",
-             "val": 219,
+             "val": 224,
              "fmt": "+"
             },
             {
@@ -23553,12 +23589,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 479.784,
+         "val": 479.791,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 479.784,
+           "val": 479.791,
            "fmt": "raw",
            "children": [
             {
@@ -23580,7 +23616,7 @@
           },
           {
            "name": "GFood Multi",
-           "val": 104.512,
+           "val": 104.513,
            "fmt": "x",
            "children": [
             {
@@ -23693,7 +23729,7 @@
             },
             {
              "name": "Talent: Apocalypse Wow × Maps",
-             "val": 34.7793,
+             "val": 34.8943,
              "fmt": "raw",
              "children": [
               {
@@ -23710,13 +23746,13 @@
               },
               {
                "name": "Talent: Apocalypse Wow",
-               "val": 1.39117,
+               "val": 1.39577,
                "fmt": "raw",
-               "note": "decayMulti(2,200,457)",
+               "note": "decayMulti(2,200,462)",
                "children": [
                 {
                  "name": "Effective Lv",
-                 "val": 457,
+                 "val": 462,
                  "fmt": "raw"
                 },
                 {
@@ -23726,7 +23762,7 @@
                 },
                 {
                  "name": "Bonus Lv",
-                 "val": 118,
+                 "val": 123,
                  "fmt": "+"
                 },
                 {
@@ -23809,12 +23845,12 @@
               },
               {
                "name": "Talent: The Family Guy ×",
-               "val": 1.28372,
+               "val": 1.28539,
                "fmt": "x",
                "children": [
                 {
                  "name": "Talent Value",
-                 "val": 28.3721,
+                 "val": 28.5387,
                  "fmt": "raw"
                 }
                ]
@@ -24103,12 +24139,12 @@
         },
         {
          "name": "Card: Domeo Magmus",
-         "val": 6,
+         "val": 7.5,
          "fmt": "+",
          "children": [
           {
            "name": "Card Qty",
-           "val": 51,
+           "val": 162,
            "fmt": "raw"
           },
           {
@@ -24118,12 +24154,12 @@
           },
           {
            "name": "Uncapped",
-           "val": 6,
+           "val": 7.5,
            "fmt": "raw"
           },
           {
            "name": "Card Lv",
-           "val": 4,
+           "val": 5,
            "fmt": "raw"
           },
           {
@@ -24320,7 +24356,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3063.12,
+       "val": 3073.69,
        "fmt": "+",
        "children": [
         {
@@ -25241,24 +25277,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 236.673,
+         "val": 237.181,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 40633,
+           "val": 40737,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 326,
+           "val": 327,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 114.89,
+           "val": 115.137,
            "fmt": "raw"
           },
           {
@@ -25353,6 +25389,24 @@
          ]
         },
         {
+         "name": "Dream: Faux Jewels",
+         "val": 125,
+         "fmt": "+",
+         "note": "dream 10",
+         "children": [
+          {
+           "name": "Dream Upgrade Level",
+           "val": 25,
+           "fmt": "raw"
+          },
+          {
+           "name": "Per Level",
+           "val": 5,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Shrine: Clover Shrine",
          "val": 121.5,
          "fmt": "+",
@@ -25389,24 +25443,6 @@
           {
            "name": "Moai Head: Global Shrine Effects",
            "val": 1,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
-         "name": "Dream: Faux Jewels",
-         "val": 115,
-         "fmt": "+",
-         "note": "dream 10",
-         "children": [
-          {
-           "name": "Dream Upgrade Level",
-           "val": 23,
-           "fmt": "raw"
-          },
-          {
-           "name": "Per Level",
-           "val": 5,
            "fmt": "raw"
           }
          ]
@@ -25659,12 +25695,12 @@
         },
         {
          "name": "Talent: Robbinghood",
-         "val": 34.235,
+         "val": 34.2982,
          "fmt": "+",
          "children": [
           {
            "name": "Effective Level",
-           "val": 386,
+           "val": 391,
            "fmt": "raw"
           },
           {
@@ -25674,7 +25710,7 @@
           },
           {
            "name": "Bonus Levels",
-           "val": 118,
+           "val": 123,
            "fmt": "+",
            "children": [
             {
@@ -25716,15 +25752,21 @@
              "children": [
               {
                "name": "Best Mage Lv",
-               "val": 1022,
+               "val": 1034,
                "fmt": "raw"
               },
               {
-               "name": "N = max(0, 1022 - 69)",
-               "val": 953,
+               "name": "N = max(0, 1034 - 69)",
+               "val": 965,
                "fmt": "raw"
               }
              ]
+            },
+            {
+             "name": "Sneaking Completions",
+             "val": 5,
+             "fmt": "raw",
+             "note": "raw=3"
             },
             {
              "name": "Kattlekruk Set",
@@ -25972,13 +26014,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 99.1283,
+       "val": 99.2703,
        "fmt": "x",
-       "note": "(1.11 + 9702.3/100 + 1)"
+       "note": "(1.11 + 9716.5/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.7924,
+       "val": 11.8119,
        "fmt": "x",
        "children": [
         {
@@ -26177,7 +26219,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.35963,
+         "val": 5.48787,
          "fmt": "+"
         },
         {
@@ -26299,7 +26341,7 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.19729,
+         "val": 1.19785,
          "fmt": "x",
          "children": [
           {
@@ -26309,23 +26351,18 @@
           },
           {
            "name": "Talent Value",
-           "val": 4.47973,
+           "val": 4.49246,
            "fmt": "raw",
-           "note": "decay(6,150,442)",
+           "note": "decay(6,150,447)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 442,
-             "fmt": "raw"
-            },
-            {
-             "name": "Base Level",
-             "val": 223,
+             "val": 447,
              "fmt": "raw"
             },
             {
              "name": "Bonus Levels",
-             "val": 219,
+             "val": 224,
              "fmt": "+",
              "children": [
               {
@@ -26390,15 +26427,21 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1022,
+                 "val": 1034,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1022 - 69)",
-                 "val": 953,
+                 "name": "N = max(0, 1034 - 69)",
+                 "val": 965,
                  "fmt": "raw"
                 }
                ]
+              },
+              {
+               "name": "Sneaking Completions",
+               "val": 5,
+               "fmt": "raw",
+               "note": "raw=3"
               },
               {
                "name": "Kattlekruk Set",
@@ -26411,6 +26454,11 @@
                "fmt": "raw"
               }
              ]
+            },
+            {
+             "name": "Base Level",
+             "val": 223,
+             "fmt": "raw"
             }
            ]
           },
@@ -26543,7 +26591,7 @@
          "children": [
           {
            "name": "Value",
-           "val": 2,
+           "val": 3,
            "fmt": "raw"
           },
           {
@@ -26566,7 +26614,7 @@
          "children": [
           {
            "name": "Cap",
-           "val": 44.9339,
+           "val": 45.2355,
            "fmt": "raw"
           },
           {
@@ -26655,18 +26703,18 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10506,
+       "val": 1.10507,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.789327,
+       "val": 0.789335,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 225582,
+         "val": 225814,
          "fmt": "full"
         },
         {
@@ -27597,7 +27645,7 @@
         },
         {
          "name": "Flat Base",
-         "val": 1472,
+         "val": 1477,
          "fmt": "raw",
          "children": [
           {
@@ -27627,7 +27675,7 @@
           },
           {
            "name": "Talent: Lucky Clover",
-           "val": 329,
+           "val": 334,
            "fmt": "raw"
           },
           {
@@ -27674,22 +27722,22 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 30.53,
+         "val": 30.541,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 2898.6,
+           "val": 2899.7,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2110.14,
+             "val": 2110.17,
              "fmt": "raw"
             },
             {
              "name": "Farming Rank 19",
-             "val": 617.388,
+             "val": 618.448,
              "fmt": "raw",
              "children": [
               {
@@ -27704,13 +27752,13 @@
               },
               {
                "name": "Talent: Dank Ranks Bonus",
-               "val": 2.42113,
+               "val": 2.42529,
                "fmt": "x",
-               "note": "decayMulti(2,200,491)",
+               "note": "decayMulti(2,200,496)",
                "children": [
                 {
                  "name": "Effective Level",
-                 "val": 491,
+                 "val": 496,
                  "fmt": "raw"
                 },
                 {
@@ -27720,7 +27768,7 @@
                 },
                 {
                  "name": "Bonus Level",
-                 "val": 219,
+                 "val": 224,
                  "fmt": "+"
                 },
                 {
@@ -27821,7 +27869,7 @@
              "children": [
               {
                "name": "Mastery Progress",
-               "val": 2,
+               "val": 3,
                "fmt": "raw"
               }
              ]
@@ -27945,9 +27993,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.789327,
+         "val": 0.789335,
          "fmt": "raw",
-         "note": "(225582-1000)/(225582+2500)*0.5+0.297"
+         "note": "(225814-1000)/(225814+2500)*0.5+0.297"
         }
        ]
       },
@@ -27977,47 +28025,47 @@
     }
    },
    "damage": {
-    "max": 9.42752e+24,
-    "min": 7.26361e+24,
+    "max": 9.5827e+24,
+    "min": 7.38317e+24,
     "mastery_pct": 77.0469,
     "mastery_cap_pct": 80,
-    "base": 429599,
-    "pct_mult": 6910520,
+    "base": 433688,
+    "pct_mult": 6930250,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 9.42752e+24,
+     "val": 9.5827e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 9.42752e+24,
+       "val": 9.5827e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 7.26361e+24,
+       "val": 7.38317e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 3175580000000,
+       "val": 3188320000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 6910520,
+       "val": 6930250,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (AGI)",
-       "val": 1445160,
+       "val": 1458090,
        "fmt": "raw",
-       "note": "raw=697366"
+       "note": "raw=703610"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 429599,
+       "val": 433688,
        "fmt": "raw"
       },
       {
@@ -28056,21 +28104,21 @@
    "idx": 6,
    "name": "Autistotle",
    "class": "VOIDWALKER",
-   "map": 305,
-   "map_name": "Balloon Bay",
+   "map": 303,
+   "map_name": "Seaweed Street",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1144.42,
+    "total_x": 1157.27,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1144.42,
+     "val": 1157.27,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6632.63,
+       "val": 6636.36,
        "fmt": "+",
        "children": [
         {
@@ -28093,7 +28141,7 @@
         },
         {
          "name": "Farming: Rank 9",
-         "val": 1228.22,
+         "val": 1230.44,
          "fmt": "+",
          "note": "farm rank9",
          "children": [
@@ -28109,13 +28157,13 @@
           },
           {
            "name": "Talent: Dank Ranks Bonus",
-           "val": 2.40828,
+           "val": 2.41263,
            "fmt": "x",
-           "note": "decayMulti(2,200,476)",
+           "note": "decayMulti(2,200,481)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 476,
+             "val": 481,
              "fmt": "raw"
             },
             {
@@ -28125,7 +28173,7 @@
             },
             {
              "name": "Bonus Level",
-             "val": 204,
+             "val": 209,
              "fmt": "+"
             },
             {
@@ -28260,12 +28308,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 479.764,
+         "val": 479.771,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 479.764,
+           "val": 479.771,
            "fmt": "raw",
            "children": [
             {
@@ -28287,7 +28335,7 @@
           },
           {
            "name": "GFood Multi",
-           "val": 104.507,
+           "val": 104.509,
            "fmt": "x",
            "children": [
             {
@@ -28400,7 +28448,7 @@
             },
             {
              "name": "Talent: Apocalypse Wow × Maps",
-             "val": 34.4237,
+             "val": 34.544,
              "fmt": "raw",
              "children": [
               {
@@ -28417,13 +28465,13 @@
               },
               {
                "name": "Talent: Apocalypse Wow",
-               "val": 1.37695,
+               "val": 1.38176,
                "fmt": "raw",
-               "note": "decayMulti(2,200,442)",
+               "note": "decayMulti(2,200,447)",
                "children": [
                 {
                  "name": "Effective Lv",
-                 "val": 442,
+                 "val": 447,
                  "fmt": "raw"
                 },
                 {
@@ -28433,7 +28481,7 @@
                 },
                 {
                  "name": "Bonus Lv",
-                 "val": 103,
+                 "val": 108,
                  "fmt": "+"
                 },
                 {
@@ -28798,12 +28846,12 @@
         },
         {
          "name": "Card: Domeo Magmus",
-         "val": 6,
+         "val": 7.5,
          "fmt": "+",
          "children": [
           {
            "name": "Card Qty",
-           "val": 51,
+           "val": 162,
            "fmt": "raw"
           },
           {
@@ -28813,12 +28861,12 @@
           },
           {
            "name": "Uncapped",
-           "val": 6,
+           "val": 7.5,
            "fmt": "raw"
           },
           {
            "name": "Card Lv",
-           "val": 4,
+           "val": 5,
            "fmt": "raw"
           },
           {
@@ -29015,12 +29063,12 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2870.85,
+       "val": 2961.55,
        "fmt": "+",
        "children": [
         {
          "name": "Combined Item Sources: DROP RATE",
-         "val": 1017.4,
+         "val": 1097.4,
          "fmt": "+",
          "children": [
           {
@@ -29745,7 +29793,7 @@
           },
           {
            "name": "Equipment Bonuses",
-           "val": 75,
+           "val": 155,
            "fmt": "+",
            "note": "equipment 2",
            "children": [
@@ -29754,6 +29802,18 @@
              "val": 40,
              "fmt": "+",
              "note": "R0 saveData1"
+            },
+            {
+             "name": "Emperor Sokutai Ho",
+             "val": 40,
+             "fmt": "+",
+             "note": "R0 saveData2"
+            },
+            {
+             "name": "Emperor Geta",
+             "val": 40,
+             "fmt": "+",
+             "note": "R0 saveData6"
             },
             {
              "name": "Emperor Kabuto",
@@ -29887,24 +29947,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 236.673,
+         "val": 237.181,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 40633,
+           "val": 40737,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 326,
+           "val": 327,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 114.89,
+           "val": 115.137,
            "fmt": "raw"
           },
           {
@@ -29999,6 +30059,24 @@
          ]
         },
         {
+         "name": "Dream: Faux Jewels",
+         "val": 125,
+         "fmt": "+",
+         "note": "dream 10",
+         "children": [
+          {
+           "name": "Dream Upgrade Level",
+           "val": 25,
+           "fmt": "raw"
+          },
+          {
+           "name": "Per Level",
+           "val": 5,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Shrine: Clover Shrine",
          "val": 121.5,
          "fmt": "+",
@@ -30035,24 +30113,6 @@
           {
            "name": "Moai Head: Global Shrine Effects",
            "val": 1,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
-         "name": "Dream: Faux Jewels",
-         "val": 115,
-         "fmt": "+",
-         "note": "dream 10",
-         "children": [
-          {
-           "name": "Dream Upgrade Level",
-           "val": 23,
-           "fmt": "raw"
-          },
-          {
-           "name": "Per Level",
-           "val": 5,
            "fmt": "raw"
           }
          ]
@@ -30213,12 +30273,12 @@
         },
         {
          "name": "Talent: Curse Of Mr Looty Booty",
-         "val": 53.7209,
+         "val": 53.908,
          "fmt": "+",
          "children": [
           {
            "name": "Effective Level",
-           "val": 330,
+           "val": 335,
            "fmt": "raw"
           },
           {
@@ -30228,7 +30288,7 @@
           },
           {
            "name": "Bonus Levels",
-           "val": 103,
+           "val": 108,
            "fmt": "+",
            "children": [
             {
@@ -30253,15 +30313,21 @@
              "children": [
               {
                "name": "Best Mage Lv",
-               "val": 1022,
+               "val": 1034,
                "fmt": "raw"
               },
               {
-               "name": "N = max(0, 1022 - 69)",
-               "val": 953,
+               "name": "N = max(0, 1034 - 69)",
+               "val": 965,
                "fmt": "raw"
               }
              ]
+            },
+            {
+             "name": "Sneaking Completions",
+             "val": 5,
+             "fmt": "raw",
+             "note": "raw=3"
             },
             {
              "name": "Kattlekruk Set",
@@ -30601,13 +30667,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 97.1435,
+       "val": 98.0882,
        "fmt": "x",
-       "note": "(1.11 + 9503.5/100 + 1)"
+       "note": "(1.11 + 9597.9/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.7807,
+       "val": 11.7982,
        "fmt": "x",
        "children": [
         {
@@ -30806,7 +30872,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.35963,
+         "val": 5.48787,
          "fmt": "+"
         },
         {
@@ -30928,7 +30994,7 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.19554,
+         "val": 1.19613,
          "fmt": "x",
          "children": [
           {
@@ -30938,13 +31004,13 @@
           },
           {
            "name": "Talent Value",
-           "val": 4.44021,
+           "val": 4.45361,
            "fmt": "raw",
-           "note": "decay(6,150,427)",
+           "note": "decay(6,150,432)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 427,
+             "val": 432,
              "fmt": "raw"
             },
             {
@@ -30954,7 +31020,7 @@
             },
             {
              "name": "Bonus Levels",
-             "val": 204,
+             "val": 209,
              "fmt": "+",
              "children": [
               {
@@ -31002,15 +31068,21 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1022,
+                 "val": 1034,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1022 - 69)",
-                 "val": 953,
+                 "name": "N = max(0, 1034 - 69)",
+                 "val": 965,
                  "fmt": "raw"
                 }
                ]
+              },
+              {
+               "name": "Sneaking Completions",
+               "val": 5,
+               "fmt": "raw",
+               "note": "raw=3"
               },
               {
                "name": "Kattlekruk Set",
@@ -31155,7 +31227,7 @@
          "children": [
           {
            "name": "Value",
-           "val": 2,
+           "val": 3,
            "fmt": "raw"
           },
           {
@@ -31178,7 +31250,7 @@
          "children": [
           {
            "name": "Cap",
-           "val": 44.009,
+           "val": 44.3207,
            "fmt": "raw"
           },
           {
@@ -31267,18 +31339,18 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10864,
+       "val": 1.10915,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.791887,
+       "val": 0.792251,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 339772,
+         "val": 366019,
          "fmt": "full"
         },
         {
@@ -31323,9 +31395,76 @@
         },
         {
          "name": "Equipment and Obol Stats",
-         "val": 4630.45,
+         "val": 5362.46,
          "fmt": "raw",
          "children": [
+          {
+           "name": "Equipment Base LUK",
+           "val": 1280,
+           "fmt": "raw",
+           "children": [
+            {
+             "name": "R0S0 EquipmentHats119",
+             "val": 200,
+             "fmt": "raw",
+             "note": "base=80 stone=120"
+            },
+            {
+             "name": "R0S2 EquipmentShirts39",
+             "val": 185,
+             "fmt": "raw",
+             "note": "base=75 stone=110"
+            },
+            {
+             "name": "R0S6 EquipmentShoes40",
+             "val": 170,
+             "fmt": "raw",
+             "note": "base=70 stone=100"
+            },
+            {
+             "name": "R0S3 EquipmentPendant30",
+             "val": 145,
+             "fmt": "raw",
+             "note": "base=35 stone=110"
+            },
+            {
+             "name": "R0S4 EquipmentPants29",
+             "val": 140,
+             "fmt": "raw",
+             "note": "base=50 stone=90"
+            },
+            {
+             "name": "R0S1 EquipmentPunching11",
+             "val": 131,
+             "fmt": "raw",
+             "note": "base=82 stone=49"
+            },
+            {
+             "name": "R1S3 CatchingNet13",
+             "val": 120,
+             "fmt": "raw",
+             "note": "base=0 stone=120"
+            },
+            {
+             "name": "R1S4 TrapBoxSet11",
+             "val": 102,
+             "fmt": "raw",
+             "note": "base=0 stone=102"
+            },
+            {
+             "name": "R1S5 WorshipSkull11",
+             "val": 72,
+             "fmt": "raw",
+             "note": "base=0 stone=72"
+            },
+            {
+             "name": "R1S6 DNAgun2",
+             "val": 15,
+             "fmt": "raw",
+             "note": "base=15 stone=0"
+            }
+           ]
+          },
           {
            "name": "Gallery Base LUK",
            "val": 977.767,
@@ -31658,85 +31797,6 @@
            ]
           },
           {
-           "name": "Equipment Base LUK",
-           "val": 955,
-           "fmt": "raw",
-           "children": [
-            {
-             "name": "R0S0 EquipmentHats119",
-             "val": 200,
-             "fmt": "raw",
-             "note": "base=80 stone=120"
-            },
-            {
-             "name": "R0S3 EquipmentPendant35",
-             "val": 140,
-             "fmt": "raw",
-             "note": "base=35 stone=105"
-            },
-            {
-             "name": "R0S1 EquipmentPunching11",
-             "val": 131,
-             "fmt": "raw",
-             "note": "base=82 stone=49"
-            },
-            {
-             "name": "R1S3 CatchingNet13",
-             "val": 120,
-             "fmt": "raw",
-             "note": "base=0 stone=120"
-            },
-            {
-             "name": "R1S4 TrapBoxSet11",
-             "val": 102,
-             "fmt": "raw",
-             "note": "base=0 stone=102"
-            },
-            {
-             "name": "R1S5 WorshipSkull11",
-             "val": 72,
-             "fmt": "raw",
-             "note": "base=0 stone=72"
-            },
-            {
-             "name": "R0S6 EquipmentShoes26",
-             "val": 50,
-             "fmt": "raw",
-             "note": "base=0 stone=50"
-            },
-            {
-             "name": "R0S4 EquipmentPants18",
-             "val": 45,
-             "fmt": "raw",
-             "note": "base=0 stone=45"
-            },
-            {
-             "name": "R0S2 EquipmentShirts40",
-             "val": 30,
-             "fmt": "raw",
-             "note": "base=0 stone=30"
-            },
-            {
-             "name": "R0S7 EquipmentRings26",
-             "val": 30,
-             "fmt": "raw",
-             "note": "base=0 stone=30"
-            },
-            {
-             "name": "R0S5 EquipmentRings26",
-             "val": 20,
-             "fmt": "raw",
-             "note": "base=0 stone=20"
-            },
-            {
-             "name": "R1S6 DNAgun2",
-             "val": 15,
-             "fmt": "raw",
-             "note": "base=15 stone=0"
-            }
-           ]
-          },
-          {
            "name": "Obol Base LUK",
            "val": 212,
            "fmt": "raw",
@@ -31970,12 +32030,12 @@
           },
           {
            "name": "Equipment Stat Multiplier",
-           "val": 2.18711,
+           "val": 2.19635,
            "fmt": "x",
            "children": [
             {
              "name": "Talent: F'Luk'Ey Fabrics",
-             "val": 118.711,
+             "val": 119.635,
              "fmt": "raw"
             },
             {
@@ -31987,12 +32047,12 @@
           },
           {
            "name": "Obol Stat Multiplier",
-           "val": 1.90228,
+           "val": 1.90385,
            "fmt": "x",
            "children": [
             {
              "name": "Talent: Clever Clover Obols",
-             "val": 50.228,
+             "val": 50.3846,
              "fmt": "raw"
             },
             {
@@ -32006,7 +32066,7 @@
         },
         {
          "name": "Flat Add",
-         "val": 3638.91,
+         "val": 3643.91,
          "fmt": "raw",
          "children": [
           {
@@ -32075,13 +32135,13 @@
            ]
           },
           {
-           "name": "Family Bonus: LUK",
-           "val": 206,
+           "name": "Talent: Lucky Horseshoe",
+           "val": 208,
            "fmt": "raw"
           },
           {
-           "name": "Talent: Lucky Horseshoe",
-           "val": 203,
+           "name": "Family Bonus: LUK",
+           "val": 206,
            "fmt": "raw"
           },
           {
@@ -32198,7 +32258,7 @@
         },
         {
          "name": "Flat Base",
-         "val": 1477,
+         "val": 1482,
          "fmt": "raw",
          "children": [
           {
@@ -32228,7 +32288,7 @@
           },
           {
            "name": "Talent: Lucky Clover",
-           "val": 334,
+           "val": 339,
            "fmt": "raw"
           },
           {
@@ -32275,22 +32335,22 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 34.214,
+         "val": 34.296,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3280,
+           "val": 3281.2,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2494.81,
+             "val": 2494.85,
              "fmt": "raw"
             },
             {
              "name": "Farming Rank 19",
-             "val": 614.112,
+             "val": 615.22,
              "fmt": "raw",
              "children": [
               {
@@ -32305,13 +32365,13 @@
               },
               {
                "name": "Talent: Dank Ranks Bonus",
-               "val": 2.40828,
+               "val": 2.41263,
                "fmt": "x",
-               "note": "decayMulti(2,200,476)",
+               "note": "decayMulti(2,200,481)",
                "children": [
                 {
                  "name": "Effective Level",
-                 "val": 476,
+                 "val": 481,
                  "fmt": "raw"
                 },
                 {
@@ -32321,7 +32381,7 @@
                 },
                 {
                  "name": "Bonus Level",
-                 "val": 204,
+                 "val": 209,
                  "fmt": "+"
                 },
                 {
@@ -32422,7 +32482,7 @@
              "children": [
               {
                "name": "Mastery Progress",
-               "val": 2,
+               "val": 3,
                "fmt": "raw"
               }
              ]
@@ -32505,7 +32565,7 @@
           },
           {
            "name": "Combined Item Sources: ALL STATS",
-           "val": 12.59,
+           "val": 19.59,
            "fmt": "raw"
           },
           {
@@ -32546,9 +32606,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.791887,
+         "val": 0.792251,
          "fmt": "raw",
-         "note": "(339772-1000)/(339772+2500)*0.5+0.297"
+         "note": "(366019-1000)/(366019+2500)*0.5+0.297"
         }
        ]
       },
@@ -32570,47 +32630,47 @@
     }
    },
    "damage": {
-    "max": 4.5671e+23,
-    "min": 2.28412e+23,
+    "max": 5.22219e+23,
+    "min": 2.61175e+23,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 110452,
-    "pct_mult": 3480930,
+    "base": 118893,
+    "pct_mult": 3538420,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 4.5671e+23,
+     "val": 5.22219e+23,
      "children": [
       {
        "name": "Max Damage",
-       "val": 4.5671e+23,
+       "val": 5.22219e+23,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 2.28412e+23,
+       "val": 2.61175e+23,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 1187870000000,
+       "val": 1241330000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 3480930,
+       "val": 3538420,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (LUK)",
-       "val": 952179,
+       "val": 1033050,
        "fmt": "raw",
-       "note": "raw=339772"
+       "note": "raw=366019"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 110452,
+       "val": 118893,
        "fmt": "raw"
       },
       {
@@ -32649,21 +32709,21 @@
    "idx": 7,
    "name": "Autistomatic",
    "class": "ROYAL GUARDIAN",
-   "map": 305,
-   "map_name": "Balloon Bay",
+   "map": 321,
+   "map_name": "Trench Precipice",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1151.49,
+    "total_x": 1155.06,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1151.49,
+     "val": 1155.06,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6648.61,
+       "val": 6652.24,
        "fmt": "+",
        "children": [
         {
@@ -32686,7 +32746,7 @@
         },
         {
          "name": "Farming: Rank 9",
-         "val": 1234.78,
+         "val": 1236.9,
          "fmt": "+",
          "note": "farm rank9",
          "children": [
@@ -32702,13 +32762,13 @@
           },
           {
            "name": "Talent: Dank Ranks Bonus",
-           "val": 2.42113,
+           "val": 2.42529,
            "fmt": "x",
-           "note": "decayMulti(2,200,491)",
+           "note": "decayMulti(2,200,496)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 491,
+             "val": 496,
              "fmt": "raw"
             },
             {
@@ -32718,7 +32778,7 @@
             },
             {
              "name": "Bonus Level",
-             "val": 219,
+             "val": 224,
              "fmt": "+"
             },
             {
@@ -32853,12 +32913,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 489.189,
+         "val": 489.203,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 489.189,
+           "val": 489.203,
            "fmt": "raw",
            "children": [
             {
@@ -32880,7 +32940,7 @@
           },
           {
            "name": "GFood Multi",
-           "val": 106.56,
+           "val": 106.564,
            "fmt": "x",
            "children": [
             {
@@ -32990,13 +33050,13 @@
             },
             {
              "name": "Talent: Haungry For Gold",
-             "val": 43.8889,
+             "val": 44.0274,
              "fmt": "raw",
-             "note": "decay(55,80,316)",
+             "note": "decay(55,80,321)",
              "children": [
               {
                "name": "Effective Lv",
-               "val": 316,
+               "val": 321,
                "fmt": "raw"
               },
               {
@@ -33006,7 +33066,7 @@
               },
               {
                "name": "Bonus Lv",
-               "val": 118,
+               "val": 123,
                "fmt": "+"
               }
              ]
@@ -33030,7 +33090,7 @@
             },
             {
              "name": "Talent: Apocalypse Wow × Maps",
-             "val": 34.7793,
+             "val": 34.8943,
              "fmt": "raw",
              "children": [
               {
@@ -33047,13 +33107,13 @@
               },
               {
                "name": "Talent: Apocalypse Wow",
-               "val": 1.39117,
+               "val": 1.39577,
                "fmt": "raw",
-               "note": "decayMulti(2,200,457)",
+               "note": "decayMulti(2,200,462)",
                "children": [
                 {
                  "name": "Effective Lv",
-                 "val": 457,
+                 "val": 462,
                  "fmt": "raw"
                 },
                 {
@@ -33063,7 +33123,7 @@
                 },
                 {
                  "name": "Bonus Lv",
-                 "val": 118,
+                 "val": 123,
                  "fmt": "+"
                 },
                 {
@@ -33146,12 +33206,12 @@
               },
               {
                "name": "Talent: The Family Guy ×",
-               "val": 1.32095,
+               "val": 1.32172,
                "fmt": "x",
                "children": [
                 {
                  "name": "Talent Value",
-                 "val": 32.0949,
+                 "val": 32.1722,
                  "fmt": "raw"
                 }
                ]
@@ -33440,12 +33500,12 @@
         },
         {
          "name": "Card: Domeo Magmus",
-         "val": 6,
+         "val": 7.5,
          "fmt": "+",
          "children": [
           {
            "name": "Card Qty",
-           "val": 51,
+           "val": 162,
            "fmt": "raw"
           },
           {
@@ -33455,12 +33515,12 @@
           },
           {
            "name": "Uncapped",
-           "val": 6,
+           "val": 7.5,
            "fmt": "raw"
           },
           {
            "name": "Card Lv",
-           "val": 4,
+           "val": 5,
            "fmt": "raw"
           },
           {
@@ -33657,7 +33717,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2902.13,
+       "val": 2912.64,
        "fmt": "+",
        "children": [
         {
@@ -34541,24 +34601,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 236.673,
+         "val": 237.181,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 40633,
+           "val": 40737,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 326,
+           "val": 327,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 114.89,
+           "val": 115.137,
            "fmt": "raw"
           },
           {
@@ -34653,6 +34713,24 @@
          ]
         },
         {
+         "name": "Dream: Faux Jewels",
+         "val": 125,
+         "fmt": "+",
+         "note": "dream 10",
+         "children": [
+          {
+           "name": "Dream Upgrade Level",
+           "val": 25,
+           "fmt": "raw"
+          },
+          {
+           "name": "Per Level",
+           "val": 5,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Shrine: Clover Shrine",
          "val": 121.5,
          "fmt": "+",
@@ -34689,24 +34767,6 @@
           {
            "name": "Moai Head: Global Shrine Effects",
            "val": 1,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
-         "name": "Dream: Faux Jewels",
-         "val": 115,
-         "fmt": "+",
-         "note": "dream 10",
-         "children": [
-          {
-           "name": "Dream Upgrade Level",
-           "val": 23,
-           "fmt": "raw"
-          },
-          {
-           "name": "Per Level",
-           "val": 5,
            "fmt": "raw"
           }
          ]
@@ -35193,13 +35253,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 97.6126,
+       "val": 97.754,
        "fmt": "x",
-       "note": "(1.11 + 9550.7/100 + 1)"
+       "note": "(1.11 + 9564.9/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.7965,
+       "val": 11.816,
        "fmt": "x",
        "children": [
         {
@@ -35398,7 +35458,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.35963,
+         "val": 5.48787,
          "fmt": "+"
         },
         {
@@ -35520,7 +35580,7 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.19729,
+         "val": 1.19785,
          "fmt": "x",
          "children": [
           {
@@ -35530,23 +35590,18 @@
           },
           {
            "name": "Talent Value",
-           "val": 4.47973,
+           "val": 4.49246,
            "fmt": "raw",
-           "note": "decay(6,150,442)",
+           "note": "decay(6,150,447)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 442,
-             "fmt": "raw"
-            },
-            {
-             "name": "Base Level",
-             "val": 223,
+             "val": 447,
              "fmt": "raw"
             },
             {
              "name": "Bonus Levels",
-             "val": 219,
+             "val": 224,
              "fmt": "+",
              "children": [
               {
@@ -35611,15 +35666,21 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1022,
+                 "val": 1034,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1022 - 69)",
-                 "val": 953,
+                 "name": "N = max(0, 1034 - 69)",
+                 "val": 965,
                  "fmt": "raw"
                 }
                ]
+              },
+              {
+               "name": "Sneaking Completions",
+               "val": 5,
+               "fmt": "raw",
+               "note": "raw=3"
               },
               {
                "name": "Kattlekruk Set",
@@ -35632,6 +35693,11 @@
                "fmt": "raw"
               }
              ]
+            },
+            {
+             "name": "Base Level",
+             "val": 223,
+             "fmt": "raw"
             }
            ]
           },
@@ -35764,7 +35830,7 @@
          "children": [
           {
            "name": "Value",
-           "val": 2,
+           "val": 3,
            "fmt": "raw"
           },
           {
@@ -35787,7 +35853,7 @@
          "children": [
           {
            "name": "Cap",
-           "val": 44.9339,
+           "val": 45.2355,
            "fmt": "raw"
           },
           {
@@ -35876,18 +35942,18 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.1052,
+       "val": 1.10521,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.78943,
+       "val": 0.789438,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 228671,
+         "val": 228920,
          "fmt": "full"
         },
         {
@@ -36771,7 +36837,7 @@
         },
         {
          "name": "Flat Base",
-         "val": 1479,
+         "val": 1484,
          "fmt": "raw",
          "children": [
           {
@@ -36801,7 +36867,7 @@
           },
           {
            "name": "Talent: Lucky Clover",
-           "val": 336,
+           "val": 341,
            "fmt": "raw"
           },
           {
@@ -36848,22 +36914,22 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 34.123,
+         "val": 34.135,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3267.9,
+           "val": 3269.1,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2479.46,
+             "val": 2479.53,
              "fmt": "raw"
             },
             {
              "name": "Farming Rank 19",
-             "val": 617.388,
+             "val": 618.448,
              "fmt": "raw",
              "children": [
               {
@@ -36878,13 +36944,13 @@
               },
               {
                "name": "Talent: Dank Ranks Bonus",
-               "val": 2.42113,
+               "val": 2.42529,
                "fmt": "x",
-               "note": "decayMulti(2,200,491)",
+               "note": "decayMulti(2,200,496)",
                "children": [
                 {
                  "name": "Effective Level",
-                 "val": 491,
+                 "val": 496,
                  "fmt": "raw"
                 },
                 {
@@ -36894,7 +36960,7 @@
                 },
                 {
                  "name": "Bonus Level",
-                 "val": 219,
+                 "val": 224,
                  "fmt": "+"
                 },
                 {
@@ -36995,7 +37061,7 @@
              "children": [
               {
                "name": "Mastery Progress",
-               "val": 2,
+               "val": 3,
                "fmt": "raw"
               }
              ]
@@ -37119,9 +37185,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.78943,
+         "val": 0.789438,
          "fmt": "raw",
-         "note": "(228671-1000)/(228671+2500)*0.5+0.297"
+         "note": "(228920-1000)/(228920+2500)*0.5+0.297"
         }
        ]
       },
@@ -37143,58 +37209,58 @@
     }
    },
    "damage": {
-    "max": 4.76265e+24,
-    "min": 3.14178e+24,
-    "mastery_pct": 65.967,
+    "max": 9.17215e+24,
+    "min": 6.0527e+24,
+    "mastery_pct": 65.99,
     "mastery_cap_pct": 80,
-    "base": 547374,
-    "pct_mult": 4718390,
+    "base": 552915,
+    "pct_mult": 4748640,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 4.76265e+24,
+     "val": 9.17215e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 4.76265e+24,
+       "val": 9.17215e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 3.14178e+24,
+       "val": 6.0527e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 1844040000000,
+       "val": 3493360000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 4718390,
+       "val": 4748640,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 3013460,
+       "val": 3071450,
        "fmt": "raw",
-       "note": "raw=755798"
+       "note": "raw=763166"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 547374,
+       "val": 552915,
        "fmt": "raw"
       },
       {
        "name": "Mastery (min/max ratio)",
-       "val": 0.65967,
+       "val": 0.6599,
        "fmt": "raw",
        "note": "cap 0.8",
        "children": [
         {
          "name": "Talent: Mastery Up",
-         "val": 0.159545,
+         "val": 0.159775,
          "fmt": "raw"
         },
         {
@@ -37222,21 +37288,21 @@
    "idx": 8,
    "name": "Autistronaut",
    "class": "ELEMENTAL SORCERER",
-   "map": 305,
-   "map_name": "Balloon Bay",
+   "map": 321,
+   "map_name": "Trench Precipice",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1151.03,
+    "total_x": 1153.97,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1151.03,
+     "val": 1153.97,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6640.91,
+       "val": 6642.83,
        "fmt": "+",
        "children": [
         {
@@ -37259,7 +37325,7 @@
         },
         {
          "name": "Farming: Rank 9",
-         "val": 1236.47,
+         "val": 1236.9,
          "fmt": "+",
          "note": "farm rank9",
          "children": [
@@ -37275,13 +37341,13 @@
           },
           {
            "name": "Talent: Dank Ranks Bonus",
-           "val": 2.42446,
+           "val": 2.42529,
            "fmt": "x",
-           "note": "decayMulti(2,200,495)",
+           "note": "decayMulti(2,200,496)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 495,
+             "val": 496,
              "fmt": "raw"
             },
             {
@@ -37291,7 +37357,7 @@
             },
             {
              "name": "Bonus Level",
-             "val": 223,
+             "val": 224,
              "fmt": "+"
             },
             {
@@ -37426,12 +37492,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 479.79,
+         "val": 479.791,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 479.79,
+           "val": 479.791,
            "fmt": "raw",
            "children": [
             {
@@ -37566,7 +37632,7 @@
             },
             {
              "name": "Talent: Apocalypse Wow × Maps",
-             "val": 34.8714,
+             "val": 34.8943,
              "fmt": "raw",
              "children": [
               {
@@ -37583,13 +37649,13 @@
               },
               {
                "name": "Talent: Apocalypse Wow",
-               "val": 1.39486,
+               "val": 1.39577,
                "fmt": "raw",
-               "note": "decayMulti(2,200,461)",
+               "note": "decayMulti(2,200,462)",
                "children": [
                 {
                  "name": "Effective Lv",
-                 "val": 461,
+                 "val": 462,
                  "fmt": "raw"
                 },
                 {
@@ -37599,7 +37665,7 @@
                 },
                 {
                  "name": "Bonus Lv",
-                 "val": 122,
+                 "val": 123,
                  "fmt": "+"
                 },
                 {
@@ -37682,12 +37748,12 @@
               },
               {
                "name": "Talent: The Family Guy ×",
-               "val": 1.27578,
+               "val": 1.27616,
                "fmt": "x",
                "children": [
                 {
                  "name": "Talent Value",
-                 "val": 27.5776,
+                 "val": 27.6161,
                  "fmt": "raw"
                 }
                ]
@@ -37976,12 +38042,12 @@
         },
         {
          "name": "Card: Domeo Magmus",
-         "val": 6,
+         "val": 7.5,
          "fmt": "+",
          "children": [
           {
            "name": "Card Qty",
-           "val": 51,
+           "val": 162,
            "fmt": "raw"
           },
           {
@@ -37991,12 +38057,12 @@
           },
           {
            "name": "Uncapped",
-           "val": 6,
+           "val": 7.5,
            "fmt": "raw"
           },
           {
            "name": "Card Lv",
-           "val": 4,
+           "val": 5,
            "fmt": "raw"
           },
           {
@@ -38193,7 +38259,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2902.13,
+       "val": 2912.64,
        "fmt": "+",
        "children": [
         {
@@ -39077,24 +39143,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 236.673,
+         "val": 237.181,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 40633,
+           "val": 40737,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 326,
+           "val": 327,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 114.89,
+           "val": 115.137,
            "fmt": "raw"
           },
           {
@@ -39189,6 +39255,24 @@
          ]
         },
         {
+         "name": "Dream: Faux Jewels",
+         "val": 125,
+         "fmt": "+",
+         "note": "dream 10",
+         "children": [
+          {
+           "name": "Dream Upgrade Level",
+           "val": 25,
+           "fmt": "raw"
+          },
+          {
+           "name": "Per Level",
+           "val": 5,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Shrine: Clover Shrine",
          "val": 121.5,
          "fmt": "+",
@@ -39225,24 +39309,6 @@
           {
            "name": "Moai Head: Global Shrine Effects",
            "val": 1,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
-         "name": "Dream: Faux Jewels",
-         "val": 115,
-         "fmt": "+",
-         "note": "dream 10",
-         "children": [
-          {
-           "name": "Dream Upgrade Level",
-           "val": 23,
-           "fmt": "raw"
-          },
-          {
-           "name": "Per Level",
-           "val": 5,
            "fmt": "raw"
           }
          ]
@@ -39729,13 +39795,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 97.5356,
+       "val": 97.6599,
        "fmt": "x",
-       "note": "(1.11 + 9543.0/100 + 1)"
+       "note": "(1.11 + 9555.5/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.8011,
+       "val": 11.8162,
        "fmt": "x",
        "children": [
         {
@@ -39934,7 +40000,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.35963,
+         "val": 5.48787,
          "fmt": "+"
         },
         {
@@ -40056,7 +40122,7 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.19773,
+         "val": 1.19785,
          "fmt": "x",
          "children": [
           {
@@ -40066,23 +40132,18 @@
           },
           {
            "name": "Talent Value",
-           "val": 4.48993,
+           "val": 4.49246,
            "fmt": "raw",
-           "note": "decay(6,150,446)",
+           "note": "decay(6,150,447)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 446,
-             "fmt": "raw"
-            },
-            {
-             "name": "Base Level",
-             "val": 223,
+             "val": 447,
              "fmt": "raw"
             },
             {
              "name": "Bonus Levels",
-             "val": 223,
+             "val": 224,
              "fmt": "+",
              "children": [
               {
@@ -40119,23 +40180,6 @@
                "fmt": "raw"
               },
               {
-               "name": "Family Bonus 68 (Mage)",
-               "val": 18,
-               "fmt": "raw",
-               "children": [
-                {
-                 "name": "Best Mage Lv",
-                 "val": 1022,
-                 "fmt": "raw"
-                },
-                {
-                 "name": "N = max(0, 1022 - 69)",
-                 "val": 953,
-                 "fmt": "raw"
-                }
-               ]
-              },
-              {
                "name": "Divinity Minor 2 (Arctis)",
                "val": 18,
                "fmt": "raw"
@@ -40158,6 +40202,29 @@
                ]
               },
               {
+               "name": "Family Bonus 68 (Mage)",
+               "val": 14,
+               "fmt": "raw",
+               "children": [
+                {
+                 "name": "Best Mage Lv",
+                 "val": 1034,
+                 "fmt": "raw"
+                },
+                {
+                 "name": "N = max(0, 1034 - 69)",
+                 "val": 965,
+                 "fmt": "raw"
+                }
+               ]
+              },
+              {
+               "name": "Sneaking Completions",
+               "val": 5,
+               "fmt": "raw",
+               "note": "raw=3"
+              },
+              {
                "name": "Kattlekruk Set",
                "val": 5,
                "fmt": "raw"
@@ -40168,6 +40235,11 @@
                "fmt": "raw"
               }
              ]
+            },
+            {
+             "name": "Base Level",
+             "val": 223,
+             "fmt": "raw"
             }
            ]
           },
@@ -40300,7 +40372,7 @@
          "children": [
           {
            "name": "Value",
-           "val": 2,
+           "val": 3,
            "fmt": "raw"
           },
           {
@@ -40323,7 +40395,7 @@
          "children": [
           {
            "name": "Cap",
-           "val": 45.1754,
+           "val": 45.2355,
            "fmt": "raw"
           },
           {
@@ -40418,12 +40490,12 @@
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.789419,
+       "val": 0.78942,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 228329,
+         "val": 228376,
          "fmt": "full"
         },
         {
@@ -41313,7 +41385,7 @@
         },
         {
          "name": "Flat Base",
-         "val": 1491,
+         "val": 1492,
          "fmt": "raw",
          "children": [
           {
@@ -41343,7 +41415,7 @@
           },
           {
            "name": "Talent: Lucky Clover",
-           "val": 348,
+           "val": 349,
            "fmt": "raw"
           },
           {
@@ -41390,12 +41462,12 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 33.987,
+         "val": 33.989,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3254.3,
+           "val": 3254.5,
            "fmt": "raw",
            "children": [
             {
@@ -41405,7 +41477,7 @@
             },
             {
              "name": "Farming Rank 19",
-             "val": 618.237,
+             "val": 618.448,
              "fmt": "raw",
              "children": [
               {
@@ -41420,13 +41492,13 @@
               },
               {
                "name": "Talent: Dank Ranks Bonus",
-               "val": 2.42446,
+               "val": 2.42529,
                "fmt": "x",
-               "note": "decayMulti(2,200,495)",
+               "note": "decayMulti(2,200,496)",
                "children": [
                 {
                  "name": "Effective Level",
-                 "val": 495,
+                 "val": 496,
                  "fmt": "raw"
                 },
                 {
@@ -41436,7 +41508,7 @@
                 },
                 {
                  "name": "Bonus Level",
-                 "val": 223,
+                 "val": 224,
                  "fmt": "+"
                 },
                 {
@@ -41537,7 +41609,7 @@
              "children": [
               {
                "name": "Mastery Progress",
-               "val": 2,
+               "val": 3,
                "fmt": "raw"
               }
              ]
@@ -41661,9 +41733,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.789419,
+         "val": 0.78942,
          "fmt": "raw",
-         "note": "(228329-1000)/(228329+2500)*0.5+0.297"
+         "note": "(228376-1000)/(228376+2500)*0.5+0.297"
         }
        ]
       },
@@ -41685,47 +41757,47 @@
     }
    },
    "damage": {
-    "max": 4.68569e+24,
-    "min": 2.34343e+24,
+    "max": 8.00512e+24,
+    "min": 4.00356e+24,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 489847,
-    "pct_mult": 5002510,
+    "base": 491066,
+    "pct_mult": 5008090,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 4.68569e+24,
+     "val": 8.00512e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 4.68569e+24,
+       "val": 8.00512e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 2.34343e+24,
+       "val": 4.00356e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 1912170000000,
+       "val": 3255040000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 5002510,
+       "val": 5008090,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (WIS)",
-       "val": 4949870,
+       "val": 4968960,
        "fmt": "raw",
-       "note": "raw=715890"
+       "note": "raw=717096"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 489847,
+       "val": 491066,
        "fmt": "raw"
       },
       {
@@ -41764,21 +41836,21 @@
    "idx": 9,
    "name": "Autistopher",
    "class": "DEATH BRINGER",
-   "map": 305,
-   "map_name": "Balloon Bay",
+   "map": 321,
+   "map_name": "Trench Precipice",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1138.4,
+    "total_x": 1155.23,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1138.4,
+     "val": 1155.23,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6649.16,
+       "val": 6652.78,
        "fmt": "+",
        "children": [
         {
@@ -41801,7 +41873,7 @@
         },
         {
          "name": "Farming: Rank 9",
-         "val": 1235.2,
+         "val": 1237.32,
          "fmt": "+",
          "note": "farm rank9",
          "children": [
@@ -41817,13 +41889,13 @@
           },
           {
            "name": "Talent: Dank Ranks Bonus",
-           "val": 2.42197,
+           "val": 2.42611,
            "fmt": "x",
-           "note": "decayMulti(2,200,492)",
+           "note": "decayMulti(2,200,497)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 492,
+             "val": 497,
              "fmt": "raw"
             },
             {
@@ -41833,7 +41905,7 @@
             },
             {
              "name": "Bonus Level",
-             "val": 220,
+             "val": 225,
              "fmt": "+"
             },
             {
@@ -41968,12 +42040,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 489.311,
+         "val": 489.323,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 489.311,
+           "val": 489.323,
            "fmt": "raw",
            "children": [
             {
@@ -41995,7 +42067,7 @@
           },
           {
            "name": "GFood Multi",
-           "val": 106.587,
+           "val": 106.59,
            "fmt": "x",
            "children": [
             {
@@ -42105,13 +42177,13 @@
             },
             {
              "name": "Talent: Haungry For Gold",
-             "val": 46.002,
+             "val": 46.0931,
              "fmt": "raw",
-             "note": "decay(55,80,409)",
+             "note": "decay(55,80,414)",
              "children": [
               {
                "name": "Effective Lv",
-               "val": 409,
+               "val": 414,
                "fmt": "raw"
               },
               {
@@ -42121,7 +42193,7 @@
               },
               {
                "name": "Bonus Lv",
-               "val": 119,
+               "val": 124,
                "fmt": "+"
               }
              ]
@@ -42145,7 +42217,7 @@
             },
             {
              "name": "Talent: Apocalypse Wow × Maps",
-             "val": 34.8024,
+             "val": 34.917,
              "fmt": "raw",
              "children": [
               {
@@ -42162,13 +42234,13 @@
               },
               {
                "name": "Talent: Apocalypse Wow",
-               "val": 1.3921,
+               "val": 1.39668,
                "fmt": "raw",
-               "note": "decayMulti(2,200,458)",
+               "note": "decayMulti(2,200,463)",
                "children": [
                 {
                  "name": "Effective Lv",
-                 "val": 458,
+                 "val": 463,
                  "fmt": "raw"
                 },
                 {
@@ -42178,7 +42250,7 @@
                 },
                 {
                  "name": "Bonus Lv",
-                 "val": 119,
+                 "val": 124,
                  "fmt": "+"
                 },
                 {
@@ -42261,12 +42333,12 @@
               },
               {
                "name": "Talent: The Family Guy ×",
-               "val": 1.31579,
+               "val": 1.31667,
                "fmt": "x",
                "children": [
                 {
                  "name": "Talent Value",
-                 "val": 31.5789,
+                 "val": 31.6667,
                  "fmt": "raw"
                 }
                ]
@@ -42555,12 +42627,12 @@
         },
         {
          "name": "Card: Domeo Magmus",
-         "val": 6,
+         "val": 7.5,
          "fmt": "+",
          "children": [
           {
            "name": "Card Qty",
-           "val": 51,
+           "val": 162,
            "fmt": "raw"
           },
           {
@@ -42570,12 +42642,12 @@
           },
           {
            "name": "Uncapped",
-           "val": 6,
+           "val": 7.5,
            "fmt": "raw"
           },
           {
            "name": "Card Lv",
-           "val": 4,
+           "val": 5,
            "fmt": "raw"
           },
           {
@@ -42772,12 +42844,12 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2787.13,
+       "val": 2912.64,
        "fmt": "+",
        "children": [
         {
          "name": "Combined Item Sources: DROP RATE",
-         "val": 987.395,
+         "val": 1102.4,
          "fmt": "+",
          "children": [
           {
@@ -43502,10 +43574,28 @@
           },
           {
            "name": "Equipment Bonuses",
-           "val": 45,
+           "val": 160,
            "fmt": "+",
            "note": "equipment 2",
            "children": [
+            {
+             "name": "Emperor Sokutai Ho",
+             "val": 40,
+             "fmt": "+",
+             "note": "R0 saveData2"
+            },
+            {
+             "name": "Emperor Geta",
+             "val": 40,
+             "fmt": "+",
+             "note": "R0 saveData6"
+            },
+            {
+             "name": "Emperor Zubon",
+             "val": 35,
+             "fmt": "+",
+             "note": "R0 saveData4"
+            },
             {
              "name": "Emperor Kabuto",
              "val": 25,
@@ -43638,24 +43728,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 236.673,
+         "val": 237.181,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 40633,
+           "val": 40737,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 326,
+           "val": 327,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 114.89,
+           "val": 115.137,
            "fmt": "raw"
           },
           {
@@ -43750,6 +43840,24 @@
          ]
         },
         {
+         "name": "Dream: Faux Jewels",
+         "val": 125,
+         "fmt": "+",
+         "note": "dream 10",
+         "children": [
+          {
+           "name": "Dream Upgrade Level",
+           "val": 25,
+           "fmt": "raw"
+          },
+          {
+           "name": "Per Level",
+           "val": 5,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Shrine: Clover Shrine",
          "val": 121.5,
          "fmt": "+",
@@ -43786,24 +43894,6 @@
           {
            "name": "Moai Head: Global Shrine Effects",
            "val": 1,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
-         "name": "Dream: Faux Jewels",
-         "val": 115,
-         "fmt": "+",
-         "note": "dream 10",
-         "children": [
-          {
-           "name": "Dream Upgrade Level",
-           "val": 23,
-           "fmt": "raw"
-          },
-          {
-           "name": "Per Level",
-           "val": 5,
            "fmt": "raw"
           }
          ]
@@ -44290,13 +44380,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 96.468,
+       "val": 97.7597,
        "fmt": "x",
-       "note": "(1.11 + 9436.3/100 + 1)"
+       "note": "(1.11 + 9565.4/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.8008,
+       "val": 11.8171,
        "fmt": "x",
        "children": [
         {
@@ -44495,7 +44585,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.35963,
+         "val": 5.48787,
          "fmt": "+"
         },
         {
@@ -44617,7 +44707,7 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.1974,
+         "val": 1.19796,
          "fmt": "x",
          "children": [
           {
@@ -44627,23 +44717,18 @@
           },
           {
            "name": "Talent Value",
-           "val": 4.48229,
+           "val": 4.49498,
            "fmt": "raw",
-           "note": "decay(6,150,443)",
+           "note": "decay(6,150,448)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 443,
-             "fmt": "raw"
-            },
-            {
-             "name": "Base Level",
-             "val": 223,
+             "val": 448,
              "fmt": "raw"
             },
             {
              "name": "Bonus Levels",
-             "val": 220,
+             "val": 225,
              "fmt": "+",
              "children": [
               {
@@ -44708,15 +44793,21 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1022,
+                 "val": 1034,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1022 - 69)",
-                 "val": 953,
+                 "name": "N = max(0, 1034 - 69)",
+                 "val": 965,
                  "fmt": "raw"
                 }
                ]
+              },
+              {
+               "name": "Sneaking Completions",
+               "val": 5,
+               "fmt": "raw",
+               "note": "raw=3"
               },
               {
                "name": "Kattlekruk Set",
@@ -44729,6 +44820,11 @@
                "fmt": "raw"
               }
              ]
+            },
+            {
+             "name": "Base Level",
+             "val": 223,
+             "fmt": "raw"
             }
            ]
           },
@@ -44861,7 +44957,7 @@
          "children": [
           {
            "name": "Value",
-           "val": 2,
+           "val": 3,
            "fmt": "raw"
           },
           {
@@ -44884,7 +44980,7 @@
          "children": [
           {
            "name": "Cap",
-           "val": 44.9945,
+           "val": 45.2954,
            "fmt": "raw"
           },
           {
@@ -44973,18 +45069,18 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10511,
+       "val": 1.10545,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.789365,
+       "val": 0.789606,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 226718,
+         "val": 234175,
          "fmt": "full"
         },
         {
@@ -45220,85 +45316,8 @@
          ]
         },
         {
-         "name": "Flat Base",
-         "val": 1531,
-         "fmt": "raw",
-         "children": [
-          {
-           "name": "Stamps: Base LUK",
-           "val": 1125,
-           "fmt": "raw",
-           "children": [
-            {
-             "name": "StampA36 Lv90",
-             "val": 900,
-             "fmt": "raw",
-             "note": "add(4,0,90) lab×2 prist×1.25"
-            },
-            {
-             "name": "StampA15 Lv46",
-             "val": 115,
-             "fmt": "raw",
-             "note": "add(1,0,46) lab×2 prist×1.25"
-            },
-            {
-             "name": "StampA27 Lv44",
-             "val": 110,
-             "fmt": "raw",
-             "note": "add(1,0,44) lab×2 prist×1.25"
-            }
-           ]
-          },
-          {
-           "name": "Talent: Lucky Clover",
-           "val": 388,
-           "fmt": "raw"
-          },
-          {
-           "name": "Box Rewards: Base LUK",
-           "val": 18,
-           "fmt": "raw",
-           "children": [
-            {
-             "name": "Science_Spare_Parts slot2",
-             "val": 18,
-             "fmt": "raw",
-             "note": "decay(30,200,300)"
-            }
-           ]
-          },
-          {
-           "name": "Talent: Eternal Luk (Account Best)",
-           "val": 0,
-           "fmt": "raw"
-          },
-          {
-           "name": "Combined Item Sources: LUK",
-           "val": 0,
-           "fmt": "raw"
-          },
-          {
-           "name": "Equinox Shimmer Bonus",
-           "val": 0,
-           "fmt": "raw",
-           "children": [
-            {
-             "name": "Shimmer Multiplier",
-             "val": 4,
-             "fmt": "x"
-            },
-            {
-             "name": "Account Progress",
-             "val": 0,
-             "fmt": "raw"
-            }
-           ]
-          }
-         ]
-        },
-        {
          "name": "Equipment and Obol Stats",
-         "val": 1404.57,
+         "val": 1614.57,
          "fmt": "raw",
          "children": [
           {
@@ -45633,6 +45652,49 @@
            ]
           },
           {
+           "name": "Equipment Base LUK",
+           "val": 340,
+           "fmt": "raw",
+           "children": [
+            {
+             "name": "R0S0 EquipmentHats119",
+             "val": 80,
+             "fmt": "raw",
+             "note": "base=80 stone=0"
+            },
+            {
+             "name": "R0S2 EquipmentShirts39",
+             "val": 75,
+             "fmt": "raw",
+             "note": "base=75 stone=0"
+            },
+            {
+             "name": "R0S6 EquipmentShoes40",
+             "val": 70,
+             "fmt": "raw",
+             "note": "base=70 stone=0"
+            },
+            {
+             "name": "R0S4 EquipmentPants31",
+             "val": 65,
+             "fmt": "raw",
+             "note": "base=65 stone=0"
+            },
+            {
+             "name": "R0S3 EquipmentPendant30",
+             "val": 35,
+             "fmt": "raw",
+             "note": "base=35 stone=0"
+            },
+            {
+             "name": "R1S6 DNAgun2",
+             "val": 15,
+             "fmt": "raw",
+             "note": "base=15 stone=0"
+            }
+           ]
+          },
+          {
            "name": "Obol Base LUK",
            "val": 212,
            "fmt": "raw",
@@ -45865,31 +45927,6 @@
            ]
           },
           {
-           "name": "Equipment Base LUK",
-           "val": 130,
-           "fmt": "raw",
-           "children": [
-            {
-             "name": "R0S0 EquipmentHats119",
-             "val": 80,
-             "fmt": "raw",
-             "note": "base=80 stone=0"
-            },
-            {
-             "name": "R0S3 EquipmentPendant30",
-             "val": 35,
-             "fmt": "raw",
-             "note": "base=35 stone=0"
-            },
-            {
-             "name": "R1S6 DNAgun2",
-             "val": 15,
-             "fmt": "raw",
-             "note": "base=15 stone=0"
-            }
-           ]
-          },
-          {
            "name": "Obol Stat Multiplier",
            "val": 1.4,
            "fmt": "x",
@@ -45926,23 +45963,100 @@
          ]
         },
         {
+         "name": "Flat Base",
+         "val": 1536,
+         "fmt": "raw",
+         "children": [
+          {
+           "name": "Stamps: Base LUK",
+           "val": 1125,
+           "fmt": "raw",
+           "children": [
+            {
+             "name": "StampA36 Lv90",
+             "val": 900,
+             "fmt": "raw",
+             "note": "add(4,0,90) lab×2 prist×1.25"
+            },
+            {
+             "name": "StampA15 Lv46",
+             "val": 115,
+             "fmt": "raw",
+             "note": "add(1,0,46) lab×2 prist×1.25"
+            },
+            {
+             "name": "StampA27 Lv44",
+             "val": 110,
+             "fmt": "raw",
+             "note": "add(1,0,44) lab×2 prist×1.25"
+            }
+           ]
+          },
+          {
+           "name": "Talent: Lucky Clover",
+           "val": 393,
+           "fmt": "raw"
+          },
+          {
+           "name": "Box Rewards: Base LUK",
+           "val": 18,
+           "fmt": "raw",
+           "children": [
+            {
+             "name": "Science_Spare_Parts slot2",
+             "val": 18,
+             "fmt": "raw",
+             "note": "decay(30,200,300)"
+            }
+           ]
+          },
+          {
+           "name": "Talent: Eternal Luk (Account Best)",
+           "val": 0,
+           "fmt": "raw"
+          },
+          {
+           "name": "Combined Item Sources: LUK",
+           "val": 0,
+           "fmt": "raw"
+          },
+          {
+           "name": "Equinox Shimmer Bonus",
+           "val": 0,
+           "fmt": "raw",
+           "children": [
+            {
+             "name": "Shimmer Multiplier",
+             "val": 4,
+             "fmt": "x"
+            },
+            {
+             "name": "Account Progress",
+             "val": 0,
+             "fmt": "raw"
+            }
+           ]
+          }
+         ]
+        },
+        {
          "name": "Total Stat Multiplier",
-         "val": 34.345,
+         "val": 34.356,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3286.1,
+           "val": 3287.2,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2497.43,
+             "val": 2497.49,
              "fmt": "raw"
             },
             {
              "name": "Farming Rank 19",
-             "val": 617.601,
+             "val": 618.659,
              "fmt": "raw",
              "children": [
               {
@@ -45957,13 +46071,13 @@
               },
               {
                "name": "Talent: Dank Ranks Bonus",
-               "val": 2.42197,
+               "val": 2.42611,
                "fmt": "x",
-               "note": "decayMulti(2,200,492)",
+               "note": "decayMulti(2,200,497)",
                "children": [
                 {
                  "name": "Effective Level",
-                 "val": 492,
+                 "val": 497,
                  "fmt": "raw"
                 },
                 {
@@ -45973,7 +46087,7 @@
                 },
                 {
                  "name": "Bonus Level",
-                 "val": 220,
+                 "val": 225,
                  "fmt": "+"
                 },
                 {
@@ -46074,7 +46188,7 @@
              "children": [
               {
                "name": "Mastery Progress",
-               "val": 2,
+               "val": 3,
                "fmt": "raw"
               }
              ]
@@ -46198,9 +46312,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.789365,
+         "val": 0.789606,
          "fmt": "raw",
-         "note": "(226718-1000)/(226718+2500)*0.5+0.297"
+         "note": "(234175-1000)/(234175+2500)*0.5+0.297"
         }
        ]
       },
@@ -46222,47 +46336,47 @@
     }
    },
    "damage": {
-    "max": 5.52124e+24,
-    "min": 2.76131e+24,
+    "max": 6.80999e+24,
+    "min": 3.40585e+24,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 388216,
-    "pct_mult": 4566870,
+    "base": 434453,
+    "pct_mult": 4713700,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 5.52124e+24,
+     "val": 6.80999e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 5.52124e+24,
+       "val": 6.80999e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 2.76131e+24,
+       "val": 3.40585e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 3114190000000,
+       "val": 3325380000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 4566870,
+       "val": 4713700,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 2998050,
+       "val": 3416010,
        "fmt": "raw",
-       "note": "raw=729963"
+       "note": "raw=824204"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 388216,
+       "val": 434453,
        "fmt": "raw"
       },
       {
@@ -46305,17 +46419,17 @@
    "map_name": "YumYum Islands",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1198.86,
+    "total_x": 1202.58,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1198.86,
+     "val": 1202.58,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6631.48,
+       "val": 6635.25,
        "fmt": "+",
        "children": [
         {
@@ -46338,7 +46452,7 @@
         },
         {
          "name": "Farming: Rank 9",
-         "val": 1225.07,
+         "val": 1227.33,
          "fmt": "+",
          "note": "farm rank9",
          "children": [
@@ -46354,13 +46468,13 @@
           },
           {
            "name": "Talent: Dank Ranks Bonus",
-           "val": 2.40209,
+           "val": 2.40653,
            "fmt": "x",
-           "note": "decayMulti(2,200,469)",
+           "note": "decayMulti(2,200,474)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 469,
+             "val": 474,
              "fmt": "raw"
             },
             {
@@ -46370,7 +46484,7 @@
             },
             {
              "name": "Bonus Level",
-             "val": 197,
+             "val": 202,
              "fmt": "+"
             },
             {
@@ -46505,12 +46619,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 481.767,
+         "val": 481.774,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 481.767,
+           "val": 481.774,
            "fmt": "raw",
            "children": [
             {
@@ -46532,7 +46646,7 @@
           },
           {
            "name": "GFood Multi",
-           "val": 104.944,
+           "val": 104.945,
            "fmt": "x",
            "children": [
             {
@@ -46645,7 +46759,7 @@
             },
             {
              "name": "Talent: Apocalypse Wow × Maps",
-             "val": 34.252,
+             "val": 34.375,
              "fmt": "raw",
              "children": [
               {
@@ -46662,13 +46776,13 @@
               },
               {
                "name": "Talent: Apocalypse Wow",
-               "val": 1.37008,
+               "val": 1.375,
                "fmt": "raw",
-               "note": "decayMulti(2,200,435)",
+               "note": "decayMulti(2,200,440)",
                "children": [
                 {
                  "name": "Effective Lv",
-                 "val": 435,
+                 "val": 440,
                  "fmt": "raw"
                 },
                 {
@@ -46678,7 +46792,7 @@
                 },
                 {
                  "name": "Bonus Lv",
-                 "val": 96,
+                 "val": 101,
                  "fmt": "+"
                 },
                 {
@@ -47043,12 +47157,12 @@
         },
         {
          "name": "Card: Domeo Magmus",
-         "val": 6,
+         "val": 7.5,
          "fmt": "+",
          "children": [
           {
            "name": "Card Qty",
-           "val": 51,
+           "val": 162,
            "fmt": "raw"
           },
           {
@@ -47058,12 +47172,12 @@
           },
           {
            "name": "Uncapped",
-           "val": 6,
+           "val": 7.5,
            "fmt": "raw"
           },
           {
            "name": "Card Lv",
-           "val": 4,
+           "val": 5,
            "fmt": "raw"
           },
           {
@@ -47260,7 +47374,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3353.07,
+       "val": 3363.58,
        "fmt": "+",
        "children": [
         {
@@ -48189,7 +48303,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 35357200,
+             "val": 35365500,
              "fmt": "raw"
             },
             {
@@ -48370,24 +48484,24 @@
         },
         {
          "name": "Tome: DR",
-         "val": 236.673,
+         "val": 237.181,
          "fmt": "+",
          "note": "tome 2",
          "children": [
           {
            "name": "Tome Score",
-           "val": 40633,
+           "val": 40737,
            "fmt": "raw"
           },
           {
            "name": "Scaled",
-           "val": 326,
+           "val": 327,
            "fmt": "raw",
            "note": "floor((pts-8000)/100)"
           },
           {
            "name": "Base",
-           "val": 114.89,
+           "val": 115.137,
            "fmt": "raw"
           },
           {
@@ -48482,6 +48596,24 @@
          ]
         },
         {
+         "name": "Dream: Faux Jewels",
+         "val": 125,
+         "fmt": "+",
+         "note": "dream 10",
+         "children": [
+          {
+           "name": "Dream Upgrade Level",
+           "val": 25,
+           "fmt": "raw"
+          },
+          {
+           "name": "Per Level",
+           "val": 5,
+           "fmt": "raw"
+          }
+         ]
+        },
+        {
          "name": "Shrine: Clover Shrine",
          "val": 121.5,
          "fmt": "+",
@@ -48518,24 +48650,6 @@
           {
            "name": "Moai Head: Global Shrine Effects",
            "val": 1,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
-         "name": "Dream: Faux Jewels",
-         "val": 115,
-         "fmt": "+",
-         "note": "dream 10",
-         "children": [
-          {
-           "name": "Dream Upgrade Level",
-           "val": 23,
-           "fmt": "raw"
-          },
-          {
-           "name": "Per Level",
-           "val": 5,
            "fmt": "raw"
           }
          ]
@@ -49019,13 +49133,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 101.946,
+       "val": 102.089,
        "fmt": "x",
-       "note": "(1.10 + 9984.6/100 + 1)"
+       "note": "(1.10 + 9998.8/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.7598,
+       "val": 11.7797,
        "fmt": "x",
        "children": [
         {
@@ -49224,7 +49338,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.35963,
+         "val": 5.48787,
          "fmt": "+"
         },
         {
@@ -49346,7 +49460,7 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.1947,
+         "val": 1.19531,
          "fmt": "x",
          "children": [
           {
@@ -49356,13 +49470,13 @@
           },
           {
            "name": "Talent Value",
-           "val": 4.42105,
+           "val": 4.43478,
            "fmt": "raw",
-           "note": "decay(6,150,420)",
+           "note": "decay(6,150,425)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 420,
+             "val": 425,
              "fmt": "raw"
             },
             {
@@ -49372,7 +49486,7 @@
             },
             {
              "name": "Bonus Levels",
-             "val": 197,
+             "val": 202,
              "fmt": "+",
              "children": [
               {
@@ -49415,12 +49529,12 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1022,
+                 "val": 1034,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1022 - 69)",
-                 "val": 953,
+                 "name": "N = max(0, 1034 - 69)",
+                 "val": 965,
                  "fmt": "raw"
                 }
                ]
@@ -49429,6 +49543,12 @@
                "name": "Divinity Minor 2 (Arctis)",
                "val": 11,
                "fmt": "raw"
+              },
+              {
+               "name": "Sneaking Completions",
+               "val": 5,
+               "fmt": "raw",
+               "note": "raw=3"
               },
               {
                "name": "Kattlekruk Set",
@@ -49573,7 +49693,7 @@
          "children": [
           {
            "name": "Value",
-           "val": 2,
+           "val": 3,
            "fmt": "raw"
           },
           {
@@ -49596,7 +49716,7 @@
          "children": [
           {
            "name": "Cap",
-           "val": 43.5666,
+           "val": 43.8833,
            "fmt": "raw"
           },
           {
@@ -49685,18 +49805,18 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10035,
+       "val": 1.10037,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.785965,
+       "val": 0.785979,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 156091,
+         "val": 156283,
          "fmt": "full"
         },
         {
@@ -50598,7 +50718,7 @@
         },
         {
          "name": "Flat Base",
-         "val": 1339,
+         "val": 1344,
          "fmt": "raw",
          "children": [
           {
@@ -50628,7 +50748,7 @@
           },
           {
            "name": "Talent: Lucky Clover",
-           "val": 196,
+           "val": 201,
            "fmt": "raw"
           },
           {
@@ -50675,22 +50795,22 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 21.6651,
+         "val": 21.6771,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 1981.1,
+           "val": 1982.3,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 1197.53,
+             "val": 1197.55,
              "fmt": "raw"
             },
             {
              "name": "Farming Rank 19",
-             "val": 612.534,
+             "val": 613.665,
              "fmt": "raw",
              "children": [
               {
@@ -50705,13 +50825,13 @@
               },
               {
                "name": "Talent: Dank Ranks Bonus",
-               "val": 2.40209,
+               "val": 2.40653,
                "fmt": "x",
-               "note": "decayMulti(2,200,469)",
+               "note": "decayMulti(2,200,474)",
                "children": [
                 {
                  "name": "Effective Level",
-                 "val": 469,
+                 "val": 474,
                  "fmt": "raw"
                 },
                 {
@@ -50721,7 +50841,7 @@
                 },
                 {
                  "name": "Bonus Level",
-                 "val": 197,
+                 "val": 202,
                  "fmt": "+"
                 },
                 {
@@ -50822,7 +50942,7 @@
              "children": [
               {
                "name": "Mastery Progress",
-               "val": 2,
+               "val": 3,
                "fmt": "raw"
               }
              ]
@@ -50946,9 +51066,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.785965,
+         "val": 0.785979,
          "fmt": "raw",
-         "note": "(156091-1000)/(156091+2500)*0.5+0.297"
+         "note": "(156283-1000)/(156283+2500)*0.5+0.297"
         }
        ]
       },
@@ -50970,47 +51090,47 @@
     }
    },
    "damage": {
-    "max": 2.92631e+23,
-    "min": 1.46352e+23,
+    "max": 2.9377e+23,
+    "min": 1.46922e+23,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 98248.1,
-    "pct_mult": 2673070,
+    "base": 98302.6,
+    "pct_mult": 2674160,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 2.92631e+23,
+     "val": 2.9377e+23,
      "children": [
       {
        "name": "Max Damage",
-       "val": 2.92631e+23,
+       "val": 2.9377e+23,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 1.46352e+23,
+       "val": 1.46922e+23,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 1114260000000,
+       "val": 1117520000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 2673070,
+       "val": 2674160,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (LUK)",
-       "val": 282588,
+       "val": 282936,
        "fmt": "raw",
-       "note": "raw=156091"
+       "note": "raw=156283"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 98248.1,
+       "val": 98302.6,
        "fmt": "raw"
       },
       {
