@@ -44,8 +44,7 @@ Not read yet (adapters to build): Stat engine: last run 2026-12-05 on save 20261
     - Level Midusian Appetite 0 -> 1 (+12.3% class EXP on Bish, +10.4% kills on Bish, +10.1% max-hp on Tastic, costs 1 Legend Points, you have 2)
     - Level Reduced Jail Sentence 0 -> 1 (+150% Laboratory EXP on Zemo, costs 1 Legend Points, you have 1)
 - T2 Obols: 24 things to do ()
-    - Glacial Guild: W3 Mamooooth Mountain, Mon 2pm ET (Knight obol for the Slab drops there (Ice Guard, 1 in 60, Griffy))
-    -   W3 Signature Slopes, Mon 9pm ET
+    - Glacial Guild: W3 Signature Slopes, Mon 9pm ET (Knight obol for the Slab drops there (Ice Guard, 1 in 60, Griffy))
     -   W3 Cryo Catacombs, Wed 11pm ET
     -   W3 Mamooooth Mountain, Thu 7am ET
     -   W3 Overpass of Sound, Fri 10am ET

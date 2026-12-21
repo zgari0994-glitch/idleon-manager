@@ -14,10 +14,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
       - run: python3 tools/tag_queue.py
+      - name: Rebuild guidance + the library pages from the tags (T271)
+        run: |
+          pip install -q rapidfuzz pyyaml
+          python3 model/guidance.py > /dev/null && python3 tools/build_library.py
       - run: |
-          git diff --quiet -- sources/creators/tag_queue.csv && exit 0
           git config user.name "tag-queue bot"; git config user.email "actions@users.noreply.github.com"
-          git add sources/creators/tag_queue.csv
-          git commit -m "tag queue: $(python3 tools/tag_queue.py)"
-          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1
+          git add sources/creators/tag_queue.csv model/guidance.json brain
+          git diff --cached --quiet && exit 0
+          git commit -q -m "tags: queue, guidance and library pages rebuilt"
+          for i in 1 2 3; do git pull --rebase --autostash -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1

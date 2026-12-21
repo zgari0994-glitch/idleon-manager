@@ -1,0 +1,30 @@
+# Claude's decisions (PLAN 2.1 / 2.5, T271). model/review.py puts them on the cards every pull. {names} are live numbers from `calc`.
+# Remove or rewrite a decision when Zack corrects it, and log the correction on that system's page.
+decisions:
+  - system: Sailing
+    date: 2026-12-21
+    reviewed_save: 20261221T0025
+    calc: sailing_review            # model/sailing_review.py
+    replaces_src: sailing.json      # corgan's two lines: whole fleet to The Maw + cheapest-first upgrades
+    goal: sailing_boats_400_600
+    verdict: >-
+      Overruled the optimizer. It sends all 20 boats to The Maw, whose loot upgrades no boat, and its cheapest-first
+      upgrades spend the loot the gold trades need. Level 400 is the lever: 2 boats make 97% of the treasure.
+    ends: "Boat 3 reached 400, or another boat became the faster next one"
+    until_changes: {next_no: 3}
+    cites: ["oRTdKQdYJv0 00:16:49", "KHuU392EW-4 00:15:34", "hcx5Dkb751E 00:04:10", "C2oiRVIpmq8 00:14:09"]
+    lines:
+      - who: Ticles
+        text: "send Boat {hauler} to {first_stop} with captain {hauler_captain}, and Boat {finder} to {artifact_island} with captain {finder_captain}. Leave the other {others} alone"
+        why: "Boat {finder} should find an artifact about every {find_every_h:.0f}h there ({artifact_names}), {finder_x:.0f}x what it finds at {optimizer_island}. Your two level 400 boats make {big_share_pct:.0f}% of all treasure, so swapping the rest isn't worth the clicks"
+      - who: Ticles
+        text: "lower the minimum chest one step"
+        why: "keeps about {keep_rec_pct:.0f}% of your loot instead of {keep_now_pct:.0f}%, and the pile still won't fill in 8h"
+      - who: Ticles
+        needs: trade
+        text: "at the trader from {trade_start} to {trade_end} ET, trade {trade_item} for about {trade_gold_T} gold, then put {trade_buys} loot levels on Boat {next_no}"
+        why: "{gold_x:.0f}x the gold you have banked. Until then don't upgrade boats {skip_boats}: they'd spend the loot or gold this needs"
+      - who: Ticles
+        needs: next_no
+        text: "push Boat {next_no} to 400 next (now {next_level}): loot to {next_loot_to}, speed to {next_speed_to}"
+        why: "400 gives it 3x treasure, speed and artifact chance (Pulse). Roughly {next_days:.0f} days if you collect every 8h. Keep Boat {hauler} at {first_stop} through the {edge_last} trade, then move it to {then_stop}"

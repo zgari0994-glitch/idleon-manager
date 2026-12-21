@@ -333,8 +333,7 @@
      "src": "events.py",
      "save_utc": "20261221T0025",
      "items": [
-      "Glacial Guild: W3 Mamooooth Mountain, Mon 2pm ET (Knight obol for the Slab drops there (Ice Guard, 1 in 60, Griffy))",
-      "  W3 Signature Slopes, Mon 9pm ET",
+      "Glacial Guild: W3 Signature Slopes, Mon 9pm ET (Knight obol for the Slab drops there (Ice Guard, 1 in 60, Griffy))",
       "  W3 Cryo Catacombs, Wed 11pm ET",
       "  W3 Mamooooth Mountain, Thu 7am ET",
       "  W3 Overpass of Sound, Fri 10am ET",
@@ -724,14 +723,6 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Minefield",
-    "why": "Pushes Death note (#4 most behind: Early W7 vs account Late W7), creator step \"Next skull, closest mob first\" (Toolbox (ladder r1-r3); Griffy keep leveling Death Note, 2026-11-27). Boomy Mine needs 5.71M more kills for skull 10, within this claim at 389M per 8h claim. AFK time on any map also pushes grimoire (#3 most behind): AFK hours drop Charred Bones, all go to Zemo. Further behind but not pushed from AFK: compass (dust only drops in active Tempest Form (idleon.wiki)), alchemy bubbles.",
-    "system": "death_note",
-    "switch_hours": 1,
-    "src": "layers.json + afk.json (death_note)",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00"
-   },
-   "park_chain": {
     "text": "Park AFK: W7 Coralcave Perimeter",
     "why": "864M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
@@ -891,14 +882,6 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Barnacle Curb",
-    "why": "Pushes Death note (#4 most behind: Early W7 vs account Late W7), creator step \"Next skull, closest mob first\" (Toolbox (ladder r1-r3); Griffy keep leveling Death Note, 2026-11-27). Shellslug needs 9.07M more kills for skull 10, within this claim at 781M per 8h claim. Further behind but not pushed from AFK: compass (dust only drops in active Tempest Form (idleon.wiki)), alchemy bubbles, grimoire.",
-    "system": "death_note",
-    "switch_hours": 1,
-    "src": "layers.json + afk.json (death_note)",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00"
-   },
-   "park_chain": {
     "text": "Park AFK: W7 Coralcave Perimeter",
     "why": "2.08B credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
@@ -914,30 +897,58 @@
     {
      "who": "Ticles",
      "system": "Sailing",
-     "text": "Sailing: re-send the fleet (corgan's boat/captain/island plan, 20 captain swaps)",
-     "why": "artifact finds x4.2, treasure 299M -> 1.13B/hr, all to island 16",
+     "text": "Sailing: send Boat 2 to The Edge with captain F, and Boat 1 to Rocky Peaks with captain H. Leave the other 18 alone",
+     "why": "Boat 1 should find an artifact about every 6h there (Arrowhead, 10 AD Tablet, Ashen Urn), 11x what it finds at The Maw. Your two level 400 boats make 97% of all treasure, so swapping the rest isn't worth the clicks",
+     "tier": 1,
+     "rank": 0,
+     "src": "sailing.json",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "need": 0,
+     "goal": "sailing_boats_400_600",
+     "age_h": 0,
+     "reviewed": "20261221T0025"
+    },
+    {
+     "who": "Ticles",
+     "system": "Sailing",
+     "text": "Sailing: lower the minimum chest one step",
+     "why": "keeps about 73% of your loot instead of 34%, and the pile still won't fill in 8h",
      "tier": 1,
      "rank": 1,
      "src": "sailing.json",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
      "goal": "sailing_boats_400_600",
-     "goal_from_tier": 3,
-     "age_h": -0.0
+     "age_h": 0,
+     "reviewed": "20261221T0025"
     },
     {
      "who": "Ticles",
      "system": "Sailing",
-     "text": "Sailing: buy 6 boat upgrades (cheapest first)",
-     "why": "all affordable now across 5 currencies (56.1B gold bars); loot = more treasure, speed = more trips",
+     "text": "Sailing: at the trader from Tue Dec 22 1 AM to 7 AM ET, trade The Edge common loot for about 4.6T gold, then put 8 loot levels on Boat 3",
+     "why": "57x the gold you have banked. Until then don't upgrade boats 4, 5, 19: they'd spend the loot or gold this needs",
      "tier": 1,
      "rank": 2,
      "src": "sailing.json",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
      "goal": "sailing_boats_400_600",
-     "goal_from_tier": 2,
-     "age_h": -0.0
+     "age_h": 0,
+     "reviewed": "20261221T0025"
+    },
+    {
+     "who": "Ticles",
+     "system": "Sailing",
+     "text": "Sailing: push Boat 3 to 400 next (now 357): loot to 220, speed to 180",
+     "why": "400 gives it 3x treasure, speed and artifact chance (Pulse). Roughly 8 days if you collect every 8h. Keep Boat 2 at The Edge through the Thu Dec 24 7 PM trade, then move it to Safari Island",
+     "tier": 1,
+     "rank": 3,
+     "src": "sailing.json",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "need": 0,
+     "goal": "sailing_boats_400_600",
+     "age_h": 0,
+     "reviewed": "20261221T0025"
     },
     {
      "who": "Ticles",
@@ -1020,14 +1031,6 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Seaweed Street",
-    "why": "Pushes Death note (#4 most behind: Early W7 vs account Late W7), creator step \"Next skull, closest mob first\" (Toolbox (ladder r1-r3); Griffy keep leveling Death Note, 2026-11-27). Eamsy Earl needs 21M more kills for skull 20, within this claim at 250M per 8h claim. Further behind but not pushed from AFK: compass (dust only drops in active Tempest Form (idleon.wiki)), alchemy bubbles, grimoire.",
-    "system": "death_note",
-    "switch_hours": 1,
-    "src": "layers.json + afk.json (death_note)",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00"
-   },
-   "park_chain": {
     "text": "Park AFK: W7 Coralcave Perimeter",
     "why": "526M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
@@ -1234,14 +1237,6 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Puffpuff Overpass",
-    "why": "Pushes Death note (#4 most behind: Early W7 vs account Late W7), creator step \"Next skull, closest mob first\" (Toolbox (ladder r1-r3); Griffy keep leveling Death Note, 2026-11-27). Pufferblob needs 231M more kills for skull 20, ~18h at 105M per 8h claim. Further behind but not pushed from AFK: compass (dust only drops in active Tempest Form (idleon.wiki)), alchemy bubbles, grimoire.",
-    "system": "death_note",
-    "switch_hours": 8,
-    "src": "layers.json + afk.json (death_note)",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00"
-   },
-   "park_chain": {
     "text": "Park AFK: W7 Coralcave Perimeter",
     "why": "221M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
@@ -1519,14 +1514,6 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Pinpoint Summit",
-    "why": "Pushes Death note (#4 most behind: Early W7 vs account Late W7), creator step \"Next skull, closest mob first\" (Toolbox (ladder r1-r3); Griffy keep leveling Death Note, 2026-11-27). Demonblub needs 85.6M more kills for skull 10, within this claim at 86.8M per 8h claim. Further behind but not pushed from AFK: compass (dust only drops in active Tempest Form (idleon.wiki)), alchemy bubbles, grimoire.",
-    "system": "death_note",
-    "switch_hours": 8,
-    "src": "layers.json + afk.json (death_note)",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00"
-   },
-   "park_chain": {
     "text": "Park AFK: W7 Coralcave Perimeter",
     "why": "217M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
@@ -1750,14 +1737,6 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Puffpuff Overpass",
-    "why": "Pushes Death note (#4 most behind: Early W7 vs account Late W7), creator step \"Next skull, closest mob first\" (Toolbox (ladder r1-r3); Griffy keep leveling Death Note, 2026-11-27). Pufferblob needs 126M more kills for skull 20, ~9h at 107M per 8h claim. Further behind but not pushed from AFK: compass (dust only drops in active Tempest Form (idleon.wiki)), alchemy bubbles, grimoire.",
-    "system": "death_note",
-    "switch_hours": 8,
-    "src": "layers.json + afk.json (death_note)",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00"
-   },
-   "park_chain": {
     "text": "Park AFK: W7 Coralcave Perimeter",
     "why": "226M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
@@ -1843,14 +1822,6 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Puffpuff Overpass",
-    "why": "Pushes Death note (#4 most behind: Early W7 vs account Late W7), creator step \"Next skull, closest mob first\" (Toolbox (ladder r1-r3); Griffy keep leveling Death Note, 2026-11-27). Pufferblob needs 18.9M more kills for skull 20, within this claim at 236M per 8h claim. Further behind but not pushed from AFK: compass (dust only drops in active Tempest Form (idleon.wiki)), alchemy bubbles, grimoire.",
-    "system": "death_note",
-    "switch_hours": 1,
-    "src": "layers.json + afk.json (death_note)",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00"
-   },
-   "park_chain": {
     "text": "Park AFK: W7 Coralcave Perimeter",
     "why": "498M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
@@ -1909,14 +1880,6 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Deep End of the Koipond",
-    "why": "Pushes Death note (#4 most behind: Early W7 vs account Late W7), creator step \"Next skull, closest mob first\" (Toolbox (ladder r1-r3); Griffy keep leveling Death Note, 2026-11-27). Trench Fish needs 605M more kills for skull 20, ~54h at 90.3M per 8h claim. Further behind but not pushed from AFK: compass (dust only drops in active Tempest Form (idleon.wiki)), alchemy bubbles, grimoire.",
-    "system": "death_note",
-    "switch_hours": 8,
-    "src": "layers.json + afk.json (death_note)",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00"
-   },
-   "park_chain": {
     "text": "Park AFK: W7 Coralcave Perimeter",
     "why": "212M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
@@ -1962,14 +1925,6 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Deep End of the Koipond",
-    "why": "Pushes Death note (#4 most behind: Early W7 vs account Late W7), creator step \"Next skull, closest mob first\" (Toolbox (ladder r1-r3); Griffy keep leveling Death Note, 2026-11-27). Trench Fish needs 515M more kills for skull 20, ~46h at 89.7M per 8h claim. Further behind but not pushed from AFK: compass (dust only drops in active Tempest Form (idleon.wiki)), alchemy bubbles, grimoire.",
-    "system": "death_note",
-    "switch_hours": 8,
-    "src": "layers.json + afk.json (death_note)",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00"
-   },
-   "park_chain": {
     "text": "Park AFK: W7 Balloon Bay",
     "why": "153M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
@@ -2015,14 +1970,6 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Deep End of the Koipond",
-    "why": "Pushes Death note (#4 most behind: Early W7 vs account Late W7), creator step \"Next skull, closest mob first\" (Toolbox (ladder r1-r3); Griffy keep leveling Death Note, 2026-11-27). Trench Fish needs 425M more kills for skull 20, ~31h at 109M per 8h claim. AFK time on any map also pushes grimoire (#3 most behind): AFK hours drop Charred Bones, all go to Zemo. Further behind but not pushed from AFK: compass (dust only drops in active Tempest Form (idleon.wiki)), alchemy bubbles.",
-    "system": "death_note",
-    "switch_hours": 8,
-    "src": "layers.json + afk.json (death_note)",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00"
-   },
-   "park_chain": {
     "text": "Park AFK: W7 Coralcave Perimeter",
     "why": "256M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
@@ -2102,14 +2049,6 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Deep End of the Koipond",
-    "why": "Pushes Death note (#4 most behind: Early W7 vs account Late W7), creator step \"Next skull, closest mob first\" (Toolbox (ladder r1-r3); Griffy keep leveling Death Note, 2026-11-27). Trench Fish needs 317M more kills for skull 20, within this claim at 457M per 8h claim. Further behind but not pushed from AFK: compass (dust only drops in active Tempest Form (idleon.wiki)), alchemy bubbles, grimoire.",
-    "system": "death_note",
-    "switch_hours": 6,
-    "src": "layers.json + afk.json (death_note)",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00"
-   },
-   "park_chain": {
     "text": "Park AFK: W7 Balloon Bay",
     "why": "781M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
     "switch_hours": 8,
@@ -2122,5 +2061,16 @@
   }
  },
  "adapter_errors": [],
- "failed": null
+ "failed": null,
+ "review": {
+  "systems": {
+   "Sailing": {
+    "save": "20261221T0025",
+    "verdict": "Overruled the optimizer. It sends all 20 boats to The Maw, whose loot upgrades no boat, and its cheapest-first upgrades spend the loot the gold trades need. Level 400 is the lever: 2 boats make 97% of the treasure.",
+    "ends": "Boat 3 reached 400, or another boat became the faster next one"
+   }
+  },
+  "main_goal": false,
+  "parks": false
+ }
 }

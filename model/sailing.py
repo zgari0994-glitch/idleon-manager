@@ -326,8 +326,7 @@ def routed(o):
 
 
 # ---- Sailing goal: raise artifact find (Zack 2026-11-26) ----
-# Lv 400 for every boat costs 50x-14,000x the banked loot (Toolbox getBoatUpgradeCost), so boat levels
-# are not the lever yet. Ranked multipliers still at x1, from Toolbox sailing.ts getBoatArtifactChance.
+# Boat levels: goal is 400 (Zack 2026-12-16), path in model/sailing_review.py (T271). Ranked multipliers still at x1, from Toolbox sailing.ts getBoatArtifactChance.
 # (match text, gain, how to get it, reachable now?)
 ODDS_GOAL = [
     ('Magni Pufferfin', '5x artifact find + 25x sailing loot', 'W7 pet companion (Companion Park: weekly free pull, Pet Crystals or trades; fan source DigitalTQ)', True),
@@ -336,7 +335,7 @@ ODDS_GOAL = [
     ('Purple Chest Slugs', '1.5x per copy', 'Summer event shop item 48, buy when the event is up', False),
     ('Nightmariner', 'up to ~2000x', 'needs Lv 600 boats + Menagerie rank 21 (1.59M Lumi); you are rank 5', False),
 ]
-BOAT_400 = ("Undead Battalion (3x) needs boat Lv 400 plus Research grid 105; Lv 400 costs 50x+ your banked loot. "
+BOAT_400 = ("Lv 400 = 3x treasure, speed and artifact find (Research grid 105). Next boat and path: model/sailing_review.py. "
             "Boat Discount (event shop 55, 30% off boat upgrades) is not owned, buy it when it rotates in.")
 
 

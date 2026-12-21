@@ -3,6 +3,13 @@
 Part of the plan of record: PLAN.md (Project doc, top level of the old Idleon project) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
+Thread 271, 2026-12-21 (A: Zack "Set up what you need then test in the latest save"). Save 20261221T0025, no new pull.
+- FIXED: pushing a new claude/ branch matched zack-pull's path filter and republished the Dec 4 paste (cards.html showed save 20261204T2102 from 18:27 UTC). Pulls and brother runs now fire from main only, and a save older than snapshots/LATEST is refused. Data branch reverted to 20261221T0025. The 16:40 red pull was a double tap (two live requests 2s apart), the first one worked.
+- Review step built and live for Sailing only: model/review.py + brain/review.yaml, calc model/sailing_review.py, "reviewed" / "not reviewed yet" on cards.html and tools/card.py. PLAN 2.1, 2.5, 2.10, 2.15 changed.
+- Library: tools/build_library.py (brain/Library.md, brain/worlds/, claims block on pages with a written guide). Sailing guide written. New tags rebuild guidance.json + library (tag-queue.yml).
+- FOUND, not fixed: cards.html still shows the old Spelunking main goal (brain.py needs() reads priority.json; mainpick only reaches cards96 and the brief). The next review replaces it.
+- NEXT TODO: once Zack has checked the sailing call in game: guides for sigils + death_note, then review the main goal and the 11 parks. Daily scheduled review only after Zack OKs the measured cost.
+
 Thread 270, 2026-12-21 (A: Zack "Do patch or whatever is remaining"). Runs green at start (runner cogs 12-20 22:33, zack-pull 22:30, rescore 22:36). Save 20261220T2226, no pull since.
 - PLAN.md patch: 2.1 rewritten to the T267b/T267c/T269 main-goal rule, Main goal pick row added to the status table; stat engine "Daily pass" line was already in (T268). Zack saved the patched text as top-level PLAN.md in the old Idleon project and deleted claude/PLAN.md (T270b: CLAUDE.md + this file now point there). CLAUDE.md Main goal section matched to mainpick (this commit).
 - Nothing buildable left in the queue: 96 waits on Zack's spec review of the flagged ladders; class_kill_talents is merged into talents (no ladder rows); the 12 no-file keys are creator gaps. Open: Tesseract level gains + Arcanist tachyon rate (no corgan model; needs a source or live data). Crafts lines wait on the first daily run of an ET day after T265.

@@ -47,6 +47,7 @@ def line(a):
     text = text[:1].upper() + text[1:]
     age = ''  # T131: old-save tag once per card header
     goal = '<span class="goal">your goal</span>' if a.get('tier') == 1 and a.get('goal') else ''
+    goal += '<span class="rev">reviewed</span>' if a.get('reviewed') else ''   # T271
     sub = ''  # T200: list lines (Death Note 5 of N, salts, Tome, grouped Global systems) + a folded longer list
     if a.get('items'):
         sub = '<ul class="it">' + ''.join(f'<li{" class=in" if str(x).startswith("  ") else ""}>{E(plain(str(x).strip()))}</li>' for x in a['items']) + '</ul>'
@@ -63,6 +64,12 @@ def oldtag(items):
     return t + (f'<div class="age">some lines are from a save up to {h:.0f}h older than this pull</div>' if h >= 1 else '')
 
 
+def rev_tag(acts):
+    """T271: a card says plainly when its lines are raw optimizer output Claude hasn't decided on yet."""
+    n = sum(1 for a in acts if a.get('reviewed'))
+    return '' if n and n == len(acts) else f'{n} of {len(acts)} reviewed' if n else 'not reviewed yet'
+
+
 def card(nick, c, n):
     acts = c.get('actions') or []
     body = ''.join(line(a) for a in acts) or '<li class="none"><div class="t">Nothing to do before parking.</div></li>'
@@ -72,11 +79,11 @@ def card(nick, c, n):
     park = ''
     if p:
         sw = f", {p['good_until']}" if p.get('good_until') else ''  # spec 50
-        park = f'<div class="park"><b>{E(p["text"])}{E(sw)}</b><div class="why">{E(plain(p.get("why") or ""))}</div></div>'
+        park = f'<div class="park"><b>{E(p["text"])}{E(sw)}</b> <span class="age">{"" if p.get("reviewed") else "not reviewed yet"}</span><div class="why">{E(plain(p.get("why") or ""))}</div></div>'
     else:
         park = '<div class="park none">No park pick in this save.</div>'
     return (f'<section class="card" id="{E(nick)}"><h2><span class="n">{n}</span>{E(nick)}'
-            f'<span class="cnt">{len(acts)} to do</span></h2>{oldtag(acts + ([p] if p else []))}<ol>{body}{before}</ol>{park}</section>')
+            f'<span class="cnt">{len(acts)} to do{", " + rev_tag(acts) if rev_tag(acts) else ""}</span></h2>{oldtag(acts + ([p] if p else []))}<ol>{body}{before}</ol>{park}</section>')
 
 
 def plan_block(b):
@@ -122,7 +129,7 @@ h2 .cnt{margin-left:auto;font-size:12px;color:#aaa;font-weight:normal}
 ol{margin:0;padding-left:20px}li{margin:0 0 8px}.t{font-weight:600}
 .sys{display:inline-block;font-size:11px;font-weight:normal;color:#bbb;background:#2a2a2a;border-radius:4px;padding:0 5px;margin-right:6px}
 .why{color:#aaa;font-size:13px}.age{color:#c96;font-size:12px}.goal{color:#6c6;font-size:12px;margin-left:6px}
-.pre .t{color:#fc6}.park{margin-top:6px;padding:8px;background:#16263a;border-radius:8px}.none{color:#888}
+.rev{color:#9cf;font-size:12px;margin-left:6px}.pre .t{color:#fc6}.park{margin-top:6px;padding:8px;background:#16263a;border-radius:8px}.none{color:#888}
 .it{margin:4px 0;padding-left:18px;font-size:13px;color:#ccc}.it li{margin:0 0 3px}.it .in{margin-left:14px;color:#aaa}summary{color:#9cf;font-size:13px}.gw{margin:6px 0}.gw>summary{font-size:15px;color:#fff;padding:6px 0;cursor:pointer}
 .plan p,.plan ul{margin:4px 0}.src{color:#777;font-size:12px}.sub{color:#aaa;font-size:13px}
 """
@@ -180,6 +187,9 @@ def render(b):
                f'Their lines show older results.</div>' if b.get('failed') else '')
                + (f'<div class="card age"><b>Not on the cards (read error):</b> {E("; ".join(b["adapter_errors"]))}. '
                   f'Those lines are missing this pull, not done.</div>' if b.get('adapter_errors') else '')  # T154 queue 67
+            + (f'<div class="card"><b>Reviewed by Claude: {E(", ".join(b["review"]["systems"]) or "nothing yet")}.</b> '
+               f'<span class="why">The main goal, parks and everything else are raw optimizer picks, not reviewed yet.'
+               + (E(' Finished: ' + '; '.join(b['review_ended']) + '.') if b.get('review_ended') else '') + '</span></div>' if b.get('review') else '')   # T271
             + f'<main>{"".join(parts)}</main></body></html>')
 
 
@@ -189,6 +199,7 @@ def line_text(a, n):
     if sysname and text.startswith(sysname + ':'): text = text[len(sysname) + 1:].strip()
     text = text[:1].upper() + text[1:]
     goal = ' [your goal]' if a.get('tier') == 1 and a.get('goal') else ''
+    goal += ' [reviewed]' if a.get('reviewed') else ''
     why = plain(a.get('why') or '').strip()
     out = [f"{n}. [{sysname}] {plain(text)}{goal}" + (f"\n   why: {why}" if why else '')]
     out += [f"   {'  ' if str(x).startswith('  ') else ''}- {plain(str(x).strip())}" for x in a.get('items') or []]
@@ -201,7 +212,7 @@ def card_text(b, nick):
     c = (b.get('cards') or {}).get(nick)
     if c is None: return f'no card for {nick} on this save'
     acts = c.get('actions') or []
-    L = [f"## {ORDER.index(nick) + 1}. {nick} ({len(acts)} to do)"]
+    L = [f"## {ORDER.index(nick) + 1}. {nick} ({len(acts)} to do{', ' + rev_tag(acts) if rev_tag(acts) else ''})"]
     L += [line_text(a, i) for i, a in enumerate(acts, 1)] or ['Nothing to do before parking.']
     L += [f"Before claiming AFK: {x}" for x in c.get('before_claim') or []]
     p = c.get('park') or {}
