@@ -32,7 +32,7 @@ def goal():
     g['next'] = cave
     g['unlocks'] = cl(b['description'])
     best = SPEL['bestCaveLevels'][nxt] if nxt < len(SPEL['bestCaveLevels']) else 0
-    g['status'] = f"{done} of {len(bosses)} lore bosses beaten. Next: {cave} (boss at depth {b.get('foundAt')}, your best there is {best})"
+    g['status'] = f"{done} of {len(bosses)} lore bosses beaten. Next: {cave} (boss at depth {b.get('foundAt')}, " + ("not entered yet" if best == 0 else f"your best there is {best}") + ")"
     if best == 0:
         g['prereqs'].append({'who': 'Autistomatic', 'do': f"Get into {cave} (not entered yet). How the next cave opens isn't in the data: check in game and tell me"})
     else:

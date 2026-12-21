@@ -421,8 +421,19 @@ def adapt_killroy(latest_utc):
     A non-empty run is not parsed yet (shape unseen on a real save): listed as missing so it is never silently skipped."""
     d = load('killroy')
     if not d: return [], ['killroy']
-    if d.get('results'): return [], ['killroy (run results shape unseen)']
-    return [], []
+    out = []
+    used = {(e['slot'], e['map']) for c in (d.get('this_week') or {}).get('characters', []) for e in c['encounters'] if e.get('used')}
+    groups = {}
+    for r in d.get('results') or []:
+        if r.get('complete') and (r['slot'], r['map']) not in used: groups.setdefault((r['slot'], r['map']), []).append(r)
+    for (slot, mp), rs in groups.items():   # sweep T262: best sim kills per encounter = argmax of corgan's sim, no weights
+        rs.sort(key=lambda r: -(r.get('mean') or {}).get('kills', 0)); b = rs[0]; m = b.get('mean') or {}
+        who = FULL.get(b['name'], b['name']); w = b['mapIdx'] // 50 + 1
+        nxt = f"; next best {FULL.get(rs[1]['name'], rs[1]['name'])} {short(rs[1]['mean']['kills'])}" if len(rs) > 1 else ''
+        out.append(act(who, 'Killroy', f"Killroy: run W{w} {mp} this week ({b['family']} slot)",
+                       f"sim ~{short(m.get('kills', 0))} kills, ~{m.get('skullsPicked', 0):.0f} skulls (best of {len(rs)} eligible{nxt})",
+                       2, 0, 'killroy.json', d['save_utc']))
+    return out, []
 
 
 def _bar():
