@@ -9,6 +9,7 @@
 name: zack-pull
 on:
   push:
+    branches: [main]   # T271: a new work branch matched the path filter and republished the old Dec 4 paste
     paths: ['inbox/zack/**']
   workflow_dispatch:
     inputs:
@@ -78,6 +79,10 @@ jobs:
           b64 = base64.b64encode(gzip.compress(raw)).decode()
           json.dump([{'text': f'GZB64|{len(b64)}|{b64}|END|'}], open('/tmp/pull.json', 'w'))
           ta = j['data']['TimeAway']; ta = json.loads(ta) if isinstance(ta, str) else ta
+          # T271: never replace a newer save with an older one (PLAN 2.13); same save is fine
+          from datetime import datetime as _d, timezone as _z
+          new = _d.fromtimestamp(ta['GlobalTime'], _z.utc).strftime('%Y%m%dT%H%M'); cur = open('snapshots/LATEST').read().strip()
+          assert new >= cur, f'this save ({new} UTC) is older than the one already on the cards ({cur} UTC): nothing changed'
           print('save ok:', len(raw), 'bytes, GlobalTime', ta['GlobalTime'])
           EOF
 

@@ -3,6 +3,7 @@
 name: brother-dashboard
 on:
   push:
+    branches: [main]   # T271, same reason as zack-pull
     paths: ['accounts/brother/inbox/**', 'accounts/brother/site/**', 'accounts/brother/results/corgan/**']   # results = runner finished: re-inject jelly block
   workflow_dispatch:
     inputs:
