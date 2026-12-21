@@ -1,10 +1,10 @@
 # Build queue + Last handoff (moved from PLAN.md section 4, Thread 55, A: Zack "1+2")
 
-Part of the plan of record: claude/PLAN.md (Project doc) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
+Part of the plan of record: PLAN.md (Project doc, top level of the old Idleon project) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
 Thread 270, 2026-12-21 (A: Zack "Do patch or whatever is remaining"). Runs green at start (runner cogs 12-20 22:33, zack-pull 22:30, rescore 22:36). Save 20261220T2226, no pull since.
-- PLAN.md patch: 2.1 rewritten to the T267b/T267c/T269 main-goal rule, Main goal pick row added to the status table; stat engine "Daily pass" line was already in (T268). PLAN.md is a Project doc, so the patched full text is in the Project shared folder idleon/PLAN.md for Zack to save into the old Idleon project. CLAUDE.md Main goal section matched to mainpick (this commit).
+- PLAN.md patch: 2.1 rewritten to the T267b/T267c/T269 main-goal rule, Main goal pick row added to the status table; stat engine "Daily pass" line was already in (T268). Zack saved the patched text as top-level PLAN.md in the old Idleon project and deleted claude/PLAN.md (T270b: CLAUDE.md + this file now point there). CLAUDE.md Main goal section matched to mainpick (this commit).
 - Nothing buildable left in the queue: 96 waits on Zack's spec review of the flagged ladders; class_kill_talents is merged into talents (no ladder rows); the 12 no-file keys are creator gaps. Open: Tesseract level gains + Arcanist tachyon rate (no corgan model; needs a source or live data). Crafts lines wait on the first daily run of an ET day after T265.
 - NEXT TODO: none pre-approved. Zack picks: spec review of queue 96 ladder flags, or a new item to source Tesseract level formulas (Toolbox) so mainpick can rank them.
 

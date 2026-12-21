@@ -1,7 +1,7 @@
 # IdleOn Manager (Zack, profile Autiszemo, 11 characters)
 Lean core. Details live in docs/ and are opened ONLY when a task needs them.
 
-## Plan of record: Project doc claude/PLAN.md
+## Plan of record: Project doc PLAN.md (top level of the old Idleon project; claude/PLAN.md deleted 2026-12-21)
 Read it whole at the start of every thread (it is rules only, ~10 KB), then docs/queue.md (Last handoff first, then the Build queue), and confirm in one line. Locked sections are law and change only on Zack's say-so. PLAN.md + docs/queue.md are the only plan source: if anything else here, in docs/ or in old Project docs (Rebuild-Plan, Optimizer-Map, Optimizer-Inventory) conflicts, they win. At the end of every thread, patch docs/queue.md in place (queue marks + Last handoff); rewrite PLAN.md only when a locked rule changes (Thread 55, A: Zack "1+2").
 
 ## Zack's goals (brain/goals.yaml)
