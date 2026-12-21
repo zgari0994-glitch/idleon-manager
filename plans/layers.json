@@ -3,7 +3,9 @@
  "account_stage": "Late W7",
  "n": 107,
  "creator_gaps": 12,
- "unmatched_action_systems": {},
+ "unmatched_action_systems": {
+  "Anvil": 11
+ },
  "systems": [
   {
    "key": "compass",
@@ -647,31 +649,31 @@
    "steps": [
     {
      "who": "Global",
-     "text": "Death Note: Eamsy Earl (W7 Seaweed Street): Cat, 11 min, 21M kills left",
+     "text": "Death Note: Eamsy Earl (W7 Seaweed Street): Cat, 10 min, 21M kills left",
      "why": "corgan's AFK kill credit, not yet checked against a real claim; 4 have no safe AFK map yet",
      "gain_rank": 0
     },
     {
      "who": "Global",
-     "text": "Death Note: Pufferblob (W7 Puffpuff Overpass): Cat, 2.1h, 231M kills left",
+     "text": "Death Note: Pufferblob (W7 Puffpuff Overpass): Cat, 1.9h, 231M kills left",
      "why": "corgan's AFK kill credit, not yet checked against a real claim; 4 have no safe AFK map yet",
      "gain_rank": 0
     },
     {
      "who": "Global",
-     "text": "Death Note: Trench Fish (W7 Deep End of the Koipond): Cat, 6.1h, 605M kills left",
+     "text": "Death Note: Trench Fish (W7 Deep End of the Koipond): Cat, 5.5h, 605M kills left",
      "why": "corgan's AFK kill credit, not yet checked against a real claim; 4 have no safe AFK map yet",
      "gain_rank": 0
     },
     {
      "who": "Global",
-     "text": "Death Note: Boomy Mine (W7 Minefield): Cat, 8.7h, 906M kills left",
+     "text": "Death Note: Boomy Mine (W7 Minefield): Cat, 7.7h, 906M kills left",
      "why": "corgan's AFK kill credit, not yet checked against a real claim; 4 have no safe AFK map yet",
      "gain_rank": 0
     },
     {
      "who": "Global",
-     "text": "Death Note: Shellslug (W7 Barnacle Curb): Cat, 10h, 909M kills left",
+     "text": "Death Note: Shellslug (W7 Barnacle Curb): Cat, 9.3h, 909M kills left",
      "why": "corgan's AFK kill credit, not yet checked against a real claim; 4 have no safe AFK map yet",
      "gain_rank": 0
     }
@@ -3439,14 +3441,14 @@
     },
     {
      "who": "Tacular",
-     "text": "Put 14 traps on Mousey (40h) for Bubonic Burp 12 -> 13",
-     "why": "needs 888M more, one 40h box of 14 covers it",
+     "text": "Put 17 traps on Mousey (40h) for Bubonic Burp 12 -> 13",
+     "why": "needs 888M more, one 40h box of 17 covers it",
      "gain_rank": 0
     },
     {
      "who": "Tacular",
      "text": "Totle: switch EXP-only traps to critter traps",
-     "why": "trapping 120 is past Royal Traps (48), EXP traps add no critters",
+     "why": "trapping 122 is past Royal Traps (48), EXP traps add no critters",
      "gain_rank": 0
     },
     {
@@ -4830,145 +4832,6 @@
    "consider": []
   },
   {
-   "key": "clam_work",
-   "owners": [
-    "Autisticles"
-   ],
-   "behind": {
-    "rated": false,
-    "stage": null,
-    "account_stage": "Late W7",
-    "stage_gap": null,
-    "score": 0,
-    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
-   },
-   "creators": [
-    {
-     "stage": "Early W7",
-     "label": "Multi-Scalping 23, then Frugality",
-     "note": "Ladder r1 (order my read; no creator first-page order)",
-     "source": "my read (approved ladder)",
-     "date": "2026-11-28",
-     "drivers": [
-      {
-       "name": "Multi-Scalping level",
-       "data": "account.clamWork.upgrades.3.level",
-       "target": 23
-      },
-      {
-       "name": "Frugality level",
-       "data": "account.clamWork.upgrades.4.level"
-      }
-     ]
-    },
-    {
-     "stage": "Mid W7",
-     "label": "Scurge 100 on Reckoning",
-     "note": "Ladder r2: most green pearls into Reckoning, Self Affliction as high as still one-shots, 1 in Cost Dissolving; hold Pearl Infection until about 100 (50 if drop rate is low)",
-     "source": "Pulse 2026-10-16 wL0qRyP7GGU 00:15:53",
-     "date": "2026-10-16",
-     "drivers": [
-      {
-       "name": "Scurge level",
-       "data": "account.clamWork.scurge.level",
-       "target": 100
-      },
-      {
-       "name": "Reckoning level",
-       "data": "account.clamWork.scurge.upgrades.0.level"
-      }
-     ]
-    },
-    {
-     "stage": "Late W7",
-     "label": "Even Better, most currency into it",
-     "note": "Ladder r2: Reckoning + Even Better together once Even Better opens (Scurge 50)",
-     "source": "Pulse 2026-10-19 DiimMepKdIs 00:13:37",
-     "date": "2026-10-19",
-     "drivers": [
-      {
-       "name": "Even Better unlocked",
-       "data": "account.clamWork.scurge.upgrades.4.unlocked",
-       "target": true
-      },
-      {
-       "name": "Even Better level",
-       "data": "account.clamWork.scurge.upgrades.4.level"
-      }
-     ]
-    },
-    {
-     "stage": "Late W7",
-     "label": "Worker class 9 (Menagerie boost), then 10",
-     "note": "Ladder r3; 11-12 slower, 12 is the hidden top (Pulse 2026-10-19 DiimMepKdIs 00:12:49)",
-     "source": "Pulse 2026-11-12 6sAjlzBW2sk 00:18:38",
-     "date": "2026-11-12",
-     "drivers": [
-      {
-       "name": "Worker class",
-       "data": "account.clamWork.workerClass",
-       "target": 9
-      }
-     ]
-    }
-   ],
-   "creator_gap": false,
-   "data": [
-    {
-     "driver": "Multi-Scalping level",
-     "now": 0,
-     "target": 23,
-     "note": null
-    },
-    {
-     "driver": "Frugality level",
-     "now": 0,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Scurge level",
-     "now": 0,
-     "target": 100,
-     "note": null
-    },
-    {
-     "driver": "Reckoning level",
-     "now": 0,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Even Better unlocked",
-     "now": false,
-     "target": true,
-     "note": null
-    },
-    {
-     "driver": "Even Better level",
-     "now": 0,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Worker class",
-     "now": 4,
-     "target": 9,
-     "note": null
-    }
-   ],
-   "steps": [
-    {
-     "who": "Global",
-     "text": "Clamworks: buy Pearl Value (5.2)",
-     "why": "corgan rank on Tastic (best pearls/hr): Pearl Value +100% pearls/kill; 9 pearls owned",
-     "gain_rank": 0
-    }
-   ],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
    "key": "cog_board",
    "owners": [
     "Autistastic"
@@ -5078,13 +4941,13 @@
     {
      "who": "Bish",
      "text": "God Rank: make offering 1 for rank 7, 4.71B points a try at 1%",
-     "why": "a sure rank costs 471B; you have 55.9B above corgan's spiral reserve (393B kept); rank up = +3.3% class factor",
+     "why": "a sure rank costs 471B; you have 56B above corgan's spiral reserve (393B kept); rank up = +3.3% class factor",
      "gain_rank": 0
     },
     {
      "who": "Bish",
      "text": "Coral Kid: buy Class EXP 5 -> 6",
-     "why": "+3.2% claim; costs 580M points, you have 55.9B above the spiral reserve",
+     "why": "+3.2% claim; costs 580M points, you have 56B above the spiral reserve",
      "gain_rank": 0
     }
    ],
@@ -5803,7 +5666,7 @@
     {
      "who": "Global",
      "text": "Jelly: save for Another Unlock (56B bloodcells)",
-     "why": "corgan step 1; 6.69B free now, ~5.7 days of his projected wait; boss 21 clear ~7 days out",
+     "why": "corgan step 1; 7.48B free now, ~3.6 days of his projected wait; boss 22 clear ~22 days out",
      "gain_rank": 1
     }
    ],
@@ -5934,13 +5797,13 @@
     {
      "who": "Cat",
      "text": "Killroy: run W3 Thermonuclear Climb this week (Mage slot)",
-     "why": "sim ~1.39K kills, ~69 skulls (best of 3 eligible; next best Naut 769)",
+     "why": "sim ~1.38K kills, ~56 skulls (best of 3 eligible; next best Naut 780)",
      "gain_rank": 0
     },
     {
      "who": "Tacular",
      "text": "Killroy: run W1 The Base Of The Bark this week (Archer slot)",
-     "why": "sim ~1.35K kills, ~65 skulls (best of 2 eligible; next best Ticles 213)",
+     "why": "sim ~1.46K kills, ~61 skulls (best of 2 eligible; next best Ticles 525)",
      "gain_rank": 0
     }
    ],
@@ -7068,8 +6931,8 @@
    "steps": [
     {
      "who": "Ticles",
-     "text": "Minehead: buy Base Damage II to 30, Golden Tiles to 2, Big Hit Combos to 4, Base Damage I to 59",
-     "why": "corgan path: avg damage 25.7K -> 41.9K vs Clownhead 154K HP, win 0.0% -> 0.0%; uses 15K of 15.5K",
+     "text": "Minehead: buy Base Damage II to 22, Golden Tiles to 2, Big Hit Combos to 2",
+     "why": "corgan path: avg damage 28.9K -> 37.1K vs Clownhead 154K HP, win 0.0% -> 0.0%; uses 5.23K of 5.24K",
      "gain_rank": 0
     }
    ],
@@ -7454,8 +7317,14 @@
    "steps": [
     {
      "who": "Totle",
-     "text": "Research: move 16 shapes/lenses",
-     "why": "corgan +45.0% research exp/hr; level 55, 2.7M -> 3.92M exp/hr; next level in ~13.6h",
+     "text": "Research: spend 1 grid points (1 steps)",
+     "why": "corgan grid order; level 55, 2.7M -> 3.92M exp/hr",
+     "gain_rank": 0
+    },
+    {
+     "who": "Totle",
+     "text": "Research: move 17 shapes/lenses",
+     "why": "corgan +45.0% research exp/hr; level 55, 2.7M -> 3.92M exp/hr; next level in ~9.4h",
      "gain_rank": 1
     }
    ],
@@ -7488,25 +7357,25 @@
     {
      "who": "Tastic",
      "text": "Royal Guardian: 3h later: collect, change 23 outposts",
-     "why": "about 11.2M currency over 24h",
+     "why": "about 16.1M currency over 24h",
      "gain_rank": 0
     },
     {
      "who": "Tastic",
-     "text": "Royal Guardian: 12h later: collect, change 25 outposts",
-     "why": "about 11.2M currency over 24h",
+     "text": "Royal Guardian: 12h later: collect, change 34 outposts",
+     "why": "about 16.1M currency over 24h",
      "gain_rank": 0
     },
     {
      "who": "Tastic",
      "text": "Royal Guardian: 24h later: collect",
-     "why": "about 11.2M currency over 24h",
+     "why": "about 16.1M currency over 24h",
      "gain_rank": 0
     },
     {
      "who": "Tastic",
      "text": "Royal Guardian: Level-up points: put them in Expanded Barracks at every outpost (most collection per point)",
-     "why": "about 11.2M currency over 24h",
+     "why": "about 16.1M currency over 24h",
      "gain_rank": 0
     }
    ],
@@ -7514,7 +7383,7 @@
     {
      "who": "Tastic",
      "text": "Royal Guardian: Now: set the layout (list below)",
-     "why": "about 11.2M currency over 24h",
+     "why": "about 16.1M currency over 24h",
      "gain_rank": 0
     }
    ],
@@ -7655,13 +7524,13 @@
     {
      "who": "Ticles",
      "text": "Sailing: re-send the fleet (corgan's boat/captain/island plan, 20 captain swaps)",
-     "why": "artifact finds x4.2, treasure 473M -> 1.8B/hr, all to island 16",
+     "why": "artifact finds x4.2, treasure 299M -> 1.13B/hr, all to island 16",
      "gain_rank": 1
     },
     {
      "who": "Ticles",
-     "text": "Sailing: buy 4 boat upgrades (cheapest first)",
-     "why": "all affordable now across 4 currencies; loot = more treasure, speed = more trips",
+     "text": "Sailing: buy 6 boat upgrades (cheapest first)",
+     "why": "all affordable now across 5 currencies (56.1B gold bars); loot = more treasure, speed = more trips",
      "gain_rank": 2
     }
    ],
@@ -7802,7 +7671,7 @@
     {
      "who": "Tastic",
      "text": "Spelunking: dive W7 Bizarrio",
-     "why": "sim avg depth 63 from 1 (record 1), 62 new depths, ~1.97e+25 amber; next: Pebble Cove 40 new depths; stamina full, regen is wasted; stamina refills in ~45h",
+     "why": "sim avg depth 66 from 1 (record 1), 65 new depths, ~2.49e+25 amber; next: Pebble Cove 43 new depths; stamina full, regen is wasted; stamina refills in ~45h",
      "gain_rank": 0
     }
    ],
@@ -8857,136 +8726,6 @@
    "consider": []
   },
   {
-   "key": "worship",
-   "owners": [
-    "Autistabish"
-   ],
-   "behind": {
-    "rated": false,
-    "stage": null,
-    "account_stage": "Late W7",
-    "stage_gap": null,
-    "score": 0,
-    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
-   },
-   "creators": [
-    {
-     "stage": "Mid W6",
-     "label": "Breezy Battle wave 14 (souls start dropping there), Nocturne Breezy setup",
-     "note": "Ladder r1; totem 7 = Breezy is my read",
-     "source": "Griffy + Nocturne",
-     "date": "2026-10-28",
-     "drivers": [
-      {
-       "name": "Breezy Battle best wave (totem 7, my read)",
-       "data": "account.totems.6.maxWave",
-       "target": 14
-      },
-      {
-       "name": "Puffpuff Overpass totem best wave",
-       "data": "account.totems.7.maxWave"
-      }
-     ]
-    },
-    {
-     "stage": "Late W6",
-     "label": "Citric Conflict: push as far as the setup allows; wave 28 finish line = my read",
-     "note": "Ladder r2",
-     "source": "Nocturne",
-     "date": "2026-11-28",
-     "drivers": [
-      {
-       "name": "Citric Conflict best wave",
-       "data": "account.totems[name=Tower_Defence_6].maxWave",
-       "target": 28
-      }
-     ]
-    },
-    {
-     "stage": "Late W6",
-     "label": "Goblin Gorefest wave 10 (Big Brain Time), 25 (Skilled Dimwit), 81 (Shiny Snitch)",
-     "note": "Ladder r3; 10 and 25 fan source, verify in game",
-     "source": "Griffy",
-     "date": "2026-11-07",
-     "drivers": [
-      {
-       "name": "Goblin Gorefest best wave",
-       "data": "account.totems[name=Goblin_Gorefest].maxWave",
-       "target": 81
-      }
-     ]
-    },
-    {
-     "stage": "Late W7",
-     "label": "Worship 500+ on the characters Equinox/Menagerie need",
-     "note": "Ladder r4, my read",
-     "source": "my_read",
-     "date": "2026-11-27",
-     "drivers": [
-      {
-       "name": "Bish Worship level",
-       "data": "characters.4.skillsInfo.worship.level",
-       "target": 500
-      },
-      {
-       "name": "Tacular Worship level",
-       "data": "characters.5.skillsInfo.worship.level",
-       "target": 500
-      }
-     ]
-    }
-   ],
-   "creator_gap": false,
-   "data": [
-    {
-     "driver": "Breezy Battle best wave (totem 7, my read)",
-     "now": 110,
-     "target": 14,
-     "note": null
-    },
-    {
-     "driver": "Puffpuff Overpass totem best wave",
-     "now": 100,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Citric Conflict best wave",
-     "now": 140,
-     "target": 28,
-     "note": null
-    },
-    {
-     "driver": "Goblin Gorefest best wave",
-     "now": 190,
-     "target": 81,
-     "note": null
-    },
-    {
-     "driver": "Bish Worship level",
-     "now": 166,
-     "target": 500,
-     "note": null
-    },
-    {
-     "driver": "Tacular Worship level",
-     "now": 133,
-     "target": 500,
-     "note": null
-    }
-   ],
-   "steps": [
-    {
-     "who": "Bish",
-     "text": "Worship: run corgan's 'Tower refinement: wall:5:4' plan on Glublin - Forest Outskirts",
-     "why": "souls 2.71M -> 2.97M/hr (+10%), best wave 197.5",
-     "gain_rank": 0
-    }
-   ],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
    "key": "zenith_market",
    "owners": [
     "Autisticles"
@@ -9987,6 +9726,138 @@
      "driver": "Bloodbone cards",
      "now": 66110,
      "target": 226936,
+     "note": null
+    }
+   ],
+   "steps": [],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
+   "key": "clam_work",
+   "owners": [
+    "Autisticles"
+   ],
+   "behind": {
+    "rated": false,
+    "stage": null,
+    "account_stage": "Late W7",
+    "stage_gap": null,
+    "score": 0,
+    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
+   },
+   "creators": [
+    {
+     "stage": "Early W7",
+     "label": "Multi-Scalping 23, then Frugality",
+     "note": "Ladder r1 (order my read; no creator first-page order)",
+     "source": "my read (approved ladder)",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Multi-Scalping level",
+       "data": "account.clamWork.upgrades.3.level",
+       "target": 23
+      },
+      {
+       "name": "Frugality level",
+       "data": "account.clamWork.upgrades.4.level"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Scurge 100 on Reckoning",
+     "note": "Ladder r2: most green pearls into Reckoning, Self Affliction as high as still one-shots, 1 in Cost Dissolving; hold Pearl Infection until about 100 (50 if drop rate is low)",
+     "source": "Pulse 2026-10-16 wL0qRyP7GGU 00:15:53",
+     "date": "2026-10-16",
+     "drivers": [
+      {
+       "name": "Scurge level",
+       "data": "account.clamWork.scurge.level",
+       "target": 100
+      },
+      {
+       "name": "Reckoning level",
+       "data": "account.clamWork.scurge.upgrades.0.level"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Even Better, most currency into it",
+     "note": "Ladder r2: Reckoning + Even Better together once Even Better opens (Scurge 50)",
+     "source": "Pulse 2026-10-19 DiimMepKdIs 00:13:37",
+     "date": "2026-10-19",
+     "drivers": [
+      {
+       "name": "Even Better unlocked",
+       "data": "account.clamWork.scurge.upgrades.4.unlocked",
+       "target": true
+      },
+      {
+       "name": "Even Better level",
+       "data": "account.clamWork.scurge.upgrades.4.level"
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Worker class 9 (Menagerie boost), then 10",
+     "note": "Ladder r3; 11-12 slower, 12 is the hidden top (Pulse 2026-10-19 DiimMepKdIs 00:12:49)",
+     "source": "Pulse 2026-11-12 6sAjlzBW2sk 00:18:38",
+     "date": "2026-11-12",
+     "drivers": [
+      {
+       "name": "Worker class",
+       "data": "account.clamWork.workerClass",
+       "target": 9
+      }
+     ]
+    }
+   ],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Multi-Scalping level",
+     "now": 0,
+     "target": 23,
+     "note": null
+    },
+    {
+     "driver": "Frugality level",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Scurge level",
+     "now": 0,
+     "target": 100,
+     "note": null
+    },
+    {
+     "driver": "Reckoning level",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Even Better unlocked",
+     "now": false,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Even Better level",
+     "now": 0,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Worker class",
+     "now": 4,
+     "target": 9,
      "note": null
     }
    ],
@@ -13610,6 +13481,129 @@
      "driver": "Bish AFK map",
      "now": 321,
      "target": null,
+     "note": null
+    }
+   ],
+   "steps": [],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
+   "key": "worship",
+   "owners": [
+    "Autistabish"
+   ],
+   "behind": {
+    "rated": false,
+    "stage": null,
+    "account_stage": "Late W7",
+    "stage_gap": null,
+    "score": 0,
+    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
+   },
+   "creators": [
+    {
+     "stage": "Mid W6",
+     "label": "Breezy Battle wave 14 (souls start dropping there), Nocturne Breezy setup",
+     "note": "Ladder r1; totem 7 = Breezy is my read",
+     "source": "Griffy + Nocturne",
+     "date": "2026-10-28",
+     "drivers": [
+      {
+       "name": "Breezy Battle best wave (totem 7, my read)",
+       "data": "account.totems.6.maxWave",
+       "target": 14
+      },
+      {
+       "name": "Puffpuff Overpass totem best wave",
+       "data": "account.totems.7.maxWave"
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Citric Conflict: push as far as the setup allows; wave 28 finish line = my read",
+     "note": "Ladder r2",
+     "source": "Nocturne",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Citric Conflict best wave",
+       "data": "account.totems[name=Tower_Defence_6].maxWave",
+       "target": 28
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Goblin Gorefest wave 10 (Big Brain Time), 25 (Skilled Dimwit), 81 (Shiny Snitch)",
+     "note": "Ladder r3; 10 and 25 fan source, verify in game",
+     "source": "Griffy",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Goblin Gorefest best wave",
+       "data": "account.totems[name=Goblin_Gorefest].maxWave",
+       "target": 81
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Worship 500+ on the characters Equinox/Menagerie need",
+     "note": "Ladder r4, my read",
+     "source": "my_read",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Bish Worship level",
+       "data": "characters.4.skillsInfo.worship.level",
+       "target": 500
+      },
+      {
+       "name": "Tacular Worship level",
+       "data": "characters.5.skillsInfo.worship.level",
+       "target": 500
+      }
+     ]
+    }
+   ],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Breezy Battle best wave (totem 7, my read)",
+     "now": 110,
+     "target": 14,
+     "note": null
+    },
+    {
+     "driver": "Puffpuff Overpass totem best wave",
+     "now": 100,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Citric Conflict best wave",
+     "now": 140,
+     "target": 28,
+     "note": null
+    },
+    {
+     "driver": "Goblin Gorefest best wave",
+     "now": 190,
+     "target": 81,
+     "note": null
+    },
+    {
+     "driver": "Bish Worship level",
+     "now": 166,
+     "target": 500,
+     "note": null
+    },
+    {
+     "driver": "Tacular Worship level",
+     "now": 133,
+     "target": 500,
      "note": null
     }
    ],
