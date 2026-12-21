@@ -57,3 +57,19 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T264 queue 96 stages block. Stage tag per row = my read (no creator names storage stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: 47/50 chests unlocked (locked: Holiday, Valenslime, Buried Treasure), 545 storage slots; Inventory Bag D missing on Naut (94 slots) and Tachio (92); Loot Luggage only on Tastic (97 slots); Rucksack of Riches missing only on Tacular (95)
+# The save's bag entry has 'acquired' only when owned, so a missing bag reads as DataMissing; missing bags are tracked by that character's inventory slot count instead
+# FLAGS for spec review (ladder not changed): objective stale (46/50, 539 slots -> 47/50, 545); r2 Loot Luggage missing on 10 of 11 (GOAL task says buy from vendor); GOAL gap "which 4 chests are locked" now answerable (3 locked, named above)
+stages:
+  - {stage: "Late W6", label: "Inventory Bag D on every character missing it (Baba Yaga)", note: "Ladder r1", source: "AutoReview", date: "2026-11-28",
+     drivers: [{name: "Naut inventory slots", data: "characters[name=Autistronaut].inventorySlots"}, {name: "Tachio inventory slots", data: "characters[name=Autistachio].inventorySlots"}, {name: "Tastic Bag D", data: "characters[name=Autistastic].invBagsUsed[displayName=Inventory_Bag_D].acquired", target: true}]}
+  - {stage: "Late W6", label: "Vendor bags: Loot Luggage + Rucksack of Riches where missing", note: "Ladder r2", source: "AutoReview", date: "2026-11-28",
+     drivers: [{name: "Tastic Loot Luggage", data: "characters[name=Autistastic].invBagsUsed[displayName=Loot_Luggage].acquired", target: true}, {name: "Tacular inventory slots", data: "characters[name=Autistacular].inventorySlots"}, {name: "Zemo inventory slots", data: "characters[name=Autiszemo].inventorySlots"}]}
+  - {stage: "Early W7", label: "Storage chests 46 -> 50", note: "Ladder r3", source: "Toolbox", date: "2026-11-28",
+     drivers: [{name: "Storage slots", data: "account.storage.slots.breakdown.totalValue"}, {name: "Holiday Chest", data: "account.storage.storageChests[displayName=Holiday_Chest].unlocked", target: true}, {name: "Valenslime Chest", data: "account.storage.storageChests[displayName=Valenslime_Chest].unlocked", target: true}, {name: "Buried Treasure Chest", data: "account.storage.storageChests[displayName=Buried_Treasure_Chest].unlocked", target: true}]}
+```
+<!-- STAGES:END -->
