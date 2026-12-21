@@ -1,9 +1,11 @@
 """Queue 93 (A: Zack 2026-12-19 "add their checks to ours"): ready-to-claim checks, our own code on model/data.py.
 Idea source: sharkebu/idleon-advisor (GPL-3.0), ideas only, no code copied. Missing field = DataMissing -> listed missing.
-Built so far: (b) boosted dungeon runs (Global, W2 Dungeons) + open Equinox dungeon dreams (Global, W3 Equinox), (d) Boron particle uses (Global, W2 Alchemy), (e) 20+ h unclaimed AFK (character card),
+Built: (a) gear crafts (character card, from the runner's daily stat-engine pass results/corgan/crafts.json, A: Zack 2026-12-21 "Daily pass"), (b) boosted dungeon runs (Global, W2 Dungeons) + open Equinox dungeon dreams (Global, W3 Equinox), (d) Boron particle uses (Global, W2 Alchemy), (e) 20+ h unclaimed AFK (character card),
 (f) unused Gilded Stamps (Global, W1 Stamps), (c) statue Onyx/Zenith stacks (character card, biggest holder), (g) Tome pace (tome_pace, on the Tome line in brain_spec.tome).
-TODO in queue 93: (a) crafts."""
+Queue 93 done (T265)."""
+import json
 import re
+from pathlib import Path
 
 import data as Dm
 
@@ -62,7 +64,57 @@ def build(act, full):
     try:                                               # (c) statue tier stacks (Toolbox getStatuesReadyToUpgrade)
         out += _statue_stacks(D, act, full, save_utc)
     except (Dm.DataMissing, IndexError, TypeError) as e: missing.append(f"ready statues: {e}")
+    try:                                               # (a) gear crafts: runner's daily stat-engine pass
+        a, m = _crafts(act, full, save_s); out += a; missing += m
+    except (KeyError, IndexError, TypeError, ValueError) as e: missing.append(f"ready crafts: {e}")
     return out, missing
+
+
+CRAFTS = Path(__file__).resolve().parent.parent / 'results' / 'corgan' / 'crafts.json'
+CRAFT_MIN = 5.0                                           # my read: under +5% on the best stat a craft line is noise
+STAT = {'credited-kills-per-hour': 'kills/hr', 'damage': 'damage', 'drop-rate': 'drop rate', 'class-exp-per-hour': 'class EXP/hr',
+        'coin-multi': 'coins', 'fighting-afk': 'AFK gains', 'skill-efficiency': 'efficiency', 'skill-exp': 'skill EXP'}
+
+
+def _stat(g):
+    return (g['skill'] + ' ' if g.get('skill') else '') + STAT.get(g['stat'], g['stat'])
+
+
+def _crafts(act, full, save_s):
+    """One line per character: the best gear craft makeable now (runner run-crafts.mjs: craftable-now Equip recipes,
+    each put alone into each slot it fits, scored by the stat engine; base stats, no upgrades). Biggest gain first."""
+    if not CRAFTS.exists(): return [], ["ready crafts: results/corgan/crafts.json not written yet (runner's daily crafts pass)"]
+    from datetime import datetime, timezone
+    r = json.load(open(CRAFTS))
+    rs = datetime.fromisoformat(r['save_utc'].replace('Z', '+00:00')).timestamp() if r.get('save_utc') else None
+    stale = f" (crafts from save {r['snapshot']}, {(save_s - rs) / 3600:.0f}h older than latest)" if rs and save_s - rs > 3600 else ''
+    out, picks = [], []
+    for c in r['characters']:
+        rows = [x for x in c['crafts'] if x['gains'] and x['gains'][0]['gain_pct'] >= CRAFT_MIN]
+        if not rows: continue
+        rows.sort(key=lambda x: -x['gains'][0]['gain_pct'])       # biggest gain wins; any stat it drops is named
+        picks.append((c, rows))
+    seen = {}
+    for c, rows in picks: seen[rows[0]['raw']] = seen.get(rows[0]['raw'], 0) + 1
+    for c, rows in picks:
+        x = rows[0]; g = x['gains'][0]
+        was = x['replaces_name'].replace('|', ' ')
+        was = 'empty slot' if was in ('Blank', '') else 'your ' + was
+        mats = ', '.join(f"{m['need']:,} {m['name']}" for m in x['materials'])
+        why = (f"{_stat(g)} +{g['gain_pct']:.1f}% over {was}"
+               + ''.join(f", {_stat(o)} +{o['gain_pct']:.1f}%" for o in x['gains'][1:3]))
+        if x['losses']:
+            why += '; trade: ' + ', '.join(f"{_stat(o)} {o['gain_pct']:.1f}%" for o in x['losses'][:2])
+        why += f"; needs {mats}"
+        if x['eats_worn']:
+            why += '; a material is gear worn on your account: unequip it first'
+        if seen[x['raw']] > x['n_possible']:
+            why += f"; {seen[x['raw']]} characters want it, materials make {x['n_possible']}"
+        if len(rows) > 1:
+            why += f"; {len(rows) - 1} more craft{'s' if len(rows) > 2 else ''} over +{CRAFT_MIN:.0f}% for this character"
+        out.append(act(full.get(c['name'], c['name']), 'Anvil', f"Craft {x['item']} (Anvil)", why + stale + ' (base stats, my read on the trade)',
+                       2, 0, 'ready.py', r.get('save_utc')))
+    return out, []
 
 
 STACK = {1: (20000, 'Onyx'), 2: (1_000_000, 'Zenith')}   # Toolbox statues.ts: drop EXACTLY this stack at the Statue Man (W1 town)
