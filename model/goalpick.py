@@ -44,7 +44,27 @@ def target(section):
     return (f"{section} {n.get('cur')} -> {n.get('goal')}", False)
 
 
+GOAL_NAME = {'spelunking': 'Spelunking', 'sigils': 'Sigils', 'tesseract': 'The Tesseract'}
+
+
+def _mainpick():
+    """model/mainpick.json (queue 105, T269): biggest measured push that takes real time (T267b/T267c). None if no pick."""
+    try: o = json.loads((ROOT / 'model' / 'mainpick.json').read_text())
+    except Exception: return None
+    return o if o.get('pick') else None
+
+
 def status(st=None):
+    mp = _mainpick()
+    if mp:
+        import mainpick as M
+        p = mp['pick']; sysk = p['system']
+        tgt, hit = (target('Spelunking') if sysk == 'spelunking' else (M.text(p), False))
+        if sysk == 'spelunking': tgt = f"{tgt}. Gain: {p.get('gain') or M.text(p)}"
+        return {'goal': GOAL_NAME.get(sysk, sysk.replace('_', ' ').title()), 'target': tgt, 'hit': hit, 'score': p.get('gain_pct') or 0,
+                'owners': [], 'basis': 'measured gain, biggest push that takes real time (my read on cross-stat compare)',
+                'why': f"{M.text(p)}; upgrade results from save {mp.get('upgrades_snapshot')}", 'prompt': None, 'pick': p,
+                'runners_up': [M.text(m) for m in (mp.get('top') or [])[1:4]], 'todos': mp.get('todos') or []}
     st = st or _state()
     needs = _needs()
     g = needs[0]['section'] if needs else st['goal']   # top need every pull
@@ -53,7 +73,8 @@ def status(st=None):
     top = needs[0] if needs else None
     out = {'goal': g, 'target': tgt, 'hit': hit, 'score': gn['score'] if gn else 0, 'owners': gn['owners'] if gn else [],
            'why': gn['why'] if gn else 'not in the needs list anymore', 'prompt': None,
-           'runners_up': [f"{x['section']} {x['score']}" for x in needs[:4] if x['section'] != g][:3]}
+           'runners_up': [f"{x['section']} {x['score']}" for x in needs[:4] if x['section'] != g][:3],
+           'basis': 'old pick: scorer top need, gains not measured yet', 'todos': []}
     return out
 
 

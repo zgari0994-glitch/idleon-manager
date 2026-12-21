@@ -81,7 +81,17 @@ def build():
                                'why': f"{title(s['key'])}, {gap_words(s['behind'])}" + (f": {short}" if short else ''),
                                'page': f"systems/{s['key']}.html"})
     cards[BOSS_OWNER] += boss_lines()
-    out = {'snapshot': L['snapshot'], 'account_stage': L['account_stage'], 'cards': []}
+    goal = None
+    try:   # queue 105 (T269): main goal from goalpick (mainpick when measured) + quick buys as Global to-dos (T267c)
+        import goalpick as GP, mainpick as M
+        gs = GP.status(); goal = {'goal': gs['goal'], 'target': gs['target'], 'basis': gs.get('basis')}
+        for i, m in enumerate(gs.get('todos') or []):
+            g = f"+{m['gain_pct']:g}% {m['stat']} on {m['char']}" if m.get('gain_pct') else (m.get('gain') or 'gain not measured')
+            cards['Global'].append({'system': 'todo', 'sys_rank': -1, 'gain_i': i, 'text': f"To-do: {title(m['system'])}: {m['action']}",
+                                    'why': f"quick buy, doable now: {g}", 'page': None})
+    except Exception as e:
+        print('main goal / to-dos skipped:', e)
+    out = {'snapshot': L['snapshot'], 'account_stage': L['account_stage'], 'main_goal': goal, 'cards': []}
     for n in ORDER:
         lines = sorted(cards[n], key=lambda x: (x['sys_rank'], x['gain_i']))
         p = (B['cards'].get(n) or {}).get('park') or {}
@@ -133,11 +143,14 @@ def write_html(o):
     nav = ' · '.join(f'<a href="#{c["who"]}">{c["who"]}</a>' for c in o['cards'])
     (ROOT / 'plans' / 'cards96.html').write_text(
         f'<!doctype html><meta name=viewport content="width=device-width"><title>Cards</title><style>{CSS}</style><body>'
-        f'<p>Save {E(o["snapshot"])} · account stage {E(o["account_stage"])} · <a href="readynow.html">Ready now</a> · <a href="systems/index.html">All systems</a></p><p>{nav}</p>{"".join(secs)}')
+        f'<p>Save {E(o["snapshot"])} · account stage {E(o["account_stage"])} · <a href="readynow.html">Ready now</a> · <a href="systems/index.html">All systems</a></p>'
+        + (f'<p><b>Main goal: {E(o["main_goal"]["goal"])}</b>: {E(o["main_goal"]["target"])} <span class="m">({E(o["main_goal"]["basis"])})</span></p>' if o.get('main_goal') else '')
+        + f'<p>{nav}</p>{"".join(secs)}')
 
 
 def write_md(o):
     L = [f'# Cards (queue 96), save {o["snapshot"]}, account stage {o["account_stage"]}']
+    if o.get('main_goal'): L.append(f'Main goal: {o["main_goal"]["goal"]}: {o["main_goal"]["target"]} ({o["main_goal"]["basis"]})')
     for c in o['cards']:
         L.append(f'\n## {c["who"]}')
         gs = groups(c['lines'])

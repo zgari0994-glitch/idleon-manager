@@ -79,8 +79,11 @@ def brief(save, age_h, gcard, cards):
     try:
         import goalpick as GP
         s = GP.status()
-        L += [f"Main goal: {s['goal']}: {_short(s['target'], 140)} (score {s['score']}, my read: scorer top need)",
-              f"Next needs: {', '.join(s['runners_up']) or 'none'}"]
+        L += [f"Main goal: {s['goal']}: {_short(s['target'], 140)} ({s.get('basis', 'my read: scorer top need')})",
+              f"Next: {'; '.join(_short(x, 90) for x in s['runners_up']) or 'none'}"]
+        if s.get('todos'):   # T267c: quick buys are to-dos, never the main goal
+            import mainpick as M
+            L.append('To-dos (quick buys): ' + '; '.join(_short(M.text(m), 90) for m in s['todos'][:5]))
     except Exception as e:
         L.append(f"Main goal: read failed ({e})")
     try:

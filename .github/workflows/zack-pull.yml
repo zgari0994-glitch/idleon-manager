@@ -91,6 +91,8 @@ jobs:
           for s in model/ledger.py model/growth.py model/coins.py model/buffs.py model/mechanics.py rinse/rinse.py model/plan.py model/acquire.py; do
             python3 "$s" > /tmp/step.log 2>&1 && tail -1 /tmp/step.log | sed "s|^|[$s] |" || { echo "::warning::$s failed"; tail -5 /tmp/step.log; }
           done
+          # queue 105 (T269): main goal by measured gain + quick-buy to-dos (model/mainpick.json); non-fatal, goalpick falls back to the old need
+          (cd model && python3 mainpick.py > /dev/null) || echo "::warning::mainpick failed, old goal pick used"
           # state for "2 pulls in a row" rules: goal switch, AFK keep?/pins (Zack 2026-11-27)
           (cd "$AR" && PYTHONPATH=".:$REPO/model" python3 -c "import goalpick as G, afk as A; G.record(G.D.stamp); A.record(); import goals as GG; GG.record()") || echo "::warning::state record failed"
           (cd "$AR" && PYTHONPATH=".:$REPO/model" python3 "$REPO/model/cards2.py") || { echo "::error::cards2 failed"; exit 1; }
