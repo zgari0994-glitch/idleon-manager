@@ -27,6 +27,10 @@ ROOT = Path(__file__).resolve().parent.parent
 RES, PLANS = ROOT / 'results' / 'corgan', ROOT / 'plans'
 NICK = {v: k for k, v in _FULL.items()}
 # Why a system is skipped for parks (shown so the skip is visible). Missing key = "no AFK adapter yet".
+# Systems pushed by AFK time itself, on any map, for some characters (so the map goes to the next system and the
+# park says it banks this too). Grimoire (A: Zack T266): Charred Bones drop from AFK hours on the two Death Bringers,
+# Zemo and Topher; all go to Zemo, and each one used = 1h of AFK bones.
+AFK_ANY = {'grimoire': ({'Zemo', 'Topher'}, 'AFK hours drop Charred Bones, all go to Zemo')}
 NOT_AFK = {'compass': 'dust only drops in active Tempest Form (idleon.wiki)'}
 
 
@@ -108,8 +112,10 @@ def build():
         nick = NICK.get(ch['name'], ch['name'])
         card = B['cards'].get(nick)
         if card is None: continue
-        skipped, park = [], None
+        skipped, park, also = [], None, []
         for s in ranked:
+            if s['key'] in AFK_ANY and nick in AFK_ANY[s['key']][0]:
+                also.append(f"AFK time on any map also pushes {s['key']} (#{s['_rank']} most behind): {AFK_ANY[s['key']][1]}"); continue
             fn = ADAPTERS.get(s['key'])
             if not fn: skipped.append(s['key']); continue
             r = fn(ch, dn, taken)
@@ -123,6 +129,7 @@ def build():
         if park is None:
             old = card.get('park') or {}
             park = dict(old, why=(old.get('why', '') + '; nothing on the most-behind list moves from AFK, chain park kept').lstrip('; '))
+        if also: park['why'] += ' ' + '; '.join(also) + '.'
         if skipped:
             sk = ', '.join(f"{k.replace('_', ' ')} ({NOT_AFK[k]})" if k in NOT_AFK else k.replace('_', ' ') for k in skipped[:4])
             park['why'] += f" Further behind but not pushed from AFK: {sk}" + (f" +{len(skipped) - 4} more" if len(skipped) > 4 else '') + '.'
