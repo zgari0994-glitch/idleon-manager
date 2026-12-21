@@ -1,8 +1,8 @@
 """Queue 93 (A: Zack 2026-12-19 "add their checks to ours"): ready-to-claim checks, our own code on model/data.py.
 Idea source: sharkebu/idleon-advisor (GPL-3.0), ideas only, no code copied. Missing field = DataMissing -> listed missing.
 Built so far: (b) boosted dungeon runs (Global, W2 Dungeons) + open Equinox dungeon dreams (Global, W3 Equinox), (d) Boron particle uses (Global, W2 Alchemy), (e) 20+ h unclaimed AFK (character card),
-(f) unused Gilded Stamps (Global, W1 Stamps).
-TODO in queue 93: (a) crafts, (c) statue stacks, (g) Tome pace."""
+(f) unused Gilded Stamps (Global, W1 Stamps), (c) statue Onyx/Zenith stacks (character card, biggest holder).
+TODO in queue 93: (a) crafts, (g) Tome pace."""
 import re
 
 import data as Dm
@@ -59,7 +59,43 @@ def build(act, full):
             out.append(act('Global', 'Stamps', f"Stamps: {g} Gilded Stamp{'s' if g > 1 else ''} unused",
                            _gilded_target(D), 2, 0, 'ready.py', save_utc))
     except (Dm.DataMissing, IndexError, TypeError) as e: missing.append(f"ready gilded: {e}")
+    try:                                               # (c) statue tier stacks (Toolbox getStatuesReadyToUpgrade)
+        out += _statue_stacks(D, act, full, save_utc)
+    except (Dm.DataMissing, IndexError, TypeError) as e: missing.append(f"ready statues: {e}")
     return out, missing
+
+
+STACK = {1: (20000, 'Onyx'), 2: (1_000_000, 'Zenith')}   # Toolbox statues.ts: drop EXACTLY this stack at the Statue Man (W1 town)
+BUILD_SHARE = 0.10                                        # my read: below 10% of the stack a "stop depositing" line is noise
+
+
+def _statue_stacks(D, act, full, save_utc):
+    """(c) Gold statue + exactly 20K -> Onyx (Statue Man tier 2+), Onyx + exactly 1M -> Zenith (tier 3+), stack gathered
+    from storage + bags onto one character; index 0 skipped (game check). Statue Man tier = accountOptions[69].
+    Ready -> line on the biggest holder. Not ready but 10%+ owned -> "stop depositing" line on the biggest holder."""
+    tier = D.get('account.accountOptions')[69] or 0
+    grades = D.get('account.statueGrades')
+    store = {i['rawName']: i.get('amount') or 0 for i in D.get('account.storage.list', True)}
+    out = []
+    for st in D.get('account.statues'):
+        i = st['statueIndex']; g = grades[i] if i < len(grades) else 0
+        if i == 0 or g not in STACK or tier < g + 1: continue
+        need, to = STACK[g]; raw = f"EquipmentStatues{i + 1}"; name = st['name'].replace('_', ' ').title()
+        held = {c['name']: sum(x.get('amount') or 0 for x in c.get('inventory') or [] if x.get('rawName') == raw) for c in D.get('characters')}
+        who, top = max(held.items(), key=lambda kv: kv[1])
+        total = top + sum(v for k, v in held.items() if k != who) + store.get(raw, 0)
+        if top == 0 or total < need * BUILD_SHARE: continue
+        f = lambda n: f"{n:,}"
+        if total >= need:
+            pull = '' if top >= need else f" (pull {f(need - top)} more from storage/other bags first)"
+            out.append(act(full.get(who, who), 'Statues', f"Statues: drop exactly {f(need)} {name} statues at the Statue Man -> {to}",
+                           f"{to} tier is ready: {f(top)} on this character, {f(total)} owned in all{pull}; drop the exact stack, not a deposit",
+                           1, 0, 'ready.py', save_utc))
+        else:
+            out.append(act(full.get(who, who), 'Statues', f"Statues: stop depositing {name}, build the {f(need)} stack here",
+                           f"{f(total)} / {f(need)} owned ({f(top)} on this character); {to} needs one exact stack, deposits eat it",
+                           2, 0, 'ready.py', save_utc))
+    return out
 
 
 def _gilded_target(D):
