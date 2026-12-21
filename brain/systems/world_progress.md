@@ -58,3 +58,20 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T264 queue 96 stages block. Stage tag per row = my read (no creator names W7 map stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: World 1-6 finished, World 7 not; 9 of 11 AFK on W7 maps 305-321 (5 on Mantaray, map 321), Tachio on 72; Litterfish card 4,786 found, Mantaray card 2,467; equipped Void Imperium tools: Zemo (pick + axe), Tacular (pick); everyone else on Prehistoric, Platinum or lower
+# FLAGS for spec review (ladder not changed): r1 passed; r3 passed (Litterfish reached, roster farms past it on Mantaray), objective stale (rung 3, "current map not in parser": AFK map is in the save as mapIndex); "Demon Blob" matches no monster name in the save; r2 void tools on 2 of 11 only (equipped tools can depend on preset)
+stages:
+  - {stage: "Late W6", label: "W1-W6 finished", note: "Ladder r1", source: "Toolbox (parser)", date: "2026-11-28",
+     drivers: [{name: "World 6 finished", data: "account.finishedWorlds.World6", target: true}, {name: "World 7 finished", data: "account.finishedWorlds.World7"}]}
+  - {stage: "Early W7", label: "Push W7, void tools on everyone first", note: "Ladder r2", source: "Griffy", date: "2026-01-29",
+     drivers: [{name: "Zemo pickaxe", data: "characters[name=Autiszemo].tools.0.name"}, {name: "Cat pickaxe", data: "characters[name=Autistocat].tools.0.name"}, {name: "Ticles pickaxe", data: "characters[name=Autisticles].tools.0.name"}, {name: "Zemo AFK map", data: "characters[name=Autiszemo].mapIndex"}]}
+  - {stage: "Early W7", label: "Push to Litterfish (Billy), maybe Demon Blob, then pause", note: "Ladder r3", source: "Griffy", date: "2026-04-23",
+     drivers: [{name: "Litterfish cards", data: "account.cards.Litterfish.amount"}, {name: "Mantaray cards", data: "account.cards.Mantaray.amount"}]}
+  - {stage: "Mid W7", label: "Later map goals: spelunking, Glimbo trades, research mining", note: "Ladder r4", source: "Griffy", date: "2026-04-23",
+     drivers: [{name: "Bish AFK map", data: "characters[name=Autistabish].mapIndex"}]}
+```
+<!-- STAGES:END -->
