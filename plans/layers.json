@@ -7006,7 +7006,7 @@
    "steps": [
     {
      "who": "Global",
-     "text": "Obols: Glacial Guild: W3 Mamooooth Mountain, Mon 2pm ET (Knight obol for the Slab drops there (Ice Guard, 1 in 60, Griffy))",
+     "text": "Obols: Glacial Guild: W3 Signature Slopes, Mon 9pm ET (Knight obol for the Slab drops there (Ice Guard, 1 in 60, Griffy))",
      "why": "",
      "gain_rank": 0
     },
@@ -7150,12 +7150,6 @@
     }
    ],
    "dropped_non_moves": [
-    {
-     "who": "Global",
-     "text": "Obols:   W3 Signature Slopes, Mon 9pm ET",
-     "why": "",
-     "gain_rank": 0
-    },
     {
      "who": "Global",
      "text": "Obols:   W3 Cryo Catacombs, Wed 11pm ET",
@@ -7523,18 +7517,31 @@
    "steps": [
     {
      "who": "Ticles",
-     "text": "Sailing: re-send the fleet (corgan's boat/captain/island plan, 20 captain swaps)",
-     "why": "artifact finds x4.2, treasure 299M -> 1.13B/hr, all to island 16",
-     "gain_rank": 1
+     "text": "Sailing: send Boat 2 to The Edge with captain F, and Boat 1 to Rocky Peaks with captain H. Leave the other 18 alone",
+     "why": "Boat 1 should find an artifact about every 6h there (Arrowhead, 10 AD Tablet, Ashen Urn), 11x what it finds at The Maw. Your two level 400 boats make 97% of all treasure, so swapping the rest isn't worth the clicks",
+     "gain_rank": 0
     },
     {
      "who": "Ticles",
-     "text": "Sailing: buy 6 boat upgrades (cheapest first)",
-     "why": "all affordable now across 5 currencies (56.1B gold bars); loot = more treasure, speed = more trips",
+     "text": "Sailing: at the trader from Tue Dec 22 1 AM to 7 AM ET, trade The Edge common loot for about 4.6T gold, then put 8 loot levels on Boat 3",
+     "why": "57x the gold you have banked. Until then don't upgrade boats 4, 5, 19: they'd spend the loot or gold this needs",
      "gain_rank": 2
+    },
+    {
+     "who": "Ticles",
+     "text": "Sailing: push Boat 3 to 400 next (now 357): loot to 220, speed to 180",
+     "why": "400 gives it 3x treasure, speed and artifact chance (Pulse). Roughly 8 days if you collect every 8h. Keep Boat 2 at The Edge through the Thu Dec 24 7 PM trade, then move it to Safari Island",
+     "gain_rank": 3
     }
    ],
-   "dropped_non_moves": [],
+   "dropped_non_moves": [
+    {
+     "who": "Ticles",
+     "text": "Sailing: lower the minimum chest one step",
+     "why": "keeps about 73% of your loot instead of 34%, and the pile still won't fill in 8h",
+     "gain_rank": 1
+    }
+   ],
    "consider": [
     {
      "kind": "active goal cost",

@@ -1,4 +1,4 @@
-# Brief, save 20261221T0025 (16.9 h old at build)
+# Brief, save 20261221T0025 (22.9 h old at build)
 
 Main goal: Sigils: sigils: DUSTER STUDS (#17) to 1 [charge in Alchemy sigils (~75.87 one-character hours; nobody charging now)] +2.22% damage on Tachio (measured gain, biggest push that takes real time (my read on cross-stat compare))
 Next: sigils: EMOJI VEGGIE (#14) to 1 [charge in Alchemy sigils (~41.57 one-character hours; no…; sigils: GOOD FORTUNE (#3) to 1 [charge in Alchemy sigils (~0.33 one-character hours; nobo…; sigils: PUMPED KICKS (#1) to 1 [charge in Alchemy sigils (~0.19 one-character hours; nobo…
