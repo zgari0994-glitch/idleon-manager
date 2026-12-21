@@ -35,13 +35,13 @@ def main():
     for p in glob.glob(os.path.join(SRC, '*', 'transcripts', '*.txt')):
         creator = p.split(os.sep)[-3]
         name = os.path.basename(p)[:-4]
-        date, vid = name[:10], name[11:]
+        date, vid = (name.split('_', 1) if name.startswith('nodate_') else (name[:10], name[11:]))
         if os.path.exists(os.path.join(SRC, creator, 'tags', vid + '.csv')): continue
         h = header(p)
         rows.append({'creator': creator, 'date': h.get('date') or date, 'video_id': vid,
                      'title': h.get('title', ''), 'duration_min': h.get('duration_min', ''),
                      'type': h.get('type', ''), 'file': os.path.relpath(p, ROOT)})
-    rows.sort(key=lambda r: (r['date'], r['video_id']), reverse=True)
+    rows.sort(key=lambda r: (r['date'][:1].isdigit(), r['date'], r['video_id']), reverse=True)   # dated newest first, nodate last
     with open(OUT, 'w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, fieldnames=COLS); w.writeheader(); w.writerows(rows)
     by = {}
