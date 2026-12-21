@@ -62,3 +62,18 @@ tasks:
 
 ## History and lessons (moved from Project memory 2026-11-21; dated state is history, live data wins)
 - 11-16: strongest fighter of each of the 3 class lines; schedule from Toolbox, show from weekly reset until confirmed. 11-21: wants the sourced best point spend; enjoys dice for the instant gain.
+
+<!-- STAGES:START -->
+```yaml
+# T262 queue 96 stages block. Stage tag per row = my read (no creator names Killroy stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: +1% Bonus Skulls 7, Dungeon Drops 0, Pearl Drops 0, perm Artifact Find 5, perm Masterclass Drops 10, skulls 0, damage multi 1.52
+# FLAGS for spec review (ladder not changed): objective stale (5, now 7); "Skulls upgrade" mapped to the "+1% Bonus Skulls" upgrade (my read); upgrades list has an unnamed 4th entry at 0
+stages:
+  - {stage: "Late W6", label: "Skulls upgrade to 16", note: "Ladder r1: AutoReview target ratio", source: "AutoReview", date: "2026-11-28",
+     drivers: [{name: "Bonus Skulls level", data: "account.killroy.upgrades[upgrade=+1% Bonus Skulls].level", target: 16}, {name: "Skulls", data: "account.killroy.skulls"}]}
+  - {stage: "Early W7", label: "Dungeon Credits + Pearls 1 level each", note: "Ladder r2", source: "AutoReview", date: "2026-11-28",
+     drivers: [{name: "Dungeon Drops level", data: "account.killroy.upgrades[upgrade=Dungeon Drops].level", target: 1}, {name: "Pearl Drops level", data: "account.killroy.upgrades[upgrade=Pearl Drops].level", target: 1}]}
+  - {stage: "Mid W7", label: "Permanent: Artifact Find, Masterclass Drops, then Jade/W7 EXP/Crop Evo", note: "Ladder r3", source: "AutoReview", date: "2026-11-28",
+     drivers: [{name: "Perm Artifact Find", data: "account.killroy.permanentUpgrades.1.level"}, {name: "Perm Masterclass Drops", data: "account.killroy.permanentUpgrades.6.level"}, {name: "Perm W7 EXP", data: "account.killroy.permanentUpgrades.7.level"}]}
+```
+<!-- STAGES:END -->
