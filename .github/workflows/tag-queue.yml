@@ -1,0 +1,23 @@
+name: tag-queue
+# T260 (A: Zack 2026-12-20): keep sources/creators/tag_queue.csv current whenever a transcript lands,
+# so nothing waits untagged without being listed. Tagging itself only happens when Zack says to.
+on:
+  push:
+    branches: [main]
+    paths: ['sources/creators/*/transcripts/**', 'sources/creators/*/tags/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: {group: tag-queue, cancel-in-progress: false}
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/tag_queue.py
+      - run: |
+          git diff --quiet -- sources/creators/tag_queue.csv && exit 0
+          git config user.name "tag-queue bot"; git config user.email "actions@users.noreply.github.com"
+          git add sources/creators/tag_queue.csv
+          git commit -m "tag queue: $(python3 tools/tag_queue.py)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1
