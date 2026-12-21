@@ -53,3 +53,16 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T262 queue 96 stages block. Stage tag per row = my read (no creator names inventory stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: lowest carry caps Ronaut Mining 25, Topher Materials 50, Matic Materials 500; slots Tachio 92 (lowest) to Tastic 97
+# FLAGS for spec review (ladder not changed): r1 targets "Void" / "Marble" don't match any carry bag name in the save (bags read Small..Herculean/Volumetric, caps 10 to 35,000), so no target set; objective now null; r2 (unused gear) has no save path
+stages:
+  - {stage: "Late W6", label: "Carry capacity to Void, then Marble", note: "Ladder r1", source: "Griffy", date: "2026-04-23",
+     drivers: [{name: "Ronaut Mining cap", data: "characters[name=Autistronaut].maxCarryCap.Mining"}, {name: "Topher Materials cap", data: "characters[name=Autistopher].maxCarryCap.bCraft"}, {name: "Matic Materials cap", data: "characters[name=Autistomatic].maxCarryCap.bCraft"}]}
+  - {stage: "Late W6", label: "Clear useful gear sitting in inventories", note: "Ladder r2", source: "Griffy", date: "2026-04-23",
+     drivers: [{name: "Tachio inventory slots", data: "characters[name=Autistachio].inventorySlots"}]}
+```
+<!-- STAGES:END -->
