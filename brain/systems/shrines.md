@@ -56,3 +56,20 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T264 queue 96 stages block. Stage tag per row = my read (no creator names shrine stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: 9/9 placed, all on map 300 with World Tour on, levels 25-26 (lowest 25: Crystal, Summereading, Undead, Primordial); AFK maps 305-321 (Tachio 72); Shrine Collective Bargaining Agreement unlocked (Jade Emporium); Shrine EXP ballot (bonus 19) not selected this week (Farming 29 is)
+# FLAGS for spec review (ladder not changed): objective stale (map 150, levels 22-25 -> map 300, 25-26); r3 passed (Collective Agreement unlocked); r2 is a timing rule with no save path
+stages:
+  - {stage: "Late W6", label: "All shrines on the farming map, World Tour on", note: "Ladder r1", source: "Griffy", date: "2026-09-27",
+     drivers: [{name: "Woodular map", data: "account.shrines[name=Woodular_Shrine].mapId"}, {name: "World Tour", data: "account.shrines[name=Woodular_Shrine].worldTour"}, {name: "Crystal level (lowest)", data: "account.shrines[name=Crystal_Shrine].shrineLevel"}, {name: "Primordial level (lowest)", data: "account.shrines[name=Primordial_Shrine].shrineLevel"}]}
+  - {stage: "Late W6", label: "Place new shrines before large claims", note: "Ladder r2", source: "Griffy", date: "2026-09-21",
+     drivers: [{name: "Claim timing"}]}
+  - {stage: "Early W7", label: "Shrine Collective Agreement: moves keep shrine XP", note: "Ladder r3", source: "Griffy", date: "2026-11-07",
+     drivers: [{name: "Collective Agreement", data: "account.sneaking.jadeEmporium[name=Shrine_Collective_Bargaining_Agreement].unlocked", target: true}]}
+  - {stage: "Early W7", label: "Slow burn: Shrine XP ballot week (S tier)", note: "Ladder r4", source: "Griffy", date: "2026-01-29",
+     drivers: [{name: "Shrine EXP ballot selected", data: "account.voteBallot.bonuses.19.selected"}]}
+```
+<!-- STAGES:END -->
