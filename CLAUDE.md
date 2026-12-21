@@ -35,6 +35,9 @@ Built in zack-pull by model/checklist.py. GLOBAL section = jobs anyone can do (t
 - Nicknames: Zemo, Cat, Ticles, Tastic, Bish, Tacular, Totle, Matic, Naut, Topher, Tachio.
 - Sources: Griffy > Pulse = Nocturne > Toolbox / idleon.wiki > 2023 Guide Sheet > Reddit / Discord > rest. Newest wins. Flag fan sources. Say "my read" vs sourced. No hand-estimated math.
 
+## Tag queue (T260, A: Zack 2026-12-20)
+Transcripts the video watch adds are tracked in sources/creators/tag_queue.csv, rebuilt from the files by `python3 tools/tag_queue.py` (waiting = transcript with no sources/creators/<creator>/tags/<id>.csv). tag_priority.csv is the old one-time list, history only. Tag only when Zack says to ("tag"/"action it"): give the count and a call estimate first, then tag per handoff/tagging_spec.md, newest first, and rerun tools/tag_queue.py after.
+
 ## Docs (open only when needed)
 docs/pipeline.md (pull steps, data layer, owners, weekly boss) · docs/guidance.md (creator rules) · docs/cards.md · docs/planners.md · docs/scoring.md · docs/layout.md
 
