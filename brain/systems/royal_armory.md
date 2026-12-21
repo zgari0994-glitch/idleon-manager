@@ -55,3 +55,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T264 queue 96 stages block. Stage tag per row = my read (no creator names armory stages); rows from the approved GOAL ladder above (all Toolbox)
+# Save 20261220T2226: armory 467 total levels, next shelf at 480, 30 slots unlocked; Resource Grades bought (1/1); Yumyum Outpost PTS 6; Royal Talent Points I 101/200, II 13/200
+# FLAGS for spec review (ladder not changed): r1 (260), r2 (270 + Resource Grades) and r3 (300 + Yumyum Outpost PTS) all passed; objective stale (230 -> 260); task line "Royal Talent Points I 66 -> 200" stale (101); no rung for the 480 shelf
+stages:
+  - {stage: "Early W7", label: "Armory levels to the next shelf", note: "Ladder r1", source: "Toolbox", date: "2026-11-28",
+     drivers: [{name: "Armory total levels", data: "account.royalGuardian.armory.totalLevels", target: 260}, {name: "Next shelf at", data: "account.royalGuardian.armory.nextShelfAt"}]}
+  - {stage: "Early W7", label: "Unlock and buy Resource Grades (270 levels)", note: "Ladder r2", source: "Toolbox", date: "2026-11-28",
+     drivers: [{name: "Resource Grades", data: "account.royalGuardian.armory.upgrades[name=Resource_Grades].level", target: 1}]}
+  - {stage: "Early W7", label: "Yumyum Outpost PTS (300 levels)", note: "Ladder r3", source: "Toolbox", date: "2026-11-28",
+     drivers: [{name: "Yumyum Outpost PTS", data: "account.royalGuardian.armory.upgrades[name=Yumyum_Outpost_PTS].level"}]}
+```
+<!-- STAGES:END -->
