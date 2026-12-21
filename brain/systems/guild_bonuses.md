@@ -54,3 +54,18 @@ tasks:
 - Waiting on:
 
 ## Today (written by the decision layer each pull)
+
+<!-- STAGES:START -->
+```yaml
+# T262 queue 96 stages block. Stage tag per row = my read (no creator names guild stages); rows from the approved GOAL ladder above
+# Save 20261220T2226: guild.unlocked false, level 1, totalGp 0, Guild_Gifts level 0 (all 18 bonuses 0)
+# FLAGS for spec review (ladder not changed): r1 conflicts with the GOAL's own note (Zack 2026-11-28: in his brother's guild, task dropped) while the save reads no guild; either the parser misses the guild or the ladder is stale. In-game check.
+stages:
+  - {stage: "Early W6", label: "Join an active guild", note: "Ladder r1: join an existing guild, get every bonus it earned", source: "Griffy", date: "2026-01-29",
+     drivers: [{name: "Guild unlocked", data: "account.guild.unlocked", target: true}, {name: "Guild level", data: "account.guild.level"}]}
+  - {stage: "Early W6", label: "Daily login on every character for GP", note: "Ladder r2", source: "Griffy", date: "2026-01-29",
+     drivers: [{name: "Guild GP", data: "account.guild.totalGp"}]}
+  - {stage: "Early W6", label: "Guild Gifts first, then GP into bonuses", note: "Ladder r3: if leading or in a small guild", source: "Griffy", date: "2026-11-07",
+     drivers: [{name: "Guild Gifts level", data: "account.guild.guildBonuses[name=Guild_Gifts].level"}]}
+```
+<!-- STAGES:END -->
