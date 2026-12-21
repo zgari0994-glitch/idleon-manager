@@ -961,25 +961,25 @@
    "steps": [
     {
      "who": "Global",
-     "text": "Stamps: Level Multitool Stamp 180 -> 181 (+1.35% Laboratory EXP on Tastic, +0.43% Laboratory efficiency on Ticles, +0.28% Trapping efficiency on Bish, costs 1.22e+19 coins)",
+     "text": "Stamps: Level Multitool Stamp 180 -> 181 (+1.35% Laboratory EXP on Tastic, +0.39% Laboratory efficiency on Tachio, +0.28% Trapping efficiency on Bish, costs 1.22e+19 coins)",
      "why": "",
      "gain_rank": 0
     },
     {
      "who": "Global",
-     "text": "Stamps: 2 Gilded Stamps unused (use it on the Multitool Stamp max raise: 95% off cuts 74.8M Dust Mote to ~3.74M (you have 747M); +1 level = +1.35% EXP on Tastic (stamp ranking from save 20261220T1548))",
+     "text": "Stamps: 2 Gilded Stamps unused (use it on the Multitool Stamp max raise: 95% off cuts 74.8M Dust Mote to ~3.74M (you have 747M); +1 level = +1.35% EXP on Tastic)",
      "why": "",
      "gain_rank": 0
     },
     {
      "who": "Global",
-     "text": "Stamps: Level Maxo Slappo Stamp 98 -> 99 (+0.32% accuracy on Totle, +0.13% max-hp on Totle, costs 6.98e+18 coins)",
+     "text": "Stamps: Level Maxo Slappo Stamp 98 -> 99 (+0.31% accuracy on Ticles, +0.13% max-hp on Bish, costs 6.98e+18 coins)",
      "why": "",
      "gain_rank": 0
     },
     {
      "who": "Global",
-     "text": "Stamps: Level Intellectostampo 21 -> 22 (+0.39% accuracy on Topher, costs 27.8B coins)",
+     "text": "Stamps: Level Intellectostampo 21 -> 22 (+0.37% accuracy on Matic, costs 27.8B coins)",
      "why": "",
      "gain_rank": 0
     },
@@ -1009,7 +1009,7 @@
     },
     {
      "who": "Global",
-     "text": "Stamps: Level Stat Wallstreet Stamp 70 -> 71 (+0.1% coins on Tachio, costs 2.79e+26 coins)",
+     "text": "Stamps: Level Stat Graph Stamp 62 -> 63 (+0.1% coins on Totle, costs 2.90e+20 coins)",
      "why": "",
      "gain_rank": 0
     }
@@ -1839,6 +1839,42 @@
     {
      "kind": "ranked list",
      "text": "Ribbon #5: Turkey of Thank (now T12), creator pick: my read"
+    },
+    {
+     "kind": "ranked list",
+     "text": "Ribbon #6: Whipped Cocoa (now T10): +1.75% Laboratory EXP, +1.03% Mining efficiency, +1.03% Fishing efficiency"
+    },
+    {
+     "kind": "ranked list",
+     "text": "Ribbon #7: Large Pohayoh (now T0): +3.37% Summoning EXP"
+    },
+    {
+     "kind": "ranked list",
+     "text": "Ribbon #8: Pretzel (now T0): +1.95% Laboratory EXP"
+    },
+    {
+     "kind": "ranked list",
+     "text": "Ribbon #9: Mutton (now T0): +1.25% crit-chance"
+    },
+    {
+     "kind": "ranked list",
+     "text": "Ribbon #10: Bunt Cake (now T9): +7.4% coins"
+    },
+    {
+     "kind": "ranked list",
+     "text": "Ribbon #11: Tempura Shrimp (now T7): +2.09% Spelunking EXP"
+    },
+    {
+     "kind": "ranked list",
+     "text": "Ribbon #12: Cheesy Bread (now T0): +1.9% accuracy"
+    },
+    {
+     "kind": "ranked list",
+     "text": "Ribbon #13: Apple (now T5): +1.77% defence"
+    },
+    {
+     "kind": "ranked list",
+     "text": "Ribbons, not rankable (no stat the engine reads): 52 meals, e.g. Egg, Pie, Frenk Fries, Garlic Bread, Pizza, Pancakes"
     },
     {
      "kind": "stall",
@@ -2745,171 +2781,6 @@
      "who": "Bish",
      "text": "Divinity: level Bagur blessing 80 -> 81",
      "why": "now +520% Sailing Speed; costs 13.3M particles, you have 24.7B",
-     "gain_rank": 0
-    }
-   ],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
-   "key": "islands",
-   "owners": [
-    "Autistastic"
-   ],
-   "behind": {
-    "rated": true,
-    "stage": "True Max",
-    "account_stage": "Late W7",
-    "stage_gap": -2,
-    "tier": 0,
-    "next_tier": 0,
-    "next_stage": null,
-    "score": 0,
-    "days_to_next_tier": null,
-    "time_weight": "no tier movement in 7.0 days: unweighted",
-    "sections": [
-     "Islands"
-    ]
-   },
-   "creators": [
-    {
-     "stage": "Late W6",
-     "label": "Island stamps first",
-     "note": "Ladder r1: collect trash, buy missing island stamps before duplicates (Golden Sixes first)",
-     "source": "Griffy 2026-09-21 KHuU392EW-4 00:58:30",
-     "date": "2026-09-21",
-     "drivers": [
-      {
-       "name": "Golden Sixes Stamp level",
-       "data": "account.stamps.combat.37.level"
-      },
-      {
-       "name": "Stat Wallstreet Stamp level",
-       "data": "account.stamps.combat.38.level"
-      },
-      {
-       "name": "Amplestample Stamp level",
-       "data": "account.stamps.skills.31.level"
-      },
-      {
-       "name": "Skelefish Stamp level",
-       "data": "account.stamps.skills.46.level"
-      }
-     ]
-    },
-    {
-     "stage": "Early W7",
-     "label": "Unlock Fractal (570 bottles)",
-     "note": "Ladder r2; never spend bottles on Rando (Griffy 2026-04-23 kD7KZ5zX6Ss 00:15:16)",
-     "source": "data",
-     "date": "2026-11-28",
-     "drivers": [
-      {
-       "name": "Islands unlocked",
-       "data": "account.islands.islandsUnlocked",
-       "target": 6
-      },
-      {
-       "name": "Fractal unlocked",
-       "data": "account.islands.list.5.unlocked",
-       "target": true
-      }
-     ]
-    },
-    {
-     "stage": "Mid W7",
-     "label": "Shimmer points -> skill efficiency",
-     "note": "Ladder r3: weekly Shimmer challenge points into skill efficiency first, artifacts multiply it later",
-     "source": "Griffy 2026-04-23 kD7KZ5zX6Ss 00:15:16",
-     "date": "2026-04-23",
-     "drivers": [
-      {
-       "name": "Shimmer Skill Eff bonus %",
-       "data": "account.islands.list.4.shop.6.bonus"
-      },
-      {
-       "name": "Shimmer points unspent",
-       "data": "account.islands.list.4.shimmerCurrency"
-      }
-     ]
-    },
-    {
-     "stage": "True Max",
-     "label": "Fractal to 40,000 hours",
-     "note": "Pulse: push Fractal Island to 40K; it was his Sneaking mastery 8 -> 9 breakpoint",
-     "source": "Pulse 2026-11-16 glvAam8Mol8 00:01:44",
-     "date": "2026-11-16",
-     "drivers": [
-      {
-       "name": "Fractal Nothing hours",
-       "data": "account.islands.list.5.hoursAfk",
-       "target": 40000
-      }
-     ]
-    }
-   ],
-   "creator_gap": false,
-   "data": [
-    {
-     "driver": "Golden Sixes Stamp level",
-     "now": 131,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Stat Wallstreet Stamp level",
-     "now": 70,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Amplestample Stamp level",
-     "now": 44,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Skelefish Stamp level",
-     "now": 22,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Islands unlocked",
-     "now": 6,
-     "target": 6,
-     "note": null
-    },
-    {
-     "driver": "Fractal unlocked",
-     "now": true,
-     "target": true,
-     "note": null
-    },
-    {
-     "driver": "Shimmer Skill Eff bonus %",
-     "now": 2,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Shimmer points unspent",
-     "now": 3,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Fractal Nothing hours",
-     "now": 60,
-     "target": 40000,
-     "note": null
-    }
-   ],
-   "steps": [
-    {
-     "who": "Global",
-     "text": "Islands: claim Crystal Island",
-     "why": "14 of 14 days banked, at cap",
      "gain_rank": 0
     }
    ],
@@ -3940,6 +3811,164 @@
    "consider": []
   },
   {
+   "key": "islands",
+   "owners": [
+    "Autistastic"
+   ],
+   "behind": {
+    "rated": true,
+    "stage": "True Max",
+    "account_stage": "Late W7",
+    "stage_gap": -2,
+    "tier": 0,
+    "next_tier": 0,
+    "next_stage": null,
+    "score": 0,
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 7.0 days: unweighted",
+    "sections": [
+     "Islands"
+    ]
+   },
+   "creators": [
+    {
+     "stage": "Late W6",
+     "label": "Island stamps first",
+     "note": "Ladder r1: collect trash, buy missing island stamps before duplicates (Golden Sixes first)",
+     "source": "Griffy 2026-09-21 KHuU392EW-4 00:58:30",
+     "date": "2026-09-21",
+     "drivers": [
+      {
+       "name": "Golden Sixes Stamp level",
+       "data": "account.stamps.combat.37.level"
+      },
+      {
+       "name": "Stat Wallstreet Stamp level",
+       "data": "account.stamps.combat.38.level"
+      },
+      {
+       "name": "Amplestample Stamp level",
+       "data": "account.stamps.skills.31.level"
+      },
+      {
+       "name": "Skelefish Stamp level",
+       "data": "account.stamps.skills.46.level"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Unlock Fractal (570 bottles)",
+     "note": "Ladder r2; never spend bottles on Rando (Griffy 2026-04-23 kD7KZ5zX6Ss 00:15:16)",
+     "source": "data",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Islands unlocked",
+       "data": "account.islands.islandsUnlocked",
+       "target": 6
+      },
+      {
+       "name": "Fractal unlocked",
+       "data": "account.islands.list.5.unlocked",
+       "target": true
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Shimmer points -> skill efficiency",
+     "note": "Ladder r3: weekly Shimmer challenge points into skill efficiency first, artifacts multiply it later",
+     "source": "Griffy 2026-04-23 kD7KZ5zX6Ss 00:15:16",
+     "date": "2026-04-23",
+     "drivers": [
+      {
+       "name": "Shimmer Skill Eff bonus %",
+       "data": "account.islands.list.4.shop.6.bonus"
+      },
+      {
+       "name": "Shimmer points unspent",
+       "data": "account.islands.list.4.shimmerCurrency"
+      }
+     ]
+    },
+    {
+     "stage": "True Max",
+     "label": "Fractal to 40,000 hours",
+     "note": "Pulse: push Fractal Island to 40K; it was his Sneaking mastery 8 -> 9 breakpoint",
+     "source": "Pulse 2026-11-16 glvAam8Mol8 00:01:44",
+     "date": "2026-11-16",
+     "drivers": [
+      {
+       "name": "Fractal Nothing hours",
+       "data": "account.islands.list.5.hoursAfk",
+       "target": 40000
+      }
+     ]
+    }
+   ],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Golden Sixes Stamp level",
+     "now": 131,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Stat Wallstreet Stamp level",
+     "now": 70,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Amplestample Stamp level",
+     "now": 44,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Skelefish Stamp level",
+     "now": 22,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Islands unlocked",
+     "now": 6,
+     "target": 6,
+     "note": null
+    },
+    {
+     "driver": "Fractal unlocked",
+     "now": true,
+     "target": true,
+     "note": null
+    },
+    {
+     "driver": "Shimmer Skill Eff bonus %",
+     "now": 2,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Shimmer points unspent",
+     "now": 3,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Fractal Nothing hours",
+     "now": 60,
+     "target": 40000,
+     "note": null
+    }
+   ],
+   "steps": [],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
    "key": "prayers",
    "owners": [
     "unassigned in jobs.yaml"
@@ -4527,7 +4556,7 @@
     {
      "who": "Global",
      "text": "Atom Collider: level Aluminium - Stamp Supercharger (#12) 9 -> 10",
-     "why": "+1.35% Laboratory EXP on Tastic, +0.31% Laboratory efficiency on Ticles, +0.2% Trapping efficiency on Bish, costs 18.6M particles, you have 17.3B",
+     "why": "+1.35% Laboratory EXP on Tastic, +0.28% Laboratory efficiency on Tachio, +0.2% Trapping efficiency on Bish, costs 18.6M particles, you have 24.7B",
      "gain_rank": 0
     }
    ],
@@ -4613,7 +4642,7 @@
    "steps": [
     {
      "who": "Global",
-     "text": "Advice Fish: Advice on Sleeping 6 -> 36, Advice on Being Tired 43 -> 60",
+     "text": "Advice Fish: Advice on Sleeping 6 -> 35, Advice on Being Tired 43 -> 59",
      "why": "cheaper per gain than the next Vault buys",
      "gain_rank": 1
     }
@@ -6076,15 +6105,15 @@
    ],
    "steps": [
     {
-     "who": "Ticles",
-     "text": "Lab: swap Chocolatey Chip for Wood Chip",
-     "why": "+1.55% kills while fighting, nothing that counts drops; spare chip from the Repository",
+     "who": "Bish",
+     "text": "Lab: swap Chocolatey Chip for Silkrode Nanochip",
+     "why": "+10.6% class EXP while fighting, nothing that counts drops; spare chip from the Repository",
      "gain_rank": 1
     },
     {
      "who": "Totle",
-     "text": "Lab: swap Conductive Processor for Silkrode Nanochip",
-     "why": "+9.3% damage while fighting, nothing that counts drops; spare chip from the Repository",
+     "text": "Lab: swap Conductive Processor for Wood Chip",
+     "why": "+0.141% kills while fighting, nothing that counts drops; spare chip from the Repository",
      "gain_rank": 1
     },
     {
@@ -6284,8 +6313,14 @@
    "steps": [
     {
      "who": "Global",
-     "text": "Legend Talents: level Midusian Appetite 0 -> 1",
-     "why": "+10.1% max-hp on Tastic, +10.1% accuracy on Naut, +7.77% Mining efficiency on Totle, costs 1 Legend Points, you have 1",
+     "text": "Legend Talents: Level Midusian Appetite 0 -> 1 (+12.3% class EXP on Bish, +10.4% kills on Bish, +10.1% max-hp on Tastic, costs 1 Legend Points, you have 2)",
+     "why": "",
+     "gain_rank": 0
+    },
+    {
+     "who": "Global",
+     "text": "Legend Talents: Level Reduced Jail Sentence 0 -> 1 (+150% Laboratory EXP on Zemo, costs 1 Legend Points, you have 1)",
+     "why": "",
      "gain_rank": 0
     }
    ],
@@ -6401,319 +6436,319 @@
    "steps": [
     {
      "who": "Zemo",
-     "text": "Library: #3 'str'ess Tested Garb, book to 339: +22.5% coins, takes 183 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 35 talents can't be scored",
+     "text": "Library: #3 Carry A Big Stick, book to 364: +26.3% damage, takes 140 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 34 talents can't be scored",
      "gain_rank": -5
     },
     {
      "who": "Zemo",
-     "text": "Library: #4 Carry A Big Stick, book to 339: +21.6% damage, takes 115 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 35 talents can't be scored",
+     "text": "Library: #4 'str'ess Tested Garb, book to 364: +25.4% coins, takes 208 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 34 talents can't be scored",
      "gain_rank": -5
     },
     {
      "who": "Zemo",
-     "text": "Library: #24 Strength In Numbers, book to 339: +5.83% damage, takes 109 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 35 talents can't be scored",
+     "text": "Library: #30 Strength In Numbers, book to 364: +7.07% damage, takes 134 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 34 talents can't be scored",
      "gain_rank": -5
     },
     {
      "who": "Zemo",
-     "text": "Library: #32 Built Different, book to 339: +2.97% coins (other preset), takes 159 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 35 talents can't be scored",
+     "text": "Library: #43 Built Different, book to 364: +3.43% coins, takes 184 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 34 talents can't be scored",
      "gain_rank": -5
     },
     {
      "who": "Zemo",
-     "text": "Library: #40 Apocalypse Zow, book to 339: +1.1% damage, takes 65 points",
+     "text": "Library: #46 Symbols Of Beyond ~r, book to 364: +1.51% damage, takes 69 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 34 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Cat",
+     "text": "Library: #16 Unt'wis'ted Robes, book to 364: +13.9% coins, takes 120 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 41 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Cat",
+     "text": "Library: #23 Knowledge Is Power, book to 364: +10.1% damage, takes 136 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 41 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Cat",
+     "text": "Library: #38 Power Overwhelming, book to 364: +4.05% damage, takes 25 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 41 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Cat",
+     "text": "Library: #41 Individuality, book to 364: +3.46% coins, takes 188 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 41 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Cat",
+     "text": "Library: #45 Symbols Of Beyond ~p, book to 364: +1.56% damage, takes 65 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 41 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Ticles",
+     "text": "Library: #40 High Polymer Limbs, book to 364: +3.97% damage, takes 25 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 21 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Ticles",
+     "text": "Library: #47 Symbols Of Beyond ~g, book to 364: +1.36% damage, takes 95 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 21 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Ticles",
+     "text": "Library: #50 Veins Of The Infernal, book to 364: +0.944% damage, takes 116 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 21 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Ticles",
+     "text": "Library: #52 Speedna, book to 364: +0.832% damage, takes 193 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 21 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Ticles",
+     "text": "Library: #53 Crew Rowing Strength, book to 364: +0.616% damage, takes 170 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 21 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Tastic",
+     "text": "Library: #9 'str'ess Tested Garb, book to 364: +17.7% coins, takes 141 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Tastic",
+     "text": "Library: #13 Carry A Big Stick, book to 364: +15.7% damage, takes 97 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Tastic",
+     "text": "Library: #27 Strength In Numbers, book to 364: +8.39% damage, takes 137 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Tastic",
+     "text": "Library: #49 Firmly Grasp It, book to 364: +1.04% coins (other preset), takes 179 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Tastic",
+     "text": "Library: #51 Divine Intervention, book to 364: +0.942% damage, takes 51 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Bish",
+     "text": "Library: #1 Power Overwhelming, book to 364: +33.3% kills, takes 159 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 22 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Bish",
+     "text": "Library: #11 Unt'wis'ted Robes, book to 364: +16.7% kills, takes 130 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 22 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Bish",
+     "text": "Library: #12 Ice Shards, book to 364: +16.7% kills, takes 239 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 22 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Bish",
+     "text": "Library: #19 Energy Bolt, book to 364: +11.1% kills (other preset), takes 140 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 22 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Bish",
+     "text": "Library: #20 Mini Fireball, book to 364: +11.1% kills (other preset), takes 108 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 22 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Tacular",
+     "text": "Library: #6 High Polymer Limbs, book to 364: +22.8% kills, takes 124 points",
      "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 35 talents can't be scored",
      "gain_rank": -5
     },
     {
-     "who": "Cat",
-     "text": "Library: #13 Unt'wis'ted Robes, book to 339: +11.1% coins (other preset), takes 95 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 41 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Cat",
-     "text": "Library: #18 Knowledge Is Power, book to 339: +8.35% damage, takes 111 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 41 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Cat",
-     "text": "Library: #31 Individuality, book to 339: +3.03% coins (other preset), takes 163 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 41 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Cat",
-     "text": "Library: #41 Sharpened Axe, book to 339: +1.1% damage (other preset), takes 177 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 41 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Cat",
-     "text": "Library: #44 Gilded Sword, book to 339: +0.951% damage, takes 102 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 41 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Ticles",
-     "text": "Library: #30 Stacked Skulls, book to 339: +3.03% kills (other preset), takes 144 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 25 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Ticles",
-     "text": "Library: #46 Archlord Of The Pirates, book to 339: +0.919% class EXP, takes 116 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 25 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Ticles",
-     "text": "Library: #50 Symbols Of Beyond ~g, book to 339: +0.824% damage (other preset), takes 70 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 25 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Ticles",
-     "text": "Library: #51 Veins Of The Infernal, book to 339: +0.795% damage (other preset), takes 91 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 25 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Ticles",
-     "text": "Library: #52 Speedna, book to 339: +0.778% damage (other preset), takes 168 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 25 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Tastic",
-     "text": "Library: #8 'str'ess Tested Garb, book to 339: +14.7% coins, takes 116 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 30 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Tastic",
-     "text": "Library: #11 Carry A Big Stick, book to 339: +11.7% damage, takes 72 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 30 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Tastic",
-     "text": "Library: #23 Strength In Numbers, book to 339: +6.93% damage, takes 112 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 30 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Tastic",
-     "text": "Library: #45 Firmly Grasp It, book to 339: +0.927% coins (other preset), takes 154 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 30 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Tastic",
-     "text": "Library: #48 Gamer Strength, book to 339: +0.842% damage, takes 139 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 30 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Bish",
-     "text": "Library: #1 Power Overwhelming, book to 339: +25.8% damage (other preset), takes 134 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Bish",
-     "text": "Library: #12 Unt'wis'ted Robes, book to 339: +11.6% coins, takes 105 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Bish",
-     "text": "Library: #20 Knowledge Is Power, book to 339: +7.97% damage, takes 95 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Bish",
-     "text": "Library: #38 Gilded Sword, book to 339: +1.25% damage, takes 138 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Bish",
-     "text": "Library: #39 Symbols Of Beyond ~p, book to 339: +1.19% damage, takes 65 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored",
+     "who": "Tacular",
+     "text": "Library: #17 Garb Of Un'agi'ng Quality, book to 364: +13.5% coins (other preset), takes 126 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 35 talents can't be scored",
      "gain_rank": -5
     },
     {
      "who": "Tacular",
-     "text": "Library: #6 High Polymer Limbs, book to 339: +18.2% damage, takes 99 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 45 talents can't be scored",
+     "text": "Library: #32 Bear Trap, book to 364: +6.16% kills, takes 152 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 35 talents can't be scored",
      "gain_rank": -5
     },
     {
      "who": "Tacular",
-     "text": "Library: #14 Garb Of Un'agi'ng Quality, book to 339: +10.9% coins (other preset), takes 101 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 45 talents can't be scored",
+     "text": "Library: #33 Nacho Party, book to 364: +6.16% kills, takes 149 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 35 talents can't be scored",
      "gain_rank": -5
     },
     {
      "who": "Tacular",
-     "text": "Library: #34 Unreal Agility, book to 339: +2.19% coins (other preset), takes 117 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 45 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Tacular",
-     "text": "Library: #47 Gilded Sword, book to 339: +0.916% damage, takes 99 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 45 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Tacular",
-     "text": "Library: #53 Veins Of The Infernal, book to 339: +0.708% damage, takes 83 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 45 talents can't be scored",
+     "text": "Library: #34 Ballista, book to 364: +5.8% kills, takes 143 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 35 talents can't be scored",
      "gain_rank": -5
     },
     {
      "who": "Totle",
-     "text": "Library: #15 Lucky Hit, book to 339: +10.6% damage, takes 194 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 28 talents can't be scored",
+     "text": "Library: #18 Lucky Hit, book to 364: +11.8% damage, takes 219 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 27 talents can't be scored",
      "gain_rank": -5
     },
     {
      "who": "Totle",
-     "text": "Library: #19 Voodoo Statufication, book to 339: +8.03% Spelunking EXP (other preset), takes 59 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 28 talents can't be scored",
+     "text": "Library: #22 Voodoo Statufication, book to 364: +10.9% Spelunking EXP (other preset), takes 84 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 27 talents can't be scored",
      "gain_rank": -5
     },
     {
      "who": "Totle",
-     "text": "Library: #26 F'luk'ey Fabrics, book to 339: +3.98% damage, takes 149 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 28 talents can't be scored",
+     "text": "Library: #35 Maestro Transfusion, book to 364: +5.05% Spelunking EXP, takes 220 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 27 talents can't be scored",
      "gain_rank": -5
     },
     {
      "who": "Totle",
-     "text": "Library: #27 Eternal Luk, book to 339: +3.9% damage (other preset), takes 239 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 28 talents can't be scored",
+     "text": "Library: #37 F'luk'ey Fabrics, book to 364: +4.2% damage (other preset), takes 174 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 27 talents can't be scored",
      "gain_rank": -5
     },
     {
      "who": "Totle",
-     "text": "Library: #28 Gilded Sword, book to 339: +3.59% damage, takes 169 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 28 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Matic",
-     "text": "Library: #5 'str'ess Tested Garb, book to 339: +20.8% coins, takes 179 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Matic",
-     "text": "Library: #16 Carry A Big Stick, book to 339: +10.4% damage, takes 62 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Matic",
-     "text": "Library: #21 Strength In Numbers, book to 339: +7.62% damage, takes 136 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Matic",
-     "text": "Library: #25 Built Different, book to 339: +4.78% coins, takes 239 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Matic",
-     "text": "Library: #42 Absolute Unit, book to 339: +1.01% coins (other preset), takes 158 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored",
-     "gain_rank": -5
-    },
-    {
-     "who": "Naut",
-     "text": "Library: #2 Power Overwhelming, book to 339: +25.6% damage, takes 135 points",
+     "text": "Library: #39 Eternal Luk, book to 364: +4.05% damage (other preset), takes 264 points",
      "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 27 talents can't be scored",
      "gain_rank": -5
     },
     {
-     "who": "Naut",
-     "text": "Library: #10 Unt'wis'ted Robes, book to 339: +12.1% coins, takes 100 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 27 talents can't be scored",
+     "who": "Matic",
+     "text": "Library: #5 'str'ess Tested Garb, book to 364: +23.5% coins, takes 204 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 23 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Matic",
+     "text": "Library: #8 Guardian Disciple, book to 364: +18.5% kills, takes 264 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 23 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Matic",
+     "text": "Library: #15 Carry A Big Stick, book to 364: +14.7% damage, takes 87 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 23 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Matic",
+     "text": "Library: #26 Strength In Numbers, book to 364: +8.9% damage, takes 161 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 23 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Matic",
+     "text": "Library: #29 Power Strike, book to 364: +7.69% kills, takes 178 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 23 talents can't be scored",
      "gain_rank": -5
     },
     {
      "who": "Naut",
-     "text": "Library: #17 Knowledge Is Power, book to 339: +9.08% damage, takes 110 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 27 talents can't be scored",
+     "text": "Library: #2 Power Overwhelming, book to 364: +30.6% damage, takes 160 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 24 talents can't be scored",
      "gain_rank": -5
     },
     {
      "who": "Naut",
-     "text": "Library: #35 Believer Strength, book to 339: +1.77% damage, takes 239 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 27 talents can't be scored",
+     "text": "Library: #14 Unt'wis'ted Robes, book to 364: +15.1% coins, takes 125 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 24 talents can't be scored",
      "gain_rank": -5
     },
     {
      "who": "Naut",
-     "text": "Library: #49 Symbols Of Beyond ~p, book to 339: +0.829% damage, takes 42 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 27 talents can't be scored",
+     "text": "Library: #21 Knowledge Is Power, book to 364: +11.1% damage, takes 135 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 24 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Naut",
+     "text": "Library: #24 Meteor Shower, book to 364: +9.52% kills, takes 188 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 24 talents can't be scored",
+     "gain_rank": -5
+    },
+    {
+     "who": "Naut",
+     "text": "Library: #36 Energy Bolt, book to 364: +4.76% kills, takes 140 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 24 talents can't be scored",
      "gain_rank": -5
     },
     {
      "who": "Topher",
-     "text": "Library: #7 Carry A Big Stick, book to 339: +16.2% damage, takes 99 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 36 talents can't be scored",
+     "text": "Library: #7 Carry A Big Stick, book to 364: +21% kills, takes 124 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored",
      "gain_rank": -5
     },
     {
      "who": "Topher",
-     "text": "Library: #9 'str'ess Tested Garb, book to 339: +13.2% coins, takes 132 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 36 talents can't be scored",
+     "text": "Library: #10 'str'ess Tested Garb, book to 364: +17.7% coins, takes 157 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored",
      "gain_rank": -5
     },
     {
      "who": "Topher",
-     "text": "Library: #22 Strength In Numbers, book to 339: +7.56% damage, takes 121 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 36 talents can't be scored",
+     "text": "Library: #25 Strength In Numbers, book to 364: +9.06% damage, takes 146 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored",
      "gain_rank": -5
     },
     {
      "who": "Topher",
-     "text": "Library: #36 Gilded Sword, book to 339: +1.7% damage, takes 179 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 36 talents can't be scored",
+     "text": "Library: #28 Bear Swipe, book to 364: +8% kills, takes 177 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored",
      "gain_rank": -5
     },
     {
      "who": "Topher",
-     "text": "Library: #37 Built Different, book to 339: +1.52% coins (other preset), takes 51 points",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 36 talents can't be scored",
+     "text": "Library: #31 Power Strike, book to 364: +7% kills, takes 156 points",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored",
      "gain_rank": -5
     },
     {
      "who": "Tachio",
-     "text": "Library: #29 Gilded Sword, book to 339: +3.47% damage (other preset), takes 239 points",
+     "text": "Library: #42 Gilded Sword, book to 364: +3.45% damage (other preset), takes 264 points",
      "why": "ranked out of 53 on the account, by what the full book gives once the points are in",
      "gain_rank": -5
     },
     {
      "who": "Tachio",
-     "text": "Library: #33 Sharpened Axe, book to 339: +2.21% damage, takes 239 points",
+     "text": "Library: #44 Sharpened Axe, book to 364: +2.44% damage, takes 264 points",
      "why": "ranked out of 53 on the account, by what the full book gives once the points are in",
      "gain_rank": -5
     },
     {
      "who": "Tachio",
-     "text": "Library: #43 Lucky Clover, book to 339: +0.978% damage (other preset), takes 239 points",
+     "text": "Library: #48 Lucky Clover, book to 364: +1.08% damage (other preset), takes 264 points",
      "why": "ranked out of 53 on the account, by what the full book gives once the points are in",
      "gain_rank": -5
     }
@@ -8580,19 +8615,7 @@
    "steps": [
     {
      "who": "Global",
-     "text": "Tome: Items Found: 1.62K of 1.62K",
-     "why": "Top 25%; pace needs 2 saves a day apart; closest to their next step",
-     "gain_rank": 9
-    },
-    {
-     "who": "Global",
      "text": "Tome: Total Cooking Meals LV: 8.14K of 8.16K",
-     "why": "Top 25%; pace needs 2 saves a day apart; closest to their next step",
-     "gain_rank": 9
-    },
-    {
-     "who": "Global",
-     "text": "Tome: Highest Killroy Score on a Warrior: 1.09K of 1.09K",
      "why": "Top 25%; pace needs 2 saves a day apart; closest to their next step",
      "gain_rank": 9
     },
@@ -8604,7 +8627,19 @@
     },
     {
      "who": "Global",
-     "text": "Tome: Total Research Grid Upgrades: 85 of 88",
+     "text": "Tome: Highest Killroy Score on a Warrior: 1.09K of 1.09K",
+     "why": "Top 25%; pace needs 2 saves a day apart; closest to their next step",
+     "gain_rank": 9
+    },
+    {
+     "who": "Global",
+     "text": "Tome: Star Talent Points Owned: 3.58K of 3.7K",
+     "why": "Top 25%; pace needs 2 saves a day apart; closest to their next step",
+     "gain_rank": 9
+    },
+    {
+     "who": "Global",
+     "text": "Tome: Vault Upgrade bonus LV: 580 of 600",
      "why": "Top 25%; pace needs 2 saves a day apart; closest to their next step",
      "gain_rank": 9
     }
@@ -8789,19 +8824,19 @@
     },
     {
      "who": "Global",
-     "text": "Vault: 6. Finders Keepers to 203",
+     "text": "Vault: 6. Cooking Knowledge to 451",
      "why": "all 10 plus the Advice Fish buys take 1% of your coins; order is my read",
      "gain_rank": 1
     },
     {
      "who": "Global",
-     "text": "Vault: 7. Rest of the Essentials to 162",
+     "text": "Vault: 7. Finders Keepers to 203",
      "why": "all 10 plus the Advice Fish buys take 1% of your coins; order is my read",
      "gain_rank": 1
     },
     {
      "who": "Global",
-     "text": "Vault: 8. Finders Keepers to 204",
+     "text": "Vault: 8. Cooking Knowledge to 452",
      "why": "all 10 plus the Advice Fish buys take 1% of your coins; order is my read",
      "gain_rank": 1
     },
@@ -8813,7 +8848,7 @@
     },
     {
      "who": "Global",
-     "text": "Vault: 10. Cooking Knowledge to 444",
+     "text": "Vault: 10. Finders Keepers to 204",
      "why": "all 10 plus the Advice Fish buys take 1% of your coins; order is my read",
      "gain_rank": 1
     }

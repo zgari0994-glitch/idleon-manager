@@ -133,13 +133,21 @@
    "Ribbon #2: Cannoli (now T9), creator pick: Griffy 2026-10-16 yxgmoZQ59mY 57:11",
    "Ribbon #3: Giga Chip (now T11), creator pick: Griffy 2026-10-16 yxgmoZQ59mY 57:11",
    "Ribbon #4: Egg (now T12), creator pick: my read",
-   "Ribbon #5: Turkey of Thank (now T12), creator pick: my read"
+   "Ribbon #5: Turkey of Thank (now T12), creator pick: my read",
+   "Ribbon #6: Whipped Cocoa (now T10): +1.75% Laboratory EXP, +1.03% Mining efficiency, +1.03% Fishing efficiency",
+   "Ribbon #7: Large Pohayoh (now T0): +3.37% Summoning EXP",
+   "Ribbon #8: Pretzel (now T0): +1.95% Laboratory EXP",
+   "Ribbon #9: Mutton (now T0): +1.25% crit-chance",
+   "Ribbon #10: Bunt Cake (now T9): +7.4% coins",
+   "Ribbon #11: Tempura Shrimp (now T7): +2.09% Spelunking EXP",
+   "Ribbon #12: Cheesy Bread (now T0): +1.9% accuracy",
+   "Ribbon #13: Apple (now T5): +1.77% defence",
+   "Ribbons, not rankable (no stat the engine reads): 52 meals, e.g. Egg, Pie, Frenk Fries, Garlic Bread, Pizza, Pancakes"
   ]
  },
  "adapters_todo": [
   "Stat engine: last run 2026-12-05 on save 20261205T1917 (15.2 days older than the latest save, STALE: ask to rerun before using it). On demand only.",
   "cooking yellow points (goal pick = Zack)",
-  "ribbons (upgrade engine: lands with the next daily optimizer run)",
   "spec 2 Super Talents where-to-spend",
   "spec 20 wish ranking",
   "spec 21 Slab shortest grinds",
@@ -178,25 +186,13 @@
     },
     {
      "who": "Global",
-     "system": "Islands",
-     "text": "Islands: claim Crystal Island",
-     "why": "14 of 14 days banked, at cap",
-     "tier": 0,
-     "rank": 0,
-     "src": "upgrades.json:islands",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
-     "need": 0,
-     "age_h": 8.6
-    },
-    {
-     "who": "Global",
      "system": "Stamps",
      "text": "Stamps: 9 things to do",
      "why": "",
      "tier": 2,
      "rank": 0,
      "src": "upgrades.json:stamps",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "key": "StampB46",
      "n_stats": 5,
      "spend": {
@@ -207,40 +203,40 @@
       "n": 5
      },
      "need": 31,
-     "age_h": 8.6,
+     "age_h": -0.0,
      "items": [
-      "Level Multitool Stamp 180 -> 181 (+1.35% Laboratory EXP on Tastic, +0.43% Laboratory efficiency on Ticles, +0.28% Trapping efficiency on Bish, costs 1.22e+19 coins)",
-      "2 Gilded Stamps unused (use it on the Multitool Stamp max raise: 95% off cuts 74.8M Dust Mote to ~3.74M (you have 747M); +1 level = +1.35% EXP on Tastic (stamp ranking from save 20261220T1548))",
-      "Level Maxo Slappo Stamp 98 -> 99 (+0.32% accuracy on Totle, +0.13% max-hp on Totle, costs 6.98e+18 coins)",
-      "Level Intellectostampo 21 -> 22 (+0.39% accuracy on Topher, costs 27.8B coins)",
+      "Level Multitool Stamp 180 -> 181 (+1.35% Laboratory EXP on Tastic, +0.39% Laboratory efficiency on Tachio, +0.28% Trapping efficiency on Bish, costs 1.22e+19 coins)",
+      "2 Gilded Stamps unused (use it on the Multitool Stamp max raise: 95% off cuts 74.8M Dust Mote to ~3.74M (you have 747M); +1 level = +1.35% EXP on Tastic)",
+      "Level Maxo Slappo Stamp 98 -> 99 (+0.31% accuracy on Ticles, +0.13% max-hp on Bish, costs 6.98e+18 coins)",
+      "Level Intellectostampo 21 -> 22 (+0.37% accuracy on Matic, costs 27.8B coins)",
       "Level Summoner Stone Stamp 8 -> 9 (+0.39% Summoning EXP on Zemo, costs 78.7B coins)",
       "Level Ladle Stamp 160 -> 161 (+0.25% Cooking efficiency on Bish, costs 1.77Q coins)",
       "Level Skelefish Stamp 22 -> 23 (+0.34% Fishing efficiency on Totle, costs 4.99Q coins)",
       "Level Sashe Sidestamp 70 -> 71 (+0.37% accuracy on Naut, costs 11.8Q coins)",
-      "Level Stat Wallstreet Stamp 70 -> 71 (+0.1% coins on Tachio, costs 2.79e+26 coins)"
+      "Level Stat Graph Stamp 62 -> 63 (+0.1% coins on Totle, costs 2.90e+20 coins)"
      ]
     },
     {
      "who": "Global",
      "system": "Atom Collider",
      "text": "Atom Collider: level Aluminium - Stamp Supercharger (#12) 9 -> 10",
-     "why": "+1.35% Laboratory EXP on Tastic, +0.31% Laboratory efficiency on Ticles, +0.2% Trapping efficiency on Bish, costs 18.6M particles, you have 17.3B",
+     "why": "+1.35% Laboratory EXP on Tastic, +0.28% Laboratory efficiency on Tachio, +0.2% Trapping efficiency on Bish, costs 18.6M particles, you have 24.7B",
      "tier": 2,
      "rank": 0,
      "src": "upgrades.json:atom_collider",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "key": "atom_12",
      "n_stats": 7,
      "spend": {
       "res": "particles",
       "cost": 18647800.0,
-      "have": 17313600000.0,
+      "have": 24707500000.0,
       "gain": 1.35135,
       "n": 7,
       "order": 0
      },
      "need": 0,
-     "age_h": 8.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -317,24 +313,28 @@
     {
      "who": "Global",
      "system": "Legend Talents",
-     "text": "Legend Talents: level Midusian Appetite 0 -> 1",
-     "why": "+10.1% max-hp on Tastic, +10.1% accuracy on Naut, +7.77% Mining efficiency on Totle, costs 1 Legend Points, you have 1",
+     "text": "Legend Talents: 2 things to do",
+     "why": "",
      "tier": 2,
      "rank": 0,
      "src": "upgrades.json:legend_talents",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "key": "legend_25",
-     "n_stats": 32,
+     "n_stats": 33,
      "spend": {
       "res": "Legend Points",
       "cost": 1.0,
-      "have": 1.0,
-      "gain": 10.0718,
-      "n": 32,
+      "have": 2.0,
+      "gain": 12.313,
+      "n": 33,
       "order": 0
      },
      "need": 0,
-     "age_h": 8.6
+     "age_h": -0.0,
+     "items": [
+      "Level Midusian Appetite 0 -> 1 (+12.3% class EXP on Bish, +10.4% kills on Bish, +10.1% max-hp on Tastic, costs 1 Legend Points, you have 2)",
+      "Level Reduced Jail Sentence 0 -> 1 (+150% Laboratory EXP on Zemo, costs 1 Legend Points, you have 1)"
+     ]
     },
     {
      "who": "Global",
@@ -398,24 +398,24 @@
      "tier": 2,
      "rank": 0,
      "src": "upgrades.json:zenith_market",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "key": "zenith_0",
-     "n_stats": 23,
+     "n_stats": 26,
      "spend": {
       "res": "Zenith Clusters",
       "cost": 13.0,
       "have": 16.0,
-      "gain": 4.75584,
-      "n": 23,
+      "gain": 4.75592,
+      "n": 26,
       "order": 0
      },
      "need": 0,
-     "age_h": 8.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
      "system": "Advice Fish",
-     "text": "Advice Fish: Advice on Sleeping 6 -> 36, Advice on Being Tired 43 -> 60",
+     "text": "Advice Fish: Advice on Sleeping 6 -> 35, Advice on Being Tired 43 -> 59",
      "why": "cheaper per gain than the next Vault buys",
      "tier": 3,
      "rank": 1,
@@ -453,7 +453,7 @@
      "tier": 3,
      "rank": 0,
      "src": "upgrades.json:beanstalk",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "items": [
       "Golden Peanut (Mining Efficiency): 100K + 1M = 1.1M",
       "Golden Bread (Coins from Monsters): 100K + 1M = 1.1M",
@@ -462,7 +462,7 @@
       "Golden Sugar Cookie (Drop Rate): 10K + 100K + 1M = 1.11M"
      ],
      "need": 21,
-     "age_h": 8.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -573,10 +573,10 @@
      "why": "daily ribbon check; top pick (Griffy 2026-08-03 ypb7kpQov30 08:21, to T20). Full order on the meals page",
      "tier": 3,
      "rank": 0,
-     "src": "meals.md",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "src": "upgrades.json:ribbons",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": 8.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -631,16 +631,16 @@
      "tier": 3,
      "rank": 9,
      "src": "upgrades.json:tome",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "items": [
-      "Items Found: 1.62K of 1.62K",
       "Total Cooking Meals LV: 8.14K of 8.16K",
-      "Highest Killroy Score on a Warrior: 1.09K of 1.09K",
       "Total Digits of all Deathnote Kills: 1.04K of 1.05K",
-      "Total Research Grid Upgrades: 85 of 88"
+      "Highest Killroy Score on a Warrior: 1.09K of 1.09K",
+      "Star Talent Points Owned: 3.58K of 3.7K",
+      "Vault Upgrade bonus LV: 580 of 600"
      ],
      "need": 0,
-     "age_h": 8.6
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -657,11 +657,11 @@
       "3. Finders Keepers to 201",
       "4. Finders Keepers to 202",
       "5. Vault Mastery III to 25",
-      "6. Finders Keepers to 203",
-      "7. Rest of the Essentials to 162",
-      "8. Finders Keepers to 204",
+      "6. Cooking Knowledge to 451",
+      "7. Finders Keepers to 203",
+      "8. Cooking Knowledge to 452",
       "9. Rest of the Essentials to 163",
-      "10. Cooking Knowledge to 444"
+      "10. Finders Keepers to 204"
      ],
      "need": 0,
      "age_h": 0.0
@@ -708,20 +708,20 @@
      "who": "Zemo",
      "system": "Library",
      "text": "Library: top 5 books",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 35 talents can't be scored",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 34 talents can't be scored",
      "tier": 3,
      "rank": -5,
      "src": "books.json",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "items": [
-      "#3 'str'ess Tested Garb, book to 339: +22.5% coins, takes 183 points",
-      "#4 Carry A Big Stick, book to 339: +21.6% damage, takes 115 points",
-      "#24 Strength In Numbers, book to 339: +5.83% damage, takes 109 points",
-      "#32 Built Different, book to 339: +2.97% coins (other preset), takes 159 points",
-      "#40 Apocalypse Zow, book to 339: +1.1% damage, takes 65 points"
+      "#3 Carry A Big Stick, book to 364: +26.3% damage, takes 140 points",
+      "#4 'str'ess Tested Garb, book to 364: +25.4% coins, takes 208 points",
+      "#30 Strength In Numbers, book to 364: +7.07% damage, takes 134 points",
+      "#43 Built Different, book to 364: +3.43% coins, takes 184 points",
+      "#46 Symbols Of Beyond ~r, book to 364: +1.51% damage, takes 69 points"
      ],
      "need": 0,
-     "age_h": 8.6
+     "age_h": -0.0
     }
    ],
    "park": {
@@ -753,10 +753,10 @@
      "tier": 2,
      "rank": -1,
      "src": "upgrades.json:emperor",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 51,
      "serves": "feeds the tesseract: Emperor tachyons bonus",
-     "age_h": 8.6
+     "age_h": -0.0
     },
     {
      "who": "Cat",
@@ -818,16 +818,16 @@
      "tier": 3,
      "rank": -5,
      "src": "books.json",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "items": [
-      "#13 Unt'wis'ted Robes, book to 339: +11.1% coins (other preset), takes 95 points",
-      "#18 Knowledge Is Power, book to 339: +8.35% damage, takes 111 points",
-      "#31 Individuality, book to 339: +3.03% coins (other preset), takes 163 points",
-      "#41 Sharpened Axe, book to 339: +1.1% damage (other preset), takes 177 points",
-      "#44 Gilded Sword, book to 339: +0.951% damage, takes 102 points"
+      "#16 Unt'wis'ted Robes, book to 364: +13.9% coins, takes 120 points",
+      "#23 Knowledge Is Power, book to 364: +10.1% damage, takes 136 points",
+      "#38 Power Overwhelming, book to 364: +4.05% damage, takes 25 points",
+      "#41 Individuality, book to 364: +3.46% coins, takes 188 points",
+      "#45 Symbols Of Beyond ~p, book to 364: +1.56% damage, takes 65 points"
      ],
      "need": 0,
-     "age_h": 8.6
+     "age_h": -0.0
     },
     {
      "who": "Cat",
@@ -978,34 +978,22 @@
     },
     {
      "who": "Ticles",
-     "system": "Lab",
-     "text": "Lab: swap Chocolatey Chip for Wood Chip",
-     "why": "+1.55% kills while fighting, nothing that counts drops; spare chip from the Repository",
-     "tier": 3,
-     "rank": 1,
-     "src": "books.json",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
-     "need": 0,
-     "age_h": 8.6
-    },
-    {
-     "who": "Ticles",
      "system": "Library",
      "text": "Library: top 5 books",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 25 talents can't be scored",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 21 talents can't be scored",
      "tier": 3,
      "rank": -5,
      "src": "books.json",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "items": [
-      "#30 Stacked Skulls, book to 339: +3.03% kills (other preset), takes 144 points",
-      "#46 Archlord Of The Pirates, book to 339: +0.919% class EXP, takes 116 points",
-      "#50 Symbols Of Beyond ~g, book to 339: +0.824% damage (other preset), takes 70 points",
-      "#51 Veins Of The Infernal, book to 339: +0.795% damage (other preset), takes 91 points",
-      "#52 Speedna, book to 339: +0.778% damage (other preset), takes 168 points"
+      "#40 High Polymer Limbs, book to 364: +3.97% damage, takes 25 points",
+      "#47 Symbols Of Beyond ~g, book to 364: +1.36% damage, takes 95 points",
+      "#50 Veins Of The Infernal, book to 364: +0.944% damage, takes 116 points",
+      "#52 Speedna, book to 364: +0.832% damage, takes 193 points",
+      "#53 Crew Rowing Strength, book to 364: +0.616% damage, takes 170 points"
      ],
      "need": 0,
-     "age_h": 8.6
+     "age_h": -0.0
     }
    ],
    "park": {
@@ -1077,20 +1065,20 @@
      "who": "Tastic",
      "system": "Library",
      "text": "Library: top 5 books",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 30 talents can't be scored",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored",
      "tier": 3,
      "rank": -5,
      "src": "books.json",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "items": [
-      "#8 'str'ess Tested Garb, book to 339: +14.7% coins, takes 116 points",
-      "#11 Carry A Big Stick, book to 339: +11.7% damage, takes 72 points",
-      "#23 Strength In Numbers, book to 339: +6.93% damage, takes 112 points",
-      "#45 Firmly Grasp It, book to 339: +0.927% coins (other preset), takes 154 points",
-      "#48 Gamer Strength, book to 339: +0.842% damage, takes 139 points"
+      "#9 'str'ess Tested Garb, book to 364: +17.7% coins, takes 141 points",
+      "#13 Carry A Big Stick, book to 364: +15.7% damage, takes 97 points",
+      "#27 Strength In Numbers, book to 364: +8.39% damage, takes 137 points",
+      "#49 Firmly Grasp It, book to 364: +1.04% coins (other preset), takes 179 points",
+      "#51 Divine Intervention, book to 364: +0.942% damage, takes 51 points"
      ],
      "need": 0,
-     "age_h": 8.6
+     "age_h": -0.0
     },
     {
      "who": "Tastic",
@@ -1456,22 +1444,34 @@
     },
     {
      "who": "Bish",
+     "system": "Lab",
+     "text": "Lab: swap Chocolatey Chip for Silkrode Nanochip",
+     "why": "+10.6% class EXP while fighting, nothing that counts drops; spare chip from the Repository",
+     "tier": 3,
+     "rank": 1,
+     "src": "books.json",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "need": 0,
+     "age_h": -0.0
+    },
+    {
+     "who": "Bish",
      "system": "Library",
      "text": "Library: top 5 books",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 22 talents can't be scored",
      "tier": 3,
      "rank": -5,
      "src": "books.json",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "items": [
-      "#1 Power Overwhelming, book to 339: +25.8% damage (other preset), takes 134 points",
-      "#12 Unt'wis'ted Robes, book to 339: +11.6% coins, takes 105 points",
-      "#20 Knowledge Is Power, book to 339: +7.97% damage, takes 95 points",
-      "#38 Gilded Sword, book to 339: +1.25% damage, takes 138 points",
-      "#39 Symbols Of Beyond ~p, book to 339: +1.19% damage, takes 65 points"
+      "#1 Power Overwhelming, book to 364: +33.3% kills, takes 159 points",
+      "#11 Unt'wis'ted Robes, book to 364: +16.7% kills, takes 130 points",
+      "#12 Ice Shards, book to 364: +16.7% kills, takes 239 points",
+      "#19 Energy Bolt, book to 364: +11.1% kills (other preset), takes 140 points",
+      "#20 Mini Fireball, book to 364: +11.1% kills (other preset), takes 108 points"
      ],
      "need": 0,
-     "age_h": 8.6
+     "age_h": -0.0
     }
    ],
    "park": {
@@ -1515,9 +1515,9 @@
      "tier": 2,
      "rank": 0,
      "src": "upgrades.json:breeding",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 21,
-     "age_h": 8.6
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
@@ -1653,20 +1653,20 @@
      "who": "Tacular",
      "system": "Library",
      "text": "Library: top 5 books",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 45 talents can't be scored",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 35 talents can't be scored",
      "tier": 3,
      "rank": -5,
      "src": "books.json",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "items": [
-      "#6 High Polymer Limbs, book to 339: +18.2% damage, takes 99 points",
-      "#14 Garb Of Un'agi'ng Quality, book to 339: +10.9% coins (other preset), takes 101 points",
-      "#34 Unreal Agility, book to 339: +2.19% coins (other preset), takes 117 points",
-      "#47 Gilded Sword, book to 339: +0.916% damage, takes 99 points",
-      "#53 Veins Of The Infernal, book to 339: +0.708% damage, takes 83 points"
+      "#6 High Polymer Limbs, book to 364: +22.8% kills, takes 124 points",
+      "#17 Garb Of Un'agi'ng Quality, book to 364: +13.5% coins (other preset), takes 126 points",
+      "#32 Bear Trap, book to 364: +6.16% kills, takes 152 points",
+      "#33 Nacho Party, book to 364: +6.16% kills, takes 149 points",
+      "#34 Ballista, book to 364: +5.8% kills, takes 143 points"
      ],
      "need": 0,
-     "age_h": 8.6
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
@@ -1731,33 +1731,33 @@
     {
      "who": "Totle",
      "system": "Lab",
-     "text": "Lab: swap Conductive Processor for Silkrode Nanochip",
-     "why": "+9.3% damage while fighting, nothing that counts drops; spare chip from the Repository",
+     "text": "Lab: swap Conductive Processor for Wood Chip",
+     "why": "+0.141% kills while fighting, nothing that counts drops; spare chip from the Repository",
      "tier": 3,
      "rank": 1,
      "src": "books.json",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": 8.6
+     "age_h": -0.0
     },
     {
      "who": "Totle",
      "system": "Library",
      "text": "Library: top 5 books",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 28 talents can't be scored",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 27 talents can't be scored",
      "tier": 3,
      "rank": -5,
      "src": "books.json",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "items": [
-      "#15 Lucky Hit, book to 339: +10.6% damage, takes 194 points",
-      "#19 Voodoo Statufication, book to 339: +8.03% Spelunking EXP (other preset), takes 59 points",
-      "#26 F'luk'ey Fabrics, book to 339: +3.98% damage, takes 149 points",
-      "#27 Eternal Luk, book to 339: +3.9% damage (other preset), takes 239 points",
-      "#28 Gilded Sword, book to 339: +3.59% damage, takes 169 points"
+      "#18 Lucky Hit, book to 364: +11.8% damage, takes 219 points",
+      "#22 Voodoo Statufication, book to 364: +10.9% Spelunking EXP (other preset), takes 84 points",
+      "#35 Maestro Transfusion, book to 364: +5.05% Spelunking EXP, takes 220 points",
+      "#37 F'luk'ey Fabrics, book to 364: +4.2% damage (other preset), takes 174 points",
+      "#39 Eternal Luk, book to 364: +4.05% damage (other preset), takes 264 points"
      ],
      "need": 0,
-     "age_h": 8.6
+     "age_h": -0.0
     }
    ],
    "park": {
@@ -1798,20 +1798,20 @@
      "who": "Matic",
      "system": "Library",
      "text": "Library: top 5 books",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 23 talents can't be scored",
      "tier": 3,
      "rank": -5,
      "src": "books.json",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "items": [
-      "#5 'str'ess Tested Garb, book to 339: +20.8% coins, takes 179 points",
-      "#16 Carry A Big Stick, book to 339: +10.4% damage, takes 62 points",
-      "#21 Strength In Numbers, book to 339: +7.62% damage, takes 136 points",
-      "#25 Built Different, book to 339: +4.78% coins, takes 239 points",
-      "#42 Absolute Unit, book to 339: +1.01% coins (other preset), takes 158 points"
+      "#5 'str'ess Tested Garb, book to 364: +23.5% coins, takes 204 points",
+      "#8 Guardian Disciple, book to 364: +18.5% kills, takes 264 points",
+      "#15 Carry A Big Stick, book to 364: +14.7% damage, takes 87 points",
+      "#26 Strength In Numbers, book to 364: +8.9% damage, takes 161 points",
+      "#29 Power Strike, book to 364: +7.69% kills, takes 178 points"
      ],
      "need": 0,
-     "age_h": 8.6
+     "age_h": -0.0
     }
    ],
    "park": {
@@ -1839,20 +1839,20 @@
      "who": "Naut",
      "system": "Library",
      "text": "Library: top 5 books",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 27 talents can't be scored",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 24 talents can't be scored",
      "tier": 3,
      "rank": -5,
      "src": "books.json",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "items": [
-      "#2 Power Overwhelming, book to 339: +25.6% damage, takes 135 points",
-      "#10 Unt'wis'ted Robes, book to 339: +12.1% coins, takes 100 points",
-      "#17 Knowledge Is Power, book to 339: +9.08% damage, takes 110 points",
-      "#35 Believer Strength, book to 339: +1.77% damage, takes 239 points",
-      "#49 Symbols Of Beyond ~p, book to 339: +0.829% damage, takes 42 points"
+      "#2 Power Overwhelming, book to 364: +30.6% damage, takes 160 points",
+      "#14 Unt'wis'ted Robes, book to 364: +15.1% coins, takes 125 points",
+      "#21 Knowledge Is Power, book to 364: +11.1% damage, takes 135 points",
+      "#24 Meteor Shower, book to 364: +9.52% kills, takes 188 points",
+      "#36 Energy Bolt, book to 364: +4.76% kills, takes 140 points"
      ],
      "need": 0,
-     "age_h": 8.6
+     "age_h": -0.0
     }
    ],
    "park": {
@@ -1880,20 +1880,20 @@
      "who": "Topher",
      "system": "Library",
      "text": "Library: top 5 books",
-     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 36 talents can't be scored",
+     "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored",
      "tier": 3,
      "rank": -5,
      "src": "books.json",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "items": [
-      "#7 Carry A Big Stick, book to 339: +16.2% damage, takes 99 points",
-      "#9 'str'ess Tested Garb, book to 339: +13.2% coins, takes 132 points",
-      "#22 Strength In Numbers, book to 339: +7.56% damage, takes 121 points",
-      "#36 Gilded Sword, book to 339: +1.7% damage, takes 179 points",
-      "#37 Built Different, book to 339: +1.52% coins (other preset), takes 51 points"
+      "#7 Carry A Big Stick, book to 364: +21% kills, takes 124 points",
+      "#10 'str'ess Tested Garb, book to 364: +17.7% coins, takes 157 points",
+      "#25 Strength In Numbers, book to 364: +9.06% damage, takes 146 points",
+      "#28 Bear Swipe, book to 364: +8% kills, takes 177 points",
+      "#31 Power Strike, book to 364: +7% kills, takes 156 points"
      ],
      "need": 0,
-     "age_h": 8.6
+     "age_h": -0.0
     }
    ],
    "park": {
@@ -1949,9 +1949,9 @@
      "tier": 3,
      "rank": 1,
      "src": "books.json",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": 8.6
+     "age_h": -0.0
     },
     {
      "who": "Tachio",
@@ -1961,14 +1961,14 @@
      "tier": 3,
      "rank": -5,
      "src": "books.json",
-     "save_utc": "2026-12-20T15:48:08.391000+00:00",
+     "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "items": [
-      "#29 Gilded Sword, book to 339: +3.47% damage (other preset), takes 239 points",
-      "#33 Sharpened Axe, book to 339: +2.21% damage, takes 239 points",
-      "#43 Lucky Clover, book to 339: +0.978% damage (other preset), takes 239 points"
+      "#42 Gilded Sword, book to 364: +3.45% damage (other preset), takes 264 points",
+      "#44 Sharpened Axe, book to 364: +2.44% damage, takes 264 points",
+      "#48 Lucky Clover, book to 364: +1.08% damage (other preset), takes 264 points"
      ],
      "need": 0,
-     "age_h": 8.6
+     "age_h": -0.0
     }
    ],
    "park": {
