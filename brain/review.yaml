@@ -587,27 +587,26 @@ decisions:
         why: "you have everything else. Pulse calls the Opal one well worth the farm. They still have to come up in the jewel rotation"
   - system: Traps
     date: 2026-12-22
-    reviewed_save: 20261222T1325
+    reviewed_save: 20261222T1356
     calc: batch5_review:traps
     replaces_src: any
-    verdict: >-
-      Vial critters that one box can finish go first, because creators want vials at 13. The old card said to vote shiny critters, but Statues leads that vote and is worth more to you. Shinies only get worked in a shiny week, with short claims.
-    ends: "never on its own: it is checked every pull"
-    until_changes: {open: true}
-    cites: ["P5GrP_nwnqA -", "NfjrxaFR91w -", "GgGwaPlW90M 00:42:23"]
+    verdict: Zack's full reset. Tuttle and Froge traps were doing nothing (Turtle Tisane is maxed, both are green stacked). Every trap now works toward the last critter vials at 13, on 10h boxes, whole characters at a time. Shinies only get worked in a shiny week, with short claims.
+    cites: ['P5GrP_nwnqA -', 'NfjrxaFR91w -', '25yYNTlhXvI 00:26:16', '0WwgOEjn99s 00:24:06']
     lines:
-      - who: Tacular
-        needs: shiny
-        text: "it's shiny critter week: put 20-minute Royal Traps on Shiny Froge with Shiny Snitch on, and claim as often as you're on"
-        why: "every trap is capped at one shiny per claim, so short claims beat long ones (Pulse, Griffy)"
-      - who: Tacular
-        needs: ex
-        text: "put {ex}'s traps on critters instead of EXP only"
-        why: "{ex} is far past the level for the best critter traps, so EXP traps give nothing you need"
-      - who: Tacular
-        needs: jobs
-        text: "when the long traps come up ({day}), split {n} of them: {list}. The rest go back on what they're on"
-        why: "one 40-hour box finishes each of these vials. Creators want vials at 13, so that one goes first"
+    - who: Tacular
+      needs: shiny
+      text: "it's shiny critter week: put 20-minute Royal Traps on Shiny Froge with Shiny Snitch on, and claim as often as you're on"
+      why: every trap is capped at one shiny per claim, so short claims beat long ones (Pulse, Griffy)
+    - who: Tacular
+      needs: reset
+      text: "reset every trap to 10-hour Royal boxes, all 8 traps per character. {setup}"
+      why: "finishes the last {nv} critter vials in {rounds} rounds, about {fast} days at two resets a day. Each vial at 13 makes every vial 1.02x stronger. What's in the traps now feeds nothing you need. 10 hours instead of 40 is my read"
+    - who: Tacular
+      needs: running
+      text: "keep the 10-hour trap setup running and level the vials as critters come in, about {rounds} more rounds"
+      why: it still covers all {nv} critter vials left to 13. Reset when you're on, the W3 drone catches the rest once a day
+    until_changes: {open: true}
+    ends: never on its own, it is checked every pull
   - system: Refinery
     date: 2026-12-22
     reviewed_save: 20261222T1325

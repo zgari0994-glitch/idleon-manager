@@ -40,15 +40,22 @@ tasks:
 ```
 <!-- GOAL:END -->
 
+## Zack's corrections (beat creators and math)
+- 2026-12-22: full reset. He won't wait 34 to 40 hours or time traps. Losing what's in a running trap is fine.
+
 ## How it works
 - Shinies are capped at one per trap per claim, so 20-minute claims beat long boxes. Normal critters come from the 40-hour boxes (Pulse NfjrxaFR91w, Griffy GgGwaPlW90M 00:42:23).
 - EXP-only traps give no critters. Totle's 8 were on that (save 20261222T1325).
 
 ## What matters at each stage
-- Now: vials one box can finish, 13 first. Shiny week only: 20-minute Royal Traps with Shiny Snitch, claim non-stop (Pulse P5GrP_nwnqA, NfjrxaFR91w).
+- Now: `model/trap_reset.py`. Bunny, Honker and Mousey vials to 13 on 10h Royal boxes, about 5 rounds of all traps. The older plan only looked one level ahead and missed that all three finish in days.
+- 10h box vs 40h: about 20% more critters an hour when reset on time (corgan). Creators use 20h to 40h; 10h is my read for how he plays.
+- After the vials: Nature traps for EXP on the 10 low trappers (about 75; Totle is 124), placed with Totle's EXP setup (Griffy 2026-08-03, 2026-09-27).
+- Shiny week only: 20-minute Royal Traps with Shiny Snitch, claim non-stop (Pulse P5GrP_nwnqA, NfjrxaFR91w).
 - Every shiny has a use: Glimbo, green stacks, the frog vial, tortoise (Pulse).
 
 ## What to skip
+- Tuttle and Froge traps: Turtle Tisane is maxed and both are green stacked.
 - Voting shiny critters just because it's up. Check what Statues is polling first.
 
 ## Links

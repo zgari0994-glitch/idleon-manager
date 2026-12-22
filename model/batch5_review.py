@@ -18,17 +18,11 @@ def merit(D):
 
 
 def traps():
-    """Vial critters one box can finish go first (on Totle's idle EXP traps), shinies only in a shiny week."""
-    import trapplan
-    D = load(); L = trapplan.plan()['lines']; T = res(D, 'traps')['chars']; v = D.get('account.voteBallot')
-    jobs = [m.groups() for m in (re.match(r'Put (\d+) traps? on (.+?) \((.+?)\) for (.+?) (\d+) -> (\d+)$', x['text']) for x in L if x['kind'] == 'vial') if m]
-    jobs.sort(key=lambda j: (int(j[5]) != 13, int(j[0])))      # a vial reaching 13 is the creators' target, so it goes first
-    ex = next((x['text'].split(':')[0] for x in L if x['kind'] == 'switch'), None); short_ex = {'Autistotle': 'Totle'}.get(ex, ex)
-    due = max((t['hours_left'] for c in T for t in c['saved_traps'] if c['name'] != 'Autistotle'), default=0); at = datetime.datetime.fromtimestamp(D.save_time if D.save_time < 1e11 else D.save_time / 1000, datetime.timezone.utc) + datetime.timedelta(hours=due)
-    from zoneinfo import ZoneInfo
-    day = at.astimezone(ZoneInfo('America/New_York')).strftime('%a %-I%p').replace('AM', 'am').replace('PM', 'pm')
+    """Every trap toward a critter vial at 13 on 10h boxes (trap_reset.py, Zack's reset 2026-12-22); shinies only in a shiny week."""
+    import trap_reset
+    D = load(); v = D.get('account.voteBallot')
     shiny = 'Shiny_Critters' in v['selectedMeritocracyBonus']['description']
-    return {'open': True, 'jobs': bool(jobs) or None, 'list': ', '.join(f"{n} on {c} ({vi} {a} to {b})" for n, c, _, vi, a, b in jobs), 'n': sum(int(j[0]) for j in jobs), 'ex': short_ex, 'day': day, 'shiny': shiny or None}
+    return {'open': True, 'shiny': shiny or None, **trap_reset.card(D, [c for c in res(D, 'traps')['chars'] if not c.get('error')])}
 
 
 def refinery():
