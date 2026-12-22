@@ -63,12 +63,13 @@ def build():
     ratio = {t['k']: t['gold'] / t['give'] for t in trades}
 
     def gold_curve(edge_h):
-        """Gold banked over time if the hauler sits at The Edge for edge_h hours first. A trade takes 20% of the stack."""
+        """Gold banked over time if the hauler sits at The Edge for edge_h hours first. Each trade takes 20% of the stack, repeatable until it is empty."""
         p, g, out_ = dict(enumerate(pile)), pile[0], [(0, pile[0])]; last = 0
         for h, k in slots:
             d = max(0, min(h, edge_h) - min(last, edge_h)); p[ek] += d * rate['c']; p[ek + 1] += d * rate['r']; last = h
             give = max(.2 * p[k], floor)
-            if p[k] >= give: p[k] -= give; g += give * ratio[k]
+            n_ = int(p[k] / give + 1e-9)   # game code: no one-per-window limit, the price is fixed at map load, so 5 clicks empty the stack
+            p[k] -= n_ * give; g += n_ * give * ratio[k]
             out_.append((h, g))
         return out_
     curves = {e: gold_curve(e) for e in range(0, 721, 8)}
@@ -98,20 +99,24 @@ def build():
     # next trade worth taking that can be paid now
     lvl_now = sorted((b['level'] for b in boats), reverse=True)
     # gold level-ups the next payable trade buys on the next boat
-    up = next((t for t in trades if t['ts'] + SLOT > now - 12 * 3600 and t['ok'] and n and R[n['boat'], 'loot']['type'] == 0 and pile[0] + t['gold'] >= cost(0, n['loot']) * disc), None)   # big enough for a level on the next boat; 12h slack: Zack saw a trade 12h after its Toolbox slot (T271)
-    buys, g = 0, pile[0] + (up['gold'] if up else 0)
+    trips = lambda t: int(t['have'] / t['give'] + 1e-9)
+    up = next((t for t in live if t['ok'] and n and R[n['boat'], 'loot']['type'] == 0 and pile[0] + trips(t) * t['gold'] >= cost(0, n['loot']) * disc), None)   # big enough for a level on the next boat
+    up_all = trips(up) * up['gold'] if up else 0
+    buys, g = 0, pile[0] + up_all
     if n:
         while R[n['boat'], 'loot']['type'] == 0 and g >= cost(0, n['loot'] + buys) * disc: g -= cost(0, n['loot'] + buys) * disc; buys += 1
     # last Edge trade inside the farming window = when the hauler moves on
-    edge_last = next((when(x['ts']) for x in reversed(live) if n and x['k'] in (ek, ek + 1) and x['gold'] > 1e12 and (x['ts'] - now) / 3600 <= n['edge_h']), None)
+    edge_last = next((when(x['ts']) for x in reversed(live) if n and x['k'] in (ek, ek + 1) and x['gold'] > 1e12 and (x['ts'] - now) / 3600 <= (n['edge_h'] if n['island_h'] else n['hours'] + 1)), None)
     on = sa['captainsOnBoats']; T4 = lambda v: f"{v / 1e12:.1f}T"
     # upgrades corgan's cheapest-first list would buy that eat the trade stock, the next boat's loot, or its gold
     hold = {0, ek} | ({k for k in range(1, 35) if n and item(k) in n['needs']})
     skip = sorted({b + 1 for (b, st), c in R.items() if c['type'] in hold and n and b != n['boat'] and cost(c['type'], boats[b][st]) * disc <= pile[c['type']]})
     return {'snapshot': D.stamp, 'corgan_save': s['snapshot'], 'save_utc': s['save_utc'], 'edge_last': edge_last, 'skip_boats': ', '.join(map(str, skip)) or 'none',
-            'gold_x': up['gold'] / pile[0] if up else 0, 'trade_gold_T': T4(up['gold']) if up else '', 'next_level': n['level'] if n else None, 'next_loot_to': n['loot_to'] if n else None,
+            'gold_x': up_all / pile[0], 'trade_clicks': trips(up) if up else 0, 'trade_gold_T': T4(up_all) if up else '', 'next_level': n['level'] if n else None, 'next_loot_to': n['loot_to'] if n else None,
             'next_speed_to': n['speed_to'] if n else None, 'next_days': n['days'] if n else None, 'finder_x': F(best_isl) / next(F(x) for x in s['artifacts']['by_island'] if x['island'] == s['fleet'][0]['islandIdx']),
             'trade_item': up['item'] if up else None, 'trade_look': {29: 'blue ring', 30: 'green ring', 28: 'stone music note'}.get(up['k'], up['item']) if up else None, 'trade_start': up['start'] if up else None, 'trade_end': up['end'].split(' ', 3)[-1] if up else None,
+            'after_edge': f"then move it to {n['islands'][0]}" if n and n['islands'] else 'which should pay for the last levels',
+            'curve_check': [(round(h), round(g / 1e12, 1)) for h, g in curves[n['edge_h']] if h <= n['hours'] + 1] if n and n['needs'].get('Gold Bars') else [], 'haul_common_h': rate['c'],
             'captain_boats': {c: v + 1 for c, v in on.items()}, 'boats': boats, 'at400': len(big), 'total': len(boats), 'levels': lvl_now,
             'big_share_pct': 100 * sum(T[b]['treasurePerHour'] for b in big) / fleet, 'next': n, 'order': out,
             'hauler': hauler + 1, 'next_no': n['boat'] + 1 if n else None, 'hauler_lv': next(b['level'] for b in boats if b['boat'] == hauler), 'hauler_captain': chr(65 + T[hauler]['captainIdx']),

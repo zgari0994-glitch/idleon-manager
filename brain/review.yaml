@@ -22,9 +22,9 @@ decisions:
         why: "keeps about {keep_rec_pct:.0f}% of your loot instead of {keep_now_pct:.0f}%, and the pile still won't fill in 8h"
       - who: Ticles
         needs: trade
-        text: "when the trader asks for the {trade_look} ({trade_item}), take it for about {trade_gold_T} gold, then put {trade_buys} loot levels on Boat {next_no}"
-        why: "{gold_x:.0f}x the gold you have banked. Go by the picture: the schedule says {trade_start} ET but may run 12h late. Until then don't upgrade boats {skip_boats}: they'd spend the loot or gold this needs"
+        text: "between {trade_start} and {trade_end} ET, load into a map, open the trader and take the {trade_look} trade {trade_clicks} times ({trade_item}) for about {trade_gold_T} gold. Then put {trade_buys} loot levels on Boat {next_no}"
+        why: "{gold_x:.0f}x the gold you have banked. The trade only updates when you load into a map, and you can repeat it until the loot runs out. Until then don't upgrade boats {skip_boats}: they'd spend what this needs"
       - who: Ticles
         needs: next_no
         text: "push Boat {next_no} to 400 next (now {next_level}): loot to {next_loot_to}, speed to {next_speed_to}"
-        why: "400 gives it 3x treasure, speed and artifact chance (Pulse). Roughly {next_days:.0f} days if you collect every 8h. Keep Boat {hauler} at {first_stop} through the one after it too (around {edge_last}), then move it to {then_stop}"
+        why: "400 gives it 3x treasure, speed and artifact chance (Pulse). About {next_days:.0f} days at best, if Boat 2 moves now and you collect every 8h. Keep Boat {hauler} at {first_stop} until the {edge_last} ET trade, {after_edge}"

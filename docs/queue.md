@@ -8,7 +8,7 @@ Thread 271, 2026-12-21 (A: Zack "Set up what you need then test in the latest sa
 - Review step built and live for Sailing only: model/review.py + brain/review.yaml, calc model/sailing_review.py, "reviewed" / "not reviewed yet" on cards.html and tools/card.py. PLAN 2.1, 2.5, 2.10, 2.15 changed.
 - Library: tools/build_library.py (brain/Library.md, brain/worlds/, claims block on pages with a written guide). Sailing guide written. New tags rebuild guidance.json + library (tag-queue.yml).
 - FOUND, not fixed: cards.html still shows the old Spelunking main goal (brain.py needs() reads priority.json; mainpick only reaches cards96 and the brief). The next review replaces it.
-- OPEN: trader clock. Zack saw red mushroom (T17) at 7:04 PM ET 12-21, Toolbox slot 7 AM to 1 PM. Either the game runs 12h behind Toolbox's slots or his trader screen hadn't refreshed. Next look settles it: snowman (T11) = Toolbox right.
+- SOLVED: trader clock. Toolbox's slots are right; the game sets the trade at map load, so a parked character shows an old one. No per-window limit either (5 clicks empty the stack). Source: N.js, how-to in CLAUDE.md.
 - NEXT TODO: once Zack has checked the sailing call in game: guides for sigils + death_note, then review the main goal and the 11 parks. Daily scheduled review only after Zack OKs the measured cost.
 
 Thread 270, 2026-12-21 (A: Zack "Do patch or whatever is remaining"). Runs green at start (runner cogs 12-20 22:33, zack-pull 22:30, rescore 22:36). Save 20261220T2226, no pull since.

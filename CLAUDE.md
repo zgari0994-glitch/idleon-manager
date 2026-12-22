@@ -41,6 +41,9 @@ Built in zack-pull by model/checklist.py. GLOBAL section = jobs anyone can do (t
 ## Tag queue (T260, A: Zack 2026-12-20)
 Transcripts the video watch adds are tracked in sources/creators/tag_queue.csv, rebuilt from the files by `python3 tools/tag_queue.py` (waiting = transcript with no sources/creators/<creator>/tags/<id>.csv). tag_priority.csv is the old one-time list, history only. Tag only when Zack says to ("tag"/"action it"): give the count and a call estimate first, then tag per handoff/tagging_spec.md, newest first, and rerun tools/tag_queue.py after.
 
+## Game mechanics nobody documents (A: Zack 2026-12-21: "you need to know how to find that info, it's not hidden")
+Look it up before asking Zack. The game's own code settles it: built-in browser on his PC -> legendsofidleon.com/ytGl5oc/N.js (open that file directly, never the game page), then javascript_tool: fetch('/ytGl5oc/N.js') and regex the text (27 MB, return only small slices). Start from the formula name or constant in Toolbox's parser. Log what you find on that system's page.
+
 ## Docs (open only when needed)
 docs/pipeline.md (pull steps, data layer, owners, weekly boss) · docs/guidance.md (creator rules) · docs/cards.md · docs/planners.md · docs/scoring.md · docs/layout.md
 

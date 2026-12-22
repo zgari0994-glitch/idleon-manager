@@ -3,18 +3,79 @@
  "corgan_save": "20261221T0025",
  "save_utc": "2026-12-21T00:25:39.224000+00:00",
  "edge_last": "Thu Dec 24 7 PM",
- "skip_boats": "4, 5, 19",
- "gold_x": 57.47154225120483,
- "trade_gold_T": "4.6T",
+ "skip_boats": "4, 19",
+ "gold_x": 287.3577112560241,
+ "trade_clicks": 5,
+ "trade_gold_T": "23.2T",
  "next_level": 357,
- "next_loot_to": 219,
- "next_speed_to": 181,
- "next_days": 7.862806143213331,
+ "next_loot_to": 233,
+ "next_speed_to": 167,
+ "next_days": 2.8886623390046537,
  "finder_x": 11.450145768668824,
  "trade_item": "The Edge common loot",
  "trade_look": "blue ring",
  "trade_start": "Tue Dec 22 1 AM",
  "trade_end": "7 AM",
+ "after_edge": "which should pay for the last levels",
+ "curve_check": [
+  [
+   0,
+   0.1
+  ],
+  [
+   0,
+   0.1
+  ],
+  [
+   3,
+   31.0
+  ],
+  [
+   9,
+   31.1
+  ],
+  [
+   15,
+   31.1
+  ],
+  [
+   21,
+   31.1
+  ],
+  [
+   27,
+   31.1
+  ],
+  [
+   33,
+   31.1
+  ],
+  [
+   39,
+   31.1
+  ],
+  [
+   45,
+   31.1
+  ],
+  [
+   51,
+   31.1
+  ],
+  [
+   57,
+   31.1
+  ],
+  [
+   63,
+   31.1
+  ],
+  [
+   69,
+   153.3
+  ]
+ ],
+ "haul_common_h": 1129746854.63891,
  "captain_boats": {
   "A": 1,
   "B": 2,
@@ -189,19 +250,16 @@
   "level": 357,
   "loot": 190,
   "speed": 167,
-  "hours": 188.70734743711995,
-  "edge_h": 72,
-  "island_h": 116.70734743711995,
-  "loot_to": 219,
-  "speed_to": 181,
+  "hours": 69.32789613611169,
+  "edge_h": 56,
+  "island_h": 0.0,
+  "loot_to": 233,
+  "speed_to": 167,
   "needs": {
-   "Gold Bars": 46714611506087.336,
-   "Safari Island common loot": 137899996933.74396
+   "Gold Bars": 153213041937396.78
   },
-  "islands": [
-   "Safari Island"
-  ],
-  "days": 7.862806143213331
+  "islands": [],
+  "days": 2.8886623390046537
  },
  "order": [
   {
@@ -209,38 +267,35 @@
    "level": 357,
    "loot": 190,
    "speed": 167,
-   "hours": 188.70734743711995,
-   "edge_h": 72,
-   "island_h": 116.70734743711995,
-   "loot_to": 219,
-   "speed_to": 181,
+   "hours": 69.32789613611169,
+   "edge_h": 56,
+   "island_h": 0.0,
+   "loot_to": 233,
+   "speed_to": 167,
    "needs": {
-    "Gold Bars": 46714611506087.336,
-    "Safari Island common loot": 137899996933.74396
+    "Gold Bars": 153213041937396.78
    },
-   "islands": [
-    "Safari Island"
-   ],
-   "days": 7.862806143213331
+   "islands": [],
+   "days": 2.8886623390046537
   },
   {
    "boat": 3,
    "level": 303,
    "loot": 167,
    "speed": 136,
-   "hours": 197.86974650945928,
-   "edge_h": 96,
-   "island_h": 95.02651555558565,
-   "loot_to": 226,
-   "speed_to": 174,
+   "hours": 105.32789613611169,
+   "edge_h": 56,
+   "island_h": 46.50807108640926,
+   "loot_to": 234,
+   "speed_to": 166,
    "needs": {
-    "Gold Bars": 89625840047272.45,
-    "Beachy Coast common loot": 107440759443.6554
+    "Gold Bars": 170152413140584.34,
+    "Beachy Coast common loot": 52627199412.630745
    },
    "islands": [
     "Beachy Coast"
    ],
-   "days": 8.24457277122747
+   "days": 4.388662339004654
   },
   {
    "boat": 19,
@@ -592,7 +647,7 @@
   "have": 11299565518.936,
   "ok": true
  },
- "trade_buys": 8,
+ "trade_buys": 21,
  "trades": [
   {
    "ts": 1797897600,
@@ -992,5 +1047,5 @@
   }
  ],
  "first_stop": "The Edge",
- "then_stop": "Safari Island"
+ "then_stop": null
 }
