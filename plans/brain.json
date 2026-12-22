@@ -17,9 +17,9 @@
    "system": "sailing",
    "lines": 2,
    "moved_up": 2,
-   "jumped": 4,
+   "jumped": 2,
    "jumped_need": 0,
-   "jumped_top": "Ticles: Craft Brimstone Launcher (Anvil)",
+   "jumped_top": "Ticles: Glimbo: trade Char Coral for Monster Tax x15",
    "note": null
   }
  ],
@@ -61,7 +61,8 @@
   "spec 45 card parks",
   "spec 47 Storage sources",
   "spec 51 new cogs",
-  "spec 8/15/39 earnable list + golden vine"
+  "spec 8/15/39 earnable list + golden vine",
+  "ERROR ready: cannot access local variable 'own' where it is not associated with a value"
  ],
  "cards": {
   "Global": {
@@ -113,6 +114,62 @@
     },
     {
      "who": "Global",
+     "system": "Statues",
+     "text": "Statues: burn spare time candy at Poops in the W1 sewers for Feisty statues, on your best drop rate character",
+     "why": "Feisty is 413 and Pulse wants 700. Feisty times Dragon (202, he wants 400) is the biggest W7 damage lever because it multiplies damage food",
+     "tier": 1,
+     "rank": 0,
+     "src": "review:Statues",
+     "save_utc": null,
+     "need": 0,
+     "goal": null,
+     "age_h": 0,
+     "reviewed": "20261222T1325"
+    },
+    {
+     "who": "Global",
+     "system": "Stamps",
+     "text": "Stamps: raise the max level on the 95 stamps you can already pay for in full. Start with: Mason Jar, Crystallin, Triad Essence, Intellectostampo, Egg, Summoner Stone, Kapow, Lab Tube",
+     "why": "110 of 114 stamps are sitting at their max, so that's what holds your total at 10,555. Creators want 15,000 to 18,000 here. Pulse calls Mason Jar the strongest stamp",
+     "tier": 1,
+     "rank": 0,
+     "src": "review:Stamps",
+     "save_utc": null,
+     "need": 0,
+     "goal": null,
+     "age_h": 0,
+     "reviewed": "20261222T1325"
+    },
+    {
+     "who": "Global",
+     "system": "Stamps",
+     "text": "Stamps: use your 4 Gilded Stamps on: Multitool, Fishhead, Avast Yar, White Essence",
+     "why": "a Gilded Stamp takes 95% off the material cost of one max level (Griffy). You can't pay full price for these, and you can with one",
+     "tier": 1,
+     "rank": 1,
+     "src": "review:Stamps",
+     "save_utc": null,
+     "need": 0,
+     "goal": null,
+     "age_h": 0,
+     "reviewed": "20261222T1325"
+    },
+    {
+     "who": "Global",
+     "system": "Alchemy",
+     "text": "Alchemy: level these 9 bubbles with materials to reach 70%: Mr Massacre to 117, Power Trithree to 117, Power Tritwo to 117, Hinge Buster to 164, Farquad Force to 140, Endgame Eff I to 140, Sailor At Heart to 140, Slabi Orefish to 140, Slabi Strength to 140. Skip any you can't afford",
+     "why": "21 of 122 bubbles are under 70% and these are the closest, 146 levels in all. Will309 wants 70% across the board at this stage, and Pulse says a weak Alchemy means a weak account",
+     "tier": 1,
+     "rank": 0,
+     "src": "review:Alchemy",
+     "save_utc": null,
+     "need": 0,
+     "goal": null,
+     "age_h": 0,
+     "reviewed": "20261222T1325"
+    },
+    {
+     "who": "Global",
      "system": "Summoning",
      "text": "Summoning: do Cat's summoning buys first, then push Endless from 114 toward 250 until you lose",
      "why": "creators call this one of the biggest levers in the game and you're under half their number. Let mana build up, then rush one lane (Griffy). If you get stuck, units come out about 50% faster in the web version than on Steam (Pulse). Close the Steam game first so the two don't overwrite your save",
@@ -161,11 +218,11 @@
      "tier": 0,
      "rank": 0,
      "src": "refinery.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "items": [
-      "Redox Salts: let it fill, then rank up",
-      "Explosive Salts: let it fill, then rank up",
-      "Spontaneity Salts: let it fill, then rank up",
+      "Redox Salts: full, rank it up (58 to 59)",
+      "Explosive Salts: full, rank it up (41 to 42)",
+      "Spontaneity Salts: full, rank it up (36 to 37)",
       "Dioxide Synthesis: let it fill, then rank up",
       "Purple Salt: let it fill, then rank up",
       "Nullo Salt: let it fill, then rank up",
@@ -173,12 +230,12 @@
      ],
      "need": 21,
      "serves": "feeds salt lick: salts pay for Salt Lick levels",
-     "age_h": 37.0
+     "age_h": -0.0
     },
     {
      "who": "Global",
      "system": "Stamps",
-     "text": "Stamps: 9 things to do",
+     "text": "Stamps: 8 things to do",
      "why": "",
      "tier": 2,
      "rank": 0,
@@ -197,7 +254,6 @@
      "age_h": 37.0,
      "items": [
       "Level Multitool Stamp 180 -> 181 (+1.35% Laboratory EXP on Tastic, +0.39% Laboratory efficiency on Tachio, +0.28% Trapping efficiency on Bish, costs 1.22e+19 coins)",
-      "4 Gilded Stamps unused (use it on the Multitool Stamp max raise: 95% off cuts 74.8M Dust Mote to ~3.74M (you have 747M); +1 level = +1.35% EXP on Tastic (stamp ranking from save 20261221T0025))",
       "Level Maxo Slappo Stamp 98 -> 99 (+0.31% accuracy on Ticles, +0.13% max-hp on Bish, costs 6.98e+18 coins)",
       "Level Intellectostampo 21 -> 22 (+0.37% accuracy on Matic, costs 27.8B coins)",
       "Level Summoner Stone Stamp 8 -> 9 (+0.39% Summoning EXP on Zemo, costs 78.7B coins)",
@@ -206,18 +262,6 @@
       "Level Sashe Sidestamp 70 -> 71 (+0.37% accuracy on Naut, costs 11.8Q coins)",
       "Level Stat Graph Stamp 62 -> 63 (+0.1% coins on Totle, costs 2.90e+20 coins)"
      ]
-    },
-    {
-     "who": "Global",
-     "system": "Alchemy",
-     "text": "Alchemy: 200 particle bubble upgrades left today",
-     "why": "unused ones are lost at the daily reset; put them on Dollar Of Agility (+0.17% coins on Ticles, ~449 particles a level); Fmj (+0.14% defence on Zemo, ~1.23K particles a level) (bubble ranking from save 20261221T0025)",
-     "tier": 2,
-     "rank": 0,
-     "src": "ready.py",
-     "save_utc": "2026-12-22T13:25:51Z",
-     "need": 0,
-     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -243,51 +287,39 @@
     },
     {
      "who": "Global",
-     "system": "Cooking",
-     "text": "Cooking mastery: set Salty 8 to 5, Sweet 1 to 5",
-     "why": "corgan optimal points: 3.39K to 9.53K mastery/hr (+182%)",
-     "tier": 2,
-     "rank": 2,
-     "src": "cooking.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
-     "need": 0,
-     "age_h": 37.0
-    },
-    {
-     "who": "Global",
-     "system": "Dungeons",
-     "text": "Dungeons: 216 boosted runs unused",
-     "why": "boosted runs are banked; spend them on dungeon runs for credits/flurbos",
+     "system": "Clamworks",
+     "text": "Clamworks: buy Lucky Day (439K), Multi-Scalping (110K), Encystation Up (27.8M), Pearl Value (3.8M)",
+     "why": "corgan rank on Tastic (best pearls/hr): Lucky Day +2% pearls/kill, Multi-Scalping +1% pearls/kill, Encystation Up +10% pearls/kill, Pearl Value +1% pearls/kill; 262M pearls owned",
      "tier": 2,
      "rank": 0,
-     "src": "ready.py",
-     "save_utc": "2026-12-22T13:25:51Z",
+     "src": "clamworks.json",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 0,
      "age_h": -0.0
     },
     {
      "who": "Global",
-     "system": "Equinox",
-     "text": "Equinox: open dream needs dungeons: Defeat the Caustic Glaciaxus (last W3 dungeon boss)",
-     "why": "0/1 done; clears it for +25% Equinox Bar fill rate; 216 boosted dungeon runs banked",
+     "system": "Cooking",
+     "text": "Cooking mastery: set Salty 8 to 5, Sweet 1 to 5",
+     "why": "corgan optimal points: 4.99K to 14K mastery/hr (+182%)",
      "tier": 2,
-     "rank": 0,
-     "src": "ready.py",
-     "save_utc": "2026-12-22T13:25:51Z",
+     "rank": 2,
+     "src": "cooking.json",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 0,
      "age_h": -0.0
     },
     {
      "who": "Global",
      "system": "Farming",
-     "text": "Farming: spend 387 land rank points (Soil EXP Boost +161, Soil EXP Superboost +133, Soil EXP Megaboost +93)",
-     "why": "corgan rankXp: +50.1% rank XP",
+     "text": "Farming: spend 392 land rank points (Soil EXP Boost +163, Soil EXP Superboost +135, Soil EXP Megaboost +94)",
+     "why": "corgan rankXp: +50.5% rank XP",
      "tier": 2,
      "rank": 0,
      "src": "farming.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 0,
-     "age_h": 37.0
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -297,9 +329,9 @@
      "tier": 2,
      "rank": 0,
      "src": "fountain.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 0,
-     "age_h": 37.0
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -375,9 +407,9 @@
      "tier": 2,
      "rank": 1,
      "src": "opal.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 0,
-     "age_h": 37.0
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -417,21 +449,21 @@
     {
      "who": "Global",
      "system": "Death Note",
-     "text": "Death Note: 5 of 12 eclipses left, quickest first",
+     "text": "Death Note: 5 of 9 eclipses left, quickest first",
      "why": "corgan's AFK kill credit, not yet checked against a real claim; 4 have no safe AFK map yet",
      "tier": 3,
      "rank": 0,
      "src": "deathnote.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "items": [
-      "Eamsy Earl (W7 Seaweed Street): Cat, 10 min, 21M kills left",
-      "Pufferblob (W7 Puffpuff Overpass): Cat, 1.9h, 231M kills left",
-      "Trench Fish (W7 Deep End of the Koipond): Cat, 5.5h, 605M kills left",
-      "Boomy Mine (W7 Minefield): Cat, 7.7h, 906M kills left",
-      "Shellslug (W7 Barnacle Curb): Cat, 9.3h, 909M kills left"
+      "Pufferblob (W7 Puffpuff Overpass): Zemo, 2.0h, 231M kills left",
+      "Trench Fish (W7 Deep End of the Koipond): Zemo, 5.8h, 605M kills left",
+      "Boomy Mine (W7 Minefield): Zemo, 8.2h, 906M kills left",
+      "Demonblub (W7 Pinpoint Summit): Zemo, 9.9h, 974M kills left",
+      "Pirate Deckhand (W7 Pirate Mess Hall): Ticles, 34h, 164M kills left"
      ],
      "need": 23,
-     "age_h": 37.0
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -487,14 +519,14 @@
     {
      "who": "Global",
      "system": "Cogs",
-     "text": "Cogs: rearrange the board for construction EXP (34 moves)",
+     "text": "Cogs: rearrange the board for construction EXP (35 moves)",
      "why": "+34% construction EXP, build speed drops 52%",
      "tier": 3,
      "rank": 0,
      "src": "cogs.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 0,
-     "age_h": 37.0
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -538,21 +570,21 @@
      "tier": 3,
      "rank": 1,
      "src": "jar.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 0,
-     "age_h": 37.0
+     "age_h": -0.0
     },
     {
      "who": "Global",
      "system": "Jelly",
      "text": "Jelly: save for Another Unlock (56B bloodcells)",
-     "why": "corgan step 1; 7.48B free now, ~3.6 days of his projected wait; boss 22 clear ~22 days out",
+     "why": "corgan step 1; 6.2B free now, ~3.6 days of his projected wait; boss 22 clear ~22 days out",
      "tier": 3,
      "rank": 1,
      "src": "jelly.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 0,
-     "age_h": 37.0
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -661,18 +693,6 @@
    "actions": [
     {
      "who": "Zemo",
-     "system": "Anvil",
-     "text": "Craft Brimstone Warraxe (Anvil)",
-     "why": "damage +29.8% over your Massive Godbreaker, class EXP/hr +8.9%, coins +0.9%; trade: drop rate -0.2%; needs 1 Massive Godbreaker, 2,000 Deepsea Soul, 100,000 Earl Tail; a material is gear worn on your account: unequip it first; 8 more crafts over +5% for this character (crafts from save 20261221T0025, 37h older than latest) (base stats, my read on the trade)",
-     "tier": 2,
-     "rank": 0,
-     "src": "ready.py",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
-     "need": 0,
-     "age_h": 37.0
-    },
-    {
-     "who": "Zemo",
      "system": "Super Talents",
      "text": "Super Talents: you have 2 points to spend",
      "why": "Griffy/Pulse picks, in their order: preset 1 (skilling): Skill Strengthen",
@@ -754,27 +774,15 @@
     },
     {
      "who": "Cat",
-     "system": "Anvil",
-     "text": "Craft Brimstone Aegistaff (Anvil)",
-     "why": "damage +53.9% over your Magnifique Godcaster, class EXP/hr +8.9%, coins +1.7%; trade: drop rate -0.2%; needs 1 Magnifique Godcaster, 2,000 Deepsea Soul, 100,000 Scaled Fragment; a material is gear worn on your account: unequip it first; 8 more crafts over +5% for this character (crafts from save 20261221T0025, 37h older than latest) (base stats, my read on the trade)",
-     "tier": 2,
-     "rank": 0,
-     "src": "ready.py",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
-     "need": 0,
-     "age_h": 37.0
-    },
-    {
-     "who": "Cat",
      "system": "Killroy",
      "text": "Killroy: run W3 Thermonuclear Climb this week (Mage slot)",
-     "why": "sim ~1.38K kills, ~56 skulls (best of 3 eligible; next best Naut 780)",
+     "why": "sim ~1.37K kills, ~64 skulls (best of 3 eligible; next best Naut 782)",
      "tier": 2,
      "rank": 0,
      "src": "killroy.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 0,
-     "age_h": 37.0
+     "age_h": -0.0
     },
     {
      "who": "Cat",
@@ -902,13 +910,27 @@
    "actions": [
     {
      "who": "Ticles",
+     "system": "Glimbo",
+     "text": "Glimbo: make these cheap trades, about 185 in total: Nullo Salt x49, Purple Salt x37, Divinity Pearl x26, Crosslink Salt x14, Deepsea Soul x13, Dioxide Synthesis x12, Voodofish x8, Tuttle x8, Pirate Anchor x6, Purbunni x4. Click one at a time",
+     "why": "uses 5% or less of each stack and takes you from 280 to about 465 trades. Pulse wants 1,000+ for drop rate and Will309 1,200. Keep Neon Coral, 24h candy, ladles and Zenith Clusters for other things",
+     "tier": 1,
+     "rank": 0,
+     "src": "glimbo.json",
+     "save_utc": null,
+     "need": 0,
+     "goal": null,
+     "age_h": 0,
+     "reviewed": "20261222T1325"
+    },
+    {
+     "who": "Ticles",
      "system": "Sailing",
      "text": "Sailing: send Boat 2 to The Edge with captain F, and Boat 1 to Rocky Peaks with captain H. Leave the other 18 alone",
-     "why": "Boat 1 should find an artifact about every 6h there (Arrowhead, 10 AD Tablet, Ashen Urn), 11x what it finds at The Maw. Your two level 400 boats make 97% of all treasure, so swapping the rest isn't worth the clicks",
+     "why": "Boat 1 should find an artifact about every 1h there (Arrowhead, 10 AD Tablet, Ashen Urn), 12x what it finds at The Maw. Your two level 400 boats make 97% of all treasure, so swapping the rest isn't worth the clicks",
      "tier": 1,
      "rank": 0,
      "src": "sailing.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 0,
      "goal": "sailing_boats_400_600",
      "age_h": 0,
@@ -918,11 +940,11 @@
      "who": "Ticles",
      "system": "Sailing",
      "text": "Sailing: lower the minimum chest one step",
-     "why": "keeps about 73% of your loot instead of 34%, and the pile still won't fill in 8h",
+     "why": "keeps about 73% of your loot instead of 73%, and the pile still won't fill in 8h",
      "tier": 1,
      "rank": 1,
      "src": "sailing.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 0,
      "goal": "sailing_boats_400_600",
      "age_h": 0,
@@ -936,7 +958,7 @@
      "tier": 1,
      "rank": 2,
      "src": "sailing.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 0,
      "goal": "sailing_boats_400_600",
      "age_h": 0,
@@ -950,7 +972,7 @@
      "tier": 1,
      "rank": 3,
      "src": "sailing.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 0,
      "goal": "sailing_boats_400_600",
      "age_h": 0,
@@ -958,49 +980,13 @@
     },
     {
      "who": "Ticles",
-     "system": "Anvil",
-     "text": "Craft Brimstone Launcher (Anvil)",
-     "why": "damage +54.5% over your Doublestring Godshooter, class EXP/hr +8.9%, coins +1.3%; trade: drop rate -0.2%; needs 1 Doublestring Godshooter, 2,000 Deepsea Soul, 100,000 Cracked Shell; a material is gear worn on your account: unequip it first; 2 characters want it, materials make 1; 8 more crafts over +5% for this character (crafts from save 20261221T0025, 37h older than latest) (base stats, my read on the trade)",
-     "tier": 2,
-     "rank": 0,
-     "src": "ready.py",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
-     "need": 0,
-     "age_h": 37.0
-    },
-    {
-     "who": "Ticles",
-     "system": "Glimbo",
-     "text": "Glimbo: trade Char Coral for Monster Tax x15",
-     "why": "220 owned covers 15 trades (next 3)",
-     "tier": 2,
-     "rank": 0,
-     "src": "glimbo.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
-     "need": 0,
-     "age_h": 37.0
-    },
-    {
-     "who": "Ticles",
      "system": "Minehead",
-     "text": "Minehead: buy Base Damage II to 22, Golden Tiles to 2, Big Hit Combos to 2",
-     "why": "corgan path: avg damage 28.9K -> 37.1K vs Clownhead 154K HP, win 0.0% -> 0.0%; uses 5.23K of 5.24K",
+     "text": "Minehead: buy Base Damage II to 30, Golden Tiles to 2, Big Hit Combos to 5, Extra Lives to 2, Bettah Numbahs to 41",
+     "why": "corgan path: avg damage 28.9K -> 55.6K vs Clownhead 154K HP, win 0.0% -> 0.1%; uses 26.4K of 27.5K",
      "tier": 2,
      "rank": 0,
      "src": "minehead.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
-     "need": 0,
-     "age_h": 37.0
-    },
-    {
-     "who": "Ticles",
-     "system": "Statues",
-     "text": "Statues: stop depositing Coral, build the 20,000 stack here",
-     "why": "11,048 / 20,000 owned (9,802 on this character); Onyx needs one exact stack, deposits eat it",
-     "tier": 2,
-     "rank": 0,
-     "src": "ready.py",
-     "save_utc": "2026-12-22T13:25:51Z",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 0,
      "age_h": -0.0
     },
@@ -1043,18 +1029,18 @@
      "who": "Tastic",
      "system": "Spelunking",
      "text": "Spelunking: dive W7 Bizarrio",
-     "why": "sim avg depth 66 from 1 (record 1), 65 new depths, ~2.49e+25 amber; next: Pebble Cove 43 new depths; stamina full, regen is wasted; stamina refills in ~45h",
+     "why": "sim avg depth 65 from 1 (record 1), 64 new depths, ~2.33e+25 amber; next: Pebble Cove 47 new depths; stamina full, regen is wasted; stamina refills in ~45h",
      "tier": 0,
      "rank": 0,
      "src": "spelunk.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "party": [
       "Zemo",
       "Cat",
       "Ticles"
      ],
      "need": 54,
-     "age_h": 37.0
+     "age_h": -0.0
     },
     {
      "who": "Tastic",
@@ -1064,22 +1050,10 @@
      "tier": 2,
      "rank": 0,
      "src": "refinery.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 21,
      "serves": "feeds salt lick: salts pay for Salt Lick levels",
-     "age_h": 37.0
-    },
-    {
-     "who": "Tastic",
-     "system": "Anvil",
-     "text": "Craft Brimstone Warraxe (Anvil)",
-     "why": "damage +45.6% over your Massive Godbreaker, class EXP/hr +8.9%, coins +0.5%; trade: drop rate -0.2%; needs 1 Massive Godbreaker, 2,000 Deepsea Soul, 100,000 Earl Tail; a material is gear worn on your account: unequip it first; 7 more crafts over +5% for this character (crafts from save 20261221T0025, 37h older than latest) (base stats, my read on the trade)",
-     "tier": 2,
-     "rank": 0,
-     "src": "ready.py",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
-     "need": 0,
-     "age_h": 37.0
+     "age_h": -0.0
     },
     {
      "who": "Tastic",
@@ -1116,118 +1090,98 @@
      "who": "Tastic",
      "system": "Royal Guardian",
      "text": "Royal Guardian: corgan's low-attention plan, 4 check-ins a day",
-     "why": "about 16.1M currency over 24h",
+     "why": "about 28.6M currency over 24h",
      "tier": 3,
      "rank": 0,
      "src": "royal.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "items": [
       "Now: set the layout (list below)",
-      "3h later: collect, change 23 outposts",
-      "12h later: collect, change 34 outposts",
+      "3h later: collect, change 34 outposts",
+      "12h later: collect, change 2 outposts",
       "24h later: collect",
-      "Level-up points: put them in Expanded Barracks at every outpost (most collection per point)"
+      "Level-up points: put them in Expanded Barracks at every outpost except Encroaching Forest Villas: Greater Education, Salty Shores: Greater Education, Faraway Piers: Greater Education, Shifty Sandbox: Greater Education, Pincer Plateau: Greater Education, Slamabam Straightaway: Greater Education, Deepwater Docks: Greater Education, The Ring: Greater Education, Up Up Down Down: Greater Education, Sands of Time: Greater Education, Djonnuttown: Greater Education, Tucked Away: Advanced Logistics, Where the Branches End: Advanced Logistics (most collection per point)"
      ],
      "more": [
-      "Now, Spore Meadows: 3 Workers, connect to resource node 7",
-      "Now, Froggy Fields: 3 Workers",
+      "Now, Spore Meadows: 3 Workers, connect to resource node 15",
+      "Now, Froggy Fields: 2 Guards, connect to resource node 9",
       "Now, Firespark Gulch: 3 Workers, connect to resource node 3",
-      "Now, Tunnels Entrance: 2 Guards, 1 Worker, connect to resource node 8",
-      "Now, Freefall Caverns: 3 Workers",
-      "Now, The Ol' Straightaway: 1 Guard, 2 Workers, connect to resource node 3",
-      "Now, Echoing Egress: 2 Workers, connect to resource node 3",
+      "Now, Tunnels Entrance: 3 Workers, connect to resource node 2",
+      "Now, Freefall Caverns: 3 Workers, connect to resource node 1",
+      "Now, The Ol' Straightaway: 2 Workers, connect to resource node 2",
+      "Now, Echoing Egress: 2 Workers, connect to resource node 2",
       "Now, Slip Slidy Ledges: 3 Workers, connect to resource node 2",
-      "Now, The Base Of The Bark: 3 Workers",
-      "Now, Valley Of The Beans: 3 Workers",
-      "Now, Rats Nest: 1 Guard, 2 Workers, connect to resource node 7",
-      "Now, Jungle Perimeter: 3 Workers",
-      "Now, Birch Enclave: 2 Workers",
-      "Now, Hollowed Trunk: 3 Workers",
-      "Now, Winding Willows: 2 Workers, connect to resource node 10",
-      "Now, Vegetable Patch: 3 Workers",
-      "Now, Forest Outskirts: 3 Workers, connect to resource node 7",
-      "Now, Encroaching Forest Villas: 1 Guard, 2 Workers, connect to resource node 7",
-      "Now, Tucked Away: 1 Worker",
-      "Now, The Roots: 3 Workers",
-      "Now, Where the Branches End: 1 Worker, connect to resource node 12",
-      "Now, Motherlode Pit: 3 Workers, connect to resource node 3",
-      "Now, Grand Owl Perch: 2 Workers",
-      "Now, Jar Bridge: 2 Workers",
+      "Now, The Base Of The Bark: 1 Worker, connect to resource node 15",
+      "Now, Valley Of The Beans: 1 Guard, 1 Worker, connect to resource node 9",
+      "Now, Rats Nest: 1 Guard, 1 Worker, connect to resource node 2",
+      "Now, Jungle Perimeter: 1 Worker, connect to resource node 9",
+      "Now, Birch Enclave: 3 Guards, connect to resource node 9",
+      "Now, Hollowed Trunk: 1 Worker, connect to resource node 15",
+      "Now, Winding Willows: 3 Guards, connect to resource node 9",
+      "Now, Vegetable Patch: 2 Workers, connect to resource node 9",
+      "Now, Forest Outskirts: 3 Workers, connect to resource node 9",
+      "Now, Encroaching Forest Villas: 2 Workers, connect to resource node 9",
+      "Now, Tucked Away: 1 Worker, connect to resource node 9",
+      "Now, The Roots: 2 Traders",
+      "Now, Where the Branches End: 3 Guards, connect to resource node 15",
+      "Now, Motherlode Pit: 2 Workers, connect to resource node 2",
+      "Now, Grand Owl Perch: 2 Workers, connect to resource node 15",
+      "Now, Jar Bridge: 2 Workers, connect to resource node 25",
       "Now, The Mimic Hole: 1 Guard, 1 Worker, connect to resource node 25",
-      "Now, Dessert Dunes: 2 Workers",
-      "Now, Salty Shores: 2 Workers",
-      "Now, The Grandioso Canyon: 2 Workers",
-      "Now, Shifty Sandbox: 2 Workers",
-      "Now, Pincer Plateau: 2 Workers",
-      "Now, Slamabam Straightaway: 1 Worker",
-      "Now, Deepwater Docks: 2 Workers, connect to resource node 23",
-      "Now, The Ring: 2 Workers, connect to resource node 30",
-      "Now, Up Up Down Down: 1 Worker",
+      "Now, Dessert Dunes: connect to resource node 31",
+      "Now, Salty Shores: 2 Workers, connect to resource node 23",
+      "Now, Faraway Piers: connect to resource node 23",
+      "Now, The Grandioso Canyon: 2 Workers, connect to resource node 31",
+      "Now, Shifty Sandbox: 1 Guard, 1 Worker, connect to resource node 31",
+      "Now, Pincer Plateau: 1 Guard, connect to resource node 25",
+      "Now, Slamabam Straightaway: 1 Guard, connect to resource node 25",
+      "Now, Deepwater Docks: 1 Guard, 1 Worker, connect to resource node 24",
+      "Now, The Ring: 2 Guards, connect to resource node 31",
+      "Now, Up Up Down Down: 1 Guard, connect to resource node 34",
       "Now, Sands of Time: 1 Worker",
       "Now, Djonnuttown: 2 Workers, connect to resource node 31",
-      "Now, Bandit Bob's Hideout: 1 Worker",
+      "Now, Bandit Bob's Hideout: 1 Trader",
       "Now, The Oasis: 2 Workers, connect to resource node 25",
-      "3h later, Spore Meadows: connect to resource node 15",
-      "3h later, Froggy Fields: connect to resource node 8",
-      "3h later, Tunnels Entrance: connect to resource node 3",
-      "3h later, Freefall Caverns: 2 Guards, connect to resource node 3",
-      "3h later, Slip Slidy Ledges: connect to resource node 1",
-      "3h later, Valley Of The Beans: 1 Guard, connect to resource node 15",
-      "3h later, Rats Nest: connect to resource node 15",
-      "3h later, Jungle Perimeter: 2 Guards, connect to resource node 15",
-      "3h later, Birch Enclave: 3 Guards, connect to resource node 14",
-      "3h later, Winding Willows: 3 Guards, connect to resource node 15",
-      "3h later, Vegetable Patch: 2 Guards, connect to resource node 15",
-      "3h later, Forest Outskirts: connect to resource node 9",
-      "3h later, Encroaching Forest Villas: 1 Worker, connect to resource node 8",
-      "3h later, Tucked Away: 3 Guards, connect to resource node 3",
-      "3h later, Grand Owl Perch: 3 Guards, connect to resource node 14",
-      "3h later, Jar Bridge: 1 Guard, connect to resource node 28",
+      "3h later, Spore Meadows: 3 Traders",
+      "3h later, Froggy Fields: 3 Traders",
+      "3h later, Firespark Gulch: 3 Traders",
+      "3h later, Tunnels Entrance: 3 Traders",
+      "3h later, Freefall Caverns: 3 Traders",
+      "3h later, The Ol' Straightaway: 3 Traders",
+      "3h later, Echoing Egress: 3 Traders",
+      "3h later, Slip Slidy Ledges: 3 Guards, connect to resource node 0",
+      "3h later, The Base Of The Bark: 3 Traders",
+      "3h later, Valley Of The Beans: 3 Traders",
+      "3h later, Rats Nest: 3 Traders",
+      "3h later, Jungle Perimeter: 3 Traders",
+      "3h later, Birch Enclave: 3 Traders",
+      "3h later, Hollowed Trunk: 3 Traders",
+      "3h later, Winding Willows: 3 Traders",
+      "3h later, Vegetable Patch: 3 Traders",
+      "3h later, Forest Outskirts: 3 Traders",
+      "3h later, Encroaching Forest Villas: 3 Traders",
+      "3h later, Tucked Away: 3 Traders",
+      "3h later, Where the Branches End: 3 Traders",
+      "3h later, Motherlode Pit: 3 Traders",
+      "3h later, Grand Owl Perch: 3 Traders",
+      "3h later, Jar Bridge: 2 Traders",
       "3h later, The Mimic Hole: 2 Traders",
-      "3h later, Salty Shores: 1 Guard, connect to resource node 20",
-      "3h later, Faraway Piers: connect to resource node 22",
-      "3h later, The Grandioso Canyon: connect to resource node 31",
-      "3h later, Shifty Sandbox: 1 Guard, connect to resource node 29",
-      "3h later, Deepwater Docks: connect to resource node 22",
-      "3h later, The Oasis: 1 Guard, connect to resource node 28",
-      "12h later, Spore Meadows: connect to resource node 7",
-      "12h later, Froggy Fields: connect to resource node 7",
-      "12h later, Firespark Gulch: connect to resource node 5",
-      "12h later, Tunnels Entrance: 2 Workers, connect to resource node 5",
-      "12h later, Freefall Caverns: 2 Workers, connect to resource node 2",
-      "12h later, The Ol' Straightaway: 1 Worker, connect to resource node 5",
-      "12h later, Echoing Egress: connect to resource node 5",
-      "12h later, Slip Slidy Ledges: connect to resource node 2",
-      "12h later, The Base Of The Bark: 1 Guard, connect to resource node 11",
-      "12h later, Valley Of The Beans: 1 Worker, connect to resource node 7",
-      "12h later, Rats Nest: 1 Guard, connect to resource node 2",
-      "12h later, Jungle Perimeter: 2 Workers, connect to resource node 10",
-      "12h later, Birch Enclave: 3 Workers, connect to resource node 13",
-      "12h later, Hollowed Trunk: connect to resource node 13",
-      "12h later, Winding Willows: 3 Workers, connect to resource node 10",
-      "12h later, Vegetable Patch: connect to resource node 11",
-      "12h later, Forest Outskirts: 2 Guards, connect to resource node 6",
-      "12h later, Encroaching Forest Villas: connect to resource node 6",
-      "12h later, Tucked Away: 3 Workers, connect to resource node 4",
-      "12h later, The Roots: connect to resource node 11",
-      "12h later, Where the Branches End: connect to resource node 13",
-      "12h later, Motherlode Pit: connect to resource node 5",
-      "12h later, Jar Bridge: 1 Worker, connect to resource node 26",
-      "12h later, The Mimic Hole: 2 Workers, connect to resource node 26",
-      "12h later, Dessert Dunes: 1 Guard, connect to resource node 27",
-      "12h later, Salty Shores: 1 Worker, connect to resource node 23",
-      "12h later, Faraway Piers: connect to resource node 23",
-      "12h later, The Grandioso Canyon: 1 Guard, connect to resource node 30",
-      "12h later, Shifty Sandbox: 1 Worker, connect to resource node 30",
-      "12h later, Slamabam Straightaway: 1 Guard, connect to resource node 30",
-      "12h later, Deepwater Docks: connect to resource node 23",
-      "12h later, Djonnuttown: connect to resource node 35",
-      "12h later, Bandit Bob's Hideout: 1 Worker, connect to resource node 27",
-      "12h later, The Oasis: 1 Worker, connect to resource node 25"
+      "3h later, Dessert Dunes: 2 Traders",
+      "3h later, Salty Shores: 2 Traders",
+      "3h later, Faraway Piers: 1 Trader",
+      "3h later, The Grandioso Canyon: 2 Traders",
+      "3h later, Shifty Sandbox: 2 Traders",
+      "3h later, Pincer Plateau: 2 Traders",
+      "3h later, Slamabam Straightaway: 2 Traders",
+      "3h later, The Ring: 2 Traders",
+      "3h later, Djonnuttown: connect to resource node 35",
+      "3h later, The Oasis: 2 Traders",
+      "12h later, Sands of Time: 1 Guard, connect to resource node 35",
+      "12h later, Djonnuttown: 1 Guard, connect to resource node 34"
      ],
      "more_title": "Every layout change, outpost by outpost",
      "need": 0,
-     "age_h": 37.0
+     "age_h": -0.0
     }
    ],
    "park": {
@@ -1245,18 +1199,6 @@
   },
   "Bish": {
    "actions": [
-    {
-     "who": "Bish",
-     "system": "Anvil",
-     "text": "Craft Brimstone Aegistaff (Anvil)",
-     "why": "class EXP/hr +27.0% over your Magnifique Godcaster, damage +18.8%, kills/hr +16.7%; trade: drop rate -0.2%; needs 1 Magnifique Godcaster, 2,000 Deepsea Soul, 100,000 Scaled Fragment; a material is gear worn on your account: unequip it first; 8 more crafts over +5% for this character (crafts from save 20261221T0025, 37h older than latest) (base stats, my read on the trade)",
-     "tier": 2,
-     "rank": 0,
-     "src": "ready.py",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
-     "need": 0,
-     "age_h": 37.0
-    },
     {
      "who": "Bish",
      "system": "Divinity",
@@ -1445,17 +1387,17 @@
      "tier": 2,
      "rank": 0,
      "src": "coralkid.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "spend": {
       "res": "Divinity points",
       "cost": 4710760000.0,
-      "have": 55953000000.0,
+      "have": 55954000000.0,
       "gain": 3.33,
       "n": 0,
       "order": 1
      },
      "need": 0,
-     "age_h": 37.0
+     "age_h": -0.0
     },
     {
      "who": "Bish",
@@ -1465,17 +1407,17 @@
      "tier": 3,
      "rank": 0,
      "src": "coralkid.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "spend": {
       "res": "Divinity points",
       "cost": 579784000.0,
-      "have": 55953000000.0,
+      "have": 55954000000.0,
       "gain": 3.16,
       "n": 0,
       "order": 0
      },
      "need": 0,
-     "age_h": 37.0
+     "age_h": -0.0
     },
     {
      "who": "Bish",
@@ -1532,9 +1474,9 @@
      "tier": 1,
      "rank": 0,
      "src": "traps.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 0,
-     "age_h": 37.0
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
@@ -1550,27 +1492,15 @@
     },
     {
      "who": "Tacular",
-     "system": "Anvil",
-     "text": "Craft Brimstone Launcher (Anvil)",
-     "why": "class EXP/hr +62.9% over your Doublestring Godshooter, damage +49.7%, kills/hr +49.6%; trade: drop rate -0.2%; needs 1 Doublestring Godshooter, 2,000 Deepsea Soul, 100,000 Cracked Shell; a material is gear worn on your account: unequip it first; 2 characters want it, materials make 1; 7 more crafts over +5% for this character (crafts from save 20261221T0025, 37h older than latest) (base stats, my read on the trade)",
-     "tier": 2,
-     "rank": 0,
-     "src": "ready.py",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
-     "need": 0,
-     "age_h": 37.0
-    },
-    {
-     "who": "Tacular",
      "system": "Killroy",
      "text": "Killroy: run W1 The Base Of The Bark this week (Archer slot)",
-     "why": "sim ~1.46K kills, ~61 skulls (best of 2 eligible; next best Ticles 525)",
+     "why": "sim ~1.41K kills, ~55 skulls (best of 2 eligible; next best Ticles 505)",
      "tier": 2,
      "rank": 0,
      "src": "killroy.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 0,
-     "age_h": 37.0
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
@@ -1592,9 +1522,9 @@
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 0,
-     "age_h": 37.0
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
@@ -1604,9 +1534,9 @@
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 0,
-     "age_h": 37.0
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
@@ -1616,21 +1546,21 @@
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 0,
-     "age_h": 37.0
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
      "system": "Traps",
      "text": "Totle: switch EXP-only traps to critter traps",
-     "why": "trapping 122 is past Royal Traps (48), EXP traps add no critters",
+     "why": "trapping 124 is past Royal Traps (48), EXP traps add no critters",
      "tier": 2,
      "rank": 0,
      "src": "traps.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 0,
-     "age_h": 37.0
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
@@ -1729,9 +1659,9 @@
      "tier": 3,
      "rank": 0,
      "src": "traps.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 0,
-     "age_h": 37.0
+     "age_h": -0.0
     },
     {
      "who": "Tacular",
@@ -1741,9 +1671,9 @@
      "tier": 3,
      "rank": 0,
      "src": "traps.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 0,
-     "age_h": 37.0
+     "age_h": -0.0
     }
    ],
    "park": {
@@ -1764,40 +1694,15 @@
     {
      "who": "Totle",
      "system": "Research",
-     "text": "Research: spend 1 grid points (1 steps)",
-     "why": "corgan grid order; level 55, 2.7M -> 3.92M exp/hr",
-     "tier": 2,
-     "rank": 0,
-     "src": "research.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
-     "need": 54,
-     "serves": "gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)",
-     "age_h": 37.0
-    },
-    {
-     "who": "Totle",
-     "system": "Anvil",
-     "text": "Craft Prehistoric Battlehair (Anvil)",
-     "why": "class EXP/hr +11.1% over your Emperor Kabuto, coins +1.9%, damage +1.5%; trade: kills/hr -0.3%; needs 1 Emperor Kabuto, 150,000 Prehistrium Bar; a material is gear worn on your account: unequip it first; 5 more crafts over +5% for this character (crafts from save 20261221T0025, 37h older than latest) (base stats, my read on the trade)",
-     "tier": 2,
-     "rank": 0,
-     "src": "ready.py",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
-     "need": 0,
-     "age_h": 37.0
-    },
-    {
-     "who": "Totle",
-     "system": "Research",
-     "text": "Research: move 17 shapes/lenses",
-     "why": "corgan +45.0% research exp/hr; level 55, 2.7M -> 3.92M exp/hr; next level in ~9.4h",
+     "text": "Research: move 13 shapes/lenses",
+     "why": "corgan +31.0% research exp/hr; level 56, 3.45M -> 4.52M exp/hr; next level in ~13.2h",
      "tier": 3,
      "rank": 1,
      "src": "research.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 54,
      "serves": "gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)",
-     "age_h": 37.0
+     "age_h": -0.0
     },
     {
      "who": "Totle",
@@ -1854,22 +1759,10 @@
      "tier": 2,
      "rank": 0,
      "src": "refinery.json",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
+     "save_utc": "2026-12-22T13:25:51.828000+00:00",
      "need": 21,
      "serves": "feeds salt lick: salts pay for Salt Lick levels",
-     "age_h": 37.0
-    },
-    {
-     "who": "Matic",
-     "system": "Anvil",
-     "text": "Craft Brimstone Warraxe (Anvil)",
-     "why": "class EXP/hr +66.4% over your Massive Godbreaker, damage +53.3%, kills/hr +52.8%; trade: drop rate -0.2%; needs 1 Massive Godbreaker, 2,000 Deepsea Soul, 100,000 Earl Tail; a material is gear worn on your account: unequip it first; 10 more crafts over +5% for this character (crafts from save 20261221T0025, 37h older than latest) (base stats, my read on the trade)",
-     "tier": 2,
-     "rank": 0,
-     "src": "ready.py",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
-     "need": 0,
-     "age_h": 37.0
+     "age_h": -0.0
     },
     {
      "who": "Matic",
@@ -1908,18 +1801,6 @@
    "actions": [
     {
      "who": "Naut",
-     "system": "Anvil",
-     "text": "Craft Brimstone Aegistaff (Anvil)",
-     "why": "class EXP/hr +65.9% over your Magnifique Godcaster, damage +54.3%, kills/hr +52.4%; trade: drop rate -0.2%; needs 1 Magnifique Godcaster, 2,000 Deepsea Soul, 100,000 Scaled Fragment; a material is gear worn on your account: unequip it first; 7 more crafts over +5% for this character (crafts from save 20261221T0025, 37h older than latest) (base stats, my read on the trade)",
-     "tier": 2,
-     "rank": 0,
-     "src": "ready.py",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
-     "need": 0,
-     "age_h": 37.0
-    },
-    {
-     "who": "Naut",
      "system": "Library",
      "text": "Library: top 5 books",
      "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 24 talents can't be scored",
@@ -1955,18 +1836,6 @@
    "actions": [
     {
      "who": "Topher",
-     "system": "Anvil",
-     "text": "Craft Brimstone Warraxe (Anvil)",
-     "why": "class EXP/hr +61.2% over your Massive Godbreaker, damage +48.3%, kills/hr +48.0%; trade: drop rate -0.2%; needs 1 Massive Godbreaker, 2,000 Deepsea Soul, 100,000 Earl Tail; a material is gear worn on your account: unequip it first; 5 more crafts over +5% for this character (crafts from save 20261221T0025, 37h older than latest) (base stats, my read on the trade)",
-     "tier": 2,
-     "rank": 0,
-     "src": "ready.py",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
-     "need": 0,
-     "age_h": 37.0
-    },
-    {
-     "who": "Topher",
      "system": "Library",
      "text": "Library: top 5 books",
      "why": "ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored",
@@ -2000,30 +1869,6 @@
   },
   "Tachio": {
    "actions": [
-    {
-     "who": "Tachio",
-     "system": "AFK",
-     "text": "Claim AFK gains first: 43h unclaimed",
-     "why": "over the 20h bar; on nothing at  ",
-     "tier": 1,
-     "rank": 0,
-     "src": "ready.py",
-     "save_utc": "2026-12-22T13:25:51Z",
-     "need": 0,
-     "age_h": -0.0
-    },
-    {
-     "who": "Tachio",
-     "system": "Anvil",
-     "text": "Craft Marbiglass Netting (Anvil)",
-     "why": "Catching efficiency +17.7% over your Copper Netted Net; needs 1 Dreadlo Matted Netting, 2,000,000 Dream Particulate; a material is gear worn on your account: unequip it first; 3 more crafts over +5% for this character (crafts from save 20261221T0025, 37h older than latest) (base stats, my read on the trade)",
-     "tier": 2,
-     "rank": 0,
-     "src": "ready.py",
-     "save_utc": "2026-12-21T00:25:39.224000+00:00",
-     "need": 0,
-     "age_h": 37.0
-    },
     {
      "who": "Tachio",
      "system": "Super Talents",
@@ -2092,7 +1937,9 @@
    }
   }
  },
- "adapter_errors": [],
+ "adapter_errors": [
+  "ready: cannot access local variable 'own' where it is not associated with a value"
+ ],
  "failed": null,
  "review": {
   "systems": {
@@ -2110,6 +1957,26 @@
     "save": "20261222T1325",
     "verdict": "Endless is the push. Pulse calls it a cornerstone and Will309 wants 250+ here; the optimizer only looks at the next Teal fight. Its upgrade buys raise the same army, so they stay on Cat's card and go first.",
     "ends": "Endless reached 350"
+   },
+   "Alchemy": {
+    "save": "20261222T1325",
+    "verdict": "Keep the optimizer's particle pick and prisma. Adds what it can't see: creators judge Alchemy by the share of bubbles at 70%, and a handful sit just under it. The new W7 bubbles are far off on purpose, their materials come from W7 maps.",
+    "ends": "every scaling bubble in the game is at 70%"
+   },
+   "Stamps": {
+    "save": "20261222T1325",
+    "verdict": "The gap is max levels, not levels: nearly every stamp is already at its max. Raise the ones you can carry the materials for, and save Gilded Stamps for the ones that are only short on materials.",
+    "ends": "total stamp levels reached 20,000"
+   },
+   "Statues": {
+    "save": "20261222T1325",
+    "verdict": "Feisty first, Dragon second. Feisty can be farmed with candy, so it doesn't take a parked character. Dragon needs hours in the Hole or marble, so it waits behind the monuments and Lunarite.",
+    "ends": "Feisty reached 700 and Dragon reached 400"
+   },
+   "Glimbo": {
+    "save": "20261222T1325",
+    "verdict": "The optimizer only shows one trade. Creators want the trade count itself up (drop rate and Tome), and first trades cost almost nothing.",
+    "ends": "Glimbo trades reached 1,200"
    },
    "The Hole": {
     "save": "20261222T1325",
@@ -2212,30 +2079,6 @@
     ]
    },
    {
-    "system": "Alchemy",
-    "score": 0.77,
-    "weight": 3,
-    "parts": [
-     {
-      "label": "% of scaling bubbles at 70%+",
-      "now": 78,
-      "target": 100,
-      "gap": 0.21705426356589141
-     },
-     {
-      "label": "% of vials at 13",
-      "now": 70,
-      "target": 100,
-      "gap": 0.29885057471264365
-     }
-    ],
-    "why": "Pulse: weak alchemy means a weak account",
-    "cites": [
-     "ZbaPEpGKh7I -",
-     "YP8s3zN6tSM -"
-    ]
-   },
-   {
     "system": "Glimbo",
     "score": 0.77,
     "weight": 1,
@@ -2285,6 +2128,30 @@
     "why": "Will309's rank for this stage",
     "cites": [
      "0NVSqow7ohc -"
+    ]
+   },
+   {
+    "system": "Alchemy",
+    "score": 0.71,
+    "weight": 3,
+    "parts": [
+     {
+      "label": "% of scaling bubbles at 70%+",
+      "now": 83,
+      "target": 100,
+      "gap": 0.17213114754098358
+     },
+     {
+      "label": "% of vials at 13",
+      "now": 70,
+      "target": 100,
+      "gap": 0.29885057471264365
+     }
+    ],
+    "why": "Pulse: weak alchemy means a weak account",
+    "cites": [
+     "ZbaPEpGKh7I -",
+     "YP8s3zN6tSM -"
     ]
    },
    {
