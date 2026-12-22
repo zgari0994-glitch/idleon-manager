@@ -11,6 +11,7 @@ Thread 277, 2026-12-22 (A: Zack "Continue T276, batch 5. Build it, no plan neede
 - Trap for the next thread: voteBallot.selectedBonus / selectedMeritocracyBonus are objects (this week's live bonus), `active` = on the ballot for the next one.
 - ANSWERED (Zack, Dec 22): where I and the creators split, the card says what I think and why, then what creators think and why. Prisma: he has 5, so get both Warriors Rule and Double Pagey, hold 3. Killroy has the same kind of line.
 - WAITING ON ZACK: (2) Killroy run picks: his plan is Skulls to 18, Will309 (Dec 10 to 18) says Respawn to 40 first; (3) bean trade and (4) Blue Jellyfish ladles, both still open from T276.
+- ADDED (Zack, Dec 22): Grimoire, Compass and Tesseract spend plans count what holding a pile is worth. Hoarding upgrades pay per power of 10 held, the old walks emptied piles to 1% or less. Now 10% of each such pile stays (KEEP in batch3_review.py), and the card shows the before and after. All unlocks still reached. Armory has the same kind of upgrade (Tip-Top 'sources) at level 0: add it when he buys it.
 - FIXED same day: the Legend line pointed at two talents locked until Menagerie rank 23 (Zack caught it). Now Midusian Appetite. Lesson: Toolbox's legendTalents list includes locked ones with no flag, check account.menagerie.unlocks.
 - Not checked in game: whether Legend Talent points can be moved, what an outpost Barracks level costs, Minehead buys (not simulated).
 - NOT DONE: paid tag merge. Chat not linked to the PC and no zip attached. Same files and steps as in the T276 block.

@@ -242,13 +242,21 @@ decisions:
     cites: ["0NVSqow7ohc -", "hM-HC11gshI 00:13:54"]
     lines:
       - who: Cat
+        needs: keep
+        text: "Tesseract: don't empty a pile. Keep at least {keep}"
+        why: "your Hoarding upgrades pay for every power of 10 you hold, and the buys below already stop there. After them: {drops}. You make slightly fewer tachyons until they build back up, in return for the unlock. The last 10% is the dearest part to spend, so it stays (my read)"
+      - who: Cat
         needs: reached
         text: "buy these {n} cheap levels first: {cheap}"
         why: "gets you from {total:,} to {unlock_at:,} total, which opens {unlock}. Priced at full cost, because the day's discounted buys go to Royal Armory first. Buy those before this. It empties up to {spent:.0f}% of a tachyon color, and none of them have moved in days"
       - who: Cat
         needs: rest
-        text: "then {unlock} to {goal_lv}, and spend what's left on: {rest}"
+        text: "then {unlock} to {goal_lv}, then: {rest}"
         why: "lands you at {end:,}. Will309 wants 3,700 for the next Lab jewel, {gap} more after this, so more tachyons come next. The rest is the optimizer's order"
+      - who: Cat
+        needs: last
+        text: "then put {unlock} to {goal_lv} and stop there"
+        why: "lands you at {end:,}. Will309 wants 3,700 for the next Lab jewel, {gap} more after this"
   - system: Royal Armory
     date: 2026-12-22
     reviewed_save: 20261222T1325
@@ -281,6 +289,10 @@ decisions:
     cites: ["hM-HC11gshI 00:10:48", "__0_dvPFI_E 00:37:01", "p_sdoTnpX6c -", "6sAjlzBW2sk 00:24:28", "C2oiRVIpmq8 00:26:46"]
     lines:
       - who: Tacular
+        needs: keep
+        text: "Compass: don't empty a pile. Keep at least {keep}"
+        why: "your Hoarding upgrades pay for every power of 10 you hold, and the buys below already stop there. After them: {drops}. The last 10% is the dearest part to spend, so it stays (my read)"
+      - who: Tacular
         needs: ex_use
         text: "in the Compass, buy Exalted Stamps {ex} as your very first masterclass buy of the day, then use it on {ex_on}"
         why: "it takes {ex_pct:.0f}% of your Stardust with the daily discount, and you can't afford it without. It doubles that stamp for good. Pulse names Maxo Slappo and Violence as strong ones you haven't done, and {ex_on} is the higher of the two at {ex_lv} (my read). It's permanent, so hold it if you want a different one"
@@ -312,6 +324,10 @@ decisions:
     cites: ["ZbaPEpGKh7I -", "yxgmoZQ59mY 00:46:35", "N5yJ4-tZLbY 00:51:37"]
     lines:
       - who: Zemo
+        needs: keep
+        text: "Grimoire: don't empty a pile. Keep at least {keep}"
+        why: "your Hoarding upgrades pay for every power of 10 you hold, and the buys below already stop there. After them: {drops}. Spending 90% of a pile costs one power of 10, and the last 10% costs far more for very little, so it stays (my read)"
+      - who: Zemo
         needs: reached
         text: "after the armory buys, in the Grimoire: {cheap}"
         why: "{total:,} to {unlock_at:,} levels opens {unlock}, for {spent:.0f}% of your Bovinae bones at full price"
@@ -322,7 +338,7 @@ decisions:
       - who: Zemo
         needs: rest
         text: "then the other bones: {rest}"
-        why: "the optimizer's list, more damage and bones. Your bones haven't moved in days, so nothing is lost by spending them"
+        why: "the optimizer's list, more damage and bones, stopping at the amounts above"
   - system: Spelunking
     date: 2026-12-22
     reviewed_save: 20261222T1325

@@ -53,6 +53,7 @@ stages:
 
 
 ## How it works
+- Hoarding upgrades pay per power of 10 HELD, so spending has a cost. The spend plans keep 10% of any pile with a Hoarding upgrade on it (Zack asked for this Dec 22, 10% is my read; batch3_review.KEEP). Talents that say 'ever collected' (Wraith Overlord, Dustwalker, Tachyon Truth) don't drop when you spend.
 - Path upgrades open the next tile in that path. A tile's place in the path = the path level it needs (Toolbox groupedUpgrades). The optimizer never sees locked tiles.
 - Discounted buys: Daily Shopping Spree makes the first 32 masterclass buys a day 80% cheaper (32 at his talent level). One pool for armory, Grimoire, Compass and Tesseract (Toolbox getMasterclassDiscountsLeft, game option 480). While any are left the save shows the discounted price, so a walk past them must use 5x. It goes to [[royal_armory]] first.
 - Exalted Stamps: each level costs about 20x the last, so the 9th is affordable only with the discount. The 10th is out of reach.

@@ -100,18 +100,19 @@ def tesseract():
     """Cheapest levels to the next unlock, levels in that unlock, then the optimizer's own order with what is left. Costs = Toolbox getUpgradeCost, same formula for later levels."""
     D = load(); t = D.get('account.tesseract'); T = ['Purple', 'Brown', 'Green', 'Red', 'Silver', 'Gold']; bal = {x['name']: num(x['value']) for x in t['tachyons']}
     U = {u['name']: dict(u, col=T[int(u['x3'])], lv=u['level']) for u in t['upgrades'] if u['name'] != 'Boundless_Energy'}
-    from batch3_review import pool
+    from batch3_review import KEEP, held, hoards, pool
+    H = {T[i]: u for i, u in hoards(t['upgrades'], T).items()}; floor = {c: KEEP * v if c in H else 0 for c, v in bal.items()}
     x = pool(D)[2]      # T274: the save shows the discounted price, but the day's discounted buys go to the armory first
     c0 = lambda u, L: L + (u['x1'] + L) * (u['x2'] + .01) ** L
     cost = lambda u: num(u['cost']) * x * c0(u, u['lv']) / c0(u, u['level'])
     left, tot = dict(bal), t['totalUpgradeLevels']; start = tot
     def buy(u):
         nonlocal tot
-        if u['lv'] >= u['x4'] or tot < (u['x6'] or 0) or cost(u) > left[u['col']]: return False
+        if u['lv'] >= u['x4'] or tot < (u['x6'] or 0) or cost(u) > left[u['col']] - floor[u['col']]: return False
         left[u['col']] -= cost(u); u['lv'] += 1; tot += 1; return True
     goal = min((u for u in U.values() if not u['unlocked']), key=lambda u: u['x6']); picks = {}
     while tot < goal['x6']:
-        ok = [u for u in U.values() if u['unlocked'] and u['lv'] < u['x4'] and cost(u) <= left[u['col']]]
+        ok = [u for u in U.values() if u['unlocked'] and u['lv'] < u['x4'] and cost(u) <= left[u['col']] - floor[u['col']]]
         if not ok: break
         u = min(ok, key=lambda u: cost(u) / bal[u['col']]); buy(u)
     cheap = [f"{nice(u['name'])} {u['level']} -> {u['lv']}" for u in sorted(U.values(), key=lambda u: u['level'] - u['lv']) if u['lv'] > u['level']]
@@ -122,7 +123,7 @@ def tesseract():
         while U[r['name']]['lv'] < r['to'] and buy(U[r['name']]): pass
     rest = [f"{nice(k)} to {u['lv']}" for k, u in U.items() if u['lv'] > mid[k] and u is not goal]
     return {'open': start < 3700, 'total': start, 'n': len(cheap) and sum(mid[k] - u['level'] for k, u in U.items()) or None, 'cheap': ', '.join(cheap), 'reached': (reached and bool(cheap)) or None, 'unlock': nice(goal['name']), 'unlock_at': goal['x6'],
-            'spent': spent * 100, 'goal_lv': goal['lv'], 'rest': ', '.join(rest) or None, 'end': tot, 'gap': 3700 - tot}
+            'spent': spent * 100, 'goal_lv': goal['lv'], 'rest': ', '.join(rest) or None, 'end': tot, 'gap': 3700 - tot, 'last': (reached and not rest) or None, **held({T.index(c): u for c, u in H.items()}, T, [bal[c] for c in bal], [left[c] for c in bal], lambda n: U[n]['lv'])}
 
 
 if __name__ == '__main__':

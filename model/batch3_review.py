@@ -1,7 +1,7 @@
 """Royal Armory, Spelunking, Compass, Grimoire, Worship (T274 batch 3, Claude's review). Toolbox parser on the save, no guesses.
 Masterclass prices: Daily Shopping Spree makes the first N masterclass buys a day 80% cheaper, ONE pool for armory + Grimoire + Compass + Tesseract
 (game option 480 counts them). While any are left the save shows the discounted price, so every later level really costs 5x that."""
-import json
+import json, re
 import math
 from pathlib import Path
 from data import load
@@ -18,6 +18,30 @@ def pool(D):
 
 
 def ups(rows): return ', '.join(f'{nice(n)} {a} -> {b}' for n, a, b in rows) or None
+
+
+KEEP = .1      # T277: share of a pile that stays when a Hoarding upgrade pays per power of 10 of it. Spending 90% costs one power of ten, the next 9% costs another, so the last tenth is the dearest part to spend (my read)
+
+
+def hoards(ups_, names):
+    """{currency index: its Hoarding upgrade} for the ones he has levels in (+x% of a stat per power of 10 owned)."""
+    out = {}
+    for u in ups_:
+        if 'Hoarding' in u['name'] and 'per_POW_10' in u['description'] and u['level']:
+            i = next((i for i, n in enumerate(names) if re.search(rf'POW_10_{n}', u['description'])), None)
+            if i is None: raise ValueError(f"hoarding upgrade {u['name']}: currency not found")
+            out[i] = u
+    return out
+
+
+def held(H, names, have, bal, lv):
+    """What's kept, and what each Hoarding bonus goes from and to after the buys (its own new levels counted)."""
+    used = [i for i in H if bal[i] < have[i] * .999]; rows = []
+    for i in used:
+        u = H[i]; per = num(u['bonus']) / u['level']; a = u['level'] * per * math.log10(have[i]); b = lv(u['name']) * per * math.log10(max(bal[i], 1))
+        rows.append((nice(re.sub(r'^\+[\d.,]+%_|_per_POW.*', '', u['description'])), a, b))
+    big = lambda n: next(f'{n / d:.3g}{s}' for d, s in ((1e12, 'T'), (1e9, 'B'), (1e6, 'M'), (1e3, 'K'), (1, '')) if n >= d)
+    return {'keep': ', '.join(f'{big(KEEP * have[i])} {names[i]}' for i in H) or None, 'drops': ', '.join(f'{n} +{a:,.0f}% to +{b:,.0f}%' for n, a, b in rows) or 'none of them move'}
 
 
 def armory():
@@ -48,17 +72,18 @@ def grimoire():
     """Full-price walk: the optimizer's own buys in the three older bones, then Bovinae into the next unlock. Costs = Toolbox getUpgradeCost."""
     D = load(); g = D.get('account.grimoire'); x = pool(D)[2]; bal = [num(b) for b in g['bones']]; tot = g['totalUpgradeLevels']
     U = {u['name']: dict(u, lv=u['level']) for u in g['upgrades'] if u['name'] != 'Ripped_Page'}
+    B = ['Femurs', 'Ribcages', 'Craniums', 'Bovinae']; have = list(bal); H = hoards(g['upgrades'], B); floor = [KEEP * v if i in H else 0 for i, v in enumerate(have)]
     f = lambda u, L: L + (u['x1'] + L) * (u['x2'] + .01) ** L
     cost = lambda u: num(u['cost']) * x * f(u, u['lv']) / f(u, u['level'])
     def buy(u):
         nonlocal tot
-        if tot < u['unlockLevel'] or u['lv'] >= u['x4'] or cost(u) > bal[u['boneType']]: return False
+        if tot < u['unlockLevel'] or u['lv'] >= u['x4'] or cost(u) > bal[u['boneType']] - floor[u['boneType']]: return False
         bal[u['boneType']] -= cost(u); u['lv'] += 1; tot += 1; return True
     goal = min((u for u in U.values() if not u['unlocked']), key=lambda u: u['unlockLevel'], default=None)
     P = [r for r in D.raw['account']['_zack']['plans']['grimoire']['rows']]
     if goal is None: return {'open': False}
     while tot < goal['unlockLevel']:      # cheapest level anywhere, as a share of the bone it uses
-        ok = [u for u in U.values() if u['unlocked'] and u['lv'] < u['x4'] and cost(u) <= bal[u['boneType']]]
+        ok = [u for u in U.values() if u['unlocked'] and u['lv'] < u['x4'] and cost(u) <= bal[u['boneType']] - floor[u['boneType']]]
         if not ok: break
         buy(min(ok, key=lambda u: cost(u) / num(g['bones'][u['boneType']])))
     cheap = [(u['name'], u['level'], u['lv']) for u in sorted(U.values(), key=lambda u: u['level'] - u['lv']) if u['lv'] > u['level']]
@@ -71,16 +96,17 @@ def grimoire():
         while U[r['name']]['lv'] < r['to'] and buy(U[r['name']]): pass
     rest = [(k, mid[k], u['lv']) for k, u in U.items() if u['lv'] > mid[k] and u is not goal]
     return {'open': True, 'total': g['totalUpgradeLevels'], 'cheap': ups(cheap), 'reached': (reached and bool(cheap)) or None, 'unlock': nice(goal['name']), 'unlock_at': goal['unlockLevel'], 'spent': spent * 100,
-            'goal_lv': goal['lv'] or None, 'dmg': 100 * ((100 + dmg()) / (100 + d0) - 1), 'rest': ups(rest), 'end': tot}
+            'goal_lv': goal['lv'] or None, 'dmg': 100 * ((100 + dmg()) / (100 + d0) - 1), 'rest': ups(rest), 'end': tot, **held(H, B, have, bal, lambda n: U[n]['lv'])}
 
 
 def compass():
     """Full-price walk. Paths first where the next tile makes dust, then the optimizer's dust buys, then its damage buys. Costs = Toolbox getUpgradeCost."""
     D = load(); c = D.get('account.compass'); x = pool(D)[2]; have = [num(d['value']) for d in c['dusts']]; bal = list(have)
     U = {u['name']: dict(u, lv=u['level']) for u in c['upgrades']}
+    N = [d['name'] for d in c['dusts']]; H = hoards(c['upgrades'], N); floor = [KEEP * v if i in H else 0 for i, v in enumerate(have)]
     cost = lambda u: num(u['cost']) * x * num(u['x2']) ** (u['lv'] - u['level'])      # path upgrades add a tiny extra on top, far under 1%
     def buy(u):
-        if u['lv'] >= u['x4'] or cost(u) > bal[u['x3']]: return False
+        if u['lv'] >= u['x4'] or cost(u) > bal[u['x3']] - floor[u['x3']]: return False
         bal[u['x3']] -= cost(u); u['lv'] += 1; return True
     ex = exalt(D)
     if ex: bal[0] -= ex[2]      # taken first, with one of the day's discounted buys
@@ -109,7 +135,7 @@ def compass():
     # Pulse's newest Exalted picks that are owned and not Exalted yet (Crystallin, Mason Jar, Card and Multitool are done); permanent, so named, never guessed
     st = {str(x.get('displayName')): (x.get('level') or 0, D.get('account.compass.exaltedStamps').get(k, {}).get(str(i))) for k, t in D.get('account.stamps').items() for i, x in enumerate(t)}
     pick = max((n for n in ('Violence_Stamp', 'Maxo_Slappo_Stamp') if st.get(n, (0, 1))[0] and not st[n][1]), key=lambda n: st[n][0], default=None)      # doubling pays more on the higher one (my read)
-    return {'open': True, 'ex': ex and f'{ex[0]} -> {ex[1]}', 'ex_pct': ex and 100 * ex[3], 'ex_on': pick and nice(pick), 'ex_hold': (ex and not pick) or None, 'ex_use': (ex and pick) and True, 'ex_lv': pick and st[pick][0], 'path': path and f"{p['level']} -> {path}", 'opened': ups(opened), 'dust': ups(a), 'dmg': ups(b[:6]), 'bank': f'{have[0] / 1e12:.2f}T'}
+    return {'open': True, 'ex': ex and f'{ex[0]} -> {ex[1]}', 'ex_pct': ex and 100 * ex[3], 'ex_on': pick and nice(pick), 'ex_hold': (ex and not pick) or None, 'ex_use': (ex and pick) and True, 'ex_lv': pick and st[pick][0], 'path': path and f"{p['level']} -> {path}", 'opened': ups(opened), 'dust': ups(a), 'dmg': ups(b[:6]), 'bank': f'{have[0] / 1e12:.2f}T', **held(H, N, have, bal, lambda n: U[n]['lv'])}
 
 
 def spelunking():
