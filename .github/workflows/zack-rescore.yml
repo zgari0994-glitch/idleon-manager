@@ -25,6 +25,7 @@ jobs:
         run: tools/data_mount.sh
       - name: Results match the stored save?
         run: |
+          # a manual run always publishes (T273: it used to skip without saying so while the optimizers were still running)
           python3 - <<'PY'
           import json, glob, os
           s = open('snapshots/LATEST').read().strip(); hit = []
@@ -33,7 +34,7 @@ jobs:
               except Exception: continue
               if j.get('snapshot') == s: hit.append(f)
           print('save', s, 'matching results:', hit or 'none')
-          open(os.environ['GITHUB_ENV'], 'a').write(f"GO={'1' if hit else '0'}\nS={s}\n")
+          open(os.environ['GITHUB_ENV'], 'a').write(f"GO={'1' if hit or os.environ['GITHUB_EVENT_NAME'] == 'workflow_dispatch' else '0'}\nS={s}\n")
           PY
       - uses: actions/setup-python@v5
         if: env.GO == '1'
