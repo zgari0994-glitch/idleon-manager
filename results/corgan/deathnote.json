@@ -1,16 +1,16 @@
 {
  "account": "zack",
- "snapshot": "20261221T0025",
- "save_utc": "2026-12-21T00:25:39.224000+00:00",
- "ran_utc": "2026-12-21T17:17:00.145Z",
+ "snapshot": "20261222T1325",
+ "save_utc": "2026-12-22T13:25:51.828000+00:00",
+ "ran_utc": "2026-12-22T13:57:46.905Z",
  "engine": "deathnote v1",
- "seconds": 0.141,
+ "seconds": 0.208,
  "rift_level": 66,
  "note": "Kills = all characters summed (kill req - kills left per map). Ranks 1,2,3,4,5,7,10 at 25k/100k/250k/500k/1M/5M/100M; Eclipse = 20 at over 1B with rift 20+. Minibosses: 1-10 at 100/250/1k/5k/25k/100k/1M. Raw list, no pick; closest lists are sorted by kills needed only.",
  "totals": {
-  "rank_sum": 1912,
+  "rank_sum": 1945,
   "mobs": 104,
-  "eclipsed": 92
+  "eclipsed": 95
  },
  "closest_next": [
   {
@@ -50,24 +50,10 @@
   },
   {
    "world": 7,
-   "name": "Shellslug",
-   "rank": 7,
-   "next_rank": 10,
-   "kills_to_next": 9074416
-  },
-  {
-   "world": 7,
-   "name": "Eamsy Earl",
-   "rank": 10,
-   "next_rank": 20,
-   "kills_to_next": 20991989
-  },
-  {
-   "world": 7,
    "name": "Demonblub",
    "rank": 7,
    "next_rank": 10,
-   "kills_to_next": 85584994
+   "kills_to_next": 73697343
   },
   {
    "world": 7,
@@ -81,7 +67,7 @@
    "name": "Pufferblob",
    "rank": 10,
    "next_rank": 20,
-   "kills_to_next": 231066896
+   "kills_to_next": 231053787
   },
   {
    "world": 7,
@@ -89,22 +75,9 @@
    "rank": 10,
    "next_rank": 20,
    "kills_to_next": 605097944
-  },
-  {
-   "world": 7,
-   "name": "Mantaray",
-   "rank": 10,
-   "next_rank": 20,
-   "kills_to_next": 745385093
   }
  ],
  "closest_eclipse": [
-  {
-   "world": 7,
-   "name": "Eamsy Earl",
-   "kills": 979008012,
-   "kills_to_eclipse": 20991989
-  },
   {
    "world": 7,
    "name": "Pirate Deckhand",
@@ -114,8 +87,8 @@
   {
    "world": 7,
    "name": "Pufferblob",
-   "kills": 768933106,
-   "kills_to_eclipse": 231066896
+   "kills": 768946215,
+   "kills_to_eclipse": 231053787
   },
   {
    "world": 7,
@@ -125,27 +98,15 @@
   },
   {
    "world": 7,
-   "name": "Mantaray",
-   "kills": 254614908,
-   "kills_to_eclipse": 745385093
-  },
-  {
-   "world": 7,
    "name": "Boomy Mine",
    "kills": 94290780,
    "kills_to_eclipse": 905709222
   },
   {
    "world": 7,
-   "name": "Shellslug",
-   "kills": 90925585,
-   "kills_to_eclipse": 909074417
-  },
-  {
-   "world": 7,
    "name": "Demonblub",
-   "kills": 14415007,
-   "kills_to_eclipse": 985584995
+   "kills": 26302658,
+   "kills_to_eclipse": 973697344
   },
   {
    "world": 7,
@@ -2543,9 +2504,9 @@
   },
   {
    "world": 7,
-   "rank_sum": 311,
+   "rank_sum": 344,
    "mobs": 24,
-   "eclipsed": 12,
+   "eclipsed": 15,
    "rows": [
     {
      "world": 7,
@@ -2611,13 +2572,13 @@
      "name": "Eamsy Earl",
      "map": "uAquaA3",
      "map_idx": 303,
-     "kills": 979008012,
-     "rank": 10,
-     "next_rank": 20,
-     "next_at": 1000000001,
-     "kills_to_next": 20991989,
-     "eclipsed": false,
-     "kills_to_eclipse": 20991989,
+     "kills": 1535018975,
+     "rank": 20,
+     "next_rank": null,
+     "next_at": null,
+     "kills_to_next": null,
+     "eclipsed": true,
+     "kills_to_eclipse": 0,
      "eclipse_needs_rift20": false,
      "top_killers": [
       {
@@ -2625,12 +2586,12 @@
        "kills": 846654854
       },
       {
-       "name": "Autistomatic",
-       "kills": 24193403
+       "name": "Autistotle",
+       "kills": 566029855
       },
       {
-       "name": "Autistachio",
-       "kills": 16573470
+       "name": "Autistomatic",
+       "kills": 24193403
       }
      ]
     },
@@ -2640,26 +2601,26 @@
      "name": "Shellslug",
      "map": "uAquaA4",
      "map_idx": 304,
-     "kills": 90925585,
-     "rank": 7,
-     "next_rank": 10,
-     "next_at": 100000000,
-     "kills_to_next": 9074416,
-     "eclipsed": false,
-     "kills_to_eclipse": 909074417,
+     "kills": 2064279029,
+     "rank": 20,
+     "next_rank": null,
+     "next_at": null,
+     "kills_to_next": null,
+     "eclipsed": true,
+     "kills_to_eclipse": 0,
      "eclipse_needs_rift20": false,
      "top_killers": [
       {
+       "name": "Autistocat",
+       "kills": 1549720182
+      },
+      {
+       "name": "Autisticles",
+       "kills": 438292904
+      },
+      {
        "name": "Autiszemo",
        "kills": 27021581
-      },
-      {
-       "name": "Autistopher",
-       "kills": 9443643
-      },
-      {
-       "name": "Autistocat",
-       "kills": 8712221
       }
      ]
     },
@@ -2698,7 +2659,7 @@
      "name": "Noble Clam",
      "map": "uAquaA6",
      "map_idx": 306,
-     "kills": 2059268427,
+     "kills": 2487497856,
      "rank": 20,
      "next_rank": null,
      "next_at": null,
@@ -2712,12 +2673,12 @@
        "kills": 1285683525
       },
       {
-       "name": "Autistotle",
-       "kills": 532643809
+       "name": "Autiszemo",
+       "kills": 601969758
       },
       {
-       "name": "Autiszemo",
-       "kills": 173740329
+       "name": "Autistotle",
+       "kills": 532643809
       }
      ]
     },
@@ -2756,13 +2717,13 @@
      "name": "Pufferblob",
      "map": "uAquaA8",
      "map_idx": 308,
-     "kills": 768933106,
+     "kills": 768946215,
      "rank": 10,
      "next_rank": 20,
      "next_at": 1000000001,
-     "kills_to_next": 231066896,
+     "kills_to_next": 231053787,
      "eclipsed": false,
-     "kills_to_eclipse": 231066896,
+     "kills_to_eclipse": 231053787,
      "eclipse_needs_rift20": false,
      "top_killers": [
       {
@@ -2785,13 +2746,13 @@
      "name": "Demonblub",
      "map": "uAquaA9",
      "map_idx": 309,
-     "kills": 14415007,
+     "kills": 26302658,
      "rank": 7,
      "next_rank": 10,
      "next_at": 100000000,
-     "kills_to_next": 85584994,
+     "kills_to_next": 73697343,
      "eclipsed": false,
-     "kills_to_eclipse": 985584995,
+     "kills_to_eclipse": 973697344,
      "eclipse_needs_rift20": false,
      "top_killers": [
       {
@@ -2799,12 +2760,12 @@
        "kills": 10723543
       },
       {
-       "name": "Autistotle",
-       "kills": 2000000
+       "name": "Autisticles",
+       "kills": 9571097
       },
       {
-       "name": "Autiszemo",
-       "kills": 936008
+       "name": "Autistocat",
+       "kills": 2309900
       }
      ]
     },
@@ -3033,7 +2994,7 @@
      "name": "Eggroll",
      "map": "uAquaB4",
      "map_idx": 318,
-     "kills": 3451275879,
+     "kills": 3651641301,
      "rank": 20,
      "next_rank": null,
      "next_at": null,
@@ -3044,7 +3005,7 @@
      "top_killers": [
       {
        "name": "Autistastic",
-       "kills": 2239685363
+       "kills": 2440050785
       },
       {
        "name": "Autistocat",
@@ -3120,26 +3081,26 @@
      "name": "Mantaray",
      "map": "uAquaB7",
      "map_idx": 321,
-     "kills": 254614908,
-     "rank": 10,
-     "next_rank": 20,
-     "next_at": 1000000001,
-     "kills_to_next": 745385093,
-     "eclipsed": false,
-     "kills_to_eclipse": 745385093,
+     "kills": 1029017607,
+     "rank": 20,
+     "next_rank": null,
+     "next_at": null,
+     "kills_to_next": null,
+     "eclipsed": true,
+     "kills_to_eclipse": 0,
      "eclipse_needs_rift20": false,
      "top_killers": [
       {
        "name": "Autistacular",
-       "kills": 90863465
-      },
-      {
-       "name": "Autiszemo",
-       "kills": 70236307
+       "kills": 336106201
       },
       {
        "name": "Autistopher",
-       "kills": 68922363
+       "kills": 295796500
+      },
+      {
+       "name": "Autistomatic",
+       "kills": 236776651
       }
      ]
     },

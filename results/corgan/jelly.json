@@ -1,23 +1,23 @@
 {
  "account": "zack",
- "snapshot": "20261221T0025",
- "save_utc": "2026-12-21T00:25:39.224000+00:00",
+ "snapshot": "20261222T1325",
+ "save_utc": "2026-12-22T13:25:51.828000+00:00",
  "corgan_commit": "572304c599cbb36eb184f3de3973abb2432c6041",
  "corgan_fallback": false,
- "ran_utc": "2026-12-21T16:55:35.696Z",
+ "ran_utc": "2026-12-22T13:35:43.714Z",
  "boss": 22,
  "progress": {
   "obstruction": 22,
-  "tries": 0,
-  "bloodcells": 7482739242.88481,
-  "bestDps": 586908.17547264,
+  "tries": 6,
+  "bloodcells": 6202054789.99726,
+  "bestDps": 704393.94590208,
   "fever": 1,
-  "bestBloodcells": 2013799026.37716
+  "bestBloodcells": 2517391585.21551
  },
  "levels_now": {
   "8": 7,
-  "17": 3,
-  "18": 112,
+  "17": 4,
+  "18": 118,
   "19": 60
  },
  "next_steps": [
@@ -26,12 +26,6 @@
    "id": 8,
    "name": "Another Unlock",
    "cost": 56020000000
-  },
-  {
-   "step": 2,
-   "id": 17,
-   "name": "Cell Mutilation",
-   "cost": 7911400000
   },
   {
    "step": 3,
@@ -56,12 +50,6 @@
    "id": 19,
    "name": "Cell Destruction II",
    "cost": 1626420000
-  },
-  {
-   "step": 7,
-   "id": 18,
-   "name": "Cell Destruction I",
-   "cost": 414669000
   },
   {
    "step": 8,
@@ -828,12 +816,13 @@
    }
   ],
   "note": "Purchases may save until an upgrade is affordable, using limited daily attempts and passive Bloodcells to estimate calendar time. Candidates are ranked by benefit delivered over the planning horizon, with proxy screening, shared-seed adaptive simulation, bounded lookahead, and final bounded layout re-optimization. Slot-token upgrades automatically select their best screened section.",
-  "seconds": 396.761
+  "seconds": 396.761,
+  "locked": "boss 22 not beaten yet; plan from save 20261221T0025"
  },
  "layout_plan": {
   "objective": "dps",
-  "score": 15921300,
-  "savedScore": 15921300,
+  "score": 20131500,
+  "savedScore": 20131500,
   "gain_pct": 0,
   "moves": [],
   "layout": {
@@ -872,6 +861,6 @@
    "162": 1,
    "165": 1
   },
-  "seconds": 78.403
+  "seconds": 78.151
  }
 }

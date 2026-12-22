@@ -1,10 +1,10 @@
 {
  "account": "zack",
- "snapshot": "20261221T0025",
- "save_utc": "2026-12-21T00:25:39.224000+00:00",
+ "snapshot": "20261222T1325",
+ "save_utc": "2026-12-22T13:25:51.828000+00:00",
  "corgan_commit": "572304c599cbb36eb184f3de3973abb2432c6041",
  "corgan_fallback": false,
- "ran_utc": "2026-12-21T16:55:35.887Z",
+ "ran_utc": "2026-12-22T13:35:43.945Z",
  "config": {
   "target_hours": 24,
   "extendInsightLA": true,
@@ -12,32 +12,25 @@
   "includeTournament": false
  },
  "unlocked": true,
- "seconds": 24.941,
- "research_level": 55,
- "exp_hr_now": 2701490,
- "exp_hr_opt": 3917680,
- "gain_pct": 45.02,
- "final_level_24h": 56,
- "final_exp_24h": 89139400,
+ "seconds": 23.602,
+ "research_level": 56,
+ "exp_hr_now": 3448810,
+ "exp_hr_opt": 4518770,
+ "gain_pct": 31.02,
+ "final_level_24h": 57,
+ "final_exp_24h": 64234900,
  "insight_la_extension": 0,
  "included_tournament": false,
  "free_points": 0,
  "free_points_meaning": "his freePoints = available grid points that cannot raise Research EXP (spend freely elsewhere); not unspent points",
- "grid_points_to_spend": 1,
+ "grid_points_to_spend": 0,
  "notice": null,
- "grid_steps": [
-  91
- ],
+ "grid_steps": [],
  "lens_moves": [
   {
    "lens": "magnifier",
-   "from_obs": 15,
-   "to_obs": 18
-  },
-  {
-   "lens": "magnifier",
    "from_obs": 21,
-   "to_obs": 20
+   "to_obs": 24
   },
   {
    "lens": "magnifier",
@@ -47,7 +40,7 @@
   {
    "lens": "magnifier",
    "from_obs": 23,
-   "to_obs": 22
+   "to_obs": 20
   },
   {
    "lens": "magnifier",
@@ -56,33 +49,18 @@
   },
   {
    "lens": "monocle",
-   "from_obs": 15,
-   "to_obs": 0
-  },
-  {
-   "lens": "monocle",
    "from_obs": 20,
    "to_obs": 0
   },
   {
    "lens": "monocle",
    "from_obs": 20,
-   "to_obs": 1
+   "to_obs": 0
   },
   {
    "lens": "monocle",
-   "from_obs": null,
+   "from_obs": 24,
    "to_obs": 1
-  },
-  {
-   "lens": "kaleidoscope",
-   "from_obs": 14,
-   "to_obs": 19
-  },
-  {
-   "lens": "kaleidoscope",
-   "from_obs": 14,
-   "to_obs": 19
   },
   {
    "lens": "kaleidoscope",
@@ -105,7 +83,7 @@
     "unk": 0
    },
    "to": {
-    "x": 298,
+    "x": 328,
     "y": 128,
     "rot": 0
    }
@@ -120,7 +98,7 @@
    },
    "to": {
     "x": 300,
-    "y": 60,
+    "y": 69,
     "rot": 0
    }
   },
@@ -133,8 +111,8 @@
     "unk": 0
    },
    "to": {
-    "x": 358,
-    "y": 97,
+    "x": 383,
+    "y": 152,
     "rot": 0
    }
   },
@@ -147,282 +125,240 @@
     "unk": 0
    },
    "to": {
-    "x": 367,
-    "y": 142,
+    "x": 373,
+    "y": 95,
     "rot": 0
    }
   }
  ],
  "later_events": [
   {
-   "hour": 0.134669,
+   "hour": 0.122414,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 3950120
+   "level": 56,
+   "exp_hr": 4553150
   },
   {
-   "hour": 0.318291,
+   "hour": 0.289325,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 3982560
+   "level": 56,
+   "exp_hr": 4587530
   },
   {
-   "hour": 0.424545,
+   "hour": 0.501897,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 3343820
+   "level": 56,
+   "exp_hr": 4621910
   },
   {
-   "hour": 1.21065,
+   "hour": 0.505753,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 3370840
+   "level": 56,
+   "exp_hr": 4656280
   },
   {
-   "hour": 2.32822,
+   "hour": 0.779288,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 4383580
+   "level": 56,
+   "exp_hr": 4690660
   },
   {
-   "hour": 2.7653,
+   "hour": 1.12009,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 2626280
+   "level": 56,
+   "exp_hr": 4725040
   },
   {
-   "hour": 3.59102,
+   "hour": 1.44056,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 2646050
+   "level": 56,
+   "exp_hr": 4452970
   },
   {
-   "hour": 4.58695,
+   "hour": 3.12923,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 4837500
+   "level": 56,
+   "exp_hr": 4485130
   },
   {
-   "hour": 4.80172,
+   "hour": 3.16347,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 4902610
+   "level": 56,
+   "exp_hr": 4962760
   },
   {
-   "hour": 5.0862,
+   "hour": 3.58427,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 4971560
+   "level": 56,
+   "exp_hr": 4998090
   },
   {
-   "hour": 5.10264,
+   "hour": 3.8597,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 5009580
+   "level": 56,
+   "exp_hr": 5033430
   },
   {
-   "hour": 5.40564,
+   "hour": 4.30182,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 5047600
+   "level": 56,
+   "exp_hr": 5068770
   },
   {
-   "hour": 5.42018,
+   "hour": 4.79913,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 5085610
+   "level": 56,
+   "exp_hr": 5104110
   },
   {
-   "hour": 5.78056,
+   "hour": 5.31522,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 5123630
+   "level": 56,
+   "exp_hr": 5139440
   },
   {
-   "hour": 6.05427,
+   "hour": 5.66936,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 5161650
+   "level": 56,
+   "exp_hr": 5174780
   },
   {
-   "hour": 6.24349,
+   "hour": 6.12858,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 5199660
+   "level": 56,
+   "exp_hr": 5210120
   },
   {
-   "hour": 6.72987,
+   "hour": 6.21336,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 5237680
+   "level": 56,
+   "exp_hr": 5245450
   },
   {
-   "hour": 7.19167,
+   "hour": 6.81453,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 5275700
+   "level": 56,
+   "exp_hr": 5280790
   },
   {
-   "hour": 7.27696,
+   "hour": 7.4438,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 5313710
+   "level": 56,
+   "exp_hr": 5316130
   },
   {
-   "hour": 7.87542,
+   "hour": 8.10823,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 5351730
+   "level": 56,
+   "exp_hr": 5359810
   },
   {
-   "hour": 8.56769,
+   "hour": 8.98279,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 5389750
+   "level": 56,
+   "exp_hr": 5404100
   },
   {
-   "hour": 8.88087,
+   "hour": 9.87424,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 5393720
+   "level": 56,
+   "exp_hr": 5448390
   },
   {
-   "hour": 8.93437,
+   "hour": 10.8005,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 5526290
+   "level": 56,
+   "exp_hr": 5492670
   },
   {
-   "hour": 9.32396,
+   "hour": 11.7148,
    "event": "insight-up",
-   "level": 55,
-   "exp_hr": 5564730
+   "level": 56,
+   "exp_hr": 5536960
   },
   {
-   "hour": 9.3812,
+   "hour": 11.8148,
+   "event": "insight-up",
+   "level": 56,
+   "exp_hr": 5581250
+  },
+  {
+   "hour": 12.517,
+   "event": "insight-up",
+   "level": 56,
+   "exp_hr": 5625540
+  },
+  {
+   "hour": 13.1657,
    "event": "level-up",
-   "level": 56,
-   "exp_hr": 5641780
+   "level": 57,
+   "exp_hr": 5709490
   },
   {
-   "hour": 10.0242,
+   "hour": 13.592,
    "event": "insight-up",
-   "level": 56,
-   "exp_hr": 5680750
+   "level": 57,
+   "exp_hr": 5754490
   },
   {
-   "hour": 10.7551,
+   "hour": 14.6729,
    "event": "insight-up",
-   "level": 56,
-   "exp_hr": 5719720
+   "level": 57,
+   "exp_hr": 5799480
   },
   {
-   "hour": 11.5944,
+   "hour": 15.8505,
    "event": "insight-up",
-   "level": 56,
-   "exp_hr": 5758690
+   "level": 57,
+   "exp_hr": 5844480
   },
   {
-   "hour": 12.3385,
+   "hour": 17.0483,
    "event": "insight-up",
-   "level": 56,
-   "exp_hr": 5797660
+   "level": 57,
+   "exp_hr": 5889470
   },
   {
-   "hour": 12.4666,
+   "hour": 18.2505,
    "event": "insight-up",
-   "level": 56,
-   "exp_hr": 5836620
+   "level": 57,
+   "exp_hr": 5934460
   },
   {
-   "hour": 13.3556,
+   "hour": 19.4658,
    "event": "insight-up",
-   "level": 56,
-   "exp_hr": 5875590
+   "level": 57,
+   "exp_hr": 5979460
   },
   {
-   "hour": 14.3672,
+   "hour": 20.7724,
    "event": "insight-up",
-   "level": 56,
-   "exp_hr": 5914560
+   "level": 57,
+   "exp_hr": 6024450
   },
   {
-   "hour": 15.4393,
+   "hour": 21.9099,
    "event": "insight-up",
-   "level": 56,
-   "exp_hr": 5988490
+   "level": 57,
+   "exp_hr": 6069450
   },
   {
-   "hour": 16.4714,
+   "hour": 22.0852,
    "event": "insight-up",
-   "level": 56,
-   "exp_hr": 6034960
+   "level": 57,
+   "exp_hr": 6114440
   },
   {
-   "hour": 16.6723,
+   "hour": 23.5326,
    "event": "insight-up",
-   "level": 56,
-   "exp_hr": 6158500
-  },
-  {
-   "hour": 17.3902,
-   "event": "insight-up",
-   "level": 56,
-   "exp_hr": 6205570
-  },
-  {
-   "hour": 18.5956,
-   "event": "insight-up",
-   "level": 56,
-   "exp_hr": 6252640
-  },
-  {
-   "hour": 18.6893,
-   "event": "insight-up",
-   "level": 56,
-   "exp_hr": 6299710
-  },
-  {
-   "hour": 19.8774,
-   "event": "insight-up",
-   "level": 56,
-   "exp_hr": 6346770
-  },
-  {
-   "hour": 19.9853,
-   "event": "insight-up",
-   "level": 56,
-   "exp_hr": 6393840
-  },
-  {
-   "hour": 21.2875,
-   "event": "insight-up",
-   "level": 56,
-   "exp_hr": 6440910
-  },
-  {
-   "hour": 21.4772,
-   "event": "insight-up",
-   "level": 56,
-   "exp_hr": 6487980
-  },
-  {
-   "hour": 23.0013,
-   "event": "insight-up",
-   "level": 56,
-   "exp_hr": 6535040
-  },
-  {
-   "hour": 23.0384,
-   "event": "insight-up",
-   "level": 56,
-   "exp_hr": 6582110
+   "level": 57,
+   "exp_hr": 6159440
   },
   {
    "hour": 24,
    "event": "end",
-   "level": 56,
-   "exp_hr": 6582110
+   "level": 57,
+   "exp_hr": 6159440
   }
  ]
 }

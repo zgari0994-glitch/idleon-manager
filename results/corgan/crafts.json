@@ -1,12 +1,12 @@
 {
  "account": "zack",
- "snapshot": "20261221T0025",
- "save_utc": "2026-12-21T00:25:39.224000+00:00",
+ "snapshot": "20261222T1325",
+ "save_utc": "2026-12-22T13:25:51.828000+00:00",
  "corgan_commit": "572304c599cbb36eb184f3de3973abb2432c6041",
  "corgan_fallback": false,
- "ran_utc": "2026-12-21T17:18:21.336Z",
- "seconds": 79.116,
- "calls": 3276,
+ "ran_utc": "2026-12-22T13:59:02.923Z",
+ "seconds": 73.738,
+ "calls": 3144,
  "engine": "crafts v1 (stat engine single swap, base stats, no upgrades; clear = no scored stat drops)",
  "source": "Toolbox website-data crafts.json + tb_parsed owned counts + taskUnlocks gates",
  "craftable_now": 150,
@@ -925,7 +925,7 @@
    "name": "Autiszemo",
    "level": 1054,
    "class_family": "WARRIOR",
-   "map": 306,
+   "map": 0,
    "crafts": [
     {
      "item": "Brimstone Warraxe",
@@ -953,7 +953,7 @@
        "raw": "w7A3",
        "name": "Earl Tail",
        "need": 100000,
-       "owned": 11151922,
+       "owned": 25292578,
        "worn": 0
       }
      ],
@@ -964,98 +964,25 @@
       {
        "stat": "damage",
        "skill": null,
-       "now": 3.94786e+25,
-       "with": 5.12568e+25,
-       "gain_pct": 29.8343
-      },
-      {
-       "stat": "class-exp-per-hour",
-       "skill": null,
-       "now": 2.90192e+21,
-       "with": 3.15986e+21,
-       "gain_pct": 8.88889
+       "now": 3.88045e+25,
+       "with": 5.03841e+25,
+       "gain_pct": 29.8409
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14498400000000000000,
-       "with": 14628200000000000000,
-       "gain_pct": 0.89517
+       "now": 16632300000000000000,
+       "with": 16781900000000000000,
+       "gain_pct": 0.899506
       }
      ],
      "losses": [
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1174.46,
-       "with": 1172.15,
-       "gain_pct": -0.196687
-      }
-     ]
-    },
-    {
-     "item": "Prehistoric Battlehair",
-     "raw": "EquipmentHats123",
-     "row": 0,
-     "slot": 0,
-     "replaces": "EquipmentHats119",
-     "replaces_name": "Emperor Kabuto",
-     "materials": [
-      {
-       "raw": "EquipmentHats119",
-       "name": "Emperor Kabuto",
-       "need": 1,
-       "owned": 0,
-       "worn": 10
-      },
-      {
-       "raw": "PrehistriumBar",
-       "name": "Prehistrium Bar",
-       "need": 150000,
-       "owned": 1912889,
-       "worn": 0
-      }
-     ],
-     "eats_worn": true,
-     "n_possible": 10,
-     "clear": false,
-     "gains": [
-      {
-       "stat": "class-exp-per-hour",
-       "skill": null,
-       "now": 2.90192e+21,
-       "with": 3.22435e+21,
-       "gain_pct": 11.1112
-      },
-      {
-       "stat": "damage",
-       "skill": null,
-       "now": 3.94786e+25,
-       "with": 4.00784e+25,
-       "gain_pct": 1.51932
-      },
-      {
-       "stat": "coin-multi",
-       "skill": null,
-       "now": 14498400000000000000,
-       "with": 14574600000000000000,
-       "gain_pct": 0.525328
-      },
-      {
-       "stat": "drop-rate",
-       "skill": null,
-       "now": 1174.46,
-       "with": 1179.66,
-       "gain_pct": 0.442737
-      }
-     ],
-     "losses": [
-      {
-       "stat": "credited-kills-per-hour",
-       "skill": null,
-       "now": 9988220,
-       "with": 9970310,
-       "gain_pct": -0.17936
+       "now": 1175.74,
+       "with": 1173.43,
+       "gain_pct": -0.196477
       }
      ]
     },
@@ -1085,7 +1012,7 @@
        "raw": "w7A3",
        "name": "Earl Tail",
        "need": 100000,
-       "owned": 11151922,
+       "owned": 25292578,
        "worn": 0
       }
      ],
@@ -1096,178 +1023,25 @@
       {
        "stat": "damage",
        "skill": null,
-       "now": 3.94786e+25,
-       "with": 4.33641e+25,
-       "gain_pct": 9.84198
-      },
-      {
-       "stat": "class-exp-per-hour",
-       "skill": null,
-       "now": 2.90192e+21,
-       "with": 3.06313e+21,
-       "gain_pct": 5.55556
+       "now": 3.88045e+25,
+       "with": 4.26263e+25,
+       "gain_pct": 9.84889
       }
      ],
      "losses": [
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1174.46,
-       "with": 1172.15,
-       "gain_pct": -0.196687
+       "now": 1175.74,
+       "with": 1173.43,
+       "gain_pct": -0.196477
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14498400000000000000,
-       "with": 14473200000000000000,
-       "gain_pct": -0.174061
-      }
-     ]
-    },
-    {
-     "item": "Brimstone Armament",
-     "raw": "EquipmentShirts42",
-     "row": 0,
-     "slot": 2,
-     "replaces": "EquipmentShirts39",
-     "replaces_name": "Emperor|Sokutai Ho",
-     "materials": [
-      {
-       "raw": "EquipmentShirts39",
-       "name": "Emperor Sokutai Ho",
-       "need": 1,
-       "owned": 0,
-       "worn": 10
-      },
-      {
-       "raw": "Bug15",
-       "name": "Litterbug",
-       "need": 2000000,
-       "owned": 3139488,
-       "worn": 0
-      },
-      {
-       "raw": "PrehistriumBar",
-       "name": "Prehistrium Bar",
-       "need": 100000,
-       "owned": 1912889,
-       "worn": 0
-      }
-     ],
-     "eats_worn": true,
-     "n_possible": 1,
-     "clear": false,
-     "gains": [
-      {
-       "stat": "class-exp-per-hour",
-       "skill": null,
-       "now": 2.90192e+21,
-       "with": 3.15987e+21,
-       "gain_pct": 8.88893
-      },
-      {
-       "stat": "damage",
-       "skill": null,
-       "now": 3.94786e+25,
-       "with": 3.98403e+25,
-       "gain_pct": 0.916104
-      },
-      {
-       "stat": "coin-multi",
-       "skill": null,
-       "now": 14498400000000000000,
-       "with": 14558800000000000000,
-       "gain_pct": 0.416573
-      },
-      {
-       "stat": "drop-rate",
-       "skill": null,
-       "now": 1174.46,
-       "with": 1176.78,
-       "gain_pct": 0.196871
-      }
-     ],
-     "losses": [
-      {
-       "stat": "credited-kills-per-hour",
-       "skill": null,
-       "now": 9988220,
-       "with": 9976280,
-       "gain_pct": -0.119573
-      }
-     ]
-    },
-    {
-     "item": "Brimstone Battleboots",
-     "raw": "EquipmentShoes42",
-     "row": 0,
-     "slot": 6,
-     "replaces": "EquipmentShoes40",
-     "replaces_name": "Emperor Geta",
-     "materials": [
-      {
-       "raw": "EquipmentShoes40",
-       "name": "Emperor Geta",
-       "need": 1,
-       "owned": 0,
-       "worn": 10
-      },
-      {
-       "raw": "Spelunking0",
-       "name": "Chapter One 'The Fear Within'",
-       "need": 100000,
-       "owned": 5366822,
-       "worn": 0
-      },
-      {
-       "raw": "PrehistriumBar",
-       "name": "Prehistrium Bar",
-       "need": 100000,
-       "owned": 1912889,
-       "worn": 0
-      }
-     ],
-     "eats_worn": true,
-     "n_possible": 10,
-     "clear": false,
-     "gains": [
-      {
-       "stat": "class-exp-per-hour",
-       "skill": null,
-       "now": 2.90192e+21,
-       "with": 3.12762e+21,
-       "gain_pct": 7.77781
-      },
-      {
-       "stat": "drop-rate",
-       "skill": null,
-       "now": 1174.46,
-       "with": 1175.62,
-       "gain_pct": 0.0984623
-      }
-     ],
-     "losses": [
-      {
-       "stat": "coin-multi",
-       "skill": null,
-       "now": 14498400000000000000,
-       "with": 14444900000000000000,
-       "gain_pct": -0.368833
-      },
-      {
-       "stat": "credited-kills-per-hour",
-       "skill": null,
-       "now": 9988220,
-       "with": 9976280,
-       "gain_pct": -0.119573
-      },
-      {
-       "stat": "damage",
-       "skill": null,
-       "now": 3.94786e+25,
-       "with": 3.94753e+25,
-       "gain_pct": -0.00845733
+       "now": 16632300000000000000,
+       "with": 16603200000000000000,
+       "gain_pct": -0.174904
       }
      ]
     },
@@ -1301,89 +1075,67 @@
       {
        "stat": "skill-efficiency",
        "skill": "Catching",
-       "now": 99879400000000,
-       "with": 106598000000000,
-       "gain_pct": 6.72722
+       "now": 106545000000000,
+       "with": 113709000000000,
+       "gain_pct": 6.72478
       }
      ],
      "losses": []
     },
     {
-     "item": "Brimstone Stronguards",
-     "raw": "EquipmentPants33",
+     "item": "Prehistoric Battlehair",
+     "raw": "EquipmentHats123",
      "row": 0,
-     "slot": 4,
-     "replaces": "EquipmentPants31",
-     "replaces_name": "Emperor Zubon",
+     "slot": 0,
+     "replaces": "EquipmentHats119",
+     "replaces_name": "Emperor Kabuto",
      "materials": [
       {
-       "raw": "EquipmentPants31",
-       "name": "Emperor Zubon",
+       "raw": "EquipmentHats119",
+       "name": "Emperor Kabuto",
        "need": 1,
        "owned": 0,
-       "worn": 9
-      },
-      {
-       "raw": "Tree14",
-       "name": "Seaweed Logs",
-       "need": 5000000,
-       "owned": 767650023,
-       "worn": 0
+       "worn": 10
       },
       {
        "raw": "PrehistriumBar",
        "name": "Prehistrium Bar",
-       "need": 100000,
+       "need": 150000,
        "owned": 1912889,
        "worn": 0
       }
      ],
      "eats_worn": true,
-     "n_possible": 9,
-     "clear": false,
+     "n_possible": 10,
+     "clear": true,
      "gains": [
-      {
-       "stat": "class-exp-per-hour",
-       "skill": null,
-       "now": 2.90192e+21,
-       "with": 3.09538e+21,
-       "gain_pct": 6.66671
-      },
       {
        "stat": "damage",
        "skill": null,
-       "now": 3.94786e+25,
-       "with": 3.98146e+25,
-       "gain_pct": 0.851013
+       "now": 3.88045e+25,
+       "with": 3.93938e+25,
+       "gain_pct": 1.51861
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14498400000000000000,
-       "with": 14587600000000000000,
-       "gain_pct": 0.6155
+       "now": 16632300000000000000,
+       "with": 16720500000000000000,
+       "gain_pct": 0.529892
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1174.46,
-       "with": 1176.2,
-       "gain_pct": 0.1477
+       "now": 1175.74,
+       "with": 1180.94,
+       "gain_pct": 0.442264
       }
      ],
-     "losses": [
-      {
-       "stat": "credited-kills-per-hour",
-       "skill": null,
-       "now": 9988220,
-       "with": 9976280,
-       "gain_pct": -0.119573
-      }
-     ]
+     "losses": []
     },
     {
-     "item": "Prehistoric Parka",
-     "raw": "EquipmentShirts41",
+     "item": "Brimstone Armament",
+     "raw": "EquipmentShirts42",
      "row": 0,
      "slot": 2,
      "replaces": "EquipmentShirts39",
@@ -1413,213 +1165,31 @@
      ],
      "eats_worn": true,
      "n_possible": 1,
-     "clear": false,
+     "clear": true,
      "gains": [
-      {
-       "stat": "class-exp-per-hour",
-       "skill": null,
-       "now": 2.90192e+21,
-       "with": 3.09206e+21,
-       "gain_pct": 6.55249
-      },
-      {
-       "stat": "fighting-afk",
-       "skill": null,
-       "now": 6.93732,
-       "with": 7.00284,
-       "gain_pct": 0.944449
-      },
-      {
-       "stat": "credited-kills-per-hour",
-       "skill": null,
-       "now": 9988220,
-       "with": 10070500,
-       "gain_pct": 0.823746
-      }
-     ],
-     "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 3.94786e+25,
-       "with": 3.88228e+25,
-       "gain_pct": -1.6612
+       "now": 3.88045e+25,
+       "with": 3.91604e+25,
+       "gain_pct": 0.917092
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14498400000000000000,
-       "with": 14338600000000000000,
-       "gain_pct": -1.10235
+       "now": 16632300000000000000,
+       "with": 16702300000000000000,
+       "gain_pct": 0.42061
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1174.46,
-       "with": 1169.85,
-       "gain_pct": -0.393292
-      }
-     ]
-    },
-    {
-     "item": "Prehistoric Pantaloons",
-     "raw": "EquipmentPants32",
-     "row": 0,
-     "slot": 4,
-     "replaces": "EquipmentPants31",
-     "replaces_name": "Emperor Zubon",
-     "materials": [
-      {
-       "raw": "EquipmentPants31",
-       "name": "Emperor Zubon",
-       "need": 1,
-       "owned": 0,
-       "worn": 9
-      },
-      {
-       "raw": "Tree14",
-       "name": "Seaweed Logs",
-       "need": 5000000,
-       "owned": 767650023,
-       "worn": 0
-      },
-      {
-       "raw": "PrehistriumBar",
-       "name": "Prehistrium Bar",
-       "need": 100000,
-       "owned": 1912889,
-       "worn": 0
+       "now": 1175.74,
+       "with": 1178.06,
+       "gain_pct": 0.19666
       }
      ],
-     "eats_worn": true,
-     "n_possible": 9,
-     "clear": false,
-     "gains": [
-      {
-       "stat": "class-exp-per-hour",
-       "skill": null,
-       "now": 2.90192e+21,
-       "with": 3.05236e+21,
-       "gain_pct": 5.18428
-      },
-      {
-       "stat": "fighting-afk",
-       "skill": null,
-       "now": 6.93732,
-       "with": 6.98646,
-       "gain_pct": 0.708337
-      },
-      {
-       "stat": "credited-kills-per-hour",
-       "skill": null,
-       "now": 9988220,
-       "with": 10046900,
-       "gain_pct": 0.587916
-      }
-     ],
-     "losses": [
-      {
-       "stat": "damage",
-       "skill": null,
-       "now": 3.94786e+25,
-       "with": 3.90031e+25,
-       "gain_pct": -1.20455
-      },
-      {
-       "stat": "coin-multi",
-       "skill": null,
-       "now": 14498400000000000000,
-       "with": 14367400000000000000,
-       "gain_pct": -0.903428
-      },
-      {
-       "stat": "drop-rate",
-       "skill": null,
-       "now": 1174.46,
-       "with": 1170.42,
-       "gain_pct": -0.34412
-      }
-     ]
-    },
-    {
-     "item": "Prehistoric Bracers",
-     "raw": "EquipmentShoes41",
-     "row": 0,
-     "slot": 6,
-     "replaces": "EquipmentShoes40",
-     "replaces_name": "Emperor Geta",
-     "materials": [
-      {
-       "raw": "EquipmentShoes40",
-       "name": "Emperor Geta",
-       "need": 1,
-       "owned": 0,
-       "worn": 10
-      },
-      {
-       "raw": "Spelunking0",
-       "name": "Chapter One 'The Fear Within'",
-       "need": 100000,
-       "owned": 5366822,
-       "worn": 0
-      },
-      {
-       "raw": "PrehistriumBar",
-       "name": "Prehistrium Bar",
-       "need": 100000,
-       "owned": 1912889,
-       "worn": 0
-      }
-     ],
-     "eats_worn": true,
-     "n_possible": 10,
-     "clear": false,
-     "gains": [
-      {
-       "stat": "class-exp-per-hour",
-       "skill": null,
-       "now": 2.90192e+21,
-       "with": 3.01281e+21,
-       "gain_pct": 3.82131
-      },
-      {
-       "stat": "fighting-afk",
-       "skill": null,
-       "now": 6.93732,
-       "with": 6.97008,
-       "gain_pct": 0.472224
-      },
-      {
-       "stat": "credited-kills-per-hour",
-       "skill": null,
-       "now": 9988220,
-       "with": 10023400,
-       "gain_pct": 0.352087
-      }
-     ],
-     "losses": [
-      {
-       "stat": "damage",
-       "skill": null,
-       "now": 3.94786e+25,
-       "with": 3.87785e+25,
-       "gain_pct": -1.77336
-      },
-      {
-       "stat": "coin-multi",
-       "skill": null,
-       "now": 14498400000000000000,
-       "with": 14286400000000000000,
-       "gain_pct": -1.46192
-      },
-      {
-       "stat": "drop-rate",
-       "skill": null,
-       "now": 1174.46,
-       "with": 1169.84,
-       "gain_pct": -0.393329
-      }
-     ]
+     "losses": []
     },
     {
      "item": "Destroyer of the Mollo Gomme",
@@ -1658,12 +1228,129 @@
       {
        "stat": "skill-efficiency",
        "skill": "Mining",
-       "now": 2.57678e+24,
-       "with": 2.59951e+24,
-       "gain_pct": 0.882095
+       "now": 2.19444e+25,
+       "with": 2.21379e+25,
+       "gain_pct": 0.881846
       }
      ],
      "losses": []
+    },
+    {
+     "item": "Brimstone Stronguards",
+     "raw": "EquipmentPants33",
+     "row": 0,
+     "slot": 4,
+     "replaces": "EquipmentPants31",
+     "replaces_name": "Emperor Zubon",
+     "materials": [
+      {
+       "raw": "EquipmentPants31",
+       "name": "Emperor Zubon",
+       "need": 1,
+       "owned": 0,
+       "worn": 9
+      },
+      {
+       "raw": "Tree14",
+       "name": "Seaweed Logs",
+       "need": 5000000,
+       "owned": 767650023,
+       "worn": 0
+      },
+      {
+       "raw": "PrehistriumBar",
+       "name": "Prehistrium Bar",
+       "need": 100000,
+       "owned": 1912889,
+       "worn": 0
+      }
+     ],
+     "eats_worn": true,
+     "n_possible": 9,
+     "clear": true,
+     "gains": [
+      {
+       "stat": "damage",
+       "skill": null,
+       "now": 3.88045e+25,
+       "with": 3.91351e+25,
+       "gain_pct": 0.851854
+      },
+      {
+       "stat": "coin-multi",
+       "skill": null,
+       "now": 16632300000000000000,
+       "with": 16735500000000000000,
+       "gain_pct": 0.620501
+      },
+      {
+       "stat": "drop-rate",
+       "skill": null,
+       "now": 1175.74,
+       "with": 1177.48,
+       "gain_pct": 0.147541
+      }
+     ],
+     "losses": []
+    },
+    {
+     "item": "Brimstone Battleboots",
+     "raw": "EquipmentShoes42",
+     "row": 0,
+     "slot": 6,
+     "replaces": "EquipmentShoes40",
+     "replaces_name": "Emperor Geta",
+     "materials": [
+      {
+       "raw": "EquipmentShoes40",
+       "name": "Emperor Geta",
+       "need": 1,
+       "owned": 0,
+       "worn": 10
+      },
+      {
+       "raw": "Spelunking0",
+       "name": "Chapter One 'The Fear Within'",
+       "need": 100000,
+       "owned": 5366822,
+       "worn": 0
+      },
+      {
+       "raw": "PrehistriumBar",
+       "name": "Prehistrium Bar",
+       "need": 100000,
+       "owned": 1912889,
+       "worn": 0
+      }
+     ],
+     "eats_worn": true,
+     "n_possible": 10,
+     "clear": false,
+     "gains": [
+      {
+       "stat": "drop-rate",
+       "skill": null,
+       "now": 1175.74,
+       "with": 1176.9,
+       "gain_pct": 0.0983565
+      }
+     ],
+     "losses": [
+      {
+       "stat": "coin-multi",
+       "skill": null,
+       "now": 16632300000000000000,
+       "with": 16570900000000000000,
+       "gain_pct": -0.369386
+      },
+      {
+       "stat": "damage",
+       "skill": null,
+       "now": 3.88045e+25,
+       "with": 3.87997e+25,
+       "gain_pct": -0.0123855
+      }
+     ]
     },
     {
      "item": "Chaotic Amarok Pendant",
@@ -1702,46 +1389,25 @@
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1174.46,
-       "with": 1175.62,
-       "gain_pct": 0.0982905
+       "now": 1175.74,
+       "with": 1176.9,
+       "gain_pct": 0.0981863
       }
      ],
      "losses": [
       {
-       "stat": "credited-kills-per-hour",
-       "skill": null,
-       "now": 9988220,
-       "with": 8216010,
-       "gain_pct": -17.743
-      },
-      {
-       "stat": "class-exp-per-hour",
-       "skill": null,
-       "now": 2.90192e+21,
-       "with": 2.38703e+21,
-       "gain_pct": -17.743
-      },
-      {
        "stat": "damage",
        "skill": null,
-       "now": 3.94786e+25,
-       "with": 3.70272e+25,
-       "gain_pct": -6.20938
+       "now": 3.88045e+25,
+       "with": 3.63826e+25,
+       "gain_pct": -6.24124
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14498400000000000000,
-       "with": 13933100000000000000,
-       "gain_pct": -3.89884
-      },
-      {
-       "stat": "fighting-afk",
-       "skill": null,
-       "now": 6.93732,
-       "with": 6.70145,
-       "gain_pct": -3.40002
+       "now": 16632300000000000000,
+       "with": 15972300000000000000,
+       "gain_pct": -3.96826
       }
      ]
     }
@@ -1752,7 +1418,7 @@
    "name": "Autistocat",
    "level": 1044,
    "class_family": "MAGE",
-   "map": 304,
+   "map": 309,
    "crafts": [
     {
      "item": "Brimstone Aegistaff",
@@ -1791,32 +1457,32 @@
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.96834e+25,
-       "with": 3.02998e+25,
-       "gain_pct": 53.9356
+       "now": 1.99576e+25,
+       "with": 3.07201e+25,
+       "gain_pct": 53.9268
       },
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.78981e+22,
-       "with": 3.03779e+22,
+       "now": 4.0184e+23,
+       "with": 4.37559e+23,
        "gain_pct": 8.88889
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14633200000000000000,
-       "with": 14888700000000000000,
-       "gain_pct": 1.74616
+       "now": 16335600000000000000,
+       "with": 16618400000000000000,
+       "gain_pct": 1.73115
       }
      ],
      "losses": [
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1177.55,
-       "with": 1175.2,
-       "gain_pct": -0.198863
+       "now": 1178.85,
+       "with": 1176.51,
+       "gain_pct": -0.198647
       }
      ]
     },
@@ -1857,32 +1523,32 @@
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.96834e+25,
-       "with": 2.4018e+25,
-       "gain_pct": 22.0214
+       "now": 1.99576e+25,
+       "with": 2.43539e+25,
+       "gain_pct": 22.0279
       },
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.78981e+22,
-       "with": 2.9448e+22,
+       "now": 4.0184e+23,
+       "with": 4.24164e+23,
        "gain_pct": 5.55556
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14633200000000000000,
-       "with": 14675400000000000000,
-       "gain_pct": 0.288139
+       "now": 16335600000000000000,
+       "with": 16378200000000000000,
+       "gain_pct": 0.260454
       }
      ],
      "losses": [
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1177.55,
-       "with": 1175.2,
-       "gain_pct": -0.198863
+       "now": 1178.85,
+       "with": 1176.51,
+       "gain_pct": -0.198647
       }
      ]
     },
@@ -1916,39 +1582,39 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.78981e+22,
-       "with": 3.09979e+22,
+       "now": 4.0184e+23,
+       "with": 4.46489e+23,
        "gain_pct": 11.1112
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.96834e+25,
-       "with": 2.00457e+25,
-       "gain_pct": 1.8405
+       "now": 1.99576e+25,
+       "with": 2.03228e+25,
+       "gain_pct": 1.82988
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14633200000000000000,
-       "with": 14714700000000000000,
-       "gain_pct": 0.557066
+       "now": 16335600000000000000,
+       "with": 16420700000000000000,
+       "gain_pct": 0.520682
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1177.55,
-       "with": 1182.82,
-       "gain_pct": 0.447626
+       "now": 1178.85,
+       "with": 1184.13,
+       "gain_pct": 0.447138
       }
      ],
      "losses": [
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 97663000,
-       "with": 97392400,
-       "gain_pct": -0.277058
+       "now": 59736700,
+       "with": 59688100,
+       "gain_pct": -0.0813267
       }
      ]
     },
@@ -1989,39 +1655,39 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.78981e+22,
-       "with": 3.03779e+22,
+       "now": 4.0184e+23,
+       "with": 4.37559e+23,
        "gain_pct": 8.88893
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.96834e+25,
-       "with": 1.99651e+25,
-       "gain_pct": 1.43104
+       "now": 1.99576e+25,
+       "with": 2.02413e+25,
+       "gain_pct": 1.42138
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14633200000000000000,
-       "with": 14730900000000000000,
-       "gain_pct": 0.66799
+       "now": 16335600000000000000,
+       "with": 16440000000000000000,
+       "gain_pct": 0.638652
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1177.55,
-       "with": 1179.89,
-       "gain_pct": 0.19904
+       "now": 1178.85,
+       "with": 1181.2,
+       "gain_pct": 0.198823
       }
      ],
      "losses": [
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 97663000,
-       "with": 97437500,
-       "gain_pct": -0.230882
+       "now": 59736700,
+       "with": 59688100,
+       "gain_pct": -0.0813267
       }
      ]
     },
@@ -2055,9 +1721,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Catching",
-       "now": 99481600000000,
-       "with": 108013000000000,
-       "gain_pct": 8.57573
+       "now": 106122000000000,
+       "with": 115220000000000,
+       "gain_pct": 8.5732
       }
      ],
      "losses": []
@@ -2099,39 +1765,39 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.78981e+22,
-       "with": 3.00679e+22,
+       "now": 4.0184e+23,
+       "with": 4.33094e+23,
        "gain_pct": 7.7778
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1177.55,
-       "with": 1178.72,
-       "gain_pct": 0.0995457
+       "now": 1178.85,
+       "with": 1180.03,
+       "gain_pct": 0.0994367
       }
      ],
      "losses": [
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14633200000000000000,
-       "with": 14556400000000000000,
-       "gain_pct": -0.524671
+       "now": 16335600000000000000,
+       "with": 16245400000000000000,
+       "gain_pct": -0.552179
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 97663000,
-       "with": 97482600,
-       "gain_pct": -0.184706
+       "now": 59736700,
+       "with": 59688100,
+       "gain_pct": -0.0813267
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.96834e+25,
-       "with": 1.96693e+25,
-       "gain_pct": -0.0715047
+       "now": 1.99576e+25,
+       "with": 1.99424e+25,
+       "gain_pct": -0.0761271
       }
      ]
     },
@@ -2172,46 +1838,46 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.78981e+22,
-       "with": 2.98099e+22,
-       "gain_pct": 6.853
+       "now": 4.0184e+23,
+       "with": 4.29342e+23,
+       "gain_pct": 6.84407
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 34.1782,
-       "with": 34.5983,
-       "gain_pct": 1.22914
+       "now": 34.4151,
+       "with": 34.8352,
+       "gain_pct": 1.22068
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 97663000,
-       "with": 98635100,
-       "gain_pct": 0.995417
+       "now": 59736700,
+       "with": 60416700,
+       "gain_pct": 1.13836
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.96834e+25,
-       "with": 1.93297e+25,
-       "gain_pct": -1.79687
+       "now": 1.99576e+25,
+       "with": 1.95988e+25,
+       "gain_pct": -1.79795
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14633200000000000000,
-       "with": 14461200000000000000,
-       "gain_pct": -1.17553
+       "now": 16335600000000000000,
+       "with": 16141300000000000000,
+       "gain_pct": -1.18954
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1177.55,
-       "with": 1172.86,
-       "gain_pct": -0.397647
+       "now": 1178.85,
+       "with": 1174.17,
+       "gain_pct": -0.397215
       }
      ]
     },
@@ -2252,39 +1918,39 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.78981e+22,
-       "with": 2.9758e+22,
+       "now": 4.0184e+23,
+       "with": 4.28629e+23,
        "gain_pct": 6.66671
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.96834e+25,
-       "with": 1.98902e+25,
-       "gain_pct": 1.05051
+       "now": 1.99576e+25,
+       "with": 2.01656e+25,
+       "gain_pct": 1.04187
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14633200000000000000,
-       "with": 14730900000000000000,
-       "gain_pct": 0.66799
+       "now": 16335600000000000000,
+       "with": 16440000000000000000,
+       "gain_pct": 0.638652
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1177.55,
-       "with": 1179.3,
-       "gain_pct": 0.149325
+       "now": 1178.85,
+       "with": 1180.61,
+       "gain_pct": 0.149161
       }
      ],
      "losses": [
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 97663000,
-       "with": 97482600,
-       "gain_pct": -0.184706
+       "now": 59736700,
+       "with": 59688100,
+       "gain_pct": -0.0813267
       }
      ]
     },
@@ -2325,46 +1991,46 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.78981e+22,
-       "with": 2.94066e+22,
-       "gain_pct": 5.40729
+       "now": 4.0184e+23,
+       "with": 4.23541e+23,
+       "gain_pct": 5.40066
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 34.1782,
-       "with": 34.4933,
-       "gain_pct": 0.921853
+       "now": 34.4151,
+       "with": 34.7302,
+       "gain_pct": 0.915508
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 97663000,
-       "with": 98381200,
-       "gain_pct": 0.735444
+       "now": 59736700,
+       "with": 60234500,
+       "gain_pct": 0.833437
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.96834e+25,
-       "with": 1.93788e+25,
-       "gain_pct": -1.54773
+       "now": 1.99576e+25,
+       "with": 1.96484e+25,
+       "gain_pct": -1.54947
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14633200000000000000,
-       "with": 14461200000000000000,
-       "gain_pct": -1.17553
+       "now": 16335600000000000000,
+       "with": 16141300000000000000,
+       "gain_pct": -1.18954
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1177.55,
-       "with": 1173.45,
-       "gain_pct": -0.347931
+       "now": 1178.85,
+       "with": 1174.76,
+       "gain_pct": -0.347554
       }
      ]
     },
@@ -2398,9 +2064,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Fishing",
-       "now": 821254000000000,
-       "with": 859538000000000,
-       "gain_pct": 4.66165
+       "now": 833732000000000,
+       "with": 872535000000000,
+       "gain_pct": 4.65417
       }
      ],
      "losses": []
@@ -2442,46 +2108,46 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.78981e+22,
-       "with": 2.90052e+22,
-       "gain_pct": 3.9684
+       "now": 4.0184e+23,
+       "with": 4.17769e+23,
+       "gain_pct": 3.96403
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 34.1782,
-       "with": 34.3883,
-       "gain_pct": 0.614569
+       "now": 34.4151,
+       "with": 34.6251,
+       "gain_pct": 0.610339
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 97663000,
-       "with": 98081700,
-       "gain_pct": 0.428728
+       "now": 59736700,
+       "with": 60052400,
+       "gain_pct": 0.528516
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.96834e+25,
-       "with": 1.92354e+25,
-       "gain_pct": -2.27622
+       "now": 1.99576e+25,
+       "with": 1.95035e+25,
+       "gain_pct": -2.27548
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14633200000000000000,
-       "with": 14364600000000000000,
-       "gain_pct": -1.8355
+       "now": 16335600000000000000,
+       "with": 16033100000000000000,
+       "gain_pct": -1.8521
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1177.55,
-       "with": 1172.86,
-       "gain_pct": -0.397682
+       "now": 1178.85,
+       "with": 1174.17,
+       "gain_pct": -0.397251
       }
      ]
     },
@@ -2522,9 +2188,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Mining",
-       "now": 2.29683e+23,
-       "with": 2.38155e+23,
-       "gain_pct": 3.68828
+       "now": 1.77425e+24,
+       "with": 1.83965e+24,
+       "gain_pct": 3.68613
       }
      ],
      "losses": []
@@ -2555,7 +2221,7 @@
        "raw": "Refinery4",
        "name": "Dioxide Synthesis",
        "need": 600,
-       "owned": 1456885,
+       "owned": 1278145,
        "worn": 0
       }
      ],
@@ -2566,9 +2232,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Mining",
-       "now": 2.29683e+23,
-       "with": 2.31504e+23,
-       "gain_pct": 0.792563
+       "now": 1.77425e+24,
+       "with": 1.7883e+24,
+       "gain_pct": 0.792206
       }
      ],
      "losses": []
@@ -2610,46 +2276,46 @@
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1177.55,
-       "with": 1178.72,
-       "gain_pct": 0.0993806
+       "now": 1178.85,
+       "with": 1180.02,
+       "gain_pct": 0.099273
       }
      ],
      "losses": [
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 97663000,
-       "with": 80291000,
-       "gain_pct": -17.7877
+       "now": 59736700,
+       "with": 49119000,
+       "gain_pct": -17.7741
       },
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.78981e+22,
-       "with": 2.29356e+22,
-       "gain_pct": -17.7877
+       "now": 4.0184e+23,
+       "with": 3.30416e+23,
+       "gain_pct": -17.7741
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.96834e+25,
-       "with": 1.8312e+25,
-       "gain_pct": -6.96754
+       "now": 1.99576e+25,
+       "with": 1.85683e+25,
+       "gain_pct": -6.96147
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14633200000000000000,
-       "with": 14019000000000000000,
-       "gain_pct": -4.19723
+       "now": 16335600000000000000,
+       "with": 15646400000000000000,
+       "gain_pct": -4.21899
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 34.1782,
-       "with": 32.7919,
-       "gain_pct": -4.05615
+       "now": 34.4151,
+       "with": 33.0288,
+       "gain_pct": -4.02824
       }
      ]
     }
@@ -2660,7 +2326,7 @@
    "name": "Autisticles",
    "level": 1062,
    "class_family": "ARCHER",
-   "map": 304,
+   "map": 308,
    "crafts": [
     {
      "item": "Brimstone Launcher",
@@ -2688,43 +2354,43 @@
        "raw": "w7A4",
        "name": "Cracked Shell",
        "need": 100000,
-       "owned": 135652,
+       "owned": 23680927,
        "worn": 0
       }
      ],
      "eats_worn": true,
-     "n_possible": 1,
+     "n_possible": 2,
      "clear": false,
      "gains": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.61408e+25,
-       "with": 2.49424e+25,
-       "gain_pct": 54.5296
+       "now": 1.63473e+25,
+       "with": 2.52596e+25,
+       "gain_pct": 54.5189
       },
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.7653e+22,
-       "with": 1.92222e+22,
+       "now": 2.76789e+23,
+       "with": 3.01392e+23,
        "gain_pct": 8.88889
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 15358300000000000000,
-       "with": 15558100000000000000,
-       "gain_pct": 1.30096
+       "now": 17336900000000000000,
+       "with": 17561300000000000000,
+       "gain_pct": 1.29475
       }
      ],
      "losses": [
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1161.08,
-       "with": 1158.77,
-       "gain_pct": -0.198936
+       "now": 1162.36,
+       "with": 1160.05,
+       "gain_pct": -0.198722
       }
      ]
     },
@@ -2754,26 +2420,26 @@
        "raw": "w7A4",
        "name": "Cracked Shell",
        "need": 100000,
-       "owned": 135652,
+       "owned": 23680927,
        "worn": 0
       }
      ],
      "eats_worn": true,
-     "n_possible": 1,
+     "n_possible": 2,
      "clear": false,
      "gains": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.61408e+25,
-       "with": 1.95852e+25,
-       "gain_pct": 21.3396
+       "now": 1.63473e+25,
+       "with": 1.98369e+25,
+       "gain_pct": 21.3469
       },
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.7653e+22,
-       "with": 1.86337e+22,
+       "now": 2.76789e+23,
+       "with": 2.92166e+23,
        "gain_pct": 5.55556
       }
      ],
@@ -2781,16 +2447,16 @@
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1161.08,
-       "with": 1158.77,
-       "gain_pct": -0.198936
+       "now": 1162.36,
+       "with": 1160.05,
+       "gain_pct": -0.198722
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 15358300000000000000,
-       "with": 15342600000000000000,
-       "gain_pct": -0.102437
+       "now": 17336900000000000000,
+       "with": 17314000000000000000,
+       "gain_pct": -0.131631
       }
      ]
     },
@@ -2824,39 +2490,39 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.7653e+22,
-       "with": 1.96145e+22,
+       "now": 2.76789e+23,
+       "with": 3.07543e+23,
        "gain_pct": 11.1112
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.61408e+25,
-       "with": 1.6418e+25,
-       "gain_pct": 1.71721
+       "now": 1.63473e+25,
+       "with": 1.66263e+25,
+       "gain_pct": 1.7069
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1161.08,
-       "with": 1166.28,
-       "gain_pct": 0.447779
+       "now": 1162.36,
+       "with": 1167.56,
+       "gain_pct": 0.447295
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 15358300000000000000,
-       "with": 15374000000000000000,
-       "gain_pct": 0.10209
+       "now": 17336900000000000000,
+       "with": 17350000000000000000,
+       "gain_pct": 0.0758909
       }
      ],
      "losses": [
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 24641500,
-       "with": 24573200,
-       "gain_pct": -0.277058
+       "now": 21331300,
+       "with": 21287600,
+       "gain_pct": -0.204693
       }
      ]
     },
@@ -2897,39 +2563,39 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.7653e+22,
-       "with": 1.92222e+22,
+       "now": 2.76789e+23,
+       "with": 3.01392e+23,
        "gain_pct": 8.88893
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.61408e+25,
-       "with": 1.64208e+25,
-       "gain_pct": 1.73439
+       "now": 1.63473e+25,
+       "with": 1.66293e+25,
+       "gain_pct": 1.72488
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 15358300000000000000,
-       "with": 15474300000000000000,
-       "gain_pct": 0.755645
+       "now": 17336900000000000000,
+       "with": 17462900000000000000,
+       "gain_pct": 0.726865
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1161.08,
-       "with": 1163.39,
-       "gain_pct": 0.199102
+       "now": 1162.36,
+       "with": 1164.67,
+       "gain_pct": 0.198886
       }
      ],
      "losses": [
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 24641500,
-       "with": 24584600,
-       "gain_pct": -0.230882
+       "now": 21331300,
+       "with": 21302200,
+       "gain_pct": -0.136462
       }
      ]
     },
@@ -2970,39 +2636,39 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.7653e+22,
-       "with": 1.9026e+22,
+       "now": 2.76789e+23,
+       "with": 2.98317e+23,
        "gain_pct": 7.7778
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.61408e+25,
-       "with": 1.61955e+25,
-       "gain_pct": 0.3385
+       "now": 1.63473e+25,
+       "with": 1.64023e+25,
+       "gain_pct": 0.336805
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1161.08,
-       "with": 1162.23,
-       "gain_pct": 0.0995749
+       "now": 1162.36,
+       "with": 1163.51,
+       "gain_pct": 0.0994668
       }
      ],
      "losses": [
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 15358300000000000000,
-       "with": 15292200000000000000,
-       "gain_pct": -0.430364
+       "now": 17336900000000000000,
+       "with": 17262200000000000000,
+       "gain_pct": -0.430853
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 24641500,
-       "with": 24596000,
-       "gain_pct": -0.184706
+       "now": 21331300,
+       "with": 21302200,
+       "gain_pct": -0.136462
       }
      ]
     },
@@ -3036,9 +2702,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Fishing",
-       "now": 870188000000000,
-       "with": 934072000000000,
-       "gain_pct": 7.34147
+       "now": 883590000000000,
+       "with": 948350000000000,
+       "gain_pct": 7.32922
       }
      ],
      "losses": []
@@ -3080,46 +2746,46 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.7653e+22,
-       "with": 1.88732e+22,
-       "gain_pct": 6.91221
+       "now": 2.76789e+23,
+       "with": 2.95895e+23,
+       "gain_pct": 6.90281
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 25.4893,
-       "with": 25.8169,
-       "gain_pct": 1.28523
+       "now": 25.6672,
+       "with": 25.9948,
+       "gain_pct": 1.27633
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 24641500,
-       "with": 24900600,
-       "gain_pct": 1.05138
+       "now": 21331300,
+       "with": 21574100,
+       "gain_pct": 1.13813
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.61408e+25,
-       "with": 1.5799e+25,
-       "gain_pct": -2.11765
+       "now": 1.63473e+25,
+       "with": 1.60012e+25,
+       "gain_pct": -2.11704
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 15358300000000000000,
-       "with": 15117000000000000000,
-       "gain_pct": -1.57079
+       "now": 17336900000000000000,
+       "with": 17060400000000000000,
+       "gain_pct": -1.59486
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1161.08,
-       "with": 1156.46,
-       "gain_pct": -0.397798
+       "now": 1162.36,
+       "with": 1157.74,
+       "gain_pct": -0.397371
       }
      ]
     },
@@ -3160,39 +2826,39 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.7653e+22,
-       "with": 1.88299e+22,
+       "now": 2.76789e+23,
+       "with": 2.95241e+23,
        "gain_pct": 6.6667
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.61408e+25,
-       "with": 1.63451e+25,
-       "gain_pct": 1.26576
+       "now": 1.63473e+25,
+       "with": 1.65528e+25,
+       "gain_pct": 1.25743
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 15358300000000000000,
-       "with": 15475800000000000000,
-       "gain_pct": 0.765203
+       "now": 17336900000000000000,
+       "with": 17463000000000000000,
+       "gain_pct": 0.727681
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1161.08,
-       "with": 1162.81,
-       "gain_pct": 0.149368
+       "now": 1162.36,
+       "with": 1164.09,
+       "gain_pct": 0.149206
       }
      ],
      "losses": [
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 24641500,
-       "with": 24596000,
-       "gain_pct": -0.184706
+       "now": 21331300,
+       "with": 21302200,
+       "gain_pct": -0.136462
       }
      ]
     },
@@ -3233,46 +2899,46 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.7653e+22,
-       "with": 1.86153e+22,
-       "gain_pct": 5.45123
+       "now": 2.76789e+23,
+       "with": 2.91858e+23,
+       "gain_pct": 5.44425
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 25.4893,
-       "with": 25.735,
-       "gain_pct": 0.963925
+       "now": 25.6672,
+       "with": 25.9129,
+       "gain_pct": 0.957247
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 24641500,
-       "with": 24833100,
-       "gain_pct": 0.777439
+       "now": 21331300,
+       "with": 21506100,
+       "gain_pct": 0.819478
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.61408e+25,
-       "with": 1.58484e+25,
-       "gain_pct": -1.81193
+       "now": 1.63473e+25,
+       "with": 1.60511e+25,
+       "gain_pct": -1.81208
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 15358300000000000000,
-       "with": 15117300000000000000,
-       "gain_pct": -1.56913
+       "now": 17336900000000000000,
+       "with": 17062000000000000000,
+       "gain_pct": -1.58547
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1161.08,
-       "with": 1157.04,
-       "gain_pct": -0.348064
+       "now": 1162.36,
+       "with": 1158.32,
+       "gain_pct": -0.34769
       }
      ]
     },
@@ -3313,46 +2979,46 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.7653e+22,
-       "with": 1.83587e+22,
-       "gain_pct": 3.99738
+       "now": 2.76789e+23,
+       "with": 2.8784e+23,
+       "gain_pct": 3.99278
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 25.4893,
-       "with": 25.6531,
-       "gain_pct": 0.642617
+       "now": 25.6672,
+       "with": 25.831,
+       "gain_pct": 0.638165
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 24641500,
-       "with": 24754000,
-       "gain_pct": 0.456724
+       "now": 21331300,
+       "with": 21438100,
+       "gain_pct": 0.500832
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.61408e+25,
-       "with": 1.57713e+25,
-       "gain_pct": -2.28922
+       "now": 1.63473e+25,
+       "with": 1.59728e+25,
+       "gain_pct": -2.2906
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 15358300000000000000,
-       "with": 15038900000000000000,
-       "gain_pct": -2.07972
+       "now": 17336900000000000000,
+       "with": 16974000000000000000,
+       "gain_pct": -2.09313
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1161.08,
-       "with": 1156.46,
-       "gain_pct": -0.397832
+       "now": 1162.36,
+       "with": 1157.74,
+       "gain_pct": -0.397404
       }
      ]
     },
@@ -3393,9 +3059,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Mining",
-       "now": 3.41954e+23,
-       "with": 3.50468e+23,
-       "gain_pct": 2.4901
+       "now": 2.64165e+24,
+       "with": 2.7074e+24,
+       "gain_pct": 2.48889
       }
      ],
      "losses": []
@@ -3437,46 +3103,46 @@
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1161.08,
-       "with": 1161.65,
-       "gain_pct": 0.0496866
+       "now": 1162.36,
+       "with": 1162.93,
+       "gain_pct": 0.0496334
       }
      ],
      "losses": [
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.7653e+22,
-       "with": 1.59773e+22,
-       "gain_pct": -9.49227
+       "now": 2.76789e+23,
+       "with": 2.50472e+23,
+       "gain_pct": -9.50795
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 24641500,
-       "with": 22302400,
-       "gain_pct": -9.49226
+       "now": 21331300,
+       "with": 19303100,
+       "gain_pct": -9.50794
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.61408e+25,
-       "with": 1.50673e+25,
-       "gain_pct": -6.65076
+       "now": 1.63473e+25,
+       "with": 1.52609e+25,
+       "gain_pct": -6.64568
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 15358300000000000000,
-       "with": 14662100000000000000,
-       "gain_pct": -4.53328
+       "now": 17336900000000000000,
+       "with": 16547000000000000000,
+       "gain_pct": -4.5558
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 25.4893,
-       "with": 25.0798,
-       "gain_pct": -1.60654
+       "now": 25.6672,
+       "with": 25.2577,
+       "gain_pct": -1.59541
       }
      ]
     }
@@ -3485,7 +3151,7 @@
   {
    "idx": 3,
    "name": "Autistastic",
-   "level": 1102,
+   "level": 1103,
    "class_family": "WARRIOR",
    "map": 318,
    "crafts": [
@@ -3515,7 +3181,7 @@
        "raw": "w7A3",
        "name": "Earl Tail",
        "need": 100000,
-       "owned": 11151922,
+       "owned": 25292578,
        "worn": 0
       }
      ],
@@ -3526,32 +3192,32 @@
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.00852e+25,
-       "with": 1.46819e+25,
-       "gain_pct": 45.5791
+       "now": 1.03758e+25,
+       "with": 1.51055e+25,
+       "gain_pct": 45.5833
       },
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.53185e+24,
-       "with": 1.66802e+24,
+       "now": 1.55166e+24,
+       "with": 1.68959e+24,
        "gain_pct": 8.88889
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 124289000000000000000,
-       "with": 124906000000000000000,
-       "gain_pct": 0.496655
+       "now": 139662000000000000000,
+       "with": 140350000000000000000,
+       "gain_pct": 0.492488
       }
      ],
      "losses": [
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 2366.79,
-       "with": 2362.41,
-       "gain_pct": -0.185369
+       "now": 2369.26,
+       "with": 2364.88,
+       "gain_pct": -0.185181
       }
      ]
     },
@@ -3581,7 +3247,7 @@
        "raw": "w7A3",
        "name": "Earl Tail",
        "need": 100000,
-       "owned": 11151922,
+       "owned": 25292578,
        "worn": 0
       }
      ],
@@ -3592,15 +3258,15 @@
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.00852e+25,
-       "with": 1.17491e+25,
-       "gain_pct": 16.4989
+       "now": 1.03758e+25,
+       "with": 1.209e+25,
+       "gain_pct": 16.5205
       },
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.53185e+24,
-       "with": 1.61695e+24,
+       "now": 1.55166e+24,
+       "with": 1.63787e+24,
        "gain_pct": 5.55556
       }
      ],
@@ -3608,16 +3274,16 @@
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 124289000000000000000,
-       "with": 123543000000000000000,
-       "gain_pct": -0.600125
+       "now": 139662000000000000000,
+       "with": 138831000000000000000,
+       "gain_pct": -0.59509
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 2366.79,
-       "with": 2362.41,
-       "gain_pct": -0.185369
+       "now": 2369.26,
+       "with": 2364.88,
+       "gain_pct": -0.185181
       }
      ]
     },
@@ -3651,30 +3317,30 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.53185e+24,
-       "with": 1.70206e+24,
+       "now": 1.55166e+24,
+       "with": 1.72407e+24,
        "gain_pct": 11.1112
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.00852e+25,
-       "with": 1.02641e+25,
-       "gain_pct": 1.77402
+       "now": 1.03758e+25,
+       "with": 1.05593e+25,
+       "gain_pct": 1.76867
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 124289000000000000000,
-       "with": 124892000000000000000,
-       "gain_pct": 0.485508
+       "now": 139662000000000000000,
+       "with": 140337000000000000000,
+       "gain_pct": 0.483185
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 2366.79,
-       "with": 2376.67,
-       "gain_pct": 0.417239
+       "now": 2369.26,
+       "with": 2379.14,
+       "gain_pct": 0.416815
       }
      ],
      "losses": []
@@ -3716,30 +3382,30 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.53185e+24,
-       "with": 1.66802e+24,
+       "now": 1.55166e+24,
+       "with": 1.68959e+24,
        "gain_pct": 8.88893
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.00852e+25,
-       "with": 1.02219e+25,
-       "gain_pct": 1.35597
+       "now": 1.03758e+25,
+       "with": 1.05161e+25,
+       "gain_pct": 1.35174
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 124289000000000000000,
-       "with": 125003000000000000000,
-       "gain_pct": 0.574316
+       "now": 139662000000000000000,
+       "with": 140470000000000000000,
+       "gain_pct": 0.578119
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 2366.79,
-       "with": 2371.18,
-       "gain_pct": 0.185521
+       "now": 2369.26,
+       "with": 2373.66,
+       "gain_pct": 0.185332
       }
      ],
      "losses": []
@@ -3781,32 +3447,32 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.53185e+24,
-       "with": 1.651e+24,
+       "now": 1.55166e+24,
+       "with": 1.67235e+24,
        "gain_pct": 7.77781
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.00852e+25,
-       "with": 1.01158e+25,
-       "gain_pct": 0.303757
+       "now": 1.03758e+25,
+       "with": 1.04073e+25,
+       "gain_pct": 0.303163
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 2366.79,
-       "with": 2368.99,
-       "gain_pct": 0.0927825
+       "now": 2369.26,
+       "with": 2371.46,
+       "gain_pct": 0.0926878
       }
      ],
      "losses": [
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 124289000000000000000,
-       "with": 124010000000000000000,
-       "gain_pct": -0.224176
+       "now": 139662000000000000000,
+       "with": 139363000000000000000,
+       "gain_pct": -0.214319
       }
      ]
     },
@@ -3847,46 +3513,46 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.53185e+24,
-       "with": 1.63927e+24,
-       "gain_pct": 7.01217
+       "now": 1.55166e+24,
+       "with": 1.66029e+24,
+       "gain_pct": 7.00092
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 11063700,
-       "with": 11216400,
-       "gain_pct": 1.37993
+       "now": 11180200,
+       "with": 11333300,
+       "gain_pct": 1.36928
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 24.3199,
-       "with": 24.6555,
-       "gain_pct": 1.37993
+       "now": 24.5091,
+       "with": 24.8447,
+       "gain_pct": 1.36928
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.00852e+25,
-       "with": 9.92369e+24,
-       "gain_pct": -1.60129
+       "now": 1.03758e+25,
+       "with": 1.02101e+25,
+       "gain_pct": -1.59718
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 124289000000000000000,
-       "with": 123072000000000000000,
-       "gain_pct": -0.979488
+       "now": 139662000000000000000,
+       "with": 138307000000000000000,
+       "gain_pct": -0.970533
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 2366.79,
-       "with": 2358.02,
-       "gain_pct": -0.370671
+       "now": 2369.26,
+       "with": 2360.49,
+       "gain_pct": -0.370296
       }
      ]
     },
@@ -3927,30 +3593,30 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.53185e+24,
-       "with": 1.63397e+24,
+       "now": 1.55166e+24,
+       "with": 1.65511e+24,
        "gain_pct": 6.66671
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.00852e+25,
-       "with": 1.01843e+25,
-       "gain_pct": 0.98281
+       "now": 1.03758e+25,
+       "with": 1.04775e+25,
+       "gain_pct": 0.979686
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 124289000000000000000,
-       "with": 125003000000000000000,
-       "gain_pct": 0.574316
+       "now": 139662000000000000000,
+       "with": 140470000000000000000,
+       "gain_pct": 0.578119
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 2366.79,
-       "with": 2370.09,
-       "gain_pct": 0.139179
+       "now": 2369.26,
+       "with": 2372.56,
+       "gain_pct": 0.139037
       }
      ],
      "losses": []
@@ -3992,46 +3658,46 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.53185e+24,
-       "with": 1.61649e+24,
-       "gain_pct": 5.52541
+       "now": 1.55166e+24,
+       "with": 1.63727e+24,
+       "gain_pct": 5.51706
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 11063700,
-       "with": 11178200,
-       "gain_pct": 1.03495
+       "now": 11180200,
+       "with": 11295000,
+       "gain_pct": 1.02696
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 24.3199,
-       "with": 24.5716,
-       "gain_pct": 1.03495
+       "now": 24.5091,
+       "with": 24.7608,
+       "gain_pct": 1.02696
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.00852e+25,
-       "with": 9.94837e+24,
-       "gain_pct": -1.35652
+       "now": 1.03758e+25,
+       "with": 1.02354e+25,
+       "gain_pct": -1.35312
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 124289000000000000000,
-       "with": 123072000000000000000,
-       "gain_pct": -0.979488
+       "now": 139662000000000000000,
+       "with": 138307000000000000000,
+       "gain_pct": -0.970533
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 2366.79,
-       "with": 2359.12,
-       "gain_pct": -0.324329
+       "now": 2369.26,
+       "with": 2361.59,
+       "gain_pct": -0.324001
       }
      ]
     },
@@ -4072,46 +3738,46 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.53185e+24,
-       "with": 1.59383e+24,
-       "gain_pct": 4.04631
+       "now": 1.55166e+24,
+       "with": 1.61436e+24,
+       "gain_pct": 4.0408
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 11063700,
-       "with": 11140000,
-       "gain_pct": 0.689965
+       "now": 11180200,
+       "with": 11256700,
+       "gain_pct": 0.684638
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 24.3199,
-       "with": 24.4877,
-       "gain_pct": 0.689965
+       "now": 24.5091,
+       "with": 24.6769,
+       "gain_pct": 0.684638
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.00852e+25,
-       "with": 9.9125e+24,
-       "gain_pct": -1.71218
+       "now": 1.03758e+25,
+       "with": 1.01982e+25,
+       "gain_pct": -1.7119
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 124289000000000000000,
-       "with": 122639000000000000000,
-       "gain_pct": -1.32785
+       "now": 139662000000000000000,
+       "with": 137795000000000000000,
+       "gain_pct": -1.33686
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 2366.79,
-       "with": 2358.02,
-       "gain_pct": -0.370701
+       "now": 2369.26,
+       "with": 2360.49,
+       "gain_pct": -0.370326
       }
      ]
     },
@@ -4152,46 +3818,46 @@
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 2366.79,
-       "with": 2368.99,
-       "gain_pct": 0.0926411
+       "now": 2369.26,
+       "with": 2371.46,
+       "gain_pct": 0.0925476
       }
      ],
      "losses": [
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 11063700,
-       "with": 9034810,
-       "gain_pct": -18.3381
+       "now": 11180200,
+       "with": 9132990,
+       "gain_pct": -18.3109
       },
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.53185e+24,
-       "with": 1.25094e+24,
-       "gain_pct": -18.3381
+       "now": 1.55166e+24,
+       "with": 1.26754e+24,
+       "gain_pct": -18.3109
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 1.00852e+25,
-       "with": 9.48749e+24,
-       "gain_pct": -5.92638
+       "now": 1.03758e+25,
+       "with": 9.76217e+24,
+       "gain_pct": -5.9142
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 24.3199,
-       "with": 23.3131,
-       "gain_pct": -4.13979
+       "now": 24.5091,
+       "with": 23.5023,
+       "gain_pct": -4.10783
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 124289000000000000000,
-       "with": 120015000000000000000,
-       "gain_pct": -3.43869
+       "now": 139662000000000000000,
+       "with": 134871000000000000000,
+       "gain_pct": -3.43082
       }
      ]
     }
@@ -4200,7 +3866,7 @@
   {
    "idx": 4,
    "name": "Autistabish",
-   "level": 1034,
+   "level": 1046,
    "class_family": "MAGE",
    "map": 321,
    "crafts": [
@@ -4241,39 +3907,39 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.44855e+23,
-       "with": 1.84019e+23,
+       "now": 1.46042e+23,
+       "with": 1.85527e+23,
        "gain_pct": 27.037
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 3.90331e+25,
-       "with": 4.63685e+25,
-       "gain_pct": 18.7926
+       "now": 3.88245e+25,
+       "with": 4.61191e+25,
+       "gain_pct": 18.7885
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 60718.2,
-       "with": 70837.9,
+       "now": 61320.5,
+       "with": 71540.6,
        "gain_pct": 16.6667
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14731800000000000000,
-       "with": 14945100000000000000,
-       "gain_pct": 1.44789
+       "now": 16351700000000000000,
+       "with": 16589300000000000000,
+       "gain_pct": 1.45306
       }
      ],
      "losses": [
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1184.33,
-       "with": 1182.02,
-       "gain_pct": -0.195121
+       "now": 1184.82,
+       "with": 1182.51,
+       "gain_pct": -0.194955
       }
      ]
     },
@@ -4307,30 +3973,30 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.44855e+23,
-       "with": 1.6095e+23,
+       "now": 1.46042e+23,
+       "with": 1.62269e+23,
        "gain_pct": 11.1112
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 3.90331e+25,
-       "with": 3.98018e+25,
-       "gain_pct": 1.96915
+       "now": 3.88245e+25,
+       "with": 3.9589e+25,
+       "gain_pct": 1.96909
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14731800000000000000,
-       "with": 14814400000000000000,
-       "gain_pct": 0.560531
+       "now": 16351700000000000000,
+       "with": 16448900000000000000,
+       "gain_pct": 0.593991
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1184.33,
-       "with": 1189.53,
-       "gain_pct": 0.439234
+       "now": 1184.82,
+       "with": 1190.02,
+       "gain_pct": 0.438859
       }
      ],
      "losses": []
@@ -4365,9 +4031,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Catching",
-       "now": 124505000000000,
-       "with": 136864000000000,
-       "gain_pct": 9.92603
+       "now": 132980000000000,
+       "with": 146167000000000,
+       "gain_pct": 9.91672
       }
      ],
      "losses": []
@@ -4409,30 +4075,30 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.44855e+23,
-       "with": 1.57731e+23,
+       "now": 1.46042e+23,
+       "with": 1.59023e+23,
        "gain_pct": 8.88894
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 3.90331e+25,
-       "with": 3.96404e+25,
-       "gain_pct": 1.55579
+       "now": 3.88245e+25,
+       "with": 3.94268e+25,
+       "gain_pct": 1.5514
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14731800000000000000,
-       "with": 14835200000000000000,
-       "gain_pct": 0.701656
+       "now": 16351700000000000000,
+       "with": 16466500000000000000,
+       "gain_pct": 0.701903
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1184.33,
-       "with": 1186.64,
-       "gain_pct": 0.195325
+       "now": 1184.82,
+       "with": 1187.13,
+       "gain_pct": 0.195157
       }
      ],
      "losses": []
@@ -4474,32 +4140,32 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.44855e+23,
-       "with": 1.56121e+23,
+       "now": 1.46042e+23,
+       "with": 1.57401e+23,
        "gain_pct": 7.77781
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1184.33,
-       "with": 1185.48,
-       "gain_pct": 0.0976921
+       "now": 1184.82,
+       "with": 1185.98,
+       "gain_pct": 0.097608
       }
      ],
      "losses": [
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14731800000000000000,
-       "with": 14633200000000000000,
-       "gain_pct": -0.669169
+       "now": 16351700000000000000,
+       "with": 16244100000000000000,
+       "gain_pct": -0.658457
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 3.90331e+25,
-       "with": 3.89603e+25,
-       "gain_pct": -0.186495
+       "now": 3.88245e+25,
+       "with": 3.87524e+25,
+       "gain_pct": -0.185693
       }
      ]
     },
@@ -4540,46 +4206,46 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.44855e+23,
-       "with": 1.54923e+23,
-       "gain_pct": 6.951
+       "now": 1.46042e+23,
+       "with": 1.56179e+23,
+       "gain_pct": 6.94107
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 60718.2,
-       "with": 61520.8,
-       "gain_pct": 1.32198
+       "now": 61320.5,
+       "with": 62125.4,
+       "gain_pct": 1.31257
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 24.7807,
-       "with": 25.1083,
-       "gain_pct": 1.32198
+       "now": 24.9585,
+       "with": 25.2861,
+       "gain_pct": 1.31257
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 3.90331e+25,
-       "with": 3.82157e+25,
-       "gain_pct": -2.09418
+       "now": 3.88245e+25,
+       "with": 3.80139e+25,
+       "gain_pct": -2.08797
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14731800000000000000,
-       "with": 14522500000000000000,
-       "gain_pct": -1.42062
+       "now": 16351700000000000000,
+       "with": 16120100000000000000,
+       "gain_pct": -1.41663
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1184.33,
-       "with": 1179.71,
-       "gain_pct": -0.390151
+       "now": 1184.82,
+       "with": 1180.2,
+       "gain_pct": -0.389819
       }
      ]
     },
@@ -4620,30 +4286,30 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.44855e+23,
-       "with": 1.54512e+23,
+       "now": 1.46042e+23,
+       "with": 1.55778e+23,
        "gain_pct": 6.66671
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 3.90331e+25,
-       "with": 3.9484e+25,
-       "gain_pct": 1.15517
+       "now": 3.88245e+25,
+       "with": 3.92717e+25,
+       "gain_pct": 1.15186
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14731800000000000000,
-       "with": 14835200000000000000,
-       "gain_pct": 0.701656
+       "now": 16351700000000000000,
+       "with": 16466500000000000000,
+       "gain_pct": 0.701903
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1184.33,
-       "with": 1186.06,
-       "gain_pct": 0.146545
+       "now": 1184.82,
+       "with": 1186.55,
+       "gain_pct": 0.146419
       }
      ],
      "losses": []
@@ -4685,32 +4351,32 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.44855e+23,
-       "with": 1.52902e+23,
+       "now": 1.46042e+23,
+       "with": 1.54155e+23,
        "gain_pct": 5.55556
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 3.90331e+25,
-       "with": 3.94458e+25,
-       "gain_pct": 1.05719
+       "now": 3.88245e+25,
+       "with": 3.92413e+25,
+       "gain_pct": 1.07345
       }
      ],
      "losses": [
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14731800000000000000,
-       "with": 14692700000000000000,
-       "gain_pct": -0.265347
+       "now": 16351700000000000000,
+       "with": 16309800000000000000,
+       "gain_pct": -0.256611
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1184.33,
-       "with": 1182.02,
-       "gain_pct": -0.195121
+       "now": 1184.82,
+       "with": 1182.51,
+       "gain_pct": -0.194955
       }
      ]
     },
@@ -4751,46 +4417,46 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.44855e+23,
-       "with": 1.52793e+23,
-       "gain_pct": 5.48002
+       "now": 1.46042e+23,
+       "with": 1.54034e+23,
+       "gain_pct": 5.47264
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 60718.2,
-       "with": 61320.2,
-       "gain_pct": 0.991488
+       "now": 61320.5,
+       "with": 61924.1,
+       "gain_pct": 0.984428
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 24.7807,
-       "with": 25.0264,
-       "gain_pct": 0.991488
+       "now": 24.9585,
+       "with": 25.2042,
+       "gain_pct": 0.984428
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 3.90331e+25,
-       "with": 3.83178e+25,
-       "gain_pct": -1.83265
+       "now": 3.88245e+25,
+       "with": 3.81151e+25,
+       "gain_pct": -1.82714
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14731800000000000000,
-       "with": 14522500000000000000,
-       "gain_pct": -1.42062
+       "now": 16351700000000000000,
+       "with": 16120100000000000000,
+       "gain_pct": -1.41663
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1184.33,
-       "with": 1180.28,
-       "gain_pct": -0.341371
+       "now": 1184.82,
+       "with": 1180.78,
+       "gain_pct": -0.34108
       }
      ]
     },
@@ -4824,9 +4490,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Fishing",
-       "now": 1166860000000000,
-       "with": 1222970000000000,
-       "gain_pct": 4.80852
+       "now": 1185510000000000,
+       "with": 1242390000000000,
+       "gain_pct": 4.79846
       }
      ],
      "losses": []
@@ -4868,46 +4534,46 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.44855e+23,
-       "with": 1.50672e+23,
-       "gain_pct": 4.01637
+       "now": 1.46042e+23,
+       "with": 1.519e+23,
+       "gain_pct": 4.01151
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 60718.2,
-       "with": 61119.5,
-       "gain_pct": 0.660992
+       "now": 61320.5,
+       "with": 61722.9,
+       "gain_pct": 0.656285
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 24.7807,
-       "with": 24.9445,
-       "gain_pct": 0.660992
+       "now": 24.9585,
+       "with": 25.1223,
+       "gain_pct": 0.656285
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 3.90331e+25,
-       "with": 3.79837e+25,
-       "gain_pct": -2.68866
+       "now": 3.88245e+25,
+       "with": 3.77859e+25,
+       "gain_pct": -2.6753
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14731800000000000000,
-       "with": 14408100000000000000,
-       "gain_pct": -2.197
+       "now": 16351700000000000000,
+       "with": 15998700000000000000,
+       "gain_pct": -2.15878
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1184.33,
-       "with": 1179.71,
-       "gain_pct": -0.390192
+       "now": 1184.82,
+       "with": 1180.2,
+       "gain_pct": -0.38986
       }
      ]
     },
@@ -4948,9 +4614,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Mining",
-       "now": 2.51943e+23,
-       "with": 2.58686e+23,
-       "gain_pct": 2.67642
+       "now": 1.94626e+24,
+       "with": 1.99832e+24,
+       "gain_pct": 2.67484
       }
      ],
      "losses": []
@@ -4992,46 +4658,46 @@
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1184.33,
-       "with": 1184.9,
-       "gain_pct": 0.0487216
+       "now": 1184.82,
+       "with": 1185.4,
+       "gain_pct": 0.0486804
       }
      ],
      "losses": [
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.44855e+23,
-       "with": 1.30589e+23,
-       "gain_pct": -9.84812
+       "now": 1.46042e+23,
+       "with": 1.31675e+23,
+       "gain_pct": -9.83733
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 60718.2,
-       "with": 54738.6,
-       "gain_pct": -9.84811
+       "now": 61320.5,
+       "with": 55288.2,
+       "gain_pct": -9.83732
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 3.90331e+25,
-       "with": 3.66391e+25,
-       "gain_pct": -6.13332
+       "now": 3.88245e+25,
+       "with": 3.64522e+25,
+       "gain_pct": -6.11036
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14731800000000000000,
-       "with": 14167400000000000000,
-       "gain_pct": -3.83128
+       "now": 16351700000000000000,
+       "with": 15732000000000000000,
+       "gain_pct": -3.79032
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 24.7807,
-       "with": 24.3712,
-       "gain_pct": -1.65248
+       "now": 24.9585,
+       "with": 24.549,
+       "gain_pct": -1.64071
       }
      ]
     }
@@ -5040,7 +4706,7 @@
   {
    "idx": 5,
    "name": "Autistacular",
-   "level": 1085,
+   "level": 1106,
    "class_family": "ARCHER",
    "map": 321,
    "crafts": [
@@ -5070,50 +4736,50 @@
        "raw": "w7A4",
        "name": "Cracked Shell",
        "need": 100000,
-       "owned": 135652,
+       "owned": 23680927,
        "worn": 0
       }
      ],
      "eats_worn": true,
-     "n_possible": 1,
+     "n_possible": 2,
      "clear": false,
      "gains": [
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 6.80513e+24,
-       "with": 1.10882e+25,
-       "gain_pct": 62.9388
+       "now": 7.06646e+24,
+       "with": 1.15011e+25,
+       "gain_pct": 62.7562
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 9.5827e+24,
-       "with": 1.43484e+25,
-       "gain_pct": 49.7318
+       "now": 9.7479e+24,
+       "with": 1.45961e+25,
+       "gain_pct": 49.7361
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 1428320,
-       "with": 2137300,
-       "gain_pct": 49.6377
+       "now": 1478840,
+       "with": 2210430,
+       "gain_pct": 49.47
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 11699000000000000000,
-       "with": 11762000000000000000,
-       "gain_pct": 0.538013
+       "now": 13260000000000000000,
+       "with": 13331000000000000000,
+       "gain_pct": 0.535249
       }
      ],
      "losses": [
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1172.57,
-       "with": 1170.26,
-       "gain_pct": -0.197004
+       "now": 1173.85,
+       "with": 1171.54,
+       "gain_pct": -0.196794
       }
      ]
     },
@@ -5147,9 +4813,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Catching",
-       "now": 4390050000000000,
-       "with": 5670210000000000,
-       "gain_pct": 29.1604
+       "now": 7347260000000000,
+       "with": 9480640000000000,
+       "gain_pct": 29.0365
       }
      ],
      "losses": []
@@ -5180,50 +4846,50 @@
        "raw": "w7A4",
        "name": "Cracked Shell",
        "need": 100000,
-       "owned": 135652,
+       "owned": 23680927,
        "worn": 0
       }
      ],
      "eats_worn": true,
-     "n_possible": 1,
+     "n_possible": 2,
      "clear": false,
      "gains": [
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 6.80513e+24,
-       "with": 8.43244e+24,
-       "gain_pct": 23.913
-      },
-      {
-       "stat": "credited-kills-per-hour",
-       "skill": null,
-       "now": 1428320,
-       "with": 1676720,
-       "gain_pct": 17.3913
+       "now": 7.06646e+24,
+       "with": 8.75053e+24,
+       "gain_pct": 23.832
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 9.5827e+24,
-       "with": 1.12439e+25,
-       "gain_pct": 17.3358
+       "now": 9.7479e+24,
+       "with": 1.14401e+25,
+       "gain_pct": 17.36
+      },
+      {
+       "stat": "credited-kills-per-hour",
+       "skill": null,
+       "now": 1478840,
+       "with": 1734900,
+       "gain_pct": 17.3145
       }
      ],
      "losses": [
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 11699000000000000000,
-       "with": 11631100000000000000,
-       "gain_pct": -0.580259
+       "now": 13260000000000000000,
+       "with": 13182000000000000000,
+       "gain_pct": -0.588423
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1172.57,
-       "with": 1170.26,
-       "gain_pct": -0.197004
+       "now": 1173.85,
+       "with": 1171.54,
+       "gain_pct": -0.196794
       }
      ]
     },
@@ -5257,37 +4923,37 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 6.80513e+24,
-       "with": 7.69824e+24,
-       "gain_pct": 13.124
+       "now": 7.06646e+24,
+       "with": 7.99034e+24,
+       "gain_pct": 13.0742
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 9.5827e+24,
-       "with": 9.76533e+24,
-       "gain_pct": 1.90579
+       "now": 9.7479e+24,
+       "with": 9.93321e+24,
+       "gain_pct": 1.90098
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 1428320,
-       "with": 1454190,
-       "gain_pct": 1.81159
+       "now": 1478840,
+       "with": 1504970,
+       "gain_pct": 1.76678
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1172.57,
-       "with": 1177.77,
-       "gain_pct": 0.44344
+       "now": 1173.85,
+       "with": 1179.05,
+       "gain_pct": 0.442966
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 11699000000000000000,
-       "with": 11742200000000000000,
-       "gain_pct": 0.369194
+       "now": 13260000000000000000,
+       "with": 13306800000000000000,
+       "gain_pct": 0.352758
       }
      ],
      "losses": []
@@ -5311,7 +4977,7 @@
        "raw": "Refinery1",
        "name": "Redox Salts",
        "need": 50,
-       "owned": 9190510,
+       "owned": 9398398,
        "worn": 0
       },
       {
@@ -5329,9 +4995,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Catching",
-       "now": 4390050000000000,
-       "with": 4873370000000000,
-       "gain_pct": 11.0094
+       "now": 7347260000000000,
+       "with": 8152880000000000,
+       "gain_pct": 10.965
       }
      ],
      "losses": []
@@ -5373,37 +5039,37 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 6.80513e+24,
-       "with": 7.54427e+24,
-       "gain_pct": 10.8616
+       "now": 7.06646e+24,
+       "with": 7.83054e+24,
+       "gain_pct": 10.8128
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 1428320,
-       "with": 1454190,
-       "gain_pct": 1.81159
+       "now": 1478840,
+       "with": 1504970,
+       "gain_pct": 1.76678
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 9.5827e+24,
-       "with": 9.74354e+24,
-       "gain_pct": 1.6784
+       "now": 9.7479e+24,
+       "with": 9.91186e+24,
+       "gain_pct": 1.68204
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 11699000000000000000,
-       "with": 11779800000000000000,
-       "gain_pct": 0.690843
+       "now": 13260000000000000000,
+       "with": 13354500000000000000,
+       "gain_pct": 0.71209
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1172.57,
-       "with": 1174.88,
-       "gain_pct": 0.197178
+       "now": 1173.85,
+       "with": 1176.16,
+       "gain_pct": 0.196966
       }
      ],
      "losses": []
@@ -5445,39 +5111,39 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 6.80513e+24,
-       "with": 7.36099e+24,
-       "gain_pct": 8.1683
+       "now": 7.06646e+24,
+       "with": 7.64299e+24,
+       "gain_pct": 8.15864
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 9.5827e+24,
-       "with": 9.62604e+24,
-       "gain_pct": 0.452217
+       "now": 9.7479e+24,
+       "with": 9.79192e+24,
+       "gain_pct": 0.451587
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 1428320,
-       "with": 1433490,
-       "gain_pct": 0.362319
+       "now": 1478840,
+       "with": 1484070,
+       "gain_pct": 0.353357
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1172.57,
-       "with": 1173.73,
-       "gain_pct": 0.098614
+       "now": 1173.85,
+       "with": 1175.01,
+       "gain_pct": 0.098508
       }
      ],
      "losses": [
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 11699000000000000000,
-       "with": 11667500000000000000,
-       "gain_pct": -0.269262
+       "now": 13260000000000000000,
+       "with": 13224100000000000000,
+       "gain_pct": -0.271082
       }
      ]
     },
@@ -5518,37 +5184,37 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 6.80513e+24,
-       "with": 7.33771e+24,
-       "gain_pct": 7.82613
+       "now": 7.06646e+24,
+       "with": 7.61746e+24,
+       "gain_pct": 7.79745
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 9.5827e+24,
-       "with": 9.69774e+24,
-       "gain_pct": 1.20044
+       "now": 9.7479e+24,
+       "with": 9.86539e+24,
+       "gain_pct": 1.20526
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 1428320,
-       "with": 1443840,
-       "gain_pct": 1.08696
+       "now": 1478840,
+       "with": 1494520,
+       "gain_pct": 1.06007
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 11699000000000000000,
-       "with": 11779800000000000000,
-       "gain_pct": 0.690843
+       "now": 13260000000000000000,
+       "with": 13354500000000000000,
+       "gain_pct": 0.71209
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1172.57,
-       "with": 1174.31,
-       "gain_pct": 0.147927
+       "now": 1173.85,
+       "with": 1175.59,
+       "gain_pct": 0.147768
       }
      ],
      "losses": []
@@ -5590,46 +5256,46 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 6.80513e+24,
-       "with": 7.14423e+24,
-       "gain_pct": 4.98298
+       "now": 7.06646e+24,
+       "with": 7.4213e+24,
+       "gain_pct": 5.02155
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 25.345,
-       "with": 25.6726,
-       "gain_pct": 1.29255
+       "now": 25.5229,
+       "with": 25.8505,
+       "gain_pct": 1.28354
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 9.5827e+24,
-       "with": 9.40399e+24,
-       "gain_pct": -1.86501
+       "now": 9.7479e+24,
+       "with": 9.56668e+24,
+       "gain_pct": -1.8591
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 11699000000000000000,
-       "with": 11562800000000000000,
-       "gain_pct": -1.16421
+       "now": 13260000000000000000,
+       "with": 13106000000000000000,
+       "gain_pct": -1.16171
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 1428320,
-       "with": 1420570,
-       "gain_pct": -0.542459
+       "now": 1478840,
+       "with": 1471360,
+       "gain_pct": -0.505917
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1172.57,
-       "with": 1167.95,
-       "gain_pct": -0.393931
+       "now": 1173.85,
+       "with": 1169.23,
+       "gain_pct": -0.393512
       }
      ]
     },
@@ -5645,7 +5311,7 @@
        "raw": "ForestTree",
        "name": "Forest Fibres",
        "need": 800,
-       "owned": 631219584,
+       "owned": 627035444,
        "worn": 0
       },
       {
@@ -5664,15 +5330,15 @@
       }
      ],
      "eats_worn": false,
-     "n_possible": 789024,
+     "n_possible": 783794,
      "clear": true,
      "gains": [
       {
        "stat": "skill-efficiency",
        "skill": "Catching",
-       "now": 4390050000000000,
-       "with": 4604680000000000,
-       "gain_pct": 4.88896
+       "now": 7347260000000000,
+       "with": 7705030000000000,
+       "gain_pct": 4.86953
       }
      ],
      "losses": []
@@ -5714,46 +5380,46 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 6.80513e+24,
-       "with": 7.07248e+24,
-       "gain_pct": 3.9286
+       "now": 7.06646e+24,
+       "with": 7.31992e+24,
+       "gain_pct": 3.58683
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 25.345,
-       "with": 25.5907,
-       "gain_pct": 0.969413
+       "now": 25.5229,
+       "with": 25.7686,
+       "gain_pct": 0.962659
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 9.5827e+24,
-       "with": 9.43395e+24,
-       "gain_pct": -1.55228
+       "now": 9.7479e+24,
+       "with": 9.59709e+24,
+       "gain_pct": -1.54714
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 11699000000000000000,
-       "with": 11562800000000000000,
-       "gain_pct": -1.16421
+       "now": 13260000000000000000,
+       "with": 13106000000000000000,
+       "gain_pct": -1.16171
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 1428320,
-       "with": 1421260,
-       "gain_pct": -0.493912
+       "now": 1478840,
+       "with": 1466700,
+       "gain_pct": -0.821134
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1172.57,
-       "with": 1168.53,
-       "gain_pct": -0.34468
+       "now": 1173.85,
+       "with": 1169.81,
+       "gain_pct": -0.344313
       }
      ]
     },
@@ -5794,9 +5460,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Mining",
-       "now": 3.02245e+23,
-       "with": 3.12578e+23,
-       "gain_pct": 3.41857
+       "now": 2.56073e+24,
+       "with": 2.64818e+24,
+       "gain_pct": 3.41488
       }
      ],
      "losses": []
@@ -5838,46 +5504,46 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 6.80513e+24,
-       "with": 6.9492e+24,
-       "gain_pct": 2.11708
+       "now": 7.06646e+24,
+       "with": 7.19306e+24,
+       "gain_pct": 1.79163
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 25.345,
-       "with": 25.5088,
-       "gain_pct": 0.646275
+       "now": 25.5229,
+       "with": 25.6867,
+       "gain_pct": 0.641772
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 9.5827e+24,
-       "with": 9.39472e+24,
-       "gain_pct": -1.96167
+       "now": 9.7479e+24,
+       "with": 9.55731e+24,
+       "gain_pct": -1.95517
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 11699000000000000000,
-       "with": 11511700000000000000,
-       "gain_pct": -1.60135
+       "now": 13260000000000000000,
+       "with": 13048400000000000000,
+       "gain_pct": -1.59629
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 1428320,
-       "with": 1411510,
-       "gain_pct": -1.17703
+       "now": 1478840,
+       "with": 1456780,
+       "gain_pct": -1.49198
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1172.57,
-       "with": 1167.95,
-       "gain_pct": -0.393966
+       "now": 1173.85,
+       "with": 1169.23,
+       "gain_pct": -0.393546
       }
      ]
     },
@@ -5907,7 +5573,7 @@
        "raw": "Refinery4",
        "name": "Dioxide Synthesis",
        "need": 600,
-       "owned": 1456885,
+       "owned": 1278145,
        "worn": 0
       }
      ],
@@ -5918,9 +5584,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Mining",
-       "now": 3.02245e+23,
-       "with": 3.03857e+23,
-       "gain_pct": 0.53333
+       "now": 2.56073e+24,
+       "with": 2.57437e+24,
+       "gain_pct": 0.532713
       }
      ],
      "losses": []
@@ -5962,46 +5628,46 @@
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1172.57,
-       "with": 1173.15,
-       "gain_pct": 0.0492013
+       "now": 1173.85,
+       "with": 1174.43,
+       "gain_pct": 0.0491492
       }
      ],
      "losses": [
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 6.80513e+24,
-       "with": 6.2828e+24,
-       "gain_pct": -7.6756
+       "now": 7.06646e+24,
+       "with": 6.51084e+24,
+       "gain_pct": -7.86282
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 1428320,
-       "with": 1318690,
-       "gain_pct": -7.67559
+       "now": 1478840,
+       "with": 1362570,
+       "gain_pct": -7.86281
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 9.5827e+24,
-       "with": 8.99245e+24,
-       "gain_pct": -6.15959
+       "now": 9.7479e+24,
+       "with": 9.1491e+24,
+       "gain_pct": -6.14289
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 11699000000000000000,
-       "with": 11259700000000000000,
-       "gain_pct": -3.75525
+       "now": 13260000000000000000,
+       "with": 12761300000000000000,
+       "gain_pct": -3.76121
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 25.345,
-       "with": 24.9355,
-       "gain_pct": -1.61569
+       "now": 25.5229,
+       "with": 25.1134,
+       "gain_pct": -1.60443
       }
      ]
     },
@@ -6028,32 +5694,32 @@
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 11699000000000000000,
-       "with": 11702500000000000000,
-       "gain_pct": 0.0297
+       "now": 13260000000000000000,
+       "with": 13262500000000000000,
+       "gain_pct": 0.0183634
       }
      ],
      "losses": [
       {
-       "stat": "damage",
-       "skill": null,
-       "now": 9.5827e+24,
-       "with": 9.53657e+24,
-       "gain_pct": -0.481453
-      },
-      {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 1428320,
-       "with": 1423140,
-       "gain_pct": -0.362319
+       "now": 1478840,
+       "with": 1468390,
+       "gain_pct": -0.706714
       },
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 6.80513e+24,
-       "with": 6.78047e+24,
-       "gain_pct": -0.362318
+       "now": 7.06646e+24,
+       "with": 7.01652e+24,
+       "gain_pct": -0.706713
+      },
+      {
+       "stat": "damage",
+       "skill": null,
+       "now": 9.7479e+24,
+       "with": 9.70109e+24,
+       "gain_pct": -0.480187
       }
      ]
     },
@@ -6080,32 +5746,32 @@
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 11699000000000000000,
-       "with": 11702500000000000000,
-       "gain_pct": 0.0297
+       "now": 13260000000000000000,
+       "with": 13262500000000000000,
+       "gain_pct": 0.0183634
       }
      ],
      "losses": [
       {
-       "stat": "damage",
-       "skill": null,
-       "now": 9.5827e+24,
-       "with": 9.53657e+24,
-       "gain_pct": -0.481453
-      },
-      {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 1428320,
-       "with": 1423140,
-       "gain_pct": -0.362319
+       "now": 1478840,
+       "with": 1468390,
+       "gain_pct": -0.706714
       },
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 6.80513e+24,
-       "with": 6.78047e+24,
-       "gain_pct": -0.362318
+       "now": 7.06646e+24,
+       "with": 7.01652e+24,
+       "gain_pct": -0.706713
+      },
+      {
+       "stat": "damage",
+       "skill": null,
+       "now": 9.7479e+24,
+       "with": 9.70109e+24,
+       "gain_pct": -0.480187
       }
      ]
     }
@@ -6116,7 +5782,7 @@
    "name": "Autistotle",
    "level": 1036,
    "class_family": "BEGINNER",
-   "map": 303,
+   "map": 309,
    "crafts": [
     {
      "item": "Prehistoric Battlehair",
@@ -6143,46 +5809,38 @@
      ],
      "eats_worn": true,
      "n_possible": 10,
-     "clear": false,
+     "clear": true,
      "gains": [
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 5.33346e+21,
-       "with": 5.92607e+21,
+       "now": 2.09838e+23,
+       "with": 2.33154e+23,
        "gain_pct": 11.1111
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 3624940000000000000,
-       "with": 3695390000000000000,
-       "gain_pct": 1.94369
+       "now": 4089230000000000000,
+       "with": 4165270000000000000,
+       "gain_pct": 1.85952
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 5.22219e+23,
-       "with": 5.29813e+23,
-       "gain_pct": 1.45429
+       "now": 5.33291e+23,
+       "with": 5.4106e+23,
+       "gain_pct": 1.45677
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1157.27,
-       "with": 1162.46,
-       "gain_pct": 0.448493
+       "now": 1158.55,
+       "with": 1163.74,
+       "gain_pct": 0.448009
       }
      ],
-     "losses": [
-      {
-       "stat": "credited-kills-per-hour",
-       "skill": null,
-       "now": 29551200,
-       "with": 29467600,
-       "gain_pct": -0.282938
-      }
-     ]
+     "losses": []
     },
     {
      "item": "Brimstone Armament",
@@ -6216,46 +5874,38 @@
      ],
      "eats_worn": true,
      "n_possible": 1,
-     "clear": false,
+     "clear": true,
      "gains": [
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 5.33346e+21,
-       "with": 5.80755e+21,
+       "now": 2.09838e+23,
+       "with": 2.28491e+23,
        "gain_pct": 8.88891
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 3624940000000000000,
-       "with": 3691690000000000000,
-       "gain_pct": 1.84139
+       "now": 4089230000000000000,
+       "with": 4163930000000000000,
+       "gain_pct": 1.82676
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 5.22219e+23,
-       "with": 5.28234e+23,
-       "gain_pct": 1.15183
+       "now": 5.33291e+23,
+       "with": 5.3945e+23,
+       "gain_pct": 1.15491
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1157.27,
-       "with": 1159.58,
-       "gain_pct": 0.199345
+       "now": 1158.55,
+       "with": 1160.85,
+       "gain_pct": 0.199129
       }
      ],
-     "losses": [
-      {
-       "stat": "credited-kills-per-hour",
-       "skill": null,
-       "now": 29551200,
-       "with": 29481500,
-       "gain_pct": -0.235781
-      }
-     ]
+     "losses": []
     },
     {
      "item": "Brimstone Battleboots",
@@ -6289,46 +5939,38 @@
      ],
      "eats_worn": true,
      "n_possible": 10,
-     "clear": false,
+     "clear": true,
      "gains": [
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 5.33346e+21,
-       "with": 5.74828e+21,
+       "now": 2.09838e+23,
+       "with": 2.26159e+23,
        "gain_pct": 7.77775
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 3624940000000000000,
-       "with": 3669440000000000000,
-       "gain_pct": 1.22759
+       "now": 4089230000000000000,
+       "with": 4136220000000000000,
+       "gain_pct": 1.14912
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1157.27,
-       "with": 1158.42,
-       "gain_pct": 0.0996349
+       "now": 1158.55,
+       "with": 1159.7,
+       "gain_pct": 0.0995277
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 5.22219e+23,
-       "with": 5.22703e+23,
-       "gain_pct": 0.0926568
+       "now": 5.33291e+23,
+       "with": 5.33791e+23,
+       "gain_pct": 0.0936979
       }
      ],
-     "losses": [
-      {
-       "stat": "credited-kills-per-hour",
-       "skill": null,
-       "now": 29551200,
-       "with": 29495400,
-       "gain_pct": -0.188625
-      }
-     ]
+     "losses": []
     },
     {
      "item": "Prehistoric Parka",
@@ -6367,46 +6009,46 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 5.33346e+21,
-       "with": 5.7046e+21,
-       "gain_pct": 6.95877
-      },
-      {
-       "stat": "fighting-afk",
-       "skill": null,
-       "now": 24.642,
-       "with": 24.9696,
-       "gain_pct": 1.32943
+       "now": 2.09838e+23,
+       "with": 2.24419e+23,
+       "gain_pct": 6.94872
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 29551200,
-       "with": 29873400,
-       "gain_pct": 1.09051
+       "now": 10483500,
+       "with": 10621800,
+       "gain_pct": 1.3199
+      },
+      {
+       "stat": "fighting-afk",
+       "skill": null,
+       "now": 24.8198,
+       "with": 25.1474,
+       "gain_pct": 1.3199
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 3624940000000000000,
-       "with": 3654600000000000000,
-       "gain_pct": 0.818394
+       "now": 4089230000000000000,
+       "with": 4122430000000000000,
+       "gain_pct": 0.811894
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 5.22219e+23,
-       "with": 5.1356e+23,
-       "gain_pct": -1.65808
+       "now": 5.33291e+23,
+       "with": 5.24485e+23,
+       "gain_pct": -1.65132
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1157.27,
-       "with": 1152.65,
-       "gain_pct": -0.398724
+       "now": 1158.55,
+       "with": 1153.93,
+       "gain_pct": -0.398293
       }
      ]
     },
@@ -6447,30 +6089,30 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 5.33346e+21,
-       "with": 5.68903e+21,
+       "now": 2.09838e+23,
+       "with": 2.23828e+23,
        "gain_pct": 6.66672
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 5.22219e+23,
-       "with": 5.3343e+23,
-       "gain_pct": 2.14692
+       "now": 5.33291e+23,
+       "with": 5.4474e+23,
+       "gain_pct": 2.14695
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 3624940000000000000,
-       "with": 3685870000000000000,
-       "gain_pct": 1.6808
+       "now": 4089230000000000000,
+       "with": 4157320000000000000,
+       "gain_pct": 1.66516
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1157.27,
-       "with": 1163.04,
-       "gain_pct": 0.498365
+       "now": 1158.55,
+       "with": 1164.31,
+       "gain_pct": 0.497827
       }
      ],
      "losses": []
@@ -6512,39 +6154,39 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 5.33346e+21,
-       "with": 5.62604e+21,
-       "gain_pct": 5.48579
+       "now": 2.09838e+23,
+       "with": 2.21334e+23,
+       "gain_pct": 5.47833
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 29551200,
-       "with": 29845800,
-       "gain_pct": 0.99707
+       "now": 10483500,
+       "with": 10587200,
+       "gain_pct": 0.989926
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 24.642,
-       "with": 24.8877,
-       "gain_pct": 0.99707
+       "now": 24.8198,
+       "with": 25.0655,
+       "gain_pct": 0.989926
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 3624940000000000000,
-       "with": 3650160000000000000,
-       "gain_pct": 0.695885
+       "now": 4089230000000000000,
+       "with": 4115890000000000000,
+       "gain_pct": 0.651904
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 5.22219e+23,
-       "with": 5.21178e+23,
-       "gain_pct": -0.199345
+       "now": 5.33291e+23,
+       "with": 5.32271e+23,
+       "gain_pct": -0.191307
       }
      ]
     },
@@ -6585,46 +6227,46 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 5.33346e+21,
-       "with": 5.54787e+21,
-       "gain_pct": 4.02012
-      },
-      {
-       "stat": "fighting-afk",
-       "skill": null,
-       "now": 24.642,
-       "with": 24.8058,
-       "gain_pct": 0.664713
-      },
-      {
-       "stat": "coin-multi",
-       "skill": null,
-       "now": 3624940000000000000,
-       "with": 3642280000000000000,
-       "gain_pct": 0.47845
+       "now": 2.09838e+23,
+       "with": 2.18264e+23,
+       "gain_pct": 4.0152
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 29551200,
-       "with": 29691500,
-       "gain_pct": 0.474834
+       "now": 10483500,
+       "with": 10552600,
+       "gain_pct": 0.659951
+      },
+      {
+       "stat": "fighting-afk",
+       "skill": null,
+       "now": 24.8198,
+       "with": 24.9836,
+       "gain_pct": 0.659951
+      },
+      {
+       "stat": "coin-multi",
+       "skill": null,
+       "now": 4089230000000000000,
+       "with": 4107170000000000000,
+       "gain_pct": 0.43871
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 5.22219e+23,
-       "with": 5.12488e+23,
-       "gain_pct": -1.86345
+       "now": 5.33291e+23,
+       "with": 5.23522e+23,
+       "gain_pct": -1.8319
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1157.27,
-       "with": 1152.65,
-       "gain_pct": -0.398745
+       "now": 1158.55,
+       "with": 1153.93,
+       "gain_pct": -0.398314
       }
      ]
     },
@@ -6665,46 +6307,46 @@
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1157.27,
-       "with": 1157.84,
-       "gain_pct": 0.0496287
+       "now": 1158.55,
+       "with": 1159.12,
+       "gain_pct": 0.0495766
       }
      ],
      "losses": [
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 5.33346e+21,
-       "with": 4.8231e+21,
-       "gain_pct": -9.56914
+       "now": 2.09838e+23,
+       "with": 1.8987e+23,
+       "gain_pct": -9.51614
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 29551200,
-       "with": 26723400,
-       "gain_pct": -9.56898
+       "now": 10483500,
+       "with": 9485850,
+       "gain_pct": -9.51598
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 5.22219e+23,
-       "with": 4.97146e+23,
-       "gain_pct": -4.8012
+       "now": 5.33291e+23,
+       "with": 5.07775e+23,
+       "gain_pct": -4.78455
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 24.642,
-       "with": 24.2325,
-       "gain_pct": -1.66178
+       "now": 24.8198,
+       "with": 24.4103,
+       "gain_pct": -1.64988
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 3624940000000000000,
-       "with": 3609040000000000000,
-       "gain_pct": -0.438445
+       "now": 4089230000000000000,
+       "with": 4071430000000000000,
+       "gain_pct": -0.435273
       }
      ]
     },
@@ -6720,7 +6362,7 @@
        "raw": "Copper",
        "name": "Copper Ore",
        "need": 20,
-       "owned": 1048357400,
+       "owned": 1050000000,
        "worn": 0
       },
       {
@@ -6738,101 +6380,25 @@
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 3624940000000000000,
-       "with": 3626140000000000000,
-       "gain_pct": 0.0330458
+       "now": 4089230000000000000,
+       "with": 4090570000000000000,
+       "gain_pct": 0.0326433
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 5.22219e+23,
-       "with": 3.15797e+23,
-       "gain_pct": -39.5279
+       "now": 5.33291e+23,
+       "with": 3.22674e+23,
+       "gain_pct": -39.4938
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1157.27,
-       "with": 1152.65,
-       "gain_pct": -0.398824
-      }
-     ]
-    },
-    {
-     "item": "Copper Band",
-     "raw": "EquipmentRings2",
-     "row": 0,
-     "slot": 5,
-     "replaces": "EquipmentRings23",
-     "replaces_name": "Neutron Ice Ring",
-     "materials": [
-      {
-       "raw": "CopperBar",
-       "name": "Copper Bar",
-       "need": 100,
-       "owned": 60594722,
-       "worn": 0
-      }
-     ],
-     "eats_worn": false,
-     "n_possible": 605947,
-     "clear": false,
-     "gains": [
-      {
-       "stat": "coin-multi",
-       "skill": null,
-       "now": 3624940000000000000,
-       "with": 3625060000000000000,
-       "gain_pct": 0.00347968
-      }
-     ],
-     "losses": [
-      {
-       "stat": "damage",
-       "skill": null,
-       "now": 5.22219e+23,
-       "with": 5.20091e+23,
-       "gain_pct": -0.407472
-      }
-     ]
-    },
-    {
-     "item": "Steel Band",
-     "raw": "EquipmentRings3",
-     "row": 0,
-     "slot": 5,
-     "replaces": "EquipmentRings23",
-     "replaces_name": "Neutron Ice Ring",
-     "materials": [
-      {
-       "raw": "IronBar",
-       "name": "Iron Bar",
-       "need": 600,
-       "owned": 376788224,
-       "worn": 0
-      }
-     ],
-     "eats_worn": false,
-     "n_possible": 627980,
-     "clear": false,
-     "gains": [
-      {
-       "stat": "coin-multi",
-       "skill": null,
-       "now": 3624940000000000000,
-       "with": 3625060000000000000,
-       "gain_pct": 0.00347968
-      }
-     ],
-     "losses": [
-      {
-       "stat": "damage",
-       "skill": null,
-       "now": 5.22219e+23,
-       "with": 5.20288e+23,
-       "gain_pct": -0.369805
+       "now": 1158.55,
+       "with": 1153.93,
+       "gain_pct": -0.398392
       }
      ]
     }
@@ -6841,7 +6407,7 @@
   {
    "idx": 7,
    "name": "Autistomatic",
-   "level": 1060,
+   "level": 1086,
    "class_family": "WARRIOR",
    "map": 321,
    "crafts": [
@@ -6871,7 +6437,7 @@
        "raw": "w7A3",
        "name": "Earl Tail",
        "need": 100000,
-       "owned": 11151922,
+       "owned": 25292578,
        "worn": 0
       }
      ],
@@ -6882,39 +6448,39 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.35973e+24,
-       "with": 3.9267e+24,
-       "gain_pct": 66.4046
-      },
-      {
-       "stat": "damage",
-       "skill": null,
-       "now": 9.17215e+24,
-       "with": 1.40642e+25,
-       "gain_pct": 53.3361
+       "now": 2.45104e+24,
+       "with": 4.09677e+24,
+       "gain_pct": 67.1444
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 1003640,
-       "with": 1533780,
-       "gain_pct": 52.8205
+       "now": 1039470,
+       "with": 1595590,
+       "gain_pct": 53.5
+      },
+      {
+       "stat": "damage",
+       "skill": null,
+       "now": 9.43597e+24,
+       "with": 1.44673e+25,
+       "gain_pct": 53.3207
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 13254400000000000000,
-       "with": 13383600000000000000,
-       "gain_pct": 0.974934
+       "now": 14895100000000000000,
+       "with": 15035100000000000000,
+       "gain_pct": 0.939675
       }
      ],
      "losses": [
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1155.06,
-       "with": 1152.75,
-       "gain_pct": -0.199991
+       "now": 1156.34,
+       "with": 1154.03,
+       "gain_pct": -0.199774
       }
      ]
     },
@@ -6948,9 +6514,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Fishing",
-       "now": 1484340000000000,
-       "with": 1924490000000000,
-       "gain_pct": 29.6531
+       "now": 1529430000000000,
+       "with": 1979090000000000,
+       "gain_pct": 29.4005
       }
      ],
      "losses": []
@@ -6981,7 +6547,7 @@
        "raw": "w7A3",
        "name": "Earl Tail",
        "need": 100000,
-       "owned": 11151922,
+       "owned": 25292578,
        "worn": 0
       }
      ],
@@ -6992,39 +6558,39 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.35973e+24,
-       "with": 3.01454e+24,
-       "gain_pct": 27.7493
+       "now": 2.45104e+24,
+       "with": 3.13052e+24,
+       "gain_pct": 27.7222
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 9.17215e+24,
-       "with": 1.11095e+25,
-       "gain_pct": 21.1218
+       "now": 9.43597e+24,
+       "with": 1.14306e+25,
+       "gain_pct": 21.1383
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 1003640,
-       "with": 1214670,
-       "gain_pct": 21.0256
+       "now": 1039470,
+       "with": 1257760,
+       "gain_pct": 21
       }
      ],
      "losses": [
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1155.06,
-       "with": 1152.75,
-       "gain_pct": -0.199991
+       "now": 1156.34,
+       "with": 1154.03,
+       "gain_pct": -0.199774
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 13254400000000000000,
-       "with": 13229200000000000000,
-       "gain_pct": -0.189571
+       "now": 14895100000000000000,
+       "with": 14867100000000000000,
+       "gain_pct": -0.187935
       }
      ]
     },
@@ -7058,9 +6624,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Catching",
-       "now": 84581700000000,
-       "with": 101615000000000,
-       "gain_pct": 20.1387
+       "now": 90553100000000,
+       "with": 108757000000000,
+       "gain_pct": 20.1026
       }
      ],
      "losses": []
@@ -7084,7 +6650,7 @@
        "raw": "Refinery1",
        "name": "Redox Salts",
        "need": 50,
-       "owned": 9190510,
+       "owned": 9398398,
        "worn": 0
       },
       {
@@ -7102,9 +6668,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Fishing",
-       "now": 1484340000000000,
-       "with": 1695200000000000,
-       "gain_pct": 14.2055
+       "now": 1529430000000000,
+       "with": 1744900000000000,
+       "gain_pct": 14.0881
       }
      ],
      "losses": []
@@ -7139,37 +6705,37 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.35973e+24,
-       "with": 2.67571e+24,
-       "gain_pct": 13.3904
-      },
-      {
-       "stat": "credited-kills-per-hour",
-       "skill": null,
-       "now": 1003640,
-       "with": 1024230,
-       "gain_pct": 2.05128
+       "now": 2.45104e+24,
+       "with": 2.77784e+24,
+       "gain_pct": 13.3334
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 9.17215e+24,
-       "with": 9.35792e+24,
-       "gain_pct": 2.02539
+       "now": 9.43597e+24,
+       "with": 9.62613e+24,
+       "gain_pct": 2.01523
+      },
+      {
+       "stat": "credited-kills-per-hour",
+       "skill": null,
+       "now": 1039470,
+       "with": 1060260,
+       "gain_pct": 2
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 13254400000000000000,
-       "with": 13328900000000000000,
-       "gain_pct": 0.562018
+       "now": 14895100000000000000,
+       "with": 14975800000000000000,
+       "gain_pct": 0.541601
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1155.06,
-       "with": 1160.26,
-       "gain_pct": 0.450179
+       "now": 1156.34,
+       "with": 1161.54,
+       "gain_pct": 0.44969
       }
      ],
      "losses": []
@@ -7211,37 +6777,37 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.35973e+24,
-       "with": 2.60902e+24,
-       "gain_pct": 10.5641
-      },
-      {
-       "stat": "credited-kills-per-hour",
-       "skill": null,
-       "now": 1003640,
-       "with": 1019090,
-       "gain_pct": 1.53846
+       "now": 2.45104e+24,
+       "with": 2.70894e+24,
+       "gain_pct": 10.5223
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 9.17215e+24,
-       "with": 9.31242e+24,
-       "gain_pct": 1.52935
+       "now": 9.43597e+24,
+       "with": 9.57929e+24,
+       "gain_pct": 1.5188
+      },
+      {
+       "stat": "credited-kills-per-hour",
+       "skill": null,
+       "now": 1039470,
+       "with": 1055060,
+       "gain_pct": 1.5
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 13254400000000000000,
-       "with": 13342000000000000000,
-       "gain_pct": 0.661277
+       "now": 14895100000000000000,
+       "with": 14988900000000000000,
+       "gain_pct": 0.629851
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1155.06,
-       "with": 1157.37,
-       "gain_pct": 0.200183
+       "now": 1156.34,
+       "with": 1158.65,
+       "gain_pct": 0.199964
       }
      ],
      "losses": []
@@ -7283,78 +6849,34 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.35973e+24,
-       "with": 2.54327e+24,
+       "now": 2.45104e+24,
+       "with": 2.64167e+24,
        "gain_pct": 7.77781
-      },
-      {
-       "stat": "damage",
-       "skill": null,
-       "now": 9.17215e+24,
-       "with": 9.18151e+24,
-       "gain_pct": 0.102061
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1155.06,
-       "with": 1156.22,
-       "gain_pct": 0.100119
+       "now": 1156.34,
+       "with": 1157.5,
+       "gain_pct": 0.10001
+      },
+      {
+       "stat": "damage",
+       "skill": null,
+       "now": 9.43597e+24,
+       "with": 9.44507e+24,
+       "gain_pct": 0.0964543
       }
      ],
      "losses": [
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 13254400000000000000,
-       "with": 13199800000000000000,
-       "gain_pct": -0.411818
+       "now": 14895100000000000000,
+       "with": 14831900000000000000,
+       "gain_pct": -0.424677
       }
      ]
-    },
-    {
-     "item": "Dementia Net",
-     "raw": "CatchingNet6",
-     "row": 1,
-     "slot": 3,
-     "replaces": "Blank",
-     "replaces_name": "Blank",
-     "materials": [
-      {
-       "raw": "Bug5",
-       "name": "Mosquisnow",
-       "need": 15000,
-       "owned": 689840234,
-       "worn": 0
-      },
-      {
-       "raw": "Refinery1",
-       "name": "Redox Salts",
-       "need": 50,
-       "owned": 9190510,
-       "worn": 0
-      },
-      {
-       "raw": "CatchingNet5",
-       "name": "Platinet",
-       "need": 1,
-       "owned": 0,
-       "worn": 3
-      }
-     ],
-     "eats_worn": true,
-     "n_possible": 3,
-     "clear": true,
-     "gains": [
-      {
-       "stat": "skill-efficiency",
-       "skill": "Catching",
-       "now": 84581700000000,
-       "with": 91106700000000,
-       "gain_pct": 7.7144
-      }
-     ],
-     "losses": []
     },
     {
      "item": "Brimstone Stronguards",
@@ -7393,37 +6915,81 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.35973e+24,
-       "with": 2.52996e+24,
-       "gain_pct": 7.21372
-      },
-      {
-       "stat": "damage",
-       "skill": null,
-       "now": 9.17215e+24,
-       "with": 9.24513e+24,
-       "gain_pct": 0.795731
+       "now": 2.45104e+24,
+       "with": 2.64058e+24,
+       "gain_pct": 7.73338
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 1003640,
-       "with": 1008790,
-       "gain_pct": 0.512821
+       "now": 1039470,
+       "with": 1049860,
+       "gain_pct": 1
+      },
+      {
+       "stat": "damage",
+       "skill": null,
+       "now": 9.43597e+24,
+       "with": 9.51084e+24,
+       "gain_pct": 0.793396
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 13254400000000000000,
-       "with": 13313300000000000000,
-       "gain_pct": 0.444625
+       "now": 14895100000000000000,
+       "with": 14960900000000000000,
+       "gain_pct": 0.441916
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1155.06,
-       "with": 1156.8,
-       "gain_pct": 0.150185
+       "now": 1156.34,
+       "with": 1158.07,
+       "gain_pct": 0.150021
+      }
+     ],
+     "losses": []
+    },
+    {
+     "item": "Dementia Net",
+     "raw": "CatchingNet6",
+     "row": 1,
+     "slot": 3,
+     "replaces": "Blank",
+     "replaces_name": "Blank",
+     "materials": [
+      {
+       "raw": "Bug5",
+       "name": "Mosquisnow",
+       "need": 15000,
+       "owned": 689840234,
+       "worn": 0
+      },
+      {
+       "raw": "Refinery1",
+       "name": "Redox Salts",
+       "need": 50,
+       "owned": 9398398,
+       "worn": 0
+      },
+      {
+       "raw": "CatchingNet5",
+       "name": "Platinet",
+       "need": 1,
+       "owned": 0,
+       "worn": 3
+      }
+     ],
+     "eats_worn": true,
+     "n_possible": 3,
+     "clear": true,
+     "gains": [
+      {
+       "stat": "skill-efficiency",
+       "skill": "Catching",
+       "now": 90553100000000,
+       "with": 97527200000000,
+       "gain_pct": 7.70162
       }
      ],
      "losses": []
@@ -7465,9 +7031,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Fishing",
-       "now": 1484340000000000,
-       "with": 1573540000000000,
-       "gain_pct": 6.00935
+       "now": 1529430000000000,
+       "with": 1620590000000000,
+       "gain_pct": 5.96051
       }
      ],
      "losses": []
@@ -7509,92 +7075,48 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.35973e+24,
-       "with": 2.47144e+24,
-       "gain_pct": 4.73402
+       "now": 2.45104e+24,
+       "with": 2.58128e+24,
+       "gain_pct": 5.31402
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 25.2071,
-       "with": 25.5347,
-       "gain_pct": 1.29962
+       "now": 25.3849,
+       "with": 25.7125,
+       "gain_pct": 1.29052
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 9.17215e+24,
-       "with": 9.0156e+24,
-       "gain_pct": -1.70672
+       "now": 9.43597e+24,
+       "with": 9.27492e+24,
+       "gain_pct": -1.70679
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 13254400000000000000,
-       "with": 13122700000000000000,
-       "gain_pct": -0.992995
-      },
-      {
-       "stat": "credited-kills-per-hour",
-       "skill": null,
-       "now": 1003640,
-       "with": 995833,
-       "gain_pct": -0.778316
+       "now": 14895100000000000000,
+       "with": 14744500000000000000,
+       "gain_pct": -1.01135
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1155.06,
-       "with": 1150.44,
-       "gain_pct": -0.399897
+       "now": 1156.34,
+       "with": 1151.72,
+       "gain_pct": -0.399465
+      },
+      {
+       "stat": "credited-kills-per-hour",
+       "skill": null,
+       "now": 1039470,
+       "with": 1037090,
+       "gain_pct": -0.228837
       }
      ]
-    },
-    {
-     "item": "Reinforced Net",
-     "raw": "CatchingNet3",
-     "row": 1,
-     "slot": 3,
-     "replaces": "Blank",
-     "replaces_name": "Blank",
-     "materials": [
-      {
-       "raw": "ForestTree",
-       "name": "Forest Fibres",
-       "need": 800,
-       "owned": 631219584,
-       "worn": 0
-      },
-      {
-       "raw": "Bug2",
-       "name": "Butterfly",
-       "need": 850,
-       "owned": 1049997800,
-       "worn": 0
-      },
-      {
-       "raw": "PureWater",
-       "name": "Distilled Water",
-       "need": 3,
-       "owned": 2441048,
-       "worn": 0
-      }
-     ],
-     "eats_worn": false,
-     "n_possible": 789024,
-     "clear": true,
-     "gains": [
-      {
-       "stat": "skill-efficiency",
-       "skill": "Catching",
-       "now": 84581700000000,
-       "with": 87493500000000,
-       "gain_pct": 3.44256
-      }
-     ],
-     "losses": []
     },
     {
      "item": "Prehistoric Pantaloons",
@@ -7633,48 +7155,92 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.35973e+24,
-       "with": 2.43758e+24,
-       "gain_pct": 3.29917
+       "now": 2.45104e+24,
+       "with": 2.54598e+24,
+       "gain_pct": 3.87354
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 25.2071,
-       "with": 25.4528,
-       "gain_pct": 0.974719
+       "now": 25.3849,
+       "with": 25.6306,
+       "gain_pct": 0.96789
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 9.17215e+24,
-       "with": 9.01419e+24,
-       "gain_pct": -1.72211
+       "now": 9.43597e+24,
+       "with": 9.27334e+24,
+       "gain_pct": -1.72357
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 13254400000000000000,
-       "with": 13094000000000000000,
-       "gain_pct": -1.20965
+       "now": 14895100000000000000,
+       "with": 14712500000000000000,
+       "gain_pct": -1.22614
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 1003640,
-       "with": 992639,
-       "gain_pct": -1.09656
+       "now": 1039470,
+       "with": 1033790,
+       "gain_pct": -0.546628
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1155.06,
-       "with": 1151.02,
-       "gain_pct": -0.349899
+       "now": 1156.34,
+       "with": 1152.3,
+       "gain_pct": -0.349521
       }
      ]
+    },
+    {
+     "item": "Reinforced Net",
+     "raw": "CatchingNet3",
+     "row": 1,
+     "slot": 3,
+     "replaces": "Blank",
+     "replaces_name": "Blank",
+     "materials": [
+      {
+       "raw": "ForestTree",
+       "name": "Forest Fibres",
+       "need": 800,
+       "owned": 627035444,
+       "worn": 0
+      },
+      {
+       "raw": "Bug2",
+       "name": "Butterfly",
+       "need": 850,
+       "owned": 1049997800,
+       "worn": 0
+      },
+      {
+       "raw": "PureWater",
+       "name": "Distilled Water",
+       "need": 3,
+       "owned": 2441048,
+       "worn": 0
+      }
+     ],
+     "eats_worn": false,
+     "n_possible": 783794,
+     "clear": true,
+     "gains": [
+      {
+       "stat": "skill-efficiency",
+       "skill": "Catching",
+       "now": 90553100000000,
+       "with": 93665300000000,
+       "gain_pct": 3.43694
+      }
+     ],
+     "losses": []
     },
     {
      "item": "Prehistoric Bracers",
@@ -7713,46 +7279,46 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.35973e+24,
-       "with": 2.40389e+24,
-       "gain_pct": 1.87138
+       "now": 2.45104e+24,
+       "with": 2.4981e+24,
+       "gain_pct": 1.92011
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 25.2071,
-       "with": 25.3709,
-       "gain_pct": 0.649812
+       "now": 25.3849,
+       "with": 25.5487,
+       "gain_pct": 0.64526
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 9.17215e+24,
-       "with": 8.97961e+24,
-       "gain_pct": -2.09915
+       "now": 9.43597e+24,
+       "with": 9.23845e+24,
+       "gain_pct": -2.09333
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 13254400000000000000,
-       "with": 13042000000000000000,
-       "gain_pct": -1.60231
+       "now": 14895100000000000000,
+       "with": 14659900000000000000,
+       "gain_pct": -1.57889
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 1003640,
-       "with": 989445,
-       "gain_pct": -1.4148
+       "now": 1039470,
+       "with": 1025250,
+       "gain_pct": -1.36764
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1155.06,
-       "with": 1150.44,
-       "gain_pct": -0.399935
+       "now": 1156.34,
+       "with": 1151.72,
+       "gain_pct": -0.399503
       }
      ]
     },
@@ -7793,150 +7359,46 @@
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1155.06,
-       "with": 1155.64,
-       "gain_pct": 0.0499428
+       "now": 1156.34,
+       "with": 1156.92,
+       "gain_pct": 0.0498892
       }
      ],
      "losses": [
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.35973e+24,
-       "with": 2.19045e+24,
-       "gain_pct": -7.17393
+       "now": 2.45104e+24,
+       "with": 2.27886e+24,
+       "gain_pct": -7.02444
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 1003640,
-       "with": 931644,
-       "gain_pct": -7.17392
+       "now": 1039470,
+       "with": 966453,
+       "gain_pct": -7.02443
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 9.17215e+24,
-       "with": 8.66857e+24,
-       "gain_pct": -5.49027
+       "now": 9.43597e+24,
+       "with": 8.91873e+24,
+       "gain_pct": -5.48158
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 13254400000000000000,
-       "with": 12842300000000000000,
-       "gain_pct": -3.10882
+       "now": 14895100000000000000,
+       "with": 14430500000000000000,
+       "gain_pct": -3.11949
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 25.2071,
-       "with": 24.7976,
-       "gain_pct": -1.62453
-      }
-     ]
-    },
-    {
-     "item": "Copper Band",
-     "raw": "EquipmentRings2",
-     "row": 0,
-     "slot": 5,
-     "replaces": "EquipmentRings23",
-     "replaces_name": "Neutron Ice Ring",
-     "materials": [
-      {
-       "raw": "CopperBar",
-       "name": "Copper Bar",
-       "need": 100,
-       "owned": 60594722,
-       "worn": 0
-      }
-     ],
-     "eats_worn": false,
-     "n_possible": 605947,
-     "clear": false,
-     "gains": [
-      {
-       "stat": "coin-multi",
-       "skill": null,
-       "now": 13254400000000000000,
-       "with": 13258000000000000000,
-       "gain_pct": 0.0270815
-      }
-     ],
-     "losses": [
-      {
-       "stat": "credited-kills-per-hour",
-       "skill": null,
-       "now": 1003640,
-       "with": 998498,
-       "gain_pct": -0.512821
-      },
-      {
-       "stat": "class-exp-per-hour",
-       "skill": null,
-       "now": 2.35973e+24,
-       "with": 2.34763e+24,
-       "gain_pct": -0.51282
-      },
-      {
-       "stat": "damage",
-       "skill": null,
-       "now": 9.17215e+24,
-       "with": 9.13212e+24,
-       "gain_pct": -0.436436
-      }
-     ]
-    },
-    {
-     "item": "Steel Band",
-     "raw": "EquipmentRings3",
-     "row": 0,
-     "slot": 5,
-     "replaces": "EquipmentRings23",
-     "replaces_name": "Neutron Ice Ring",
-     "materials": [
-      {
-       "raw": "IronBar",
-       "name": "Iron Bar",
-       "need": 600,
-       "owned": 376788224,
-       "worn": 0
-      }
-     ],
-     "eats_worn": false,
-     "n_possible": 627980,
-     "clear": false,
-     "gains": [
-      {
-       "stat": "coin-multi",
-       "skill": null,
-       "now": 13254400000000000000,
-       "with": 13258000000000000000,
-       "gain_pct": 0.0270815
-      }
-     ],
-     "losses": [
-      {
-       "stat": "credited-kills-per-hour",
-       "skill": null,
-       "now": 1003640,
-       "with": 998498,
-       "gain_pct": -0.512821
-      },
-      {
-       "stat": "class-exp-per-hour",
-       "skill": null,
-       "now": 2.35973e+24,
-       "with": 2.34763e+24,
-       "gain_pct": -0.512819
-      },
-      {
-       "stat": "damage",
-       "skill": null,
-       "now": 9.17215e+24,
-       "with": 9.13212e+24,
-       "gain_pct": -0.436436
+       "now": 25.3849,
+       "with": 24.9754,
+       "gain_pct": -1.61315
       }
      ]
     }
@@ -7945,7 +7407,7 @@
   {
    "idx": 8,
    "name": "Autistronaut",
-   "level": 1030,
+   "level": 1051,
    "class_family": "MAGE",
    "map": 321,
    "crafts": [
@@ -7986,39 +7448,39 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.5495e+23,
-       "with": 4.23028e+23,
-       "gain_pct": 65.9259
-      },
-      {
-       "stat": "damage",
-       "skill": null,
-       "now": 8.00512e+24,
-       "with": 1.235e+25,
-       "gain_pct": 54.2758
+       "now": 2.7148e+23,
+       "with": 4.56854e+23,
+       "gain_pct": 68.2828
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 107425,
-       "with": 163695,
-       "gain_pct": 52.381
+       "now": 113650,
+       "with": 175642,
+       "gain_pct": 54.5455
+      },
+      {
+       "stat": "damage",
+       "skill": null,
+       "now": 8.30531e+24,
+       "with": 1.28136e+25,
+       "gain_pct": 54.2821
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 13102400000000000000,
-       "with": 13351500000000000000,
-       "gain_pct": 1.90178
+       "now": 14893200000000000000,
+       "with": 15180100000000000000,
+       "gain_pct": 1.92681
       }
      ],
      "losses": [
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1153.97,
-       "with": 1151.66,
-       "gain_pct": -0.200179
+       "now": 1155.87,
+       "with": 1153.56,
+       "gain_pct": -0.199929
       }
      ]
     },
@@ -8059,39 +7521,39 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.5495e+23,
-       "with": 3.33188e+23,
-       "gain_pct": 30.6878
+       "now": 2.7148e+23,
+       "with": 3.5169e+23,
+       "gain_pct": 29.5455
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 107425,
-       "with": 133002,
-       "gain_pct": 23.8095
+       "now": 113650,
+       "with": 139480,
+       "gain_pct": 22.7273
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 8.00512e+24,
-       "with": 9.77086e+24,
-       "gain_pct": 22.0576
+       "now": 8.30531e+24,
+       "with": 1.01388e+25,
+       "gain_pct": 22.0763
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 13102400000000000000,
-       "with": 13141000000000000000,
-       "gain_pct": 0.294687
+       "now": 14893200000000000000,
+       "with": 14936300000000000000,
+       "gain_pct": 0.289892
       }
      ],
      "losses": [
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1153.97,
-       "with": 1151.66,
-       "gain_pct": -0.200179
+       "now": 1155.87,
+       "with": 1153.56,
+       "gain_pct": -0.199929
       }
      ]
     },
@@ -8125,9 +7587,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Catching",
-       "now": 81726800000000,
-       "with": 98225200000000,
-       "gain_pct": 20.1873
+       "now": 87528200000000,
+       "with": 105166000000000,
+       "gain_pct": 20.1505
       }
      ],
      "losses": []
@@ -8162,30 +7624,30 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.5495e+23,
-       "with": 2.83278e+23,
+       "now": 2.7148e+23,
+       "with": 3.01645e+23,
        "gain_pct": 11.1112
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 8.00512e+24,
-       "with": 8.15502e+24,
-       "gain_pct": 1.87257
+       "now": 8.30531e+24,
+       "with": 8.46022e+24,
+       "gain_pct": 1.86516
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 13102400000000000000,
-       "with": 13179300000000000000,
-       "gain_pct": 0.587162
+       "now": 14893200000000000000,
+       "with": 14979500000000000000,
+       "gain_pct": 0.579533
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1153.97,
-       "with": 1159.17,
-       "gain_pct": 0.450603
+       "now": 1155.87,
+       "with": 1161.07,
+       "gain_pct": 0.450038
       }
      ],
      "losses": []
@@ -8227,30 +7689,30 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.5495e+23,
-       "with": 2.77612e+23,
+       "now": 2.7148e+23,
+       "with": 2.95612e+23,
        "gain_pct": 8.88893
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 8.00512e+24,
-       "with": 8.12349e+24,
-       "gain_pct": 1.47866
+       "now": 8.30531e+24,
+       "with": 8.42761e+24,
+       "gain_pct": 1.47253
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 13102400000000000000,
-       "with": 13195600000000000000,
-       "gain_pct": 0.7116
+       "now": 14893200000000000000,
+       "with": 14999000000000000000,
+       "gain_pct": 0.710837
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1153.97,
-       "with": 1156.29,
-       "gain_pct": 0.200371
+       "now": 1155.87,
+       "with": 1158.19,
+       "gain_pct": 0.200119
       }
      ],
      "losses": []
@@ -8292,32 +7754,32 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.5495e+23,
-       "with": 2.74779e+23,
+       "now": 2.7148e+23,
+       "with": 2.92595e+23,
        "gain_pct": 7.77781
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 8.00512e+24,
-       "with": 8.01963e+24,
-       "gain_pct": 0.181226
+       "now": 8.30531e+24,
+       "with": 8.32022e+24,
+       "gain_pct": 0.179595
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1153.97,
-       "with": 1155.13,
-       "gain_pct": 0.100213
+       "now": 1155.87,
+       "with": 1157.03,
+       "gain_pct": 0.100087
       }
      ],
      "losses": [
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 13102400000000000000,
-       "with": 13057700000000000000,
-       "gain_pct": -0.340802
+       "now": 14893200000000000000,
+       "with": 14843500000000000000,
+       "gain_pct": -0.333793
       }
      ]
     },
@@ -8340,7 +7802,7 @@
        "raw": "Refinery1",
        "name": "Redox Salts",
        "need": 50,
-       "owned": 9190510,
+       "owned": 9398398,
        "worn": 0
       },
       {
@@ -8358,9 +7820,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Catching",
-       "now": 81726800000000,
-       "with": 88046500000000,
-       "gain_pct": 7.73267
+       "now": 87528200000000,
+       "with": 94284900000000,
+       "gain_pct": 7.71952
       }
      ],
      "losses": []
@@ -8402,30 +7864,30 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.5495e+23,
-       "with": 2.71947e+23,
+       "now": 2.7148e+23,
+       "with": 2.89579e+23,
        "gain_pct": 6.66671
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 8.00512e+24,
-       "with": 8.09294e+24,
-       "gain_pct": 1.09704
+       "now": 8.30531e+24,
+       "with": 8.39603e+24,
+       "gain_pct": 1.09236
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 13102400000000000000,
-       "with": 13195600000000000000,
-       "gain_pct": 0.7116
+       "now": 14893200000000000000,
+       "with": 14999000000000000000,
+       "gain_pct": 0.710837
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1153.97,
-       "with": 1155.71,
-       "gain_pct": 0.150327
+       "now": 1155.87,
+       "with": 1157.61,
+       "gain_pct": 0.150137
       }
      ],
      "losses": []
@@ -8460,9 +7922,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Fishing",
-       "now": 892798000000000,
-       "with": 934406000000000,
-       "gain_pct": 4.66049
+       "now": 909397000000000,
+       "with": 951659000000000,
+       "gain_pct": 4.6472
       }
      ],
      "losses": []
@@ -8479,7 +7941,7 @@
        "raw": "ForestTree",
        "name": "Forest Fibres",
        "need": 800,
-       "owned": 631219584,
+       "owned": 627035444,
        "worn": 0
       },
       {
@@ -8498,15 +7960,15 @@
       }
      ],
      "eats_worn": false,
-     "n_possible": 789024,
+     "n_possible": 783794,
      "clear": true,
      "gains": [
       {
        "stat": "skill-efficiency",
        "skill": "Catching",
-       "now": 81726800000000,
-       "with": 84546900000000,
-       "gain_pct": 3.4507
+       "now": 87528200000000,
+       "with": 90543400000000,
+       "gain_pct": 3.44483
       }
      ],
      "losses": []
@@ -8548,9 +8010,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Mining",
-       "now": 2.45317e+23,
-       "with": 2.5253e+23,
-       "gain_pct": 2.94006
+       "now": 1.89712e+24,
+       "with": 1.95285e+24,
+       "gain_pct": 2.93744
       }
      ],
      "losses": []
@@ -8592,46 +8054,46 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.5495e+23,
-       "with": 2.5965e+23,
-       "gain_pct": 1.84365
+       "now": 2.7148e+23,
+       "with": 2.77088e+23,
+       "gain_pct": 2.0658
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 25.0532,
-       "with": 25.3808,
-       "gain_pct": 1.30761
+       "now": 25.2314,
+       "with": 25.559,
+       "gain_pct": 1.29837
       }
      ],
      "losses": [
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 107425,
-       "with": 103647,
-       "gain_pct": -3.51656
+       "now": 113650,
+       "with": 109893,
+       "gain_pct": -3.3061
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 8.00512e+24,
-       "with": 7.84696e+24,
-       "gain_pct": -1.97569
+       "now": 8.30531e+24,
+       "with": 8.14158e+24,
+       "gain_pct": -1.97138
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 13102400000000000000,
-       "with": 12929600000000000000,
-       "gain_pct": -1.31884
+       "now": 14893200000000000000,
+       "with": 14700200000000000000,
+       "gain_pct": -1.29591
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1153.97,
-       "with": 1149.35,
-       "gain_pct": -0.400274
+       "now": 1155.87,
+       "with": 1151.25,
+       "gain_pct": -0.399774
       }
      ]
     },
@@ -8672,46 +8134,46 @@
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 25.0532,
-       "with": 25.2989,
-       "gain_pct": 0.980707
+       "now": 25.2314,
+       "with": 25.4771,
+       "gain_pct": 0.973778
       },
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.5495e+23,
-       "with": 2.56088e+23,
-       "gain_pct": 0.446435
+       "now": 2.7148e+23,
+       "with": 2.73293e+23,
+       "gain_pct": 0.667814
       }
      ],
      "losses": [
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 107425,
-       "with": 103313,
-       "gain_pct": -3.8279
+       "now": 113650,
+       "with": 109541,
+       "gain_pct": -3.61594
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 8.00512e+24,
-       "with": 7.86693e+24,
-       "gain_pct": -1.72628
+       "now": 8.30531e+24,
+       "with": 8.16222e+24,
+       "gain_pct": -1.7229
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 13102400000000000000,
-       "with": 12929600000000000000,
-       "gain_pct": -1.31884
+       "now": 14893200000000000000,
+       "with": 14700200000000000000,
+       "gain_pct": -1.29591
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1153.97,
-       "with": 1149.93,
-       "gain_pct": -0.350229
+       "now": 1155.87,
+       "with": 1151.83,
+       "gain_pct": -0.349792
       }
      ]
     },
@@ -8752,46 +8214,46 @@
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 25.0532,
-       "with": 25.217,
-       "gain_pct": 0.653805
+       "now": 25.2314,
+       "with": 25.3952,
+       "gain_pct": 0.649185
       }
      ],
      "losses": [
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 107425,
-       "with": 102978,
-       "gain_pct": -4.13923
+       "now": 113650,
+       "with": 109189,
+       "gain_pct": -3.92578
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 8.00512e+24,
-       "with": 7.83015e+24,
-       "gain_pct": -2.18578
+       "now": 8.30531e+24,
+       "with": 8.12425e+24,
+       "gain_pct": -2.18008
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 13102400000000000000,
-       "with": 12868800000000000000,
-       "gain_pct": -1.78277
+       "now": 14893200000000000000,
+       "with": 14632200000000000000,
+       "gain_pct": -1.75255
       },
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 2.5495e+23,
-       "with": 2.52543e+23,
-       "gain_pct": -0.943865
+       "now": 2.7148e+23,
+       "with": 2.69517e+23,
+       "gain_pct": -0.723294
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1153.97,
-       "with": 1149.35,
-       "gain_pct": -0.400312
+       "now": 1155.87,
+       "with": 1151.25,
+       "gain_pct": -0.399812
       }
      ]
     },
@@ -8821,7 +8283,7 @@
        "raw": "Refinery4",
        "name": "Dioxide Synthesis",
        "need": 600,
-       "owned": 1456885,
+       "owned": 1278145,
        "worn": 0
       }
      ],
@@ -8832,9 +8294,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Mining",
-       "now": 2.45317e+23,
-       "with": 2.45464e+23,
-       "gain_pct": 0.0598786
+       "now": 1.89712e+24,
+       "with": 1.89826e+24,
+       "gain_pct": 0.0603019
       }
      ],
      "losses": []
@@ -8876,46 +8338,46 @@
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1153.97,
-       "with": 1154.55,
-       "gain_pct": 0.0499898
+       "now": 1155.87,
+       "with": 1156.45,
+       "gain_pct": 0.0499278
       }
      ],
      "losses": [
       {
-       "stat": "class-exp-per-hour",
-       "skill": null,
-       "now": 2.5495e+23,
-       "with": 2.38841e+23,
-       "gain_pct": -6.31859
-      },
-      {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 107425,
-       "with": 100637,
-       "gain_pct": -6.31858
+       "now": 113650,
+       "with": 101642,
+       "gain_pct": -10.5663
+      },
+      {
+       "stat": "class-exp-per-hour",
+       "skill": null,
+       "now": 2.7148e+23,
+       "with": 2.42795e+23,
+       "gain_pct": -10.5663
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 8.00512e+24,
-       "with": 7.54166e+24,
-       "gain_pct": -5.7895
+       "now": 8.30531e+24,
+       "with": 7.82542e+24,
+       "gain_pct": -5.77807
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 13102400000000000000,
-       "with": 12630100000000000000,
-       "gain_pct": -3.6041
+       "now": 14893200000000000000,
+       "with": 14361100000000000000,
+       "gain_pct": -3.57266
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 25.0532,
-       "with": 24.6437,
-       "gain_pct": -1.63451
+       "now": 25.2314,
+       "with": 24.8219,
+       "gain_pct": -1.62296
       }
      ]
     }
@@ -8924,7 +8386,7 @@
   {
    "idx": 9,
    "name": "Autistopher",
-   "level": 1060,
+   "level": 1083,
    "class_family": "WARRIOR",
    "map": 321,
    "crafts": [
@@ -8954,7 +8416,7 @@
        "raw": "w7A3",
        "name": "Earl Tail",
        "need": 100000,
-       "owned": 11151922,
+       "owned": 25292578,
        "worn": 0
       }
      ],
@@ -8965,39 +8427,39 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.21119e+24,
-       "with": 1.95189e+24,
-       "gain_pct": 61.1556
-      },
-      {
-       "stat": "damage",
-       "skill": null,
-       "now": 6.80999e+24,
-       "with": 1.00977e+25,
-       "gain_pct": 48.2781
+       "now": 1.2634e+24,
+       "with": 2.04352e+24,
+       "gain_pct": 61.7476
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 609511,
-       "with": 902076,
-       "gain_pct": 48
+       "now": 634335,
+       "with": 942265,
+       "gain_pct": 48.5437
+      },
+      {
+       "stat": "damage",
+       "skill": null,
+       "now": 6.90903e+24,
+       "with": 1.02453e+25,
+       "gain_pct": 48.2888
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14195900000000000000,
-       "with": 14275200000000000000,
-       "gain_pct": 0.558265
+       "now": 15939100000000000000,
+       "with": 16031300000000000000,
+       "gain_pct": 0.57883
       }
      ],
      "losses": [
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1155.23,
-       "with": 1152.92,
-       "gain_pct": -0.19998
+       "now": 1156.51,
+       "with": 1154.2,
+       "gain_pct": -0.199763
       }
      ]
     },
@@ -9027,7 +8489,7 @@
        "raw": "w7A3",
        "name": "Earl Tail",
        "need": 100000,
-       "owned": 11151922,
+       "owned": 25292578,
        "worn": 0
       }
      ],
@@ -9038,39 +8500,39 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.21119e+24,
-       "with": 1.49581e+24,
-       "gain_pct": 23.5
-      },
-      {
-       "stat": "damage",
-       "skill": null,
-       "now": 6.80999e+24,
-       "with": 7.98426e+24,
-       "gain_pct": 17.2433
+       "now": 1.2634e+24,
+       "with": 1.56664e+24,
+       "gain_pct": 24.0022
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 609511,
-       "with": 713128,
-       "gain_pct": 17
+       "now": 634335,
+       "with": 745190,
+       "gain_pct": 17.4757
+      },
+      {
+       "stat": "damage",
+       "skill": null,
+       "now": 6.90903e+24,
+       "with": 8.10219e+24,
+       "gain_pct": 17.2696
       }
      ],
      "losses": [
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14195900000000000000,
-       "with": 14102300000000000000,
-       "gain_pct": -0.659767
+       "now": 15939100000000000000,
+       "with": 15834800000000000000,
+       "gain_pct": -0.65433
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1155.23,
-       "with": 1152.92,
-       "gain_pct": -0.19998
+       "now": 1156.51,
+       "with": 1154.2,
+       "gain_pct": -0.199763
       }
      ]
     },
@@ -9104,37 +8566,37 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.21119e+24,
-       "with": 1.37268e+24,
-       "gain_pct": 13.3334
-      },
-      {
-       "stat": "credited-kills-per-hour",
-       "skill": null,
-       "now": 609511,
-       "with": 621701,
-       "gain_pct": 2
+       "now": 1.2634e+24,
+       "with": 1.43104e+24,
+       "gain_pct": 13.2687
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 6.80999e+24,
-       "with": 6.94338e+24,
-       "gain_pct": 1.95871
+       "now": 6.90903e+24,
+       "with": 7.04394e+24,
+       "gain_pct": 1.95267
+      },
+      {
+       "stat": "credited-kills-per-hour",
+       "skill": null,
+       "now": 634335,
+       "with": 646652,
+       "gain_pct": 1.94175
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14195900000000000000,
-       "with": 14274300000000000000,
-       "gain_pct": 0.551993
+       "now": 15939100000000000000,
+       "with": 16028000000000000000,
+       "gain_pct": 0.558017
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1155.23,
-       "with": 1160.43,
-       "gain_pct": 0.450146
+       "now": 1156.51,
+       "with": 1161.71,
+       "gain_pct": 0.449657
       }
      ],
      "losses": []
@@ -9176,37 +8638,37 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.21119e+24,
-       "with": 1.33204e+24,
-       "gain_pct": 9.97782
+       "now": 1.2634e+24,
+       "with": 1.38906e+24,
+       "gain_pct": 9.9461
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 6.80999e+24,
-       "with": 6.89069e+24,
-       "gain_pct": 1.18495
+       "now": 6.90903e+24,
+       "with": 6.99065e+24,
+       "gain_pct": 1.18128
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 609511,
-       "with": 615606,
-       "gain_pct": 1
+       "now": 634335,
+       "with": 640494,
+       "gain_pct": 0.970874
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14195900000000000000,
-       "with": 14257300000000000000,
-       "gain_pct": 0.432512
+       "now": 15939100000000000000,
+       "with": 16010600000000000000,
+       "gain_pct": 0.448811
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1155.23,
-       "with": 1157.54,
-       "gain_pct": 0.200164
+       "now": 1156.51,
+       "with": 1158.82,
+       "gain_pct": 0.199946
       }
      ],
      "losses": []
@@ -9248,32 +8710,39 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.21119e+24,
-       "with": 1.30539e+24,
-       "gain_pct": 7.7778
+       "now": 1.2634e+24,
+       "with": 1.37488e+24,
+       "gain_pct": 8.82419
+      },
+      {
+       "stat": "credited-kills-per-hour",
+       "skill": null,
+       "now": 634335,
+       "with": 640494,
+       "gain_pct": 0.970874
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 6.80999e+24,
-       "with": 6.83224e+24,
-       "gain_pct": 0.326682
+       "now": 6.90903e+24,
+       "with": 6.93155e+24,
+       "gain_pct": 0.325935
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1155.23,
-       "with": 1156.39,
-       "gain_pct": 0.100109
+       "now": 1156.51,
+       "with": 1157.67,
+       "gain_pct": 0.0999994
       }
      ],
      "losses": [
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14195900000000000000,
-       "with": 14162800000000000000,
-       "gain_pct": -0.233624
+       "now": 15939100000000000000,
+       "with": 15903700000000000000,
+       "gain_pct": -0.221916
       }
      ]
     },
@@ -9314,37 +8783,37 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.21119e+24,
-       "with": 1.30485e+24,
-       "gain_pct": 7.73338
+       "now": 1.2634e+24,
+       "with": 1.36071e+24,
+       "gain_pct": 7.70231
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 6.80999e+24,
-       "with": 6.88428e+24,
-       "gain_pct": 1.09087
+       "now": 6.90903e+24,
+       "with": 6.98416e+24,
+       "gain_pct": 1.08741
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 609511,
-       "with": 615606,
-       "gain_pct": 1
+       "now": 634335,
+       "with": 640494,
+       "gain_pct": 0.970874
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14195900000000000000,
-       "with": 14289700000000000000,
-       "gain_pct": 0.660893
+       "now": 15939100000000000000,
+       "with": 16046700000000000000,
+       "gain_pct": 0.67531
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1155.23,
-       "with": 1156.97,
-       "gain_pct": 0.150169
+       "now": 1156.51,
+       "with": 1158.25,
+       "gain_pct": 0.150005
       }
      ],
      "losses": []
@@ -9386,46 +8855,46 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.21119e+24,
-       "with": 1.26919e+24,
-       "gain_pct": 4.78898
+       "now": 1.2634e+24,
+       "with": 1.32457e+24,
+       "gain_pct": 4.84184
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 25.2047,
-       "with": 25.5323,
-       "gain_pct": 1.29975
+       "now": 25.3825,
+       "with": 25.7101,
+       "gain_pct": 1.29064
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 6.80999e+24,
-       "with": 6.66718e+24,
-       "gain_pct": -2.09718
+       "now": 6.90903e+24,
+       "with": 6.76462e+24,
+       "gain_pct": -2.09019
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14195900000000000000,
-       "with": 14008500000000000000,
-       "gain_pct": -1.32056
+       "now": 15939100000000000000,
+       "with": 15733300000000000000,
+       "gain_pct": -1.29095
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 609511,
-       "with": 605084,
-       "gain_pct": -0.726247
+       "now": 634335,
+       "with": 630046,
+       "gain_pct": -0.676166
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1155.23,
-       "with": 1150.61,
-       "gain_pct": -0.399878
+       "now": 1156.51,
+       "with": 1151.89,
+       "gain_pct": -0.399445
       }
      ]
     },
@@ -9466,46 +8935,46 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.21119e+24,
-       "with": 1.26457e+24,
-       "gain_pct": 4.40797
+       "now": 1.2634e+24,
+       "with": 1.31939e+24,
+       "gain_pct": 4.43163
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 25.2047,
-       "with": 25.4504,
-       "gain_pct": 0.974811
+       "now": 25.3825,
+       "with": 25.6282,
+       "gain_pct": 0.967982
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 6.80999e+24,
-       "with": 6.70676e+24,
-       "gain_pct": -1.51588
+       "now": 6.90903e+24,
+       "with": 6.80465e+24,
+       "gain_pct": -1.51073
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14195900000000000000,
-       "with": 14040900000000000000,
-       "gain_pct": -1.09218
+       "now": 15939100000000000000,
+       "with": 15769400000000000000,
+       "gain_pct": -1.06445
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1155.23,
-       "with": 1151.19,
-       "gain_pct": -0.349883
+       "now": 1156.51,
+       "with": 1152.47,
+       "gain_pct": -0.349504
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 609511,
-       "with": 609298,
-       "gain_pct": -0.0349371
+       "now": 634335,
+       "with": 634257,
+       "gain_pct": -0.0122901
       }
      ]
     },
@@ -9546,46 +9015,46 @@
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.21119e+24,
-       "with": 1.2345e+24,
-       "gain_pct": 1.92478
+       "now": 1.2634e+24,
+       "with": 1.28842e+24,
+       "gain_pct": 1.98075
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 25.2047,
-       "with": 25.3685,
-       "gain_pct": 0.649874
+       "now": 25.3825,
+       "with": 25.5463,
+       "gain_pct": 0.645321
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 6.80999e+24,
-       "with": 6.67961e+24,
-       "gain_pct": -1.91467
+       "now": 6.90903e+24,
+       "with": 6.77682e+24,
+       "gain_pct": -1.9136
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14195900000000000000,
-       "with": 13986400000000000000,
-       "gain_pct": -1.476
+       "now": 15939100000000000000,
+       "with": 15703200000000000000,
+       "gain_pct": -1.48001
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 609511,
-       "with": 601202,
-       "gain_pct": -1.36312
+       "now": 634335,
+       "with": 626032,
+       "gain_pct": -1.30896
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1155.23,
-       "with": 1150.61,
-       "gain_pct": -0.399915
+       "now": 1156.51,
+       "with": 1151.89,
+       "gain_pct": -0.399482
       }
      ]
     },
@@ -9626,46 +9095,46 @@
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1155.23,
-       "with": 1155.81,
-       "gain_pct": 0.0499421
+       "now": 1156.51,
+       "with": 1157.09,
+       "gain_pct": 0.0498884
       }
      ],
      "losses": [
       {
        "stat": "class-exp-per-hour",
        "skill": null,
-       "now": 1.21119e+24,
-       "with": 1.16768e+24,
-       "gain_pct": -3.5922
+       "now": 1.2634e+24,
+       "with": 1.21888e+24,
+       "gain_pct": -3.52373
       },
       {
        "stat": "credited-kills-per-hour",
        "skill": null,
-       "now": 609511,
-       "with": 587616,
-       "gain_pct": -3.59219
+       "now": 634335,
+       "with": 611983,
+       "gain_pct": -3.52372
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 6.80999e+24,
-       "with": 6.64641e+24,
-       "gain_pct": -2.40207
+       "now": 6.90903e+24,
+       "with": 6.7431e+24,
+       "gain_pct": -2.40159
       },
       {
        "stat": "fighting-afk",
        "skill": null,
-       "now": 25.2047,
-       "with": 24.7952,
-       "gain_pct": -1.62469
+       "now": 25.3825,
+       "with": 24.973,
+       "gain_pct": -1.6133
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 14195900000000000000,
-       "with": 14047600000000000000,
-       "gain_pct": -1.04469
+       "now": 15939100000000000000,
+       "with": 15771300000000000000,
+       "gain_pct": -1.0524
       }
      ]
     }
@@ -9708,9 +9177,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Catching",
-       "now": 37808600000000,
-       "with": 44504800000000,
-       "gain_pct": 17.711
+       "now": 40314600000000,
+       "with": 47453500000000,
+       "gain_pct": 17.7081
       }
      ],
      "losses": []
@@ -9745,9 +9214,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Fishing",
-       "now": 319241000000000,
-       "with": 367390000000000,
-       "gain_pct": 15.0822
+       "now": 323914000000000,
+       "with": 372690000000000,
+       "gain_pct": 15.0582
       }
      ],
      "losses": []
@@ -9771,7 +9240,7 @@
        "raw": "Refinery1",
        "name": "Redox Salts",
        "need": 50,
-       "owned": 9190510,
+       "owned": 9398398,
        "worn": 0
       },
       {
@@ -9789,9 +9258,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Fishing",
-       "now": 319241000000000,
-       "with": 339072000000000,
-       "gain_pct": 6.21182
+       "now": 323914000000000,
+       "with": 344004000000000,
+       "gain_pct": 6.20216
       }
      ],
      "losses": []
@@ -9815,7 +9284,7 @@
        "raw": "Refinery1",
        "name": "Redox Salts",
        "need": 50,
-       "owned": 9190510,
+       "owned": 9398398,
        "worn": 0
       },
       {
@@ -9833,9 +9302,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Catching",
-       "now": 37808600000000,
-       "with": 39864500000000,
-       "gain_pct": 5.43785
+       "now": 40314600000000,
+       "with": 42506700000000,
+       "gain_pct": 5.43759
       }
      ],
      "losses": []
@@ -9877,9 +9346,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Mining",
-       "now": 8.78266e+22,
-       "with": 9.2154e+22,
-       "gain_pct": 4.92724
+       "now": 6.78074e+23,
+       "with": 7.11464e+23,
+       "gain_pct": 4.92419
       }
      ],
      "losses": []
@@ -9914,23 +9383,23 @@
       {
        "stat": "damage",
        "skill": null,
-       "now": 2.9377e+23,
-       "with": 3.03772e+23,
-       "gain_pct": 3.4046
+       "now": 2.9764e+23,
+       "with": 3.07752e+23,
+       "gain_pct": 3.3973
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 3486690000000000000,
-       "with": 3535660000000000000,
-       "gain_pct": 1.40426
+       "now": 3973820000000000000,
+       "with": 4031460000000000000,
+       "gain_pct": 1.45062
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1202.58,
-       "with": 1210.64,
-       "gain_pct": 0.670913
+       "now": 1203.85,
+       "with": 1211.92,
+       "gain_pct": 0.670217
       }
      ],
      "losses": []
@@ -9972,23 +9441,23 @@
       {
        "stat": "damage",
        "skill": null,
-       "now": 2.9377e+23,
-       "with": 3.02308e+23,
-       "gain_pct": 2.90629
+       "now": 2.9764e+23,
+       "with": 3.0626e+23,
+       "gain_pct": 2.89621
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 3486690000000000000,
-       "with": 3545420000000000000,
-       "gain_pct": 1.6844
+       "now": 3973820000000000000,
+       "with": 4040280000000000000,
+       "gain_pct": 1.67265
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1202.58,
-       "with": 1209.49,
-       "gain_pct": 0.575124
+       "now": 1203.85,
+       "with": 1210.77,
+       "gain_pct": 0.574527
       }
      ],
      "losses": []
@@ -10019,7 +9488,7 @@
        "raw": "Refinery4",
        "name": "Dioxide Synthesis",
        "need": 600,
-       "owned": 1456885,
+       "owned": 1278145,
        "worn": 0
       }
      ],
@@ -10030,9 +9499,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Mining",
-       "now": 8.78266e+22,
-       "with": 8.95829e+22,
-       "gain_pct": 1.99972
+       "now": 6.78074e+23,
+       "with": 6.91625e+23,
+       "gain_pct": 1.99841
       }
      ],
      "losses": []
@@ -10074,23 +9543,23 @@
       {
        "stat": "damage",
        "skill": null,
-       "now": 2.9377e+23,
-       "with": 2.9961e+23,
-       "gain_pct": 1.98805
+       "now": 2.9764e+23,
+       "with": 3.03544e+23,
+       "gain_pct": 1.98354
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 3486690000000000000,
-       "with": 3540840000000000000,
-       "gain_pct": 1.55292
+       "now": 3973820000000000000,
+       "with": 4035100000000000000,
+       "gain_pct": 1.54217
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1202.58,
-       "with": 1208.34,
-       "gain_pct": 0.47926
+       "now": 1203.85,
+       "with": 1209.62,
+       "gain_pct": 0.478762
       }
      ],
      "losses": []
@@ -10132,9 +9601,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Fishing",
-       "now": 319241000000000,
-       "with": 323684000000000,
-       "gain_pct": 1.39155
+       "now": 323914000000000,
+       "with": 328415000000000,
+       "gain_pct": 1.38938
       }
      ],
      "losses": []
@@ -10151,7 +9620,7 @@
        "raw": "ForestTree",
        "name": "Forest Fibres",
        "need": 800,
-       "owned": 631219584,
+       "owned": 627035444,
        "worn": 0
       },
       {
@@ -10170,15 +9639,15 @@
       }
      ],
      "eats_worn": false,
-     "n_possible": 789024,
+     "n_possible": 783794,
      "clear": true,
      "gains": [
       {
        "stat": "skill-efficiency",
        "skill": "Catching",
-       "now": 37808600000000,
-       "with": 38269600000000,
-       "gain_pct": 1.21945
+       "now": 40314600000000,
+       "with": 40806100000000,
+       "gain_pct": 1.21935
       }
      ],
      "losses": []
@@ -10220,23 +9689,23 @@
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 3486690000000000000,
-       "with": 3523400000000000000,
-       "gain_pct": 1.05267
+       "now": 3973820000000000000,
+       "with": 4015350000000000000,
+       "gain_pct": 1.04508
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 2.9377e+23,
-       "with": 2.96242e+23,
-       "gain_pct": 0.841555
+       "now": 2.9764e+23,
+       "with": 3.00139e+23,
+       "gain_pct": 0.839633
       },
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1202.58,
-       "with": 1208.34,
-       "gain_pct": 0.479193
+       "now": 1203.85,
+       "with": 1209.62,
+       "gain_pct": 0.478696
       }
      ],
      "losses": []
@@ -10276,18 +9745,18 @@
      "clear": true,
      "gains": [
       {
-       "stat": "damage",
-       "skill": null,
-       "now": 2.9377e+23,
-       "with": 2.95869e+23,
-       "gain_pct": 0.714366
-      },
-      {
        "stat": "coin-multi",
        "skill": null,
-       "now": 3486690000000000000,
-       "with": 3510030000000000000,
-       "gain_pct": 0.669255
+       "now": 3973820000000000000,
+       "with": 4002460000000000000,
+       "gain_pct": 0.720783
+      },
+      {
+       "stat": "damage",
+       "skill": null,
+       "now": 2.9764e+23,
+       "with": 2.99751e+23,
+       "gain_pct": 0.709363
       }
      ],
      "losses": []
@@ -10329,16 +9798,16 @@
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 3486690000000000000,
-       "with": 3505440000000000000,
-       "gain_pct": 0.537493
+       "now": 3973820000000000000,
+       "with": 3997260000000000000,
+       "gain_pct": 0.590045
       },
       {
        "stat": "damage",
        "skill": null,
-       "now": 2.9377e+23,
-       "with": 2.94974e+23,
-       "gain_pct": 0.410037
+       "now": 2.9764e+23,
+       "with": 2.98858e+23,
+       "gain_pct": 0.409321
       }
      ],
      "losses": []
@@ -10380,18 +9849,18 @@
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 3486690000000000000,
-       "with": 3499140000000000000,
-       "gain_pct": 0.356849
+       "now": 3973820000000000000,
+       "with": 3988090000000000000,
+       "gain_pct": 0.359242
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 2.9377e+23,
-       "with": 2.91958e+23,
-       "gain_pct": -0.61693
+       "now": 2.9764e+23,
+       "with": 2.95808e+23,
+       "gain_pct": -0.615335
       }
      ]
     },
@@ -10439,25 +9908,25 @@
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1202.58,
-       "with": 1206.03,
-       "gain_pct": 0.287322
+       "now": 1203.85,
+       "with": 1207.31,
+       "gain_pct": 0.287025
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 2.9377e+23,
-       "with": 2.89535e+23,
-       "gain_pct": -1.44146
+       "now": 2.9764e+23,
+       "with": 2.9336e+23,
+       "gain_pct": -1.43797
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 3486690000000000000,
-       "with": 3476860000000000000,
-       "gain_pct": -0.281949
+       "now": 3973820000000000000,
+       "with": 3962870000000000000,
+       "gain_pct": -0.275379
       }
      ]
     },
@@ -10505,25 +9974,25 @@
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1202.58,
-       "with": 1206.03,
-       "gain_pct": 0.287317
+       "now": 1203.85,
+       "with": 1207.31,
+       "gain_pct": 0.287021
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 2.9377e+23,
-       "with": 2.9127e+23,
-       "gain_pct": -0.851133
+       "now": 2.9764e+23,
+       "with": 2.95103e+23,
+       "gain_pct": -0.852374
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 3486690000000000000,
-       "with": 3476620000000000000,
-       "gain_pct": -0.288875
+       "now": 3973820000000000000,
+       "with": 3962600000000000000,
+       "gain_pct": -0.282297
       }
      ]
     },
@@ -10550,9 +10019,9 @@
       {
        "stat": "skill-efficiency",
        "skill": "Mining",
-       "now": 8.78266e+22,
-       "with": 8.80552e+22,
-       "gain_pct": 0.260293
+       "now": 6.78074e+23,
+       "with": 6.79838e+23,
+       "gain_pct": 0.26003
       }
      ],
      "losses": []
@@ -10601,25 +10070,25 @@
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1202.58,
-       "with": 1204.3,
-       "gain_pct": 0.143492
+       "now": 1203.85,
+       "with": 1205.58,
+       "gain_pct": 0.143346
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 2.9377e+23,
-       "with": 2.89975e+23,
-       "gain_pct": -1.29197
+       "now": 2.9764e+23,
+       "with": 2.93955e+23,
+       "gain_pct": -1.23792
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 3486690000000000000,
-       "with": 3465310000000000000,
-       "gain_pct": -0.613407
+       "now": 3973820000000000000,
+       "with": 3949560000000000000,
+       "gain_pct": -0.610466
       }
      ]
     },
@@ -10660,25 +10129,25 @@
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1202.58,
-       "with": 1203.15,
-       "gain_pct": 0.0478494
+       "now": 1203.85,
+       "with": 1204.43,
+       "gain_pct": 0.0478003
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 2.9377e+23,
-       "with": 2.89044e+23,
-       "gain_pct": -1.6087
+       "now": 2.9764e+23,
+       "with": 2.92794e+23,
+       "gain_pct": -1.62802
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 3486690000000000000,
-       "with": 3471950000000000000,
-       "gain_pct": -0.422811
+       "now": 3973820000000000000,
+       "with": 3955080000000000000,
+       "gain_pct": -0.471408
       }
      ]
     },
@@ -10726,25 +10195,25 @@
       {
        "stat": "drop-rate",
        "skill": null,
-       "now": 1202.58,
-       "with": 1203.15,
-       "gain_pct": 0.047532
+       "now": 1203.85,
+       "with": 1204.43,
+       "gain_pct": 0.0474859
       }
      ],
      "losses": [
       {
        "stat": "damage",
        "skill": null,
-       "now": 2.9377e+23,
-       "with": 2.8272e+23,
-       "gain_pct": -3.76138
+       "now": 2.9764e+23,
+       "with": 2.87111e+23,
+       "gain_pct": -3.5373
       },
       {
        "stat": "coin-multi",
        "skill": null,
-       "now": 3486690000000000000,
-       "with": 3437490000000000000,
-       "gain_pct": -1.41135
+       "now": 3973820000000000000,
+       "with": 3918060000000000000,
+       "gain_pct": -1.40319
       }
      ]
     }

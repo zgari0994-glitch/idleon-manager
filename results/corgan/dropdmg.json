@@ -1,32 +1,32 @@
 {
  "account": "zack",
- "snapshot": "20261221T0025",
- "save_utc": "2026-12-21T00:25:39.224000+00:00",
+ "snapshot": "20261222T1325",
+ "save_utc": "2026-12-22T13:25:51.828000+00:00",
  "corgan_commit": "572304c599cbb36eb184f3de3973abb2432c6041",
  "corgan_fallback": false,
- "ran_utc": "2026-12-21T17:05:31.208Z",
- "seconds": 0.878,
+ "ran_utc": "2026-12-22T13:44:38.584Z",
+ "seconds": 0.966,
  "map_rule": "current map per character (page default)",
  "characters": [
   {
    "idx": 0,
    "name": "Autiszemo",
    "class": "DEATH BRINGER",
-   "map": 306,
-   "map_name": "The Clamworks",
+   "map": 0,
+   "map_name": "Blunder Hills",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1174.46,
+    "total_x": 1175.74,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1174.46,
+     "val": 1175.74,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6652.22,
+       "val": 6656.5,
        "fmt": "+",
        "children": [
         {
@@ -216,12 +216,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 489.182,
+         "val": 493.457,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 489.182,
+           "val": 493.457,
            "fmt": "raw",
            "children": [
             {
@@ -243,12 +243,12 @@
           },
           {
            "name": "GFood Multi",
-           "val": 106.559,
+           "val": 107.49,
            "fmt": "x",
            "children": [
             {
              "name": "Meal: Yumi Peachring",
-             "val": 7777.59,
+             "val": 7852.09,
              "fmt": "raw",
              "children": [
               {
@@ -290,12 +290,12 @@
               },
               {
                "name": "Cooking Mastery ×",
-               "val": 1.70588,
+               "val": 1.72222,
                "fmt": "x",
                "children": [
                 {
                  "name": "Mastery Lv",
-                 "val": 12,
+                 "val": 13,
                  "fmt": "raw"
                 }
                ]
@@ -959,7 +959,7 @@
            "name": "Not active vote",
            "val": 0,
            "fmt": "raw",
-           "note": "active=29"
+           "note": "active=23"
           }
          ]
         },
@@ -1020,12 +1020,12 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3080.64,
+       "val": 3087.2,
        "fmt": "+",
        "children": [
         {
          "name": "Combined Item Sources: DROP RATE",
-         "val": 1122.4,
+         "val": 1123.95,
          "fmt": "+",
          "children": [
           {
@@ -1459,7 +1459,7 @@
           },
           {
            "name": "Nametag Bonuses",
-           "val": 189.08,
+           "val": 190.637,
            "fmt": "+",
            "note": "nametag 2",
            "children": [
@@ -1517,8 +1517,8 @@
              ]
             },
             {
-             "name": "Tome Apprentice Nametag Level 4",
-             "val": 17.8965,
+             "name": "Tome Apprentice Nametag Level 5",
+             "val": 19.4527,
              "fmt": "+",
              "children": [
               {
@@ -1528,7 +1528,7 @@
               },
               {
                "name": "Tier",
-               "val": 2.3,
+               "val": 2.5,
                "fmt": "x"
               },
               {
@@ -1910,7 +1910,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 40737,
+           "val": 40786,
            "fmt": "raw"
           },
           {
@@ -2017,13 +2017,13 @@
         },
         {
          "name": "Dream: Faux Jewels",
-         "val": 125,
+         "val": 130,
          "fmt": "+",
          "note": "dream 10",
          "children": [
           {
            "name": "Dream Upgrade Level",
-           "val": 25,
+           "val": 26,
            "fmt": "raw"
           },
           {
@@ -2555,9 +2555,9 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 99.434,
+       "val": 99.5424,
        "fmt": "x",
-       "note": "(1.11 + 9732.9/100 + 1)"
+       "note": "(1.11 + 9743.7/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
@@ -2760,7 +2760,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.48787,
+         "val": 5.49042,
          "fmt": "+"
         },
         {
@@ -2968,12 +2968,12 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1034,
+                 "val": 1051,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1034 - 69)",
-                 "val": 965,
+                 "name": "N = max(0, 1051 - 69)",
+                 "val": 982,
                  "fmt": "raw"
                 }
                ]
@@ -3244,39 +3244,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10541,
+       "val": 1.10548,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.789577,
+       "val": 0.789629,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 233266,
+         "val": 234921,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 6310.48,
+         "val": 6532.04,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 5990.48,
+           "val": 6212.04,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 2163,
+             "val": 2243,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 2163,
+             "val": 2243,
              "fmt": "raw"
             },
             {
@@ -4234,17 +4234,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 34.678,
+         "val": 34.897,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3301.4,
+           "val": 3323.3,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2511.86,
+             "val": 2533.81,
              "fmt": "raw"
             },
             {
@@ -4505,9 +4505,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.789577,
+         "val": 0.789629,
          "fmt": "raw",
-         "note": "(233266-1000)/(233266+2500)*0.5+0.297"
+         "note": "(234921-1000)/(234921+2500)*0.5+0.297"
         }
        ]
       },
@@ -4529,47 +4529,47 @@
     }
    },
    "damage": {
-    "max": 3.94786e+25,
-    "min": 1.97442e+25,
+    "max": 3.88045e+25,
+    "min": 1.94071e+25,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 665217,
-    "pct_mult": 6138000,
+    "base": 667091,
+    "pct_mult": 6155390,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 3.94786e+25,
+     "val": 3.88045e+25,
      "children": [
       {
        "name": "Max Damage",
-       "val": 3.94786e+25,
+       "val": 3.88045e+25,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 1.97442e+25,
+       "val": 1.94071e+25,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 9668770000000,
+       "val": 9450210000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 6138000,
+       "val": 6155390,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 3543190,
+       "val": 3520670,
        "fmt": "raw",
-       "note": "raw=838205"
+       "note": "raw=830850"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 665217,
+       "val": 667091,
        "fmt": "raw"
       },
       {
@@ -4608,21 +4608,21 @@
    "idx": 1,
    "name": "Autistocat",
    "class": "ARCANE CULTIST",
-   "map": 304,
-   "map_name": "Barnacle Curb",
+   "map": 309,
+   "map_name": "Pinpoint Summit",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1177.55,
+    "total_x": 1178.85,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1177.55,
+     "val": 1178.85,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6645.24,
+       "val": 6649.52,
        "fmt": "+",
        "children": [
         {
@@ -4812,12 +4812,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 482.201,
+         "val": 486.476,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 482.201,
+           "val": 486.476,
            "fmt": "raw",
            "children": [
             {
@@ -4839,12 +4839,12 @@
           },
           {
            "name": "GFood Multi",
-           "val": 105.038,
+           "val": 105.969,
            "fmt": "x",
            "children": [
             {
              "name": "Meal: Yumi Peachring",
-             "val": 7777.59,
+             "val": 7852.09,
              "fmt": "raw",
              "children": [
               {
@@ -4886,12 +4886,12 @@
               },
               {
                "name": "Cooking Mastery ×",
-               "val": 1.70588,
+               "val": 1.72222,
                "fmt": "x",
                "children": [
                 {
                  "name": "Mastery Lv",
-                 "val": 12,
+                 "val": 13,
                  "fmt": "raw"
                 }
                ]
@@ -5518,7 +5518,7 @@
            "name": "Not active vote",
            "val": 0,
            "fmt": "raw",
-           "note": "active=29"
+           "note": "active=23"
           }
          ]
         },
@@ -5579,12 +5579,12 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2976.34,
+       "val": 2983,
        "fmt": "+",
        "children": [
         {
          "name": "Combined Item Sources: DROP RATE",
-         "val": 1136.1,
+         "val": 1137.75,
          "fmt": "+",
          "children": [
           {
@@ -6036,7 +6036,7 @@
           },
           {
            "name": "Nametag Bonuses",
-           "val": 201.23,
+           "val": 202.887,
            "fmt": "+",
            "note": "nametag 2",
            "children": [
@@ -6100,8 +6100,8 @@
              ]
             },
             {
-             "name": "Tome Apprentice Nametag Level 4",
-             "val": 19.0465,
+             "name": "Tome Apprentice Nametag Level 5",
+             "val": 20.7027,
              "fmt": "+",
              "children": [
               {
@@ -6111,7 +6111,7 @@
               },
               {
                "name": "Tier",
-               "val": 2.3,
+               "val": 2.5,
                "fmt": "x"
               },
               {
@@ -6505,7 +6505,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 40737,
+           "val": 40786,
            "fmt": "raw"
           },
           {
@@ -6612,13 +6612,13 @@
         },
         {
          "name": "Dream: Faux Jewels",
-         "val": 125,
+         "val": 130,
          "fmt": "+",
          "note": "dream 10",
          "children": [
           {
            "name": "Dream Upgrade Level",
-           "val": 25,
+           "val": 26,
            "fmt": "raw"
           },
           {
@@ -7151,9 +7151,9 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 98.3214,
+       "val": 98.4308,
        "fmt": "x",
-       "note": "(1.11 + 9621.6/100 + 1)"
+       "note": "(1.11 + 9632.5/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
@@ -7362,7 +7362,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.48787,
+         "val": 5.49042,
          "fmt": "+"
         },
         {
@@ -7570,12 +7570,12 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1034,
+                 "val": 1051,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1034 - 69)",
-                 "val": 965,
+                 "name": "N = max(0, 1051 - 69)",
+                 "val": 982,
                  "fmt": "raw"
                 }
                ]
@@ -7846,39 +7846,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10561,
+       "val": 1.10568,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.789721,
+       "val": 0.789772,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 237919,
+         "val": 239620,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 6310.48,
+         "val": 6532.04,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 5990.48,
+           "val": 6212.04,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 2163,
+             "val": 2243,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 2163,
+             "val": 2243,
              "fmt": "raw"
             },
             {
@@ -8842,17 +8842,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 34.291,
+         "val": 34.51,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3261.4,
+           "val": 3283.3,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2470.56,
+             "val": 2492.47,
              "fmt": "raw"
             },
             {
@@ -9113,9 +9113,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.789721,
+         "val": 0.789772,
          "fmt": "raw",
-         "note": "(237919-1000)/(237919+2500)*0.5+0.297"
+         "note": "(239620-1000)/(239620+2500)*0.5+0.297"
         }
        ]
       },
@@ -9137,47 +9137,47 @@
     }
    },
    "damage": {
-    "max": 1.96834e+25,
-    "min": 9.84416e+24,
+    "max": 1.99576e+25,
+    "min": 9.9813e+24,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 693710,
-    "pct_mult": 5213860,
+    "base": 696311,
+    "pct_mult": 5243340,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.96834e+25,
+     "val": 1.99576e+25,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.96834e+25,
+       "val": 1.99576e+25,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 9.84416e+24,
+       "val": 9.9813e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 5442060000000,
+       "val": 5466350000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (WIS)",
-       "val": 5650620,
+       "val": 5694130,
        "fmt": "raw",
-       "note": "raw=817238"
+       "note": "raw=823531"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 5213860,
+       "val": 5243340,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 693710,
+       "val": 696311,
        "fmt": "raw"
       },
       {
@@ -9216,21 +9216,21 @@
    "idx": 2,
    "name": "Autisticles",
    "class": "SIEGE BREAKER",
-   "map": 304,
-   "map_name": "Barnacle Curb",
+   "map": 308,
+   "map_name": "Puffpuff Overpass",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1161.08,
+    "total_x": 1162.36,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1161.08,
+     "val": 1162.36,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6642.41,
+       "val": 6646.68,
        "fmt": "+",
        "children": [
         {
@@ -9420,12 +9420,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 479.79,
+         "val": 484.065,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 479.79,
+           "val": 484.065,
            "fmt": "raw",
            "children": [
             {
@@ -9447,12 +9447,12 @@
           },
           {
            "name": "GFood Multi",
-           "val": 104.513,
+           "val": 105.444,
            "fmt": "x",
            "children": [
             {
              "name": "Meal: Yumi Peachring",
-             "val": 7777.59,
+             "val": 7852.09,
              "fmt": "raw",
              "children": [
               {
@@ -9494,12 +9494,12 @@
               },
               {
                "name": "Cooking Mastery ×",
-               "val": 1.70588,
+               "val": 1.72222,
                "fmt": "x",
                "children": [
                 {
                  "name": "Mastery Lv",
-                 "val": 12,
+                 "val": 13,
                  "fmt": "raw"
                 }
                ]
@@ -10126,7 +10126,7 @@
            "name": "Not active vote",
            "val": 0,
            "fmt": "raw",
-           "note": "active=29"
+           "note": "active=23"
           }
          ]
         },
@@ -10187,12 +10187,12 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2975.44,
+       "val": 2981.99,
        "fmt": "+",
        "children": [
         {
          "name": "Combined Item Sources: DROP RATE",
-         "val": 1102.4,
+         "val": 1103.95,
          "fmt": "+",
          "children": [
           {
@@ -10626,7 +10626,7 @@
           },
           {
            "name": "Nametag Bonuses",
-           "val": 189.08,
+           "val": 190.637,
            "fmt": "+",
            "note": "nametag 2",
            "children": [
@@ -10684,8 +10684,8 @@
              ]
             },
             {
-             "name": "Tome Apprentice Nametag Level 4",
-             "val": 17.8965,
+             "name": "Tome Apprentice Nametag Level 5",
+             "val": 19.4527,
              "fmt": "+",
              "children": [
               {
@@ -10695,7 +10695,7 @@
               },
               {
                "name": "Tier",
-               "val": 2.3,
+               "val": 2.5,
                "fmt": "x"
               },
               {
@@ -11077,7 +11077,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 40737,
+           "val": 40786,
            "fmt": "raw"
           },
           {
@@ -11184,13 +11184,13 @@
         },
         {
          "name": "Dream: Faux Jewels",
-         "val": 125,
+         "val": 130,
          "fmt": "+",
          "note": "dream 10",
          "children": [
           {
            "name": "Dream Upgrade Level",
-           "val": 25,
+           "val": 26,
            "fmt": "raw"
           },
           {
@@ -11565,12 +11565,12 @@
              "children": [
               {
                "name": "Best Mage Lv",
-               "val": 1034,
+               "val": 1051,
                "fmt": "raw"
               },
               {
-               "name": "N = max(0, 1034 - 69)",
-               "val": 965,
+               "name": "N = max(0, 1051 - 69)",
+               "val": 982,
                "fmt": "raw"
               }
              ]
@@ -11808,13 +11808,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 98.2843,
+       "val": 98.3927,
        "fmt": "x",
-       "note": "(1.11 + 9617.8/100 + 1)"
+       "note": "(1.11 + 9628.7/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.8135,
+       "val": 11.8134,
        "fmt": "x",
        "children": [
         {
@@ -12013,7 +12013,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.48787,
+         "val": 5.49042,
          "fmt": "+"
         },
         {
@@ -12226,12 +12226,12 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1034,
+                 "val": 1051,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1034 - 69)",
-                 "val": 965,
+                 "name": "N = max(0, 1051 - 69)",
+                 "val": 982,
                  "fmt": "raw"
                 }
                ]
@@ -12497,39 +12497,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10589,
+       "val": 1.10596,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.78992,
+       "val": 0.78997,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 244668,
+         "val": 246432,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 6310.48,
+         "val": 6532.04,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 5990.48,
+           "val": 6212.04,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 2163,
+             "val": 2243,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 2163,
+             "val": 2243,
              "fmt": "raw"
             },
             {
@@ -13498,17 +13498,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 33.852,
+         "val": 34.071,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3243.8,
+           "val": 3265.7,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2454.47,
+             "val": 2476.34,
              "fmt": "raw"
             },
             {
@@ -13769,9 +13769,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.78992,
+         "val": 0.78997,
          "fmt": "raw",
-         "note": "(244668-1000)/(244668+2500)*0.5+0.297"
+         "note": "(246432-1000)/(246432+2500)*0.5+0.297"
         }
        ]
       },
@@ -13793,47 +13793,47 @@
     }
    },
    "damage": {
-    "max": 1.61408e+25,
-    "min": 1.2436e+25,
+    "max": 1.63473e+25,
+    "min": 1.25951e+25,
     "mastery_pct": 77.0469,
     "mastery_cap_pct": 80,
-    "base": 541882,
-    "pct_mult": 8026890,
+    "base": 543925,
+    "pct_mult": 8067820,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.61408e+25,
+     "val": 1.63473e+25,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.61408e+25,
+       "val": 1.63473e+25,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 1.2436e+25,
+       "val": 1.25951e+25,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 3710860000000,
+       "val": 3725210000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 8026890,
+       "val": 8067820,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (AGI)",
-       "val": 1978990,
+       "val": 1991290,
        "fmt": "raw",
-       "note": "raw=954968"
+       "note": "raw=960904"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 541882,
+       "val": 543925,
        "fmt": "raw"
       },
       {
@@ -13876,17 +13876,17 @@
    "map_name": "Sushi Perimeter",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 2366.79,
+    "total_x": 2369.26,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 2366.79,
+     "val": 2369.26,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6653.15,
+       "val": 6657.42,
        "fmt": "+",
        "children": [
         {
@@ -14076,12 +14076,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 489.267,
+         "val": 493.542,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 489.267,
+           "val": 493.542,
            "fmt": "raw",
            "children": [
             {
@@ -14103,12 +14103,12 @@
           },
           {
            "name": "GFood Multi",
-           "val": 106.577,
+           "val": 107.509,
            "fmt": "x",
            "children": [
             {
              "name": "Meal: Yumi Peachring",
-             "val": 7777.59,
+             "val": 7852.09,
              "fmt": "raw",
              "children": [
               {
@@ -14150,12 +14150,12 @@
               },
               {
                "name": "Cooking Mastery ×",
-               "val": 1.70588,
+               "val": 1.72222,
                "fmt": "x",
                "children": [
                 {
                  "name": "Mastery Lv",
-                 "val": 12,
+                 "val": 13,
                  "fmt": "raw"
                 }
                ]
@@ -14819,7 +14819,7 @@
            "name": "Not active vote",
            "val": 0,
            "fmt": "raw",
-           "note": "active=29"
+           "note": "active=23"
           }
          ]
         },
@@ -14880,12 +14880,12 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3700.46,
+       "val": 3707.12,
        "fmt": "+",
        "children": [
         {
          "name": "Combined Item Sources: DROP RATE",
-         "val": 1171.1,
+         "val": 1172.75,
          "fmt": "+",
          "children": [
           {
@@ -15343,7 +15343,7 @@
           },
           {
            "name": "Nametag Bonuses",
-           "val": 201.23,
+           "val": 202.887,
            "fmt": "+",
            "note": "nametag 2",
            "children": [
@@ -15407,8 +15407,8 @@
              ]
             },
             {
-             "name": "Tome Apprentice Nametag Level 4",
-             "val": 19.0465,
+             "name": "Tome Apprentice Nametag Level 5",
+             "val": 20.7027,
              "fmt": "+",
              "children": [
               {
@@ -15418,7 +15418,7 @@
               },
               {
                "name": "Tier",
-               "val": 2.3,
+               "val": 2.5,
                "fmt": "x"
               },
               {
@@ -15947,7 +15947,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 770,
+             "val": 771,
              "fmt": "raw"
             },
             {
@@ -16068,7 +16068,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 40737,
+           "val": 40786,
            "fmt": "raw"
           },
           {
@@ -16175,13 +16175,13 @@
         },
         {
          "name": "Dream: Faux Jewels",
-         "val": 125,
+         "val": 130,
          "fmt": "+",
          "note": "dream 10",
          "children": [
           {
            "name": "Dream Upgrade Level",
-           "val": 25,
+           "val": 26,
            "fmt": "raw"
           },
           {
@@ -16717,13 +16717,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 105.642,
+       "val": 105.752,
        "fmt": "x",
-       "note": "(1.11 + 10353.6/100 + 1)"
+       "note": "(1.11 + 10364.5/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 22.4038,
+       "val": 22.404,
        "fmt": "x",
        "children": [
         {
@@ -16980,7 +16980,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 7.10076,
+         "val": 7.10405,
          "fmt": "+"
         },
         {
@@ -17188,12 +17188,12 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1034,
+                 "val": 1051,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1034 - 69)",
-                 "val": 965,
+                 "name": "N = max(0, 1051 - 69)",
+                 "val": 982,
                  "fmt": "raw"
                 }
                ]
@@ -17459,39 +17459,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10628,
+       "val": 1.10634,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.790197,
+       "val": 0.790244,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 254737,
+         "val": 256543,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 6310.48,
+         "val": 6532.04,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 5990.48,
+           "val": 6212.04,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 2163,
+             "val": 2243,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 2163,
+             "val": 2243,
              "fmt": "raw"
             },
             {
@@ -18455,17 +18455,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 36.056,
+         "val": 36.286,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3427.9,
+           "val": 3450.9,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2637.93,
+             "val": 2660.98,
              "fmt": "raw"
             },
             {
@@ -18726,9 +18726,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.790197,
+         "val": 0.790244,
          "fmt": "raw",
-         "note": "(254737-1000)/(254737+2500)*0.5+0.297"
+         "note": "(256543-1000)/(256543+2500)*0.5+0.297"
         }
        ]
       },
@@ -18750,47 +18750,47 @@
     }
    },
    "damage": {
-    "max": 1.00852e+25,
-    "min": 6.66314e+24,
+    "max": 1.03758e+25,
+    "min": 6.85516e+24,
     "mastery_pct": 66.0686,
     "mastery_cap_pct": 80,
-    "base": 539545,
-    "pct_mult": 6479230,
+    "base": 541699,
+    "pct_mult": 6522140,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.00852e+25,
+     "val": 1.03758e+25,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.00852e+25,
+       "val": 1.03758e+25,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 6.66314e+24,
+       "val": 6.85516e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 2884910000000,
+       "val": 2936800000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 6479230,
+       "val": 6522140,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 4354370,
+       "val": 4397670,
        "fmt": "raw",
-       "note": "raw=1031934"
+       "note": "raw=1039653"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 539545,
+       "val": 541699,
        "fmt": "raw"
       },
       {
@@ -18833,17 +18833,17 @@
    "map_name": "Trench Precipice",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1184.33,
+    "total_x": 1184.82,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1184.33,
+     "val": 1184.82,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6644.51,
+       "val": 6646.68,
        "fmt": "+",
        "children": [
         {
@@ -18866,7 +18866,7 @@
         },
         {
          "name": "Farming: Rank 9",
-         "val": 1238.57,
+         "val": 1236.47,
          "fmt": "+",
          "note": "farm rank9",
          "children": [
@@ -18882,13 +18882,13 @@
           },
           {
            "name": "Talent: Dank Ranks Bonus",
-           "val": 2.42857,
+           "val": 2.42446,
            "fmt": "x",
-           "note": "decayMulti(2,200,500)",
+           "note": "decayMulti(2,200,495)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 500,
+             "val": 495,
              "fmt": "raw"
             },
             {
@@ -18898,7 +18898,7 @@
             },
             {
              "name": "Bonus Level",
-             "val": 228,
+             "val": 223,
              "fmt": "+"
             },
             {
@@ -19033,12 +19033,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 479.796,
+         "val": 484.065,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 479.796,
+           "val": 484.065,
            "fmt": "raw",
            "children": [
             {
@@ -19060,12 +19060,12 @@
           },
           {
            "name": "GFood Multi",
-           "val": 104.514,
+           "val": 105.444,
            "fmt": "x",
            "children": [
             {
              "name": "Meal: Yumi Peachring",
-             "val": 7777.59,
+             "val": 7852.09,
              "fmt": "raw",
              "children": [
               {
@@ -19107,12 +19107,12 @@
               },
               {
                "name": "Cooking Mastery ×",
-               "val": 1.70588,
+               "val": 1.72222,
                "fmt": "x",
                "children": [
                 {
                  "name": "Mastery Lv",
-                 "val": 12,
+                 "val": 13,
                  "fmt": "raw"
                 }
                ]
@@ -19173,7 +19173,7 @@
             },
             {
              "name": "Talent: Apocalypse Wow × Maps",
-             "val": 34.985,
+             "val": 34.8714,
              "fmt": "raw",
              "children": [
               {
@@ -19190,13 +19190,13 @@
               },
               {
                "name": "Talent: Apocalypse Wow",
-               "val": 1.3994,
+               "val": 1.39486,
                "fmt": "raw",
-               "note": "decayMulti(2,200,466)",
+               "note": "decayMulti(2,200,461)",
                "children": [
                 {
                  "name": "Effective Lv",
-                 "val": 466,
+                 "val": 461,
                  "fmt": "raw"
                 },
                 {
@@ -19206,7 +19206,7 @@
                 },
                 {
                  "name": "Bonus Lv",
-                 "val": 127,
+                 "val": 122,
                  "fmt": "+"
                 },
                 {
@@ -19739,7 +19739,7 @@
            "name": "Not active vote",
            "val": 0,
            "fmt": "raw",
-           "note": "active=29"
+           "note": "active=23"
           }
          ]
         },
@@ -19800,12 +19800,12 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3170.04,
+       "val": 3176.6,
        "fmt": "+",
        "children": [
         {
          "name": "Combined Item Sources: DROP RATE",
-         "val": 1211.8,
+         "val": 1213.35,
          "fmt": "+",
          "children": [
           {
@@ -20314,7 +20314,7 @@
           },
           {
            "name": "Nametag Bonuses",
-           "val": 189.08,
+           "val": 190.637,
            "fmt": "+",
            "note": "nametag 2",
            "children": [
@@ -20372,8 +20372,8 @@
              ]
             },
             {
-             "name": "Tome Apprentice Nametag Level 4",
-             "val": 17.8965,
+             "name": "Tome Apprentice Nametag Level 5",
+             "val": 19.4527,
              "fmt": "+",
              "children": [
               {
@@ -20383,7 +20383,7 @@
               },
               {
                "name": "Tier",
-               "val": 2.3,
+               "val": 2.5,
                "fmt": "x"
               },
               {
@@ -20727,7 +20727,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 40737,
+           "val": 40786,
            "fmt": "raw"
           },
           {
@@ -20834,13 +20834,13 @@
         },
         {
          "name": "Dream: Faux Jewels",
-         "val": 125,
+         "val": 130,
          "fmt": "+",
          "note": "dream 10",
          "children": [
           {
            "name": "Dream Upgrade Level",
-           "val": 25,
+           "val": 26,
            "fmt": "raw"
           },
           {
@@ -21344,13 +21344,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 100.25,
+       "val": 100.338,
        "fmt": "x",
-       "note": "(1.10 + 9814.6/100 + 1)"
+       "note": "(1.10 + 9823.3/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.8137,
+       "val": 11.8083,
        "fmt": "x",
        "children": [
         {
@@ -21549,7 +21549,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.48787,
+         "val": 5.49042,
          "fmt": "+"
         },
         {
@@ -21671,7 +21671,7 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.19829,
+         "val": 1.19773,
          "fmt": "x",
          "children": [
           {
@@ -21681,18 +21681,23 @@
           },
           {
            "name": "Talent Value",
-           "val": 4.5025,
+           "val": 4.48993,
            "fmt": "raw",
-           "note": "decay(6,150,451)",
+           "note": "decay(6,150,446)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 451,
+             "val": 446,
+             "fmt": "raw"
+            },
+            {
+             "name": "Base Level",
+             "val": 223,
              "fmt": "raw"
             },
             {
              "name": "Bonus Levels",
-             "val": 228,
+             "val": 223,
              "fmt": "+",
              "children": [
               {
@@ -21729,23 +21734,6 @@
                "fmt": "raw"
               },
               {
-               "name": "Family Bonus 68 (Mage)",
-               "val": 19,
-               "fmt": "raw",
-               "children": [
-                {
-                 "name": "Best Mage Lv",
-                 "val": 1034,
-                 "fmt": "raw"
-                },
-                {
-                 "name": "N = max(0, 1034 - 69)",
-                 "val": 965,
-                 "fmt": "raw"
-                }
-               ]
-              },
-              {
                "name": "Divinity Minor 2 (Arctis)",
                "val": 18,
                "fmt": "raw"
@@ -21768,6 +21756,23 @@
                ]
               },
               {
+               "name": "Family Bonus 68 (Mage)",
+               "val": 14,
+               "fmt": "raw",
+               "children": [
+                {
+                 "name": "Best Mage Lv",
+                 "val": 1051,
+                 "fmt": "raw"
+                },
+                {
+                 "name": "N = max(0, 1051 - 69)",
+                 "val": 982,
+                 "fmt": "raw"
+                }
+               ]
+              },
+              {
                "name": "Sneaking Completions",
                "val": 5,
                "fmt": "raw",
@@ -21784,11 +21789,6 @@
                "fmt": "raw"
               }
              ]
-            },
-            {
-             "name": "Base Level",
-             "val": 223,
-             "fmt": "raw"
             }
            ]
           },
@@ -21944,7 +21944,7 @@
          "children": [
           {
            "name": "Cap",
-           "val": 45.4744,
+           "val": 45.1754,
            "fmt": "raw"
           },
           {
@@ -22033,39 +22033,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10469,
+       "val": 1.10476,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.789063,
+       "val": 0.789111,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 217990,
+         "val": 219341,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 6310.48,
+         "val": 6532.04,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 5990.48,
+           "val": 6212.04,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 2163,
+             "val": 2243,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 2163,
+             "val": 2243,
              "fmt": "raw"
             },
             {
@@ -22934,7 +22934,7 @@
         },
         {
          "name": "Flat Base",
-         "val": 1442,
+         "val": 1437,
          "fmt": "raw",
          "children": [
           {
@@ -22964,7 +22964,7 @@
           },
           {
            "name": "Talent: Lucky Clover",
-           "val": 299,
+           "val": 294,
            "fmt": "raw"
           },
           {
@@ -23011,22 +23011,22 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 33.888,
+         "val": 34.096,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3244.4,
+           "val": 3265.2,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2454.02,
+             "val": 2475.86,
              "fmt": "raw"
             },
             {
              "name": "Farming Rank 19",
-             "val": 619.286,
+             "val": 618.237,
              "fmt": "raw",
              "children": [
               {
@@ -23041,13 +23041,13 @@
               },
               {
                "name": "Talent: Dank Ranks Bonus",
-               "val": 2.42857,
+               "val": 2.42446,
                "fmt": "x",
-               "note": "decayMulti(2,200,500)",
+               "note": "decayMulti(2,200,495)",
                "children": [
                 {
                  "name": "Effective Level",
-                 "val": 500,
+                 "val": 495,
                  "fmt": "raw"
                 },
                 {
@@ -23057,7 +23057,7 @@
                 },
                 {
                  "name": "Bonus Level",
-                 "val": 228,
+                 "val": 223,
                  "fmt": "+"
                 },
                 {
@@ -23282,9 +23282,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.789063,
+         "val": 0.789111,
          "fmt": "raw",
-         "note": "(217990-1000)/(217990+2500)*0.5+0.297"
+         "note": "(219341-1000)/(219341+2500)*0.5+0.297"
         }
        ]
       },
@@ -23306,47 +23306,47 @@
     }
    },
    "damage": {
-    "max": 3.90331e+25,
-    "min": 1.95214e+25,
+    "max": 3.88245e+25,
+    "min": 1.94171e+25,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 558147,
-    "pct_mult": 5148130,
+    "base": 553827,
+    "pct_mult": 5152750,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 3.90331e+25,
+     "val": 3.88245e+25,
      "children": [
       {
        "name": "Max Damage",
-       "val": 3.90331e+25,
+       "val": 3.88245e+25,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 1.95214e+25,
+       "val": 1.94171e+25,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 13584200000000,
+       "val": 13604800000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (WIS)",
-       "val": 6109400,
+       "val": 6048520,
        "fmt": "raw",
-       "note": "raw=846848"
+       "note": "raw=847217"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 5148130,
+       "val": 5152750,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 558147,
+       "val": 553827,
        "fmt": "raw"
       },
       {
@@ -23389,17 +23389,17 @@
    "map_name": "Trench Precipice",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1172.57,
+    "total_x": 1173.85,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1172.57,
+     "val": 1173.85,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6642.83,
+       "val": 6647.11,
        "fmt": "+",
        "children": [
         {
@@ -23589,12 +23589,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 479.791,
+         "val": 484.066,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 479.791,
+           "val": 484.066,
            "fmt": "raw",
            "children": [
             {
@@ -23616,12 +23616,12 @@
           },
           {
            "name": "GFood Multi",
-           "val": 104.513,
+           "val": 105.444,
            "fmt": "x",
            "children": [
             {
              "name": "Meal: Yumi Peachring",
-             "val": 7777.59,
+             "val": 7852.09,
              "fmt": "raw",
              "children": [
               {
@@ -23663,12 +23663,12 @@
               },
               {
                "name": "Cooking Mastery ×",
-               "val": 1.70588,
+               "val": 1.72222,
                "fmt": "x",
                "children": [
                 {
                  "name": "Mastery Lv",
-                 "val": 12,
+                 "val": 13,
                  "fmt": "raw"
                 }
                ]
@@ -24295,7 +24295,7 @@
            "name": "Not active vote",
            "val": 0,
            "fmt": "raw",
-           "note": "active=29"
+           "note": "active=23"
           }
          ]
         },
@@ -24356,12 +24356,12 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3073.69,
+       "val": 3080.24,
        "fmt": "+",
        "children": [
         {
          "name": "Combined Item Sources: DROP RATE",
-         "val": 1229.15,
+         "val": 1230.7,
          "fmt": "+",
          "children": [
           {
@@ -24870,7 +24870,7 @@
           },
           {
            "name": "Nametag Bonuses",
-           "val": 189.08,
+           "val": 190.637,
            "fmt": "+",
            "note": "nametag 2",
            "children": [
@@ -24928,8 +24928,8 @@
              ]
             },
             {
-             "name": "Tome Apprentice Nametag Level 4",
-             "val": 17.8965,
+             "name": "Tome Apprentice Nametag Level 5",
+             "val": 19.4527,
              "fmt": "+",
              "children": [
               {
@@ -24939,7 +24939,7 @@
               },
               {
                "name": "Tier",
-               "val": 2.3,
+               "val": 2.5,
                "fmt": "x"
               },
               {
@@ -25283,7 +25283,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 40737,
+           "val": 40786,
            "fmt": "raw"
           },
           {
@@ -25390,13 +25390,13 @@
         },
         {
          "name": "Dream: Faux Jewels",
-         "val": 125,
+         "val": 130,
          "fmt": "+",
          "note": "dream 10",
          "children": [
           {
            "name": "Dream Upgrade Level",
-           "val": 25,
+           "val": 26,
            "fmt": "raw"
           },
           {
@@ -25752,12 +25752,12 @@
              "children": [
               {
                "name": "Best Mage Lv",
-               "val": 1034,
+               "val": 1051,
                "fmt": "raw"
               },
               {
-               "name": "N = max(0, 1034 - 69)",
-               "val": 965,
+               "name": "N = max(0, 1051 - 69)",
+               "val": 982,
                "fmt": "raw"
               }
              ]
@@ -26014,9 +26014,9 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 99.2703,
+       "val": 99.3786,
        "fmt": "x",
-       "note": "(1.11 + 9716.5/100 + 1)"
+       "note": "(1.11 + 9727.4/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
@@ -26219,7 +26219,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.48787,
+         "val": 5.49042,
          "fmt": "+"
         },
         {
@@ -26427,12 +26427,12 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1034,
+                 "val": 1051,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1034 - 69)",
-                 "val": 965,
+                 "name": "N = max(0, 1051 - 69)",
+                 "val": 982,
                  "fmt": "raw"
                 }
                ]
@@ -26703,39 +26703,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10507,
+       "val": 1.10514,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.789335,
+       "val": 0.789388,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 225814,
+         "val": 227387,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 6310.48,
+         "val": 6532.04,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 5990.48,
+           "val": 6212.04,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 2163,
+             "val": 2243,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 2163,
+             "val": 2243,
              "fmt": "raw"
             },
             {
@@ -27722,17 +27722,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 30.541,
+         "val": 30.729,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 2899.7,
+           "val": 2918.5,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2110.17,
+             "val": 2128.98,
              "fmt": "raw"
             },
             {
@@ -27993,9 +27993,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.789335,
+         "val": 0.789388,
          "fmt": "raw",
-         "note": "(225814-1000)/(225814+2500)*0.5+0.297"
+         "note": "(227387-1000)/(227387+2500)*0.5+0.297"
         }
        ]
       },
@@ -28025,47 +28025,47 @@
     }
    },
    "damage": {
-    "max": 9.5827e+24,
-    "min": 7.38317e+24,
+    "max": 9.7479e+24,
+    "min": 7.51045e+24,
     "mastery_pct": 77.0469,
     "mastery_cap_pct": 80,
-    "base": 433688,
-    "pct_mult": 6930250,
+    "base": 435360,
+    "pct_mult": 6964980,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 9.5827e+24,
+     "val": 9.7479e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 9.5827e+24,
+       "val": 9.7479e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 7.38317e+24,
+       "val": 7.51045e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 3188320000000,
+       "val": 3214710000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 6930250,
+       "val": 6964980,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (AGI)",
-       "val": 1458090,
+       "val": 1467090,
        "fmt": "raw",
-       "note": "raw=703610"
+       "note": "raw=707952"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 433688,
+       "val": 435360,
        "fmt": "raw"
       },
       {
@@ -28104,21 +28104,21 @@
    "idx": 6,
    "name": "Autistotle",
    "class": "VOIDWALKER",
-   "map": 303,
-   "map_name": "Seaweed Street",
+   "map": 309,
+   "map_name": "Pinpoint Summit",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1157.27,
+    "total_x": 1158.55,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1157.27,
+     "val": 1158.55,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6636.36,
+       "val": 6640.63,
        "fmt": "+",
        "children": [
         {
@@ -28308,12 +28308,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 479.771,
+         "val": 484.046,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 479.771,
+           "val": 484.046,
            "fmt": "raw",
            "children": [
             {
@@ -28335,12 +28335,12 @@
           },
           {
            "name": "GFood Multi",
-           "val": 104.509,
+           "val": 105.44,
            "fmt": "x",
            "children": [
             {
              "name": "Meal: Yumi Peachring",
-             "val": 7777.59,
+             "val": 7852.09,
              "fmt": "raw",
              "children": [
               {
@@ -28382,12 +28382,12 @@
               },
               {
                "name": "Cooking Mastery ×",
-               "val": 1.70588,
+               "val": 1.72222,
                "fmt": "x",
                "children": [
                 {
                  "name": "Mastery Lv",
-                 "val": 12,
+                 "val": 13,
                  "fmt": "raw"
                 }
                ]
@@ -29002,7 +29002,7 @@
            "name": "Not active vote",
            "val": 0,
            "fmt": "raw",
-           "note": "active=29"
+           "note": "active=23"
           }
          ]
         },
@@ -29063,12 +29063,12 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2961.55,
+       "val": 2968.1,
        "fmt": "+",
        "children": [
         {
          "name": "Combined Item Sources: DROP RATE",
-         "val": 1097.4,
+         "val": 1098.95,
          "fmt": "+",
          "children": [
           {
@@ -29502,7 +29502,7 @@
           },
           {
            "name": "Nametag Bonuses",
-           "val": 189.08,
+           "val": 190.637,
            "fmt": "+",
            "note": "nametag 2",
            "children": [
@@ -29560,8 +29560,8 @@
              ]
             },
             {
-             "name": "Tome Apprentice Nametag Level 4",
-             "val": 17.8965,
+             "name": "Tome Apprentice Nametag Level 5",
+             "val": 19.4527,
              "fmt": "+",
              "children": [
               {
@@ -29571,7 +29571,7 @@
               },
               {
                "name": "Tier",
-               "val": 2.3,
+               "val": 2.5,
                "fmt": "x"
               },
               {
@@ -29953,7 +29953,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 40737,
+           "val": 40786,
            "fmt": "raw"
           },
           {
@@ -30060,13 +30060,13 @@
         },
         {
          "name": "Dream: Faux Jewels",
-         "val": 125,
+         "val": 130,
          "fmt": "+",
          "note": "dream 10",
          "children": [
           {
            "name": "Dream Upgrade Level",
-           "val": 25,
+           "val": 26,
            "fmt": "raw"
           },
           {
@@ -30313,12 +30313,12 @@
              "children": [
               {
                "name": "Best Mage Lv",
-               "val": 1034,
+               "val": 1051,
                "fmt": "raw"
               },
               {
-               "name": "N = max(0, 1034 - 69)",
-               "val": 965,
+               "name": "N = max(0, 1051 - 69)",
+               "val": 982,
                "fmt": "raw"
               }
              ]
@@ -30667,9 +30667,9 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 98.0882,
+       "val": 98.1965,
        "fmt": "x",
-       "note": "(1.11 + 9597.9/100 + 1)"
+       "note": "(1.11 + 9608.7/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
@@ -30872,7 +30872,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.48787,
+         "val": 5.49042,
          "fmt": "+"
         },
         {
@@ -31068,12 +31068,12 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1034,
+                 "val": 1051,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1034 - 69)",
-                 "val": 965,
+                 "name": "N = max(0, 1051 - 69)",
+                 "val": 982,
                  "fmt": "raw"
                 }
                ]
@@ -31339,39 +31339,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10915,
+       "val": 1.1092,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.792251,
+       "val": 0.792284,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 366019,
+         "val": 368569,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 6310.48,
+         "val": 6532.04,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 5990.48,
+           "val": 6212.04,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 2163,
+             "val": 2243,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 2163,
+             "val": 2243,
              "fmt": "raw"
             },
             {
@@ -32335,17 +32335,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 34.296,
+         "val": 34.518,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3281.2,
+           "val": 3303.4,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2494.85,
+             "val": 2517.08,
              "fmt": "raw"
             },
             {
@@ -32606,9 +32606,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.792251,
+         "val": 0.792284,
          "fmt": "raw",
-         "note": "(366019-1000)/(366019+2500)*0.5+0.297"
+         "note": "(368569-1000)/(368569+2500)*0.5+0.297"
         }
        ]
       },
@@ -32630,47 +32630,47 @@
     }
    },
    "damage": {
-    "max": 5.22219e+23,
-    "min": 2.61175e+23,
+    "max": 5.33291e+23,
+    "min": 2.66712e+23,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 118893,
-    "pct_mult": 3538420,
+    "base": 119361,
+    "pct_mult": 3557220,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 5.22219e+23,
+     "val": 5.33291e+23,
      "children": [
       {
        "name": "Max Damage",
-       "val": 5.22219e+23,
+       "val": 5.33291e+23,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 2.61175e+23,
+       "val": 2.66712e+23,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 1241330000000,
+       "val": 1256000000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 3538420,
+       "val": 3557220,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (LUK)",
-       "val": 1033050,
+       "val": 1041540,
        "fmt": "raw",
-       "note": "raw=366019"
+       "note": "raw=368569"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 118893,
+       "val": 119361,
        "fmt": "raw"
       },
       {
@@ -32713,17 +32713,17 @@
    "map_name": "Trench Precipice",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1155.06,
+    "total_x": 1156.34,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1155.06,
+     "val": 1156.34,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6652.24,
+       "val": 6656.52,
        "fmt": "+",
        "children": [
         {
@@ -32913,12 +32913,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 489.203,
+         "val": 493.478,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 489.203,
+           "val": 493.478,
            "fmt": "raw",
            "children": [
             {
@@ -32940,12 +32940,12 @@
           },
           {
            "name": "GFood Multi",
-           "val": 106.564,
+           "val": 107.495,
            "fmt": "x",
            "children": [
             {
              "name": "Meal: Yumi Peachring",
-             "val": 7777.59,
+             "val": 7852.09,
              "fmt": "raw",
              "children": [
               {
@@ -32987,12 +32987,12 @@
               },
               {
                "name": "Cooking Mastery ×",
-               "val": 1.70588,
+               "val": 1.72222,
                "fmt": "x",
                "children": [
                 {
                  "name": "Mastery Lv",
-                 "val": 12,
+                 "val": 13,
                  "fmt": "raw"
                 }
                ]
@@ -33656,7 +33656,7 @@
            "name": "Not active vote",
            "val": 0,
            "fmt": "raw",
-           "note": "active=29"
+           "note": "active=23"
           }
          ]
         },
@@ -33717,12 +33717,12 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2912.64,
+       "val": 2919.2,
        "fmt": "+",
        "children": [
         {
          "name": "Combined Item Sources: DROP RATE",
-         "val": 1102.4,
+         "val": 1103.95,
          "fmt": "+",
          "children": [
           {
@@ -34156,7 +34156,7 @@
           },
           {
            "name": "Nametag Bonuses",
-           "val": 189.08,
+           "val": 190.637,
            "fmt": "+",
            "note": "nametag 2",
            "children": [
@@ -34214,8 +34214,8 @@
              ]
             },
             {
-             "name": "Tome Apprentice Nametag Level 4",
-             "val": 17.8965,
+             "name": "Tome Apprentice Nametag Level 5",
+             "val": 19.4527,
              "fmt": "+",
              "children": [
               {
@@ -34225,7 +34225,7 @@
               },
               {
                "name": "Tier",
-               "val": 2.3,
+               "val": 2.5,
                "fmt": "x"
               },
               {
@@ -34607,7 +34607,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 40737,
+           "val": 40786,
            "fmt": "raw"
           },
           {
@@ -34714,13 +34714,13 @@
         },
         {
          "name": "Dream: Faux Jewels",
-         "val": 125,
+         "val": 130,
          "fmt": "+",
          "note": "dream 10",
          "children": [
           {
            "name": "Dream Upgrade Level",
-           "val": 25,
+           "val": 26,
            "fmt": "raw"
           },
           {
@@ -35253,9 +35253,9 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 97.754,
+       "val": 97.8624,
        "fmt": "x",
-       "note": "(1.11 + 9564.9/100 + 1)"
+       "note": "(1.11 + 9575.7/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
@@ -35458,7 +35458,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.48787,
+         "val": 5.49042,
          "fmt": "+"
         },
         {
@@ -35666,12 +35666,12 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1034,
+                 "val": 1051,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1034 - 69)",
-                 "val": 965,
+                 "name": "N = max(0, 1051 - 69)",
+                 "val": 982,
                  "fmt": "raw"
                 }
                ]
@@ -35942,39 +35942,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10521,
+       "val": 1.10529,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.789438,
+       "val": 0.789491,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 228920,
+         "val": 230550,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 6310.48,
+         "val": 6532.04,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 5990.48,
+           "val": 6212.04,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 2163,
+             "val": 2243,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 2163,
+             "val": 2243,
              "fmt": "raw"
             },
             {
@@ -36914,17 +36914,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 34.135,
+         "val": 34.351,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3269.1,
+           "val": 3290.7,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2479.53,
+             "val": 2501.2,
              "fmt": "raw"
             },
             {
@@ -37185,9 +37185,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.789438,
+         "val": 0.789491,
          "fmt": "raw",
-         "note": "(228920-1000)/(228920+2500)*0.5+0.297"
+         "note": "(230550-1000)/(230550+2500)*0.5+0.297"
         }
        ]
       },
@@ -37209,47 +37209,47 @@
     }
    },
    "damage": {
-    "max": 9.17215e+24,
-    "min": 6.0527e+24,
+    "max": 9.43597e+24,
+    "min": 6.2268e+24,
     "mastery_pct": 65.99,
     "mastery_cap_pct": 80,
-    "base": 552915,
-    "pct_mult": 4748640,
+    "base": 555072,
+    "pct_mult": 4779190,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 9.17215e+24,
+     "val": 9.43597e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 9.17215e+24,
+       "val": 9.43597e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 6.0527e+24,
+       "val": 6.2268e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 3493360000000,
+       "val": 3556990000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 4748640,
+       "val": 4779190,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 3071450,
+       "val": 3102020,
        "fmt": "raw",
-       "note": "raw=763166"
+       "note": "raw=768790"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 552915,
+       "val": 555072,
        "fmt": "raw"
       },
       {
@@ -37292,17 +37292,17 @@
    "map_name": "Trench Precipice",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1153.97,
+    "total_x": 1155.87,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1153.97,
+     "val": 1155.87,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6642.83,
+       "val": 6648.79,
        "fmt": "+",
        "children": [
         {
@@ -37325,7 +37325,7 @@
         },
         {
          "name": "Farming: Rank 9",
-         "val": 1236.9,
+         "val": 1238.57,
          "fmt": "+",
          "note": "farm rank9",
          "children": [
@@ -37341,13 +37341,13 @@
           },
           {
            "name": "Talent: Dank Ranks Bonus",
-           "val": 2.42529,
+           "val": 2.42857,
            "fmt": "x",
-           "note": "decayMulti(2,200,496)",
+           "note": "decayMulti(2,200,500)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 496,
+             "val": 500,
              "fmt": "raw"
             },
             {
@@ -37357,7 +37357,7 @@
             },
             {
              "name": "Bonus Level",
-             "val": 224,
+             "val": 228,
              "fmt": "+"
             },
             {
@@ -37492,12 +37492,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 479.791,
+         "val": 484.071,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 479.791,
+           "val": 484.071,
            "fmt": "raw",
            "children": [
             {
@@ -37519,12 +37519,12 @@
           },
           {
            "name": "GFood Multi",
-           "val": 104.513,
+           "val": 105.446,
            "fmt": "x",
            "children": [
             {
              "name": "Meal: Yumi Peachring",
-             "val": 7777.59,
+             "val": 7852.09,
              "fmt": "raw",
              "children": [
               {
@@ -37566,12 +37566,12 @@
               },
               {
                "name": "Cooking Mastery ×",
-               "val": 1.70588,
+               "val": 1.72222,
                "fmt": "x",
                "children": [
                 {
                  "name": "Mastery Lv",
-                 "val": 12,
+                 "val": 13,
                  "fmt": "raw"
                 }
                ]
@@ -37632,7 +37632,7 @@
             },
             {
              "name": "Talent: Apocalypse Wow × Maps",
-             "val": 34.8943,
+             "val": 34.985,
              "fmt": "raw",
              "children": [
               {
@@ -37649,13 +37649,13 @@
               },
               {
                "name": "Talent: Apocalypse Wow",
-               "val": 1.39577,
+               "val": 1.3994,
                "fmt": "raw",
-               "note": "decayMulti(2,200,462)",
+               "note": "decayMulti(2,200,466)",
                "children": [
                 {
                  "name": "Effective Lv",
-                 "val": 462,
+                 "val": 466,
                  "fmt": "raw"
                 },
                 {
@@ -37665,7 +37665,7 @@
                 },
                 {
                  "name": "Bonus Lv",
-                 "val": 123,
+                 "val": 127,
                  "fmt": "+"
                 },
                 {
@@ -37748,12 +37748,12 @@
               },
               {
                "name": "Talent: The Family Guy ×",
-               "val": 1.27616,
+               "val": 1.27768,
                "fmt": "x",
                "children": [
                 {
                  "name": "Talent Value",
-                 "val": 27.6161,
+                 "val": 27.7676,
                  "fmt": "raw"
                 }
                ]
@@ -38198,7 +38198,7 @@
            "name": "Not active vote",
            "val": 0,
            "fmt": "raw",
-           "note": "active=29"
+           "note": "active=23"
           }
          ]
         },
@@ -38259,12 +38259,12 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2912.64,
+       "val": 2919.2,
        "fmt": "+",
        "children": [
         {
          "name": "Combined Item Sources: DROP RATE",
-         "val": 1102.4,
+         "val": 1103.95,
          "fmt": "+",
          "children": [
           {
@@ -38698,7 +38698,7 @@
           },
           {
            "name": "Nametag Bonuses",
-           "val": 189.08,
+           "val": 190.637,
            "fmt": "+",
            "note": "nametag 2",
            "children": [
@@ -38756,8 +38756,8 @@
              ]
             },
             {
-             "name": "Tome Apprentice Nametag Level 4",
-             "val": 17.8965,
+             "name": "Tome Apprentice Nametag Level 5",
+             "val": 19.4527,
              "fmt": "+",
              "children": [
               {
@@ -38767,7 +38767,7 @@
               },
               {
                "name": "Tier",
-               "val": 2.3,
+               "val": 2.5,
                "fmt": "x"
               },
               {
@@ -39149,7 +39149,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 40737,
+           "val": 40786,
            "fmt": "raw"
           },
           {
@@ -39256,13 +39256,13 @@
         },
         {
          "name": "Dream: Faux Jewels",
-         "val": 125,
+         "val": 130,
          "fmt": "+",
          "note": "dream 10",
          "children": [
           {
            "name": "Dream Upgrade Level",
-           "val": 25,
+           "val": 26,
            "fmt": "raw"
           },
           {
@@ -39795,13 +39795,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 97.6599,
+       "val": 97.7851,
        "fmt": "x",
-       "note": "(1.11 + 9555.5/100 + 1)"
+       "note": "(1.11 + 9568.0/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 11.8162,
+       "val": 11.8205,
        "fmt": "x",
        "children": [
         {
@@ -40000,7 +40000,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.48787,
+         "val": 5.49042,
          "fmt": "+"
         },
         {
@@ -40122,7 +40122,7 @@
         },
         {
          "name": "Talent: Archlord Of The Pirates",
-         "val": 1.19785,
+         "val": 1.19829,
          "fmt": "x",
          "children": [
           {
@@ -40132,18 +40132,18 @@
           },
           {
            "name": "Talent Value",
-           "val": 4.49246,
+           "val": 4.5025,
            "fmt": "raw",
-           "note": "decay(6,150,447)",
+           "note": "decay(6,150,451)",
            "children": [
             {
              "name": "Effective Level",
-             "val": 447,
+             "val": 451,
              "fmt": "raw"
             },
             {
              "name": "Bonus Levels",
-             "val": 224,
+             "val": 228,
              "fmt": "+",
              "children": [
               {
@@ -40180,6 +40180,23 @@
                "fmt": "raw"
               },
               {
+               "name": "Family Bonus 68 (Mage)",
+               "val": 18,
+               "fmt": "raw",
+               "children": [
+                {
+                 "name": "Best Mage Lv",
+                 "val": 1051,
+                 "fmt": "raw"
+                },
+                {
+                 "name": "N = max(0, 1051 - 69)",
+                 "val": 982,
+                 "fmt": "raw"
+                }
+               ]
+              },
+              {
                "name": "Divinity Minor 2 (Arctis)",
                "val": 18,
                "fmt": "raw"
@@ -40197,23 +40214,6 @@
                 {
                  "name": "1 + floor(297/20)",
                  "val": 15,
-                 "fmt": "raw"
-                }
-               ]
-              },
-              {
-               "name": "Family Bonus 68 (Mage)",
-               "val": 14,
-               "fmt": "raw",
-               "children": [
-                {
-                 "name": "Best Mage Lv",
-                 "val": 1034,
-                 "fmt": "raw"
-                },
-                {
-                 "name": "N = max(0, 1034 - 69)",
-                 "val": 965,
                  "fmt": "raw"
                 }
                ]
@@ -40395,7 +40395,7 @@
          "children": [
           {
            "name": "Cap",
-           "val": 45.2355,
+           "val": 45.4744,
            "fmt": "raw"
           },
           {
@@ -40484,39 +40484,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10519,
+       "val": 1.10527,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.78942,
+       "val": 0.789481,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 228376,
+         "val": 230231,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 6310.48,
+         "val": 6532.04,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 5990.48,
+           "val": 6212.04,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 2163,
+             "val": 2243,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 2163,
+             "val": 2243,
              "fmt": "raw"
             },
             {
@@ -41385,7 +41385,7 @@
         },
         {
          "name": "Flat Base",
-         "val": 1492,
+         "val": 1496,
          "fmt": "raw",
          "children": [
           {
@@ -41415,7 +41415,7 @@
           },
           {
            "name": "Talent: Lucky Clover",
-           "val": 349,
+           "val": 353,
            "fmt": "raw"
           },
           {
@@ -41462,22 +41462,22 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 33.989,
+         "val": 34.218,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3254.5,
+           "val": 3277.4,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2465,
+             "val": 2486.99,
              "fmt": "raw"
             },
             {
              "name": "Farming Rank 19",
-             "val": 618.448,
+             "val": 619.286,
              "fmt": "raw",
              "children": [
               {
@@ -41492,13 +41492,13 @@
               },
               {
                "name": "Talent: Dank Ranks Bonus",
-               "val": 2.42529,
+               "val": 2.42857,
                "fmt": "x",
-               "note": "decayMulti(2,200,496)",
+               "note": "decayMulti(2,200,500)",
                "children": [
                 {
                  "name": "Effective Level",
-                 "val": 496,
+                 "val": 500,
                  "fmt": "raw"
                 },
                 {
@@ -41508,7 +41508,7 @@
                 },
                 {
                  "name": "Bonus Level",
-                 "val": 224,
+                 "val": 228,
                  "fmt": "+"
                 },
                 {
@@ -41733,9 +41733,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.78942,
+         "val": 0.789481,
          "fmt": "raw",
-         "note": "(228376-1000)/(228376+2500)*0.5+0.297"
+         "note": "(230231-1000)/(230231+2500)*0.5+0.297"
         }
        ]
       },
@@ -41757,47 +41757,47 @@
     }
    },
    "damage": {
-    "max": 8.00512e+24,
-    "min": 4.00356e+24,
+    "max": 8.30531e+24,
+    "min": 4.15369e+24,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 491066,
-    "pct_mult": 5008090,
+    "base": 498069,
+    "pct_mult": 5060550,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 8.00512e+24,
+     "val": 8.30531e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 8.00512e+24,
+       "val": 8.30531e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 4.00356e+24,
+       "val": 4.15369e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 3255040000000,
-       "fmt": "x",
-       "note": "after softcaps"
-      },
-      {
-       "name": "Percentage Damage Multiplier",
-       "val": 5008090,
+       "val": 3295100000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (WIS)",
-       "val": 4968960,
+       "val": 5099700,
        "fmt": "raw",
-       "note": "raw=717096"
+       "note": "raw=729645"
+      },
+      {
+       "name": "Percentage Damage Multiplier",
+       "val": 5060550,
+       "fmt": "x",
+       "note": "after softcaps"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 491066,
+       "val": 498069,
        "fmt": "raw"
       },
       {
@@ -41840,17 +41840,17 @@
    "map_name": "Trench Precipice",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1155.23,
+    "total_x": 1156.51,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1155.23,
+     "val": 1156.51,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6652.78,
+       "val": 6657.06,
        "fmt": "+",
        "children": [
         {
@@ -42040,12 +42040,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 489.323,
+         "val": 493.598,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 489.323,
+           "val": 493.598,
            "fmt": "raw",
            "children": [
             {
@@ -42067,12 +42067,12 @@
           },
           {
            "name": "GFood Multi",
-           "val": 106.59,
+           "val": 107.521,
            "fmt": "x",
            "children": [
             {
              "name": "Meal: Yumi Peachring",
-             "val": 7777.59,
+             "val": 7852.09,
              "fmt": "raw",
              "children": [
               {
@@ -42114,12 +42114,12 @@
               },
               {
                "name": "Cooking Mastery ×",
-               "val": 1.70588,
+               "val": 1.72222,
                "fmt": "x",
                "children": [
                 {
                  "name": "Mastery Lv",
-                 "val": 12,
+                 "val": 13,
                  "fmt": "raw"
                 }
                ]
@@ -42783,7 +42783,7 @@
            "name": "Not active vote",
            "val": 0,
            "fmt": "raw",
-           "note": "active=29"
+           "note": "active=23"
           }
          ]
         },
@@ -42844,12 +42844,12 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2912.64,
+       "val": 2919.2,
        "fmt": "+",
        "children": [
         {
          "name": "Combined Item Sources: DROP RATE",
-         "val": 1102.4,
+         "val": 1103.95,
          "fmt": "+",
          "children": [
           {
@@ -43283,7 +43283,7 @@
           },
           {
            "name": "Nametag Bonuses",
-           "val": 189.08,
+           "val": 190.637,
            "fmt": "+",
            "note": "nametag 2",
            "children": [
@@ -43341,8 +43341,8 @@
              ]
             },
             {
-             "name": "Tome Apprentice Nametag Level 4",
-             "val": 17.8965,
+             "name": "Tome Apprentice Nametag Level 5",
+             "val": 19.4527,
              "fmt": "+",
              "children": [
               {
@@ -43352,7 +43352,7 @@
               },
               {
                "name": "Tier",
-               "val": 2.3,
+               "val": 2.5,
                "fmt": "x"
               },
               {
@@ -43734,7 +43734,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 40737,
+           "val": 40786,
            "fmt": "raw"
           },
           {
@@ -43841,13 +43841,13 @@
         },
         {
          "name": "Dream: Faux Jewels",
-         "val": 125,
+         "val": 130,
          "fmt": "+",
          "note": "dream 10",
          "children": [
           {
            "name": "Dream Upgrade Level",
-           "val": 25,
+           "val": 26,
            "fmt": "raw"
           },
           {
@@ -44380,9 +44380,9 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 97.7597,
+       "val": 97.8681,
        "fmt": "x",
-       "note": "(1.11 + 9565.4/100 + 1)"
+       "note": "(1.11 + 9576.3/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
@@ -44585,7 +44585,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.48787,
+         "val": 5.49042,
          "fmt": "+"
         },
         {
@@ -44793,12 +44793,12 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1034,
+                 "val": 1051,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1034 - 69)",
-                 "val": 965,
+                 "name": "N = max(0, 1051 - 69)",
+                 "val": 982,
                  "fmt": "raw"
                 }
                ]
@@ -45069,39 +45069,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10545,
+       "val": 1.10552,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.789606,
+       "val": 0.789658,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 234175,
+         "val": 235849,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 6310.48,
+         "val": 6532.04,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 5990.48,
+           "val": 6212.04,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 2163,
+             "val": 2243,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 2163,
+             "val": 2243,
              "fmt": "raw"
             },
             {
@@ -46041,17 +46041,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 34.356,
+         "val": 34.575,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3287.2,
+           "val": 3309.1,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 2497.49,
+             "val": 2519.31,
              "fmt": "raw"
             },
             {
@@ -46312,9 +46312,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.789606,
+         "val": 0.789658,
          "fmt": "raw",
-         "note": "(234175-1000)/(234175+2500)*0.5+0.297"
+         "note": "(235849-1000)/(235849+2500)*0.5+0.297"
         }
        ]
       },
@@ -46336,47 +46336,47 @@
     }
    },
    "damage": {
-    "max": 6.80999e+24,
-    "min": 3.40585e+24,
+    "max": 6.90903e+24,
+    "min": 3.45538e+24,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 434453,
-    "pct_mult": 4713700,
+    "base": 436254,
+    "pct_mult": 4742020,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 6.80999e+24,
+     "val": 6.90903e+24,
      "children": [
       {
        "name": "Max Damage",
-       "val": 6.80999e+24,
+       "val": 6.90903e+24,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 3.40585e+24,
+       "val": 3.45538e+24,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 3325380000000,
+       "val": 3339750000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 4713700,
+       "val": 4742020,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 3416010,
+       "val": 3449550,
        "fmt": "raw",
-       "note": "raw=824204"
+       "note": "raw=830230"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 434453,
+       "val": 436254,
        "fmt": "raw"
       },
       {
@@ -46419,17 +46419,17 @@
    "map_name": "YumYum Islands",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1202.58,
+    "total_x": 1203.85,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1202.58,
+     "val": 1203.85,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 6635.25,
+       "val": 6639.52,
        "fmt": "+",
        "children": [
         {
@@ -46619,12 +46619,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 481.774,
+         "val": 486.049,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 481.774,
+           "val": 486.049,
            "fmt": "raw",
            "children": [
             {
@@ -46646,12 +46646,12 @@
           },
           {
            "name": "GFood Multi",
-           "val": 104.945,
+           "val": 105.876,
            "fmt": "x",
            "children": [
             {
              "name": "Meal: Yumi Peachring",
-             "val": 7777.59,
+             "val": 7852.09,
              "fmt": "raw",
              "children": [
               {
@@ -46693,12 +46693,12 @@
               },
               {
                "name": "Cooking Mastery ×",
-               "val": 1.70588,
+               "val": 1.72222,
                "fmt": "x",
                "children": [
                 {
                  "name": "Mastery Lv",
-                 "val": 12,
+                 "val": 13,
                  "fmt": "raw"
                 }
                ]
@@ -47313,7 +47313,7 @@
            "name": "Not active vote",
            "val": 0,
            "fmt": "raw",
-           "note": "active=29"
+           "note": "active=23"
           }
          ]
         },
@@ -47374,12 +47374,12 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3363.58,
+       "val": 3370.14,
        "fmt": "+",
        "children": [
         {
          "name": "Combined Item Sources: DROP RATE",
-         "val": 982.395,
+         "val": 983.951,
          "fmt": "+",
          "children": [
           {
@@ -47813,7 +47813,7 @@
           },
           {
            "name": "Nametag Bonuses",
-           "val": 189.08,
+           "val": 190.637,
            "fmt": "+",
            "note": "nametag 2",
            "children": [
@@ -47871,8 +47871,8 @@
              ]
             },
             {
-             "name": "Tome Apprentice Nametag Level 4",
-             "val": 17.8965,
+             "name": "Tome Apprentice Nametag Level 5",
+             "val": 19.4527,
              "fmt": "+",
              "children": [
               {
@@ -47882,7 +47882,7 @@
               },
               {
                "name": "Tier",
-               "val": 2.3,
+               "val": 2.5,
                "fmt": "x"
               },
               {
@@ -48369,7 +48369,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 770,
+             "val": 771,
              "fmt": "raw"
             },
             {
@@ -48490,7 +48490,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 40737,
+           "val": 40786,
            "fmt": "raw"
           },
           {
@@ -48597,13 +48597,13 @@
         },
         {
          "name": "Dream: Faux Jewels",
-         "val": 125,
+         "val": 130,
          "fmt": "+",
          "note": "dream 10",
          "children": [
           {
            "name": "Dream Upgrade Level",
-           "val": 25,
+           "val": 26,
            "fmt": "raw"
           },
           {
@@ -49133,9 +49133,9 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 102.089,
+       "val": 102.197,
        "fmt": "x",
-       "note": "(1.10 + 9998.8/100 + 1)"
+       "note": "(1.10 + 10009.7/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
@@ -49338,7 +49338,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.48787,
+         "val": 5.49042,
          "fmt": "+"
         },
         {
@@ -49529,12 +49529,12 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1034,
+                 "val": 1051,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1034 - 69)",
-                 "val": 965,
+                 "name": "N = max(0, 1051 - 69)",
+                 "val": 982,
                  "fmt": "raw"
                 }
                ]
@@ -49805,39 +49805,39 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.10037,
+       "val": 1.10046,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.785979,
+       "val": 0.786044,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 156283,
+         "val": 157237,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 6310.48,
+         "val": 6532.04,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 5990.48,
+           "val": 6212.04,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
             {
              "name": "Level",
-             "val": 2163,
+             "val": 2243,
              "fmt": "raw"
             },
             {
              "name": "Base",
-             "val": 2163,
+             "val": 2243,
              "fmt": "raw"
             },
             {
@@ -50795,17 +50795,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 21.6771,
+         "val": 21.7831,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 1982.3,
+           "val": 1992.9,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 1197.55,
+             "val": 1208.17,
              "fmt": "raw"
             },
             {
@@ -51066,9 +51066,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.785979,
+         "val": 0.786044,
          "fmt": "raw",
-         "note": "(156283-1000)/(156283+2500)*0.5+0.297"
+         "note": "(157237-1000)/(157237+2500)*0.5+0.297"
         }
        ]
       },
@@ -51090,47 +51090,47 @@
     }
    },
    "damage": {
-    "max": 2.9377e+23,
-    "min": 1.46922e+23,
+    "max": 2.9764e+23,
+    "min": 1.48857e+23,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 98302.6,
-    "pct_mult": 2674160,
+    "base": 98649.2,
+    "pct_mult": 2686790,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 2.9377e+23,
+     "val": 2.9764e+23,
      "children": [
       {
        "name": "Max Damage",
-       "val": 2.9377e+23,
+       "val": 2.9764e+23,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 1.46922e+23,
+       "val": 1.48857e+23,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 1117520000000,
+       "val": 1122960000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 2674160,
+       "val": 2686790,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (LUK)",
-       "val": 282936,
+       "val": 285211,
        "fmt": "raw",
-       "note": "raw=156283"
+       "note": "raw=157237"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 98302.6,
+       "val": 98649.2,
        "fmt": "raw"
       },
       {
