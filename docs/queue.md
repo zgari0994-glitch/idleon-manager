@@ -3,13 +3,22 @@
 Part of the plan of record: PLAN.md (Project doc, top level of the old Idleon project) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
+Thread 276, 2026-12-22 (A: Zack "Continue T275, batch 4. Build it, no plan needed"). Save 20261222T1325, no new pull. Runs green at start.
+- Batch 4 live: Cooking, Meals, Research, Breeding, Death Note, Farming, Gaming, Cogs, Lab (model/batch4_review.py, brain/review.yaml). Guides written on those pages (lab = lab_jewels). Cooking, Breeding, Farming, Death Note added to brain/targets.yaml (no main_goal text). review.py: `replaces_src: any` = the decision covers every raw line of its system. build_library.py maps meals, cog_board and lab pages to their tag names.
+- FOUND: all 26 shiny fence slots sat on Green Mushroom, already at the level 20 cap, on every save since Dec 18. 64 pets are under 14.
+- FOUND: the old Gaming line suggested Black Stars on sprout speed and bits, which Pulse says to avoid (no refunds). Gone.
+- FOUND: "put today's ribbons on Peachring 19 -> 20" was about 38 days away, not a daily step.
+- WAITING ON ZACK (can't be undone): (1) bean trade, 5.51B beans, Evolution GMO 216 -> 256, about 5 new crops, costs every crop stack; (2) giving 91.9K ladles to the Blue Jellyfish. Numbers: farming.md, cooking.md.
+- Not checked in game: moving mastery points back out, Zemo's Pufferblob kill rate, Glunko's map.
+- NOT DONE: paid tag merge. Chat not linked to the PC and no zip attached. Files: C:\Users\CLK-Work\My Drive\IdleOn tag run\out\<video_id>.csv. When linked: read each csv, keep only claims our tags/<video_id>.csv for that video lacks, run them through tools/write_tags.py rules, push.
+- NEXT TODO: batch 5, the systems still marked "not reviewed yet" (list them from plans/brain.json: actions with no `reviewed`), by creator weight: Traps, Refinery, Royal Guardian, Library, Prisma, Emperor, Killroy, Coral Kid, Menagerie, Jelly, then the rest. Publish after the batch. When Lunarite hits rank 5, a Royal Guardian parks on No Escape lore (Spelunking verdict).
+
 Thread 275, 2026-12-22 (A: Zack "Continue T274, batch 3. Build it, no plan needed"). Save 20261222T1325, no new pull. Runs green at start.
 - Batch 3 live: Royal Armory, Spelunking, Compass, Grimoire, Worship (model/batch3_review.py, brain/review.yaml). Spelunking added to brain/targets.yaml (ranks #4, no main_goal text). Guides written: royal_armory, spelunk, compass, grimoire, worship, caverns (The Hole), summoning. build_library.py maps spelunk/caverns to their tag names.
 - FOUND: Daily Shopping Spree = first 32 masterclass buys a day 80% off, ONE pool for armory + Grimoire + Compass + Tesseract. The save shows the discounted price while any are left, so walks past 32 were 5x too cheap. FIXED in batch 2's Tesseract (use batch3_review.pool(D)). Toolbox's own plan rows already use full price.
 - FOUND: depth power is linear in Toolbox (2 + depths/100), not 1.02x compounding like the in-game text.
 - Not checked in game: the Bizarrio dive (sim), whether a dive resets Overstim, Naut's altar rate from batch 2.
-- NOT DONE: paid tag merge. Chat not linked to the PC and no zip attached. Files: C:\Users\CLK-Work\My Drive\IdleOn tag run\out\<video_id>.csv. When linked: read each csv, keep only claims our tags/<video_id>.csv for that video lacks, run them through tools/write_tags.py rules, push.
-- NEXT TODO: batch 4, the systems still marked "not reviewed yet" on the cards, by creator weight: Cooking + Meals, Research, Breeding, Death Note, Farming, Gaming, Cogs, Lab, then the rest. Publish after each batch. When Lunarite hits rank 5, a Royal Guardian parks on No Escape lore (Spelunking verdict).
+- Paid tag merge and batch 4: see Thread 276.
 
 Thread 274, 2026-12-22 (A: Zack "Continue T273, batch 2. Build it, no plan needed"). Save 20261222T1325, no new pull.
 - Batch 2 live: Sneaking, Divinity (God Rank), Greenstacks, Tesseract (model/batch2_review.py, brain/review.yaml). Guides written on all four pages. review.py: new `also_drops` = other systems' lines a decision covers.

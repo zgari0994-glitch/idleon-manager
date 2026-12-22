@@ -29,6 +29,8 @@ def readers(D):
             'god_rank': lambda: A('divinity.godRank'), 'glimbo': lambda: A('minehead.glimboTotalTrades'), 'greenstacks': lambda: A('looty.greenStackedCount'),
             'tesseract': lambda: A('tesseract.totalUpgradeLevels'), 'grimoire': lambda: A('grimoire.totalUpgradeLevels'),
             'no_escape': lambda: A('spelunking.chapters')[3][3]['level'], 'lore_pow': lambda: A('spelunking.chapters')[1][2]['progression'] or 0, 'lore_amber': lambda: A('spelunking.chapters')[1][3]['progression'] or 0,
+            'cook_mastery': lambda: json.load(open(ROOT / 'results' / 'corgan' / 'cooking.json'))['mastery']['masteryLevel'], 'crops': lambda: A('farming.cropsFound'),
+            'shiny_avg': lambda: avg([min(14, p['shinyLevel']) for w in A('breeding.pets') for p in w]), 'glunko': lambda: next(x['kills'] for x in json.load(open(ROOT / 'results' / 'corgan' / 'deathnote.json'))['minibosses'] if x['raw'] == 'slimeB'),
             'td_waves': lambda: avg([t['maxWave'] for t in A('totems')])}
 
 

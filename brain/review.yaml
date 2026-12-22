@@ -365,3 +365,194 @@ decisions:
         needs: push
         text: "run the tower defense at {map} on {who} with the optimizer's layout, and let the mobs kill the totem at the end instead of forfeiting"
         why: "the sim reaches wave {sim:.0f}, your record is {rec}"
+  - system: Cooking
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch4_review:cooking
+    replaces_src: any
+    verdict: >-
+      Mastery EXP first. Pulse says push mastery to 15, and the free point pays most in Sweet. Meals past 111 are a cost wall, so No Meal Left Behind keeps carrying the last six. Giving the ladles to the Blue Jellyfish can't be undone, so that waits on Zack.
+    ends: "mastery reached 15"
+    until_changes: {open: true}
+    cites: ["ofuB4YV8gkM 00:07:45", "hM-HC11gshI 00:07:43", "QoNVVZXJwcg 00:11:39"]
+    lines:
+      - who: Global
+        needs: pt
+        text: "put your free cooking mastery point in {to}"
+        why: "{cur:,.0f} to {new:,.0f} mastery EXP an hour, so the next rank takes about {h1:.0f} hours instead of {h0:.0f}. Pulse wants rank 15 and you're at {rank}"
+      - who: Global
+        needs: full
+        text: "if the game lets you take mastery points back out, set it to {full}"
+        why: "about {best:,.0f} an hour, next rank in {h2:.0f} hours. Not checked in game whether points can be moved"
+      - who: Global
+        needs: peach_on
+        text: "keep putting the daily meal points into Yumi Peachring until it's 15"
+        why: "it's at {peach}. Pulse says 15, not spread around"
+  - system: Meals
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch4_review:meals
+    replaces_src: any
+    verdict: >-
+      Peachring stays the target (Pulse, Griffy), but the shelf is weeks short of the next rank, so 'put today's ribbons on it' was not a real step. One mid ribbon goes to Woahtermelon, which Pulse calls underinvested, for a few days' delay.
+    ends: "Peachring ribbon reached 25"
+    until_changes: {open: true}
+    cites: ["MJnPHGUgues -", "r43UqKC2axI 00:08:47", "yxgmoZQ59mY 00:57:47", "C2oiRVIpmq8 00:16:30"]
+    lines:
+      - who: Global
+        needs: ready
+        text: "merge the ribbon shelf and put the result on Yumi Peachring ({peach} to {next})"
+        why: "the shelf adds up to enough now. Pulse wants 20 to 25"
+      - who: Global
+        needs: use
+        text: "put your rank {use} ribbon on Woahtermelon (it's {wm})"
+        why: "Pulse wants the Spelunking meals at 15 or better. It delays Peachring by about {delay:.0f} days. Which ribbon to give up is my read"
+      - who: Global
+        needs: far
+        text: "merge the rest of the ribbon shelf and hold it for Yumi Peachring"
+        why: "rank {next} is about {days:.0f} days away at what the shelf gained this week"
+  - system: Research
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch4_review:research
+    replaces_src: any
+    verdict: >-
+      The layout move clears the 5% bar by a lot, so do it. Rolls daily, because each observation found is more research EXP. The next grid point goes to the Ore Muncher square while people are parked on Lunarite.
+    ends: "never on its own: the layout is recomputed every day"
+    until_changes: {open: true}
+    cites: ["DdftnHkzXko -", "oRTdKQdYJv0 00:13:15"]
+    lines:
+      - who: Totle
+        needs: n
+        text: "use the optimizer's Research layout ({n} moves, list on the Research page)"
+        why: "+{gain:.0f}% research EXP an hour, next level in about {up} hours"
+      - who: Totle
+        needs: rolls
+        text: "use your {rolls} observation rolls"
+        why: "{found} found, {left} to go. Every one found adds 7% research EXP"
+      - who: Totle
+        needs: pt_now
+        text: "put a grid point in Oresome Munchers"
+        why: "more rank EXP for every Ore Muncher (Pulse)"
+      - who: Totle
+        needs: pt_next
+        text: "when you hit Research {lv1}, put the point in Oresome Munchers"
+        why: "more rank EXP for every Ore Muncher (Pulse), and that's where five characters are parked. Picking it over Menagerie missions is my read"
+  - system: Breeding
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch4_review:breeding
+    replaces_src: any
+    verdict: >-
+      The whole shiny fence sits on a pet that's already at the cap. That comes before everything else here. Pulse's order after that: faster shinies, meal shinies, the rest. Will309's number is 14 on all of them.
+    ends: "every shiny pet is level 14"
+    until_changes: {open: true}
+    cites: ["DiimMepKdIs 00:20:01", "_wJJ9siUFLk 00:02:32", "ZbaPEpGKh7I -"]
+    lines:
+      - who: Tacular
+        needs: stuck
+        text: "hatch your {eggs} eggs into {first} and swap them in for {pet} on the shiny fence, then keep hatching until all {n} slots are switched"
+        why: "{pet} is at shiny level {cap}, the cap, so {stuck_n} slots are doing nothing you can use. Keep the old ones in storage, their EXP counts again if the Menagerie raises the cap"
+      - who: Tacular
+        needs: move
+        text: "move the {done} slots on the shiny fence to {first}"
+        why: "{done} is at 14 or better, which is the target for now. Hatch the new pet if you don't have copies"
+      - who: Tacular
+        needs: timed
+        text: "fence order: {fast}, then {meal}, each to level 14"
+        why: "a full fence does the first three in about {fast_d:.1f} days and the meal pets in {meal_d:.1f} more. All {under} pets under 14 take about {all_d:.0f} days. One pet makes {per} shiny EXP a day, measured between your saves"
+      - who: Tacular
+        needs: dna
+        text: "buy Grand Martial of Shinytown {dna_lv} with Dead DNA, and trash the pets you don't keep"
+        why: "{dna_c:.0f} of your {dna_have:.0f} DNA for faster shinies, which Pulse puts first"
+      - who: Tacular
+        needs: swap
+        text: "make these {swap_t}: {swap}"
+        why: "both missing Lab jewels are only waiting on spice"
+  - system: Death Note
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch4_review:death_note
+    replaces_src: any
+    verdict: >-
+      Worlds 1 to 6 are fully Eclipsed, which is Will309's target. One W7 mob is a single short claim away, so it goes before the monument. The other gap is Glunko: Will309 and Pulse both farm it with a Death Bringer.
+    ends: "never on its own: the mob comes from each day's kill counts"
+    until_changes: {open: true}
+    cites: ["ZbaPEpGKh7I -", "nYM6fZECXTs -", "6sAjlzBW2sk 00:22:28", "6sAjlzBW2sk 00:21:58"]
+    lines:
+      - who: Zemo
+        needs: mob
+        text: "before the park spot, sit on {map} for about {h} hours to Eclipse {mob}, then go to the park spot"
+        why: "{done} of {mobs} are done and each Eclipse multiplies damage by about 5% (Will309). Kill rate is the optimizer's, not checked against a real claim. After this: {then}"
+      - who: Topher
+        needs: gl
+        text: "when you have time to play actively, farm Glunko in W1 with Bone Joe Pickles in your bag"
+        why: "{gk} kills now, Will309 wants 100,000. Every pickle you hold counts as an extra kill and you have {pickles}. A Death Bringer forces the respawn, and the multikill it gives counts everywhere"
+  - system: Farming
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch4_review:farming
+    replaces_src: any
+    verdict: >-
+      Rank points go to rank EXP, not evolution: the next crop is walled so hard that 10% more evolution changes nothing. What breaks the wall is a bean trade into Evolution GMO, and that zeroes every crop stack, so it's Zack's call.
+    ends: "never on its own: the plan is rebuilt from the points you hold"
+    until_changes: {open: true}
+    cites: ["glvAam8Mol8 00:18:38", "glvAam8Mol8 00:21:16", "twitch2906257572 00:03:51"]
+    lines:
+      - who: Global
+        needs: pts
+        text: "spend {pts} land rank points: {buys}"
+        why: "+{gain:.0f}% rank EXP on every plot. The next crop is about {crop_days:.0f} days away as things stand, so points in evolution would do nothing yet"
+  - system: Gaming
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch4_review:gaming
+    replaces_src: any
+    verdict: >-
+      Nothing to buy: the next Superbit is far off. The palette is the fix. Pulse says the double statue color caps at 100 and Light Cyan is past it. The old card also suggested Black Stars on sprout speed and bits, which Pulse says to avoid because they can't be refunded.
+    ends: "never on its own: the palette is checked every pull"
+    until_changes: {open: true}
+    cites: ["wL0qRyP7GGU 00:07:42", "wL0qRyP7GGU 00:06:09", "wL0qRyP7GGU 00:06:40", "p_sdoTnpX6c -"]
+    lines:
+      - who: Global
+        needs: swap
+        text: "in the Gaming palette, take out {out} and put in {in}"
+        why: "{over} is at {over_pct:.0f}% and Pulse says it caps at 100. His picks are Violet for Prisma and Honey Yellow for Exalted Stamps. Odds: {odds}"
+      - who: Global
+        needs: star
+        text: "put your {star} free Black Star on Honey Yellow or Peachy Pink"
+        why: "Pulse wants Prisma, Exalted, build rate and ballot. Never on bits or sprout speed, they can't be refunded"
+      - who: Global
+        needs: buy
+        text: "buy the Superbit {buy}"
+        why: "you can afford it, and Pulse says never sit on bits"
+  - system: Cogs
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch4_review:cogs
+    replaces_src: any
+    verdict: >-
+      Construction EXP over build rate is both Zack's call and Pulse's, so the EXP board wins even though build speed drops.
+    ends: "never on its own: the board is checked every day"
+    until_changes: {open: true}
+    cites: ["3VlaPX_gLkA 00:14:24", "3VlaPX_gLkA 00:12:24"]
+    lines:
+      - who: Global
+        needs: n
+        text: "switch the cog board to the construction EXP layout ({n} moves, list on the Cogs page)"
+        why: "+{exp:.0f}% construction EXP. Build speed drops {build:.0f}%, and Pulse takes that trade because levels pay back more"
+  - system: Lab
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch4_review:lab
+    replaces_src: any
+    verdict: >-
+      All bonuses are on. The chip swaps on the card were class EXP and damage for characters parked at monuments, where neither counts, so they're gone. What's left is the last two jewels, and both only need spice.
+    ends: "both jewels are owned"
+    until_changes: {open: true}
+    cites: ["PWk2JH4H7MU 00:07:12"]
+    lines:
+      - who: Cat
+        needs: spice
+        text: "hold your spice for the last two jewels: {list}"
+        why: "you have everything else. Pulse calls the Opal one well worth the farm. They still have to come up in the jewel rotation"

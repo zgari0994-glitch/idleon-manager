@@ -22,6 +22,7 @@ def apply(b, D, G):
     cards = b['cards']; parks = False; mains = {}   # T273: several decisions can offer a main goal, the account ranking picks
     for d in D.get('decisions') or []:
         name = d['system']
+        rs = d.get('replaces_src') or f'review:{name}'; mine = f'review:{name}' if rs == 'any' else rs      # T276: 'any' = the decision covers every raw line of its system, whatever file it came from
         try:
             mod, _, fn = d['calc'].partition(':'); calc = getattr(importlib.import_module(mod), fn or 'build')()      # 'module' or 'module:function'
             (ROOT / 'model' / f"{d['calc'].replace(':', '_')}.json").write_text(json.dumps(calc, indent=1))
@@ -35,12 +36,12 @@ def apply(b, D, G):
                 if not l.get('why'): raise ValueError('a line has no reason')
                 if l['who'] not in cards: raise ValueError(f"no card for {l['who']}")
                 new.append({'who': l['who'], 'system': name, 'text': f"{name}: " + l['text'].format(**calc), 'why': l['why'].format(**calc),
-                            'tier': 1, 'rank': i, 'src': d.get('replaces_src') or f'review:{name}', 'save_utc': calc.get('save_utc'), 'need': 0, 'goal': d.get('goal'),
+                            'tier': 1, 'rank': i, 'src': mine, 'save_utc': calc.get('save_utc'), 'need': 0, 'goal': d.get('goal'),
                             'age_h': 0, 'reviewed': d['reviewed_save']})
         except Exception as e:
             errs.append(f"{name} review ({type(e).__name__}: {str(e)[:120]}), raw optimizer lines shown instead"); continue
         for c in cards.values():
-            c['actions'] = [a for a in c.get('actions') or [] if a.get('src') != (d.get('replaces_src') or f'review:{name}') or a.get('system') != name]
+            c['actions'] = [a for a in c.get('actions') or [] if (rs != 'any' and a.get('src') != rs) or a.get('system') != name]
             if new: c['actions'] = [a for a in c['actions'] if a.get('system') not in (d.get('also_drops') or [])]      # other systems' lines this decision covers
         for a in reversed(new): cards[a['who']]['actions'].insert(0, a)
         if d.get('main_goal'):      # T272: the review's main goal replaces the scorer's pick; the old chain goes with it

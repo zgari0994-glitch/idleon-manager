@@ -31,3 +31,11 @@ targets:
      parts: [{value: td_waves, target: 160, label: "tower defense wave (average)"}]}
   - {system: Spelunking, slug: spelunking, weight: 1.5, why: "Pulse: No Escape lore first, then early lore to 50% power and 25% amber", cites: ["MJnPHGUgues -", "rsgOxkgDcNg 00:02:03"],
      parts: [{value: no_escape, target: 2000, label: "No Escape extra-chapter level"}, {value: lore_pow, target: 50, label: "early lore power bonus (% of max)"}, {value: lore_amber, target: 25, label: "early lore amber bonus (% of max)"}]}
+  - {system: Cooking, slug: cooking, weight: 3, why: "Pulse: one of the big four mechanics for progress", cites: ["ofuB4YV8gkM 00:08:16", "ofuB4YV8gkM 00:07:45"],
+     parts: [{value: cook_mastery, target: 15, label: "Cooking mastery"}]}
+  - {system: Breeding, slug: breeding, weight: 1.5, why: "Will309: every shiny pet to 14", cites: ["ZbaPEpGKh7I -"],
+     parts: [{value: shiny_avg, target: 14, label: "shiny level (average)"}]}
+  - {system: Farming, slug: farming, weight: 1.5, why: "Pulse: 325 crops is achievable", cites: ["glvAam8Mol8 00:20:56"],
+     parts: [{value: crops, target: 325, label: "crops found"}]}
+  - {system: Death Note, slug: death_note, weight: 1, why: "Will309: Glunko to 100K", cites: ["ZbaPEpGKh7I -"],
+     parts: [{value: glunko, target: 100000, label: "Glunko kills"}]}

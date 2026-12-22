@@ -2,7 +2,7 @@
 name: death_note
 description: "W3 Death Note: skull tiers, multikill, when to park for it, Celestial Skulls, claims"
 world: W3
-guide_written: 2026-12-21
+guide_written: 2026-12-22
 ---
 # Death Note
 
@@ -68,18 +68,20 @@ stages:
 
 ## What matters at each stage
 - Keep it going in the background, it's a long grind without big multikill (Griffy 2026-10-28 C2oiRVIpmq8 01:02:08).
-- Here now: 92 of 104 mobs are at Eclipse, the rest are W7. Not worth holding 10 parks over the new mining maps (Pulse 2026-12-16 hWKYgS0ALBk). My read on the trade.
+- Here now: 95 of 104 are at Eclipse, W1 to W6 all done (Will309's target, ZbaPEpGKh7I). The 9 left are W7. A short claim that finishes one goes before the park, the long ones don't.
+- Glunko: 90 kills on 20261222T1325. Will309 wants 100K, Pulse 1M, on a Death Bringer with Bone Joe Pickles (0NVSqow7ohc, 6sAjlzBW2sk 00:22:28). Its multikill counts everywhere (nYM6fZECXTs).
 
 ## Links
 - Feeds -> [[drop_rate]]
 - Fed by <- [[ore_munchers]] competes for the same AFK seats
 
 ## Plan
-- Parks: `brain/review.yaml` (Ore Munchers). Come back when a mob is within one claim of Eclipse.
+- Live decision: `brain/review.yaml` (Death Note).
 
 ## Today (written by the decision layer each pull)
 
 ## History and lessons (moved from Project memory 2026-11-21; dated state is history, live data wins)
+- 2026-12-21: 92 of 104 mobs are at Eclipse, the rest are W7. Not worth holding 10 parks over the new mining maps (Pulse 2026-12-16 hWKYgS0ALBk). My read on the trade.
 - Autiszemo AFK plan (11-14): Super CHOWs in world order; after Biggole Mole, W3 Bloodbone, then Dedotated Ram, then W4 in order. Later rule (11-16/11-20): Zemo does 1M CHOWs W1-W6; Autistopher does Super CHOWs and kill pushes.
 
 <!-- CLAIMS:START (tools/build_library.py rewrites this block) -->

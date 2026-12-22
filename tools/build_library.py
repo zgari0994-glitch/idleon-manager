@@ -9,7 +9,7 @@ R = Path(__file__).resolve().parent.parent; SYS = R / 'brain/systems'; W = R / '
 C0, C1 = '<!-- CLAIMS:START (tools/build_library.py rewrites this block) -->', '<!-- CLAIMS:END -->'
 WHO = {'griffybit': 'Griffy', 'pulseidle': 'Pulse', 'nocturne': 'Nocturne', 'will309': 'Will309'}
 G = json.load(open(R / 'model/guidance.json'))
-for page, tag in {'spelunk': 'spelunking', 'caverns': 'hole'}.items(): G.setdefault(page, G.get(tag, []))      # page name differs from the tag
+for page, tag in {'spelunk': 'spelunking', 'caverns': 'hole', 'meals': 'cooking', 'cog_board': 'construction', 'lab_jewels': 'lab', 'lab_chips': 'lab'}.items(): G.setdefault(page, G.get(tag, []))      # page name differs from the tag
 pages = {p.stem: p for p in SYS.glob('*.md') if not p.stem.startswith('_') and p.stem != 'README'}
 # pages whose Toolbox path has no world: the world they are played in (same split as cards_new.GLOBAL_WORLD)
 WORLD = {'W1': 'anvil statues post_office poppy bubba owl quests', 'W2': 'weekly_boss dungeons snail_mail colo_scores',
