@@ -1,6 +1,6 @@
 {
- "snapshot": "20261221T0025",
- "latest_utc": "2026-12-21T00:25:00+00:00",
+ "snapshot": "20261222T1325",
+ "latest_utc": "2026-12-22T13:25:00+00:00",
  "main_goal": {
   "section": "Ore Munchers",
   "why": "Lunarite to rank 5 first: it unlocks a Spelunking power multiplier, about 6h with 5 characters. Pulse (Dec 16) says AFK time is best spent on the new mining maps right now",
@@ -17,9 +17,9 @@
    "system": "sailing",
    "lines": 2,
    "moved_up": 2,
-   "jumped": 5,
+   "jumped": 4,
    "jumped_need": 0,
-   "jumped_top": "Ticles: Statues: drop exactly 1,000,000 Spelunky statues at the Statue Man -> Zenith",
+   "jumped_top": "Ticles: Craft Brimstone Launcher (Anvil)",
    "note": null
   }
  ],
@@ -51,7 +51,7 @@
   ]
  },
  "adapters_todo": [
-  "Stat engine: last run 2026-12-05 on save 20261205T1917 (15.2 days older than the latest save, STALE: ask to rerun before using it). On demand only.",
+  "Stat engine: last run 2026-12-05 on save 20261205T1917 (16.8 days older than the latest save, STALE: ask to rerun before using it). On demand only.",
   "cooking yellow points (goal pick = Zack)",
   "spec 2 Super Talents where-to-spend",
   "spec 20 wish ranking",
@@ -116,7 +116,7 @@
      ],
      "need": 21,
      "serves": "feeds salt lick: salts pay for Salt Lick levels",
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Global",
@@ -137,10 +137,10 @@
       "n": 5
      },
      "need": 31,
-     "age_h": -0.0,
+     "age_h": 37.0,
      "items": [
       "Level Multitool Stamp 180 -> 181 (+1.35% Laboratory EXP on Tastic, +0.39% Laboratory efficiency on Tachio, +0.28% Trapping efficiency on Bish, costs 1.22e+19 coins)",
-      "2 Gilded Stamps unused (use it on the Multitool Stamp max raise: 95% off cuts 74.8M Dust Mote to ~3.74M (you have 747M); +1 level = +1.35% EXP on Tastic)",
+      "4 Gilded Stamps unused (use it on the Multitool Stamp max raise: 95% off cuts 74.8M Dust Mote to ~3.74M (you have 747M); +1 level = +1.35% EXP on Tastic (stamp ranking from save 20261221T0025))",
       "Level Maxo Slappo Stamp 98 -> 99 (+0.31% accuracy on Ticles, +0.13% max-hp on Bish, costs 6.98e+18 coins)",
       "Level Intellectostampo 21 -> 22 (+0.37% accuracy on Matic, costs 27.8B coins)",
       "Level Summoner Stone Stamp 8 -> 9 (+0.39% Summoning EXP on Zemo, costs 78.7B coins)",
@@ -149,6 +149,18 @@
       "Level Sashe Sidestamp 70 -> 71 (+0.37% accuracy on Naut, costs 11.8Q coins)",
       "Level Stat Graph Stamp 62 -> 63 (+0.1% coins on Totle, costs 2.90e+20 coins)"
      ]
+    },
+    {
+     "who": "Global",
+     "system": "Alchemy",
+     "text": "Alchemy: 200 particle bubble upgrades left today",
+     "why": "unused ones are lost at the daily reset; put them on Dollar Of Agility (+0.17% coins on Ticles, ~449 particles a level); Fmj (+0.14% defence on Zemo, ~1.23K particles a level) (bubble ranking from save 20261221T0025)",
+     "tier": 2,
+     "rank": 0,
+     "src": "ready.py",
+     "save_utc": "2026-12-22T13:25:51Z",
+     "need": 0,
+     "age_h": -0.0
     },
     {
      "who": "Global",
@@ -170,7 +182,7 @@
       "order": 0
      },
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Global",
@@ -182,7 +194,7 @@
      "src": "cooking.json",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Global",
@@ -192,7 +204,7 @@
      "tier": 2,
      "rank": 0,
      "src": "ready.py",
-     "save_utc": "2026-12-21T00:25:39Z",
+     "save_utc": "2026-12-22T13:25:51Z",
      "need": 0,
      "age_h": -0.0
     },
@@ -204,7 +216,7 @@
      "tier": 2,
      "rank": 0,
      "src": "ready.py",
-     "save_utc": "2026-12-21T00:25:39Z",
+     "save_utc": "2026-12-22T13:25:51Z",
      "need": 0,
      "age_h": -0.0
     },
@@ -218,7 +230,7 @@
      "src": "farming.json",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Global",
@@ -230,7 +242,7 @@
      "src": "fountain.json",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Global",
@@ -252,7 +264,7 @@
       "order": 0
      },
      "need": 0,
-     "age_h": -0.0,
+     "age_h": 37.0,
      "items": [
       "Level Midusian Appetite 0 -> 1 (+12.3% class EXP on Bish, +10.4% kills on Bish, +10.1% max-hp on Tastic, costs 1 Legend Points, you have 2)",
       "Level Reduced Jail Sentence 0 -> 1 (+150% Laboratory EXP on Zemo, costs 1 Legend Points, you have 1)"
@@ -266,10 +278,9 @@
      "tier": 2,
      "rank": 0,
      "src": "events.py",
-     "save_utc": "20261221T0025",
+     "save_utc": "20261222T1325",
      "items": [
-      "Glacial Guild: W3 Signature Slopes, Mon 9pm ET (Knight obol for the Slab drops there (Ice Guard, 1 in 60, Griffy))",
-      "  W3 Cryo Catacombs, Wed 11pm ET",
+      "Glacial Guild: W3 Cryo Catacombs, Wed 11pm ET (Knight obol for the Slab drops there (Ice Guard, 1 in 60, Griffy))",
       "  W3 Mamooooth Mountain, Thu 7am ET",
       "  W3 Overpass of Sound, Fri 10am ET",
       "Retool Silver Obol of Pop Pop (+3 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))",
@@ -309,7 +320,7 @@
      "src": "opal.json",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Global",
@@ -331,7 +342,7 @@
       "order": 0
      },
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Global",
@@ -341,7 +352,7 @@
      "tier": 3,
      "rank": 1,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "need": 54,
      "serves": "boosts spelunking: Advice on Being Tired when affordable (my read)",
      "age_h": 0.0
@@ -363,7 +374,7 @@
       "Shellslug (W7 Barnacle Curb): Cat, 9.3h, 909M kills left"
      ],
      "need": 23,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Global",
@@ -382,7 +393,7 @@
       "Golden Sugar Cookie (Drop Rate): 10K + 100K + 1M = 1.11M"
      ],
      "need": 21,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Global",
@@ -392,10 +403,10 @@
      "tier": 3,
      "rank": 1,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "items": [
       "Crops Discovered: 294 of 300",
-      "Account LV: 11.6K of 12K",
+      "Account LV: 11.7K of 12K",
       "Best Waves: 1.21K of 1.3K",
       "Turkey Meal LVs: 111 of 120",
       "Successful Operations: 22 of 26"
@@ -412,7 +423,7 @@
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -426,7 +437,7 @@
      "src": "cogs.json",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Global",
@@ -436,7 +447,7 @@
      "tier": 3,
      "rank": 2,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -448,15 +459,15 @@
      "tier": 3,
      "rank": 1,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "items": [
-      "Next Superbit: Slabby Research, 3e67 bits, you have 9.1e64 (329x short)",
+      "Next Superbit: Slabby Research, 3e67 bits, you have 3e65 (99x short)",
       "Days left can't be read yet: bits only bank when you harvest",
       "Bits sources giving nothing yet: Log Game (needs the Pro Log Flipper Superbit), Lamp, DJ Musto palette color, Meritocracy",
       "Palette, run these 4: Lilac Purple, Periwinkle, Babby Blue, Heather Purple (most bonus gained per plant)",
       "Running now: Pair Green, Light Cyan, Creamy Orange, Peachy Pink",
       "Best Black Star picks: Minty Blue, Pair Green, Offwhite",
-      "Missing colors closest to dropping: Chartreuse (1 in 2,736 plants), Lime Green (1 in 3,010 plants), Ocean Blue (1 in 4,105 plants)",
+      "Missing colors closest to dropping: Chartreuse (1 in 2,733 plants), Lime Green (1 in 3,006 plants), Ocean Blue (1 in 4,099 plants)",
       "Palette luck is 37x. Sources still at 0: Gamer Luck, Lucky Snail, Exotic shop, Arcade"
      ],
      "need": 0,
@@ -472,7 +483,7 @@
      "src": "jar.json",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Global",
@@ -484,7 +495,7 @@
      "src": "jelly.json",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Global",
@@ -496,17 +507,17 @@
      "src": "upgrades.json:ribbons",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Global",
      "system": "Rift",
      "text": "Rift 67: Defeat all mobs before they respawn on 3 characters.",
-     "why": "1 of 3 characters done",
+     "why": "2 of 3 characters done",
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -514,19 +525,19 @@
      "who": "Global",
      "system": "Sushi",
      "text": "Sushi: buy these for bucks per hour",
-     "why": "33% more bucks an hour, each pays itself back within 2 days",
+     "why": "35% more bucks an hour, each pays itself back within 2 days",
      "tier": 3,
      "rank": 1,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "items": [
-      "1. Customer Surcharge I 221 -> 266",
-      "2. Customer Surcharge II 157 -> 193",
-      "3. Sushi Tier Vision 141 -> 170",
-      "4. Hourly Wage Meter 414 -> 469",
-      "5. Customer Surcharge III 93 -> 102",
-      "Also affordable, they don't raise bucks per hour directly so they can't be ranked: Fastburn Fuel II, Fastburn Fuel I, Shake N' Bake, Quickpay Fee, Wholesale Pricing, Fuel Capacity III, Milktoast Slot, Superior Sushi Skillz, Fastburn Fuel III, Fuel Capacity II, Quality Freshness, Hot Slot, Fuel Capacity IV, Fuel Capacity I, Bottomless Shakers, Fastburn Fuel IV, Charcoal Fireplace, Sushi Slot",
-      "Locked by Research (you're at 55): 2nd Degree Searing at 56, Copper Firelighter at 57, Saffron Shaker at 58"
+      "1. Customer Surcharge I 221 -> 268",
+      "2. Customer Surcharge II 157 -> 195",
+      "3. Sushi Tier Vision 141 -> 171",
+      "4. Hourly Wage Meter 414 -> 473",
+      "5. Customer Surcharge III 93 -> 104",
+      "Also affordable, they don't raise bucks per hour directly so they can't be ranked: Fastburn Fuel II, Fastburn Fuel I, Shake N' Bake, Quickpay Fee, Wholesale Pricing, Fuel Capacity III, Milktoast Slot, Superior Sushi Skillz, Fastburn Fuel III, Fuel Capacity II, Quality Freshness, Hot Slot, Fuel Capacity IV, Fuel Capacity I, Bottomless Shakers, Fastburn Fuel IV, Charcoal Fireplace, 2nd Degree Searing, Sushi Slot",
+      "Locked by Research (you're at 56): Copper Firelighter at 57, Saffron Shaker at 58, Cold Slot at 60"
      ],
      "need": 0,
      "age_h": 0.0
@@ -535,19 +546,19 @@
      "who": "Global",
      "system": "The Button",
      "text": "The Button: Have a total Palette Multi of 47x or higher in Gaming",
-     "why": "you have 36.5",
+     "why": "you have 36.6",
      "tier": 3,
      "rank": 8,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
     {
      "who": "Global",
      "system": "Tome",
-     "text": "Tome: 40,721 points, 7,247 to the next bracket",
-     "why": "Top 25%; pace needs 2 saves a day apart; closest to their next step",
+     "text": "Tome: 40,767 points, 7,273 to the next bracket",
+     "why": "Top 25%; 30 pts/day over 2 days, Top 10% cut-off rising 47/day, 7,273 short: not closing at this pace; closest to their next step",
      "tier": 3,
      "rank": 9,
      "src": "upgrades.json:tome",
@@ -560,17 +571,17 @@
       "Vault Upgrade bonus LV: 580 of 600"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Global",
      "system": "Vault",
      "text": "Vault: next 10 buys in order",
-     "why": "all 10 plus the Advice Fish buys take 1% of your coins; order is my read",
+     "why": "all 10 plus the Advice Fish buys take 0% of your coins; order is my read",
      "tier": 3,
      "rank": 1,
      "src": "books.json",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "items": [
       "1. Vault Mastery III to 23",
       "2. Vault Mastery III to 24",
@@ -595,13 +606,13 @@
      "who": "Zemo",
      "system": "Anvil",
      "text": "Craft Brimstone Warraxe (Anvil)",
-     "why": "damage +29.8% over your Massive Godbreaker, class EXP/hr +8.9%, coins +0.9%; trade: drop rate -0.2%; needs 1 Massive Godbreaker, 2,000 Deepsea Soul, 100,000 Earl Tail; a material is gear worn on your account: unequip it first; 8 more crafts over +5% for this character (base stats, my read on the trade)",
+     "why": "damage +29.8% over your Massive Godbreaker, class EXP/hr +8.9%, coins +0.9%; trade: drop rate -0.2%; needs 1 Massive Godbreaker, 2,000 Deepsea Soul, 100,000 Earl Tail; a material is gear worn on your account: unequip it first; 8 more crafts over +5% for this character (crafts from save 20261221T0025, 37h older than latest) (base stats, my read on the trade)",
      "tier": 2,
      "rank": 0,
      "src": "ready.py",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Zemo",
@@ -611,26 +622,26 @@
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
     {
      "who": "Zemo",
      "system": "Grimoire",
-     "text": "Grimoire: spend your bones, 19 levels",
+     "text": "Grimoire: spend your bones, 21 levels",
      "why": "+9% form damage, +3% bones",
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "items": [
       "1. Wraith Damage V 92 -> 98",
       "2. Bovinae Hoarding 46 -> 48",
-      "3. Wraith Destruction III 90 -> 96",
+      "3. Wraith Destruction III 90 -> 97",
       "4. Wraith Damage IV 127 -> 128",
       "5. Femur Hoarding 130 -> 133",
-      "6. Wraith Damage III 156 -> 157",
+      "6. Wraith Damage III 156 -> 158",
       "Next unlock: Wraith Destruction IV at 7,200 total levels (now 7,136)"
      ],
      "need": 0,
@@ -653,7 +664,7 @@
       "#46 Symbols Of Beyond ~r, book to 364: +1.51% damage, takes 69 points"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     }
    ],
    "park": {
@@ -682,19 +693,19 @@
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 51,
      "serves": "feeds the tesseract: Emperor tachyons bonus",
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Cat",
      "system": "Anvil",
      "text": "Craft Brimstone Aegistaff (Anvil)",
-     "why": "damage +53.9% over your Magnifique Godcaster, class EXP/hr +8.9%, coins +1.7%; trade: drop rate -0.2%; needs 1 Magnifique Godcaster, 2,000 Deepsea Soul, 100,000 Scaled Fragment; a material is gear worn on your account: unequip it first; 8 more crafts over +5% for this character (base stats, my read on the trade)",
+     "why": "damage +53.9% over your Magnifique Godcaster, class EXP/hr +8.9%, coins +1.7%; trade: drop rate -0.2%; needs 1 Magnifique Godcaster, 2,000 Deepsea Soul, 100,000 Scaled Fragment; a material is gear worn on your account: unequip it first; 8 more crafts over +5% for this character (crafts from save 20261221T0025, 37h older than latest) (base stats, my read on the trade)",
      "tier": 2,
      "rank": 0,
      "src": "ready.py",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Cat",
@@ -706,7 +717,7 @@
      "src": "killroy.json",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Cat",
@@ -718,7 +729,7 @@
      "src": "prisma.json",
      "save_utc": "2026-12-20T15:48:08.391000+00:00",
      "need": 0,
-     "age_h": 8.6
+     "age_h": 45.6
     },
     {
      "who": "Cat",
@@ -728,7 +739,7 @@
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -740,9 +751,9 @@
      "tier": 3,
      "rank": -5,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "items": [
-      "Pure Opal Rhombol (Bolsters 'Depot Studies PhD'): needs 5K Tottoise (have 8.33K), 100M Bill Jack Pep, 10K Lullaby Airway spice",
+      "Pure Opal Rhombol (Bolsters 'Depot Studies PhD'): needs 5K Tottoise (have 8.36K), 100M Bill Jack Pep, 10K Lullaby Airway spice",
       "Eternal Energy Jewel (Boosts entire Lab): needs 1K Dark Lantern (have 1.23M), 10M Sticky Bun, 10K Bamboo Forest spice"
      ],
      "need": 0,
@@ -765,31 +776,31 @@
       "#45 Symbols Of Beyond ~p, book to 364: +1.56% damage, takes 65 points"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Cat",
      "system": "Summoning",
      "text": "Summoning: buy these for the next Teal fight (Maple and her Nostalgic Spearfish, win = 18.50x Total DMG)",
-     "why": "army health 10.1T to 11.9T, damage 44.9T to 46.1T, all affordable now",
+     "why": "army health 10.1T to 12.4T, damage 44.9T to 46.1T, all affordable now",
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "items": [
-      "1. Undying Units 140 -> 153",
-      "2. Glombolic Units 88 -> 94",
-      "3. Infinite Health 151 -> 156",
-      "4. Unit Hitpoints 252 -> 264",
-      "5. Unit Wellness 207 -> 224",
-      "6. Unit Ache Pea 197 -> 206"
+      "1. Undying Units 140 -> 151",
+      "2. Glombolic Units 88 -> 96",
+      "3. Unit Hitpoints 252 -> 267",
+      "4. Infinite Health 151 -> 159",
+      "5. Unit Wellness 207 -> 227",
+      "6. Unit Ache Pea 197 -> 209"
      ],
      "more": [
       "7. Allstar 7 -> 8",
-      "8. Unit Constitution 212 -> 218",
-      "9. Unit Health 226 -> 239",
-      "10. Unit Blood 150 -> 160",
-      "11. HP Laundering 91 -> 92"
+      "8. Unit Constitution 212 -> 221",
+      "9. HP Laundering 91 -> 92",
+      "10. Unit Blood 150 -> 162",
+      "11. Unit Health 226 -> 240"
      ],
      "more_title": "5 more buys",
      "need": 0,
@@ -798,19 +809,19 @@
     {
      "who": "Cat",
      "system": "Tesseract",
-     "text": "Tesseract: spend your tachyons, 30 levels",
+     "text": "Tesseract: spend your tachyons, 31 levels",
      "why": "+7% form damage, +5% tachyons",
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "items": [
       "1. Verdon Hoarding 43 -> 46",
       "2. Arcanist Cataclysm III 70 -> 78",
       "3. Arcanist Damage III 125 -> 133",
       "4. Ripple in Spacetime 58 -> 60",
       "5. Fractal Tesseract 12 -> 13",
-      "6. Arcanist Damage IV 202 -> 210",
+      "6. Arcanist Damage IV 202 -> 211",
       "Next unlock: Astrology Cultism at 2,850 total levels (now 2,773)"
      ],
      "need": 0,
@@ -863,8 +874,8 @@
     {
      "who": "Ticles",
      "system": "Sailing",
-     "text": "Sailing: between Tue Dec 22 1 AM and 7 AM ET, load into a map, open the trader and take the blue ring trade 5 times (The Edge common loot) for about 23.2T gold. Then put 21 loot levels on Boat 3",
-     "why": "287x the gold you have banked. The trade only updates when you load into a map, and you can repeat it until the loot runs out. Until then don't upgrade boats 4, 19: they'd spend what this needs",
+     "text": "Sailing: between Thu Dec 24 7 PM and 1 AM ET, load into a map, open the trader and take the blue ring trade 5 times (The Edge common loot) for about 24.7T gold. Then put 22 loot levels on Boat 3",
+     "why": "237x the gold you have banked. The trade only updates when you load into a map, and you can repeat it until the loot runs out. Until then don't upgrade boats 4, 19: they'd spend what this needs",
      "tier": 1,
      "rank": 2,
      "src": "sailing.json",
@@ -878,7 +889,7 @@
      "who": "Ticles",
      "system": "Sailing",
      "text": "Sailing: push Boat 3 to 400 next (now 357): loot to 233, speed to 167",
-     "why": "400 gives it 3x treasure, speed and artifact chance (Pulse). About 3 days at best, if Boat 2 moves now and you collect every 8h. Keep Boat 2 at The Edge until the Thu Dec 24 7 PM ET trade, which should pay for the last levels",
+     "why": "400 gives it 3x treasure, speed and artifact chance (Pulse). About 2 days at best, if Boat 2 moves now and you collect every 8h. Keep Boat 2 at The Edge until the Thu Dec 24 7 PM ET trade, which should pay for the last levels",
      "tier": 1,
      "rank": 3,
      "src": "sailing.json",
@@ -890,27 +901,15 @@
     },
     {
      "who": "Ticles",
-     "system": "Statues",
-     "text": "Statues: drop exactly 1,000,000 Spelunky statues at the Statue Man -> Zenith",
-     "why": "Zenith tier is ready: 1,275,202 on this character, 1,644,956 owned in all; drop the exact stack, not a deposit",
-     "tier": 1,
-     "rank": 0,
-     "src": "ready.py",
-     "save_utc": "2026-12-21T00:25:39Z",
-     "need": 0,
-     "age_h": -0.0
-    },
-    {
-     "who": "Ticles",
      "system": "Anvil",
      "text": "Craft Brimstone Launcher (Anvil)",
-     "why": "damage +54.5% over your Doublestring Godshooter, class EXP/hr +8.9%, coins +1.3%; trade: drop rate -0.2%; needs 1 Doublestring Godshooter, 2,000 Deepsea Soul, 100,000 Cracked Shell; a material is gear worn on your account: unequip it first; 2 characters want it, materials make 1; 8 more crafts over +5% for this character (base stats, my read on the trade)",
+     "why": "damage +54.5% over your Doublestring Godshooter, class EXP/hr +8.9%, coins +1.3%; trade: drop rate -0.2%; needs 1 Doublestring Godshooter, 2,000 Deepsea Soul, 100,000 Cracked Shell; a material is gear worn on your account: unequip it first; 2 characters want it, materials make 1; 8 more crafts over +5% for this character (crafts from save 20261221T0025, 37h older than latest) (base stats, my read on the trade)",
      "tier": 2,
      "rank": 0,
      "src": "ready.py",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Ticles",
@@ -922,7 +921,7 @@
      "src": "glimbo.json",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Ticles",
@@ -934,17 +933,17 @@
      "src": "minehead.json",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Ticles",
      "system": "Statues",
      "text": "Statues: stop depositing Coral, build the 20,000 stack here",
-     "why": "10,306 / 20,000 owned (8,080 on this character); Onyx needs one exact stack, deposits eat it",
+     "why": "11,048 / 20,000 owned (9,802 on this character); Onyx needs one exact stack, deposits eat it",
      "tier": 2,
      "rank": 0,
      "src": "ready.py",
-     "save_utc": "2026-12-21T00:25:39Z",
+     "save_utc": "2026-12-22T13:25:51Z",
      "need": 0,
      "age_h": -0.0
     },
@@ -965,7 +964,7 @@
       "#53 Crew Rowing Strength, book to 364: +0.616% damage, takes 170 points"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     }
    ],
    "park": {
@@ -998,7 +997,7 @@
       "Ticles"
      ],
      "need": 54,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Tastic",
@@ -1011,19 +1010,19 @@
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 21,
      "serves": "feeds salt lick: salts pay for Salt Lick levels",
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Tastic",
      "system": "Anvil",
      "text": "Craft Brimstone Warraxe (Anvil)",
-     "why": "damage +45.6% over your Massive Godbreaker, class EXP/hr +8.9%, coins +0.5%; trade: drop rate -0.2%; needs 1 Massive Godbreaker, 2,000 Deepsea Soul, 100,000 Earl Tail; a material is gear worn on your account: unequip it first; 7 more crafts over +5% for this character (base stats, my read on the trade)",
+     "why": "damage +45.6% over your Massive Godbreaker, class EXP/hr +8.9%, coins +0.5%; trade: drop rate -0.2%; needs 1 Massive Godbreaker, 2,000 Deepsea Soul, 100,000 Earl Tail; a material is gear worn on your account: unequip it first; 7 more crafts over +5% for this character (crafts from save 20261221T0025, 37h older than latest) (base stats, my read on the trade)",
      "tier": 2,
      "rank": 0,
      "src": "ready.py",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Tastic",
@@ -1033,7 +1032,7 @@
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -1054,7 +1053,7 @@
       "#51 Divine Intervention, book to 364: +0.942% damage, takes 51 points"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Tastic",
@@ -1171,7 +1170,7 @@
      ],
      "more_title": "Every layout change, outpost by outpost",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     }
    ],
    "park": {
@@ -1193,27 +1192,27 @@
      "who": "Bish",
      "system": "Anvil",
      "text": "Craft Brimstone Aegistaff (Anvil)",
-     "why": "class EXP/hr +27.0% over your Magnifique Godcaster, damage +18.8%, kills/hr +16.7%; trade: drop rate -0.2%; needs 1 Magnifique Godcaster, 2,000 Deepsea Soul, 100,000 Scaled Fragment; a material is gear worn on your account: unequip it first; 8 more crafts over +5% for this character (base stats, my read on the trade)",
+     "why": "class EXP/hr +27.0% over your Magnifique Godcaster, damage +18.8%, kills/hr +16.7%; trade: drop rate -0.2%; needs 1 Magnifique Godcaster, 2,000 Deepsea Soul, 100,000 Scaled Fragment; a material is gear worn on your account: unequip it first; 8 more crafts over +5% for this character (crafts from save 20261221T0025, 37h older than latest) (base stats, my read on the trade)",
      "tier": 2,
      "rank": 0,
      "src": "ready.py",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Snehebatu blessing 140 -> 141",
-     "why": "now +364% Divinity PTS Gain; costs 1.86e+35 bits, you have 9.13e+64",
+     "why": "now +364% Divinity PTS Gain; costs 1.86e+35 bits, you have 3.03e+65",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "spend": {
       "res": "bits",
       "cost": 1.8550894892833458e+35,
-      "have": 9.12759953295007e+64,
+      "have": 3.02659145662118e+65,
       "gain": 0.5603448275862069,
       "n": 0,
       "order": 0
@@ -1225,15 +1224,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Arctis blessing 140 -> 141",
-     "why": "now +546% Divinity PTS Gain; costs 3.62B gold, you have 80.8B",
+     "why": "now +546% Divinity PTS Gain; costs 3.62B gold, you have 104B",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "spend": {
       "res": "gold",
       "cost": 3617391300.9004045,
-      "have": 80753900043.8591,
+      "have": 104234224617.411,
       "gain": 0.6037151702786377,
       "n": 0,
       "order": 0
@@ -1245,15 +1244,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Nobisect blessing 168 -> 169",
-     "why": "now +8,400 All Skill Efficiency; costs 3.30e+63 bits, you have 9.13e+64",
+     "why": "now +8,400 All Skill Efficiency; costs 3.30e+63 bits, you have 3.03e+65",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "spend": {
       "res": "bits",
       "cost": 3.30252079424523e+63,
-      "have": 9.12759953295007e+64,
+      "have": 3.02659145662118e+65,
       "gain": 0,
       "n": 0,
       "order": 1
@@ -1265,15 +1264,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Goharut blessing 138 -> 139",
-     "why": "now +718% Sailing Speed; costs 4.80e+63 bits, you have 9.13e+64",
+     "why": "now +718% Sailing Speed; costs 4.80e+63 bits, you have 3.03e+65",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "spend": {
       "res": "bits",
       "cost": 4.800598310434211e+63,
-      "have": 9.12759953295007e+64,
+      "have": 3.02659145662118e+65,
       "gain": 0,
       "n": 0,
       "order": 2
@@ -1285,15 +1284,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Omniphau blessing 140 -> 141",
-     "why": "now +728% Divinity PTS Gain; costs 43.5M particles, you have 24.7B",
+     "why": "now +728% Divinity PTS Gain; costs 43.5M particles, you have 31.3B",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "spend": {
       "res": "particles",
       "cost": 43522236.12416758,
-      "have": 24707500539.7967,
+      "have": 31330835757.9677,
       "gain": 0.6280193236714976,
       "n": 0,
       "order": 1
@@ -1305,15 +1304,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Purrmep blessing 199 -> 200",
-     "why": "now +776% Sailing Speed; costs 1.17e+35 coins, you have 4.03e+37",
+     "why": "now +776% Sailing Speed; costs 1.17e+35 coins, you have 5.70e+37",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "spend": {
       "res": "coins",
       "cost": 1.1661480730882475e+35,
-      "have": 4.0333876066340236e+37,
+      "have": 5.701985649180282e+37,
       "gain": 0,
       "n": 0,
       "order": 0
@@ -1325,15 +1324,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Flutterbis blessing 130 -> 131",
-     "why": "now +169% Total Damage; costs 894M particles, you have 24.7B",
+     "why": "now +169% Total Damage; costs 894M particles, you have 31.3B",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "spend": {
       "res": "particles",
       "cost": 894163805.6408606,
-      "have": 24707500539.7967,
+      "have": 31330835757.9677,
       "gain": 0,
       "n": 0,
       "order": 2
@@ -1345,15 +1344,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Kattlekruk blessing 114 -> 115",
-     "why": "now +148% Total Damage; costs 7.40e+63 bits, you have 9.13e+64",
+     "why": "now +148% Total Damage; costs 7.40e+63 bits, you have 3.03e+65",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "spend": {
       "res": "bits",
       "cost": 7.395104114874203e+63,
-      "have": 9.12759953295007e+64,
+      "have": 3.02659145662118e+65,
       "gain": 0,
       "n": 0,
       "order": 3
@@ -1365,15 +1364,15 @@
      "who": "Bish",
      "system": "Divinity",
      "text": "Divinity: level Bagur blessing 80 -> 81",
-     "why": "now +520% Sailing Speed; costs 13.3M particles, you have 24.7B",
+     "why": "now +520% Sailing Speed; costs 13.3M particles, you have 31.3B",
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "spend": {
       "res": "particles",
       "cost": 13288396.785101194,
-      "have": 24707500539.7967,
+      "have": 31330835757.9677,
       "gain": 0,
       "n": 0,
       "order": 3
@@ -1399,7 +1398,7 @@
       "order": 1
      },
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Bish",
@@ -1419,7 +1418,7 @@
       "order": 0
      },
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Bish",
@@ -1431,7 +1430,7 @@
      "src": "books.json",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Bish",
@@ -1450,7 +1449,7 @@
       "#20 Mini Fireball, book to 364: +11.1% kills (other preset), takes 108 points"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     }
    ],
    "park": {
@@ -1478,7 +1477,7 @@
      "src": "traps.json",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Tacular",
@@ -1490,19 +1489,19 @@
      "src": "upgrades.json:breeding",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 21,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Tacular",
      "system": "Anvil",
      "text": "Craft Brimstone Launcher (Anvil)",
-     "why": "class EXP/hr +62.9% over your Doublestring Godshooter, damage +49.7%, kills/hr +49.6%; trade: drop rate -0.2%; needs 1 Doublestring Godshooter, 2,000 Deepsea Soul, 100,000 Cracked Shell; a material is gear worn on your account: unequip it first; 2 characters want it, materials make 1; 7 more crafts over +5% for this character (base stats, my read on the trade)",
+     "why": "class EXP/hr +62.9% over your Doublestring Godshooter, damage +49.7%, kills/hr +49.6%; trade: drop rate -0.2%; needs 1 Doublestring Godshooter, 2,000 Deepsea Soul, 100,000 Cracked Shell; a material is gear worn on your account: unequip it first; 2 characters want it, materials make 1; 7 more crafts over +5% for this character (crafts from save 20261221T0025, 37h older than latest) (base stats, my read on the trade)",
      "tier": 2,
      "rank": 0,
      "src": "ready.py",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Tacular",
@@ -1514,7 +1513,19 @@
      "src": "killroy.json",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
+    },
+    {
+     "who": "Tacular",
+     "system": "Super Talents",
+     "text": "Super Talents: you have 1 point to spend",
+     "why": "unspent on the save",
+     "tier": 2,
+     "rank": 0,
+     "src": "save",
+     "save_utc": "2026-12-22T13:25:00+00:00",
+     "need": 0,
+     "age_h": 0.0
     },
     {
      "who": "Tacular",
@@ -1526,7 +1537,7 @@
      "src": "traps.json",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Tacular",
@@ -1538,7 +1549,7 @@
      "src": "traps.json",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Tacular",
@@ -1550,7 +1561,7 @@
      "src": "traps.json",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Tacular",
@@ -1562,34 +1573,34 @@
      "src": "traps.json",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Tacular",
      "system": "Compass",
-     "text": "Compass: spend your dust, 468 levels",
+     "text": "Compass: spend your dust, 478 levels",
      "why": "+39% form damage, +18% dust",
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "items": [
-      "1. Tempest Damage 168 -> 214",
-      "2. Tempest Damage III 162 -> 265",
+      "1. Tempest Damage 168 -> 215",
+      "2. Tempest Damage III 162 -> 267",
       "3. Mountains of Dust 33 -> 55",
-      "4. De Dust I 184 -> 228",
+      "4. De Dust I 184 -> 229",
       "5. Abomination Slayer I 210 -> 248",
       "6. Abomination Slayer XIX 37 -> 51"
      ],
      "more": [
-      "7. Tempest Damage I 462 -> 527",
-      "8. Tempest Damage II 320 -> 384",
+      "7. Tempest Damage I 462 -> 528",
+      "8. Tempest Damage II 320 -> 386",
       "9. Abomination Slayer V 185 -> 208",
       "10. Spire of Dust 8 -> 13",
       "11. Tempest Ultra Damage 5 -> 12",
-      "12. Tempest Heartbeat 260 -> 265",
-      "13. De Dust III 70 -> 74",
-      "14. Tempest Damage VII 16 -> 27",
+      "12. Tempest Heartbeat 260 -> 266",
+      "13. De Dust III 70 -> 75",
+      "14. Tempest Damage VII 16 -> 28",
       "15. Solardust Hoarding 37 -> 38",
       "16. Tempest Damage VI 54 -> 63",
       "17. Abomination Slayer XXII 59 -> 66"
@@ -1602,23 +1613,23 @@
      "who": "Tacular",
      "system": "Breeding",
      "text": "Dead DNA: trash every pet you don't keep, 9 to 11 DNA each",
-     "why": "game code: Rock Tumbler +6 per trash, Crucible x1; about 9 trashes for Grand Martial 53. Biggest lever: Crucible wave 5 (you're at 0) makes it 11 to 14 (Crucible opens from Luminous Menagerie)",
+     "why": "game code: Rock Tumbler +6 per trash, Crucible x1; about 5 trashes for Grand Martial 54. Biggest lever: Crucible wave 5 (you're at 0) makes it 11 to 14 (Crucible opens from Luminous Menagerie)",
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "need": 21,
      "age_h": 0.0
     },
     {
      "who": "Tacular",
      "system": "Breeding",
-     "text": "Breeding: 5 territory pet swaps, about +5.2% spice",
-     "why": "The Beach Boys: Stilted Seeker (171K) out, stored Stilted Seeker (Borger gene, 270K) in; Mr Johnson's Pottery Class: Mafioso (362K) out, stored Whale (Badumdum gene, 220K) in; Branchial Heirarchy: Mafioso (189K) out, stored Mafioso (Forager gene, 362K) in; Dr. Def, phD MD: Stilted Seeker (165K) out, stored Stilted Seeker (Borger gene, 171K) in; The Sands of Time: Stilted Seeker (175K) out, stored Stilted Seeker (Borger gene, 284K) in (Toolbox forage formula; spice per bar fill is my read)",
+     "text": "Breeding: 5 territory pet swaps, about +5.4% spice",
+     "why": "The Beach Boys: Stilted Seeker (171K) out, stored Stilted Seeker (Borger gene, 270K) in; Dr. Def, phD MD: Stilted Seeker (165K) out, stored Stilted Seeker (Borger gene, 171K) in; Green Eggs and BLAM: Mafioso (370K) out, stored Whale (Badumdum gene, 220K) in; Branchial Heirarchy: Mafioso (189K) out, stored Mafioso (Forager gene, 370K) in; The Sands of Time: Stilted Seeker (175K) out, stored Stilted Seeker (Borger gene, 309K) in (Toolbox forage formula; spice per bar fill is my read)",
      "tier": 3,
      "rank": 1,
      "src": "territory.py",
-     "save_utc": "20261221T0025",
+     "save_utc": "20261222T1325",
      "need": 21,
      "age_h": null
     },
@@ -1630,7 +1641,7 @@
      "tier": 3,
      "rank": 5,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "need": 21,
      "age_h": 0.0
     },
@@ -1651,7 +1662,7 @@
       "#34 Ballista, book to 364: +5.8% kills, takes 143 points"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Tacular",
@@ -1663,7 +1674,7 @@
      "src": "traps.json",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Tacular",
@@ -1675,7 +1686,7 @@
      "src": "traps.json",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     }
    ],
    "park": {
@@ -1704,19 +1715,19 @@
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 54,
      "serves": "gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)",
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Totle",
      "system": "Anvil",
      "text": "Craft Prehistoric Battlehair (Anvil)",
-     "why": "class EXP/hr +11.1% over your Emperor Kabuto, coins +1.9%, damage +1.5%; trade: kills/hr -0.3%; needs 1 Emperor Kabuto, 150,000 Prehistrium Bar; a material is gear worn on your account: unequip it first; 5 more crafts over +5% for this character (base stats, my read on the trade)",
+     "why": "class EXP/hr +11.1% over your Emperor Kabuto, coins +1.9%, damage +1.5%; trade: kills/hr -0.3%; needs 1 Emperor Kabuto, 150,000 Prehistrium Bar; a material is gear worn on your account: unequip it first; 5 more crafts over +5% for this character (crafts from save 20261221T0025, 37h older than latest) (base stats, my read on the trade)",
      "tier": 2,
      "rank": 0,
      "src": "ready.py",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Totle",
@@ -1729,7 +1740,7 @@
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 54,
      "serves": "gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)",
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Totle",
@@ -1741,7 +1752,7 @@
      "src": "books.json",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Totle",
@@ -1760,7 +1771,7 @@
       "#39 Eternal Luk, book to 364: +4.05% damage (other preset), takes 264 points"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     }
    ],
    "park": {
@@ -1789,19 +1800,19 @@
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 21,
      "serves": "feeds salt lick: salts pay for Salt Lick levels",
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Matic",
      "system": "Anvil",
      "text": "Craft Brimstone Warraxe (Anvil)",
-     "why": "class EXP/hr +66.4% over your Massive Godbreaker, damage +53.3%, kills/hr +52.8%; trade: drop rate -0.2%; needs 1 Massive Godbreaker, 2,000 Deepsea Soul, 100,000 Earl Tail; a material is gear worn on your account: unequip it first; 10 more crafts over +5% for this character (base stats, my read on the trade)",
+     "why": "class EXP/hr +66.4% over your Massive Godbreaker, damage +53.3%, kills/hr +52.8%; trade: drop rate -0.2%; needs 1 Massive Godbreaker, 2,000 Deepsea Soul, 100,000 Earl Tail; a material is gear worn on your account: unequip it first; 10 more crafts over +5% for this character (crafts from save 20261221T0025, 37h older than latest) (base stats, my read on the trade)",
      "tier": 2,
      "rank": 0,
      "src": "ready.py",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Matic",
@@ -1820,7 +1831,7 @@
       "#29 Power Strike, book to 364: +7.69% kills, takes 178 points"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     }
    ],
    "park": {
@@ -1842,13 +1853,13 @@
      "who": "Naut",
      "system": "Anvil",
      "text": "Craft Brimstone Aegistaff (Anvil)",
-     "why": "class EXP/hr +65.9% over your Magnifique Godcaster, damage +54.3%, kills/hr +52.4%; trade: drop rate -0.2%; needs 1 Magnifique Godcaster, 2,000 Deepsea Soul, 100,000 Scaled Fragment; a material is gear worn on your account: unequip it first; 7 more crafts over +5% for this character (base stats, my read on the trade)",
+     "why": "class EXP/hr +65.9% over your Magnifique Godcaster, damage +54.3%, kills/hr +52.4%; trade: drop rate -0.2%; needs 1 Magnifique Godcaster, 2,000 Deepsea Soul, 100,000 Scaled Fragment; a material is gear worn on your account: unequip it first; 7 more crafts over +5% for this character (crafts from save 20261221T0025, 37h older than latest) (base stats, my read on the trade)",
      "tier": 2,
      "rank": 0,
      "src": "ready.py",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Naut",
@@ -1867,7 +1878,7 @@
       "#36 Energy Bolt, book to 364: +4.76% kills, takes 140 points"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     }
    ],
    "park": {
@@ -1889,13 +1900,13 @@
      "who": "Topher",
      "system": "Anvil",
      "text": "Craft Brimstone Warraxe (Anvil)",
-     "why": "class EXP/hr +61.2% over your Massive Godbreaker, damage +48.3%, kills/hr +48.0%; trade: drop rate -0.2%; needs 1 Massive Godbreaker, 2,000 Deepsea Soul, 100,000 Earl Tail; a material is gear worn on your account: unequip it first; 5 more crafts over +5% for this character (base stats, my read on the trade)",
+     "why": "class EXP/hr +61.2% over your Massive Godbreaker, damage +48.3%, kills/hr +48.0%; trade: drop rate -0.2%; needs 1 Massive Godbreaker, 2,000 Deepsea Soul, 100,000 Earl Tail; a material is gear worn on your account: unequip it first; 5 more crafts over +5% for this character (crafts from save 20261221T0025, 37h older than latest) (base stats, my read on the trade)",
      "tier": 2,
      "rank": 0,
      "src": "ready.py",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Topher",
@@ -1914,7 +1925,7 @@
       "#31 Power Strike, book to 364: +7% kills, takes 156 points"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     }
    ],
    "park": {
@@ -1934,15 +1945,27 @@
    "actions": [
     {
      "who": "Tachio",
+     "system": "AFK",
+     "text": "Claim AFK gains first: 43h unclaimed",
+     "why": "over the 20h bar; on nothing at  ",
+     "tier": 1,
+     "rank": 0,
+     "src": "ready.py",
+     "save_utc": "2026-12-22T13:25:51Z",
+     "need": 0,
+     "age_h": -0.0
+    },
+    {
+     "who": "Tachio",
      "system": "Anvil",
      "text": "Craft Marbiglass Netting (Anvil)",
-     "why": "Catching efficiency +17.7% over your Copper Netted Net; needs 1 Dreadlo Matted Netting, 2,000,000 Dream Particulate; a material is gear worn on your account: unequip it first; 3 more crafts over +5% for this character (base stats, my read on the trade)",
+     "why": "Catching efficiency +17.7% over your Copper Netted Net; needs 1 Dreadlo Matted Netting, 2,000,000 Dream Particulate; a material is gear worn on your account: unequip it first; 3 more crafts over +5% for this character (crafts from save 20261221T0025, 37h older than latest) (base stats, my read on the trade)",
      "tier": 2,
      "rank": 0,
      "src": "ready.py",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Tachio",
@@ -1952,7 +1975,7 @@
      "tier": 2,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -1964,7 +1987,7 @@
      "tier": 3,
      "rank": 0,
      "src": "save",
-     "save_utc": "2026-12-21T00:25:00+00:00",
+     "save_utc": "2026-12-22T13:25:00+00:00",
      "need": 0,
      "age_h": 0.0
     },
@@ -1978,7 +2001,7 @@
      "src": "books.json",
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     },
     {
      "who": "Tachio",
@@ -1995,7 +2018,7 @@
       "#48 Lucky Clover, book to 364: +1.08% damage (other preset), takes 264 points"
      ],
      "need": 0,
-     "age_h": -0.0
+     "age_h": 37.0
     }
    ],
    "park": {
