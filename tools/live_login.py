@@ -8,7 +8,7 @@ Then a read-only test of _data/{uid}, _vars/_vars, _uid/{uid}. Prints sizes and 
 the repo is public, so no save data and no tokens ever reach the log.
 Writes the refresh token + uid to $GITHUB_ENV-free temp files for the next step (gh secret set).
 """
-import json, os, sys, time, urllib.parse, urllib.request, urllib.error
+import json, os, subprocess, sys, time, urllib.parse, urllib.request, urllib.error
 
 API_KEY = 'AIzaSyAU62kOE6xhSrFqoXQPv6_WHxYilmoUxDk'          # Toolbox firebase/config.js (public web key)
 CLIENT_ID = '267901585099-u6fjd75v6k9gefq7bcokcndv99riir5j'   # Toolbox services/auth/google.js
@@ -50,6 +50,11 @@ def main():
     print(f'::notice title=Google login::{msg}', flush=True)
     with open(os.environ.get('GITHUB_STEP_SUMMARY', '/dev/null'), 'a') as f:
         f.write(f'## {msg}\n')
+
+    # T277: phones don't show the live log, so also post the code as a commit status that Claude can read and pass on in chat
+    if os.environ.get('GH_TOKEN'):
+        subprocess.run(['gh', 'api', f"repos/{os.environ['GITHUB_REPOSITORY']}/statuses/{os.environ['GITHUB_SHA']}", '-f', 'state=pending',
+                        '-f', 'context=idleon-login', '-f', f'description={dc["user_code"]} at {url}'], stdout=subprocess.DEVNULL)
 
     interval, deadline = dc.get('interval', 5), time.time() + dc['expires_in']
     while time.time() < deadline:
