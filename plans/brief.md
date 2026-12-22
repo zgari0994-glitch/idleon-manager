@@ -17,7 +17,7 @@ Timers: Defecaus up; Baba up
 - **Other (no world set)** (5): Meals: put your rank 13 ribbon on Woahtermelon (it's 6) | Meals: merge the rest of the ribbon shelf and hold it for Yu | Royal Armory: spend today's 32 discounted masterclass buys i | Greenstacks: buy 10M each of Saltwater Taffy and Sugar Cooki | Greenstacks: buy out these in the Outer World Town shop ever
 
 ## Characters (full card: python3 tools/card.py <nick>)
-- Zemo (8 to do): Death Note: before the park spot, sit on W7 Puffpuff Ov | Grimoire: Grimoire: don't empty a pile. Keep at least 1 | Grimoire: after the armory buys, in the Grimoire: Wrait || Park AFK: W5 The Hole, Justice monument
+- Zemo (8 to do): Death Note: before the park spot, sit on W7 Puffpuff Ov | Grimoire: don't empty a pile. Keep at least 106B Femurs | Grimoire: after the armory buys, in the Grimoire: Wrait || Park AFK: W5 The Hole, Justice monument
 - Cat (12 to do): Prisma: use 2 of your 5 Prisma: Warriors Rule and Doubl | Emperor: hold your 6 Emperor attempts for Statues week | Emperor: craft the Brimstone Aegistaff before you fight || Park AFK: W5 The Hole, Wisdom monument
 - Ticles (11 to do): Minehead: buy Final Round Fury to 5, Grid Expansion to  | Minehead: put the 2.08K left over into Base Damage II | Minehead: use your 3 Minehead tries. Fish for additive  || Park AFK: W1 Astronomer Passageway
 - Tastic (13 to do): Royal Guardian: outpost points: get every outpost to Ex | Royal Guardian: check these first, they have the most p | Refinery: use Refinery Throttle || Park AFK: W1 Astronomer Passageway
