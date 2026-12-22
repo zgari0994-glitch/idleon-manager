@@ -23,8 +23,8 @@ def apply(b, D, G):
     for d in D.get('decisions') or []:
         name = d['system']
         try:
-            calc = importlib.import_module(d['calc']).build()
-            (ROOT / 'model' / f"{d['calc']}.json").write_text(json.dumps(calc, indent=1))
+            mod, _, fn = d['calc'].partition(':'); calc = getattr(importlib.import_module(mod), fn or 'build')()      # 'module' or 'module:function'
+            (ROOT / 'model' / f"{d['calc'].replace(':', '_')}.json").write_text(json.dumps(calc, indent=1))
             if any(calc.get(k) != v for k, v in (d.get('until_changes') or {}).items()):
                 b.setdefault('review_ended', []).append(f"{name}: {d['ends']}"); continue
             bad = [c for c in d.get('cites') or [] if not cited(c, G)]

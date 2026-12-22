@@ -68,6 +68,70 @@ decisions:
       - who: Global
         text: "do Cat's summoning buys first, then push Endless from {endless} toward {goal} until you lose"
         why: "creators call this one of the biggest levers in the game and you're under half their number. Let mana build up, then rush one lane (Griffy). If you get stuck, units come out about 50% faster in the web version than on Steam (Pulse). Close the Steam game first so the two don't overwrite your save"
+  - system: Alchemy
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch1_review:alchemy
+    verdict: >-
+      Keep the optimizer's particle pick and prisma. Adds what it can't see: creators judge Alchemy by the share of bubbles at 70%, and a
+      handful sit just under it. The new W7 bubbles are far off on purpose, their materials come from W7 maps.
+    ends: "every scaling bubble in the game is at 70%"
+    until_changes: {open: true}
+    cites: ["ZbaPEpGKh7I -", "YP8s3zN6tSM -", "0xjp2t-iukY 00:22:59"]
+    lines:
+      - who: Global
+        needs: near
+        text: "level these {near_n} bubbles with materials to reach 70%: {near}. Skip any you can't afford"
+        why: "{under} of {total} bubbles are under 70% and these are the closest, {near_levels} levels in all. Will309 wants 70% across the board at this stage, and Pulse says a weak Alchemy means a weak account"
+  - system: Stamps
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch1_review:stamps
+    verdict: >-
+      The gap is max levels, not levels: nearly every stamp is already at its max. Raise the ones you can carry the materials for, and
+      save Gilded Stamps for the ones that are only short on materials.
+    ends: "total stamp levels reached 20,000"
+    until_changes: {open: true}
+    cites: ["0NVSqow7ohc -", "kYTVia8QCh4 -", "6sAjlzBW2sk 00:23:28", "rsgOxkgDcNg 00:11:51"]
+    lines:
+      - who: Global
+        needs: raise_n
+        text: "raise the max level on the {raise_n} stamps you can already pay for in full. Start with: {raise_first}"
+        why: "{at_max} of {owned} stamps are sitting at their max, so that's what holds your total at {total:,}. Creators want 15,000 to 18,000 here. Pulse calls Mason Jar the strongest stamp"
+      - who: Global
+        needs: gild
+        text: "use your {gilded} Gilded Stamps on: {gild}"
+        why: "a Gilded Stamp takes 95% off the material cost of one max level (Griffy). You can't pay full price for these, and you can with one"
+  - system: Statues
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch1_review:statues
+    verdict: >-
+      Feisty first, Dragon second. Feisty can be farmed with candy, so it doesn't take a parked character. Dragon needs hours in the Hole
+      or marble, so it waits behind the monuments and Lunarite.
+    ends: "Feisty reached 700 and Dragon reached 400"
+    until_changes: {open: true}
+    cites: ["ZHhQx8EYBQ4 -", "gW6tm8ZXZY0 -"]
+    lines:
+      - who: Global
+        needs: feisty_open
+        text: "burn spare time candy at Poops in the W1 sewers for Feisty statues, on your best drop rate character"
+        why: "Feisty is {feisty} and Pulse wants 700. Feisty times Dragon ({dragon}, he wants 400) is the biggest W7 damage lever because it multiplies damage food"
+  - system: Glimbo
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch1_review:glimbo
+    replaces_src: glimbo.json
+    verdict: >-
+      The optimizer only shows one trade. Creators want the trade count itself up (drop rate and Tome), and first trades cost almost nothing.
+    ends: "Glimbo trades reached 1,200"
+    until_changes: {open: true}
+    cites: ["nYM6fZECXTs -", "ofuB4YV8gkM 00:11:50", "glvAam8Mol8 00:04:53"]
+    lines:
+      - who: Ticles
+        needs: add
+        text: "make these cheap trades, about {add} in total: {cheap}. Click one at a time"
+        why: "uses 5% or less of each stack and takes you from {trades} to about {after} trades. Pulse wants 1,000+ for drop rate and Will309 1,200. Keep Neon Coral, 24h candy, ladles and Zenith Clusters for other things"
   - system: The Hole
     date: 2026-12-22
     reviewed_save: 20261222T1325

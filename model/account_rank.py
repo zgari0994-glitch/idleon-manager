@@ -17,7 +17,7 @@ def readers(D):
     cav = lambda n: A('hole.caverns.' + n)
     stat = lambda n: next(s['level'] for s in A('statues') if s['name'] == n)
     def bub():
-        e = [(z.get('level') or 0) / ((z.get('level') or 0) + z['x2']) for y in A('alchemy.bubbles').values() for z in y if 'decay' in str(z.get('func')).lower()]
+        e = [(z.get('level') or 0) / ((z.get('level') or 0) + z['x2']) for y in A('alchemy.bubbles').values() for z in y if 'decay' in str(z.get('func')).lower() and z['bubbleName'] != 'BUBBLE']   # BUBBLE = placeholder, not in the game yet
         return 100 * sum(x >= .7 for x in e) / len(e)
     v13 = lambda: 100 * avg([(v.get('level') or 0) >= 13 for v in A('alchemy.vials')])
     return {'hole_layers': lambda: avg([cav(n)['layer'] for n in ('motherlode', 'theHive', 'evertree')]),
