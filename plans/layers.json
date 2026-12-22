@@ -4,7 +4,9 @@
  "n": 107,
  "creator_gaps": 12,
  "unmatched_action_systems": {
-  "Ore Munchers": 2
+  "Ore Munchers": 2,
+  "Anvil": 11,
+  "AFK": 1
  },
  "systems": [
   {
@@ -267,6 +269,12 @@
      "who": "Global",
      "text": "Alchemy: level these 9 bubbles with materials to reach 70%: Mr Massacre to 117, Power Trithree to 117, Power Tritwo to 117, Hinge Buster to 164, Farquad Force to 140, Endgame Eff I to 140, Sailor At Heart to 140, Slabi Orefish to 140, Slabi Strength to 140. Skip any you can't afford",
      "why": "21 of 122 bubbles are under 70% and these are the closest, 146 levels in all. Will309 wants 70% across the board at this stage, and Pulse says a weak Alchemy means a weak account",
+     "gain_rank": 0
+    },
+    {
+     "who": "Global",
+     "text": "Alchemy: 200 particle bubble upgrades left today",
+     "why": "unused ones are lost at the daily reset; put them on Dollar Of Agility (+0.15% coins on Ticles, ~1.02K particles a level); Fmj (+0.14% defence on Zemo, ~1.23K particles a level)",
      "gain_rank": 0
     },
     {
@@ -813,55 +821,19 @@
    "steps": [
     {
      "who": "Cat",
-     "text": "Tesseract: 1. Verdon Hoarding 43 -> 46",
-     "why": "+7% form damage, +5% tachyons",
+     "text": "Tesseract: buy these 77 cheap levels first: Arcanist Defence III 41 -> 74, Arcanist Accuracy III 90 -> 101, Fastcasting 76 -> 86, Arcanist Cataclysm III 70 -> 77, Arcanist Damage III 125 -> 131, Arcanist Defence 120 -> 125, Ethereal Opals 19 -> 21, Villager Indoctrination 60 -> 62, Ripple in Spacetime 58 -> 59",
+     "why": "gets you from 2,773 to 2,850 total, which opens Astrology Cultism. Uses at most 42% of any tachyon color",
      "gain_rank": 0
     },
     {
      "who": "Cat",
-     "text": "Tesseract: 2. Arcanist Cataclysm III 70 -> 78",
-     "why": "+7% form damage, +5% tachyons",
-     "gain_rank": 0
-    },
-    {
-     "who": "Cat",
-     "text": "Tesseract: 3. Arcanist Damage III 125 -> 133",
-     "why": "+7% form damage, +5% tachyons",
-     "gain_rank": 0
-    },
-    {
-     "who": "Cat",
-     "text": "Tesseract: 4. Ripple in Spacetime 58 -> 60",
-     "why": "+7% form damage, +5% tachyons",
-     "gain_rank": 0
-    },
-    {
-     "who": "Cat",
-     "text": "Tesseract: 5. Fractal Tesseract 12 -> 13",
-     "why": "+7% form damage, +5% tachyons",
-     "gain_rank": 0
-    },
-    {
-     "who": "Cat",
-     "text": "Tesseract: 6. Arcanist Damage IV 202 -> 211",
-     "why": "+7% form damage, +5% tachyons",
-     "gain_rank": 0
+     "text": "Tesseract: then Astrology Cultism to 3, and spend what's left on: Arcanist Damage III to 133, Ripple in Spacetime to 60, Arcanist Cataclysm III to 78, Verdon Hoarding to 46, Arcanist Damage IV to 211, Fractal Tesseract to 13",
+     "why": "lands you at 2,870. Will309 wants 3,700 for the next Lab jewel, 830 more after this, so more tachyons come next. The rest is the optimizer's order",
+     "gain_rank": 1
     }
    ],
-   "dropped_non_moves": [
-    {
-     "who": "Cat",
-     "text": "Tesseract: Next unlock: Astrology Cultism at 2,850 total levels (now 2,773)",
-     "why": "+7% form damage, +5% tachyons",
-     "gain_rank": 0
-    }
-   ],
-   "consider": [
-    {
-     "kind": "next unlock",
-     "text": "Next unlock: Astrology Cultism at 2,850 total levels (now 2,773)"
-    }
-   ]
+   "dropped_non_moves": [],
+   "consider": []
   },
   {
    "key": "stamps",
@@ -982,6 +954,12 @@
     {
      "who": "Global",
      "text": "Stamps: Level Multitool Stamp 180 -> 181 (+1.35% Laboratory EXP on Tastic, +0.39% Laboratory efficiency on Tachio, +0.28% Trapping efficiency on Bish, costs 1.22e+19 coins)",
+     "why": "",
+     "gain_rank": 0
+    },
+    {
+     "who": "Global",
+     "text": "Stamps: 4 Gilded Stamps unused (use it on the Multitool Stamp max raise: 95% off cuts 1.5B Dust Mote to ~74.8M (you have 747M); +1 level = +1.35% EXP on Tastic)",
      "why": "",
      "gain_rank": 0
     },
@@ -2139,133 +2117,6 @@
    "consider": []
   },
   {
-   "key": "farming",
-   "owners": [
-    "Autiszemo"
-   ],
-   "behind": {
-    "rated": true,
-    "stage": "Mid W7",
-    "account_stage": "Late W7",
-    "stage_gap": 1,
-    "tier": 8,
-    "next_tier": 9,
-    "next_stage": "Late W7",
-    "score": 1,
-    "days_to_next_tier": null,
-    "time_weight": "no tier movement in 8.6 days: unweighted",
-    "sections": [
-     "Farming"
-    ]
-   },
-   "creators": [
-    {
-     "stage": "Early W7",
-     "label": "Crop discoveries to unlock OG",
-     "note": "Before Overgrowth, focus on crop discoveries (ladder r1, done: OG unlocked)",
-     "source": "Griffy 2026-10-16 yxgmoZQ59mY 00:22:14",
-     "date": "2026-10-16",
-     "drivers": [
-      {
-       "name": "Overgrowth unlocked",
-       "data": "account.farming.market.8.level",
-       "target": 1
-      },
-      {
-       "name": "Crops found",
-       "data": "account.farming.cropsFound"
-      }
-     ]
-    },
-    {
-     "stage": "Mid W7",
-     "label": "Rank Boost + More Beenz to 100",
-     "note": "Rank Boost = more land rank XP; production caps at 100x (ladder r2)",
-     "source": "Nocturne 2024-07-25 MgLk7zP1vh8 00:01:32",
-     "date": "2024-07-25",
-     "drivers": [
-      {
-       "name": "Rank Boost level",
-       "data": "account.farming.market.7.level",
-       "target": 100
-      },
-      {
-       "name": "More Beenz level",
-       "data": "account.farming.market.6.level",
-       "target": 100
-      }
-     ]
-    },
-    {
-     "stage": "Mid W7",
-     "label": "Nutritious Soil, Stronger Vines",
-     "note": "Both help, Nutritious Soil is the main focus; Stronger Vines 170 (ladder r3, target my read)",
-     "source": "Griffy 2026-11-07 __0_dvPFI_E 00:17:48",
-     "date": "2026-11-07",
-     "drivers": [
-      {
-       "name": "Nutritious Soil level",
-       "data": "account.farming.market.2.level"
-      },
-      {
-       "name": "Stronger Vines level",
-       "data": "account.farming.market.1.level",
-       "target": 170
-      }
-     ]
-    }
-   ],
-   "creator_gap": false,
-   "data": [
-    {
-     "driver": "Overgrowth unlocked",
-     "now": 1,
-     "target": 1,
-     "note": null
-    },
-    {
-     "driver": "Crops found",
-     "now": 294,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Rank Boost level",
-     "now": 92,
-     "target": 100,
-     "note": null
-    },
-    {
-     "driver": "More Beenz level",
-     "now": 123,
-     "target": 100,
-     "note": null
-    },
-    {
-     "driver": "Nutritious Soil level",
-     "now": 175,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Stronger Vines level",
-     "now": 178,
-     "target": 170,
-     "note": null
-    }
-   ],
-   "steps": [
-    {
-     "who": "Global",
-     "text": "Farming: spend 392 land rank points (Soil EXP Boost +163, Soil EXP Superboost +135, Soil EXP Megaboost +94)",
-     "why": "corgan rankXp: +50.5% rank XP",
-     "gain_rank": 0
-    }
-   ],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
    "key": "equinox",
    "owners": [
     "Autistopher"
@@ -2427,7 +2278,141 @@
      "note": null
     }
    ],
-   "steps": [],
+   "steps": [
+    {
+     "who": "Global",
+     "text": "Equinox: open dream needs dungeons: Defeat the Caustic Glaciaxus (last W3 dungeon boss)",
+     "why": "0/1 done; clears it for +25% Equinox Bar fill rate; 216 boosted dungeon runs banked",
+     "gain_rank": 0
+    }
+   ],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
+   "key": "farming",
+   "owners": [
+    "Autiszemo"
+   ],
+   "behind": {
+    "rated": true,
+    "stage": "Mid W7",
+    "account_stage": "Late W7",
+    "stage_gap": 1,
+    "tier": 8,
+    "next_tier": 9,
+    "next_stage": "Late W7",
+    "score": 1,
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 8.6 days: unweighted",
+    "sections": [
+     "Farming"
+    ]
+   },
+   "creators": [
+    {
+     "stage": "Early W7",
+     "label": "Crop discoveries to unlock OG",
+     "note": "Before Overgrowth, focus on crop discoveries (ladder r1, done: OG unlocked)",
+     "source": "Griffy 2026-10-16 yxgmoZQ59mY 00:22:14",
+     "date": "2026-10-16",
+     "drivers": [
+      {
+       "name": "Overgrowth unlocked",
+       "data": "account.farming.market.8.level",
+       "target": 1
+      },
+      {
+       "name": "Crops found",
+       "data": "account.farming.cropsFound"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Rank Boost + More Beenz to 100",
+     "note": "Rank Boost = more land rank XP; production caps at 100x (ladder r2)",
+     "source": "Nocturne 2024-07-25 MgLk7zP1vh8 00:01:32",
+     "date": "2024-07-25",
+     "drivers": [
+      {
+       "name": "Rank Boost level",
+       "data": "account.farming.market.7.level",
+       "target": 100
+      },
+      {
+       "name": "More Beenz level",
+       "data": "account.farming.market.6.level",
+       "target": 100
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Nutritious Soil, Stronger Vines",
+     "note": "Both help, Nutritious Soil is the main focus; Stronger Vines 170 (ladder r3, target my read)",
+     "source": "Griffy 2026-11-07 __0_dvPFI_E 00:17:48",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Nutritious Soil level",
+       "data": "account.farming.market.2.level"
+      },
+      {
+       "name": "Stronger Vines level",
+       "data": "account.farming.market.1.level",
+       "target": 170
+      }
+     ]
+    }
+   ],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Overgrowth unlocked",
+     "now": 1,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Crops found",
+     "now": 294,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Rank Boost level",
+     "now": 92,
+     "target": 100,
+     "note": null
+    },
+    {
+     "driver": "More Beenz level",
+     "now": 123,
+     "target": 100,
+     "note": null
+    },
+    {
+     "driver": "Nutritious Soil level",
+     "now": 175,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Stronger Vines level",
+     "now": 178,
+     "target": 170,
+     "note": null
+    }
+   ],
+   "steps": [
+    {
+     "who": "Global",
+     "text": "Farming: spend 392 land rank points (Soil EXP Boost +163, Soil EXP Superboost +135, Soil EXP Megaboost +94)",
+     "why": "corgan rankXp: +50.5% rank XP",
+     "gain_rank": 0
+    }
+   ],
    "dropped_non_moves": [],
    "consider": []
   },
@@ -2742,6 +2727,12 @@
     }
    ],
    "steps": [
+    {
+     "who": "Bish",
+     "text": "Divinity: put Naut on the W5 Divinity altar for about 55 minutes, claim, then make the 100% offering for God Rank 7. Transmute what's left, then send Naut back to the park spot",
+     "why": "you have 449B points and the sure offering costs 471B. Naut earns about 80.8B an hour there (optimizer's number, not checked in game). It has to be the real altar for the hours to count (Pulse). Rank 8 costs 1.65T, about 20 hours, so stop after this one",
+     "gain_rank": 0
+    },
     {
      "who": "Bish",
      "text": "Divinity: level Snehebatu blessing 140 -> 141",
@@ -3287,6 +3278,12 @@
      "who": "Global",
      "text": "Statues: burn spare time candy at Poops in the W1 sewers for Feisty statues, on your best drop rate character",
      "why": "Feisty is 413 and Pulse wants 700. Feisty times Dragon (202, he wants 400) is the biggest W7 damage lever because it multiplies damage food",
+     "gain_rank": 0
+    },
+    {
+     "who": "Ticles",
+     "text": "Statues: stop depositing Coral, build the 20,000 stack here",
+     "why": "11,048 / 20,000 owned (9,802 on this character); Onyx needs one exact stack, deposits eat it",
      "gain_rank": 0
     }
    ],
@@ -5103,12 +5100,6 @@
    "steps": [
     {
      "who": "Bish",
-     "text": "God Rank: make offering 1 for rank 7, 4.71B points a try at 1%",
-     "why": "a sure rank costs 471B; you have 56B above corgan's spiral reserve (393B kept); rank up = +3.3% class factor",
-     "gain_rank": 0
-    },
-    {
-     "who": "Bish",
      "text": "Coral Kid: buy Class EXP 5 -> 6",
      "why": "+3.2% claim; costs 580M points, you have 56B above the spiral reserve",
      "gain_rank": 0
@@ -5214,6 +5205,172 @@
      "text": "Coral Reef: next Dancing Coral is +3% Research EXP",
      "why": "1.03K of 2.97K Neon Coral",
      "gain_rank": 2
+    }
+   ],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
+   "key": "dungeons",
+   "owners": [
+    "unassigned in jobs.yaml"
+   ],
+   "behind": {
+    "rated": false,
+    "stage": null,
+    "account_stage": "Late W7",
+    "stage_gap": null,
+    "score": 0,
+    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
+   },
+   "creators": [
+    {
+     "stage": "Late W6",
+     "label": "Dungeon rank 44 -> 45",
+     "note": "Ladder r1 (Toolbox rankReq); trigger says next rank target comes from rankReq",
+     "source": "Toolbox 2026-11-28",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Dungeon rank",
+       "data": "account.dungeons.rank",
+       "target": 45
+      },
+      {
+       "name": "Rank progress",
+       "data": "account.dungeons.progress"
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Flurbos into weapon power, then class XP and accuracy",
+     "note": "Ladder r2: not Mega Crit gambling",
+     "source": "Griffy 2026-10-04",
+     "date": "2026-10-04",
+     "drivers": [
+      {
+       "name": "Flurbos",
+       "data": "account.dungeons.flurbos"
+      },
+      {
+       "name": "Weapon Power level",
+       "data": "account.dungeons.upgrades.0.level"
+      },
+      {
+       "name": "Class Exp level",
+       "data": "account.dungeons.upgrades.2.level"
+      },
+      {
+       "name": "Accuracy level",
+       "data": "account.dungeons.upgrades.5.level"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "-7 keychain at 10% (ideal double-6 = 12%)",
+     "note": "Ladder r3: Diamond Hunk chain BiS with a skill speed roll (~4%); daily world boss in a full party for rolls",
+     "source": "Pulse 2026-09-08",
+     "date": "2026-09-08",
+     "drivers": []
+    },
+    {
+     "stage": "Early W7",
+     "label": "Happy Hour runs: Serrated Rex Rings for the characters",
+     "note": "Ladder r4",
+     "source": "Griffy 2026-09-27",
+     "date": "2026-09-27",
+     "drivers": []
+    },
+    {
+     "stage": "Mid W7",
+     "label": "S-tier RNG items: Tax Ledger 8, Sneaky Cap 5, Super Soda 5",
+     "note": "Ladder r5; tier list is 2022 (old)",
+     "source": "Griffy 2022-09-24",
+     "date": "2022-09-24",
+     "drivers": [
+      {
+       "name": "Tax Ledger",
+       "data": "account.dungeons.rngItems.6.level",
+       "target": 8
+      },
+      {
+       "name": "Sneaky Cap",
+       "data": "account.dungeons.rngItems.28.level",
+       "target": 5
+      },
+      {
+       "name": "Super Soda",
+       "data": "account.dungeons.rngItems.38.level",
+       "target": 5
+      }
+     ]
+    }
+   ],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Dungeon rank",
+     "now": 48,
+     "target": 45,
+     "note": null
+    },
+    {
+     "driver": "Rank progress",
+     "now": 946837,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Flurbos",
+     "now": 95799,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Weapon Power level",
+     "now": 50,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Class Exp level",
+     "now": 24,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Accuracy level",
+     "now": 50,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Tax Ledger",
+     "now": 0,
+     "target": 8,
+     "note": null
+    },
+    {
+     "driver": "Sneaky Cap",
+     "now": 0,
+     "target": 5,
+     "note": null
+    },
+    {
+     "driver": "Super Soda",
+     "now": 0,
+     "target": 5,
+     "note": null
+    }
+   ],
+   "steps": [
+    {
+     "who": "Global",
+     "text": "Dungeons: 216 boosted runs unused",
+     "why": "boosted runs are banked; spend them on dungeon runs for credits/flurbos",
+     "gain_rank": 0
     }
    ],
    "dropped_non_moves": [],
@@ -5502,6 +5659,119 @@
      "text": "Glimbo: make these cheap trades, about 185 in total: Nullo Salt x49, Purple Salt x37, Divinity Pearl x26, Crosslink Salt x14, Deepsea Soul x13, Dioxide Synthesis x12, Voodofish x8, Tuttle x8, Pirate Anchor x6, Purbunni x4. Click one at a time",
      "why": "uses 5% or less of each stack and takes you from 280 to about 465 trades. Pulse wants 1,000+ for drop rate and Will309 1,200. Keep Neon Coral, 24h candy, ladles and Zenith Clusters for other things",
      "gain_rank": 0
+    }
+   ],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
+   "key": "greenstacks",
+   "owners": [
+    "Autistotle"
+   ],
+   "behind": {
+    "rated": true,
+    "stage": "Late W7",
+    "account_stage": "Late W7",
+    "stage_gap": 0,
+    "tier": 3,
+    "next_tier": 8,
+    "next_stage": "Practical Max",
+    "score": 0,
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 8.6 days: unweighted",
+    "sections": [
+     "Greenstacks",
+     "Endangered Greenstacks"
+    ]
+   },
+   "creators": [
+    {
+     "stage": "Late W6",
+     "label": "200 greenstacks",
+     "note": "Ladder r1",
+     "source": "AutoReview",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Greenstacks",
+       "data": "account.looty.greenStackedCount",
+       "target": 200
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "250 greenstacks (Griffy bingo square 230+)",
+     "note": "Ladder r2",
+     "source": "Griffy",
+     "date": "2024-10-17",
+     "drivers": [
+      {
+       "name": "Greenstacks",
+       "data": "account.looty.greenStackedCount",
+       "target": 250
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "400 greenstacks",
+     "note": "Ladder r3",
+     "source": "Pulse",
+     "date": "2026-11-16",
+     "drivers": [
+      {
+       "name": "Greenstacks",
+       "data": "account.looty.greenStackedCount",
+       "target": 400
+      },
+      {
+       "name": "Greenstackable items",
+       "data": "account.looty.greenstackableCount"
+      }
+     ]
+    }
+   ],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Greenstacks",
+     "now": 231,
+     "target": 200,
+     "note": null
+    },
+    {
+     "driver": "Greenstacks",
+     "now": 231,
+     "target": 250,
+     "note": null
+    },
+    {
+     "driver": "Greenstacks",
+     "now": 231,
+     "target": 400,
+     "note": null
+    },
+    {
+     "driver": "Greenstackable items",
+     "now": 472,
+     "target": null,
+     "note": null
+    }
+   ],
+   "steps": [
+    {
+     "who": "Global",
+     "text": "Greenstacks: buy 10M each of Saltwater Taffy and Sugar Cookie from the Shimmerfin Grove shop and put them in storage. If your bag fills, deposit and go again",
+     "why": "that's 2 new greenstacks in one trip, today's stock covers it. You're at 231 and Pulse says 400 is doable",
+     "gain_rank": 0
+    },
+    {
+     "who": "Global",
+     "text": "Greenstacks: buy out these in the Outer World Town shop every day: Potent Speed Potion (6 days), Potent Strength Potion (7 days), Potent EXP Potion (9 days), Potent Life Potion (9 days)",
+     "why": "4 more stacks for a few clicks a day. They only come from the shop, and the stock you skip is gone",
+     "gain_rank": 1
     }
    ],
    "dropped_non_moves": [],
@@ -7524,9 +7794,188 @@
    "consider": [
     {
      "kind": "active goal cost",
-     "text": "active goal pushes back 2 lines, biggest: Ticles: Glimbo: trade Char Coral for Monster Tax x15"
+     "text": "active goal pushes back 2 lines, biggest: Ticles: Craft Brimstone Launcher (Anvil)"
     }
    ]
+  },
+  {
+   "key": "sneaking",
+   "owners": [
+    "Autistacular"
+   ],
+   "behind": {
+    "rated": false,
+    "stage": null,
+    "account_stage": "Late W7",
+    "stage_gap": null,
+    "score": 0,
+    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
+   },
+   "creators": [
+    {
+     "stage": "Early W7",
+     "label": "Break the floor-5 door (flower stack, one breaker)",
+     "note": "Ladder r1",
+     "source": "Pulse",
+     "date": "2026-11-10",
+     "drivers": [
+      {
+       "name": "Door 5 HP dealt",
+       "data": "account.sneaking.doorsCurrentHp.4",
+       "target": 4e+23
+      },
+      {
+       "name": "Floors unlocked",
+       "data": "account.sneaking.unlockedFloors"
+      }
+     ]
+    },
+    {
+     "stage": "Early W7",
+     "label": "Fix charms on all equipment, symbols too",
+     "note": "Ladder r2",
+     "source": "Pulse",
+     "date": "2026-11-10",
+     "drivers": [
+      {
+       "name": "Charm max level",
+       "data": "account.sneaking.itemsMaxLevel[name=Charm].value"
+      },
+      {
+       "name": "Pristine rolls left",
+       "data": "account.sneaking.remainingPristineRolls"
+      },
+      {
+       "name": "Symbol rolls left",
+       "data": "account.sneaking.remainingSymbolRolls"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Ninja Mastery 2 -> 3, black belts at the new bottom floor",
+     "note": "Ladder r3",
+     "source": "Pulse",
+     "date": "2026-11-03",
+     "drivers": [
+      {
+       "name": "Ninja Mastery",
+       "data": "account.sneaking.ninjaMastery",
+       "target": 3
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Gemstones up, Moissanite leveled",
+     "note": "Ladder r4",
+     "source": "Pulse 2026-11-10; Griffy 2026-04-23",
+     "date": "2026-11-10",
+     "drivers": [
+      {
+       "name": "Moissanite bonus %",
+       "data": "account.sneaking.gemStones[name=Moissanite].bonus"
+      },
+      {
+       "name": "Aquamarine bonus %",
+       "data": "account.sneaking.gemStones[name=Aquamarine].bonus"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Jade Emporium 43 -> 52",
+     "note": "Ladder r5",
+     "source": "Griffy 2026-02-21 + 2026-01-29",
+     "date": "2026-02-21",
+     "drivers": [
+      {
+       "name": "Jade Emporium unlocked",
+       "data": "account.sneaking.totalJadeEmporiumUnlocked",
+       "target": 52
+      }
+     ]
+    }
+   ],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Door 5 HP dealt",
+     "now": 0,
+     "target": 4e+23,
+     "note": null
+    },
+    {
+     "driver": "Floors unlocked",
+     "now": 36,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Charm max level",
+     "now": 1455,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Pristine rolls left",
+     "now": 120,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Symbol rolls left",
+     "now": 75,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Ninja Mastery",
+     "now": 3,
+     "target": 3,
+     "note": null
+    },
+    {
+     "driver": "Moissanite bonus %",
+     "now": 184.46977479257208,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Aquamarine bonus %",
+     "now": 25365.119378210846,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Jade Emporium unlocked",
+     "now": 45,
+     "target": 52,
+     "note": null
+    }
+   ],
+   "steps": [
+    {
+     "who": "Tacular",
+     "text": "Sneaking: in Ninja Knowledge, buy Way of Bargain 0 -> 820 before anything else",
+     "why": "Mastery 3 just unlocked it. It makes every other Ninja Knowledge upgrade about 9x cheaper and costs a tiny slice of the jade you have",
+     "gain_rank": 0
+    },
+    {
+     "who": "Tacular",
+     "text": "Sneaking: then spend the rest of your jade on door damage: Mahjong Boosters 472 -> 495, Way of Haste 339 -> 376, True Battering 87 -> 93",
+     "why": "about 18% more door damage. Doors are what's between Mastery 3 and the 6 Will309 wants (Pulse: 8 is easy now). Order is my read, costs are the game's formula",
+     "gain_rank": 1
+    },
+    {
+     "who": "Tacular",
+     "text": "Sneaking: put your best Thundergloves on Totle's twin in place of the nunchaku, and leave the other 9 breaking the door",
+     "why": "every twin out there is on a nunchaku, so you're earning no jade and finding no charms. Totle's twin already wears Scroll of Power, so it's the best looter. My read",
+     "gain_rank": 2
+    }
+   ],
+   "dropped_non_moves": [],
+   "consider": []
   },
   {
    "key": "spelunk",
@@ -10546,165 +10995,6 @@
    "consider": []
   },
   {
-   "key": "dungeons",
-   "owners": [
-    "unassigned in jobs.yaml"
-   ],
-   "behind": {
-    "rated": false,
-    "stage": null,
-    "account_stage": "Late W7",
-    "stage_gap": null,
-    "score": 0,
-    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
-   },
-   "creators": [
-    {
-     "stage": "Late W6",
-     "label": "Dungeon rank 44 -> 45",
-     "note": "Ladder r1 (Toolbox rankReq); trigger says next rank target comes from rankReq",
-     "source": "Toolbox 2026-11-28",
-     "date": "2026-11-28",
-     "drivers": [
-      {
-       "name": "Dungeon rank",
-       "data": "account.dungeons.rank",
-       "target": 45
-      },
-      {
-       "name": "Rank progress",
-       "data": "account.dungeons.progress"
-      }
-     ]
-    },
-    {
-     "stage": "Late W6",
-     "label": "Flurbos into weapon power, then class XP and accuracy",
-     "note": "Ladder r2: not Mega Crit gambling",
-     "source": "Griffy 2026-10-04",
-     "date": "2026-10-04",
-     "drivers": [
-      {
-       "name": "Flurbos",
-       "data": "account.dungeons.flurbos"
-      },
-      {
-       "name": "Weapon Power level",
-       "data": "account.dungeons.upgrades.0.level"
-      },
-      {
-       "name": "Class Exp level",
-       "data": "account.dungeons.upgrades.2.level"
-      },
-      {
-       "name": "Accuracy level",
-       "data": "account.dungeons.upgrades.5.level"
-      }
-     ]
-    },
-    {
-     "stage": "Early W7",
-     "label": "-7 keychain at 10% (ideal double-6 = 12%)",
-     "note": "Ladder r3: Diamond Hunk chain BiS with a skill speed roll (~4%); daily world boss in a full party for rolls",
-     "source": "Pulse 2026-09-08",
-     "date": "2026-09-08",
-     "drivers": []
-    },
-    {
-     "stage": "Early W7",
-     "label": "Happy Hour runs: Serrated Rex Rings for the characters",
-     "note": "Ladder r4",
-     "source": "Griffy 2026-09-27",
-     "date": "2026-09-27",
-     "drivers": []
-    },
-    {
-     "stage": "Mid W7",
-     "label": "S-tier RNG items: Tax Ledger 8, Sneaky Cap 5, Super Soda 5",
-     "note": "Ladder r5; tier list is 2022 (old)",
-     "source": "Griffy 2022-09-24",
-     "date": "2022-09-24",
-     "drivers": [
-      {
-       "name": "Tax Ledger",
-       "data": "account.dungeons.rngItems.6.level",
-       "target": 8
-      },
-      {
-       "name": "Sneaky Cap",
-       "data": "account.dungeons.rngItems.28.level",
-       "target": 5
-      },
-      {
-       "name": "Super Soda",
-       "data": "account.dungeons.rngItems.38.level",
-       "target": 5
-      }
-     ]
-    }
-   ],
-   "creator_gap": false,
-   "data": [
-    {
-     "driver": "Dungeon rank",
-     "now": 48,
-     "target": 45,
-     "note": null
-    },
-    {
-     "driver": "Rank progress",
-     "now": 946837,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Flurbos",
-     "now": 95799,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Weapon Power level",
-     "now": 50,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Class Exp level",
-     "now": 24,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Accuracy level",
-     "now": 50,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Tax Ledger",
-     "now": 0,
-     "target": 8,
-     "note": null
-    },
-    {
-     "driver": "Sneaky Cap",
-     "now": 0,
-     "target": 5,
-     "note": null
-    },
-    {
-     "driver": "Super Soda",
-     "now": 0,
-     "target": 5,
-     "note": null
-    }
-   ],
-   "steps": [],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
    "key": "emperor",
    "owners": [
     "Autistocat"
@@ -11293,106 +11583,6 @@
     {
      "driver": "Gems",
      "now": 25436,
-     "target": null,
-     "note": null
-    }
-   ],
-   "steps": [],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
-   "key": "greenstacks",
-   "owners": [
-    "Autistotle"
-   ],
-   "behind": {
-    "rated": true,
-    "stage": "Late W7",
-    "account_stage": "Late W7",
-    "stage_gap": 0,
-    "tier": 3,
-    "next_tier": 8,
-    "next_stage": "Practical Max",
-    "score": 0,
-    "days_to_next_tier": null,
-    "time_weight": "no tier movement in 8.6 days: unweighted",
-    "sections": [
-     "Greenstacks",
-     "Endangered Greenstacks"
-    ]
-   },
-   "creators": [
-    {
-     "stage": "Late W6",
-     "label": "200 greenstacks",
-     "note": "Ladder r1",
-     "source": "AutoReview",
-     "date": "2026-11-28",
-     "drivers": [
-      {
-       "name": "Greenstacks",
-       "data": "account.looty.greenStackedCount",
-       "target": 200
-      }
-     ]
-    },
-    {
-     "stage": "Early W7",
-     "label": "250 greenstacks (Griffy bingo square 230+)",
-     "note": "Ladder r2",
-     "source": "Griffy",
-     "date": "2024-10-17",
-     "drivers": [
-      {
-       "name": "Greenstacks",
-       "data": "account.looty.greenStackedCount",
-       "target": 250
-      }
-     ]
-    },
-    {
-     "stage": "Late W7",
-     "label": "400 greenstacks",
-     "note": "Ladder r3",
-     "source": "Pulse",
-     "date": "2026-11-16",
-     "drivers": [
-      {
-       "name": "Greenstacks",
-       "data": "account.looty.greenStackedCount",
-       "target": 400
-      },
-      {
-       "name": "Greenstackable items",
-       "data": "account.looty.greenstackableCount"
-      }
-     ]
-    }
-   ],
-   "creator_gap": false,
-   "data": [
-    {
-     "driver": "Greenstacks",
-     "now": 231,
-     "target": 200,
-     "note": null
-    },
-    {
-     "driver": "Greenstacks",
-     "now": 231,
-     "target": 250,
-     "note": null
-    },
-    {
-     "driver": "Greenstacks",
-     "now": 231,
-     "target": 400,
-     "note": null
-    },
-    {
-     "driver": "Greenstackable items",
-     "now": 472,
      "target": null,
      "note": null
     }
@@ -12982,166 +13172,6 @@
      "driver": "Whattso Token",
      "now": true,
      "target": true,
-     "note": null
-    }
-   ],
-   "steps": [],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
-   "key": "sneaking",
-   "owners": [
-    "Autistacular"
-   ],
-   "behind": {
-    "rated": false,
-    "stage": null,
-    "account_stage": "Late W7",
-    "stage_gap": null,
-    "score": 0,
-    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
-   },
-   "creators": [
-    {
-     "stage": "Early W7",
-     "label": "Break the floor-5 door (flower stack, one breaker)",
-     "note": "Ladder r1",
-     "source": "Pulse",
-     "date": "2026-11-10",
-     "drivers": [
-      {
-       "name": "Door 5 HP dealt",
-       "data": "account.sneaking.doorsCurrentHp.4",
-       "target": 4e+23
-      },
-      {
-       "name": "Floors unlocked",
-       "data": "account.sneaking.unlockedFloors"
-      }
-     ]
-    },
-    {
-     "stage": "Early W7",
-     "label": "Fix charms on all equipment, symbols too",
-     "note": "Ladder r2",
-     "source": "Pulse",
-     "date": "2026-11-10",
-     "drivers": [
-      {
-       "name": "Charm max level",
-       "data": "account.sneaking.itemsMaxLevel[name=Charm].value"
-      },
-      {
-       "name": "Pristine rolls left",
-       "data": "account.sneaking.remainingPristineRolls"
-      },
-      {
-       "name": "Symbol rolls left",
-       "data": "account.sneaking.remainingSymbolRolls"
-      }
-     ]
-    },
-    {
-     "stage": "Mid W7",
-     "label": "Ninja Mastery 2 -> 3, black belts at the new bottom floor",
-     "note": "Ladder r3",
-     "source": "Pulse",
-     "date": "2026-11-03",
-     "drivers": [
-      {
-       "name": "Ninja Mastery",
-       "data": "account.sneaking.ninjaMastery",
-       "target": 3
-      }
-     ]
-    },
-    {
-     "stage": "Mid W7",
-     "label": "Gemstones up, Moissanite leveled",
-     "note": "Ladder r4",
-     "source": "Pulse 2026-11-10; Griffy 2026-04-23",
-     "date": "2026-11-10",
-     "drivers": [
-      {
-       "name": "Moissanite bonus %",
-       "data": "account.sneaking.gemStones[name=Moissanite].bonus"
-      },
-      {
-       "name": "Aquamarine bonus %",
-       "data": "account.sneaking.gemStones[name=Aquamarine].bonus"
-      }
-     ]
-    },
-    {
-     "stage": "Mid W7",
-     "label": "Jade Emporium 43 -> 52",
-     "note": "Ladder r5",
-     "source": "Griffy 2026-02-21 + 2026-01-29",
-     "date": "2026-02-21",
-     "drivers": [
-      {
-       "name": "Jade Emporium unlocked",
-       "data": "account.sneaking.totalJadeEmporiumUnlocked",
-       "target": 52
-      }
-     ]
-    }
-   ],
-   "creator_gap": false,
-   "data": [
-    {
-     "driver": "Door 5 HP dealt",
-     "now": 0,
-     "target": 4e+23,
-     "note": null
-    },
-    {
-     "driver": "Floors unlocked",
-     "now": 36,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Charm max level",
-     "now": 1455,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Pristine rolls left",
-     "now": 120,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Symbol rolls left",
-     "now": 75,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Ninja Mastery",
-     "now": 3,
-     "target": 3,
-     "note": null
-    },
-    {
-     "driver": "Moissanite bonus %",
-     "now": 184.46977479257208,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Aquamarine bonus %",
-     "now": 25365.119378210846,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Jade Emporium unlocked",
-     "now": 45,
-     "target": 52,
      "note": null
     }
    ],
