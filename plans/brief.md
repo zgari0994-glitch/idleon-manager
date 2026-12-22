@@ -1,8 +1,8 @@
-# Brief, save 20261222T1325 (0.6 h old at build)
+# Brief, save 20261222T1325 (0.7 h old at build)
 
 Main goal: The Hole (reviewed). biggest gap to what creators say you need. Layers: Motherlode 11, Hive 15, Evertree 13 (they want 25, then 30+). Monument hours: Bravery 453, Justice 447, Wisdom 535 (they want 24,000 each)
-Next: sigils: EMOJI VEGGIE (#14) to 1 [charge in Alchemy sigils (~41.57 one-character hours; no…; sigils: GOOD FORTUNE (#3) to 1 [charge in Alchemy sigils (~0.33 one-character hours; nobo…; sigils: PUMPED KICKS (#1) to 1 [charge in Alchemy sigils (~0.19 one-character hours; nobo…
-To-dos (quick buys): legend_talents: Midusian Appetite to 1 [buy now] +12.313% class-exp-per-hour on Bish; zenith_market: TRUE ZEN to 11 [buy now] +3.196% skill-efficiency on Tachio; stamps: Multitool Stamp to 181 [buy now] +0.387% skill-efficiency on Tachio; stamps: Skelefish Stamp to 23 [buy now] +0.338% skill-efficiency on Totle; atom_collider: Aluminium - Stamp Supercharger (#12) to 10 [buy now] +0.275% skill-efficie…
+Next: sigils: EMOJI VEGGIE (#14) to 1 [charge in Alchemy sigils (~41.57 one-character hours; no…; sigils: GOOD FORTUNE (#3) to 1 [charge in Alchemy sigils (~0.33 one-character hours; nobo…; sigils: BIG MUSCLE (#0) to 1 [charge in Alchemy sigils (~0.13 one-character hours; nobody…
+To-dos (quick buys): legend_talents: Midusian Appetite to 1 [buy now] +12.287% class-exp-per-hour on Bish; zenith_market: TRUE ZEN to 11 [buy now] +3.191% skill-efficiency on Tachio; stamps: Multitool Stamp to 181 [buy now] +0.386% skill-efficiency on Tachio; stamps: Skelefish Stamp to 23 [buy now] +0.338% skill-efficiency on Totle; atom_collider: Aluminium - Stamp Supercharger (#12) to 10 [buy now] +0.275% skill-efficie…
 Timers: Defecaus up; Baba up
 
 ## Global (36 to do, any character)
@@ -18,12 +18,12 @@ Timers: Defecaus up; Baba up
 
 ## Characters (full card: python3 tools/card.py <nick>)
 - Zemo (3 to do): Super Talents: you have 2 points to spend | Grimoire: spend your bones, 21 levels | Library: top 5 books || Park AFK: W5 The Hole, Justice monument
-- Cat (8 to do): Emperor: 4 of 11 fights banked | Killroy: run W3 Thermonuclear Climb this week (Mage slo | Prisma: make Warriors Rule prismatic || Park AFK: W5 The Hole, Wisdom monument
+- Cat (8 to do): Emperor: 6 of 11 fights banked | Killroy: run W3 Thermonuclear Climb this week (Mage slo | Prisma: make Warriors Rule prismatic || Park AFK: W5 The Hole, Wisdom monument
 - Ticles (7 to do): Glimbo: make these cheap trades, about 185 in total: Nu | Sailing: send Boat 2 to The Edge with captain F, and Bo | Sailing: lower the minimum chest one step || Park AFK: W1 Astronomer Passageway
 - Tastic (5 to do): Spelunking: dive W7 Bizarrio | Refinery: use Refinery Throttle | Super Talents: you have 1 point to spend || Park AFK: W1 Astronomer Passageway
 - Bish (13 to do): Divinity: level Snehebatu blessing 140 -> 141 | Divinity: level Arctis blessing 140 -> 141 | Divinity: level Nobisect blessing 168 -> 169 || Park AFK: W5 The Hole, Bravery monument
-- Tacular (15 to do): W7 Meritocracy: vote shiny critters (+700%), then short | Breeding: put Quenchie on the shiny fence | Killroy: run W1 The Base Of The Bark this week (Archer  || Park AFK: W5 The Hole, Bravery monument
-- Totle (3 to do): Research: move 13 shapes/lenses | Lab: swap Conductive Processor for Wood Chip | Library: top 5 books || Park AFK: W1 Astronomer Passageway
+- Tacular (16 to do): W7 Meritocracy: vote shiny critters (+700%), then short | Breeding: put Quenchie on the shiny fence | Dead DNA: buy 1 Grand Martial of Shinytown (267 DNA) || Park AFK: W5 The Hole, Bravery monument
+- Totle (2 to do): Research: move 13 shapes/lenses | Library: top 5 books || Park AFK: W1 Astronomer Passageway
 - Matic (2 to do): Refinery: use Refinery Throttle | Library: top 5 books || Park AFK: W1 Astronomer Passageway
 - Naut (1 to do): Library: top 5 books || Park AFK: W5 The Hole, Wisdom monument
 - Topher (1 to do): Library: top 5 books || Park AFK: W1 Astronomer Passageway
