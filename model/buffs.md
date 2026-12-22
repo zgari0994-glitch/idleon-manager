@@ -1,4 +1,4 @@
-# Buff sources · save 20261222T1325 vs 20261221T0025
+# Buff sources · save 20261222T1356 vs 20261222T1325
 25 stats, 232 sources owned, 179 missing
 
 ## Active: Sources of Crystal Spawn Chance  (12 owned / 3 missing)
@@ -18,7 +18,7 @@
 - [x] Best Crystal Spawn Chance on Non-Jman: 7.0930% (1 in 14.10)
 - [x] Best Crystal Spawn Chance on Jman: 24.6520% (1 in 4.06)
 
-## Drop Rate: Account wide sources of Drop Rate (+7989.2%)  (39 owned / 40 missing)
+## Drop Rate: Account wide sources of Drop Rate (+7994.2%)  (39 owned / 40 missing)
 - [ ] Bosses n Nightmares- Domeo Magmus card:+7.5/10.5% Total Drop Rate (Passive) 5 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Ancient Golem card:+12/28% Total Drop Rate (Passive) 3 -> 7 · Autistronaut
 - [ ] Smolderin' Plateau- Crystal Glunko card:+0/42% Total Drop Rate (Passive) 0 -> 7 · Autistronaut
@@ -37,7 +37,7 @@
 - [ ] Alchemy Bubbles - Droppin Loads: +32.57/39.6% Drop RateNext breakpoint: 90% value at level 630 307 -> 6930 · Autistocat
 - [ ] Sigils - Level 3 Trove: +180/1200% 3 -> 5 · Autistocat
 - [x] Weekly Ballot - Drop Rate: +0.0/96.9%(Buff is Inactive)
-- [ ] Equinox: Faux Jewels: +130/180% Drop Rate 26 -> 36 · Autistopher
+- [ ] Equinox: Faux Jewels: +135/180% Drop Rate 27 -> 36 · Autistopher
 - [x] Armor Set - Efaunt Set: +25.0% Drop Rate
 - [x] Hat Rack - Drop Rate: +181.35%45 hats, 1.55x multi
 - [x] Hat Rack - Drop Rate Multi: +3.1%45 hats, 1.55x multi
@@ -45,7 +45,7 @@
 - [ ] Breeding - Shiny Xylobone: +10/20% Drop Rate 10 -> 20 · Autistacular
 - [ ] Breeding - Shiny Choccie: +5/20% Drop Rate 5 -> 20 · Autistacular
 - [ ] Grey Tome Book: 1.81x higher bonuses from the Tome(1.00 per level: Not scaled by Writhing Grimoire) 81 -> 150 · Autistopher
-- [x] Tome- Red Pages:+237.2% Drop Rate40,780 Total Tome PointsIncreases every 100 points over 8000
+- [x] Tome- Red Pages:+237.2% Drop Rate40,782 Total Tome PointsIncreases every 100 points over 8000
 - [x] Cape Vine - Chains of the Gilded Vaultguard+11.6% Drop Rate MultiPlain Vine: 0.29x
 - [ ] Cape Vine - Lovely Balloon+250% Drop RateNot deposited 0 -> 1 · Autistachio
 - [x] Cape Vine - Molten Cloak+8.7% Drop RatePlain Vine: 0.29x
@@ -296,7 +296,7 @@
 ## Library: Sources of bonus talent levels beyond book levels  (38 owned / 3 missing)
 - [x] Set bonus: Kattlekruk Set: +5/5
 - [x] Companion: Rift Slug: +35/35
-- [ ] ES Family Bonus: +14.Next increase at Class Level: 1051 -> 1118 · account
+- [ ] ES Family Bonus: +14.Next increase at Class Level: 1055 -> 1118 · account
 - [ ] Equinox: Equinox Symbols: +0/24 0 -> 24 · Autistopher
 - [x] W5 Achievement: Maroon Warship: +1/1
 - [x] Rift: Sneaking Mastery: +5/5 (Mastery III)
@@ -370,7 +370,7 @@
 - [ ] Farming Crop Depot - Crayon:+6710.42/7532.1% Mobs 294 -> 330 · Autiszemo
 - [x] Lab Jewel - Emerald Ulthurite: +48/48%
 - [x] Faster Shiny Mob Lv Up Rate Shiny Pets: +177% total
-- [ ] Breeding Upgrade - Grand Martial of Shinytown: +260% 52 -> 300 · Autistacular
+- [ ] Breeding Upgrade - Grand Martial of Shinytown: +265% 53 -> 300 · Autistacular
 - [x] Star Sign: Breedabilli: +15/15%
 - [ ] Star Sign - Seraph Cosmos: Multis Passive signs by 2.144/5x. Increases every 20 Summoning levels. (Note: Some  144 -> 160 · Autistocat
 - [x] Silkrode Nanochip: 2 owned. Doubles star signs when equipped.

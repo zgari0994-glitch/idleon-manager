@@ -1,6 +1,6 @@
 {
  "v": 2,
- "save": "20261222T1325",
+ "save": "20261222T1356",
  "day": "2026-12-22",
  "systems": {
   "achievements": {
@@ -341,7 +341,9 @@
    "target": "0 unspent on all 11, no cap 0",
    "src": "Griffy",
    "finished": false,
-   "flags": [],
+   "flags": [
+    "STALL: live now unchanged 3 pulls"
+   ],
    "cadence": "daily",
    "look_at": "characters[].anvil: producing, cap, availablePoints",
    "who": "every character (own anvil)",
@@ -430,7 +432,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Anvil [feeder] rung 1/3: now 75 (live) -> 0 unspent on all 11, no cap 0. Next: Spend 29 anvil points on Ticles, 11 on Totle (then the 2-4 on the rest) [my_read (data)] (+3 more scored)"
+   "summary": "Anvil [feeder] rung 1/3: now 75 (live) -> 0 unspent on all 11, no cap 0. Next: Spend 29 anvil points on Ticles, 11 on Totle (then the 2-4 on the rest) [my_read (data)] (+3 more scored) | STALL: live now unchanged 3 pulls"
   },
   "arcade": {
    "slug": "arcade",
@@ -440,7 +442,7 @@
    "section": "Arcade",
    "rung": 1,
    "rungs": 3,
-   "now": 169,
+   "now": 0,
    "now_src": "live",
    "now_path": "arcade.balls",
    "stall_src": "now",
@@ -482,7 +484,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Arcade [feeder] rung 1/3: now 169 (live) -> Spend 292 balls on S tier (Tab 1 talent points first). Next: Dump balls into Tab 1 talent points bonus [Griffy]"
+   "summary": "Arcade [feeder] rung 1/3: now 0 (live) -> Spend 292 balls on S tier (Tab 1 talent points first). Next: Dump balls into Tab 1 talent points bonus [Griffy]"
   },
   "armor_sets": {
    "slug": "armor_sets",
@@ -2273,7 +2275,8 @@
    "src": "Pulse",
    "finished": false,
    "flags": [
-    "TARGET HIT (live 94 >= 78): rung 2 done, now rung 3 -> Big pushes in statue week with boost foods (Feasty + drag..."
+    "TARGET HIT (live 94 >= 78): rung 2 done, now rung 3 -> Big pushes in statue week with boost foods (Feasty + drag...",
+    "STALL: live now unchanged 3 pulls"
    ],
    "cadence": "daily",
    "look_at": "emperor attempts + highestEmperorShowdown",
@@ -2316,7 +2319,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Emperor [multiplier] rung 3/3: now 94 (live) -> Big pushes in statue week with boost foods (Feasty + dragon statue multiply foods). Next: Emperor fights on Cat: stand on the small platform next to the boss and auto (skulls bounce) [Griffy 2026-08-03 ypb7kpQov30 00:05:36 + Pulse 2026-10-31 6JgdYbiEKus 00:14:18] (+1 more scored) | TARGET HIT (live 94 >= 78): rung 2 done, now rung 3 -> Big pushes in statue week with boost foods (Feasty + drag..."
+   "summary": "Emperor [multiplier] rung 3/3: now 94 (live) -> Big pushes in statue week with boost foods (Feasty + dragon statue multiply foods). Next: Emperor fights on Cat: stand on the small platform next to the boss and auto (skulls bounce) [Griffy 2026-08-03 ypb7kpQov30 00:05:36 + Pulse 2026-10-31 6JgdYbiEKus 00:14:18] (+1 more scored) | TARGET HIT (live 94 >= 78): rung 2 done, now rung 3 -> Big pushes in statue week with boost foods (Feasty + drag... | STALL: live now unchanged 3 pulls"
   },
   "equinox": {
    "slug": "equinox",
@@ -3149,7 +3152,9 @@
    "target": "570",
    "src": "data",
    "finished": false,
-   "flags": [],
+   "flags": [
+    "STALL: live now unchanged 3 pulls"
+   ],
    "cadence": "weekly",
    "look_at": "bottles, trash, Shimmer points",
    "who": "Autistastic",
@@ -3195,7 +3200,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Islands [independent] rung 2/3: now 162.12 (live) -> 570. Next: Collect trash; buy any missing island stamp [Griffy 2026-09-21 KHuU392EW-4 00:58:30] (+1 more scored)"
+   "summary": "Islands [independent] rung 2/3: now 162.12 (live) -> 570. Next: Collect trash; buy any missing island stamp [Griffy 2026-09-21 KHuU392EW-4 00:58:30] (+1 more scored) | STALL: live now unchanged 3 pulls"
   },
   "jelly_operator": {
    "slug": "jelly_operator",
@@ -3598,7 +3603,7 @@
    "section": "Library",
    "rung": 1,
    "rungs": 3,
-   "now": 154,
+   "now": 155,
    "now_src": "live",
    "now_path": "libraryTimes.bookCount",
    "stall_src": "now",
@@ -3640,7 +3645,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Library [feeder] rung 1/3: now 154 (live) -> Book the card's #1-9 ranked talents to 328 (e.g. Archlord Of The Pirates 223, Dank Rank.... Next: Spend books on the top ranked talent (always show #1-55 rank) [AutoReview + Griffy 2026-10-04]"
+   "summary": "Library [feeder] rung 1/3: now 155 (live) -> Book the card's #1-9 ranked talents to 328 (e.g. Archlord Of The Pirates 223, Dank Rank.... Next: Spend books on the top ranked talent (always show #1-55 rank) [AutoReview + Griffy 2026-10-04]"
   },
   "meals": {
    "slug": "meals",
@@ -5591,7 +5596,7 @@
    "section": "Sushi Station",
    "rung": 1,
    "rungs": 3,
-   "now": 11830358277477400000,
+   "now": 11937359755989100000,
    "now_src": "live",
    "now_path": "sushiStation.currency.bucks",
    "stall_src": "now",
@@ -5640,7 +5645,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Sushi Station [independent] rung 1/3: now 1.18e+19 (live) -> Fuel Capacity III 1. Next: Buy Fuel Capacity III (319M), Sushi Tier Vision (1.07B), Shake N' Bake (1.31B), then Fuel Capacity II/I + F... [AutoReview + data]"
+   "summary": "Sushi Station [independent] rung 1/3: now 1.19e+19 (live) -> Fuel Capacity III 1. Next: Buy Fuel Capacity III (319M), Sushi Tier Vision (1.07B), Shake N' Bake (1.31B), then Fuel Capacity II/I + F... [AutoReview + data]"
   },
   "talents": {
    "slug": "talents",
@@ -5864,7 +5869,7 @@
    "section": "none (AutoReview does not rate it)",
    "rung": 1,
    "rungs": 3,
-   "now": 40767,
+   "now": 40765,
    "now_src": "live",
    "now_path": "tome.totalPoints",
    "stall_src": "now",
@@ -5896,7 +5901,7 @@
    ],
    "helpers": [],
    "split": null,
-   "summary": "Tome [independent] rung 1/3: now 40,767 (live) -> No Tome-only pushes; rank follows account progress. Next: None standalone. When working Bubbles/Menagerie/Arcade, note the Tome gain [Griffy 2026-04-23 kD7KZ5zX6Ss 00:42:49]"
+   "summary": "Tome [independent] rung 1/3: now 40,765 (live) -> No Tome-only pushes; rank follows account progress. Next: None standalone. When working Bubbles/Menagerie/Arcade, note the Tome gain [Griffy 2026-04-23 kD7KZ5zX6Ss 00:42:49]"
   },
   "trapping": {
    "slug": "trapping",
