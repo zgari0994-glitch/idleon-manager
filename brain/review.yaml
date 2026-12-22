@@ -462,6 +462,10 @@ decisions:
         text: "fence order: {fast}, then {meal}, each to level 14"
         why: "a full fence does the first three in about {fast_d:.1f} days and the meal pets in {meal_d:.1f} more. All {under} pets under 14 take about {all_d:.0f} days. One pet makes {per} shiny EXP a day, measured between your saves"
       - who: Tacular
+        needs: order
+        text: "fence order: {order}, each to level 14"
+        why: "faster shinies first, then meal bonuses (Pulse). {under} pets are still under 14"
+      - who: Tacular
         needs: dna
         text: "buy Grand Martial of Shinytown {dna_lv} with Dead DNA, and trash the pets you don't keep"
         why: "{dna_c:.0f} of your {dna_have:.0f} DNA for faster shinies, which Pulse puts first"

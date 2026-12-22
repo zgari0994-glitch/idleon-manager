@@ -85,7 +85,7 @@ def breeding():
     ok = bool(todo) and bool(stuck)
     return {'open': bool(todo), 'stuck': ok or None, 'move': (bool(done and todo) and not ok) or None, 'done': ' and '.join(nice(p['monsterName']) for p, _ in done), 'n': n, 'pet': ' and '.join(nice(p['monsterName']) for p, _ in stuck), 'stuck_n': sum(m for _, m in stuck), 'cap': cap, 'eggs': eggs, 'per': per and short(per), 'first': todo and nice(todo[0]['monsterName']),
             'fast': ', '.join(nice(p['monsterName']) for p in fast), 'fast_d': days(fast, n), 'meal': ' and '.join(nice(p['monsterName']) for p in meal), 'meal_d': days(meal, n), 'timed': (per and fast and meal and True) or None,
-            'under': len(todo), 'all_d': days(todo, n), 'swap': sw[0][1] if sw else None, 'swap_t': sw[0][0].split(': ', 1)[-1] if sw else None,
+            'order': ', then '.join(filter(None, [', '.join(nice(p['monsterName']) for p in fast), ' and '.join(nice(p['monsterName']) for p in meal)])) if not (per and fast and meal) and (fast or meal) else None, 'under': len(todo), 'all_d': days(todo, n), 'swap': sw[0][1] if sw else None, 'swap_t': sw[0][0].split(': ', 1)[-1] if sw else None,
             'dna': dna >= c or None, 'dna_lv': f"{U['level']} -> {U['level'] + 1}", 'dna_c': c, 'dna_have': dna}
 
 
