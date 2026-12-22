@@ -46,7 +46,8 @@ tasks:
 
 ## What matters at each stage
 - S tier (Pulse UrAwekQpjOE): Super Talent Points, Obsolete No More, Shopping Spree, Familiar Firesale, cards, Wowa Woowa. All done.
-- Now: first points in Minehead My Beloved and Two Time Jelly Operation (Pulse DiimMepKdIs 00:23:38, 00:24:08).
+- Now: Midusian Appetite, B+ (Pulse UrAwekQpjOE 00:40:10), best of what's open.
+- Later: Minehead My Beloved and Two Time Jelly Operation. They don't show in game until the Menagerie unlock at rank 23 (Toolbox menagerie unlock 14). Rank 33 adds +3 max to some talents.
 
 ## What to skip
 - Big Sig Fig, gold charms, blessing luck: C tier. Lab EXP: only if your EXP is broken (Pulse UrAwekQpjOE).

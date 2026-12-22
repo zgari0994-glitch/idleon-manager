@@ -831,15 +831,15 @@ decisions:
     calc: batch5_review:legend
     replaces_src: any
     verdict: >-
-      Pulse grades Golden Food and Lab EXP as B tier. The two late talents each take a Depth Charge off or open a Jelly slot on the first point, which he calls worth about 3x, and both systems are stuck. The split is my read.
-    ends: "never on its own: it is checked every pull"
+      Every talent Pulse grades S or A is maxed. Minehead My Beloved and Two Time Jelly Operation were picked first and that was wrong: they're locked until Menagerie rank 23 (Zack caught it Dec 22). Of what's open, Midusian Appetite has the best grade and the optimizer ranks it first too.
+    ends: "the two new white talents are unlocked"
     until_changes: {open: true}
-    cites: ["DiimMepKdIs 00:23:38", "DiimMepKdIs 00:24:08", "UrAwekQpjOE 00:19:29", "UrAwekQpjOE 00:26:14"]
+    cites: ["UrAwekQpjOE 00:40:10", "UrAwekQpjOE 00:49:37", "d5rlLej6x8U 00:14:15"]
     lines:
       - who: Global
         needs: pts
-        text: "spend your free Legend Talent points: {how}"
-        why: "the first point in each gives 1.5x plus one less Depth Charge or one more Jelly slot, and you're stuck in both. How to split them is my read"
+        text: "put {pts} Legend points in Midusian Appetite ({lv} to {to} of {max})"
+        why: "What I think: +{gf:,}% golden food, and it also raises kills and class EXP in the optimizer. What creators think: Pulse grades it B+, the best of what you have left, and every S and A tier is done"
   - system: Library
     date: 2026-12-22
     reviewed_save: 20261222T1325

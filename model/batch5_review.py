@@ -128,13 +128,10 @@ def minehead():
 
 
 def legend():
-    """Three late talents worth starting: the first point in each new minigame talent pays more than any later one."""
-    L = load().get('account.legendTalents'); T = {t['name']: t['level'] for t in L['talents']}; p = L['pointsLeftToSpend']; mh, je = T['Minehead_My_Beloved'], T['Two_Time_Jelly_Operation']; out = []
-    while p > 0 and (mh < 6 or je < 6):      # first point each, then finish Minehead's next depth charge, then Jelly's next slot
-        if mh == 0 or (je > 0 and mh <= je + 1 and mh < 6) or je >= 6: mh += 1; out.append('m')
-        else: je += 1; out.append('j')
-        p -= 1
-    return {'open': True, 'pts': len(out) or None, 'how': ' and '.join(f"{out.count(k)} in {n}" for k, n in (('m', 'Minehead My Beloved'), ('j', 'Two Time Jelly Operation')) if out.count(k))}
+    """Midusian Appetite is the best-graded talent still open. The two minigame talents only exist after a Menagerie unlock (rank 23)."""
+    D = load(); L = D.get('account.legendTalents'); T = {t['name']: t for t in L['talents']}; m = T['Midusian_Appetite']; p = L['pointsLeftToSpend']; men = D.get('account.menagerie')
+    u = next(x for x in men['unlocks'] if 'White Legend Talents' in x['name']); k = min(p, m['maxLevel'] - m['level'])
+    return {'open': not u['owned'], 'pts': k if k > 0 else None, 'lv': m['level'], 'to': m['level'] + k, 'max': m['maxLevel'], 'gf': m['x2'] * k, 'need': u['rankRequired'], 'rank': men['rank']}
 
 
 if __name__ == '__main__':
