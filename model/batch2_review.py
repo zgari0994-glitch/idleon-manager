@@ -70,8 +70,8 @@ def divinity():
     sure = min((num(o['cost']) / o['chance'] for o in v['offerings']))
     base = lambda k: 20 * (k + 1.3) ** 2.3 * 2.2 ** k + 60
     af = (sure / base(n)) ** (1 / (n - 2)); nxt = base(n + 1) * af ** (n - 1)
-    J = json.load(open(ROOT / 'results' / 'corgan' / 'coralkid.json'))
-    if J.get('snapshot') != D.stamp: raise ValueError(f"Coral Kid results are from save {J.get('snapshot')}")
+    from batch4_review import res
+    J = res(D, 'coralkid')      # same-day second pull keeps the morning's optimizer run (T277); only the points per hour is used
     best = max(J['parked_rates'], key=lambda c: c['points_hr'] or 0); hr = best['points_hr'] or 0
     want = sure / .9; hours = max(0, want - pts) / hr if hr else None      # Pulse: spend about 90%, transmute the rest
     short_trip = hours is not None and hours <= 3

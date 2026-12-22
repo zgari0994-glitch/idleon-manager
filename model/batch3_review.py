@@ -138,13 +138,20 @@ def compass():
     return {'open': True, 'ex': ex and f'{ex[0]} -> {ex[1]}', 'ex_pct': ex and 100 * ex[3], 'ex_on': pick and nice(pick), 'ex_hold': (ex and not pick) or None, 'ex_use': (ex and pick) and True, 'ex_lv': pick and st[pick][0], 'path': path and f"{p['level']} -> {path}", 'opened': ups(opened), 'dust': ups(a), 'dmg': ups(b[:6]), 'bank': f'{have[0] / 1e12:.2f}T', **held(H, N, have, bal, lambda n: U[n]['lv'])}
 
 
+def res(D, f):
+    from batch4_review import res as r      # one freshness rule for every review: optimizer results up to 36h old
+    return r(D, f)
+
+
 def spelunking():
     """Dives from corgan's cave sim (3 characters on saved stamina), then Pulse's shop picks and POW with the amber in the bank. POW per depth = Toolbox getSpelunkingUpgradeBonus."""
     from score import NICK
-    D = load(); s = D.get('account.spelunking'); J = json.load(open(ROOT / 'results' / 'corgan' / 'spelunk.json'))
-    if J.get('snapshot') != D.stamp: raise ValueError(f"cave results are from save {J.get('snapshot')}")
-    rows = sorted((r for r in J['modes']['saved']['compare_caves']['rows'] if r['newDepths'] >= 10), key=lambda r: -r['newDepths'])
-    ch = sorted((c for c in J['inputs']['characters'] if c['stamina'] >= c['max']), key=lambda c: -c['stamina']); nick = [NICK[c['name']] for c in ch]
+    D = load(); s = D.get('account.spelunking'); J = res(D, 'spelunk')
+    # same-day second pull keeps the morning's sim (T277): records and stamina come from this save, so a dive already done drops off
+    was = {c['id']: c['record_depth'] for c in J['inputs']['caves']}; beat = {k: max(0, num(s['bestCaveLevels'][k]) - v) for k, v in was.items()}
+    rows = [dict(r, newDepths=r['newDepths'] - beat.get(r['config']['cave'], 0)) for r in J['modes']['saved']['compare_caves']['rows']]
+    rows = sorted((r for r in rows if r['newDepths'] >= 10), key=lambda r: -r['newDepths'])
+    ch = sorted((dict(c, stamina=x['currentStamina']) for c, x in zip(J['inputs']['characters'], s['charactersStamina']) if x['isFull']), key=lambda c: -c['stamina']); nick = [NICK[c['name']] for c in ch]
     if 'Tastic' in nick: nick.remove('Tastic'); nick.insert(0, 'Tastic')      # his talents buff the run (Zack)
     # Tastic goes with the first group; the last cave gets the Overstim (Pulse), the rest follow by new depths
     deep = max(rows, key=lambda r: r['amber'], default=None); rows = ([deep] + [r for r in rows if r is not deep]) if deep else []
@@ -190,13 +197,12 @@ def spelunking():
 def worship():
     """Speaks up only when the optimizer's own tower layout beats a record by 10+ waves, or someone's charge is about to cap."""
     from score import NICK
-    D = load(); J = json.load(open(ROOT / 'results' / 'corgan' / 'worship.json'))
-    if J.get('snapshot') != D.stamp: raise ValueError(f"tower results are from save {J.get('snapshot')}")
+    D = load(); J = res(D, 'worship'); live = {c['name']: num(c['worship']['currentCharge']) for c in D.raw.get('characters') or D.raw['charactersData']}      # charge from this save, sim from today's run (T277)
     best = None
     for t in J['all_trials']:
         r = max(t['rows'], key=lambda r: r['mean_wave']); up = r['mean_wave'] - r['best']
-        if up >= 10 and r['charge_now'] >= r['charge'] and (not best or up > best[0]): best = (up, t['name'].split(' - ')[-1], NICK[r['name']], r['best'], r['mean_wave'])
-    full = [NICK[c['name']] for c in J['characters'] if c['overview']['charge_now'] >= .9 * c['overview']['charge_max']]
+        if up >= 10 and live[r['name']] >= r['charge'] and (not best or up > best[0]): best = (up, t['name'].split(' - ')[-1], NICK[r['name']], r['best'], r['mean_wave'])
+    full = [NICK[c['name']] for c in J['characters'] if live[c['name']] >= .9 * c['overview']['charge_max']]
     w = [t['maxWave'] for t in D.get('account.totems')]
     return {'open': sum(w) / len(w) < 160, 'avg': sum(w) / len(w), 'push': bool(best) or None, 'map': best and best[1], 'who': best and best[2], 'rec': best and best[3], 'sim': best and best[4], 'full': ', '.join(full) or None}
 
