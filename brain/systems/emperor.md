@@ -75,11 +75,14 @@ stages:
 <!-- STAGES:END -->
 
 <!-- CLAIMS:START (tools/build_library.py rewrites this block) -->
-## Every creator claim (23, newest first)
+## Every creator claim (30, newest first)
 **1 claims are newer than the guide above: recheck it.**
 ### No date (never beats a dated claim)
 - Will eventually need Emperor Opals. (Griffy, [_nfvmtYPP8o 01:33:44](https://youtu.be/_nfvmtYPP8o?t=5624))
 ### 2026
+- Emperor bonus is one of the biggest direct boosts to emperor and a sleeper mechanic; A tier (Pulse 2026-12-16, [hWKYgS0ALBk 0:0](https://youtu.be/hWKYgS0ALBk?t=0))
+- Emperor bonuses arcade pick has many strong bonuses within it; A tier. (Pulse 2026-12-13, [8rWDeyiFR6A 0:0](https://youtu.be/8rWDeyiFR6A?t=0))
+- Get demented emperor opals on every character; he is missing a lot. (Will309 2026-12-10, [0NVSqow7ohc 0:0](https://youtu.be/0NVSqow7ohc?t=0))
 - He considers the next Emperor-showdown progress realistically possible only during statue week. (Pulse 2026-11-16, [glvAam8Mol8 00:06:48](https://youtu.be/glvAam8Mol8?t=408))
 - The weapons pack's 6x bigger damage on a golden vine now rapidly increases gains, which matters for emperor pushing. (Pulse 2026-11-01, [UcgdzLvBLMc 00:02:04](https://youtu.be/UcgdzLvBLMc?t=124))
 - Needs to redo his prince setup because the update gave an extra bit of gains. (Pulse 2026-11-01, [UcgdzLvBLMc 00:02:35](https://youtu.be/UcgdzLvBLMc?t=155))
@@ -101,6 +104,11 @@ stages:
 - Skulls repeatedly bouncing on the upper platform make Arcane Cultist strong at farming Emperor. (Griffy 2026-08-03, [ypb7kpQov30 00:05:36](https://youtu.be/ypb7kpQov30?t=336))
 - Increase damage to advance Emperor. (Griffy 2026-04-23, [kD7KZ5zX6Ss 00:56:07](https://youtu.be/kD7KZ5zX6Ss?t=3367))
 - More damage can help with Emperor kills. (Griffy 2026-01-29, [Rr5KiEflTWE 00:20:25](https://youtu.be/Rr5KiEflTWE?t=1225))
+### 2025
+- Kill Emperor after reaching the samurai map in world 6; he now drops a jewel instead of the old drops that unlocks world 7 (Will309 2025-11-10, [IGFyBgmhos8 0:0](https://youtu.be/IGFyBgmhos8?t=0))
+- Emperor became incredibly easy to fight (Will309 2025-11-10, [IGFyBgmhos8 0:0](https://youtu.be/IGFyBgmhos8?t=0))
+- Emperor HP scales slower; narrator beat difficult emperor day one so reap your emperor (Will309 2025-11-10, [IGFyBgmhos8 0:0](https://youtu.be/IGFyBgmhos8?t=0))
+- Emperor set needs seven equipment including Bramble emperor pendant unlocked in tasks (Will309 2025-11-10, [IGFyBgmhos8 0:0](https://youtu.be/IGFyBgmhos8?t=0))
 ### 2022
 - Spend Emperor opals per day into the floor shop and party dungeons for a big boost starting World 5 (Griffy 2022-12-06, [OCFMMBCcHsw 00:08:44](https://youtu.be/OCFMMBCcHsw?t=524))
 <!-- CLAIMS:END -->

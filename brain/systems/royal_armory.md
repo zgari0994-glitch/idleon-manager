@@ -78,9 +78,11 @@ stages:
 <!-- STAGES:END -->
 
 <!-- CLAIMS:START (tools/build_library.py rewrites this block) -->
-## Every creator claim (250, newest first)
+## Every creator claim (253, newest first)
 ### 2026
+- Fixed late-game Royal Guardian upgrade statewide propaganda not giving its bonus correctly. (Pulse 2026-12-18, [DdftnHkzXko 0:0](https://youtu.be/DdftnHkzXko?t=0))
 - Outposts on the new mining maps were fixed and reset. (Pulse 2026-12-18, [DdftnHkzXko 0:0](https://youtu.be/DdftnHkzXko?t=0))
+- Royal armory lists new maps and kills required; put militia on those maps to unlock them. (Pulse 2026-12-17, [Y_TWIBKezKM 0:0](https://youtu.be/Y_TWIBKezKM?t=0))
 - Royal Guardian outpost points cannot be refunded; do not overinvest in Expanded Barracks. (Pulse 2026-11-29, [p_sdoTnpX6c 0:0](https://youtu.be/p_sdoTnpX6c?t=0))
 - Advanced Logistics may become needed once nodes stop clearing around E22. (Pulse 2026-11-29, [p_sdoTnpX6c 0:0](https://youtu.be/p_sdoTnpX6c?t=0))
 - Farm the Sandy royal statue on Royal Guardian first; its drop rate is a true multi. (Pulse 2026-11-28, [MJnPHGUgues 0:0](https://youtu.be/MJnPHGUgues?t=0))
@@ -186,6 +188,7 @@ stages:
 - A later shelf upgrade (statue flare? after global decree near command rank) unlocks supering royal guardian talents (Pulse 2026-09-20, [DWEVaYI4iWA 00:15:19](https://youtu.be/DWEVaYI4iWA?t=919))
 - Second RG uses your highest level between master classes; can buff marble chance and collection rate or clear chance (Pulse 2026-09-20, [DWEVaYI4iWA 00:11:14](https://youtu.be/DWEVaYI4iWA?t=674))
 - Amber horde gets better with more royal statues; RG line is good for supers and great for skilling (Pulse 2026-09-20, [DWEVaYI4iWA 00:15:19](https://youtu.be/DWEVaYI4iWA?t=919))
+- Bug fix: marble drop chance on royal guardians dropping below 100 and causing issues is fixed; check if your marble drops were affected. (Will309 2026-09-19, [c8UnU-fHMgQ 0:0](https://youtu.be/c8UnU-fHMgQ?t=0))
 - Royal Guardian commander rank now gives a new unit every rank from rank one instead of from rank four (Pulse 2026-09-18, [1r5m4CvmZ-0 00:10:42](https://youtu.be/1r5m4CvmZ-0?t=642))
 - Rank EXP to rank up increased slightly retroactively so higher ranks are not arbitrarily ahead (Pulse 2026-09-18, [1r5m4CvmZ-0 00:10:42](https://youtu.be/1r5m4CvmZ-0?t=642))
 - Jelly bonuses include extra cooking mastery points an extra research point royal guardian bonuses and Monles extra insight (Pulse 2026-09-18, [Clh4jktUs48 00:06:06](https://youtu.be/Clh4jktUs48?t=366))

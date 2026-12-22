@@ -31,7 +31,7 @@ guide_written: 2026-12-21
 - Zack thought he was maxed at red. The save says most are at the first tier.
 
 <!-- CLAIMS:START (tools/build_library.py rewrites this block) -->
-## Every creator claim (73, newest first)
+## Every creator claim (76, newest first)
 **4 claims are newer than the guide above: recheck it.**
 ### No date (never beats a dated claim)
 - High crystal spawn chance makes crystals trivial; best way is farming boring bricks and upgrading crystal stamp. (Griffy, [iMPdXEXMj7g 01:41:02](https://youtu.be/iMPdXEXMj7g?t=6062))
@@ -39,6 +39,9 @@ guide_written: 2026-12-21
 - A sigil guarantees first box of the day spawns crystal mobs (garbled). (Griffy, [iMPdXEXMj7g 12:19:19](https://youtu.be/iMPdXEXMj7g?t=44359))
 - New character placed on the liquid cauldron since sigil three is not worth it. (Griffy, [L8cfVHUE1qQ 11:26:52](https://youtu.be/L8cfVHUE1qQ?t=41212))
 ### 2026
+- More PO box clicking adds up to easy extra points. (Will309 2026-12-19, [L5kisKdeeIE 0:0](https://youtu.be/L5kisKdeeIE?t=0))
+- XP week comes ahead of sigils; sigils was less attractive since crystals got nerfed because sigils was like a mini crystal week. (Pulse 2026-12-06, [1x8mPyvI3RA 0:0](https://youtu.be/1x8mPyvI3RA?t=0))
+- Sigil merit gives 3x higher sigil bonuses not sigil gain rate; people wrongly say it's unneeded due to therapist. (Pulse 2026-12-06, [1x8mPyvI3RA 0:0](https://youtu.be/1x8mPyvI3RA?t=0))
 - Fixed eclectic sigils not giving proper damage bonus based on research grid H6 (Pulse 2026-11-01, [7EkdEAkWYng 00:05:08](https://youtu.be/7EkdEAkWYng?t=308))
 - Fixed issue where 11th character gave no sigil XP in alchemy regardless of placement (Pulse 2026-10-21, [zGmPm34UJzs 00:06:35](https://youtu.be/zGmPm34UJzs?t=395))
 - Skip the Sigil Laboratory node while not working on Sigils. (Griffy 2026-10-16, [yxgmoZQ59mY 01:01:38](https://youtu.be/yxgmoZQ59mY?t=3698))
@@ -62,9 +65,9 @@ guide_written: 2026-12-21
 - Sigil syrup makes voting for sigil speed unnecessary. (Griffy 2026-01-29, [Rr5KiEflTWE 00:09:40](https://youtu.be/Rr5KiEflTWE?t=580))
 - Spelunking sigil syrup can grant liquids or advance sigil leveling. (Griffy 2026-01-29, [Rr5KiEflTWE 00:10:10](https://youtu.be/Rr5KiEflTWE?t=610))
 - Players pursuing advanced sigils should already have plentiful syrups from spelunking. (Griffy 2026-01-29, [Rr5KiEflTWE 00:10:41](https://youtu.be/Rr5KiEflTWE?t=641))
+- Sigils do not progress during Cranium Cooking. (Griffy 2026-01-29, [dliS5ZjijlA 02:57:54](https://youtu.be/dliS5ZjijlA?t=10674))
 - Sigil ballot multiplies sigil XP gain. (Griffy 2026-01-29, [Rr5KiEflTWE 00:09:09](https://youtu.be/Rr5KiEflTWE?t=549))
 - Sigil XP ballot still requires sigils activated in lab. (Griffy 2026-01-29, [Rr5KiEflTWE 00:09:40](https://youtu.be/Rr5KiEflTWE?t=580))
-- Sigils do not progress during Cranium Cooking. (Griffy 2026-01-29, [dliS5ZjijlA 02:57:54](https://youtu.be/dliS5ZjijlA?t=10674))
 - Newer players should finish unlocking alchemy bubbles before prioritizing sigils. (Griffy 2026-01-29, [Rr5KiEflTWE 00:09:40](https://youtu.be/Rr5KiEflTWE?t=580))
 - The belief that sigils are good early is a misconception. (Griffy 2026-01-29, [dliS5ZjijlA 02:33:08](https://youtu.be/dliS5ZjijlA?t=9188))
 - Sailing chest slot purchases are reasonable because each adds one loot pile slot. (Griffy 2026-01-08, [Rh_Oj08oB8A 00:16:25](https://youtu.be/Rh_Oj08oB8A?t=985))

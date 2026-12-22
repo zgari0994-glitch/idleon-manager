@@ -14,12 +14,13 @@ Thread 277, 2026-12-22 (A: Zack "Continue T276, batch 5. Build it, no plan neede
 - ADDED (Zack, Dec 22): Grimoire, Compass and Tesseract spend plans count what holding a pile is worth. Hoarding upgrades pay per power of 10 held, the old walks emptied piles to 1% or less. Now 10% of each such pile stays (KEEP in batch3_review.py), and the card shows the before and after. All unlocks still reached. Armory has the same kind of upgrade (Tip-Top 'sources) at level 0: add it when he buys it.
 - FIXED same day: the Legend line pointed at two talents locked until Menagerie rank 23 (Zack caught it). Now Midusian Appetite. Lesson: Toolbox's legendTalents list includes locked ones with no flag, check account.menagerie.unlocks.
 - Not checked in game: whether Legend Talent points can be moved, what an outpost Barracks level costs, Minehead buys (not simulated).
-- NOT DONE: paid tag merge. Chat not linked to the PC and no zip attached. Same files and steps as in the T276 block.
 - CORRECTED (Zack, Dec 22): mining level is not a blocker, he levels anyone to about 200 in about a minute. Park pick is now 5 on Lunarite, 6 on monuments by choice (muncher_review.py, hole_review.py), so leveling people can't empty the monuments. Pushed, shows on cards at the next pull.
 - Follow-up check: 12:42 PM ET "I pulled" never reached GitHub (newest request 8:27 AM ET). Reviews pass on save 20261222T1325, 0 unreviewed lines.
 - LOGIN: the live-pull Google login expired between the 8:27 AM and 1:12 PM ET pulls Dec 22 (TOKEN_EXPIRED, cause unknown, lasted since Dec 2). Zack signed in again, saved. idleon-login now posts its code as a commit status (context idleon-login), because phones can't see the live log: start the run, read the code from the status, give it to him in chat. He signs in with his existing IdleOn Google account.
 - PULL CHECK DONE on save 20261222T1356 (live, 1:49 PM ET): it was a second pull the same day, so Divinity, Spelunking and Worship fell back to raw lines (they demanded optimizer results from the exact save). FIXED: they take results up to 36h old like the rest, with records, stamina and charge read from the new save. 0 unreviewed lines after the rescore.
-- NEXT TODO: paid tag merge once the PC is linked or the zip is attached.
+- DONE: paid tag merge (Zack attached the zip, Dec 22). 47 videos, 2,396 paid claims: 168 repeated ours, 1 was blank, 2,227 added (2,981 rows, a claim about two systems gets a row for each). Our 543 kept as is. The paid tags have no timestamps. Muncher and Resource Fund claims were moved to ore_munchers (that slug didn't exist when the paid run was set up). The PC folder "My Drive/IdleOn tag run" is not needed anymore.
+- Checked the strongest new claims for 26 systems against the live reviews (top 8 to 16 each, not all 2,227): no decision changes. Killroy: Will309 (Dec 18) repeats Respawn to 40 first, then Time. Equinox: Will309 (Dec 18) says Shades of K first, Griffy (Dec 3) says skip it, Griffy wins. Worship: Will309 wants waves 180 to 200, our review closes at an average of 160, look at that when it gets close (151 now).
+- NEXT TODO: when Lunarite hits rank 5, set the next target (15 or 25) and look at the 5 / 6 park split again.
 
 Thread 276, 2026-12-22 (A: Zack "Continue T275, batch 4. Build it, no plan needed"). Save 20261222T1325, no new pull. Runs green at start.
 - Batch 4 live: Cooking, Meals, Research, Breeding, Death Note, Farming, Gaming, Cogs, Lab (model/batch4_review.py, brain/review.yaml). Guides written on those pages (lab = lab_jewels). Cooking, Breeding, Farming, Death Note added to brain/targets.yaml (no main_goal text). review.py: `replaces_src: any` = the decision covers every raw line of its system. build_library.py maps meals, cog_board and lab pages to their tag names.
@@ -28,7 +29,7 @@ Thread 276, 2026-12-22 (A: Zack "Continue T275, batch 4. Build it, no plan neede
 - FOUND: "put today's ribbons on Peachring 19 -> 20" was about 38 days away, not a daily step.
 - WAITING ON ZACK (can't be undone): (1) bean trade, 5.51B beans, Evolution GMO 216 -> 256, about 5 new crops, costs every crop stack; (2) giving 91.9K ladles to the Blue Jellyfish. Numbers: farming.md, cooking.md.
 - Not checked in game: moving mastery points back out, Zemo's Pufferblob kill rate, Glunko's map.
-- NOT DONE: paid tag merge. Chat not linked to the PC and no zip attached. Files: C:\Users\CLK-Work\My Drive\IdleOn tag run\out\<video_id>.csv. When linked: read each csv, keep only claims our tags/<video_id>.csv for that video lacks, run them through tools/write_tags.py rules, push.
+- Paid tag merge: DONE in T277.
 - DONE in T277: batch 5, the systems still marked "not reviewed yet" (list them from plans/brain.json: actions with no `reviewed`), by creator weight: Traps, Refinery, Royal Guardian, Library, Prisma, Emperor, Killroy, Coral Kid, Menagerie, Jelly, then the rest. Publish after the batch. When Lunarite hits rank 5, a Royal Guardian parks on No Escape lore (Spelunking verdict).
 
 Thread 275, 2026-12-22 (A: Zack "Continue T274, batch 3. Build it, no plan needed"). Save 20261222T1325, no new pull. Runs green at start.
@@ -36,13 +37,13 @@ Thread 275, 2026-12-22 (A: Zack "Continue T274, batch 3. Build it, no plan neede
 - FOUND: Daily Shopping Spree = first 32 masterclass buys a day 80% off, ONE pool for armory + Grimoire + Compass + Tesseract. The save shows the discounted price while any are left, so walks past 32 were 5x too cheap. FIXED in batch 2's Tesseract (use batch3_review.pool(D)). Toolbox's own plan rows already use full price.
 - FOUND: depth power is linear in Toolbox (2 + depths/100), not 1.02x compounding like the in-game text.
 - Not checked in game: the Bizarrio dive (sim), whether a dive resets Overstim, Naut's altar rate from batch 2.
-- Paid tag merge and batch 4: see Thread 276.
+- Paid tag merge: DONE in T277. Batch 4: see Thread 276.
 
 Thread 274, 2026-12-22 (A: Zack "Continue T273, batch 2. Build it, no plan needed"). Save 20261222T1325, no new pull.
 - Batch 2 live: Sneaking, Divinity (God Rank), Greenstacks, Tesseract (model/batch2_review.py, brain/review.yaml). Guides written on all four pages. review.py: new `also_drops` = other systems' lines a decision covers.
 - Finds: Way of Bargain opened at Mastery 3 and sat at 0 (about 9x cheaper Ninja Knowledge). W7 shop stock covers 2 whole greenstacks a day. Nobody at the W5 altar, 22B points short of a sure God Rank 7. Naut's altar rate (80.8B/h) is corgan's, not checked in game: compare it after the trip.
 - FIXED: ready.py gilded-stamp line crashed (a comment swallowed code in batch 1), so every ready-to-claim line was missing from cards. FIXED: rescore/pull save race on plans/ (red rescore 51076198564, the next run was green).
-- Paid tag merge and batch 3: see Thread 275.
+- Paid tag merge: DONE in T277. Batch 3: see Thread 275.
 
 Thread 273, 2026-12-22 (A: Zack "add this decision layer across the board", "I don't want this to take 50 threads but let's start"). Save 20261222T1325.
 - Step 1 DONE and automatic (A: Zack "part of the pull, checking this every day before the cards"): model/account_rank.py + brain/targets.yaml run in zack-pull and zack-rescore before brain.py; the top gap with a reviewed main_goal is the main goal; "Biggest gaps vs creators" block on cards.html, with systems that have unread new videos.

@@ -82,8 +82,9 @@ stages:
 ## Today (written by the decision layer each pull)
 
 <!-- CLAIMS:START (tools/build_library.py rewrites this block) -->
-## Every creator claim (65, newest first)
+## Every creator claim (66, newest first)
 ### 2026
+- Grimoire only at 3300; skull a major drop rate so push Grimoire to 5600 for DR. (Will309 2026-12-18, [ZbaPEpGKh7I 0:0](https://youtu.be/ZbaPEpGKh7I?t=0))
 - Push Grimoire to 5,600 upgrades for the drop rate skull. (Will309 2026-12-18, [ZbaPEpGKh7I 0:0](https://youtu.be/ZbaPEpGKh7I?t=0))
 - Reach the previously discussed thousand target to start accumulating bones for Death Bringer progress; the target's exact name is unstated here. (Griffy 2026-11-07, [__0_dvPFI_E 00:12:21](https://youtu.be/__0_dvPFI_E?t=741))
 - Upgrade damage and accuracy; AFK Info displays accuracy, which must be sufficient to hit the target. (Griffy 2026-10-16, [yxgmoZQ59mY 00:46:35](https://youtu.be/yxgmoZQ59mY?t=2795))

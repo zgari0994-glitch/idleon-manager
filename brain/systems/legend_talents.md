@@ -78,8 +78,10 @@ stages:
 <!-- STAGES:END -->
 
 <!-- CLAIMS:START (tools/build_library.py rewrites this block) -->
-## Every creator claim (272, newest first)
+## Every creator claim (275, newest first)
 ### 2026
+- Fixed Obsidian Artifact from sailing not giving a seventh legend talent point at verisimilitude tier. (Pulse 2026-12-18, [DdftnHkzXko 0:0](https://youtu.be/DdftnHkzXko?t=0))
+- Two spare points; put them in Superb Galerium (Will309 2026-12-03, [nYM6fZECXTs 0:0](https://youtu.be/nYM6fZECXTs?t=0))
 - Put spare Legend Talent points into Superb Gallerium first. (Will309 2026-12-03, [nYM6fZECXTs 0:0](https://youtu.be/nYM6fZECXTs?t=0))
 - Next big unlock is boost to legend talents which is significant; first strike doubles for wizard is just okay; max flare level is good. (Pulse 2026-11-12, [6sAjlzBW2sk 00:11:47](https://youtu.be/6sAjlzBW2sk?t=707))
 - Fixed legend talent printer multi that wasn't giving its full bonus (Pulse 2026-11-01, [7EkdEAkWYng 00:04:06](https://youtu.be/7EkdEAkWYng?t=246))
@@ -341,6 +343,7 @@ stages:
 - Brown 3 more salt boosts refinery; situational as it helps early game salts but is less useful as refinery gets faster. (Griffy 2025-11-10, [GIs09k2bhkY 00:14:24](https://youtu.be/GIs09k2bhkY?t=864))
 - Green 1 gives gold charms in sneaking 1.5x bonus; good early for pushing masteries; late no since mastery 6 does not exist; situational. (Griffy 2025-11-10, [GIs09k2bhkY 00:19:32](https://youtu.be/GIs09k2bhkY?t=1172))
 - Green 4 gives 5x bonuses from Orion and Poppy; their drop rate/stats are weak; situational early; not suggested later. (Griffy 2025-11-10, [GIs09k2bhkY 00:21:35](https://youtu.be/GIs09k2bhkY?t=1295))
+- Four new artifacts: gallery trophy slots, legend talent points, bigger spelunking lore bonuses, one TBD (Will309 2025-11-10, [IGFyBgmhos8 0:0](https://youtu.be/IGFyBgmhos8?t=0))
 ### 2024
 - Star talent choices depend on game stage; start with tab one goblet of hemoglobin for healing on kill reducing food need (Nocturne 2024-10-08, [H_KxJ0Mzv7w 00:14:14](https://youtu.be/H_KxJ0Mzv7w?t=854))
 - Dreamer damage gives more damage per completed equinox cloud (Nocturne 2024-10-08, [H_KxJ0Mzv7w 00:16:47](https://youtu.be/H_KxJ0Mzv7w?t=1007))

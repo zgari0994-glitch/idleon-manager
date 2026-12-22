@@ -86,7 +86,7 @@ stages:
 <!-- STAGES:END -->
 
 <!-- CLAIMS:START (tools/build_library.py rewrites this block) -->
-## Every creator claim (693, newest first)
+## Every creator claim (700, newest first)
 **15 claims are newer than the guide above: recheck it.**
 ### No date (never beats a dated claim)
 - Slush skull gives 2% all stats and is the best in slot worship skull for Bubo. (Griffy, [MTn3MS1e1PU 13:23:12](https://youtu.be/MTn3MS1e1PU?t=48192))
@@ -109,7 +109,14 @@ stages:
 - Push tower defense to waves 190 to 200. (Will309 2026-12-16, [YP8s3zN6tSM 0:0](https://youtu.be/YP8s3zN6tSM?t=0))
 - Aim for waves 160 to 180 with underdeveloped towers. (Will309 2026-12-10, [0NVSqow7ohc 0:0](https://youtu.be/0NVSqow7ohc?t=0))
 - Spend worship charge on each character separately. (Will309 2026-12-10, [0NVSqow7ohc 0:0](https://youtu.be/0NVSqow7ohc?t=0))
+- Push TDs to around 160 to 180 realm; takes time because towers are underdeveloped. (Will309 2026-12-10, [0NVSqow7ohc 0:0](https://youtu.be/0NVSqow7ohc?t=0))
+- Worship merit lets you snapshot progress by doing a TD run and saving so you keep it off week. (Pulse 2026-12-06, [1x8mPyvI3RA 0:0](https://youtu.be/1x8mPyvI3RA?t=0))
+- Put construction characters and Death Bringer on construction crate and Elemental Sorcerer on divine crate (Griffy 2026-12-03, [kYTVia8QCh4 0:0](https://youtu.be/kYTVia8QCh4?t=0))
+- Unlocked new upgrade boxes: death storage unit weapon power attack speed construction build rate worship crate divinity crate trapping crate (Griffy 2026-12-03, [kYTVia8QCh4 0:0](https://youtu.be/kYTVia8QCh4?t=0))
+- Make sure you spend your worship charge (Will309 2026-12-03, [nYM6fZECXTs 0:0](https://youtu.be/nYM6fZECXTs?t=0))
 - Tower defense should be at waves 190 to 200. (Will309 2026-12-03, [nYM6fZECXTs 0:0](https://youtu.be/nYM6fZECXTs?t=0))
+- TD should be closer to 190 to 200 (Will309 2026-12-03, [nYM6fZECXTs 0:0](https://youtu.be/nYM6fZECXTs?t=0))
+- Critters and souls per combined trapping and worship level over 100; unsure if combined across characters (Griffy 2026-11-22, [Px-c27K3Kh4 0:0](https://youtu.be/Px-c27K3Kh4?t=0))
 - Although seventeen hundred waves may be possible, he considers easier available gains preferable to that grind. (Pulse 2026-11-16, [glvAam8Mol8 00:03:36](https://youtu.be/glvAam8Mol8?t=216))
 - He wants a Manifested? Skull on at least one character. (Griffy 2026-11-07, [__0_dvPFI_E 00:50:13](https://youtu.be/__0_dvPFI_E?t=3013))
 - Push class of cans soul in world four; best soul for worship XP; use all quick for a ton of experience. (Pulse 2026-10-31, [6JgdYbiEKus 00:09:11](https://youtu.be/6JgdYbiEKus?t=551))

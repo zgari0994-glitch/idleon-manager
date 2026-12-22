@@ -78,8 +78,9 @@ stages:
 ## Today (written by the decision layer each pull)
 
 <!-- CLAIMS:START (tools/build_library.py rewrites this block) -->
-## Every creator claim (121, newest first)
+## Every creator claim (122, newest first)
 ### 2026
+- Compass only at 4700 levels with many unlocks missing; invest more time into Windwalker. (Will309 2026-12-18, [ZbaPEpGKh7I 0:0](https://youtu.be/ZbaPEpGKh7I?t=0))
 - Active Wind Walkers benefit from farming more Nova dust during masterclass income week. (Pulse 2026-11-13, [0DX3KPt_VlM 00:03:42](https://youtu.be/0DX3KPt_VlM?t=222))
 - Use moons to obtain another Exalted Stamp purchase for the Crystalline Stamp. (Griffy 2026-11-07, [__0_dvPFI_E 00:31:50](https://youtu.be/__0_dvPFI_E?t=1910))
 - Press R again after each arrow to reset auto-attack while attack-speed development is incomplete. (Griffy 2026-11-07, [__0_dvPFI_E 00:37:52](https://youtu.be/__0_dvPFI_E?t=2272))

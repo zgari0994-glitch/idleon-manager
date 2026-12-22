@@ -80,8 +80,9 @@ stages:
 <!-- STAGES:END -->
 
 <!-- CLAIMS:START (tools/build_library.py rewrites this block) -->
-## Every creator claim (98, newest first)
+## Every creator claim (102, newest first)
 ### 2026
+- Much is maxed but sodium 27 minutes and magnesium 3 hours; spend atoms; reprinting will unlock atom generation. (Will309 2026-12-16, [YP8s3zN6tSM 0:0](https://youtu.be/YP8s3zN6tSM?t=0))
 - Omnifaw uses atoms; redo copper prints from statue week to be flushed with atoms (Pulse 2026-11-09, [HBSm_S8tUEY 00:08:42](https://youtu.be/HBSm_S8tUEY?t=522))
 - Keep the atom collider auto option off; it converts anyway and having it on risks a fat-finger button nuking your storage. (Pulse 2026-10-31, [_wJJ9siUFLk 00:14:52](https://youtu.be/_wJJ9siUFLk?t=892))
 - Star crypt atom is useless; he wasted atoms buying it. (Pulse 2026-10-21, [WBhBkFer4bc 00:11:49](https://youtu.be/WBhBkFer4bc?t=709))
@@ -99,6 +100,7 @@ stages:
 - Recycled particle upgrades spends 100% of alternate particle upgrades daily evenly across the first bubbles of each color for free, but requires logging in. (Pulse 2026-09-25, [UrAwekQpjOE 00:02:03](https://youtu.be/UrAwekQpjOE?t=123))
 - World three atom at the bottom for blood cells is easy to max; should reach the 40s and 50s (Pulse 2026-09-22, [s5M5dcdwXc4 00:07:42](https://youtu.be/s5M5dcdwXc4?t=462))
 - The account is not ready for Atom Collider so postpone it. (Griffy 2026-09-21, [KHuU392EW-4 00:39:21](https://youtu.be/KHuU392EW-4?t=2361))
+- Sulfur atom cannot be obtained initially; needs the second jelly operator, unlocked via the opal pendant five past the initial unlock. (Will309 2026-09-19, [c8UnU-fHMgQ 0:0](https://youtu.be/c8UnU-fHMgQ?t=0))
 - The Sulfur atom boosts blood cells and unlocks from the second jelly. (Will309 2026-09-19, [c8UnU-fHMgQ 0:0](https://youtu.be/c8UnU-fHMgQ?t=0))
 - Fixed negative nova dust bug affecting top endgamers (Pulse 2026-09-18, [1r5m4CvmZ-0 00:11:12](https://youtu.be/1r5m4CvmZ-0?t=672))
 - New atom unlocks from one of the jelly operator obstruction bonuses (Pulse 2026-09-18, [1r5m4CvmZ-0 00:02:33](https://youtu.be/1r5m4CvmZ-0?t=153))
@@ -108,6 +110,8 @@ stages:
 - Void Walker becomes important for atom farming once the printer setup is established. (Griffy 2026-08-03, [ypb7kpQov30 00:11:11](https://youtu.be/ypb7kpQov30?t=671))
 - Cover account fish needs with prints while retaining at least one large copper print for atoms. (Griffy 2026-08-03, [ypb7kpQov30 00:07:37](https://youtu.be/ypb7kpQov30?t=457))
 - Log prints are usually the second-largest atom source behind ore; two Arcane Cultists provide another major atom source. (Griffy 2026-08-03, [ypb7kpQov30 00:15:16](https://youtu.be/ypb7kpQov30?t=916))
+- Higgs boson is a top priority since atoms are hypercritical for bonus scaling. (Will309 2026-06-24, [MQBw6P4Rozc 0:0](https://youtu.be/MQBw6P4Rozc?t=0))
+- Super secret black market Higgs boson gives all atoms plus 20 max level. (Will309 2026-06-24, [MQBw6P4Rozc 0:0](https://youtu.be/MQBw6P4Rozc?t=0))
 - Prioritize Boron because it makes alchemy upgrading much easier. (Griffy 2026-04-23, [kD7KZ5zX6Ss 00:19:52](https://youtu.be/kD7KZ5zX6Ss?t=1192))
 - Spend all daily atom purchases then upgrade Boron and repeat to obtain extra purchases. (Griffy 2026-04-23, [kD7KZ5zX6Ss 00:20:55](https://youtu.be/kD7KZ5zX6Ss?t=1255))
 - Acquire a Dementia sample to support reaching Boron quickly. (Griffy 2026-04-23, [kD7KZ5zX6Ss 00:20:55](https://youtu.be/kD7KZ5zX6Ss?t=1255))

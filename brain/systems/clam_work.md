@@ -83,7 +83,7 @@ stages:
 <!-- STAGES:END -->
 
 <!-- CLAIMS:START (tools/build_library.py rewrites this block) -->
-## Every creator claim (30, newest first)
+## Every creator claim (31, newest first)
 ### 2026
 - Clam works with new scourge works is good this week because damage is higher (Pulse 2026-11-03, [WlOf805X5uI 00:04:06](https://youtu.be/WlOf805X5uI?t=246))
 - Self-affliction gives more scourge exp by reducing damage; this week can pump it higher to speed up the process (Pulse 2026-11-03, [WlOf805X5uI 00:04:36](https://youtu.be/WlOf805X5uI?t=276))
@@ -116,4 +116,5 @@ stages:
 - Void Walker's additional rerolls improve the chance of stronger pearls from clams. (Griffy 2026-08-03, [ypb7kpQov30 00:12:11](https://youtu.be/ypb7kpQov30?t=731))
 ### 2025
 - Legendary points come from the gem shop and clam work and from levelling characters. (Griffy 2025-11-10, [GIs09k2bhkY 00:00:30](https://youtu.be/GIs09k2bhkY?t=30))
+- Secrets include clam works (new clicker) and an 11th divinity (Will309 2025-11-10, [IGFyBgmhos8 0:0](https://youtu.be/IGFyBgmhos8?t=0))
 <!-- CLAIMS:END -->

@@ -84,13 +84,17 @@ stages:
 <!-- STAGES:END -->
 
 <!-- CLAIMS:START (tools/build_library.py rewrites this block) -->
-## Every creator claim (31, newest first)
+## Every creator claim (35, newest first)
 ### 2026
 - Push Tesseract to 2,000 upgrades for this jewel. (Will309 2026-12-18, [ZbaPEpGKh7I 0:0](https://youtu.be/ZbaPEpGKh7I?t=0))
+- Tesseract only 1000 which is OK since Arcane Basics picked up; pick up Jewel of the North Winds for another thousand; push to 2K. (Will309 2026-12-18, [ZbaPEpGKh7I 0:0](https://youtu.be/ZbaPEpGKh7I?t=0))
 - Push Tesseract to 3,700 for the next Jewel. (Will309 2026-12-10, [0NVSqow7ohc 0:0](https://youtu.be/0NVSqow7ohc?t=0))
+- Tesseract underdeveloped at about 1800; push to 3700 for Jewel of Eternal Energy which basically doubles it. (Will309 2026-12-10, [0NVSqow7ohc 0:0](https://youtu.be/0NVSqow7ohc?t=0))
 - Farm 1,000 rocks on Arcane Cultist to unlock AFK time candy farming. (Griffy 2026-12-03, [kYTVia8QCh4 0:0](https://youtu.be/kYTVia8QCh4?t=0))
 - Use dense maps; Bored Beans is his first target for farming arcane rocks. (Griffy 2026-11-22, [Px-c27K3Kh4 0:0](https://youtu.be/Px-c27K3Kh4?t=0))
 - Arcane Crystals only level in Arcanist form, per map, but the map bonus helps every character. (Griffy 2026-11-22, [Px-c27K3Kh4 0:0](https://youtu.be/Px-c27K3Kh4?t=0))
+- Arcane Cultist talent opens the Tesseract which upgrades Arcanist form like Death Bringer's; also boosts tackies. (Griffy 2026-11-22, [Px-c27K3Kh4 0:0](https://youtu.be/Px-c27K3Kh4?t=0))
+- Ghastly Powers gives Arcanist damage and attack speed per 100 Tesseract upgrades; only matters inside Arcanist form. (Griffy 2026-11-22, [Px-c27K3Kh4 0:0](https://youtu.be/Px-c27K3Kh4?t=0))
 - Build up the Arcane Cultist drop rate crystal on Flombeige before Royal Guardian settles there. (Pulse 2026-11-17, [6GLu_6fVods 0:0](https://youtu.be/6GLu_6fVods?t=0))
 - Farm Flombeiges on Arcane Cultist to increase the drop-rate multiplier before Royal Guardian farms statues there. (Pulse 2026-11-15, [hSzyEAfqjMM 00:01:33](https://youtu.be/hSzyEAfqjMM?t=93))
 - He tentatively plans two or three days of Arcane Cultist preparation. (Pulse 2026-11-15, [hSzyEAfqjMM 00:01:55](https://youtu.be/hSzyEAfqjMM?t=115))
