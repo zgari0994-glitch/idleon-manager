@@ -44,6 +44,7 @@ tasks:
 
 <!-- GUIDE (Claude, T271 2026-12-21: read this part; claims are at the bottom) -->
 ## Zack's corrections (beat creators and math)
+- 2026-12-21: at 7:04 PM ET the trader showed the red mushroom (Fungi Meadows common), which Toolbox's list puts at 7 AM to 1 PM. The order of trades is solid (same across 8 saves); the clock is not confirmed, so cards name the picture, not only a time.
 - 2026-12-16: the goal is boats to level 400, then 600. Replaced the 2026-11-26 note "400 out of reach for now" (moved to History).
 - 2026-12-08: never reject a shop captain for being low level; always name which captain to fire. Captains are letters, boats are 1-20.
 - 2026-11-30: Siege Breaker on the skilling preset before gathering treasure.

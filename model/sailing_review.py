@@ -98,7 +98,7 @@ def build():
     # next trade worth taking that can be paid now
     lvl_now = sorted((b['level'] for b in boats), reverse=True)
     # gold level-ups the next payable trade buys on the next boat
-    up = next((t for t in live if t['ok'] and t['gold'] > pile[0]), None)
+    up = next((t for t in trades if t['ts'] + SLOT > now - 12 * 3600 and t['ok'] and t['gold'] > pile[0]), None)   # 12h slack: Zack saw a trade 12h after its Toolbox slot (T271)
     buys, g = 0, pile[0] + (up['gold'] if up else 0)
     if n:
         while R[n['boat'], 'loot']['type'] == 0 and g >= cost(0, n['loot'] + buys) * disc: g -= cost(0, n['loot'] + buys) * disc; buys += 1
@@ -111,7 +111,7 @@ def build():
     return {'snapshot': D.stamp, 'corgan_save': s['snapshot'], 'save_utc': s['save_utc'], 'edge_last': edge_last, 'skip_boats': ', '.join(map(str, skip)) or 'none',
             'gold_x': up['gold'] / pile[0] if up else 0, 'trade_gold_T': T4(up['gold']) if up else '', 'next_level': n['level'] if n else None, 'next_loot_to': n['loot_to'] if n else None,
             'next_speed_to': n['speed_to'] if n else None, 'next_days': n['days'] if n else None, 'finder_x': F(best_isl) / next(F(x) for x in s['artifacts']['by_island'] if x['island'] == s['fleet'][0]['islandIdx']),
-            'trade_item': up['item'] if up else None, 'trade_start': up['start'] if up else None, 'trade_end': up['end'].split(' ', 3)[-1] if up else None,
+            'trade_item': up['item'] if up else None, 'trade_look': {29: 'blue ring', 30: 'green ring', 28: 'stone music note'}.get(up['k'], up['item']) if up else None, 'trade_start': up['start'] if up else None, 'trade_end': up['end'].split(' ', 3)[-1] if up else None,
             'captain_boats': {c: v + 1 for c, v in on.items()}, 'boats': boats, 'at400': len(big), 'total': len(boats), 'levels': lvl_now,
             'big_share_pct': 100 * sum(T[b]['treasurePerHour'] for b in big) / fleet, 'next': n, 'order': out,
             'hauler': hauler + 1, 'next_no': n['boat'] + 1 if n else None, 'hauler_lv': next(b['level'] for b in boats if b['boat'] == hauler), 'hauler_captain': chr(65 + T[hauler]['captainIdx']),

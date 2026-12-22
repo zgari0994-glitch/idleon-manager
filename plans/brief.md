@@ -19,7 +19,7 @@ Timers: Defecaus up; Baba up
 ## Characters (full card: python3 tools/card.py <nick>)
 - Zemo (4 to do): Craft Brimstone Warraxe (Anvil) | Super Talents: you have 2 points to spend | Grimoire: spend your bones, 19 levels || Park AFK: W7 Coralcave Perimeter
 - Cat (9 to do): Emperor: 4 of 11 fights banked | Craft Brimstone Aegistaff (Anvil) | Killroy: run W3 Thermonuclear Climb this week (Mage slo || Park AFK: W7 Coralcave Perimeter
-- Ticles (10 to do): Sailing: send Boat 2 to The Edge with captain F, and Bo | Sailing: lower the minimum chest one step | Sailing: at the trader from Tue Dec 22 1 AM to 7 AM ET, || Park AFK: W7 Coralcave Perimeter
+- Ticles (10 to do): Sailing: send Boat 2 to The Edge with captain F, and Bo | Sailing: lower the minimum chest one step | Sailing: when the trader asks for the Fungi Meadows com || Park AFK: W7 Coralcave Perimeter
 - Tastic (6 to do): Spelunking: dive W7 Bizarrio | Refinery: use Refinery Throttle | Craft Brimstone Warraxe (Anvil) || Park AFK: W7 Coralcave Perimeter
 - Bish (14 to do): Craft Brimstone Aegistaff (Anvil) | Divinity: level Snehebatu blessing 140 -> 141 | Divinity: level Arctis blessing 140 -> 141 || Park AFK: W7 Coralcave Perimeter
 - Tacular (15 to do): W7 Meritocracy: vote shiny critters (+700%), then short | Breeding: put Quenchie on the shiny fence | Craft Brimstone Launcher (Anvil) || Park AFK: W7 Coralcave Perimeter
