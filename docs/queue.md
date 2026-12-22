@@ -3,6 +3,10 @@
 Part of the plan of record: PLAN.md (Project doc, top level of the old Idleon project) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
+Thread 273, 2026-12-22 (A: Zack "add this decision layer across the board", "I don't want this to take 50 threads but let's start"). Save 20261222T1325.
+- Step 1 DONE: whole-account ranking in brain/account_rank.md (read that, don't redo it). Waiting on Zack: main goal to The Hole + Endless, 6 Sparkie characters to the monuments.
+- NEXT TODO: step 2, reviews for every system in that file's order, several systems per batch, publish after each batch (brain/review.yaml + a guide on the page). Then step 3: flag a decision when a new video or patch touches its system.
+
 Thread 271, 2026-12-21 (A: Zack "Set up what you need then test in the latest save"). Save 20261221T0025, no new pull.
 - FIXED: pushing a new claude/ branch matched zack-pull's path filter and republished the Dec 4 paste (cards.html showed save 20261204T2102 from 18:27 UTC). Pulls and brother runs now fire from main only, and a save older than snapshots/LATEST is refused. Data branch reverted to 20261221T0025. The 16:40 red pull was a double tap (two live requests 2s apart), the first one worked.
 - Review step built and live for Sailing only: model/review.py + brain/review.yaml, calc model/sailing_review.py, "reviewed" / "not reviewed yet" on cards.html and tools/card.py. PLAN 2.1, 2.5, 2.10, 2.15 changed.
