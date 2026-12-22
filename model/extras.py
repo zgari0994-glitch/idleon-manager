@@ -134,7 +134,7 @@ def talent_rank(cards):
     def why(name):
         k = name.lower().split(' ')[0]
         hits = sorted((x for x in claims if name.lower() in x['say'].lower()), key=lambda x: x['date'], reverse=True)
-        return f"{ {'griffybit': 'Griffy', 'pulseidle': 'Pulse', 'nocturne': 'Nocturne'}.get(hits[0]['who'], hits[0]['who'])}: {hits[0]['say'][:90]}" if hits else 'AutoReview library priority'
+        return f"{ {'griffybit': 'Griffy', 'pulseidle': 'Pulse', 'nocturne': 'Nocturne', 'will309': 'Will309'}.get(hits[0]['who'], hits[0]['who'])}: {hits[0]['say'][:90]}" if hits else 'AutoReview library priority'
     allrows = []
     per = {}
     for cd in cards:

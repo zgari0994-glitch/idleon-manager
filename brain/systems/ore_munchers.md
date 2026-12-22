@@ -27,7 +27,7 @@ guide_written: 2026-12-21
 
 ## What matters at each stage
 - Order: Resource Fund, munchers, cards (Pulse 2026-12-16 hWKYgS0ALBk).
-- Here now (Late W7): Lunarite first. It feeds the three systems furthest behind (Tesseract, Compass, Grimoire) at rank 25 and Spelunking at rank 5. My read on which muncher first; Pulse also points at maps 2 and 4.
+- Here now (Late W7): Lunarite first. It feeds the three systems furthest behind (Tesseract, Compass, Grimoire) at rank 25 and Spelunking at rank 5. My read on which muncher first; Pulse points at munchers 2 and 4 too (Lunarite and Evermere, 2026-12-13 8rWDeyiFR6A).
 
 ## Tricks
 - Wind Walker mode opens these portals with dust, so Tacular can reach maps above his mining level (Pulse 2026-12-15 FuHvqqMZ-DQ). Two-minute claims on the last maps give 4 slab items.
@@ -41,13 +41,13 @@ guide_written: 2026-12-21
 - Fed by <- [[arcade]] (muncher EXP), [[cards]] (ore cards), [[research]] (grid K2)
 
 ## Patch changes
-- 2026-12-13: added. 2026-12-18: outposts on these maps reset, grid K2 gives muncher EXP, event shop has 3x cheaper feeding until Jan 4 (Pulse DdftnHkzXko, not tagged yet).
+- 2026-12-13: added. 2026-12-18: outposts on these maps reset, grid K2 gives muncher EXP, event shop has 3x cheaper feeding (Lil Sack, 70 points, Zack owns it as of 2026-12-21) until Jan 4 (Pulse DdftnHkzXko).
 
 ## History and lessons
 - 2026-12-21: nothing in the system knew about this patch: the videos sat untagged and AutoReview doesn't rate it. New patch videos get read before the main goal is picked.
 
 <!-- CLAIMS:START (tools/build_library.py rewrites this block) -->
-## Every creator claim (16, newest first)
+## Every creator claim (21, newest first)
 ### 2026
 - Later mining caverns need extremely high mining efficiency, around E69. (Pulse 2026-12-16, [hWKYgS0ALBk 0:0](https://youtu.be/hWKYgS0ALBk?t=0))
 - With the new patch, AFK time is best spent sitting on the new mining maps. (Pulse 2026-12-16, [hWKYgS0ALBk 0:0](https://youtu.be/hWKYgS0ALBk?t=0))
@@ -61,6 +61,11 @@ guide_written: 2026-12-21
 - From munchers, prioritize mining EXP gain and mining efficiency first. (Pulse 2026-12-15, [FuHvqqMZ-DQ 0:0](https://youtu.be/FuHvqqMZ-DQ?t=0))
 - If ore nodes do not appear, use the Arcane Cultist respawn talent. (Pulse 2026-12-15, [FuHvqqMZ-DQ 0:0](https://youtu.be/FuHvqqMZ-DQ?t=0))
 - Use Icing Ironbite stacks and Golden Peanuts for mining efficiency, at least on warriors. (Pulse 2026-12-15, [FuHvqqMZ-DQ 0:0](https://youtu.be/FuHvqqMZ-DQ?t=0))
+- Do the Resource Fund first; it is an enormous mining efficiency jump. (Pulse 2026-12-13, [8rWDeyiFR6A 0:0](https://youtu.be/8rWDeyiFR6A?t=0))
+- Focus the second and fourth munchers for their mining efficiency multi. (Pulse 2026-12-13, [8rWDeyiFR6A 0:0](https://youtu.be/8rWDeyiFR6A?t=0))
+- The new ore cards are extremely strong multis. (Pulse 2026-12-13, [8rWDeyiFR6A 0:0](https://youtu.be/8rWDeyiFR6A?t=0))
+- Split characters evenly across the new maps to rank munchers while warriors push new maps. (Pulse 2026-12-13, [8rWDeyiFR6A 0:0](https://youtu.be/8rWDeyiFR6A?t=0))
+- The mining minigame on later nodes gives a lot of ore. (Pulse 2026-12-13, [8rWDeyiFR6A 0:0](https://youtu.be/8rWDeyiFR6A?t=0))
 - Time candies do not work on the new mining maps; they must be active or AFK. (Pulse 2026-12-13, [pPqPDlPBITI 0:0](https://youtu.be/pPqPDlPBITI?t=0))
 - A later map needs mining level 350. (Pulse 2026-12-13, [pPqPDlPBITI 0:0](https://youtu.be/pPqPDlPBITI?t=0))
 - Seven new W1 mining maps each have an Ore Muncher with five multiplier bonuses for the rest of the game. (Pulse 2026-12-13, [pPqPDlPBITI 0:0](https://youtu.be/pPqPDlPBITI?t=0))

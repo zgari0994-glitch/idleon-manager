@@ -110,19 +110,26 @@ stages:
 <!-- STAGES:END -->
 
 <!-- CLAIMS:START (tools/build_library.py rewrites this block) -->
-## Every creator claim (365, newest first)
+## Every creator claim (373, newest first)
 **6 claims are newer than the guide above: recheck it.**
 ### No date (never beats a dated claim)
 - 3D printer makes more per hour than spore farming and probably sailing too (Griffy, [MTn3MS1e1PU 11:04:37](https://youtu.be/MTn3MS1e1PU?t=39877))
-- Shaker sea bubble is too far away to reach in time. (Griffy, [_nfvmtYPP8o 02:29:49](https://youtu.be/_nfvmtYPP8o?t=8989))
 - Will not have enough flies to get close to what is needed (Griffy, [iMPdXEXMj7g 08:24:42](https://youtu.be/iMPdXEXMj7g?t=30282))
+- Shaker sea bubble is too far away to reach in time. (Griffy, [_nfvmtYPP8o 02:29:49](https://youtu.be/_nfvmtYPP8o?t=8989))
 - World five brings an arcade system and sailing and farming. (Griffy, [gCL9dimuHPs 03:12:21](https://youtu.be/gCL9dimuHPs?t=11541))
 - Get megalodon before world three and fine. (Griffy, [gCL9dimuHPs 07:59:43](https://youtu.be/gCL9dimuHPs?t=28783))
 - Early Megalodon trophy gives 30 defense and would be the biggest early game upgrade carrying him until World 4 (Griffy, [L8cfVHUE1qQ 08:10:26](https://youtu.be/L8cfVHUE1qQ?t=29426))
 ### 2026
+- Hard farm Fury Relic; at Eldritch it gives 75 max book levels. (Griffy 2026-12-03, [kYTVia8QCh4 0:0](https://youtu.be/kYTVia8QCh4?t=0))
+- Save Bottled Wind for Fury Relic; each is six hours. (Griffy 2026-12-03, [kYTVia8QCh4 0:0](https://youtu.be/kYTVia8QCh4?t=0))
+- Eldritch 10 AD Tablet turned 12-day trips into three hours. (Griffy 2026-12-03, [kYTVia8QCh4 0:0](https://youtu.be/kYTVia8QCh4?t=0))
+- Take captains with double loot value once speed is enough. (Griffy 2026-12-03, [kYTVia8QCh4 0:0](https://youtu.be/kYTVia8QCh4?t=0))
+- Sending other boats elsewhere lowers your chances at the artifact you are hard farming. (Griffy 2026-12-03, [kYTVia8QCh4 0:0](https://youtu.be/kYTVia8QCh4?t=0))
 - Skip ahead for the strongest artifacts: Fury Relic, Winz Lantern, Onyx Lantern, Pointagon. (Pulse 2026-11-28, [ZHhQx8EYBQ4 0:0](https://youtu.be/ZHhQx8EYBQ4?t=0))
 - Justice monument bonus multi can reach about 7x and multiplies artifact find; often the missing piece. (Pulse 2026-11-28, [ZHhQx8EYBQ4 0:0](https://youtu.be/ZHhQx8EYBQ4?t=0))
 - Push the Menagerie to unlock Nightmariner boats, a big artifact find deal. (Pulse 2026-11-28, [ZHhQx8EYBQ4 0:0](https://youtu.be/ZHhQx8EYBQ4?t=0))
+- Once boats have good loot value, send some back to early islands for upgrade materials. (Griffy 2026-11-22, [Px-c27K3Kh4 0:0](https://youtu.be/Px-c27K3Kh4?t=0))
+- Loot and speed upgrades use different resources, so dump materials unless saving for a trade. (Griffy 2026-11-22, [Px-c27K3Kh4 0:0](https://youtu.be/Px-c27K3Kh4?t=0))
 - Consider the powerful artifact-find bonus because this account still needs more artifacts. (Pulse 2026-11-16, [glvAam8Mol8 00:09:03](https://youtu.be/glvAam8Mol8?t=543))
 - Artifact progress is constrained without the new pet and pet-plus bonuses; take advantage of the upcoming ballot week. (Pulse 2026-11-16, [glvAam8Mol8 00:06:04](https://youtu.be/glvAam8Mol8?t=364))
 - Justice artifact find chance has a hard cap; failing to maximize it can explain being stuck finding new artifacts. (Pulse 2026-11-13, [0DX3KPt_VlM 00:05:08](https://youtu.be/0DX3KPt_VlM?t=308))
@@ -207,6 +214,7 @@ stages:
 - Further sailing progression is waiting on more gold. (Griffy 2026-05-03, [ycZCe2N0Uzc 00:31:36](https://youtu.be/ycZCe2N0Uzc?t=1896))
 - Keep upgrading sailing and work toward stronger later captains. (Griffy 2026-04-23, [kD7KZ5zX6Ss 00:43:50](https://youtu.be/kD7KZ5zX6Ss?t=2630))
 - The account already has Eldritch Fury Relic and should have much better talent levels. (Griffy 2026-04-23, [kD7KZ5zX6Ss 00:43:20](https://youtu.be/kD7KZ5zX6Ss?t=2600))
+- Research square G7 unlocks The Mall island with four artifacts, plus artifact find. (Will309 2026-03-30, [diaa7S09AME 0:0](https://youtu.be/diaa7S09AME?t=0))
 - Save gold for more captains while prioritizing inexpensive ship-speed upgrades over loot value. (Griffy 2026-03-10, [UGgnjvIRdms 00:21:24](https://youtu.be/UGgnjvIRdms?t=1284))
 - Assign one ship to Desert for gold and one to Safari for artifacts. (Griffy 2026-03-10, [UGgnjvIRdms 00:20:54](https://youtu.be/UGgnjvIRdms?t=1254))
 - Gold Relic grows samples daily up to its duration cap and resets growth when a new sample is taken. (Griffy 2026-03-10, [UGgnjvIRdms 00:20:24](https://youtu.be/UGgnjvIRdms?t=1224))

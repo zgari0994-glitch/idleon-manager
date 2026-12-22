@@ -7,7 +7,7 @@ import json, re
 from pathlib import Path
 R = Path(__file__).resolve().parent.parent; SYS = R / 'brain/systems'; W = R / 'brain/worlds'; W.mkdir(exist_ok=True)
 C0, C1 = '<!-- CLAIMS:START (tools/build_library.py rewrites this block) -->', '<!-- CLAIMS:END -->'
-WHO = {'griffybit': 'Griffy', 'pulseidle': 'Pulse', 'nocturne': 'Nocturne'}
+WHO = {'griffybit': 'Griffy', 'pulseidle': 'Pulse', 'nocturne': 'Nocturne', 'will309': 'Will309'}
 G = json.load(open(R / 'model/guidance.json'))
 pages = {p.stem: p for p in SYS.glob('*.md') if not p.stem.startswith('_') and p.stem != 'README'}
 # pages whose Toolbox path has no world: the world they are played in (same split as cards_new.GLOBAL_WORLD)

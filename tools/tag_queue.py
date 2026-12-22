@@ -8,7 +8,7 @@ This rebuilds the queue from the files themselves, so it can't drift:
             sources/creators/<creator>/tags/<video_id>.csv
 
 Writes sources/creators/tag_queue.csv (newest first) and prints a one-line count.
-Tagging itself only happens when Zack says to (spec: handoff/tagging_spec.md).
+Tagging is automatic since T272: the daily video watch does it (spec: handoff/tagging_spec.md).
 Run after any transcript is added (the video watch runs it before committing).
 """
 import csv, glob, os, sys

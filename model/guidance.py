@@ -16,8 +16,8 @@ from rapidfuzz import fuzz, process
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(R, 'model', 'guidance.json')
-CREATOR = {'griffybit': 3.0, 'pulseidle': 2.0, 'nocturne': 2.0}
-SHORT = {'griffybit': 'Griffy', 'pulseidle': 'Pulse', 'nocturne': 'Nocturne'}
+CREATOR = {'griffybit': 3.0, 'pulseidle': 2.0, 'nocturne': 2.0, 'will309': 1.0}
+SHORT = {'griffybit': 'Griffy', 'pulseidle': 'Pulse', 'nocturne': 'Nocturne', 'will309': 'Will309'}
 TYPE = {'how_to': 1.0, 'priority': 1.0, 'target': 1.0, 'setup': 0.95, 'warning': 0.9, 'threshold': 0.9, 'active_task': 0.9,
         'afk_spot': 0.9, 'skip': 0.85, 'comparison': 0.8, 'blocker': 0.85, 'meta_change': 0.7, 'mechanic': 0.55}
 NOT_GUIDANCE = {'opinion', 'account_note'}

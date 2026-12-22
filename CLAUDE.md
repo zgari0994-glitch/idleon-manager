@@ -38,8 +38,8 @@ Built in zack-pull by model/checklist.py. GLOBAL section = jobs anyone can do (t
 - Nicknames: Zemo, Cat, Ticles, Tastic, Bish, Tacular, Totle, Matic, Naut, Topher, Tachio.
 - Sources: Griffy > Pulse = Nocturne > Toolbox / idleon.wiki > 2023 Guide Sheet > Reddit / Discord > rest. Newest wins. Flag fan sources. Say "my read" vs sourced. No hand-estimated math.
 
-## Tag queue (T260, A: Zack 2026-12-20)
-Transcripts the video watch adds are tracked in sources/creators/tag_queue.csv, rebuilt from the files by `python3 tools/tag_queue.py` (waiting = transcript with no sources/creators/<creator>/tags/<id>.csv). tag_priority.csv is the old one-time list, history only. Tag only when Zack says to ("tag"/"action it"): give the count and a call estimate first, then tag per handoff/tagging_spec.md, newest first, and rerun tools/tag_queue.py after.
+## Tag queue (T272, A: Zack 2026-12-21 "Yes tag them damn")
+New transcripts get tagged automatically: the daily creator video watch tags what it transcribes in the same run, plus anything still waiting in sources/creators/tag_queue.csv (rebuilt from the files by tools/tag_queue.py). No need to ask first. How: read the transcript, write claims per handoff/tagging_spec.md, pipe them through `python3 tools/write_tags.py` (it checks slugs, types and length, and writes nothing if a line is bad), push. tag-queue.yml then rebuilds the queue, guidance.json and the library pages. Waiting should be 0; if not, tag them.
 
 ## Game mechanics nobody documents (A: Zack 2026-12-21: "you need to know how to find that info, it's not hidden")
 **docs/find-it.md has the exact path for every kind of question. Use it first, before asking Zack.** The game's own code settles it: built-in browser on his PC -> legendsofidleon.com/ytGl5oc/N.js (open that file directly, never the game page), then javascript_tool: fetch('/ytGl5oc/N.js') and regex the text (27 MB, return only small slices). Start from the formula name or constant in Toolbox's parser. Log what you find on that system's page.

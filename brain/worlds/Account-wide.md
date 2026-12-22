@@ -3,35 +3,35 @@ name: Account-wide
 ---
 # Account-wide
 
-- [[achievements]] (guide not written yet), 232 claims
+- [[achievements]] (guide not written yet), 233 claims
 - [[autoloot]] (guide not written yet), 0 claims
 - [[basketball]] (guide not written yet), 0 claims
-- [[cards]] (guide not written yet), 650 claims
+- [[cards]] (guide not written yet), 653 claims
 - [[class_kill_talents]] (guide not written yet), 0 claims
 - [[companions]] (guide not written yet), 0 claims
 - [[compass]] (guide not written yet), 121 claims
 - [[crystal_spawn_chance]] (guide not written yet), 0 claims
 - [[darts]] (guide not written yet), 0 claims
-- [[drop_rate]] (guide not written yet), 522 claims
+- [[drop_rate]] (guide not written yet), 524 claims
 - [[event_points_shop]] (guide not written yet), 0 claims
 - [[family_bonuses]] (guide not written yet), 0 claims
 - [[friend_bonuses]] (guide not written yet), 0 claims
 - [[gemshop]] (guide not written yet), 0 claims
-- [[greenstacks]] (guide not written yet), 35 claims
-- [[grimoire]] (guide not written yet), 65 claims
+- [[greenstacks]] (guide not written yet), 38 claims
+- [[grimoire]] (guide not written yet), 66 claims
 - [[guild_bonuses]] (guide not written yet), 0 claims
 - [[inventory]] (guide not written yet), 0 claims
-- [[library]] (guide not written yet), 132 claims
-- [[merits]] (guide not written yet), 285 claims
+- [[library]] (guide not written yet), 133 claims
+- [[merits]] (guide not written yet), 306 claims
 - [[money]] (guide not written yet), 217 claims
 - [[npc_tokens]] (guide not written yet), 0 claims
 - [[obols]] (guide not written yet), 0 claims
-- [[royal_armory]] (guide not written yet), 237 claims
+- [[royal_armory]] (guide not written yet), 250 claims
 - [[star_signs]] (guide not written yet), 0 claims
 - [[storage]] (guide not written yet), 111 claims
 - [[super_talents]] (guide not written yet), 0 claims
 - [[talents]] (guide not written yet), 0 claims
-- [[tesseract]] (guide not written yet), 25 claims
+- [[tesseract]] (guide not written yet), 31 claims
 - [[vault]] (guide not written yet), 0 claims
 - [[world_bosses]] (guide not written yet), 0 claims
 - [[world_progress]] (guide not written yet), 0 claims

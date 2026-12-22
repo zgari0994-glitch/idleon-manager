@@ -26,7 +26,7 @@ def _num(m):
     return short(v) if v >= 100000 else s
 
 
-WHO = {'griffybit': 'Griffy', 'Griffy': 'Griffy', 'pulseidle': 'Pulse', 'Pulse': 'Pulse', 'nocturnegaming': 'Nocturne', 'Nocturne': 'Nocturne'}
+WHO = {'griffybit': 'Griffy', 'Griffy': 'Griffy', 'pulseidle': 'Pulse', 'Pulse': 'Pulse', 'nocturnegaming': 'Nocturne', 'Nocturne': 'Nocturne', 'will309': 'Will309'}
 
 
 def plain(t):
