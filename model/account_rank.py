@@ -28,6 +28,7 @@ def readers(D):
             'stamps': lambda: sum(i.get('level') or 0 for c in A('stamps').values() for i in c), 'ninja_mastery': lambda: A('sneaking.ninjaMastery'),
             'god_rank': lambda: A('divinity.godRank'), 'glimbo': lambda: A('minehead.glimboTotalTrades'), 'greenstacks': lambda: A('looty.greenStackedCount'),
             'tesseract': lambda: A('tesseract.totalUpgradeLevels'), 'grimoire': lambda: A('grimoire.totalUpgradeLevels'),
+            'no_escape': lambda: A('spelunking.chapters')[3][3]['level'], 'lore_pow': lambda: A('spelunking.chapters')[1][2]['progression'] or 0, 'lore_amber': lambda: A('spelunking.chapters')[1][3]['progression'] or 0,
             'td_waves': lambda: avg([t['maxWave'] for t in A('totems')])}
 
 

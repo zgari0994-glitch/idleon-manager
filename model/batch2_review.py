@@ -100,8 +100,10 @@ def tesseract():
     """Cheapest levels to the next unlock, levels in that unlock, then the optimizer's own order with what is left. Costs = Toolbox getUpgradeCost, same formula for later levels."""
     D = load(); t = D.get('account.tesseract'); T = ['Purple', 'Brown', 'Green', 'Red', 'Silver', 'Gold']; bal = {x['name']: num(x['value']) for x in t['tachyons']}
     U = {u['name']: dict(u, col=T[int(u['x3'])], lv=u['level']) for u in t['upgrades'] if u['name'] != 'Boundless_Energy'}
+    from batch3_review import pool
+    x = pool(D)[2]      # T274: the save shows the discounted price, but the day's discounted buys go to the armory first
     c0 = lambda u, L: L + (u['x1'] + L) * (u['x2'] + .01) ** L
-    cost = lambda u: num(u['cost']) * c0(u, u['lv']) / c0(u, u['level'])
+    cost = lambda u: num(u['cost']) * x * c0(u, u['lv']) / c0(u, u['level'])
     left, tot = dict(bal), t['totalUpgradeLevels']; start = tot
     def buy(u):
         nonlocal tot

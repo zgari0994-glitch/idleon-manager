@@ -9,7 +9,7 @@ name: Account-wide
 - [[cards]] (guide not written yet), 653 claims
 - [[class_kill_talents]] (guide not written yet), 0 claims
 - [[companions]] (guide not written yet), 0 claims
-- [[compass]] (guide not written yet), 121 claims
+- [[compass]], 121 claims
 - [[crystal_spawn_chance]] (guide not written yet), 0 claims
 - [[darts]] (guide not written yet), 0 claims
 - [[drop_rate]] (guide not written yet), 524 claims
@@ -18,7 +18,7 @@ name: Account-wide
 - [[friend_bonuses]] (guide not written yet), 0 claims
 - [[gemshop]] (guide not written yet), 0 claims
 - [[greenstacks]], 38 claims
-- [[grimoire]] (guide not written yet), 66 claims
+- [[grimoire]], 66 claims
 - [[guild_bonuses]] (guide not written yet), 0 claims
 - [[inventory]] (guide not written yet), 0 claims
 - [[library]] (guide not written yet), 133 claims
@@ -26,7 +26,7 @@ name: Account-wide
 - [[money]] (guide not written yet), 217 claims
 - [[npc_tokens]] (guide not written yet), 0 claims
 - [[obols]] (guide not written yet), 0 claims
-- [[royal_armory]] (guide not written yet), 250 claims
+- [[royal_armory]], 250 claims
 - [[star_signs]] (guide not written yet), 0 claims
 - [[storage]] (guide not written yet), 111 claims
 - [[super_talents]] (guide not written yet), 0 claims

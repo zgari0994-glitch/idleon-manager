@@ -29,3 +29,5 @@ targets:
      parts: [{value: grimoire, target: 5600, label: "Grimoire levels"}]}
   - {system: Worship, slug: worship, weight: 1, why: "Will309: tower defense", cites: ["0NVSqow7ohc -"],
      parts: [{value: td_waves, target: 160, label: "tower defense wave (average)"}]}
+  - {system: Spelunking, slug: spelunking, weight: 1.5, why: "Pulse: No Escape lore first, then early lore to 50% power and 25% amber", cites: ["MJnPHGUgues -", "rsgOxkgDcNg 00:02:03"],
+     parts: [{value: no_escape, target: 2000, label: "No Escape extra-chapter level"}, {value: lore_pow, target: 50, label: "early lore power bonus (% of max)"}, {value: lore_amber, target: 25, label: "early lore amber bonus (% of max)"}]}
