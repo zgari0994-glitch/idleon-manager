@@ -3,6 +3,17 @@
 Part of the plan of record: PLAN.md (Project doc, top level of the old Idleon project) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
+Thread 277, 2026-12-22 (A: Zack "Continue T276, batch 5. Build it, no plan needed"). Save 20261222T1325, no new pull. Runs green at start.
+- Batch 5 live, and it's the last one: every line on every card is reviewed (model/batch5_review.py, brain/review.yaml). New decisions: Traps, Refinery, Royal Guardian, Emperor, Killroy, Coral Kid, Prisma, Menagerie, Equinox, Atom Collider, Clamworks, Minehead, Legend Talents. Agreed with the optimizer as is: Library, Jelly, Zenith Market, Anvil, Dungeons, Super Talents, Obols, Beanstalk, Sushi, Vault, Advice Fish, Tome, Fountain, Jar, Coral Reef, Rift, The Button, Armor Smithy, AFK.
+- review.py: `keeps_raw` = the optimizer's own lines stay and count as reviewed (also set on Stamps, Alchemy, Statues, Summoning, The Hole, Divinity), `drop_items` = regex for list items that clash, `fold` = many one-step lines become one.
+- FOUND: Equinox Symbols (+1 to every talent per level) is unlocked at 0 of 24 while the bar sits full. FOUND: Statues leads the Meritocracy vote at 48%, so Emperor attempts wait for it, and the old card said to vote shiny critters (14%). FOUND: the Bonus Ballot is on Divinity points this week, so the God Rank 7 trip should happen before it changes.
+- Guides written: trapping, refinery, emperor, killroy, menagerie, equinox, atom_collider, clam_work, minehead, legend_talents.
+- Trap for the next thread: voteBallot.selectedBonus / selectedMeritocracyBonus are objects (this week's live bonus), `active` = on the ballot for the next one.
+- WAITING ON ZACK: (1) 5 Prisma, permanent: Warriors Rule (optimizer, my read) or Double Pagey (Pulse); (2) Killroy run picks: his plan is Skulls to 18, Will309 (Dec 10 to 18) says Respawn to 40 first; (3) bean trade and (4) Blue Jellyfish ladles, both still open from T276.
+- Not checked in game: whether Legend Talent points can be moved, what an outpost Barracks level costs, Minehead buys (not simulated).
+- NOT DONE: paid tag merge. Chat not linked to the PC and no zip attached. Same files and steps as in the T276 block.
+- NEXT TODO: paid tag merge once the PC is linked or the zip is attached. Then, on the next pull, check that all reviews still apply (python3 model/review.py --check) and nothing went back to "not reviewed yet".
+
 Thread 276, 2026-12-22 (A: Zack "Continue T275, batch 4. Build it, no plan needed"). Save 20261222T1325, no new pull. Runs green at start.
 - Batch 4 live: Cooking, Meals, Research, Breeding, Death Note, Farming, Gaming, Cogs, Lab (model/batch4_review.py, brain/review.yaml). Guides written on those pages (lab = lab_jewels). Cooking, Breeding, Farming, Death Note added to brain/targets.yaml (no main_goal text). review.py: `replaces_src: any` = the decision covers every raw line of its system. build_library.py maps meals, cog_board and lab pages to their tag names.
 - FOUND: all 26 shiny fence slots sat on Green Mushroom, already at the level 20 cap, on every save since Dec 18. 64 pets are under 14.
@@ -11,7 +22,7 @@ Thread 276, 2026-12-22 (A: Zack "Continue T275, batch 4. Build it, no plan neede
 - WAITING ON ZACK (can't be undone): (1) bean trade, 5.51B beans, Evolution GMO 216 -> 256, about 5 new crops, costs every crop stack; (2) giving 91.9K ladles to the Blue Jellyfish. Numbers: farming.md, cooking.md.
 - Not checked in game: moving mastery points back out, Zemo's Pufferblob kill rate, Glunko's map.
 - NOT DONE: paid tag merge. Chat not linked to the PC and no zip attached. Files: C:\Users\CLK-Work\My Drive\IdleOn tag run\out\<video_id>.csv. When linked: read each csv, keep only claims our tags/<video_id>.csv for that video lacks, run them through tools/write_tags.py rules, push.
-- NEXT TODO: batch 5, the systems still marked "not reviewed yet" (list them from plans/brain.json: actions with no `reviewed`), by creator weight: Traps, Refinery, Royal Guardian, Library, Prisma, Emperor, Killroy, Coral Kid, Menagerie, Jelly, then the rest. Publish after the batch. When Lunarite hits rank 5, a Royal Guardian parks on No Escape lore (Spelunking verdict).
+- DONE in T277: batch 5, the systems still marked "not reviewed yet" (list them from plans/brain.json: actions with no `reviewed`), by creator weight: Traps, Refinery, Royal Guardian, Library, Prisma, Emperor, Killroy, Coral Kid, Menagerie, Jelly, then the rest. Publish after the batch. When Lunarite hits rank 5, a Royal Guardian parks on No Escape lore (Spelunking verdict).
 
 Thread 275, 2026-12-22 (A: Zack "Continue T274, batch 3. Build it, no plan needed"). Save 20261222T1325, no new pull. Runs green at start.
 - Batch 3 live: Royal Armory, Spelunking, Compass, Grimoire, Worship (model/batch3_review.py, brain/review.yaml). Spelunking added to brain/targets.yaml (ranks #4, no main_goal text). Guides written: royal_armory, spelunk, compass, grimoire, worship, caverns (The Hole), summoning. build_library.py maps spelunk/caverns to their tag names.

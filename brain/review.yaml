@@ -57,6 +57,7 @@ decisions:
     date: 2026-12-22
     reviewed_save: 20261222T1325
     calc: summoning_review
+    keeps_raw: true
     verdict: >-
       Endless is the push. Pulse calls it a cornerstone and Will309 wants 250+ here; the optimizer only looks at the next Teal fight.
       Its upgrade buys raise the same army, so they stay on Cat's card and go first.
@@ -72,6 +73,7 @@ decisions:
     date: 2026-12-22
     reviewed_save: 20261222T1325
     calc: batch1_review:alchemy
+    keeps_raw: true
     verdict: >-
       Keep the optimizer's particle pick and prisma. Adds what it can't see: creators judge Alchemy by the share of bubbles at 70%, and a
       handful sit just under it. The new W7 bubbles are far off on purpose, their materials come from W7 maps.
@@ -87,6 +89,8 @@ decisions:
     date: 2026-12-22
     reviewed_save: 20261222T1325
     calc: batch1_review:stamps
+    keeps_raw: true
+    drop_items: "Gilded"      # the Gilded Stamps go where the decision says
     verdict: >-
       The gap is max levels, not levels: nearly every stamp is already at its max. Raise the ones you can carry the materials for, and
       save Gilded Stamps for the ones that are only short on materials.
@@ -106,6 +110,7 @@ decisions:
     date: 2026-12-22
     reviewed_save: 20261222T1325
     calc: batch1_review:statues
+    keeps_raw: true
     verdict: >-
       Feisty first, Dragon second. Feisty can be farmed with candy, so it doesn't take a parked character. Dragon needs hours in the Hole
       or marble, so it waits behind the monuments and Lunarite.
@@ -136,6 +141,7 @@ decisions:
     date: 2026-12-22
     reviewed_save: 20261222T1325
     calc: hole_review
+    keeps_raw: true
     verdict: >-
       Main goal while it is the biggest gap to creators. Takes the 6 weakest miners off Sparkie: monument hours count the same on any
       character, creators want 24,000 on each monument, and Sparkie already has the EXP for rank 6. Lunarite keeps the 5 strong miners.
@@ -185,6 +191,9 @@ decisions:
     date: 2026-12-22
     reviewed_save: 20261222T1325
     calc: batch2_review:divinity
+    keeps_raw: true
+    fold: "level these blessings, each costs a small slice of what you have"
+    fold_why: "one level each. Most raise divinity points or sailing speed"
     replaces_src: coralkid.json
     also_drops: [God Rank]         # the optimizer's 1% gamble line, same rank
     verdict: >-
@@ -560,3 +569,457 @@ decisions:
         needs: spice
         text: "hold your spice for the last two jewels: {list}"
         why: "you have everything else. Pulse calls the Opal one well worth the farm. They still have to come up in the jewel rotation"
+  - system: Traps
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:traps
+    replaces_src: any
+    verdict: >-
+      Vial critters that one box can finish go first, because creators want vials at 13. The old card said to vote shiny critters, but Statues leads that vote and is worth more to you. Shinies only get worked in a shiny week, with short claims.
+    ends: "never on its own: it is checked every pull"
+    until_changes: {open: true}
+    cites: ["P5GrP_nwnqA -", "NfjrxaFR91w -", "GgGwaPlW90M 00:42:23"]
+    lines:
+      - who: Tacular
+        needs: shiny
+        text: "it's shiny critter week: put 20-minute Royal Traps on Shiny Froge with Shiny Snitch on, and claim as often as you're on"
+        why: "every trap is capped at one shiny per claim, so short claims beat long ones (Pulse, Griffy)"
+      - who: Tacular
+        needs: ex
+        text: "put {ex}'s traps on critters instead of EXP only"
+        why: "{ex} is far past the level for the best critter traps, so EXP traps give nothing you need"
+      - who: Tacular
+        needs: jobs
+        text: "when the long traps come up ({day}), split {n} of them: {list}. The rest go back on what they're on"
+        why: "one 40-hour box finishes each of these vials. Creators want vials at 13, so that one goes first"
+  - system: Refinery
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:refinery
+    replaces_src: any
+    verdict: >-
+      Three salts sit at their cap making nothing until they're ranked. Griffy says keep auto-refine off on red, green and purple and keep triggering the refinery talent, so the Throttle stays on both Royal Guardians.
+    ends: "never on its own: it is checked every pull"
+    until_changes: {open: true}
+    cites: ["N5yJ4-tZLbY 00:19:26", "yxgmoZQ59mY 00:21:13"]
+    lines:
+      - who: Global
+        needs: full
+        text: "rank up {full}"
+        why: "they're full, so they make nothing until you do. Let {fill} fill first"
+      - who: Global
+        needs: auto
+        text: "turn auto-refine off on {auto}"
+        why: "it eats the salt you need for the rank up (Griffy)"
+      - who: Tastic
+        text: "use Refinery Throttle"
+        why: "free refinery cycles every day (Griffy says keep triggering it)"
+      - who: Matic
+        text: "use Refinery Throttle"
+        why: "same talent on his other preset, so it's a second batch of cycles"
+  - system: Royal Guardian
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:royal
+    keeps_raw: true
+    drop_items: "^Level-up points"
+    verdict: >-
+      The low-attention layout stays, that was Zack's call. The change is the points: they can't be refunded, and Pulse stops at Barracks 3 or 4 and puts everything else in Greater Education. The optimizer alone would keep adding Barracks.
+    ends: "never on its own: it is checked every pull"
+    until_changes: {open: true}
+    cites: ["6GLu_6fVods -", "p_sdoTnpX6c -", "IWFdzzn5_UY 00:05:34"]
+    lines:
+      - who: Tastic
+        needs: low
+        text: "outpost points: get every outpost to Expanded Barracks 3, then everything into Greater Education. Never past Barracks 4"
+        why: "{low} of {all} outposts are under 3, and points can't be refunded (Pulse). This replaces the point list in the layout below"
+      - who: Tastic
+        needs: top
+        text: "check these first, they have the most points saved: {top}"
+        why: "enough saved that something should be buyable"
+      - who: Tastic
+        needs: done
+        text: "put the points at {done} into Greater Education"
+        why: "Barracks is where Pulse stops"
+  - system: Emperor
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:emperor
+    replaces_src: any
+    verdict: >-
+      Pulse says Emperor progress is only realistic in a Statues week. Statues leads this week's Meritocracy vote and there's room under the attempt cap, so the attempts wait. If the vote flips, the next pull says to use them.
+    ends: "never on its own: it is checked every pull"
+    until_changes: {open: true}
+    cites: ["glvAam8Mol8 00:06:48", "PWk2JH4H7MU 00:01:33", "6JgdYbiEKus 00:12:45", "6JgdYbiEKus 00:14:18"]
+    lines:
+      - who: Cat
+        needs: go
+        text: "it's Statues week: craft and equip your best staff, eat damage food, and use all {a} Emperor attempts"
+        why: "statues are worth {x:.2f}x this week and Pulse only pushes Emperor then. Stand on the small platform next to him and auto attack. You're at {top}, next is {next}"
+      - who: Cat
+        needs: hold
+        text: "hold your {a} Emperor attempts for Statues week"
+        why: "Statues leads the Meritocracy vote with {pct:.0f}% and would make statues {x:.2f}x. You cap at {cap}, so nothing is lost by waiting. You're at {top}, next is {next}"
+      - who: Cat
+        needs: spill
+        text: "use 2 Emperor attempts and hold the rest for a Statues week"
+        why: "you're at {a} of {cap}, so the daily one is about to be wasted"
+      - who: Cat
+        needs: use
+        text: "use your {a} Emperor attempts"
+        why: "no Statues week is coming, so there's nothing to wait for. Next is {next}"
+      - who: Cat
+        needs: staff
+        text: "craft the {staff} before you fight the Emperor"
+        why: "+{dmg:.0f}% damage on Cat in the stat engine"
+  - system: Killroy
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:killroy
+    keeps_raw: true
+    verdict: >-
+      The optimizer's fighters stay. Skulls go into the Skulls upgrade until 18 because that's Zack's plan. Will309 (Dec 10 to 18) says Respawn to 40 first, so that's a question for Zack, not a change.
+    ends: "never on its own: it is checked every pull"
+    until_changes: {open: true}
+    cites: ["nYM6fZECXTs -", "0NVSqow7ohc -"]
+    lines:
+      - who: Global
+        needs: skulls
+        text: "put run picks into Skulls until it's 18 (it's {lv}), and spend your skulls before the weekly reset"
+        why: "your plan. Unspent skulls are lost at reset (Will309)"
+      - who: Global
+        needs: dream
+        text: "get at least 100 kills in both Killroy runs"
+        why: "{dream} of this week's mobs are new for the Killroy dream, which is at {have} of {goal}"
+  - system: Coral Kid
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:coralkid
+    replaces_src: any
+    verdict: >-
+      Points are for the God Rank trip first. This upgrade costs about a tenth of a percent of them, so it only rides along.
+    ends: "the upgrade is no longer unlocked"
+    until_changes: {open: true}
+    cites: ["pj3l9w3oOp8 00:32:09", "pj3l9w3oOp8 00:03:36", "NlppEKJNCZM 00:16:17"]
+    lines:
+      - who: Bish
+        needs: week
+        text: "do the altar trip below this week, before the ballot changes"
+        why: "the Bonus Ballot is on Divinity points right now ({wx:.2f}x), and Pulse puts characters on the altar early in a week like this"
+      - who: Bish
+        needs: buy
+        text: "after the God Rank offering and before you transmute, buy Coral Kid's Class EXP {lv} to {next}"
+        why: "{cost} points, {pct:.1f}% of what you have now, for {a:.1f}% to {b:.1f}% class EXP per God Rank on everyone"
+  - system: Menagerie
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:menagerie
+    replaces_src: any
+    verdict: >-
+      One shell from rank 10, and account level gets it without doing anything. Cooking is one of the big four, and its boost costs a few hours of Lumi. After that Pulse keeps Lumi per hour level with missions, and it's one behind.
+    ends: "never on its own: it is checked every pull"
+    until_changes: {open: true}
+    cites: ["6sAjlzBW2sk 00:12:18", "glvAam8Mol8 00:07:57"]
+    lines:
+      - who: Global
+        needs: claim
+        text: "claim the Menagerie missions: {claim}"
+        why: "each one is a shell"
+      - who: Global
+        needs: cook
+        text: "buy the Cooking Speed boost ({cx})"
+        why: "{cost:,.0f} Lumi, about {ch:.0f} hours of income. Buying it before Lumi per hour is my read"
+      - who: Global
+        needs: buy
+        text: "buy the Lumi per hour boost"
+        why: "Pulse keeps it level with missions"
+      - who: Global
+        needs: save
+        text: "then save Lumi for the Lumi per hour boost ({ucost:,.0f})"
+        why: "about {days:.0f} days away. Pulse keeps it level with missions and yours is one behind"
+      - who: Global
+        needs: one
+        text: "keep {gcost:,.0f} Lumi ready for rank {rank}"
+        why: "one shell to go. {what} gets there first, {at:,.0f} of {to:,.0f}, about {sd:.0f} days at this week's pace. Rank {rank} opens {gate}"
+  - system: Equinox
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:equinox
+    keeps_raw: true
+    verdict: >-
+      Will309 and Pulse both put Equinox Symbols near the top, it's unlocked, and it has no levels. The open dungeon dream stays.
+    ends: "Equinox Symbols is maxed"
+    until_changes: {open: true}
+    cites: ["YP8s3zN6tSM -", "0NVSqow7ohc -", "gW6tm8ZXZY0 -"]
+    lines:
+      - who: Global
+        needs: full
+        text: "your bar is full: put it in Equinox Symbols ({lv} of {max}), and every bar after it"
+        why: "each level is +1 to every talent on every character. The bar refills in about {h:.1f} hours, so grab it whenever you're on"
+      - who: Global
+        needs: notfull
+        text: "put every full bar in Equinox Symbols ({lv} of {max})"
+        why: "each level is +1 to every talent on every character. The bar refills in about {h:.1f} hours"
+  - system: Atom Collider
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:atoms
+    replaces_src: any
+    verdict: >-
+      Particles are piling up and the old card asked for one level of one atom. No creator gives an order for these four, so the 5% of your particles each is my read.
+    ends: "never on its own: it is checked every pull"
+    until_changes: {open: true}
+    cites: ["Rr5KiEflTWE 00:13:44"]
+    lines:
+      - who: Global
+        needs: buys
+        text: "level these atoms: {buys}"
+        why: "{spent} of your {have} particles in total. They raise trap critters, doubled stamps, Minehead currency and Sushi bucks. How much to spend is my read"
+  - system: Clamworks
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:clam
+    keeps_raw: true
+    verdict: >-
+      The four buys are cheap and speed up pearls. Then the pearls wait for the promotion: Worker Class 5 is also a Menagerie shell. Pulse says stay on the Royal Guardian for it.
+    ends: "never on its own: it is checked every pull"
+    until_changes: {open: true}
+    cites: ["DiimMepKdIs 00:14:55", "DiimMepKdIs 00:15:26"]
+    lines:
+      - who: Tastic
+        needs: go
+        text: "try the Clamworks promotion to Worker Class {lv}"
+        why: "{cost} pearls a try, about 1 in {odds}. It also pays a Menagerie shell"
+      - who: Global
+        needs: hold
+        text: "after the Clamworks buys below, hold pearls for the promotion to Worker Class {lv}"
+        why: "{have} of {cost}, about 1 in {odds} a try, and it pays a Menagerie shell"
+  - system: Minehead
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:minehead
+    replaces_src: any
+    verdict: >-
+      The optimizer's list spends everything for a 0.1% win chance. Pulse says Final Round Fury carries the whole thing and Grid Expansion is worth saving for, and both are affordable today.
+    ends: "never on its own: it is checked every pull"
+    until_changes: {open: true}
+    cites: ["4_8-Ft_wMVE -", "WBhBkFer4bc 00:14:54", "WBhBkFer4bc 00:15:56"]
+    lines:
+      - who: Ticles
+        needs: buys
+        text: "buy {buys}"
+        why: "Pulse's top picks, all affordable with your {have}. Not simulated, the order is my read"
+      - who: Ticles
+        needs: rest
+        text: "put the {left} left over into Base Damage II"
+        why: "cheapest damage, and Pulse ranks it level with Final Round Fury"
+      - who: Ticles
+        needs: wait
+        text: "save for Final Round Fury ({need})"
+        why: "you have {have}. Pulse says it drives the whole thing"
+      - who: Ticles
+        needs: tries
+        text: "use your {tries} Minehead tries. Fish for additive tiles on the early lives and save golden tiles for the last one"
+        why: "only the last life's damage matters (Pulse)"
+  - system: Legend Talents
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:legend
+    replaces_src: any
+    verdict: >-
+      Pulse grades Golden Food and Lab EXP as B tier. The two late talents each take a Depth Charge off or open a Jelly slot on the first point, which he calls worth about 3x, and both systems are stuck. The split is my read.
+    ends: "never on its own: it is checked every pull"
+    until_changes: {open: true}
+    cites: ["DiimMepKdIs 00:23:38", "DiimMepKdIs 00:24:08", "UrAwekQpjOE 00:19:29", "UrAwekQpjOE 00:26:14"]
+    lines:
+      - who: Global
+        needs: pts
+        text: "spend your free Legend Talent points: {how}"
+        why: "the first point in each gives 1.5x plus one less Depth Charge or one more Jelly slot, and you're stuck in both. How to split them is my read"
+  - system: Library
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:agree
+    keeps_raw: true
+    verdict: >-
+      Zack's top 5 per character stands. Griffy says don't spend books before the priorities are clear, and the ranking is that priority.
+    ends: "never on its own: it is checked every pull"
+    cites: ["N5yJ4-tZLbY 00:58:18"]
+  - system: Jelly
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:agree
+    keeps_raw: true
+    verdict: >-
+      Saving for Another Unlock is right: Pulse says one more slot is worth about 3x.
+    ends: "never on its own: it is checked every pull"
+    cites: ["DiimMepKdIs 00:24:08"]
+  - system: Zenith Market
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:agree
+    keeps_raw: true
+    verdict: >-
+      True Zen is Pulse's pick to keep ahead of Lamp Boost, and Double Cluster is already where he says to stop.
+    ends: "never on its own: it is checked every pull"
+    cites: ["ZHhQx8EYBQ4 -"]
+  - system: Anvil
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:agree
+    keeps_raw: true
+    verdict: >-
+      Nine characters want a Brimstone weapon at 2,000 Deepsea Souls each and there are enough for all nine. Cat's goes first, for the Emperor.
+    ends: "never on its own: it is checked every pull"
+    cites: []
+  - system: Dungeons
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:agree
+    keeps_raw: true
+    verdict: >-
+      The boosted runs go to the open Equinox dream first (Glaciaxus, W3), then credits and flurbos.
+    ends: "never on its own: it is checked every pull"
+    cites: []
+  - system: Super Talents
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:agree
+    keeps_raw: true
+    verdict: >-
+      Zack's rule: only name a talent when a creator does. The lines already do that.
+    ends: "never on its own: it is checked every pull"
+    cites: ["UrAwekQpjOE 00:00:30"]
+  - system: Obols
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:agree
+    keeps_raw: true
+    verdict: >-
+      Zack wants every obol retooled and Will309 says roll them all, so the list stands.
+    ends: "never on its own: it is checked every pull"
+    cites: ["0NVSqow7ohc -"]
+  - system: Beanstalk
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:agree
+    keeps_raw: true
+    drop_items: "Golden Bread|Golden Cake|Saltwater Taffy"
+    verdict: >-
+      The list stands, but Griffy leaves Golden Cake and Saltwater Taffy for later and skips Golden Bread.
+    ends: "never on its own: it is checked every pull"
+    cites: ["kD7KZ5zX6Ss 00:55:06"]
+  - system: Sushi
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:agree
+    keeps_raw: true
+    verdict: >-
+      The buys pay for themselves within 2 days. No creator disagrees with buying income first.
+    ends: "never on its own: it is checked every pull"
+    cites: ["NlppEKJNCZM 00:24:57"]
+  - system: Vault
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:agree
+    keeps_raw: true
+    verdict: >-
+      All ten buys cost about 0% of the coins, so Will309's warning about vault levels eating money doesn't apply here.
+    ends: "never on its own: it is checked every pull"
+    cites: ["L5kisKdeeIE -"]
+  - system: Advice Fish
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:agree
+    keeps_raw: true
+    verdict: >-
+      Affordable and cheap for what it gives next to the vault. No newer creator advice.
+    ends: "never on its own: it is checked every pull"
+    cites: []
+  - system: Tome
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:agree
+    keeps_raw: true
+    verdict: >-
+      Reminder of the closest points. Will309's cheap ones are obols, slab items and minigame scores.
+    ends: "never on its own: it is checked every pull"
+    cites: ["L5kisKdeeIE -"]
+  - system: Fountain
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:agree
+    keeps_raw: true
+    verdict: >-
+      One cheap buy. Pulse says most of the progress is a character standing there, and the monuments win that seat for now.
+    ends: "never on its own: it is checked every pull"
+    cites: ["glvAam8Mol8 00:10:35"]
+  - system: Jar
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:agree
+    keeps_raw: true
+    verdict: >-
+      A minute of work, so do it. Pulse only rates two other collectibles highly.
+    ends: "never on its own: it is checked every pull"
+    cites: ["6sAjlzBW2sk 00:02:36"]
+  - system: Coral Reef
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:agree
+    keeps_raw: true
+    verdict: >-
+      The dancing coral is fine. Pulse's trap is Brain Coral into Grind Time, and that isn't what this is.
+    ends: "never on its own: it is checked every pull"
+    cites: ["1x8mPyvI3RA -"]
+  - system: Rift
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:agree
+    keeps_raw: true
+    verdict: >-
+      One character left on this task.
+    ends: "never on its own: it is checked every pull"
+    cites: []
+  - system: The Button
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:agree
+    keeps_raw: true
+    verdict: >-
+      Reminder only, Zack's rule. The palette fix in Gaming moves this number too.
+    ends: "never on its own: it is checked every pull"
+    cites: []
+  - system: Armor Smithy
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:agree
+    keeps_raw: true
+    verdict: >-
+      Reminder only, Zack's rule.
+    ends: "never on its own: it is checked every pull"
+    cites: []
+  - system: AFK
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:agree
+    keeps_raw: true
+    verdict: >-
+      Unclaimed time is just a reminder.
+    ends: "never on its own: it is checked every pull"
+    cites: []
+  - system: Prisma
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch5_review:prisma
+    replaces_src: any
+    verdict: >-
+      Griffy's first picks (Diamond Chef, then Larry) are done. After that the sources split: the optimizer says Warriors Rule, Pulse says Double Pagey or a strength damage bubble. A Prisma can't be undone, so the pick is Zack's. My read is Warriors Rule first, because it multiplies the strength damage bubbles too.
+    ends: "both bubbles are prismatic"
+    until_changes: {open: true}
+    cites: ["kYTVia8QCh4 -", "p_sdoTnpX6c -", "MJnPHGUgues -"]
+    lines:
+      - who: Cat
+        needs: n
+        text: "you have {n} Prisma to spend. Pick with Claude before you click: {op}"
+        why: "they're permanent, and Pulse says check before every one. The optimizer likes Warriors Rule, Pulse likes Double Pagey"

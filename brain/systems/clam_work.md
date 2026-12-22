@@ -1,5 +1,6 @@
 ---
 name: clam_work
+guide_written: 2026-12-22
 description: Clam Work: state, how it works, links, plan, today
 ---
 # Clam Work
@@ -43,7 +44,15 @@ tasks:
 ```
 <!-- GOAL:END -->
 
-## How it works (mechanics, multipliers, formulas; cite source)
+## How it works
+- A promotion try costs 1B pearls at about 1 in 12. Worker Class 5 is also a Menagerie shell.
+
+## What matters at each stage
+- Stay on the Royal Guardian for it, Orb of Remembrance gives more pearls (Pulse DiimMepKdIs 00:14:55).
+- Cheap pearl upgrades, then hold for the promotion.
+
+## What to skip
+- The old advice to swap to Arcane Cultist at 11 or 12, patched out (Pulse DiimMepKdIs 00:14:23).
 
 ## Links
 - Feeds ->
@@ -51,14 +60,8 @@ tasks:
 - Uses (reserve-checked) :
 - Unlocks / is gated by :
 
-## Creator rule of thumb (Griffy > Pulse = Nocturne; newest wins)
-
 ## Plan
-- Now:
-- Next:
-- Stop point (bottleneck / slow burn):
-- Waiting on:
-
+- Live decision: `brain/review.yaml`.
 ## Today (written by the decision layer each pull)
 
 <!-- STAGES:START -->
@@ -78,3 +81,39 @@ stages:
      drivers: [{name: "Worker class", data: "account.clamWork.workerClass", target: 9}]}
 ```
 <!-- STAGES:END -->
+
+<!-- CLAIMS:START (tools/build_library.py rewrites this block) -->
+## Every creator claim (30, newest first)
+### 2026
+- Clam works with new scourge works is good this week because damage is higher (Pulse 2026-11-03, [WlOf805X5uI 00:04:06](https://youtu.be/WlOf805X5uI?t=246))
+- Self-affliction gives more scourge exp by reducing damage; this week can pump it higher to speed up the process (Pulse 2026-11-03, [WlOf805X5uI 00:04:36](https://youtu.be/WlOf805X5uI?t=276))
+- New worker comp bonuses: 1.25 research exp and 10x cooking speed and 2x blanking power plus lumit gains (Pulse 2026-11-03, [WlOf805X5uI 00:04:36](https://youtu.be/WlOf805X5uI?t=276))
+- Fixed clan works display for worker's comp again (Pulse 2026-11-01, [7EkdEAkWYng 00:04:37](https://youtu.be/7EkdEAkWYng?t=277))
+- Print clam works resource before doing clam works especially on an earlier worker class since weaker damage gives higher multi kill and bigger print. (Pulse 2026-10-31, [6JgdYbiEKus 00:05:07](https://youtu.be/6JgdYbiEKus?t=307))
+- Late and endgame players engaging with the menagerie should stick on their royal guardian for clam works. (Pulse 2026-10-19, [DiimMepKdIs 00:15:26](https://youtu.be/DiimMepKdIs?t=926))
+- Clam works scales to 12 though game doesn't show it; 12th buff is extra power, which he's pushing toward. (Pulse 2026-10-19, [DiimMepKdIs 00:12:49](https://youtu.be/DiimMepKdIs?t=769))
+- Reached 9 through 11 quickly; level 12 expected to take about half a week to a week. (Pulse 2026-10-19, [DiimMepKdIs 00:12:49](https://youtu.be/DiimMepKdIs?t=769))
+- Pollen Faction gives more pearls, accelerating the mechanic; the upgrade to care about until later upgrades. (Pulse 2026-10-19, [DiimMepKdIs 00:13:21](https://youtu.be/DiimMepKdIs?t=801))
+- Active clam work is one of the better things to do right now; definitely get on it. (Pulse 2026-10-19, [DiimMepKdIs 00:14:23](https://youtu.be/DiimMepKdIs?t=863))
+- Staying on DK yields better gains overall because of Orb of Remembrance stacking, giving more pearls. (Pulse 2026-10-19, [DiimMepKdIs 00:14:55](https://youtu.be/DiimMepKdIs?t=895))
+- Old advice of DK up to 11-12 then swap to arcane cultist is no longer true after the patch because drop rate is higher. (Pulse 2026-10-19, [DiimMepKdIs 00:14:23](https://youtu.be/DiimMepKdIs?t=863))
+- Cross Culting reduces first-page cost for each respective buff you have on the second page. (Pulse 2026-10-19, [DiimMepKdIs 00:13:51](https://youtu.be/DiimMepKdIs?t=831))
+- Earlier-game players with lower drop rate and less clam works progress may still do better on arcane cultist around 12 clams. (Pulse 2026-10-19, [DiimMepKdIs 00:14:55](https://youtu.be/DiimMepKdIs?t=895))
+- Get self-affliction as high as possible without losing the ability to one-shot the little clam guys (Pulse 2026-10-16, [wL0qRyP7GGU 00:15:21](https://youtu.be/wL0qRyP7GGU?t=921))
+- Put about one point into cost dissolving (Pulse 2026-10-16, [wL0qRyP7GGU 00:15:21](https://youtu.be/wL0qRyP7GGU?t=921))
+- Once even better is unlocked put the lion's share of the currency into it (Pulse 2026-10-16, [wL0qRyP7GGU 00:15:21](https://youtu.be/wL0qRyP7GGU?t=921))
+- Get to around scourge 100 first or at least 50 if drop rate is low then go into pearl infection and cost dissolving (Pulse 2026-10-16, [wL0qRyP7GGU 00:15:53](https://youtu.be/wL0qRyP7GGU?t=953))
+- Unlocking pearl infection early can slow your scourge works so you never reach even better and brick yourself (Pulse 2026-10-16, [wL0qRyP7GGU 00:15:53](https://youtu.be/wL0qRyP7GGU?t=953))
+- Put the lion's share of the green pearl currency into reckoning (Pulse 2026-10-16, [wL0qRyP7GGU 00:14:50](https://youtu.be/wL0qRyP7GGU?t=890))
+- Put only a few points in pearl infection (Pulse 2026-10-16, [wL0qRyP7GGU 00:14:50](https://youtu.be/wL0qRyP7GGU?t=890))
+- Scourge works has a second page like the first where each level gives a currency spent on upgrades (Pulse 2026-10-16, [wL0qRyP7GGU 00:14:50](https://youtu.be/wL0qRyP7GGU?t=890))
+- Scourge works makes clan works nine go really fast to do (Pulse 2026-10-16, [wL0qRyP7GGU 00:10:45](https://youtu.be/wL0qRyP7GGU?t=645))
+- Scourge 100 reduces first page costs relative to the second page slot; frugality reduced by a multiplier scaling with even better (Pulse 2026-10-16, [wL0qRyP7GGU 00:15:21](https://youtu.be/wL0qRyP7GGU?t=921))
+- Challenge: reach a worker class, probably eight or nine in clam works, text cut off. (Pulse 2026-10-14, [NlppEKJNCZM 00:12:15](https://youtu.be/NlppEKJNCZM?t=735))
+- For Clam Works the best classes are RG and what sounds like RGAC; V-man has some uses too. (Pulse 2026-10-14, [NlppEKJNCZM 00:04:03](https://youtu.be/NlppEKJNCZM?t=243))
+- New Mussolini upgrades actually refer to Clam Works in World 7, giving a reason to progress it more; he dislikes it. (Pulse 2026-10-14, [NlppEKJNCZM 00:03:33](https://youtu.be/NlppEKJNCZM?t=213))
+- Unsure whether new Mussolini upgrades means new upgrade types or new worker comp; Mussolini is the one who yells at you. (Pulse 2026-10-14, [NlppEKJNCZM 00:17:17](https://youtu.be/NlppEKJNCZM?t=1037))
+- Void Walker's additional rerolls improve the chance of stronger pearls from clams. (Griffy 2026-08-03, [ypb7kpQov30 00:12:11](https://youtu.be/ypb7kpQov30?t=731))
+### 2025
+- Legendary points come from the gem shop and clam work and from levelling characters. (Griffy 2025-11-10, [GIs09k2bhkY 00:00:30](https://youtu.be/GIs09k2bhkY?t=30))
+<!-- CLAIMS:END -->
