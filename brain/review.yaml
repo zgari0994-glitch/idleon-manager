@@ -688,6 +688,10 @@ decisions:
         text: "put run picks into Skulls until it's 18 (it's {lv}), and spend your skulls before the weekly reset"
         why: "your plan. Unspent skulls are lost at reset (Will309)"
       - who: Global
+        needs: resp
+        text: "the other way to do it: Respawn to 40 first (it's {rlv})"
+        why: "What I think: Respawn is worth a look, because faster mobs mean more kills and more skulls per run, and your best run is {best} for the Equinox dream. I haven't simulated it. What creators think: Will309 says Respawn first because it soft caps at 40, then Time. The card stays on your Skulls plan until you switch"
+      - who: Global
         needs: dream
         text: "get at least 100 kills in both Killroy runs"
         why: "{dream} of this week's mobs are new for the Killroy dream, which is at {have} of {goal}"
@@ -1014,12 +1018,16 @@ decisions:
     calc: batch5_review:prisma
     replaces_src: any
     verdict: >-
-      Griffy's first picks (Diamond Chef, then Larry) are done. After that the sources split: the optimizer says Warriors Rule, Pulse says Double Pagey or a strength damage bubble. A Prisma can't be undone, so the pick is Zack's. My read is Warriors Rule first, because it multiplies the strength damage bubbles too.
+      Griffy's first picks (Diamond Chef, then Larry) are done. Next, the optimizer says Warriors Rule and Pulse says Double Pagey. Zack (Dec 22): with 5 to spend, the order doesn't matter as long as both make the first five. So get both and hold the rest.
     ends: "both bubbles are prismatic"
     until_changes: {open: true}
-    cites: ["kYTVia8QCh4 -", "p_sdoTnpX6c -", "MJnPHGUgues -"]
+    cites: ["kYTVia8QCh4 -", "p_sdoTnpX6c -", "MJnPHGUgues -", "KHuU392EW-4 01:07:19"]
     lines:
       - who: Cat
-        needs: n
-        text: "you have {n} Prisma to spend. Pick with Claude before you click: {op}"
-        why: "they're permanent, and Pulse says check before every one. The optimizer likes Warriors Rule, Pulse likes Double Pagey"
+        needs: both
+        text: "use 2 of your {n} Prisma: Warriors Rule and Double Pagey. Hold the other {left}"
+        why: "What I think: Warriors Rule, because it boosts your other orange bubbles on your warriors, and it tops the optimizer for damage and coins. What creators think: Pulse calls Double Pagey a top Prisma because it means more lore pages and helps AFK spelunking. You can afford both, so the order doesn't matter. They're permanent, so the rest wait for a clear pick"
+      - who: Cat
+        needs: one
+        text: "next Prisma: {first}"
+        why: "What I think: Warriors Rule for damage and coins. What creators think: Pulse likes Double Pagey for lore pages. Both belong in your first five"

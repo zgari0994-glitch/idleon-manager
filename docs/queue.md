@@ -9,7 +9,8 @@ Thread 277, 2026-12-22 (A: Zack "Continue T276, batch 5. Build it, no plan neede
 - FOUND: Equinox Symbols (+1 to every talent per level) is unlocked at 0 of 24 while the bar sits full. FOUND: Statues leads the Meritocracy vote at 48%, so Emperor attempts wait for it, and the old card said to vote shiny critters (14%). FOUND: the Bonus Ballot is on Divinity points this week, so the God Rank 7 trip should happen before it changes.
 - Guides written: trapping, refinery, emperor, killroy, menagerie, equinox, atom_collider, clam_work, minehead, legend_talents.
 - Trap for the next thread: voteBallot.selectedBonus / selectedMeritocracyBonus are objects (this week's live bonus), `active` = on the ballot for the next one.
-- WAITING ON ZACK: (1) 5 Prisma, permanent: Warriors Rule (optimizer, my read) or Double Pagey (Pulse); (2) Killroy run picks: his plan is Skulls to 18, Will309 (Dec 10 to 18) says Respawn to 40 first; (3) bean trade and (4) Blue Jellyfish ladles, both still open from T276.
+- ANSWERED (Zack, Dec 22): where I and the creators split, the card says what I think and why, then what creators think and why. Prisma: he has 5, so get both Warriors Rule and Double Pagey, hold 3. Killroy has the same kind of line.
+- WAITING ON ZACK: (2) Killroy run picks: his plan is Skulls to 18, Will309 (Dec 10 to 18) says Respawn to 40 first; (3) bean trade and (4) Blue Jellyfish ladles, both still open from T276.
 - Not checked in game: whether Legend Talent points can be moved, what an outpost Barracks level costs, Minehead buys (not simulated).
 - NOT DONE: paid tag merge. Chat not linked to the PC and no zip attached. Same files and steps as in the T276 block.
 - NEXT TODO: paid tag merge once the PC is linked or the zip is attached. Then, on the next pull, check that all reviews still apply (python3 model/review.py --check) and nothing went back to "not reviewed yet".

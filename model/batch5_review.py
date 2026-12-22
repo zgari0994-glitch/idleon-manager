@@ -60,7 +60,8 @@ def killroy():
     """Zack's call (T186): Skulls to 18 first. Also counts this week's mobs that are new for the Killroy Prime dream."""
     D = load(); J = res(D, 'killroy'); U = {u['name']: u['level'] for u in J['upgrades']}; K = {m['rawName']: num(m.get('killRoyKills')) for m in D.get('account.killroy.list')}
     dream = next((c for c in D.get('account.equinox.challenges') if c.get('active') and 'HALF_of_monsters' in c['label']), None); new = sorted({r['monster'] for r in J['results'] if K.get(r['monster'], 0) < 100})
-    return {'open': True, 'skulls': U['Skulls'] < 18 or None, 'lv': U['Skulls'], 'dream': (dream and len(new)) or None, 'have': dream and dream['current'], 'goal': dream and dream['goal']}
+    big = next((c for c in D.get('account.equinox.challenges') if c.get('active') and '2000_kills_in_a_single_Killroy' in c['label']), None)
+    return {'open': True, 'resp': (U['Skulls'] < 18 and U['Respawns'] < 40) or None, 'rlv': U['Respawns'], 'best': f"{big['current']:,} of {big['goal']:,}" if big else 'done', 'skulls': U['Skulls'] < 18 or None, 'lv': U['Skulls'], 'dream': (dream and len(new)) or None, 'have': dream and dream['current'], 'goal': dream and dream['goal']}
 
 
 def coralkid():
@@ -73,7 +74,7 @@ def prisma():
     """Permanent picks: Griffy's first two are done, so the next ones wait on Zack. Never picks by itself."""
     D = load(); n = int(num(D.get('account.alchemy.prismaFragments')) // 10); J = json.load(open(ROOT / 'results' / 'corgan' / 'prisma.json'))
     S = {r['name']: r['status'] for c in J['cauldrons'] for r in c['rows']}; op = [x for x in ('Warriors Rule', 'Double Pagey') if S.get(x) == 'ready']
-    return {'open': bool(op), 'n': n or None, 'op': ' and '.join(op), 'griffy': all(S.get(x) == 'already' for x in ('Diamond Chef', 'Laaarrrryyyy'))}
+    return {'open': bool(op), 'n': n or None, 'both': (n >= len(op) == 2) or None, 'one': (0 < n < len(op) or (n and len(op) == 1)) or None, 'first': op[0] if op else None, 'left': n - len(op), 'op': ' and '.join(op), 'griffy': all(S.get(x) == 'already' for x in ('Diamond Chef', 'Laaarrrryyyy'))}
 
 
 def menagerie():
