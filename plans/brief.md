@@ -1,4 +1,4 @@
-# Brief, save 20261222T1356 (5.5 h old at build)
+# Brief, save 20261222T1356 (5.9 h old at build)
 
 Main goal: The Hole (reviewed). biggest gap to what creators say you need. Layers: Motherlode 11, Hive 15, Evertree 13 (they want 25, then 30+). Monument hours: Bravery 453, Justice 447, Wisdom 535 (they want 24,000 each)
 Next: sigils: EMOJI VEGGIE (#14) to 1 [charge in Alchemy sigils (~41.57 one-character hours; no…; sigils: GOOD FORTUNE (#3) to 1 [charge in Alchemy sigils (~0.33 one-character hours; nobo…; sigils: BIG MUSCLE (#0) to 1 [charge in Alchemy sigils (~0.13 one-character hours; nobody…
@@ -22,7 +22,7 @@ Timers: Defecaus up; Baba up
 - Ticles (11 to do): Minehead: buy Final Round Fury to 5, Grid Expansion to  | Minehead: put the 2.38K left over into Base Damage II | Minehead: use your 3 Minehead tries. Fish for additive  || Park AFK: W1 Astronomer Passageway
 - Tastic (13 to do): Royal Guardian: outpost points: get every outpost to Ex | Royal Guardian: check these first, they have the most p | Refinery: use Refinery Throttle || Park AFK: W1 Astronomer Passageway
 - Bish (6 to do): Coral Kid: do the altar trip below this week, before th | Coral Kid: after the God Rank offering and before you t | Divinity: put Naut on the W5 Divinity altar for about 5 || Park AFK: W5 The Hole, Bravery monument
-- Tacular (18 to do): Traps: put Totle's traps on critters instead of EXP onl | Traps: when the long traps come up (Thu 12am), split 19 | Breeding: hatch your 15 eggs into Quenchie and swap the || Park AFK: W5 The Hole, Bravery monument
+- Tacular (17 to do): Traps: reset every trap to 10-hour Royal boxes, all 8 t | Breeding: hatch your 15 eggs into Quenchie and swap the | Breeding: fence order: Quenchie, Wode Board, Crescent S || Park AFK: W5 The Hole, Bravery monument
 - Totle (5 to do): Research: use the optimizer's Research layout (13 moves | Research: use your 9 observation rolls | Research: when you hit Research 57, put the point in Or || Park AFK: W1 Astronomer Passageway
 - Matic (3 to do): Refinery: use Refinery Throttle | Craft Brimstone Warraxe (Anvil) | Library: top 5 books || Park AFK: W1 Astronomer Passageway
 - Naut (2 to do): Craft Brimstone Aegistaff (Anvil) | Library: top 5 books || Park AFK: W5 The Hole, Wisdom monument
