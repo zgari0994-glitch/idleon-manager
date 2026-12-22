@@ -1,6 +1,31 @@
 # Claude's decisions (PLAN 2.1 / 2.5, T271). model/review.py puts them on the cards every pull. {names} are live numbers from `calc`.
 # Remove or rewrite a decision when Zack corrects it, and log the correction on that system's page.
 decisions:
+  - system: Ore Munchers
+    date: 2026-12-21
+    reviewed_save: 20261221T0025
+    calc: muncher_review
+    verdict: >-
+      Main goal and all parks. Overruled the +2% damage sigil on Tachio (Griffy: hold off on sigils; Pulse: C tier), the old
+      Spelunking pick (178x short on power, and Lunarite rank 5 multiplies that power) and the Death Note parks (newest creator call is
+      the new mining maps; the kills can wait, these multipliers feed Spelunking, bones, dust, tachyons, sailing, bits).
+    ends: "Lunarite reached rank 5: pick the next target (15 = Research EXP, 25 = bones, dust and tachyons)"
+    until_changes: {luna_goal: 5}
+    main_goal: "Lunarite to rank {luna_goal} first: it unlocks a Spelunking power multiplier, about {luna_h:.0f}h with 5 characters. Pulse (Dec 16) says AFK time is best spent on the new mining maps right now"
+    park:
+      team: "Any hour here ranks up Lunarite, even with weak mining. Rank {luna_goal} unlocks {luna_what}"
+      rest: "Mining level is under 100, so Lunarite is locked. Hours here rank up Sparkie and raise mining"
+      until: "until Lunarite hits rank {luna_goal} (~{luna_h:.0f}h with all 5)"
+    cites: ["hWKYgS0ALBk -", "FuHvqqMZ-DQ -", "jvcxwsBebQI 00:08:10", "UrAwekQpjOE 00:41:11"]
+    lines:
+      - who: Global
+        needs: claimable
+        text: "at the Sparkie Ore Muncher (W1 Firespark Gulch), rank up {ups} times, then feed it about {art_levels} Artifact Find levels"
+        why: "the EXP is already banked: rank {rank_now} to {rank_after}. That much feeding makes artifact find about {art_x:.1f}x, right when Boat 1 needs it"
+      - who: Global
+        needs: fund_n
+        text: "at the Resource Fund (Mr. Pigibank), buy everything affordable except Mega Sparkie Magnate"
+        why: "Pulse's order is fund, then munchers, then cards. Skip that one because it costs 1M Sparkie for forge speed, and Artifact Find needs the ore"
   - system: Sailing
     date: 2026-12-21
     reviewed_save: 20261221T0025

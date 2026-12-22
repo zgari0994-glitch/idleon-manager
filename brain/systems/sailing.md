@@ -110,7 +110,7 @@ stages:
 <!-- STAGES:END -->
 
 <!-- CLAIMS:START (tools/build_library.py rewrites this block) -->
-## Every creator claim (362, newest first)
+## Every creator claim (365, newest first)
 **6 claims are newer than the guide above: recheck it.**
 ### No date (never beats a dated claim)
 - 3D printer makes more per hour than spore farming and probably sailing too (Griffy, [MTn3MS1e1PU 11:04:37](https://youtu.be/MTn3MS1e1PU?t=39877))
@@ -120,6 +120,9 @@ stages:
 - Get megalodon before world three and fine. (Griffy, [gCL9dimuHPs 07:59:43](https://youtu.be/gCL9dimuHPs?t=28783))
 - Early Megalodon trophy gives 30 defense and would be the biggest early game upgrade carrying him until World 4 (Griffy, [L8cfVHUE1qQ 08:10:26](https://youtu.be/L8cfVHUE1qQ?t=29426))
 ### 2026
+- Skip ahead for the strongest artifacts: Fury Relic, Winz Lantern, Onyx Lantern, Pointagon. (Pulse 2026-11-28, [ZHhQx8EYBQ4 0:0](https://youtu.be/ZHhQx8EYBQ4?t=0))
+- Justice monument bonus multi can reach about 7x and multiplies artifact find; often the missing piece. (Pulse 2026-11-28, [ZHhQx8EYBQ4 0:0](https://youtu.be/ZHhQx8EYBQ4?t=0))
+- Push the Menagerie to unlock Nightmariner boats, a big artifact find deal. (Pulse 2026-11-28, [ZHhQx8EYBQ4 0:0](https://youtu.be/ZHhQx8EYBQ4?t=0))
 - Consider the powerful artifact-find bonus because this account still needs more artifacts. (Pulse 2026-11-16, [glvAam8Mol8 00:09:03](https://youtu.be/glvAam8Mol8?t=543))
 - Artifact progress is constrained without the new pet and pet-plus bonuses; take advantage of the upcoming ballot week. (Pulse 2026-11-16, [glvAam8Mol8 00:06:04](https://youtu.be/glvAam8Mol8?t=364))
 - Justice artifact find chance has a hard cap; failing to maximize it can explain being stuck finding new artifacts. (Pulse 2026-11-13, [0DX3KPt_VlM 00:05:08](https://youtu.be/0DX3KPt_VlM?t=308))

@@ -9,7 +9,9 @@ Thread 271, 2026-12-21 (A: Zack "Set up what you need then test in the latest sa
 - Library: tools/build_library.py (brain/Library.md, brain/worlds/, claims block on pages with a written guide). Sailing guide written. New tags rebuild guidance.json + library (tag-queue.yml).
 - FOUND, not fixed: cards.html still shows the old Spelunking main goal (brain.py needs() reads priority.json; mainpick only reaches cards96 and the brief). The next review replaces it.
 - SOLVED: trader clock. Toolbox's slots are right; the game sets the trade at map load, so a parked character shows an old one. No per-window limit either (5 clicks empty the stack). Source: N.js, how-to in CLAUDE.md.
-- NEXT TODO: once Zack has checked the sailing call in game: guides for sigils + death_note, then review the main goal and the 11 parks. Daily scheduled review only after Zack OKs the measured cost.
+- T272 (same thread, A: Zack "Yes"): main goal + all 11 parks reviewed = Ore Munchers (calc model/muncher_review.py). Guides written: ore_munchers (new page), sigils (new page), death_note. 6 Pulse videos read and tagged; transcripts have no timestamps, so t_start is blank and cites use "-".
+- Not wired: cards96.html main goal still comes from goalpick; its parks now follow the review.
+- NEXT TODO: when Lunarite hits rank 5, set the next target (15 or 25). Next guides: tesseract, compass, spelunk, grimoire (most behind). 42 videos still untagged, waiting on Zack's go. Obsidian copy on his PC: whenever he wants.
 
 Thread 270, 2026-12-21 (A: Zack "Do patch or whatever is remaining"). Runs green at start (runner cogs 12-20 22:33, zack-pull 22:30, rescore 22:36). Save 20261220T2226, no pull since.
 - PLAN.md patch: 2.1 rewritten to the T267b/T267c/T269 main-goal rule, Main goal pick row added to the status table; stat engine "Daily pass" line was already in (T268). Zack saved the patched text as top-level PLAN.md in the old Idleon project and deleted claude/PLAN.md (T270b: CLAUDE.md + this file now point there). CLAUDE.md Main goal section matched to mainpick (this commit).

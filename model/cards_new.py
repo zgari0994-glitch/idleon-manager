@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parent.parent
 # T229: Global sections by world. Worlds = Toolbox page paths (world-N/...); Fountain + Jar W5 per decisions T36/T37; Cogs = W3 construction.
 WORLD_ORDER = ['W1', 'W2', 'W3', 'W4', 'W5', 'W6', 'W7', 'Account-wide']
 GLOBAL_WORLD = {
+    'Ore Munchers': 'W1',
     'Stamps': 'W1', 'Anvil': 'W1', 'Forge': 'W1', 'Bribes': 'W1', 'Post Office': 'W1', 'Statues': 'W1',
     'Islands': 'W2', 'Bubbles': 'W2', 'Vials': 'W2', 'Arcade': 'W2', 'Killroy': 'W2', 'Sigils': 'W2', 'Alchemy': 'W2', 'Dungeons': 'W2',
     'Refinery': 'W3', 'Equinox': 'W3', 'Atom Collider': 'W3', 'Cogs': 'W3', 'Death Note': 'W3', 'Armor Smithy': 'W3',
@@ -93,7 +94,7 @@ def plan_block(b):
     out = ['<section class="card plan"><h2>Active plan</h2>']
     if not mg:
         return out[0] + '<p class="none">No main goal on this save.</p></section>'
-    out.append(f'<p><b>Main goal: {E(mg.get("section"))}</b> (score {E(mg.get("score", "?"))}). {E(mg.get("why", ""))}.</p>')
+    out.append(f'<p><b>Main goal: {E(mg.get("section"))}</b> {"(reviewed)" if mg.get("reviewed") else "(score " + E(mg.get("score", "?")) + ")"}. {E(mg.get("why", ""))}.</p>')
     lines = [(n, a) for n, c in (b.get('cards') or {}).items() for a in (c.get('actions') or []) if a.get('main')]
     if lines:
         out.append('<p class="sub">Lines on the cards for it</p><ol>')
@@ -188,7 +189,7 @@ def render(b):
                + (f'<div class="card age"><b>Not on the cards (read error):</b> {E("; ".join(b["adapter_errors"]))}. '
                   f'Those lines are missing this pull, not done.</div>' if b.get('adapter_errors') else '')  # T154 queue 67
             + (f'<div class="card"><b>Reviewed by Claude: {E(", ".join(b["review"]["systems"]) or "nothing yet")}.</b> '
-               f'<span class="why">The main goal, parks and everything else are raw optimizer picks, not reviewed yet.'
+               f'<span class="why">' + ('Main goal and parks are reviewed too. ' if b['review'].get('main_goal') and b['review'].get('parks') else 'The main goal and parks are raw optimizer picks. ') + 'Everything else is not reviewed yet.'
                + (E(' Finished: ' + '; '.join(b['review_ended']) + '.') if b.get('review_ended') else '') + '</span></div>' if b.get('review') else '')   # T271
             + f'<main>{"".join(parts)}</main></body></html>')
 
@@ -237,6 +238,8 @@ def brief_patch(b):
     """plans/brief.md keeps its header (goal, timers) from model/scope.py; Global + Characters come from brain.json."""
     f = ROOT / 'plans' / 'brief.md'
     head = f.read_text().split('\n## Global')[0].rstrip() if f.exists() else f"# Brief, save {b.get('snapshot')}"
+    mg = b.get('main_goal') or {}
+    if mg.get('reviewed'): head = re.sub(r'(?m)^Main goal:.*$', lambda m: f"Main goal: {mg['section']} (reviewed). {mg['why']}", head, count=1)
     L = [head, '', global_text(b, short=True), '', '## Characters (full card: python3 tools/card.py <nick>)']
     for n in ORDER:
         c = (b.get('cards') or {}).get(n) or {}; acts = c.get('actions') or []; p = c.get('park') or {}

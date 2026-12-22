@@ -2,106 +2,11 @@
  "snapshot": "20261221T0025",
  "latest_utc": "2026-12-21T00:25:00+00:00",
  "main_goal": {
-  "section": "Spelunking",
-  "stage": "gate",
-  "cur": "",
-  "goal": "",
-  "score": 54,
-  "owners": [
-   "Autistomatic"
-  ],
-  "why": "its next 4 caves unlock things other systems are waiting on (Teal Summoning, +30 meal levels, Ethereal Sigils)"
+  "section": "Ore Munchers",
+  "why": "Lunarite to rank 5 first: it unlocks a Spelunking power multiplier, about 6h with 5 characters. Pulse (Dec 16) says AFK time is best spent on the new mining maps right now",
+  "reviewed": true
  },
- "chain": {
-  "goal": "Spelunking",
-  "node": "spelunk",
-  "score": 54,
-  "why": "its next 4 caves unlock things other systems are waiting on (Teal Summoning, +30 meal levels, Ethereal Sigils)",
-  "howto": [
-   {
-    "how": "All characters on the final cavern (after the Pit of Pages fix)",
-    "source": "Pulse 2026-11-01 7EkdEAkWYng 00:05:39"
-   },
-   {
-    "how": "Setup = Spelunking optimizer (T30); full Optimize not run",
-    "source": "my_read"
-   }
-  ],
-  "open_levers": 0,
-  "steps": [
-   {
-    "from": "world_progress",
-    "to": "spelunk",
-    "kind": "gates",
-    "at": "later W7 maps",
-    "what": "Spelunking progression",
-    "source": "Griffy 2026-04-23 kD7KZ5zX6Ss 00:26:02",
-    "depth": 1,
-    "serves": "spelunk",
-    "my_read": false,
-    "howto": [],
-    "open_levers": 0
-   },
-   {
-    "from": "advice_fish",
-    "to": "spelunk",
-    "kind": "boosts",
-    "what": "Advice on Being Tired when affordable",
-    "source": "Griffy 2026-08-29 IbKDBxBJRzQ 00:20:09 (order my_read)",
-    "depth": 1,
-    "serves": "spelunk",
-    "my_read": true,
-    "howto": [],
-    "open_levers": 0
-   },
-   {
-    "from": "dancing_coral",
-    "to": "spelunk",
-    "kind": "boosts",
-    "what": "+5% Spelunking POW per Isaccian shrine level above 200, +3% amber per Crystal shrine level above 200",
-    "source": "my_read",
-    "depth": 1,
-    "serves": "spelunk",
-    "my_read": true,
-    "howto": [],
-    "open_levers": 0
-   },
-   {
-    "from": "sushi_station",
-    "to": "spelunk",
-    "kind": "boosts",
-    "what": "triple Spelunking POW bonus",
-    "source": "my_read",
-    "depth": 1,
-    "serves": "spelunk",
-    "my_read": true,
-    "howto": [],
-    "open_levers": 0
-   },
-   {
-    "from": "research",
-    "to": "sushi_station",
-    "kind": "gates",
-    "at": "Research level 52 (Heat of the East Wind)",
-    "what": "Griffy high-tier sushi strategy (tier 54, Perfectos)",
-    "source": "Griffy 2026-04-01",
-    "depth": 2,
-    "serves": "sushi_station",
-    "my_read": false,
-    "howto": [
-     {
-      "how": "Grid points by Pulse tiers: Optical Monocle, then Kaleidoscope to max (S)",
-      "source": "Pulse 2026-09-02"
-     },
-     {
-      "how": "Then Better Button 1 and Tiny Cogs (A)",
-      "source": "Pulse 2026-09-22"
-     }
-    ],
-    "open_levers": 0
-   }
-  ]
- },
+ "chain": null,
  "levers_json": true,
  "active_goals": [
   "sailing_boats_400_600"
@@ -161,6 +66,36 @@
  "cards": {
   "Global": {
    "actions": [
+    {
+     "who": "Global",
+     "system": "Ore Munchers",
+     "text": "Ore Munchers: at the Sparkie Ore Muncher (W1 Firespark Gulch), rank up 4 times, then feed it about 42 Artifact Find levels",
+     "why": "the EXP is already banked: rank 2 to 6. That much feeding makes artifact find about 3.1x, right when Boat 1 needs it",
+     "tier": 1,
+     "rank": 0,
+     "src": "review:Ore Munchers",
+     "save_utc": null,
+     "need": 0,
+     "goal": null,
+     "age_h": 0,
+     "reviewed": "20261221T0025",
+     "main": true
+    },
+    {
+     "who": "Global",
+     "system": "Ore Munchers",
+     "text": "Ore Munchers: at the Resource Fund (Mr. Pigibank), buy everything affordable except Mega Sparkie Magnate",
+     "why": "Pulse's order is fund, then munchers, then cards. Skip that one because it costs 1M Sparkie for forge speed, and Artifact Find needs the ore",
+     "tier": 1,
+     "rank": 1,
+     "src": "review:Ore Munchers",
+     "save_utc": null,
+     "need": 0,
+     "goal": null,
+     "age_h": 0,
+     "reviewed": "20261221T0025",
+     "main": true
+    },
     {
      "who": "Global",
      "system": "Refinery",
@@ -409,7 +344,6 @@
      "save_utc": "2026-12-21T00:25:00+00:00",
      "need": 54,
      "serves": "boosts spelunking: Advice on Being Tired when affordable (my read)",
-     "chain": true,
      "age_h": 0.0
     },
     {
@@ -723,22 +657,10 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Minefield",
-    "why": "Pushes Death note (#4 most behind: Early W7 vs account Late W7), creator step \"Next skull, closest mob first\" (Toolbox (ladder r1-r3); Griffy keep leveling Death Note, 2026-11-27). Boomy Mine needs 5.71M more kills for skull 10, within this claim at 389M per 8h claim. AFK time on any map also pushes grimoire (#3 most behind): AFK hours drop Charred Bones, all go to Zemo. Further behind but not pushed from AFK: compass (dust only drops in active Tempest Form (idleon.wiki)), alchemy bubbles.",
-    "system": "death_note",
-    "switch_hours": 1,
-    "src": "layers.json + afk.json (death_note)",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00"
-   },
-   "park_chain": {
-    "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "864M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
-    "switch_hours": 8,
-    "before_claim": [],
-    "src": "afk.json",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00",
-    "age_h": -0.0,
-    "good_until": "nothing finishes here, stay parked"
+    "text": "Park AFK: W1 Firespark Gulch",
+    "why": "Mining level is under 100, so Lunarite is locked. Hours here rank up Sparkie and raise mining",
+    "good_until": "",
+    "reviewed": true
    }
   },
   "Cat": {
@@ -890,22 +812,10 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Barnacle Curb",
-    "why": "Pushes Death note (#4 most behind: Early W7 vs account Late W7), creator step \"Next skull, closest mob first\" (Toolbox (ladder r1-r3); Griffy keep leveling Death Note, 2026-11-27). Shellslug needs 9.07M more kills for skull 10, within this claim at 781M per 8h claim. Further behind but not pushed from AFK: compass (dust only drops in active Tempest Form (idleon.wiki)), alchemy bubbles, grimoire.",
-    "system": "death_note",
-    "switch_hours": 1,
-    "src": "layers.json + afk.json (death_note)",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00"
-   },
-   "park_chain": {
-    "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "2.08B credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
-    "switch_hours": 8,
-    "before_claim": [],
-    "src": "afk.json",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00",
-    "age_h": -0.0,
-    "good_until": "nothing finishes here, stay parked"
+    "text": "Park AFK: W1 Firespark Gulch",
+    "why": "Mining level is under 100, so Lunarite is locked. Hours here rank up Sparkie and raise mining",
+    "good_until": "",
+    "reviewed": true
    }
   },
   "Ticles": {
@@ -1047,22 +957,10 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Seaweed Street",
-    "why": "Pushes Death note (#4 most behind: Early W7 vs account Late W7), creator step \"Next skull, closest mob first\" (Toolbox (ladder r1-r3); Griffy keep leveling Death Note, 2026-11-27). Eamsy Earl needs 21M more kills for skull 20, within this claim at 250M per 8h claim. Further behind but not pushed from AFK: compass (dust only drops in active Tempest Form (idleon.wiki)), alchemy bubbles, grimoire.",
-    "system": "death_note",
-    "switch_hours": 1,
-    "src": "layers.json + afk.json (death_note)",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00"
-   },
-   "park_chain": {
-    "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "526M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
-    "switch_hours": 8,
-    "before_claim": [],
-    "src": "afk.json",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00",
-    "age_h": -0.0,
-    "good_until": "nothing finishes here, stay parked"
+    "text": "Park AFK: W1 Astronomer Passageway",
+    "why": "Any hour here ranks up Lunarite, even with weak mining. Rank 5 unlocks Spelunking power",
+    "good_until": "until Lunarite hits rank 5 (~6h with all 5)",
+    "reviewed": true
    }
   },
   "Tastic": {
@@ -1082,8 +980,6 @@
       "Ticles"
      ],
      "need": 54,
-     "chain": true,
-     "main": true,
      "age_h": -0.0
     },
     {
@@ -1261,22 +1157,10 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Puffpuff Overpass",
-    "why": "Pushes Death note (#4 most behind: Early W7 vs account Late W7), creator step \"Next skull, closest mob first\" (Toolbox (ladder r1-r3); Griffy keep leveling Death Note, 2026-11-27). Pufferblob needs 231M more kills for skull 20, ~18h at 105M per 8h claim. Further behind but not pushed from AFK: compass (dust only drops in active Tempest Form (idleon.wiki)), alchemy bubbles, grimoire.",
-    "system": "death_note",
-    "switch_hours": 8,
-    "src": "layers.json + afk.json (death_note)",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00"
-   },
-   "park_chain": {
-    "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "221M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
-    "switch_hours": 8,
-    "before_claim": [],
-    "src": "afk.json",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00",
-    "age_h": -0.0,
-    "good_until": "nothing finishes here, stay parked"
+    "text": "Park AFK: W1 Astronomer Passageway",
+    "why": "Any hour here ranks up Lunarite, even with weak mining. Rank 5 unlocks Spelunking power",
+    "good_until": "until Lunarite hits rank 5 (~6h with all 5)",
+    "reviewed": true
    }
   },
   "Bish": {
@@ -1546,22 +1430,10 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Pinpoint Summit",
-    "why": "Pushes Death note (#4 most behind: Early W7 vs account Late W7), creator step \"Next skull, closest mob first\" (Toolbox (ladder r1-r3); Griffy keep leveling Death Note, 2026-11-27). Demonblub needs 85.6M more kills for skull 10, within this claim at 86.8M per 8h claim. Further behind but not pushed from AFK: compass (dust only drops in active Tempest Form (idleon.wiki)), alchemy bubbles, grimoire.",
-    "system": "death_note",
-    "switch_hours": 8,
-    "src": "layers.json + afk.json (death_note)",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00"
-   },
-   "park_chain": {
-    "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "217M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
-    "switch_hours": 8,
-    "before_claim": [],
-    "src": "afk.json",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00",
-    "age_h": -0.0,
-    "good_until": "nothing finishes here, stay parked"
+    "text": "Park AFK: W1 Firespark Gulch",
+    "why": "Mining level is under 100, so Lunarite is locked. Hours here rank up Sparkie and raise mining",
+    "good_until": "",
+    "reviewed": true
    }
   },
   "Tacular": {
@@ -1777,22 +1649,10 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Puffpuff Overpass",
-    "why": "Pushes Death note (#4 most behind: Early W7 vs account Late W7), creator step \"Next skull, closest mob first\" (Toolbox (ladder r1-r3); Griffy keep leveling Death Note, 2026-11-27). Pufferblob needs 126M more kills for skull 20, ~9h at 107M per 8h claim. Further behind but not pushed from AFK: compass (dust only drops in active Tempest Form (idleon.wiki)), alchemy bubbles, grimoire.",
-    "system": "death_note",
-    "switch_hours": 8,
-    "src": "layers.json + afk.json (death_note)",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00"
-   },
-   "park_chain": {
-    "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "226M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
-    "switch_hours": 8,
-    "before_claim": [],
-    "src": "afk.json",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00",
-    "age_h": -0.0,
-    "good_until": "nothing finishes here, stay parked"
+    "text": "Park AFK: W1 Firespark Gulch",
+    "why": "Mining level is under 100, so Lunarite is locked. Hours here rank up Sparkie and raise mining",
+    "good_until": "",
+    "reviewed": true
    }
   },
   "Totle": {
@@ -1808,7 +1668,6 @@
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 54,
      "serves": "gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)",
-     "chain": true,
      "age_h": -0.0
     },
     {
@@ -1834,7 +1693,6 @@
      "save_utc": "2026-12-21T00:25:39.224000+00:00",
      "need": 54,
      "serves": "gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)",
-     "chain": true,
      "age_h": -0.0
     },
     {
@@ -1870,22 +1728,10 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Puffpuff Overpass",
-    "why": "Pushes Death note (#4 most behind: Early W7 vs account Late W7), creator step \"Next skull, closest mob first\" (Toolbox (ladder r1-r3); Griffy keep leveling Death Note, 2026-11-27). Pufferblob needs 18.9M more kills for skull 20, within this claim at 236M per 8h claim. Further behind but not pushed from AFK: compass (dust only drops in active Tempest Form (idleon.wiki)), alchemy bubbles, grimoire.",
-    "system": "death_note",
-    "switch_hours": 1,
-    "src": "layers.json + afk.json (death_note)",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00"
-   },
-   "park_chain": {
-    "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "498M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
-    "switch_hours": 8,
-    "before_claim": [],
-    "src": "afk.json",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00",
-    "age_h": -0.0,
-    "good_until": "nothing finishes here, stay parked"
+    "text": "Park AFK: W1 Astronomer Passageway",
+    "why": "Any hour here ranks up Lunarite, even with weak mining. Rank 5 unlocks Spelunking power",
+    "good_until": "until Lunarite hits rank 5 (~6h with all 5)",
+    "reviewed": true
    }
   },
   "Matic": {
@@ -1936,22 +1782,10 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Deep End of the Koipond",
-    "why": "Pushes Death note (#4 most behind: Early W7 vs account Late W7), creator step \"Next skull, closest mob first\" (Toolbox (ladder r1-r3); Griffy keep leveling Death Note, 2026-11-27). Trench Fish needs 605M more kills for skull 20, ~54h at 90.3M per 8h claim. Further behind but not pushed from AFK: compass (dust only drops in active Tempest Form (idleon.wiki)), alchemy bubbles, grimoire.",
-    "system": "death_note",
-    "switch_hours": 8,
-    "src": "layers.json + afk.json (death_note)",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00"
-   },
-   "park_chain": {
-    "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "212M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
-    "switch_hours": 8,
-    "before_claim": [],
-    "src": "afk.json",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00",
-    "age_h": -0.0,
-    "good_until": "nothing finishes here, stay parked"
+    "text": "Park AFK: W1 Astronomer Passageway",
+    "why": "Any hour here ranks up Lunarite, even with weak mining. Rank 5 unlocks Spelunking power",
+    "good_until": "until Lunarite hits rank 5 (~6h with all 5)",
+    "reviewed": true
    }
   },
   "Naut": {
@@ -1989,22 +1823,10 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Deep End of the Koipond",
-    "why": "Pushes Death note (#4 most behind: Early W7 vs account Late W7), creator step \"Next skull, closest mob first\" (Toolbox (ladder r1-r3); Griffy keep leveling Death Note, 2026-11-27). Trench Fish needs 515M more kills for skull 20, ~46h at 89.7M per 8h claim. Further behind but not pushed from AFK: compass (dust only drops in active Tempest Form (idleon.wiki)), alchemy bubbles, grimoire.",
-    "system": "death_note",
-    "switch_hours": 8,
-    "src": "layers.json + afk.json (death_note)",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00"
-   },
-   "park_chain": {
-    "text": "Park AFK: W7 Balloon Bay",
-    "why": "153M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
-    "switch_hours": 8,
-    "before_claim": [],
-    "src": "afk.json",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00",
-    "age_h": -0.0,
-    "good_until": "nothing finishes here, stay parked"
+    "text": "Park AFK: W1 Firespark Gulch",
+    "why": "Mining level is under 100, so Lunarite is locked. Hours here rank up Sparkie and raise mining",
+    "good_until": "",
+    "reviewed": true
    }
   },
   "Topher": {
@@ -2042,22 +1864,10 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Deep End of the Koipond",
-    "why": "Pushes Death note (#4 most behind: Early W7 vs account Late W7), creator step \"Next skull, closest mob first\" (Toolbox (ladder r1-r3); Griffy keep leveling Death Note, 2026-11-27). Trench Fish needs 425M more kills for skull 20, ~31h at 109M per 8h claim. AFK time on any map also pushes grimoire (#3 most behind): AFK hours drop Charred Bones, all go to Zemo. Further behind but not pushed from AFK: compass (dust only drops in active Tempest Form (idleon.wiki)), alchemy bubbles.",
-    "system": "death_note",
-    "switch_hours": 8,
-    "src": "layers.json + afk.json (death_note)",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00"
-   },
-   "park_chain": {
-    "text": "Park AFK: W7 Coralcave Perimeter",
-    "why": "256M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
-    "switch_hours": 8,
-    "before_claim": [],
-    "src": "afk.json",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00",
-    "age_h": -0.0,
-    "good_until": "nothing finishes here, stay parked"
+    "text": "Park AFK: W1 Astronomer Passageway",
+    "why": "Any hour here ranks up Lunarite, even with weak mining. Rank 5 unlocks Spelunking power",
+    "good_until": "until Lunarite hits rank 5 (~6h with all 5)",
+    "reviewed": true
    }
   },
   "Tachio": {
@@ -2129,22 +1939,10 @@
     }
    ],
    "park": {
-    "text": "Park AFK: W7 Deep End of the Koipond",
-    "why": "Pushes Death note (#4 most behind: Early W7 vs account Late W7), creator step \"Next skull, closest mob first\" (Toolbox (ladder r1-r3); Griffy keep leveling Death Note, 2026-11-27). Trench Fish needs 317M more kills for skull 20, within this claim at 457M per 8h claim. Further behind but not pushed from AFK: compass (dust only drops in active Tempest Form (idleon.wiki)), alchemy bubbles, grimoire.",
-    "system": "death_note",
-    "switch_hours": 6,
-    "src": "layers.json + afk.json (death_note)",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00"
-   },
-   "park_chain": {
-    "text": "Park AFK: W7 Balloon Bay",
-    "why": "781M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely",
-    "switch_hours": 8,
-    "before_claim": [],
-    "src": "afk.json",
-    "save_utc": "2026-12-21T00:25:39.224000+00:00",
-    "age_h": -0.0,
-    "good_until": "nothing finishes here, stay parked"
+    "text": "Park AFK: W1 Firespark Gulch",
+    "why": "Mining level is under 100, so Lunarite is locked. Hours here rank up Sparkie and raise mining",
+    "good_until": "",
+    "reviewed": true
    }
   }
  },
@@ -2152,13 +1950,18 @@
  "failed": null,
  "review": {
   "systems": {
+   "Ore Munchers": {
+    "save": "20261221T0025",
+    "verdict": "Main goal and all parks. Overruled the +2% damage sigil on Tachio (Griffy: hold off on sigils; Pulse: C tier), the old Spelunking pick (178x short on power, and Lunarite rank 5 multiplies that power) and the Death Note parks (newest creator call is the new mining maps; the kills can wait, these multipliers feed Spelunking, bones, dust, tachyons, sailing, bits).",
+    "ends": "Lunarite reached rank 5: pick the next target (15 = Research EXP, 25 = bones, dust and tachyons)"
+   },
    "Sailing": {
     "save": "20261221T0025",
     "verdict": "Overruled the optimizer. It sends all 20 boats to The Maw, whose loot upgrades no boat, and its cheapest-first upgrades spend the loot the gold trades need. Level 400 is the lever: 2 boats make 97% of the treasure.",
     "ends": "Boat 3 reached 400, or another boat became the faster next one"
    }
   },
-  "main_goal": false,
-  "parks": false
+  "main_goal": true,
+  "parks": true
  }
 }

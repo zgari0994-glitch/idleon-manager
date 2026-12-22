@@ -12,7 +12,7 @@ name: Account-wide
 - [[compass]] (guide not written yet), 121 claims
 - [[crystal_spawn_chance]] (guide not written yet), 0 claims
 - [[darts]] (guide not written yet), 0 claims
-- [[drop_rate]] (guide not written yet), 521 claims
+- [[drop_rate]] (guide not written yet), 522 claims
 - [[event_points_shop]] (guide not written yet), 0 claims
 - [[family_bonuses]] (guide not written yet), 0 claims
 - [[friend_bonuses]] (guide not written yet), 0 claims
@@ -21,7 +21,7 @@ name: Account-wide
 - [[grimoire]] (guide not written yet), 65 claims
 - [[guild_bonuses]] (guide not written yet), 0 claims
 - [[inventory]] (guide not written yet), 0 claims
-- [[library]] (guide not written yet), 131 claims
+- [[library]] (guide not written yet), 132 claims
 - [[merits]] (guide not written yet), 285 claims
 - [[money]] (guide not written yet), 217 claims
 - [[npc_tokens]] (guide not written yet), 0 claims

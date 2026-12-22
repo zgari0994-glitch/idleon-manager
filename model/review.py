@@ -14,12 +14,12 @@ ROOT = Path(__file__).resolve().parent.parent
 def cited(c, G):
     """Every creator cite must match a real tagged claim (video + time)."""
     vid, t = c.split(' ')[:2]
-    return any(x['vid'] == vid and x['t'] == t for v in G.values() for x in v)
+    return any(x['vid'] == vid and (x['t'] or '-') == t for v in G.values() for x in v)
 
 
 def apply(b, D, G):
     errs, done = [], {}
-    cards = b['cards']
+    cards = b['cards']; main = parks = False
     for d in D.get('decisions') or []:
         name = d['system']
         try:
@@ -35,15 +35,25 @@ def apply(b, D, G):
                 if not l.get('why'): raise ValueError('a line has no reason')
                 if l['who'] not in cards: raise ValueError(f"no card for {l['who']}")
                 new.append({'who': l['who'], 'system': name, 'text': f"{name}: " + l['text'].format(**calc), 'why': l['why'].format(**calc),
-                            'tier': 1, 'rank': i, 'src': d.get('replaces_src') or 'review', 'save_utc': calc.get('save_utc'), 'need': 0, 'goal': d.get('goal'),
+                            'tier': 1, 'rank': i, 'src': d.get('replaces_src') or f'review:{name}', 'save_utc': calc.get('save_utc'), 'need': 0, 'goal': d.get('goal'),
                             'age_h': 0, 'reviewed': d['reviewed_save']})
         except Exception as e:
             errs.append(f"{name} review ({type(e).__name__}: {str(e)[:120]}), raw optimizer lines shown instead"); continue
         for c in cards.values():
-            c['actions'] = [a for a in c.get('actions') or [] if a.get('src') != d.get('replaces_src') or a.get('system') != name]
+            c['actions'] = [a for a in c.get('actions') or [] if a.get('src') != (d.get('replaces_src') or f'review:{name}') or a.get('system') != name]
         for a in reversed(new): cards[a['who']]['actions'].insert(0, a)
+        if d.get('main_goal'):      # T272: the review's main goal replaces the scorer's pick; the old chain goes with it
+            b['main_goal'] = {'section': name, 'why': d['main_goal'].format(**calc), 'reviewed': True}; b['chain'] = None; main = True
+            for c in cards.values():
+                for a in c['actions']: a.pop('main', None); a.pop('chain', None)
+            for a in new: a['main'] = True
+        if d.get('park'):
+            for n, m in calc['maps'].items():
+                cards[n]['park'] = {'text': f'Park AFK: {m}', 'why': (d['park']['team'] if n in calc['team'] else d['park']['rest']).format(**calc),
+                                    'good_until': d['park'].get('until', '').format(**calc) if n in calc['team'] else '', 'reviewed': True}
+            parks = True
         done[name] = {'save': d['reviewed_save'], 'verdict': d['verdict'], 'ends': d['ends']}
-    b['review'] = {'systems': done, 'main_goal': False, 'parks': False}
+    b['review'] = {'systems': done, 'main_goal': main, 'parks': parks}
     b['adapter_errors'] = (b.get('adapter_errors') or []) + errs
     return b, errs
 

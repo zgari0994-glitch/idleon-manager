@@ -3,8 +3,8 @@ name: library-home
 ---
 # IdleOn library
 
-- [[W1]] (10 systems)
-- [[W2]] (13 systems)
+- [[W1]] (11 systems)
+- [[W2]] (14 systems)
 - [[W3]] (14 systems)
 - [[W4]] (10 systems)
 - [[W5]] (6 systems)
