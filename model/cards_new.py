@@ -191,7 +191,19 @@ def render(b):
             + (f'<div class="card"><b>Reviewed by Claude: {E(", ".join(b["review"]["systems"]) or "nothing yet")}.</b> '
                f'<span class="why">' + ('Main goal and parks are reviewed too. ' if b['review'].get('main_goal') and b['review'].get('parks') else 'The main goal and parks are raw optimizer picks. ') + 'Everything else is not reviewed yet.'
                + (E(' Finished: ' + '; '.join(b['review_ended']) + '.') if b.get('review_ended') else '') + '</span></div>' if b.get('review') else '')   # T271
-            + f'<main>{"".join(parts)}</main></body></html>')
+            + rank_block(b) + f'<main>{"".join(parts)}</main></body></html>')
+
+
+def rank_block(b):
+    """T273: biggest gaps to creator targets, recalculated every pull by model/account_rank.py."""
+    v = b.get('review') or {}; r = [x for x in v.get('ranking') or [] if x['score'] > 0][:8]
+    if not r: return ''
+    new = v.get('new_advice') or {}
+    li = ''.join(f'<li><div class="t">{E(x["system"])}{"" if x["system"] in v["systems"] else " <span class=age>not reviewed yet</span>"}</div>'
+                 f'<div class="why">{E("; ".join(p["label"] + " " + format(p["now"], ",") + " of " + format(p["target"], ",") for p in x["parts"]))}. {E(x["why"])}</div></li>' for x in r)
+    return (f'<section class="card" id="Gaps"><h2>Biggest gaps vs creators<span class="cnt">this save</span></h2><ol>{li}</ol>'
+            + (f'<div class="age">New videos not read into these calls yet: {E(", ".join(new))}</div>' if new else '')
+            + (f'<div class="age">Could not read: {E("; ".join(v["rank_missing"]))}</div>' if v.get('rank_missing') else '') + '</section>')
 
 
 # ---- queue 92 (A: Zack T229): chat reads the same cards as the page, same text and order ----

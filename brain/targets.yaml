@@ -1,0 +1,31 @@
+# What creators say an account at Zack's stage needs (T273, A: Zack 2026-12-22 "they should be checking this every day before the cards").
+# model/account_rank.py scores the save against these on every pull and the top reviewed system becomes the main goal.
+# weight = my read of how much creators say it drives: 3 = one of Pulse's big four / cornerstones, 2 = big account-wide lever, 1.5 = strong, 1 = useful.
+# value = name of a reader in account_rank.py. gap = how far under target, averaged over the parts. Update a target when a newer video changes it.
+targets:
+  - {system: The Hole, slug: hole, weight: 3, why: "Pulse calls it a cornerstone of every good account", cites: ["MJnPHGUgues -", "0NVSqow7ohc -", "RMrszbSnOts -", "glvAam8Mol8 00:04:26"],
+     parts: [{value: hole_layers, target: 25, label: "Motherlode/Hive/Evertree layer (average)"}, {value: monument_hours, target: 24000, label: "monument hours (average)"}, {value: opals, target: 500, label: "opals"}]}
+  - {system: Summoning, slug: summoning, weight: 3, why: "Pulse calls Endless a cornerstone of a strong account", cites: ["OdkqPy1Rxqw -", "YP8s3zN6tSM -"],
+     parts: [{value: endless, target: 250, label: "Endless wins"}]}
+  - {system: Alchemy, slug: bubbles, weight: 3, why: "Pulse: weak alchemy means a weak account", cites: ["ZbaPEpGKh7I -", "YP8s3zN6tSM -"],
+     parts: [{value: bubbles70, target: 100, label: "% of scaling bubbles at 70%+"}, {value: vials13, target: 100, label: "% of vials at 13"}]}
+  - {system: Ore Munchers, slug: ore_munchers, weight: 1.5, why: "Pulse: AFK time is best spent here since the Dec 13 patch", cites: ["hWKYgS0ALBk -"],
+     parts: [{value: lunarite, target: 5, label: "Lunarite rank"}]}
+  - {system: Statues, slug: statues, weight: 2, why: "Pulse: Feisty x Dragon is the biggest W7 damage lever", cites: ["ZHhQx8EYBQ4 -", "gW6tm8ZXZY0 -"],
+     parts: [{value: dragon, target: 400, label: "Dragon statue"}, {value: feisty, target: 700, label: "Feisty statue"}]}
+  - {system: Stamps, slug: stamps, weight: 2, why: "Will309's total for this stage", cites: ["ZbaPEpGKh7I -", "0NVSqow7ohc -"],
+     parts: [{value: stamps, target: 15000, label: "total stamp levels"}]}
+  - {system: Sneaking, slug: sneaking, weight: 1.5, why: "Will309: push to 6; Pulse: 8 is easy nowadays", cites: ["YP8s3zN6tSM -", "6sAjlzBW2sk 00:17:23"],
+     parts: [{value: ninja_mastery, target: 6, label: "Sneaking mastery"}]}
+  - {system: Divinity, slug: divinity, weight: 1.5, why: "Will309's rank for this stage", cites: ["0NVSqow7ohc -"],
+     parts: [{value: god_rank, target: 12, label: "God rank"}]}
+  - {system: Glimbo, slug: glimbo, weight: 1, why: "Will309's trade count", cites: ["nYM6fZECXTs -"],
+     parts: [{value: glimbo, target: 1200, label: "Glimbo trades"}]}
+  - {system: Greenstacks, slug: greenstacks, weight: 1, why: "Pulse: 400 should be achievable late", cites: ["glvAam8Mol8 -"],
+     parts: [{value: greenstacks, target: 400, label: "green stacks"}]}
+  - {system: Tesseract, slug: tesseract, weight: 1, why: "Will309: next Jewel", cites: ["0NVSqow7ohc -"],
+     parts: [{value: tesseract, target: 3700, label: "Tesseract levels"}]}
+  - {system: Grimoire, slug: grimoire, weight: 1, why: "Will309: Skull of Major Droprate", cites: ["ZbaPEpGKh7I -"],
+     parts: [{value: grimoire, target: 5600, label: "Grimoire levels"}]}
+  - {system: Worship, slug: worship, weight: 1, why: "Will309: tower defense", cites: ["0NVSqow7ohc -"],
+     parts: [{value: td_waves, target: 160, label: "tower defense wave (average)"}]}

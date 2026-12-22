@@ -53,3 +53,43 @@ decisions:
         needs: next_no
         text: "push Boat {next_no} to 400 next (now {next_level}): loot to {next_loot_to}, speed to {next_speed_to}"
         why: "400 gives it 3x treasure, speed and artifact chance (Pulse). About {next_days:.0f} days at best, if Boat 2 moves now and you collect every 8h. Keep Boat {hauler} at {first_stop} until the {edge_last} ET trade, {after_edge}"
+  - system: Summoning
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: summoning_review
+    verdict: >-
+      Endless is the push. Pulse calls it a cornerstone and Will309 wants 250+ here; the optimizer only looks at the next Teal fight.
+      Its upgrade buys raise the same army, so they stay on Cat's card and go first.
+    ends: "Endless reached 350"
+    until_changes: {open: true}
+    main_goal: "Endless Summoning is at {endless}, next stop {goal}. Its wins raise the summoning bonuses that feed meals, monuments and drop rate"
+    cites: ["OdkqPy1Rxqw -", "YP8s3zN6tSM -", "3VlaPX_gLkA 00:18:27", "kYTVia8QCh4 -"]
+    lines:
+      - who: Global
+        text: "do Cat's summoning buys first, then push Endless from {endless} toward {goal} until you lose"
+        why: "creators call this one of the biggest levers in the game and you're under half their number. Let mana build up, then rush one lane (Griffy). If you get stuck, units come out about 50% faster in the web version than on Steam (Pulse). Close the Steam game first so the two don't overwrite your save"
+  - system: The Hole
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: hole_review
+    verdict: >-
+      Main goal while it is the biggest gap to creators. Takes the 6 weakest miners off Sparkie: monument hours count the same on any
+      character, creators want 24,000 on each monument, and Sparkie already has the EXP for rank 6. Lunarite keeps the 5 strong miners.
+    ends: "never on its own: the account ranking moves the main goal when another gap is bigger"
+    until_changes: {open: true}
+    main_goal: "biggest gap to what creators say you need. Layers: {layers} (they want 25, then 30+). Monument hours: {hours} (they want 24,000 each)"
+    park: {team: "", rest: ""}
+    cites: ["MJnPHGUgues -", "0NVSqow7ohc -", "RMrszbSnOts -", "FuHvqqMZ-DQ -"]
+    lines:
+      - who: Global
+        needs: can_break
+        text: "break the next layer in {ready} ({left} layer breaks left today)"
+        why: "already full and waiting. You're at {layers}; Will309 wants 25 in each, and every layer pays an opal"
+      - who: Global
+        needs: has_full
+        text: "run {full} at the monuments"
+        why: "its reward is close to where it stops growing at full speed ({full_pct} of the way), so use it before that"
+      - who: Global
+        needs: gambit
+        text: "use today's Gambit try"
+        why: "it's unused, and longer times pay summoning doublers and opals. Will309 wants every time past 20 minutes"

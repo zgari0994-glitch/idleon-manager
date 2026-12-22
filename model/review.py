@@ -19,7 +19,7 @@ def cited(c, G):
 
 def apply(b, D, G):
     errs, done = [], {}
-    cards = b['cards']; main = parks = False
+    cards = b['cards']; parks = False; mains = {}   # T273: several decisions can offer a main goal, the account ranking picks
     for d in D.get('decisions') or []:
         name = d['system']
         try:
@@ -43,17 +43,27 @@ def apply(b, D, G):
             c['actions'] = [a for a in c.get('actions') or [] if a.get('src') != (d.get('replaces_src') or f'review:{name}') or a.get('system') != name]
         for a in reversed(new): cards[a['who']]['actions'].insert(0, a)
         if d.get('main_goal'):      # T272: the review's main goal replaces the scorer's pick; the old chain goes with it
-            b['main_goal'] = {'section': name, 'why': d['main_goal'].format(**calc), 'reviewed': True}; b['chain'] = None; main = True
-            for c in cards.values():
-                for a in c['actions']: a.pop('main', None); a.pop('chain', None)
-            for a in new: a['main'] = True
+            mains[name] = (d['main_goal'].format(**calc), new)
         if d.get('park'):
-            for n, m in calc['maps'].items():
-                cards[n]['park'] = {'text': f'Park AFK: {m}', 'why': (d['park']['team'] if n in calc['team'] else d['park']['rest']).format(**calc),
-                                    'good_until': d['park'].get('until', '').format(**calc) if n in calc['team'] else '', 'reviewed': True}
+            for n, m in calc['maps'].items():      # later decisions in review.yaml win a character over earlier ones
+                cards[n]['park'] = {'text': f'Park AFK: {m}', 'why': (calc.get('park_why') or {}).get(n) or (d['park']['team'] if n in calc['team'] else d['park']['rest']).format(**calc),
+                                    'good_until': (calc.get('park_until') or {}).get(n) or (d['park'].get('until', '').format(**calc) if n in calc['team'] else ''), 'reviewed': True}
             parks = True
         done[name] = {'save': d['reviewed_save'], 'verdict': d['verdict'], 'ends': d['ends']}
-    b['review'] = {'systems': done, 'main_goal': main, 'parks': parks}
+    rank = {}
+    try:
+        rank = json.load(open(ROOT / 'model' / 'account_rank.json')); order = [x['system'] for x in rank['ranking']]
+        if rank['snapshot'] != b.get('snapshot'): raise ValueError(f"ranking is from save {rank['snapshot']}")
+    except Exception as e:
+        errs.append(f'account ranking ({type(e).__name__}: {e})'); order = []
+    if mains:
+        name = min(mains, key=lambda n: order.index(n) if n in order else 99); why, new = mains[name]
+        b['main_goal'] = {'section': name, 'why': why, 'reviewed': True}; b['chain'] = None
+        for c in cards.values():
+            for a in c['actions']: a.pop('main', None); a.pop('chain', None)
+        for a in new: a['main'] = True
+    b['review'] = {'systems': done, 'main_goal': bool(mains), 'parks': parks, 'ranking': rank.get('ranking') if order else None,
+                   'rank_missing': rank.get('missing'), 'new_advice': rank.get('new_advice')}
     b['adapter_errors'] = (b.get('adapter_errors') or []) + errs
     return b, errs
 

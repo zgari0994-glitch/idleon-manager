@@ -4,8 +4,10 @@ Part of the plan of record: PLAN.md (Project doc, top level of the old Idleon pr
 
 ## Last handoff
 Thread 273, 2026-12-22 (A: Zack "add this decision layer across the board", "I don't want this to take 50 threads but let's start"). Save 20261222T1325.
-- Step 1 DONE: whole-account ranking in brain/account_rank.md (read that, don't redo it). Waiting on Zack: main goal to The Hole + Endless, 6 Sparkie characters to the monuments.
-- NEXT TODO: step 2, reviews for every system in that file's order, several systems per batch, publish after each batch (brain/review.yaml + a guide on the page). Then step 3: flag a decision when a new video or patch touches its system.
+- Step 1 DONE and automatic (A: Zack "part of the pull, checking this every day before the cards"): model/account_rank.py + brain/targets.yaml run in zack-pull and zack-rescore before brain.py; the top gap with a reviewed main_goal is the main goal; "Biggest gaps vs creators" block on cards.html, with systems that have unread new videos.
+- Reviews live: The Hole (main goal, 6 weak miners on monuments), Summoning, Ore Munchers (5 strong miners on Lunarite), Sailing.
+- Zack wants this built now, no waiting for a set day. Another thread quoted "Wednesday" and "sailing 18-20 calls": outdated, sailing is done.
+- NEXT TODO: step 2, reviews in ranking order, several per batch: Statues, Alchemy, Glimbo, Sneaking, Divinity, Stamps, then the rest. Publish after each batch. Hole and Summoning still need their guide written on the page.
 
 Thread 271, 2026-12-21 (A: Zack "Set up what you need then test in the latest save"). Save 20261221T0025, no new pull.
 - FIXED: pushing a new claude/ branch matched zack-pull's path filter and republished the Dec 4 paste (cards.html showed save 20261204T2102 from 18:27 UTC). Pulls and brother runs now fire from main only, and a save older than snapshots/LATEST is refused. Data branch reverted to 20261221T0025. The 16:40 red pull was a double tap (two live requests 2s apart), the first one worked.

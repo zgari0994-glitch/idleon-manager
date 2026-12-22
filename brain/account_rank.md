@@ -2,7 +2,7 @@
 name: account-rank
 description: "Whole-account ranking: save vs what creators say an account at this stage needs. Input for the main goal and the order of system reviews (T273)"
 save: 20261222T1325
-status: with Zack to challenge
+status: approved 2026-12-22, now automatic (model/account_rank.py, brain/targets.yaml). This file is the first run, history only
 ---
 # Account ranking, save 20261222T1325 (Dec 22, 8:25 AM ET)
 Order is my read: how far behind x how much creators say it drives. Will309 numbers are targets he gives accounts he reviews.
