@@ -81,10 +81,10 @@ stages:
 ## Every creator claim (61, newest first)
 **14 claims are newer than the guide above: recheck it.**
 ### No date (never beats a dated claim)
-- 10 million FMJ bullets is easy with forest fiber and fly printers and Maestro buff in about four hours. (Griffy, [iMPdXEXMj7g 01:57:43](https://youtu.be/iMPdXEXMj7g?t=7063))
 - Real focus at the moment is green stacks. (Griffy, [Lt1hV8p84Oc 18:34:41](https://youtu.be/Lt1hV8p84Oc?t=66881))
 - Green stacks have been the most important thing at the moment. (Griffy, [Lt1hV8p84Oc 18:36:42](https://youtu.be/Lt1hV8p84Oc?t=67002))
 - Currently working on green stacks and trying to get 1 million spore kills (garbled). (Griffy, [Lt1hV8p84Oc 18:37:12](https://youtu.be/Lt1hV8p84Oc?t=67032))
+- 10 million FMJ bullets is easy with forest fiber and fly printers and Maestro buff in about four hours. (Griffy, [iMPdXEXMj7g 01:57:43](https://youtu.be/iMPdXEXMj7g?t=7063))
 - Green stack is 10 mil of an item in one stack and gives damage only if you have the lab buff. (Griffy, [MTn3MS1e1PU 10:06:44](https://youtu.be/MTn3MS1e1PU?t=36404))
 - With enough multi-kill frisbees can be sampled which is only a flex (Griffy, [RGUWbDv4woI 02:12:54](https://youtu.be/RGUWbDv4woI?t=7974))
 - Do not grind for green stacks in early world four; it is an endgame thing and Alchemy needs to be good first. (Griffy, [MTn3MS1e1PU 10:06:08](https://youtu.be/MTn3MS1e1PU?t=36368))

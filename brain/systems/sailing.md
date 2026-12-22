@@ -114,8 +114,8 @@ stages:
 **6 claims are newer than the guide above: recheck it.**
 ### No date (never beats a dated claim)
 - 3D printer makes more per hour than spore farming and probably sailing too (Griffy, [MTn3MS1e1PU 11:04:37](https://youtu.be/MTn3MS1e1PU?t=39877))
-- Will not have enough flies to get close to what is needed (Griffy, [iMPdXEXMj7g 08:24:42](https://youtu.be/iMPdXEXMj7g?t=30282))
 - Shaker sea bubble is too far away to reach in time. (Griffy, [_nfvmtYPP8o 02:29:49](https://youtu.be/_nfvmtYPP8o?t=8989))
+- Will not have enough flies to get close to what is needed (Griffy, [iMPdXEXMj7g 08:24:42](https://youtu.be/iMPdXEXMj7g?t=30282))
 - World five brings an arcade system and sailing and farming. (Griffy, [gCL9dimuHPs 03:12:21](https://youtu.be/gCL9dimuHPs?t=11541))
 - Get megalodon before world three and fine. (Griffy, [gCL9dimuHPs 07:59:43](https://youtu.be/gCL9dimuHPs?t=28783))
 - Early Megalodon trophy gives 30 defense and would be the biggest early game upgrade carrying him until World 4 (Griffy, [L8cfVHUE1qQ 08:10:26](https://youtu.be/L8cfVHUE1qQ?t=29426))

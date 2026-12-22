@@ -278,9 +278,9 @@ stages:
 - Ignore the summoning boss stone until World Six. (Griffy 2026-03-10, [UGgnjvIRdms 00:32:46](https://youtu.be/UGgnjvIRdms?t=1966))
 - Teal gains six rounds without corresponding new summoning upgrades to address the previous difficulty wall. (Griffy 2026-02-21, [jvcxwsBebQI 00:10:14](https://youtu.be/jvcxwsBebQI?t=614))
 - After reaching world seven catch up neglected skills especially farming and summoning. (Griffy 2026-01-29, [dliS5ZjijlA 00:45:58](https://youtu.be/dliS5ZjijlA?t=2758))
+- Essence multipliers are powerful especially with teal essence available. (Griffy 2026-01-29, [Rr5KiEflTWE 00:11:43](https://youtu.be/Rr5KiEflTWE?t=703))
 - Weak summoning progression can explain difficulty pushing world six. (Griffy 2026-01-29, [dliS5ZjijlA 01:43:40](https://youtu.be/dliS5ZjijlA?t=6220))
 - Improve summoning if struggling in world six. (Griffy 2026-01-29, [dliS5ZjijlA 01:53:57](https://youtu.be/dliS5ZjijlA?t=6837))
-- Essence multipliers are powerful especially with teal essence available. (Griffy 2026-01-29, [Rr5KiEflTWE 00:11:43](https://youtu.be/Rr5KiEflTWE?t=703))
 - Only thirty summoning doublers can be assigned even if thirty three are owned. (Griffy 2026-01-29, [dliS5ZjijlA 02:40:06](https://youtu.be/dliS5ZjijlA?t=9606))
 - Summoning ballot adds XP and multiplies all essence gains. (Griffy 2026-01-29, [Rr5KiEflTWE 00:11:43](https://youtu.be/Rr5KiEflTWE?t=703))
 ### 2025
