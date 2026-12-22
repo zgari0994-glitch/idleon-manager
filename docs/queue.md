@@ -3,6 +3,13 @@
 Part of the plan of record: PLAN.md (Project doc, top level of the old Idleon project) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
+Thread 274, 2026-12-22 (A: Zack "Continue T273, batch 2. Build it, no plan needed"). Save 20261222T1325, no new pull.
+- Batch 2 live: Sneaking, Divinity (God Rank), Greenstacks, Tesseract (model/batch2_review.py, brain/review.yaml). Guides written on all four pages. review.py: new `also_drops` = other systems' lines a decision covers.
+- Finds: Way of Bargain opened at Mastery 3 and sat at 0 (about 9x cheaper Ninja Knowledge). W7 shop stock covers 2 whole greenstacks a day. Nobody at the W5 altar, 22B points short of a sure God Rank 7. Naut's altar rate (80.8B/h) is corgan's, not checked in game: compare it after the trip.
+- FIXED: ready.py gilded-stamp line crashed (a comment swallowed code in batch 1), so every ready-to-claim line was missing from cards. FIXED: rescore/pull save race on plans/ (red rescore 51076198564, the next run was green).
+- NOT DONE: paid tag merge. The files are only on his PC (C:\Users\CLK-Work\My Drive\IdleOn tag run\out\<video_id>.csv), not in the connected Google Drive, and the chat wasn't linked to the PC. When linked: read each csv, keep only claims our tags/<video_id>.csv for that video lacks, run them through tools/write_tags.py rules, push.
+- NEXT TODO: batch 3, Spelunking, Compass, Grimoire, Worship and the rest. Publish after each batch. Hole and Summoning still need their guide written on the page.
+
 Thread 273, 2026-12-22 (A: Zack "add this decision layer across the board", "I don't want this to take 50 threads but let's start"). Save 20261222T1325.
 - Step 1 DONE and automatic (A: Zack "part of the pull, checking this every day before the cards"): model/account_rank.py + brain/targets.yaml run in zack-pull and zack-rescore before brain.py; the top gap with a reviewed main_goal is the main goal; "Biggest gaps vs creators" block on cards.html, with systems that have unread new videos.
 - Reviews live: The Hole (main goal, 6 weak miners on monuments), Summoning, Ore Munchers (5 strong miners on Lunarite), Sailing.

@@ -201,7 +201,7 @@ def _gilded_target(D):
     for k, (g, lab, who) in best.items():
         m = (rows.get(k) or {}).get('max_raise_first'); t = live.get(k) or {}
         if not m or t.get('level', 0) < t.get('maxLevel', 1): continue     # only stamps still at max on this save
-        cost = 20 * t['materialCost'] if t.get('materialCost') else m.get('material_cost') or 0; own      # T273: Toolbox's materialCost already has the Gilded x0.05 in it = m.get('owned') or 0
+        cost = 20 * t['materialCost'] if t.get('materialCost') else m.get('material_cost') or 0; own = m.get('owned') or 0      # T273: Toolbox's materialCost already has the Gilded x0.05 in it
         if cost > 0: cands.append((cost / max(own, 1), k, g, lab, who, m.get('material'), cost, own))
     if not cands: return 'no max-level stamp raise moves a stat 0.1%+; keep it for the next raise that does'
     _, k, g, lab, who, mat, cost, own = max(cands)

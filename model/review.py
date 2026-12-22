@@ -41,6 +41,7 @@ def apply(b, D, G):
             errs.append(f"{name} review ({type(e).__name__}: {str(e)[:120]}), raw optimizer lines shown instead"); continue
         for c in cards.values():
             c['actions'] = [a for a in c.get('actions') or [] if a.get('src') != (d.get('replaces_src') or f'review:{name}') or a.get('system') != name]
+            if new: c['actions'] = [a for a in c['actions'] if a.get('system') not in (d.get('also_drops') or [])]      # other systems' lines this decision covers
         for a in reversed(new): cards[a['who']]['actions'].insert(0, a)
         if d.get('main_goal'):      # T272: the review's main goal replaces the scorer's pick; the old chain goes with it
             mains[name] = (d['main_goal'].format(**calc), new)

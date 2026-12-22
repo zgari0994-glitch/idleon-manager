@@ -1,5 +1,6 @@
 ---
 name: greenstacks
+guide_written: 2026-12-22
 description: Greenstacks: state, how it works, links, plan, today
 ---
 # Greenstacks
@@ -38,7 +39,17 @@ tasks:
 ```
 <!-- GOAL:END -->
 
-## How it works (mechanics, multipliers, formulas; cite source)
+<!-- GUIDE (Claude, T273 2026-12-22: read this part; claims are at the bottom) -->
+## Goal
+- 400 (Pulse 2026-11-16 glvAam8Mol8 00:06:28). Live numbers: `model/batch2_review.py` greenstacks.
+
+## How it works
+- 10M of one item in storage. Spending below it later doesn't break the stack (Griffy __0_dvPFI_E 00:26:11).
+- Shop stock refills daily and doesn't pile up. The W7 shop sells more than a full stack of two foods a day (Toolbox shopStock, same on every save since 12-18).
+
+## What matters at each stage
+- Here now: shop stacks first, they take clicks and no parked character. My read.
+- Ordinary drops finish as a side effect of where people park. Don't park for one.
 
 ## Links
 - Feeds ->
@@ -46,13 +57,8 @@ tasks:
 - Uses (reserve-checked) :
 - Unlocks / is gated by :
 
-## Creator rule of thumb (Griffy > Pulse = Nocturne; newest wins)
-
 ## Plan
-- Now:
-- Next:
-- Stop point (bottleneck / slow burn):
-- Waiting on:
+- Live decision: `brain/review.yaml` (Greenstacks).
 
 ## Today (written by the decision layer each pull)
 
@@ -70,3 +76,52 @@ stages:
      drivers: [{name: "Greenstacks", data: "account.looty.greenStackedCount", target: 400}, {name: "Greenstackable items", data: "account.looty.greenstackableCount"}]}
 ```
 <!-- STAGES:END -->
+
+<!-- CLAIMS:START (tools/build_library.py rewrites this block) -->
+## Every creator claim (38, newest first)
+**14 claims are newer than the guide above: recheck it.**
+### No date (never beats a dated claim)
+- Real focus at the moment is green stacks. (Griffy, [Lt1hV8p84Oc 18:34:41](https://youtu.be/Lt1hV8p84Oc?t=66881))
+- Green stacks have been the most important thing at the moment. (Griffy, [Lt1hV8p84Oc 18:36:42](https://youtu.be/Lt1hV8p84Oc?t=67002))
+- Currently working on green stacks and trying to get 1 million spore kills (garbled). (Griffy, [Lt1hV8p84Oc 18:37:12](https://youtu.be/Lt1hV8p84Oc?t=67032))
+- 10 million FMJ bullets is easy with forest fiber and fly printers and Maestro buff in about four hours. (Griffy, [iMPdXEXMj7g 01:57:43](https://youtu.be/iMPdXEXMj7g?t=7063))
+- Green stack is 10 mil of an item in one stack and gives damage only if you have the lab buff. (Griffy, [MTn3MS1e1PU 10:06:44](https://youtu.be/MTn3MS1e1PU?t=36404))
+- With enough multi-kill frisbees can be sampled which is only a flex (Griffy, [RGUWbDv4woI 02:12:54](https://youtu.be/RGUWbDv4woI?t=7974))
+- Do not grind for green stacks in early world four; it is an endgame thing and Alchemy needs to be good first. (Griffy, [MTn3MS1e1PU 10:06:08](https://youtu.be/MTn3MS1e1PU?t=36368))
+- Mayo only drops from the treasure hunt so you can only get one; need carry capacity for green stacks. (Griffy, [iMPdXEXMj7g 01:58:43](https://youtu.be/iMPdXEXMj7g?t=7123))
+- Respawning boops with talent allowed green stacking quickly; was an oversight that got early fixed. (Griffy, [iMPdXEXMj7g 01:59:44](https://youtu.be/iMPdXEXMj7g?t=7184))
+- Pre-set up all samples so he can start burning and turning 10 million stacks to pump out green stacks (Griffy, [gCL9dimuHPs 09:21:25](https://youtu.be/gCL9dimuHPs?t=33685))
+- Working on green stacks now because a viewer doubts he can beat world five in a week (Griffy, [gCL9dimuHPs 09:20:25](https://youtu.be/gCL9dimuHPs?t=33625))
+- Drop items for Looty so they register while progressing (Griffy, [L8cfVHUE1qQ 00:27:32](https://youtu.be/L8cfVHUE1qQ?t=1652))
+- Not going for 10 million stacks yet (Griffy, [RGUWbDv4woI 01:55:33](https://youtu.be/RGUWbDv4woI?t=6933))
+- Sleek shank costs spear gnarled staff wooden bow and thread; has about 9000 thread to spend or sell. (Griffy, [iMPdXEXMj7g 12:40:27](https://youtu.be/iMPdXEXMj7g?t=45627))
+### 2026
+- Some quest items cannot be farmed after every character finishes the quest. (Pulse 2026-11-29, [p_sdoTnpX6c 0:0](https://youtu.be/p_sdoTnpX6c?t=0))
+- Four hundred greenstacks should be achievable; the account needs fewer than twenty more for another shell. (Pulse 2026-11-16, [glvAam8Mol8 00:06:28](https://youtu.be/glvAam8Mol8?t=388))
+- Work on green stacks for copper sample digits; account is close with probably easy ones missing. (Pulse 2026-11-12, [6sAjlzBW2sk 00:20:57](https://youtu.be/6sAjlzBW2sk?t=1257))
+- He says spending below a greenstack does not break it. (Griffy 2026-11-07, [__0_dvPFI_E 00:26:11](https://youtu.be/__0_dvPFI_E?t=1571))
+- Sampling annoying craft resources like frisbees is fun to get the green stack; otherwise sampling needs nothing extra. (Pulse 2026-10-31, [6JgdYbiEKus 00:05:37](https://youtu.be/6JgdYbiEKus?t=337))
+- Fishing lures can be green stacked from Samurai Guardians using a few 24-hour time candies. (Griffy 2026-10-20, [twitch2906284198 00:10:29](https://youtu.be/twitch2906284198?t=629))
+- Consider exalting the vendor shop stamp because it is heavily time gated and exalting reduces that gate; gives free green stacks (Pulse 2026-10-16, [R2Tm1pY_1Ls 00:01:33](https://youtu.be/R2Tm1pY_1Ls?t=93))
+- Unadulterated Banking Fury grants damage for each stackable storage item reaching ten million, explaining greenstacking's original importance. (Griffy 2026-10-16, [yxgmoZQ59mY 01:02:11](https://youtu.be/yxgmoZQ59mY?t=3731))
+- Greenstacking candy would take years and be poor value; he considers it effectively impractical even with huge shop spending. (Griffy 2026-07-29, [_maMoJLg6YE 01:54:31](https://youtu.be/_maMoJLg6YE?t=6871))
+- Greenstacks grant damage percentage. (Griffy 2026-07-29, [_maMoJLg6YE 01:55:02](https://youtu.be/_maMoJLg6YE?t=6902))
+- Do not preserve quest items for greenstacks now; by the eleventh character one-hour candies make replacement materials easy. (Griffy 2026-07-26, [RnnRamcdjQ0 00:02:03](https://youtu.be/RnnRamcdjQ0?t=123))
+- Do not finish Stowaway's one-time quests on everyone or you lose two green stacks. (Will309 2026-04-19, [k4fRqxTvJbA 0:0](https://youtu.be/k4fRqxTvJbA?t=0))
+- Ten million of one item forms a greenstack and provides damage when the relevant lab bonus is unlocked. (Griffy 2026-03-10, [UGgnjvIRdms 00:30:12](https://youtu.be/UGgnjvIRdms?t=1812))
+- Greenstacking every shiny in one week is unrealistic because one stack takes at least thirty hours. (Griffy 2026-01-29, [dliS5ZjijlA 02:59:29](https://youtu.be/dliS5ZjijlA?t=10769))
+### 2025
+- Depositing all statues can destroy stored greenstacks. (Griffy 2025-12-08, [jLXMoJ09P30 00:58:00](https://youtu.be/jLXMoJ09P30?t=3480))
+- A green stack is a world 4 mechanic: a 10 million stack of a unique item in storage gives a damage percent source. (Griffy 2025-11-11, [ws-p4VWnZBQ 00:01:33](https://youtu.be/ws-p4VWnZBQ?t=93))
+- Viewers suggest saving elemental sorcerer for green stacking quest items; he suggests skipping that suggestion thanks to world 7. (Griffy 2025-11-11, [ws-p4VWnZBQ 00:01:33](https://youtu.be/ws-p4VWnZBQ?t=93))
+### 2024
+- Bingo square: 230 plus green stacks. (Griffy 2024-10-17, [x4_MMA9sNO4 00:03:06](https://youtu.be/x4_MMA9sNO4?t=186))
+- Green stacks boost your damage for each 10 million of a unique item you have in storage. (Griffy 2024-10-17, [x4_MMA9sNO4 00:03:06](https://youtu.be/x4_MMA9sNO4?t=186))
+- Crystal printer is top of S tier; needed for atom collider green stacking and monster prints for refinery (Griffy 2024-04-27, [25bteJumfjg 00:11:19](https://youtu.be/25bteJumfjg?t=679))
+- Top of the Bean Stock UI shows total golden food bonus listing all sources of golden food effect percent. (Griffy 2024-03-08, [pQYFdshhF5M 00:05:08](https://youtu.be/pQYFdshhF5M?t=308))
+### 2023
+- Atom collider threshold changed from 1 billion to 1.05 billion for bubbles costing 1 billion per upgrade; you keep your green stacks (Griffy 2023-01-20, [rIytBg7TX7w 00:02:03](https://youtu.be/rIytBg7TX7w?t=123))
+### 2022
+- Green stack 10 million of each unique item in storage to boost damage from the lab node unadulterated banking fury (Griffy 2022-12-06, [OCFMMBCcHsw 00:09:14](https://youtu.be/OCFMMBCcHsw?t=554))
+- Unadulterated banking fury gives damage percent based on 10 million stacks (Griffy 2022-07-21, [KUN1a7SnUyQ 00:09:43](https://youtu.be/KUN1a7SnUyQ?t=583))
+<!-- CLAIMS:END -->

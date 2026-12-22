@@ -1,5 +1,6 @@
 ---
 name: tesseract
+guide_written: 2026-12-22
 description: Tesseract: state, how it works, links, plan, today
 ---
 # Tesseract
@@ -39,7 +40,18 @@ tasks:
 ```
 <!-- GOAL:END -->
 
-## How it works (mechanics, multipliers, formulas; cite source)
+<!-- GUIDE (Claude, T273 2026-12-22: read this part; claims are at the bottom) -->
+## Goal
+- 3,700 total levels for Jewel of Eternal Energy (Will309 2026-12-10 0NVSqow7ohc). Live numbers: `model/batch2_review.py` tesseract.
+
+## How it works
+- Unlocks count total levels, so cheap levels count the same as expensive ones. Colors don't trade, so spending one color doesn't slow another.
+- Hoarding upgrades pay per power of 10 of tachyons held. Spending part of a color barely moves them.
+
+## What matters at each stage
+- Here now: cheap levels to the next unlock, then the optimizer's order. My read.
+- Astrology Cultism matters: Pulse wants it up for carry cap (hM-HC11gshI 00:13:54). Then Inviting a Plus One past 200 (00:14:26).
+- After the spend: tachyons are the limit, so Cat needs active Arcanist farming to reach 3,700.
 
 ## Links
 - Feeds ->
@@ -47,13 +59,8 @@ tasks:
 - Uses (reserve-checked) :
 - Unlocks / is gated by :
 
-## Creator rule of thumb (Griffy > Pulse = Nocturne; newest wins)
-
 ## Plan
-- Now:
-- Next:
-- Stop point (bottleneck / slow burn):
-- Waiting on:
+- Live decision: `brain/review.yaml` (Tesseract).
 
 ## Today (written by the decision layer each pull)
 
@@ -73,3 +80,40 @@ stages:
      drivers: [{name: "Total Tesseract levels", data: "account.tesseract.totalUpgradeLevels", target: 2750}, {name: "Fractal Tesseract level", data: "account.tesseract.upgrades[name=Fractal_Tesseract].level"}, {name: "Eternal Stream level", data: "account.tesseract.upgrades[name=Eternal_Stream].level"}]}
 ```
 <!-- STAGES:END -->
+
+<!-- CLAIMS:START (tools/build_library.py rewrites this block) -->
+## Every creator claim (31, newest first)
+### 2026
+- Push Tesseract to 2,000 upgrades for this jewel. (Will309 2026-12-18, [ZbaPEpGKh7I 0:0](https://youtu.be/ZbaPEpGKh7I?t=0))
+- Push Tesseract to 3,700 for the next Jewel. (Will309 2026-12-10, [0NVSqow7ohc 0:0](https://youtu.be/0NVSqow7ohc?t=0))
+- Farm 1,000 rocks on Arcane Cultist to unlock AFK time candy farming. (Griffy 2026-12-03, [kYTVia8QCh4 0:0](https://youtu.be/kYTVia8QCh4?t=0))
+- Use dense maps; Bored Beans is his first target for farming arcane rocks. (Griffy 2026-11-22, [Px-c27K3Kh4 0:0](https://youtu.be/Px-c27K3Kh4?t=0))
+- Arcane Crystals only level in Arcanist form, per map, but the map bonus helps every character. (Griffy 2026-11-22, [Px-c27K3Kh4 0:0](https://youtu.be/Px-c27K3Kh4?t=0))
+- Build up the Arcane Cultist drop rate crystal on Flombeige before Royal Guardian settles there. (Pulse 2026-11-17, [6GLu_6fVods 0:0](https://youtu.be/6GLu_6fVods?t=0))
+- Farm Flombeiges on Arcane Cultist to increase the drop-rate multiplier before Royal Guardian farms statues there. (Pulse 2026-11-15, [hSzyEAfqjMM 00:01:33](https://youtu.be/hSzyEAfqjMM?t=93))
+- He tentatively plans two or three days of Arcane Cultist preparation. (Pulse 2026-11-15, [hSzyEAfqjMM 00:01:55](https://youtu.be/hSzyEAfqjMM?t=115))
+- Do a 2-minute claim on one character while the rest actively farm something to boost the left-side stats, then buy upgrades. (Pulse 2026-10-20, [QoNVVZXJwcg 00:10:39](https://youtu.be/QoNVVZXJwcg?t=639))
+- He wants the claim multiplier around 50x before doing his really big claims from his two Arcane Cultists; he should be pushing the 2-minute claims. (Pulse 2026-10-20, [QoNVVZXJwcg 00:11:09](https://youtu.be/QoNVVZXJwcg?t=669))
+- Level-200 talents should accelerate alchemy and unlock Prisma progression for cooking before further world pushing. (Griffy 2026-09-21, [KHuU392EW-4 01:08:51](https://youtu.be/KHuU392EW-4?t=4131))
+- Ten fragments create one Prisma bubble that boosts a passive small alchemy bubble or jade-gain passive small bubble. (Griffy 2026-09-21, [KHuU392EW-4 00:24:53](https://youtu.be/KHuU392EW-4?t=1493))
+- The arcade Prisma bonus affects Prisma bubbles. (Griffy 2026-09-21, [KHuU392EW-4 00:43:31](https://youtu.be/KHuU392EW-4?t=2611))
+- Massavon is really strong drop rate; crossfire and emperor gamut are whatever. (Pulse 2026-09-13, [hM-HC11gshI 00:13:23](https://youtu.be/hM-HC11gshI?t=803))
+- Prisma is a big deal; get to 10 or 11 by end of the week. (Pulse 2026-09-13, [hM-HC11gshI 00:13:23](https://youtu.be/hM-HC11gshI?t=803))
+- Get astrology up as it feeds into the carry cap tech. (Pulse 2026-09-13, [hM-HC11gshI 00:13:54](https://youtu.be/hM-HC11gshI?t=834))
+- Fractal tests can probably get to about 40. (Pulse 2026-09-13, [hM-HC11gshI 00:13:54](https://youtu.be/hM-HC11gshI?t=834))
+- Make sure to get attackons up. (Pulse 2026-09-13, [hM-HC11gshI 00:13:54](https://youtu.be/hM-HC11gshI?t=834))
+- Inviting plus one works like other percent links; get above 200 (205 or 210) to chance spawn an extra mob and speed everything. (Pulse 2026-09-13, [hM-HC11gshI 00:14:26](https://youtu.be/hM-HC11gshI?t=866))
+- One drops is one of the most important upgrades; try to get to about 1200. (Pulse 2026-09-13, [hM-HC11gshI 00:14:56](https://youtu.be/hM-HC11gshI?t=896))
+- Extra damage from high power is big for progression as is critical damage which is overlooked; push both. (Pulse 2026-09-13, [hM-HC11gshI 00:14:56](https://youtu.be/hM-HC11gshI?t=896))
+- Arcane Cultist has no equivalent talent-point source for Royal Guardian. (Griffy 2026-08-29, [IbKDBxBJRzQ 00:16:39](https://youtu.be/IbKDBxBJRzQ?t=999))
+- Leveling crystals and placing them correctly enables very strong farming setups. (Griffy 2026-08-03, [ypb7kpQov30 00:06:07](https://youtu.be/ypb7kpQov30?t=367))
+- Place AFK and drop-rate crystals around Clammies and Moon Men for golden cake farming. (Griffy 2026-08-03, [ypb7kpQov30 00:06:07](https://youtu.be/ypb7kpQov30?t=367))
+- Place an AFK crystal at green mushrooms for kill farming. (Griffy 2026-08-03, [ypb7kpQov30 00:06:07](https://youtu.be/ypb7kpQov30?t=367))
+- Place a drop-rate crystal at frogs to improve drop rate and Zenith cluster farming. (Griffy 2026-08-03, [ypb7kpQov30 00:06:37](https://youtu.be/ypb7kpQov30?t=397))
+- Tesseract supplies Prisma bubble bonuses and double gold-food and statue drop chances that can become major account sources. (Griffy 2026-08-03, [ypb7kpQov30 00:05:36](https://youtu.be/ypb7kpQov30?t=336))
+- Crystal setups can generate massive green mushroom kill counts. (Griffy 2026-08-03, [ypb7kpQov30 00:06:07](https://youtu.be/ypb7kpQov30?t=367))
+- Arcane Rocks function like Deathbringer bones for Arcane Cultist's masterclass system. (Griffy 2026-08-03, [ypb7kpQov30 00:15:16](https://youtu.be/ypb7kpQov30?t=916))
+- Rift Hive Mind gives 50% Prisma bonus multiplier and fifty fragments equivalent to five Prisma bubbles. (Griffy 2026-07-19, [8C9vFwK6bUg 00:35:51](https://youtu.be/8C9vFwK6bUg?t=2151))
+### 2025
+- Move to another map rather than lingering beyond the threshold on ramps or Zeff. (Griffy 2025-11-28, [fo2WwEKsty0 00:35:08](https://youtu.be/fo2WwEKsty0?t=2108))
+<!-- CLAIMS:END -->

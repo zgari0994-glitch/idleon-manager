@@ -157,3 +157,86 @@ decisions:
         needs: gambit
         text: "use today's Gambit try"
         why: "it's unused, and longer times pay summoning doublers and opals. Will309 wants every time past 20 minutes"
+  - system: Sneaking
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch2_review:sneaking
+    replaces_src: sneak.json       # corgan's floor move puts Tachio's twin on the floor with the others; Zack keeps it on the bottom floor for the secret hat
+    verdict: >-
+      Mastery 3 unlocked Way of Bargain and it is still at 0. It makes every other Ninja Knowledge upgrade cheaper, so it goes before anything else.
+      Then door damage, because the doors are what stands between Mastery 3 and Will309's 6. Tachio's twin stays put (Zack).
+    ends: "Sneaking reached Mastery 8"
+    until_changes: {open: true}
+    cites: ["YP8s3zN6tSM -", "6sAjlzBW2sk 00:17:23", "__0_dvPFI_E 00:53:29", "glvAam8Mol8 00:01:23"]
+    lines:
+      - who: Tacular
+        needs: bargain
+        text: "in Ninja Knowledge, buy Way of Bargain {bargain} before anything else"
+        why: "Mastery 3 just unlocked it. It makes every other Ninja Knowledge upgrade about {cut:.0f}x cheaper and costs a tiny slice of the jade you have"
+      - who: Tacular
+        needs: door_buys
+        text: "then spend the rest of your jade on door damage: {door_buys}"
+        why: "about {door_x:.0f}% more door damage. Doors are what's between Mastery {mastery} and the 6 Will309 wants (Pulse: 8 is easy now). Order is my read, costs are the game's formula"
+      - who: Tacular
+        needs: swap
+        text: "put your best Thundergloves on {swap}'s twin in place of the nunchaku, and leave the other {breakers} breaking the door"
+        why: "every twin out there is on a nunchaku, so you're earning no jade and finding no charms. {swap}'s twin already wears Scroll of Power, so it's the best looter. My read"
+  - system: Divinity
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch2_review:divinity
+    replaces_src: coralkid.json
+    also_drops: [God Rank]         # the optimizer's 1% gamble line, same rank
+    verdict: >-
+      Nobody is at the altar, so the points have sat still. One short trip buys the next God Rank for sure, and Pulse's routine is to spend about 90%
+      and transmute the rest. Ranks past that cost about 3.5x more each, so they don't get a parked character yet.
+    ends: "God Rank reached 12"
+    until_changes: {open: true}
+    cites: ["0NVSqow7ohc -", "HBSm_S8tUEY 00:03:07", "HBSm_S8tUEY 00:04:07", "6JgdYbiEKus 00:11:11"]
+    lines:
+      - who: Bish
+        needs: trip
+        text: "put {who} on the W5 Divinity altar for about {mins} minutes, claim, then make the 100% offering for God Rank {next}. Transmute what's left, then send {who} back to the park spot"
+        why: "you have {pts} points and the sure offering costs {sure}. {who} earns about {rate} an hour there (optimizer's number, not checked in game). It has to be the real altar for the hours to count (Pulse). Rank {after_rank} costs {after}, about {after_h:.0f} hours, so stop after this one"
+      - who: Bish
+        needs: pay
+        text: "make the 100% offering for God Rank {next}, then transmute what's left"
+        why: "you have {pts} points and it costs {sure}. Pulse spends about 90% and transmutes the rest"
+  - system: Greenstacks
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch2_review:greenstacks
+    verdict: >-
+      No parked character for greenstacks. The quick ones are in the shops: today's stock covers whole stacks, and the potions finish within days.
+    ends: "greenstacks reached 400"
+    until_changes: {open: true}
+    cites: ["glvAam8Mol8 00:06:28", "6sAjlzBW2sk 00:20:57"]
+    lines:
+      - who: Global
+        needs: now
+        text: "buy 10M each of {now} from the {now_shop} shop and put them in storage. If your bag fills, deposit and go again"
+        why: "that's {now_n} new greenstacks in one trip, today's stock covers it. You're at {n} and Pulse says 400 is doable"
+      - who: Global
+        needs: soon
+        text: "buy out these in the {soon_shop} shop every day: {soon}"
+        why: "{soon_n} more stacks for a few clicks a day. They only come from the shop, and the stock you skip is gone"
+  - system: Tesseract
+    date: 2026-12-22
+    reviewed_save: 20261222T1325
+    calc: batch2_review:tesseract
+    replaces_src: save
+    verdict: >-
+      The optimizer buys damage and tachyons and ignores the unlocks. Will309's target is 3,700 levels for the next Lab jewel, so cheap levels go first
+      until the next unlock opens, then the optimizer's own order with what's left.
+    ends: "Tesseract reached 3,700 levels"
+    until_changes: {open: true}
+    cites: ["0NVSqow7ohc -", "hM-HC11gshI 00:13:54"]
+    lines:
+      - who: Cat
+        needs: reached
+        text: "buy these {n} cheap levels first: {cheap}"
+        why: "gets you from {total:,} to {unlock_at:,} total, which opens {unlock}. Uses at most {spent:.0f}% of any tachyon color"
+      - who: Cat
+        needs: rest
+        text: "then {unlock} to {goal_lv}, and spend what's left on: {rest}"
+        why: "lands you at {end:,}. Will309 wants 3,700 for the next Lab jewel, {gap} more after this, so more tachyons come next. The rest is the optimizer's order"

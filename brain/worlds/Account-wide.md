@@ -17,7 +17,7 @@ name: Account-wide
 - [[family_bonuses]] (guide not written yet), 0 claims
 - [[friend_bonuses]] (guide not written yet), 0 claims
 - [[gemshop]] (guide not written yet), 0 claims
-- [[greenstacks]] (guide not written yet), 38 claims
+- [[greenstacks]], 38 claims
 - [[grimoire]] (guide not written yet), 66 claims
 - [[guild_bonuses]] (guide not written yet), 0 claims
 - [[inventory]] (guide not written yet), 0 claims
@@ -31,7 +31,7 @@ name: Account-wide
 - [[storage]] (guide not written yet), 111 claims
 - [[super_talents]] (guide not written yet), 0 claims
 - [[talents]] (guide not written yet), 0 claims
-- [[tesseract]] (guide not written yet), 31 claims
+- [[tesseract]], 31 claims
 - [[vault]] (guide not written yet), 0 claims
 - [[world_bosses]] (guide not written yet), 0 claims
 - [[world_progress]] (guide not written yet), 0 claims
