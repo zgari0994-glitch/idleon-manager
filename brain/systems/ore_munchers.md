@@ -7,6 +7,7 @@ guide_written: 2026-12-21
 # Ore Munchers and Resource Fund
 
 ## Zack's corrections (beat creators and math)
+- 2026-12-22: mining level is not a blocker. He can get any character to about 200 with roughly a minute of active mining on the newer maps. Never give "level too low" as the reason for a park: say where you want them and he'll level them.
 
 ## Goal
 - Lunarite to rank 5, then 15, then 25. Live: `model/muncher_review.py`.
@@ -44,6 +45,7 @@ guide_written: 2026-12-21
 - 2026-12-13: added. 2026-12-18: outposts on these maps reset, grid K2 gives muncher EXP, event shop has 3x cheaper feeding (Lil Sack, 70 points, Zack owns it as of 2026-12-21) until Jan 4 (Pulse DdftnHkzXko).
 
 ## History and lessons
+- 2026-12-22: the park pick used Mining 100+ as a wall, so leveling everyone would have pulled all 11 off the monuments. Now 5 on Lunarite, 6 on monuments by choice (my read), keeping whoever is already on a muncher map.
 - 2026-12-21: nothing in the system knew about this patch: the videos sat untagged and AutoReview doesn't rate it. New patch videos get read before the main goal is picked.
 
 <!-- CLAIMS:START (tools/build_library.py rewrites this block) -->

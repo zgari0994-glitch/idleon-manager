@@ -15,6 +15,8 @@ Thread 277, 2026-12-22 (A: Zack "Continue T276, batch 5. Build it, no plan neede
 - FIXED same day: the Legend line pointed at two talents locked until Menagerie rank 23 (Zack caught it). Now Midusian Appetite. Lesson: Toolbox's legendTalents list includes locked ones with no flag, check account.menagerie.unlocks.
 - Not checked in game: whether Legend Talent points can be moved, what an outpost Barracks level costs, Minehead buys (not simulated).
 - NOT DONE: paid tag merge. Chat not linked to the PC and no zip attached. Same files and steps as in the T276 block.
+- CORRECTED (Zack, Dec 22): mining level is not a blocker, he levels anyone to about 200 in about a minute. Park pick is now 5 on Lunarite, 6 on monuments by choice (muncher_review.py, hole_review.py), so leveling people can't empty the monuments. Pushed, shows on cards at the next pull.
+- Follow-up check: 12:42 PM ET "I pulled" never reached GitHub (newest request 8:27 AM ET). Reviews pass on save 20261222T1325, 0 unreviewed lines.
 - NEXT TODO: paid tag merge once the PC is linked or the zip is attached. Then, on the next pull, check that all reviews still apply (python3 model/review.py --check) and nothing went back to "not reviewed yet".
 
 Thread 276, 2026-12-22 (A: Zack "Continue T275, batch 4. Build it, no plan needed"). Save 20261222T1325, no new pull. Runs green at start.

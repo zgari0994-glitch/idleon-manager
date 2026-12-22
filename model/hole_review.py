@@ -13,7 +13,7 @@ def build():
     ready = [n for n, k, r in (('Motherlode', 'motherlode', 'ores'), ('The Hive', 'theHive', 'bugs'), ('Evertree', 'evertree', 'logs')) if C[k][r]['maxed']]
     mon = {n: C[n.lower()] for n in ('Bravery', 'Justice', 'Wisdom')}
     full = [n for n, m in mon.items() if m['rewardMulti'] >= .85 * m['maxLinearMulti']]
-    rest = sorted(M['rest'], key=lambda n: M['levels'][n]) if M['luna_goal'] == 5 else sorted(M['levels'], key=M['levels'].get)[:6]
+    rest = sorted(M['rest'], key=lambda n: M['levels'][n])   # the 6 not on Lunarite (muncher_review picks 5)
     def nxt(m): return float(m['nextHourBreakpoint']['hours']) if m.get('nextHourBreakpoint') else None
     def need(m, k):
         t = m['monumentAfkReq']['tree'][0]['children']; return float(t[k - 1]['value'])

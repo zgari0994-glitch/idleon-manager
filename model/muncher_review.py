@@ -21,7 +21,11 @@ def build():
     luna = M[1]; lr, le = luna['rank'], luna['exp']
     while le >= req(lr): le -= req(lr); lr += 1
     goal = next((x for x in (5, 15, 25) if lr < x), None)
-    team = [n for n in lv if lv[n] >= LV[1]]; rest = [n for n in lv if n not in team]
+    # Level is not a wall (Zack 2026-12-22: about a minute of active mining gets anyone near 200). 5 on the muncher, 6 on monuments is a choice:
+    # hours count the same on anyone, so keep whoever already sits on a muncher map, then the highest levels. Leveling people up must not empty the monuments.
+    here = {NICK[c['name']] for c in chars if c.get('afkTarget') in ('Sparkie', 'Flintil', 'Lunarite', 'Celestium')}
+    pick = sorted((n for n in lv if lv[n] >= LV[1]), key=lambda n: (n not in here, -lv[n]))[:5]
+    team = [n for n in lv if n in pick]; rest = [n for n in lv if n not in team]
     need = sum(req(k) for k in range(lr, goal)) - le if goal else 0
     a = M[0]['upgrades'][2]; own = a['owned']; left = own - 1.1e5; n, spent = 0, 0      # keep 110K Sparkie for the class fund buy
     cr = lambda rk: 1 / (1 + rk * o['costReductionPerRank'] / 100) / (1 + M[0]['rank'] * 0)
