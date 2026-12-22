@@ -98,7 +98,7 @@ def build():
     # next trade worth taking that can be paid now
     lvl_now = sorted((b['level'] for b in boats), reverse=True)
     # gold level-ups the next payable trade buys on the next boat
-    up = next((t for t in trades if t['ts'] + SLOT > now - 12 * 3600 and t['ok'] and t['gold'] > pile[0]), None)   # 12h slack: Zack saw a trade 12h after its Toolbox slot (T271)
+    up = next((t for t in trades if t['ts'] + SLOT > now - 12 * 3600 and t['ok'] and n and R[n['boat'], 'loot']['type'] == 0 and pile[0] + t['gold'] >= cost(0, n['loot']) * disc), None)   # big enough for a level on the next boat; 12h slack: Zack saw a trade 12h after its Toolbox slot (T271)
     buys, g = 0, pile[0] + (up['gold'] if up else 0)
     if n:
         while R[n['boat'], 'loot']['type'] == 0 and g >= cost(0, n['loot'] + buys) * disc: g -= cost(0, n['loot'] + buys) * disc; buys += 1
