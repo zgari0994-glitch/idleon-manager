@@ -5,7 +5,7 @@ Main goal: Sigils: sigils: DUSTER STUDS (#17) to 1 [charge in Alchemy sigils (~7
 1. Grimoire, in this order: Wraith Damage V 92 -> 98; Bovinae Hoarding 46 -> 48; Wraith Destruction III 90 -> 96; Wraith Damage IV 127 -> 128; Femur Hoarding 130 -> 133; Wraith Damage III 156 -> 157 (Grimoire, 3 stages behind: +9% form damage, +3% bones)
 2. Library, in this order: #3 Carry A Big Stick, book to 364: +26.3% damage, takes 140 points; #4 'str'ess Tested Garb, book to 364: +25.4% coins, takes 208 points; #30 Strength In Numbers, book to 364: +7.07% damage, takes 134 points; #43 Built Different, book to 364: +3.43% coins, takes 184 points; #46 Symbols Of Beyond ~r, book to 364: +1.51% damage, takes 69 points (Library, not rated: ranked out of 53 on the account, by what the full book gives once the points are in; 34 talents can't be scored)
 3. Super Talents: you have 2 points to spend (Super Talents, not rated: Griffy/Pulse picks, in their order: preset 1 (skilling): Skill Strengthen)
-Park: Park AFK: W7 Minefield, switch in about 1h
+Park: Park AFK: W1 Firespark Gulch
 
 ## Cat
 1. Prisma: make Warriors Rule prismatic (Alchemy Bubbles, 3 stages behind: tops 21 stats in corgan's calc: +244% Mining efficiency, +226% coins, +216% damage; 55 fragments = 5 Prisma)
@@ -15,7 +15,7 @@ Park: Park AFK: W7 Minefield, switch in about 1h
 5. Library, in this order: #16 Unt'wis'ted Robes, book to 364: +13.9% coins, takes 120 points; #23 Knowledge Is Power, book to 364: +10.1% damage, takes 136 points; #38 Power Overwhelming, book to 364: +4.05% damage, takes 25 points; #41 Individuality, book to 364: +3.46% coins, takes 188 points; #45 Symbols Of Beyond ~p, book to 364: +1.56% damage, takes 65 points (Library, not rated: ranked out of 53 on the account, by what the full book gives once the points are in; 41 talents can't be scored)
 6. Summoning, in this order: Undying Units 140 -> 153; Glombolic Units 88 -> 94; Infinite Health 151 -> 156; Unit Hitpoints 252 -> 264; Unit Wellness 207 -> 224; Unit Ache Pea 197 -> 206 (Summoning, not rated: army health 10.1T to 11.9T, damage 44.9T to 46.1T, all affordable now)
 7. Super Talents: you have 2 points to spend (Super Talents, not rated: Griffy/Pulse picks, in their order: preset 1 (skilling): Skill Wiz; preset 2 (fighting): Arcane Crystals)
-Park: Park AFK: W7 Barnacle Curb, switch in about 1h
+Park: Park AFK: W1 Firespark Gulch
 
 ## Ticles
 1. Statues: drop exactly 1,000,000 Spelunky statues at the Statue Man -> Zenith (Statues, on pace: Zenith tier is ready: 1,275,202 on this character, 1,644,956 owned in all; drop the exact stack, not a deposit)
@@ -26,7 +26,7 @@ Park: Park AFK: W7 Barnacle Curb, switch in about 1h
 6. Sailing: send Boat 2 to The Edge with captain F, and Boat 1 to Rocky Peaks with captain H. Leave the other 18 alone (Sailing, on pace: Boat 1 should find an artifact about every 6h there (Arrowhead, 10 AD Tablet, Ashen Urn), 11x what it finds at The Maw. Your two level 400 boats make 97% of all treasure, so swapping the rest isn't worth the clicks)
 7. Sailing: between Tue Dec 22 1 AM and 7 AM ET, load into a map, open the trader and take the blue ring trade 5 times (The Edge common loot) for about 23.2T gold. Then put 21 loot levels on Boat 3 (Sailing, on pace: 287x the gold you have banked. The trade only updates when you load into a map, and you can repeat it until the loot runs out. Until then don't upgrade boats 4, 19: they'd spend what this needs)
 8. Sailing: push Boat 3 to 400 next (now 357): loot to 233, speed to 167 (Sailing, on pace: 400 gives it 3x treasure, speed and artifact chance (Pulse). About 3 days at best, if Boat 2 moves now and you collect every 8h. Keep Boat 2 at The Edge until the Thu Dec 24 7 PM ET trade, which should pay for the last levels)
-Park: Park AFK: W7 Seaweed Street, switch in about 1h
+Park: Park AFK: W1 Astronomer Passageway, until Lunarite hits rank 5 (~6h with all 5)
 
 ## Tastic
 1. Do the weekly boss today: The Nugenator (2026-12-17 to 2026-12-24, resets 00:00 GMT). 5 Skulls run: 311113 | 12332 | 3121 | 4. Trophy run: 313123 | 2133313 (trophies 2, class EXP 15%, dmg 10%). Requirements: Digits of Crabcake kills -  1, 4, 7, 9, 10; Mining lvl -  2, 6, 8; Cooking lvl -  3, 5, 11. Next week not stored yet: refresh the sheet. Best trophy run so far: 0 of 5 skulls. (Weekly boss, daily attempt not used yet (rules only, fan sheet rotation))
@@ -36,7 +36,7 @@ Park: Park AFK: W7 Seaweed Street, switch in about 1h
 5. Royal Guardian, in this order: 3h later: collect, change 23 outposts; 12h later: collect, change 34 outposts; 24h later: collect; Level-up points: put them in Expanded Barracks at every outpost (most collection per point) (Royal Guardian, not rated: about 16.1M currency over 24h)
 6. Spelunking: dive W7 Bizarrio (Spelunk, not rated: sim avg depth 66 from 1 (record 1), 65 new depths, ~2.49e+25 amber; next: Pebble Cove 43 new depths; stamina full, regen is wasted; stamina refills in ~45h)
 7. Super Talents: you have 1 point to spend (Super Talents, not rated: unspent on the save)
-Park: Park AFK: W7 Puffpuff Overpass, switch in about 8h
+Park: Park AFK: W1 Astronomer Passageway, until Lunarite hits rank 5 (~6h with all 5)
 
 ## Bish
 1. Divinity: level Snehebatu blessing 140 -> 141 (Divinity, on pace: now +364% Divinity PTS Gain; costs 1.86e+35 bits, you have 9.13e+64)
@@ -52,7 +52,7 @@ Park: Park AFK: W7 Puffpuff Overpass, switch in about 8h
 11. Coral Kid: buy Class EXP 5 -> 6 (Coral Kid, not rated: +3.2% claim; costs 580M points, you have 56B above the spiral reserve)
 12. Lab: swap Chocolatey Chip for Silkrode Nanochip (Lab Chips, not rated: +10.6% class EXP while fighting, nothing that counts drops; spare chip from the Repository)
 13. Library, in this order: #1 Power Overwhelming, book to 364: +33.3% kills, takes 159 points; #11 Unt'wis'ted Robes, book to 364: +16.7% kills, takes 130 points; #12 Ice Shards, book to 364: +16.7% kills, takes 239 points; #19 Energy Bolt, book to 364: +11.1% kills (other preset), takes 140 points; #20 Mini Fireball, book to 364: +11.1% kills (other preset), takes 108 points (Library, not rated: ranked out of 53 on the account, by what the full book gives once the points are in; 22 talents can't be scored)
-Park: Park AFK: W7 Pinpoint Summit, switch in about 8h
+Park: Park AFK: W1 Firespark Gulch
 
 ## Tacular
 1. Compass, in this order: Tempest Damage 168 -> 214; Tempest Damage III 162 -> 265; Mountains of Dust 33 -> 55; De Dust I 184 -> 228; Abomination Slayer I 210 -> 248; Abomination Slayer XIX 37 -> 51 (Compass, 4 stages behind: +39% form damage, +18% dust)
@@ -69,33 +69,33 @@ Park: Park AFK: W7 Pinpoint Summit, switch in about 8h
 12. Traps on Honker for Gargantuan Critta Pouch (anvil craft, not on your Slab yet) (Trapping, on pace: needs 1.5M Honker (hold 39.8k))
 13. Killroy: run W1 The Base Of The Bark this week (Archer slot) (Killroy, not rated: sim ~1.46K kills, ~61 skulls (best of 2 eligible; next best Ticles 525))
 14. Library, in this order: #6 High Polymer Limbs, book to 364: +22.8% kills, takes 124 points; #17 Garb Of Un'agi'ng Quality, book to 364: +13.5% coins (other preset), takes 126 points; #32 Bear Trap, book to 364: +6.16% kills, takes 152 points; #33 Nacho Party, book to 364: +6.16% kills, takes 149 points; #34 Ballista, book to 364: +5.8% kills, takes 143 points (Library, not rated: ranked out of 53 on the account, by what the full book gives once the points are in; 35 talents can't be scored)
-Park: Park AFK: W7 Puffpuff Overpass, switch in about 8h
+Park: Park AFK: W1 Firespark Gulch
 
 ## Totle
 1. Lab: swap Conductive Processor for Wood Chip (Lab Chips, not rated: +0.141% kills while fighting, nothing that counts drops; spare chip from the Repository)
 2. Library, in this order: #18 Lucky Hit, book to 364: +11.8% damage, takes 219 points; #22 Voodoo Statufication, book to 364: +10.9% Spelunking EXP (other preset), takes 84 points; #35 Maestro Transfusion, book to 364: +5.05% Spelunking EXP, takes 220 points; #37 F'luk'ey Fabrics, book to 364: +4.2% damage (other preset), takes 174 points; #39 Eternal Luk, book to 364: +4.05% damage (other preset), takes 264 points (Library, not rated: ranked out of 53 on the account, by what the full book gives once the points are in; 27 talents can't be scored)
 3. Research: spend 1 grid points (1 steps) (Research, not rated: corgan grid order; level 55, 2.7M -> 3.92M exp/hr)
 4. Research: move 17 shapes/lenses (Research, not rated: corgan +45.0% research exp/hr; level 55, 2.7M -> 3.92M exp/hr; next level in ~9.4h)
-Park: Park AFK: W7 Puffpuff Overpass, switch in about 1h
+Park: Park AFK: W1 Astronomer Passageway, until Lunarite hits rank 5 (~6h with all 5)
 
 ## Matic
 1. Refinery: use Refinery Throttle (Refinery, on pace: daily, your call)
 2. Library, in this order: #5 'str'ess Tested Garb, book to 364: +23.5% coins, takes 204 points; #8 Guardian Disciple, book to 364: +18.5% kills, takes 264 points; #15 Carry A Big Stick, book to 364: +14.7% damage, takes 87 points; #26 Strength In Numbers, book to 364: +8.9% damage, takes 161 points; #29 Power Strike, book to 364: +7.69% kills, takes 178 points (Library, not rated: ranked out of 53 on the account, by what the full book gives once the points are in; 23 talents can't be scored)
-Park: Park AFK: W7 Deep End of the Koipond, switch in about 8h
+Park: Park AFK: W1 Astronomer Passageway, until Lunarite hits rank 5 (~6h with all 5)
 
 ## Naut
 1. Library, in this order: #2 Power Overwhelming, book to 364: +30.6% damage, takes 160 points; #14 Unt'wis'ted Robes, book to 364: +15.1% coins, takes 125 points; #21 Knowledge Is Power, book to 364: +11.1% damage, takes 135 points; #24 Meteor Shower, book to 364: +9.52% kills, takes 188 points; #36 Energy Bolt, book to 364: +4.76% kills, takes 140 points (Library, not rated: ranked out of 53 on the account, by what the full book gives once the points are in; 24 talents can't be scored)
-Park: Park AFK: W7 Deep End of the Koipond, switch in about 8h
+Park: Park AFK: W1 Firespark Gulch
 
 ## Topher
 1. Library, in this order: #7 Carry A Big Stick, book to 364: +21% kills, takes 124 points; #10 'str'ess Tested Garb, book to 364: +17.7% coins, takes 157 points; #25 Strength In Numbers, book to 364: +9.06% damage, takes 146 points; #28 Bear Swipe, book to 364: +8% kills, takes 177 points; #31 Power Strike, book to 364: +7% kills, takes 156 points (Library, not rated: ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored)
-Park: Park AFK: W7 Deep End of the Koipond, switch in about 8h
+Park: Park AFK: W1 Astronomer Passageway, until Lunarite hits rank 5 (~6h with all 5)
 
 ## Tachio
 1. Lab: swap Conductive Processor for Poker Chip (Lab Chips, not rated: +15% damage while fighting, nothing that counts drops; spare chip from the Repository)
 2. Library, in this order: #42 Gilded Sword, book to 364: +3.45% damage (other preset), takes 264 points; #44 Sharpened Axe, book to 364: +2.44% damage, takes 264 points; #48 Lucky Clover, book to 364: +1.08% damage (other preset), takes 264 points (Library, not rated: ranked out of 53 on the account, by what the full book gives once the points are in)
 3. Super Talents: you have 3 points to spend (Super Talents, not rated: unspent on the save)
-Park: Park AFK: W7 Deep End of the Koipond, switch in about 6h
+Park: Park AFK: W1 Firespark Gulch
 
 ## Global
 1. To-do: Legend Talents: Midusian Appetite to 1 (quick buy, doable now: +12.313% class-exp-per-hour on Bish)

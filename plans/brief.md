@@ -1,4 +1,4 @@
-# Brief, save 20261221T0025 (26.3 h old at build)
+# Brief, save 20261221T0025 (26.5 h old at build)
 
 Main goal: Ore Munchers (reviewed). Lunarite to rank 5 first: it unlocks a Spelunking power multiplier, about 6h with 5 characters. Pulse (Dec 16) says AFK time is best spent on the new mining maps right now
 Next: sigils: EMOJI VEGGIE (#14) to 1 [charge in Alchemy sigils (~41.57 one-character hours; no…; sigils: GOOD FORTUNE (#3) to 1 [charge in Alchemy sigils (~0.33 one-character hours; nobo…; sigils: PUMPED KICKS (#1) to 1 [charge in Alchemy sigils (~0.19 one-character hours; nobo…
