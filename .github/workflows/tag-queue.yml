@@ -1,6 +1,6 @@
 name: tag-queue
 # T260 (A: Zack 2026-12-20): keep sources/creators/tag_queue.csv current whenever a transcript lands,
-# so nothing waits untagged without being listed. Tagging is automatic since T272 (video watch).
+# so nothing waits untagged without being listed. Tagging is pre-approved since T272 (CLAUDE.md "Tag queue").
 on:
   push:
     branches: [main]
