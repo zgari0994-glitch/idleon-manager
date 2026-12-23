@@ -142,7 +142,7 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Next goal: You now (1x): Next goal: You now get an additional Grid Point every 10 Research Levels! 0 -> 1
 - Your call on the (1x): Your call on the free exalt: Pulse says the vendor shop stamp, AutoReview says Summoner Stone.
 - Greenstacks: Next goal: Collect (1x): Greenstacks: Next goal: Collect 250 Greenstacks 231 -> 250
-- Endangered Greenstacks: Next goal: (1x): Endangered Greenstacks: Next goal: Monster Rating- XxX_Cattleprod_XxX: Ok, NOW it's Peak Gaming! 6% -> 100%
+- Endangered Greenstacks: Next goal: (1x): Endangered Greenstacks: Next goal: Strange Rock- Stiltzcho: No Stone Unturned 0% -> 100%
 - Event Shop: Next goal: (1x): Event Shop: Next goal: Golden Tome: Adds a new DMG Multi bonus type to the Tome in World 4 4 -> 35
 - Bonus Ballot: Next goal: (1x): Bonus Ballot: Next goal: Equinox: Voter Rights: +0/45% Ballot Bonus 0 -> 45
 - Meritocracy: Next goal: Multiplies (1x): Meritocracy: Next goal: Multiplies how many Shiny Critters you get from Trapping by 5x  -> 14%

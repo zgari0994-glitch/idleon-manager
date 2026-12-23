@@ -2,21 +2,21 @@
  "snapshot": "20261222T1356",
  "corgan_save": "20261222T1325",
  "save_utc": "2026-12-22T13:25:51.828000+00:00",
- "edge_last": "Thu Dec 24 7 PM",
+ "edge_last": null,
  "skip_boats": "4, 5, 19",
  "gold_x": 237.25760561258372,
  "trade_clicks": 5,
  "trade_gold_T": "24.7T",
  "next_level": 357,
- "next_loot_to": 231,
- "next_speed_to": 169,
- "next_days": 2.213553754248553,
+ "next_loot_to": 227,
+ "next_speed_to": 173,
+ "next_days": 2.271117946395037,
  "finder_x": 12.342844219287137,
  "trade_item": "The Edge common loot",
  "trade_look": "blue ring",
  "trade_start": "Thu Dec 24 7 PM",
  "trade_end": "1 AM",
- "after_edge": "which should pay for the last levels",
+ "after_edge": "then move it to Safari Island",
  "curve_check": [
   [
    0,
@@ -27,40 +27,40 @@
    0.1
   ],
   [
-   5,
+   3,
    0.1
   ],
   [
-   11,
+   9,
    0.1
   ],
   [
-   17,
+   15,
    0.1
   ],
   [
-   23,
+   21,
    0.1
   ],
   [
-   29,
+   27,
    0.1
   ],
   [
-   35,
-   0.1
+   33,
+   99.4
   ],
   [
-   41,
-   0.1
+   39,
+   99.4
   ],
   [
-   47,
-   0.1
+   45,
+   99.4
   ],
   [
-   53,
-   136.7
+   51,
+   99.4
   ]
  ],
  "haul_common_h": 1134497498.5124426,
@@ -238,17 +238,19 @@
   "level": 357,
   "loot": 190,
   "speed": 167,
-  "hours": 53.12529010196527,
-  "edge_h": 48,
-  "island_h": 0.0,
-  "loot_to": 231,
-  "speed_to": 169,
+  "hours": 54.50683071348089,
+  "edge_h": 32,
+  "island_h": 22.506830713480888,
+  "loot_to": 227,
+  "speed_to": 173,
   "needs": {
-   "Gold Bars": 130036067056699.17,
-   "Safari Island common loot": 11428152603.085766
+   "Gold Bars": 93233505880187.98,
+   "Safari Island common loot": 40796504217.19548
   },
-  "islands": [],
-  "days": 2.213553754248553
+  "islands": [
+   "Safari Island"
+  ],
+  "days": 2.271117946395037
  },
  "order": [
   {
@@ -256,36 +258,38 @@
    "level": 357,
    "loot": 190,
    "speed": 167,
-   "hours": 53.12529010196527,
-   "edge_h": 48,
-   "island_h": 0.0,
-   "loot_to": 231,
-   "speed_to": 169,
+   "hours": 54.50683071348089,
+   "edge_h": 32,
+   "island_h": 22.506830713480888,
+   "loot_to": 227,
+   "speed_to": 173,
    "needs": {
-    "Gold Bars": 130036067056699.17,
-    "Safari Island common loot": 11428152603.085766
+    "Gold Bars": 93233505880187.98,
+    "Safari Island common loot": 40796504217.19548
    },
-   "islands": [],
-   "days": 2.213553754248553
+   "islands": [
+    "Safari Island"
+   ],
+   "days": 2.271117946395037
   },
   {
    "boat": 3,
    "level": 303,
    "loot": 167,
    "speed": 136,
-   "hours": 98.75745618982063,
-   "edge_h": 48,
-   "island_h": 50.75745618982064,
-   "loot_to": 233,
-   "speed_to": 167,
+   "hours": 104.71257433715286,
+   "edge_h": 32,
+   "island_h": 72.71257433715286,
+   "loot_to": 229,
+   "speed_to": 171,
    "needs": {
-    "Gold Bars": 157142677323831.6,
-    "Beachy Coast common loot": 57669059465.643456
+    "Gold Bars": 114130122916331.11,
+    "Beachy Coast common loot": 82577086083.337
    },
    "islands": [
     "Beachy Coast"
    ],
-   "days": 4.114894007909193
+   "days": 4.363023930714703
   },
   {
    "boat": 19,
@@ -639,39 +643,6 @@
  },
  "trade_buys": 22,
  "trades": [
-  {
-   "ts": 1797962400,
-   "start": "Tue Dec 22 1 PM",
-   "end": "Tue Dec 22 7 PM",
-   "item": "Fungi Meadows rare loot",
-   "k": 18,
-   "give": 458918493.93599993,
-   "gold": 160836857715.5511,
-   "have": 77427877.2550467,
-   "ok": false
-  },
-  {
-   "ts": 1797984000,
-   "start": "Tue Dec 22 7 PM",
-   "end": "Wed Dec 23 1 AM",
-   "item": "Rocky Peaks rare loot",
-   "k": 8,
-   "give": 458918493.93599993,
-   "gold": 15338598033.480743,
-   "have": 1732194.03756308,
-   "ok": false
-  },
-  {
-   "ts": 1798005600,
-   "start": "Wed Dec 23 1 AM",
-   "end": "Wed Dec 23 7 AM",
-   "item": "Isle of Note rare loot",
-   "k": 28,
-   "give": 458918493.93599993,
-   "gold": 1686496689159.4177,
-   "have": 1736908.67623999,
-   "ok": false
-  },
   {
    "ts": 1798027200,
    "start": "Wed Dec 23 7 AM",
@@ -1070,5 +1041,5 @@
   }
  ],
  "first_stop": "The Edge",
- "then_stop": null
+ "then_stop": "Safari Island"
 }

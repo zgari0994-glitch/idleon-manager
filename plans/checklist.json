@@ -16,6 +16,7 @@
      "subs": [
       "Statue goals",
       "Before farming Onyx: Level 313/364 booked Orb of Remembrance talent (Divine Knight only) (313 -> 364); Startue Exp bubble",
+      "CREATORS: Voodoo statuification raises all statue bonuses for all characters; fantastic later but weak at 67% now (Griffy)",
       "Push Artifact - The Onyx Lantern to 7 (now 4)"
      ],
      "src": "plan.py:daily",
@@ -48,17 +49,6 @@
     {
      "sec": "W1",
      "rank": 3,
-     "text": "Cards: lever on Autistopher: Stamps - Card Stamp: +657% Card Drop Rate",
-     "why": "daily W1 upkeep",
-     "subs": [],
-     "src": "plan.py:daily",
-     "live": true,
-     "id": "G.04",
-     "from": "Naut"
-    },
-    {
-     "sec": "W1",
-     "rank": 3,
      "text": "Stamps: raise the max level on Ladle, Bugsack, Bag o Heads, Golden Apple, you have the materials",
      "why": "stamps are account buffs",
      "subs": [
@@ -70,7 +60,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.05",
+     "id": "G.04",
      "from": "Topher"
     },
     {
@@ -85,7 +75,7 @@
      ],
      "src": "syscheck:stamps",
      "live": true,
-     "id": "G.06",
+     "id": "G.05",
      "from": "Topher"
     },
     {
@@ -98,11 +88,11 @@
       "The Loot Pile sigil (more sailing chests) would take one character about 8 days",
       "Seats follow the biggest need: move someone onto sigils only while something is waiting on them, and never empty the cauldrons",
       "Bubble goals: Slabi Orefish 113 -> 540; Slabi Strength 110 -> 540; Slabi Orefish 113 -> 1140; Slabi Strength 110 -> 1140",
-      "Push Premigreen to 270 (now 110)"
+      "Bubbles: CREATORS: Diamond Chef is the first must-have for any level of progression and Prisma on it explodes cooking. (Griffy)"
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.07",
+     "id": "G.06",
      "from": "Cat"
     },
     {
@@ -135,7 +125,7 @@
      ],
      "src": "syscheck:alchemy_bubbles",
      "live": true,
-     "id": "G.08",
+     "id": "G.07",
      "from": "Cat"
     },
     {
@@ -160,7 +150,7 @@
      ],
      "src": "syscheck:alchemy_vials",
      "live": true,
-     "id": "G.09",
+     "id": "G.08",
      "from": "Cat"
     },
     {
@@ -173,7 +163,7 @@
      ],
      "src": "syscheck:materials",
      "live": true,
-     "id": "G.10",
+     "id": "G.09",
      "from": "Cat"
     },
     {
@@ -186,7 +176,7 @@
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "G.11",
+     "id": "G.10",
      "from": "Ticles"
     },
     {
@@ -197,7 +187,7 @@
      "subs": [],
      "src": "syscheck:materials",
      "live": true,
-     "id": "G.12",
+     "id": "G.11",
      "from": "Tastic"
     },
     {
@@ -208,7 +198,7 @@
      "subs": [],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.13",
+     "id": "G.12",
      "from": "Ticles"
     },
     {
@@ -225,7 +215,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.14",
+     "id": "G.13",
      "from": "Tastic"
     },
     {
@@ -236,7 +226,7 @@
      "subs": [],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.15",
+     "id": "G.14",
      "from": "Tastic"
     },
     {
@@ -255,7 +245,7 @@
      ],
      "src": "syscheck:refinery",
      "live": true,
-     "id": "G.16",
+     "id": "G.15",
      "from": "Tastic"
     },
     {
@@ -275,7 +265,7 @@
      ],
      "src": "syscheck:construction_slots",
      "live": true,
-     "id": "G.17",
+     "id": "G.16",
      "from": "Tastic"
     },
     {
@@ -293,7 +283,7 @@
      ],
      "src": "syscheck:atom_collider",
      "live": true,
-     "id": "G.18",
+     "id": "G.17",
      "from": "Tastic"
     },
     {
@@ -307,7 +297,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.19",
+     "id": "G.18",
      "from": "Tacular"
     },
     {
@@ -322,7 +312,7 @@
      ],
      "src": "syscheck:worship",
      "live": true,
-     "id": "G.20",
+     "id": "G.19",
      "from": "Tacular"
     },
     {
@@ -339,7 +329,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.21",
+     "id": "G.20",
      "from": "Topher"
     },
     {
@@ -349,11 +339,12 @@
      "why": "keeps W3 production moving",
      "subs": [
       "Still to max: Refinery Speed 80/100, Total Damage dealt. 205/250, Cooking Mastery EXP gain, a feature unlo 37/100",
+      "CREATORS: Finish salt lick; not too expensive now; separate from cooking mastery (Will309 2026-12 @)",
       "Push Damage to 250 (now 205)"
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.22",
+     "id": "G.21",
      "from": "Topher"
     },
     {
@@ -368,7 +359,7 @@
      ],
      "src": "syscheck:saltlick",
      "live": true,
-     "id": "G.23",
+     "id": "G.22",
      "from": "Topher"
     },
     {
@@ -385,7 +376,7 @@
      ],
      "src": "syscheck:equinox",
      "live": true,
-     "id": "G.24",
+     "id": "G.23",
      "from": "Topher"
     },
     {
@@ -402,7 +393,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.25",
+     "id": "G.24",
      "from": "Zemo"
     },
     {
@@ -415,7 +406,7 @@
      ],
      "src": "syscheck:meals",
      "live": true,
-     "id": "G.26",
+     "id": "G.25",
      "from": "Zemo"
     },
     {
@@ -432,7 +423,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.27",
+     "id": "G.26",
      "from": "Tacular"
     },
     {
@@ -445,7 +436,7 @@
      ],
      "src": "syscheck:breeding",
      "live": true,
-     "id": "G.28",
+     "id": "G.27",
      "from": "Tacular"
     },
     {
@@ -462,7 +453,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.29",
+     "id": "G.28",
      "from": "Ticles"
     },
     {
@@ -475,7 +466,7 @@
      ],
      "src": "syscheck:sailing",
      "live": true,
-     "id": "G.30",
+     "id": "G.29",
      "from": "Ticles"
     },
     {
@@ -492,7 +483,7 @@
      ],
      "src": "syscheck:sailing400",
      "live": true,
-     "id": "G.31",
+     "id": "G.30",
      "from": "Ticles"
     },
     {
@@ -509,7 +500,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.32",
+     "id": "G.31",
      "from": "Tastic"
     },
     {
@@ -523,7 +514,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.33",
+     "id": "G.32",
      "from": "Tastic"
     },
     {
@@ -541,7 +532,7 @@
      ],
      "src": "syscheck:islands",
      "live": true,
-     "id": "G.34",
+     "id": "G.33",
      "from": "Tastic"
     },
     {
@@ -555,7 +546,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.35",
+     "id": "G.34",
      "from": "Bish"
     },
     {
@@ -587,7 +578,7 @@
      ],
      "src": "syscheck:caverns",
      "live": true,
-     "id": "G.36",
+     "id": "G.35",
      "from": "Bish"
     },
     {
@@ -598,7 +589,7 @@
      "subs": [],
      "src": "syscheck:ballot",
      "live": true,
-     "id": "G.37",
+     "id": "G.36",
      "from": "Totle"
     },
     {
@@ -615,7 +606,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.38",
+     "id": "G.37",
      "from": "Zemo"
     },
     {
@@ -626,7 +617,7 @@
      "subs": [],
      "src": "syscheck:beanstalk",
      "live": true,
-     "id": "G.39",
+     "id": "G.38",
      "from": "Zemo"
     },
     {
@@ -637,7 +628,7 @@
      "subs": [],
      "src": "syscheck:world_bosses",
      "live": true,
-     "id": "G.40",
+     "id": "G.39",
      "from": "Tastic"
     },
     {
@@ -653,7 +644,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.41",
+     "id": "G.40",
      "from": "Tacular"
     },
     {
@@ -671,7 +662,7 @@
      ],
      "src": "syscheck:sneaking",
      "live": true,
-     "id": "G.42",
+     "id": "G.41",
      "from": "Tacular"
     },
     {
@@ -682,7 +673,7 @@
      "subs": [],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.43",
+     "id": "G.42",
      "from": "Ticles"
     },
     {
@@ -702,7 +693,7 @@
      ],
      "src": "syscheck:rotation",
      "live": true,
-     "id": "G.44",
+     "id": "G.43",
      "from": "Totle"
     },
     {
@@ -719,7 +710,7 @@
      ],
      "src": "syscheck:event_points_shop",
      "live": true,
-     "id": "G.45",
+     "id": "G.44",
      "from": "Totle"
     },
     {
@@ -732,7 +723,7 @@
      ],
      "src": "syscheck:spelunk",
      "live": true,
-     "id": "G.46",
+     "id": "G.45",
      "from": "Matic"
     },
     {
@@ -746,7 +737,7 @@
      ],
      "src": "syscheck:spelunk",
      "live": true,
-     "id": "G.47",
+     "id": "G.46",
      "from": "Matic"
     },
     {
@@ -763,7 +754,7 @@
      ],
      "src": "syscheck:minehead",
      "live": true,
-     "id": "G.48",
+     "id": "G.47",
      "from": "Tachio"
     },
     {
@@ -780,7 +771,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.49",
+     "id": "G.48",
      "from": "Totle"
     },
     {
@@ -793,7 +784,7 @@
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "G.50",
+     "id": "G.49",
      "from": "Totle"
     },
     {
@@ -804,7 +795,7 @@
      "subs": [],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.51",
+     "id": "G.50",
      "from": "Topher"
     },
     {
@@ -821,7 +812,7 @@
      ],
      "src": "syscheck:minigames",
      "live": true,
-     "id": "G.52",
+     "id": "G.51",
      "from": "Tachio"
     },
     {
@@ -838,7 +829,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.53",
+     "id": "G.52",
      "from": "Ticles"
     },
     {
@@ -853,7 +844,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.54",
+     "id": "G.53",
      "from": "Ticles"
     },
     {
@@ -864,7 +855,7 @@
      "subs": [],
      "src": "plan.py:house",
      "live": true,
-     "id": "G.55",
+     "id": "G.54",
      "from": "Ticles"
     },
     {
@@ -882,7 +873,7 @@
      ],
      "src": "syscheck:menagerie",
      "live": true,
-     "id": "G.56",
+     "id": "G.55",
      "from": "Ticles"
     },
     {
@@ -893,7 +884,7 @@
      "subs": [],
      "src": "goals:Clam Work (parser cost, my read)",
      "live": true,
-     "id": "G.57",
+     "id": "G.56",
      "from": "Ticles"
     },
     {
@@ -904,7 +895,7 @@
      "subs": [],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.58",
+     "id": "G.57",
      "from": "Tastic"
     },
     {
@@ -915,7 +906,7 @@
      "subs": [],
      "src": "goals:Palette (Pulse)",
      "live": true,
-     "id": "G.59",
+     "id": "G.58",
      "from": "Tastic"
     },
     {
@@ -926,7 +917,7 @@
      "subs": [],
      "src": "goals:Snail Mail (Pulse)",
      "live": true,
-     "id": "G.60",
+     "id": "G.59",
      "from": "Tastic"
     },
     {
@@ -937,7 +928,7 @@
      "subs": [],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.61",
+     "id": "G.60",
      "from": "Bish"
     },
     {
@@ -948,7 +939,7 @@
      "subs": [],
      "src": "syscheck:slab",
      "live": true,
-     "id": "G.62",
+     "id": "G.61",
      "from": "Bish"
     },
     {
@@ -959,7 +950,7 @@
      "subs": [],
      "src": "goals:Caverns (Pulse 2026-11-03)",
      "live": true,
-     "id": "G.63",
+     "id": "G.62",
      "from": "Bish"
     },
     {
@@ -972,7 +963,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.64",
+     "id": "G.63",
      "from": "Totle"
     },
     {
@@ -984,12 +975,12 @@
       "This week's Ballot bonus: Boosts Divinity PTS gain by 1.60x and Divinity EXP Gain by +60% (x2.55)",
       "Push Daily Teleports (Dailies N' Resets) to 10 (now 0)",
       "Push Dragonic Liquid Cauldron (Limited Specials) to 4 (now 1)",
-      "Event Shop: CREATORS: Daily tournament registration gives 12 hours of research; meta defining. (Pulse)",
-      "Push Golden Tome: Adds a new DMG Multi bonus type to the Tome in World 4 to 35 (now 4)"
+      "Event Shop: CREATORS: Earn event points by playing the ticket game; code MerryXmas gives six free event plays. (Pulse)",
+      "Event Shop: CREATORS: Name tag opus makes five of the same name tag give 3x bonus; costs 300; strongest event shop item ever and explodes your account. (Pulse)"
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "G.65",
+     "id": "G.64",
      "from": "Totle"
     },
     {
@@ -1009,7 +1000,7 @@
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "G.66",
+     "id": "G.65",
      "from": "Totle"
     },
     {
@@ -1025,7 +1016,7 @@
      ],
      "src": "syscheck:research",
      "live": true,
-     "id": "G.67",
+     "id": "G.66",
      "from": "Totle"
     },
     {
@@ -1036,7 +1027,7 @@
      "subs": [],
      "src": "plan.py:house",
      "live": true,
-     "id": "G.68",
+     "id": "G.67",
      "from": "Matic"
     },
     {
@@ -1045,6 +1036,19 @@
      "text": "Merits: zack 2026-11-27: lowest load takes merits",
      "why": "Left: W5 Tab 4 Talent Pts 19/20, W6 Tab 5 Talent Pts 8/20, W6 Emperor Recipes 4/9",
      "subs": [],
+     "src": "plan.py:daily",
+     "live": true,
+     "id": "G.68",
+     "from": "Naut"
+    },
+    {
+     "sec": "Other checks",
+     "rank": 12,
+     "text": "Cards: CREATORS: Chaotic Cheese Orb card gives 4.5% all stat and is best in slot for skill efficiency; costs lots of keys (Griffy)",
+     "why": "",
+     "subs": [
+      "Lever on Autistopher: Stamps - Card Stamp: +657% Card Drop Rate"
+     ],
      "src": "plan.py:daily",
      "live": true,
      "id": "G.69",
@@ -1194,9 +1198,11 @@
     {
      "sec": "Claim ready stuff",
      "rank": 1,
-     "text": "Ready to claim (10): do these before AFK",
+     "text": "Ready to claim (12): do these before AFK",
      "why": "ready now, sitting idle until claimed",
      "subs": [
+      "raid register: ready",
+      "tournament register: ready",
       "cooking purple: 2",
       "cooking spices: 100",
       "farming plots (35): ...",
@@ -1541,6 +1547,7 @@
      "text": "Emperor showdowns: use your 6 Emperor attempts on Autistocat and push past showdown 94",
      "why": "Pulse: stand on the small platform next to the boss and auto attack so the skulls bounce; Skull + Aura only, 2nd-page damage talents, boost foods. Big pushes are best saved for statue week",
      "subs": [
+      "CREATORS: Emperor bonuses arcade pick has many strong bonuses within it; A tier. (Pulse)",
       "Push Showdown 95HP to 95 (now 94)"
      ],
      "src": "plan.py:daily",
@@ -1612,7 +1619,7 @@
       "#21 Tesseract 240 -> 364 (Will309: Push Tesseract to 2,000 upgrades for this jewel.)",
       "#23 Smart Efficiency 251 -> 364 (Griffy: Use Smart Efficiency and Mana Booster and Active AFKer because Hocus Choppus scales choppi)",
       "#29 Arcane Crystals 266 -> 364 (Griffy: Arcane Crystals only level in Arcanist form, per map, but the map bonus helps every charac)",
-      "#42 Backup Energy 291 -> 364 (Pulse: Backup energy is as important as the crystal; extra tachyon gain and fewer kills to charge)",
+      "#42 Backup Energy 291 -> 364 (Griffy: Nobody Left Behind gives chance for plus three per power of 10 tackies collected helping a)",
       "#47 Arcane Skulls 299 -> 364 (Pulse: Use arcane cultist as highest DPS by far from sizzling and arcane skulls; meat grinder and)"
      ],
      "src": "plan.py:house",
@@ -1874,12 +1881,22 @@
     {
      "sec": "W1",
      "rank": 3,
+     "text": "Statue: Dragon (AFK golems): CREATORS: Voodoo statuification raises all statue bonuses for all characters; fantastic later but weak at 67% now (Griffy)",
+     "why": "statues are account buffs",
+     "subs": [],
+     "src": "plan.py:daily",
+     "live": true,
+     "id": "Tastic.04"
+    },
+    {
+     "sec": "W1",
+     "rank": 3,
      "text": "Anvil (daily): producing Purple Screw x3; points speed 1092 / cap 323 / exp 0; unspent 4 -> spend them",
      "why": "keep production and points moving",
      "subs": [],
      "src": "goals.anvil_line",
      "live": true,
-     "id": "Tastic.04"
+     "id": "Tastic.05"
     },
     {
      "sec": "W2 Alchemy",
@@ -1891,7 +1908,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Tastic.05"
+     "id": "Tastic.06"
     },
     {
      "sec": "Points to spend",
@@ -1907,7 +1924,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Tastic.06"
+     "id": "Tastic.07"
     },
     {
      "sec": "Points to spend",
@@ -1917,7 +1934,7 @@
      "subs": [],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Tastic.07"
+     "id": "Tastic.08"
     },
     {
      "sec": "Points to spend",
@@ -1929,7 +1946,7 @@
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "Tastic.08"
+     "id": "Tastic.09"
     },
     {
      "sec": "Points to spend",
@@ -1945,7 +1962,7 @@
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "Tastic.09"
+     "id": "Tastic.10"
     },
     {
      "sec": "Points to spend",
@@ -1961,7 +1978,7 @@
      ],
      "src": "plan.py:house",
      "live": true,
-     "id": "Tastic.10"
+     "id": "Tastic.11"
     },
     {
      "sec": "Points to spend",
@@ -1974,7 +1991,7 @@
      ],
      "src": "syscheck:talent_books",
      "live": true,
-     "id": "Tastic.11"
+     "id": "Tastic.12"
     },
     {
      "sec": "Other checks",
@@ -1989,7 +2006,7 @@
      ],
      "src": "plan.py:daily",
      "live": true,
-     "id": "Tastic.12"
+     "id": "Tastic.13"
     },
     {
      "sec": "Other checks",
@@ -2001,7 +2018,7 @@
      ],
      "src": "syscheck:drop_rate",
      "live": true,
-     "id": "Tastic.13"
+     "id": "Tastic.14"
     },
     {
      "sec": "Other checks",
@@ -2011,7 +2028,7 @@
      "subs": [],
      "src": "goals:Armor Sets (Griffy)",
      "live": true,
-     "id": "Tastic.14"
+     "id": "Tastic.15"
     },
     {
      "sec": "Other checks",
@@ -2021,7 +2038,7 @@
      "subs": [],
      "src": "goals:Obols (my_read)",
      "live": true,
-     "id": "Tastic.15"
+     "id": "Tastic.16"
     }
    ],
    "park": {
@@ -2388,7 +2405,7 @@
      "why": "ranked across all 11 characters",
      "subs": [
       "#6 Spirit Ballista 210 -> 364 (Griffy: Prioritize Spirit Ballista and Ten Commandments and the reindeer talent plus Unreal Agilit)",
-      "#15 Compass 225 -> 364 (Griffy: Upgrade stones have differing success chances; a Compass upgrade guarantees success when u)",
+      "#15 Compass 225 -> 364 (Will309: Compass only at 4700 levels with many unlocks missing; invest more time into Windwalker.)",
       "#20 Invasive Species 235 -> 364",
       "#26 Eternal Hunt 256 -> 364 (Pulse: Eternal Hunter is S tier; its Reindeer pet doubles arcade gold ball shop bonuses.)",
       "#41 Eagle Eye 290 -> 364 (Griffy: Tincture gives three percent extra Eagle Eye)"
@@ -2469,9 +2486,10 @@
     {
      "sec": "Claim ready stuff",
      "rank": 1,
-     "text": "Ready to claim (14): do these before AFK",
+     "text": "Ready to claim (15): do these before AFK",
      "why": "ready now, sitting idle until claimed",
      "subs": [
+      "pet mart gems: ready",
       "items (58): Cue Tape x7.91K, Crude Oil x1.58K, Power Statue x5, Sculpting Tools x6, Mana Stamp x2, Darts x2, Cranberry Jam x1.58K, Silver Antique x2 ...",
       "research observations (1): Stalagtite",
       "research threshold: 3",
@@ -2569,7 +2587,7 @@
       "#2 Cmon Out Crystals 185 -> 364",
       "#22 Printer Go Brrr 217 -> 332 (Griffy: Printer Go Brrr grants printer progress with a cooldown-reset chance; both scale, reaching)",
       "#24 Void Radius 252 -> 364 (Griffy: Speed run: use Void Radius in the highest world you can, then clear early worlds while it )",
-      "#43 Blood Marrow 291 -> 364 (Griffy: Blood Marrow gets strong around 2,000 total meal levels.)"
+      "#43 Blood Marrow 291 -> 364 (Griffy: Cooking speed can reach about 1E42 from blood marrow alone later)"
      ],
      "src": "plan.py:house",
      "live": true,
@@ -3153,7 +3171,7 @@
      "text": "Talents to level next (Library checkouts)",
      "why": "ranked across all 11 characters",
      "subs": [
-      "#12 Grimoire 224 -> 364 (Will309: Push Grimoire to 5,600 upgrades for the drop rate skull.)",
+      "#12 Grimoire 224 -> 364 (Will309: Grimoire only at 3300; skull a major drop rate so push Grimoire to 5600 for DR.)",
       "#28 Marauder Style 264 -> 364 (Griffy: Marauder Style grants wraith damage and accuracy per hundred Grimoire upgrades.)",
       "#32 Detonation 266 -> 364 (Griffy: Prioritize Sentinel Axes and Graveyard Shift and Detonation outside Wraith mode.)",
       "#34 Dank Ranks 272 -> 364 (Griffy: Dank Ranks strengthens every land-rank database bonus.)",

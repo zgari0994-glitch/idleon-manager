@@ -49,6 +49,8 @@ Not read yet (adapters to build): Stat engine: last run 2026-12-05 on save 20261
     - Glacial Guild: W3 Cryo Catacombs, Wed 11pm ET (Knight obol for the Slab drops there (Ice Guard, 1 in 60, Griffy))
     -   W3 Mamooooth Mountain, Thu 7am ET
     -   W3 Overpass of Sound, Fri 10am ET
+    -   W3 The Stache Split, Sun 3am ET
+    -   W3 Overpass of Sound, Sun 10am ET
     - Retool Silver Obol of Pop Pop (+3 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
     - Retool 10x Silver Obol of Pop Pop (+2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
     - Retool 4x Golden Obol of Triple Sixes (+3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread))

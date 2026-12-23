@@ -1,4 +1,4 @@
-# Brief, save 20261222T1356 (5.9 h old at build)
+# Brief, save 20261222T1356 (25.5 h old at build)
 
 Main goal: The Hole (reviewed). biggest gap to what creators say you need. Layers: Motherlode 11, Hive 15, Evertree 13 (they want 25, then 30+). Monument hours: Bravery 453, Justice 447, Wisdom 535 (they want 24,000 each)
 Next: sigils: EMOJI VEGGIE (#14) to 1 [charge in Alchemy sigils (~41.57 one-character hours; no…; sigils: GOOD FORTUNE (#3) to 1 [charge in Alchemy sigils (~0.33 one-character hours; nobo…; sigils: BIG MUSCLE (#0) to 1 [charge in Alchemy sigils (~0.13 one-character hours; nobody…

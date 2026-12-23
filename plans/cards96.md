@@ -34,7 +34,7 @@ Park: Park AFK: W5 The Hole, Wisdom monument, until Wisdom hits 750 hours (~23h 
 6. Minehead: use your 3 Minehead tries. Fish for additive tiles on the early lives and save golden tiles for the last one (Minehead, not rated: only the last life's damage matters (Pulse))
 7. Sailing: send Boat 2 to The Edge with captain F, and Boat 1 to Rocky Peaks with captain H. Leave the other 18 alone (Sailing, on pace: Boat 1 should find an artifact about every 1h there (Arrowhead, 10 AD Tablet, Ashen Urn), 12x what it finds at The Maw. Your two level 400 boats make 97% of all treasure, so swapping the rest isn't worth the clicks)
 8. Sailing: between Thu Dec 24 7 PM and 1 AM ET, load into a map, open the trader and take the blue ring trade 5 times (The Edge common loot) for about 24.7T gold. Then put 22 loot levels on Boat 3 (Sailing, on pace: 237x the gold you have banked. The trade only updates when you load into a map, and you can repeat it until the loot runs out. Until then don't upgrade boats 4, 5, 19: they'd spend what this needs)
-9. Sailing: push Boat 3 to 400 next (now 357): loot to 231, speed to 169 (Sailing, on pace: 400 gives it 3x treasure, speed and artifact chance (Pulse). About 2 days at best, if Boat 2 moves now and you collect every 8h. Keep Boat 2 at The Edge until the Thu Dec 24 7 PM ET trade, which should pay for the last levels)
+9. Sailing: push Boat 3 to 400 next (now 357): loot to 227, speed to 173 (Sailing, on pace: 400 gives it 3x treasure, speed and artifact chance (Pulse). About 2 days at best, if Boat 2 moves now and you collect every 8h. Keep Boat 2 at The Edge until the None ET trade, then move it to Safari Island)
 Park: Park AFK: W1 Astronomer Passageway, until Lunarite hits rank 5 (~6h with all 5)
 
 ## Tastic
