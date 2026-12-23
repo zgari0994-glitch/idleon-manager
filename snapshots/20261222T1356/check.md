@@ -1,5 +1,5 @@
 # Data check 20261222T1356
-Save age: 4.9h
+Save age: 25.5h
 Toolbox source: 62db782f00  |  compared with: 20261222T1325
 Systems: 109 OK, 0 missing, 1 not in parser
 
@@ -8,6 +8,7 @@ Systems: 109 OK, 0 missing, 1 not in parser
 
 ## Warnings
 - world_bosses: not in Toolbox's parser
+- save is 25h old: ask Zack to cloud save
 
 ## Systems
 | system | status | detail |
