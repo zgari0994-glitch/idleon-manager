@@ -1,11 +1,11 @@
 {
  "account": "zack",
- "snapshot": "20261222T1325",
- "save_utc": "2026-12-22T13:25:51.828000+00:00",
- "corgan_commit": "572304c599cbb36eb184f3de3973abb2432c6041",
+ "snapshot": "20261222T1356",
+ "save_utc": "2026-12-22T13:56:08.828000+00:00",
+ "corgan_commit": "63bc886a445ffb3d7ebad9fbc501597cfa1427b5",
  "corgan_fallback": false,
- "ran_utc": "2026-12-22T13:57:40.835Z",
- "seconds": 0.795,
+ "ran_utc": "2026-12-23T15:53:31.726Z",
+ "seconds": 0.8,
  "rule": "his page per character, Max Time to Kill = his default 30s; DPS = my read stand-in (his AFK attack model, hit chance removed), not a dummy reading",
  "mechanic": {
   "hp_per_pickle": 1.1,
@@ -76,96 +76,12 @@
    "idx": 0,
    "name": "Autiszemo",
    "class": "DEATH BRINGER",
-   "map": 0,
-   "map_name": "Blunder Hills",
+   "map": 316,
+   "map_name": "Minefield",
    "pickles_held": 0,
-   "dps": null,
-   "dps_reason": "The selected map is not a normal fighting context.",
-   "rows": [
-    {
-     "miniboss": "Glunko The Massive",
-     "world": "W1",
-     "base_hp": 10000,
-     "max_pickles": null,
-     "effective_hp": "—",
-     "kill_time": "—"
-    },
-    {
-     "miniboss": "Dr Defecaus",
-     "world": "W2",
-     "base_hp": 750000,
-     "max_pickles": null,
-     "effective_hp": "—",
-     "kill_time": "—"
-    },
-    {
-     "miniboss": "Baba Yaga",
-     "world": "W2",
-     "base_hp": 150000,
-     "max_pickles": null,
-     "effective_hp": "—",
-     "kill_time": "—"
-    },
-    {
-     "miniboss": "Biggie Hours",
-     "world": "W2",
-     "base_hp": 800000,
-     "max_pickles": null,
-     "effective_hp": "—",
-     "kill_time": "—"
-    },
-    {
-     "miniboss": "King Doot",
-     "world": "W2",
-     "base_hp": 3000000,
-     "max_pickles": null,
-     "effective_hp": "—",
-     "kill_time": "—"
-    },
-    {
-     "miniboss": "Dilapidated Slush",
-     "world": "W3",
-     "base_hp": 12500000,
-     "max_pickles": null,
-     "effective_hp": "—",
-     "kill_time": "—"
-    },
-    {
-     "miniboss": "Mutated Mush",
-     "world": "W4",
-     "base_hp": 120000000,
-     "max_pickles": null,
-     "effective_hp": "—",
-     "kill_time": "—"
-    },
-    {
-     "miniboss": "Domeo Magmus",
-     "world": "W5",
-     "base_hp": 1000000000,
-     "max_pickles": null,
-     "effective_hp": "—",
-     "kill_time": "—"
-    },
-    {
-     "miniboss": "Demented Spiritlord",
-     "world": "W6",
-     "base_hp": 25000000000000,
-     "max_pickles": null,
-     "effective_hp": "—",
-     "kill_time": "—"
-    }
-   ]
-  },
-  {
-   "idx": 1,
-   "name": "Autistocat",
-   "class": "ARCANE CULTIST",
-   "map": 309,
-   "map_name": "Pinpoint Summit",
-   "pickles_held": 0,
-   "dps": 6.91213e+28,
+   "dps": 7.29546e+29,
    "dps_inputs": {
-    "effective_damage_per_attack": 6.91213e+27,
+    "effective_damage_per_attack": 7.29546e+28,
     "map_hit_chance_pct": 100,
     "action_wait_s": 0.1
    },
@@ -174,9 +90,106 @@
      "miniboss": "Glunko The Massive",
      "world": "W1",
      "base_hp": 10000,
-     "max_pickles": 635,
-     "effective_hp": "1924664675269980.50Q",
-     "kill_time": "27.8s",
+     "max_pickles": 660,
+     "effective_hp": "20853175796177352.00Q",
+     "kill_time": "28.6s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Dr Defecaus",
+     "world": "W2",
+     "base_hp": 750000,
+     "max_pickles": 615,
+     "effective_hp": "21456685504652988.00Q",
+     "kill_time": "29.4s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Baba Yaga",
+     "world": "W2",
+     "base_hp": 150000,
+     "max_pickles": 632,
+     "effective_hp": "21690435859541472.00Q",
+     "kill_time": "29.7s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Biggie Hours",
+     "world": "W2",
+     "base_hp": 800000,
+     "max_pickles": 614,
+     "effective_hp": "20806482913602896.00Q",
+     "kill_time": "28.5s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "King Doot",
+     "world": "W2",
+     "base_hp": 3000000,
+     "max_pickles": 600,
+     "effective_hp": "20546239662513996.00Q",
+     "kill_time": "28.2s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Dilapidated Slush",
+     "world": "W3",
+     "base_hp": 12500000,
+     "max_pickles": 585,
+     "effective_hp": "20494193415163388.00Q",
+     "kill_time": "28.1s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Mutated Mush",
+     "world": "W4",
+     "base_hp": 120000000,
+     "max_pickles": 561,
+     "effective_hp": "19974578322191520.00Q",
+     "kill_time": "27.4s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Domeo Magmus",
+     "world": "W5",
+     "base_hp": 1000000000,
+     "max_pickles": 539,
+     "effective_hp": "20448304339276552.00Q",
+     "kill_time": "28.0s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Demented Spiritlord",
+     "world": "W6",
+     "base_hp": 25000000000000,
+     "max_pickles": 433,
+     "effective_hp": "20939807369757108.00Q",
+     "kill_time": "28.7s",
+     "vs_held": "under max"
+    }
+   ]
+  },
+  {
+   "idx": 1,
+   "name": "Autistocat",
+   "class": "ARCANE CULTIST",
+   "map": 316,
+   "map_name": "Minefield",
+   "pickles_held": 0,
+   "dps": 7.11716e+28,
+   "dps_inputs": {
+    "effective_damage_per_attack": 7.11716e+27,
+    "map_hit_chance_pct": 100,
+    "action_wait_s": 0.1
+   },
+   "rows": [
+    {
+     "miniboss": "Glunko The Massive",
+     "world": "W1",
+     "base_hp": 10000,
+     "max_pickles": 636,
+     "effective_hp": "2117131142796978.75Q",
+     "kill_time": "29.7s",
      "vs_held": "under max"
     },
     {
@@ -185,7 +198,7 @@
      "base_hp": 750000,
      "max_pickles": 590,
      "effective_hp": "1980366206223288.25Q",
-     "kill_time": "28.7s",
+     "kill_time": "27.8s",
      "vs_held": "under max"
     },
     {
@@ -194,34 +207,34 @@
      "base_hp": 150000,
      "max_pickles": 607,
      "effective_hp": "2001940428551964.00Q",
-     "kill_time": "29.0s",
+     "kill_time": "28.1s",
      "vs_held": "under max"
     },
     {
      "miniboss": "Biggie Hours",
      "world": "W2",
      "base_hp": 800000,
-     "max_pickles": 589,
-     "effective_hp": "1920355109065006.75Q",
-     "kill_time": "27.8s",
+     "max_pickles": 590,
+     "effective_hp": "2112390619971507.50Q",
+     "kill_time": "29.7s",
      "vs_held": "under max"
     },
     {
      "miniboss": "King Doot",
      "world": "W2",
      "base_hp": 3000000,
-     "max_pickles": 575,
-     "effective_hp": "1896335698436912.75Q",
-     "kill_time": "27.4s",
+     "max_pickles": 576,
+     "effective_hp": "2085969268280604.00Q",
+     "kill_time": "29.3s",
      "vs_held": "under max"
     },
     {
      "miniboss": "Dilapidated Slush",
      "world": "W3",
      "base_hp": 12500000,
-     "max_pickles": 560,
-     "effective_hp": "1891532038086317.75Q",
-     "kill_time": "27.4s",
+     "max_pickles": 561,
+     "effective_hp": "2080685241894949.75Q",
+     "kill_time": "29.2s",
      "vs_held": "under max"
     },
     {
@@ -230,25 +243,25 @@
      "base_hp": 120000000,
      "max_pickles": 537,
      "effective_hp": "2027931008853872.25Q",
-     "kill_time": "29.3s",
+     "kill_time": "28.5s",
      "vs_held": "under max"
     },
     {
      "miniboss": "Domeo Magmus",
      "world": "W5",
      "base_hp": 1000000000,
-     "max_pickles": 514,
-     "effective_hp": "1887296660021918.75Q",
-     "kill_time": "27.3s",
+     "max_pickles": 515,
+     "effective_hp": "2076026326024110.75Q",
+     "kill_time": "29.2s",
      "vs_held": "under max"
     },
     {
      "miniboss": "Demented Spiritlord",
      "world": "W6",
      "base_hp": 25000000000000,
-     "max_pickles": 408,
-     "effective_hp": "1932660422827174.00Q",
-     "kill_time": "28.0s",
+     "max_pickles": 409,
+     "effective_hp": "2125926465109891.75Q",
+     "kill_time": "29.9s",
      "vs_held": "under max"
     }
    ]
@@ -257,12 +270,12 @@
    "idx": 2,
    "name": "Autisticles",
    "class": "SIEGE BREAKER",
-   "map": 308,
-   "map_name": "Puffpuff Overpass",
+   "map": 315,
+   "map_name": "Deep End of the Koipond",
    "pickles_held": 0,
-   "dps": 3.56067e+29,
+   "dps": 3.65938e+29,
    "dps_inputs": {
-    "effective_damage_per_attack": 3.56067e+28,
+    "effective_damage_per_attack": 3.65938e+28,
     "map_hit_chance_pct": 100,
     "action_wait_s": 0.1
    },
@@ -271,9 +284,9 @@
      "miniboss": "Glunko The Massive",
      "world": "W1",
      "base_hp": 10000,
-     "max_pickles": 652,
-     "effective_hp": "9728160409727712.00Q",
-     "kill_time": "27.3s",
+     "max_pickles": 653,
+     "effective_hp": "10700976450700486.00Q",
+     "kill_time": "29.2s",
      "vs_held": "under max"
     },
     {
@@ -282,7 +295,7 @@
      "base_hp": 750000,
      "max_pickles": 607,
      "effective_hp": "10009702142759820.00Q",
-     "kill_time": "28.1s",
+     "kill_time": "27.4s",
      "vs_held": "under max"
     },
     {
@@ -291,7 +304,7 @@
      "base_hp": 150000,
      "max_pickles": 624,
      "effective_hp": "10118748408441944.00Q",
-     "kill_time": "28.4s",
+     "kill_time": "27.7s",
      "vs_held": "under max"
     },
     {
@@ -300,7 +313,7 @@
      "base_hp": 800000,
      "max_pickles": 607,
      "effective_hp": "10677015618943808.00Q",
-     "kill_time": "30.0s",
+     "kill_time": "29.2s",
      "vs_held": "under max"
     },
     {
@@ -309,7 +322,7 @@
      "base_hp": 3000000,
      "max_pickles": 593,
      "effective_hp": "10543469681932788.00Q",
-     "kill_time": "29.6s",
+     "kill_time": "28.8s",
      "vs_held": "under max"
     },
     {
@@ -318,7 +331,7 @@
      "base_hp": 12500000,
      "max_pickles": 578,
      "effective_hp": "10516761727581382.00Q",
-     "kill_time": "29.5s",
+     "kill_time": "28.7s",
      "vs_held": "under max"
     },
     {
@@ -327,7 +340,7 @@
      "base_hp": 120000000,
      "max_pickles": 554,
      "effective_hp": "10250117024267662.00Q",
-     "kill_time": "28.8s",
+     "kill_time": "28.0s",
      "vs_held": "under max"
     },
     {
@@ -336,16 +349,16 @@
      "base_hp": 1000000000,
      "max_pickles": 532,
      "effective_hp": "10493213375751944.00Q",
-     "kill_time": "29.5s",
+     "kill_time": "28.7s",
      "vs_held": "under max"
     },
     {
      "miniboss": "Demented Spiritlord",
      "world": "W6",
      "base_hp": 25000000000000,
-     "max_pickles": 425,
-     "effective_hp": "9768574678161850.00Q",
-     "kill_time": "27.4s",
+     "max_pickles": 426,
+     "effective_hp": "10745432145978036.00Q",
+     "kill_time": "29.4s",
      "vs_held": "under max"
     }
    ]
@@ -357,9 +370,9 @@
    "map": 318,
    "map_name": "Sushi Perimeter",
    "pickles_held": 0,
-   "dps": 1.97567e+29,
+   "dps": 2.03502e+29,
    "dps_inputs": {
-    "effective_damage_per_attack": 1.97567e+28,
+    "effective_damage_per_attack": 2.03502e+28,
     "map_hit_chance_pct": 100,
     "action_wait_s": 0.1
    },
@@ -368,9 +381,9 @@
      "miniboss": "Glunko The Massive",
      "world": "W1",
      "base_hp": 10000,
-     "max_pickles": 646,
-     "effective_hp": "5491292938672566.00Q",
-     "kill_time": "27.8s",
+     "max_pickles": 647,
+     "effective_hp": "6040422232539821.00Q",
+     "kill_time": "29.7s",
      "vs_held": "under max"
     },
     {
@@ -379,7 +392,7 @@
      "base_hp": 750000,
      "max_pickles": 601,
      "effective_hp": "5650215907191350.00Q",
-     "kill_time": "28.6s",
+     "kill_time": "27.8s",
      "vs_held": "under max"
     },
     {
@@ -388,34 +401,34 @@
      "base_hp": 150000,
      "max_pickles": 618,
      "effective_hp": "5711769681338626.00Q",
-     "kill_time": "28.9s",
+     "kill_time": "28.1s",
      "vs_held": "under max"
     },
     {
      "miniboss": "Biggie Hours",
      "world": "W2",
      "base_hp": 800000,
-     "max_pickles": 600,
-     "effective_hp": "5478997243337066.00Q",
-     "kill_time": "27.7s",
+     "max_pickles": 601,
+     "effective_hp": "6026896967670773.00Q",
+     "kill_time": "29.6s",
      "vs_held": "under max"
     },
     {
      "miniboss": "King Doot",
      "world": "W2",
      "base_hp": 3000000,
-     "max_pickles": 586,
-     "effective_hp": "5410467061603135.00Q",
-     "kill_time": "27.4s",
+     "max_pickles": 587,
+     "effective_hp": "5951513767763449.00Q",
+     "kill_time": "29.2s",
      "vs_held": "under max"
     },
     {
      "miniboss": "Dilapidated Slush",
      "world": "W3",
      "base_hp": 12500000,
-     "max_pickles": 571,
-     "effective_hp": "5396761658006374.00Q",
-     "kill_time": "27.3s",
+     "max_pickles": 572,
+     "effective_hp": "5936437823807013.00Q",
+     "kill_time": "29.2s",
      "vs_held": "under max"
     },
     {
@@ -424,7 +437,7 @@
      "base_hp": 120000000,
      "max_pickles": 548,
      "effective_hp": "5785923840199495.00Q",
-     "kill_time": "29.3s",
+     "kill_time": "28.4s",
      "vs_held": "under max"
     },
     {
@@ -433,16 +446,16 @@
      "base_hp": 1000000000,
      "max_pickles": 526,
      "effective_hp": "5923145393103561.00Q",
-     "kill_time": "30.0s",
+     "kill_time": "29.1s",
      "vs_held": "under max"
     },
     {
      "miniboss": "Demented Spiritlord",
      "world": "W6",
      "base_hp": 25000000000000,
-     "max_pickles": 419,
-     "effective_hp": "5514105739605832.00Q",
-     "kill_time": "27.9s",
+     "max_pickles": 420,
+     "effective_hp": "6065516313566415.00Q",
+     "kill_time": "29.8s",
      "vs_held": "under max"
     }
    ]
@@ -454,9 +467,9 @@
    "map": 321,
    "map_name": "Trench Precipice",
    "pickles_held": 0,
-   "dps": 2.49693e+29,
+   "dps": 2.87363e+29,
    "dps_inputs": {
-    "effective_damage_per_attack": 2.49693e+28,
+    "effective_damage_per_attack": 2.87363e+28,
     "map_hit_chance_pct": 100,
     "action_wait_s": 0.1
    },
@@ -465,81 +478,81 @@
      "miniboss": "Glunko The Massive",
      "world": "W1",
      "base_hp": 10000,
-     "max_pickles": 649,
-     "effective_hp": "7308910901373185.00Q",
-     "kill_time": "29.3s",
+     "max_pickles": 650,
+     "effective_hp": "8039801991510504.00Q",
+     "kill_time": "28.0s",
      "vs_held": "under max"
     },
     {
      "miniboss": "Dr Defecaus",
      "world": "W2",
      "base_hp": 750000,
-     "max_pickles": 603,
-     "effective_hp": "6836761247701534.00Q",
-     "kill_time": "27.4s",
+     "max_pickles": 605,
+     "effective_hp": "8272481109718860.00Q",
+     "kill_time": "28.8s",
      "vs_held": "under max"
     },
     {
      "miniboss": "Baba Yaga",
      "world": "W2",
      "base_hp": 150000,
-     "max_pickles": 620,
-     "effective_hp": "6911241314419739.00Q",
-     "kill_time": "27.7s",
+     "max_pickles": 622,
+     "effective_hp": "8362601990447886.00Q",
+     "kill_time": "29.1s",
      "vs_held": "under max"
     },
     {
      "miniboss": "Biggie Hours",
      "world": "W2",
      "base_hp": 800000,
-     "max_pickles": 603,
-     "effective_hp": "7292545330881637.00Q",
-     "kill_time": "29.2s",
+     "max_pickles": 604,
+     "effective_hp": "8021799863969802.00Q",
+     "kill_time": "27.9s",
      "vs_held": "under max"
     },
     {
      "miniboss": "King Doot",
      "world": "W2",
      "base_hp": 3000000,
-     "max_pickles": 589,
-     "effective_hp": "7201331658993775.00Q",
-     "kill_time": "28.8s",
+     "max_pickles": 590,
+     "effective_hp": "7921464824893153.00Q",
+     "kill_time": "27.6s",
      "vs_held": "under max"
     },
     {
      "miniboss": "Dilapidated Slush",
      "world": "W3",
      "base_hp": 12500000,
-     "max_pickles": 574,
-     "effective_hp": "7183089766806487.00Q",
-     "kill_time": "28.8s",
+     "max_pickles": 575,
+     "effective_hp": "7901398743487136.00Q",
+     "kill_time": "27.5s",
      "vs_held": "under max"
     },
     {
      "miniboss": "Mutated Mush",
      "world": "W4",
      "base_hp": 120000000,
-     "max_pickles": 550,
-     "effective_hp": "7000967846641389.00Q",
-     "kill_time": "28.0s",
+     "max_pickles": 552,
+     "effective_hp": "8471171094436082.00Q",
+     "kill_time": "29.5s",
      "vs_held": "under max"
     },
     {
      "miniboss": "Domeo Magmus",
      "world": "W5",
      "base_hp": 1000000000,
-     "max_pickles": 528,
-     "effective_hp": "7167005925655311.00Q",
-     "kill_time": "28.7s",
+     "max_pickles": 529,
+     "effective_hp": "7883706518220842.00Q",
+     "kill_time": "27.4s",
      "vs_held": "under max"
     },
     {
      "miniboss": "Demented Spiritlord",
      "world": "W6",
      "base_hp": 25000000000000,
-     "max_pickles": 422,
-     "effective_hp": "7339274739415364.00Q",
-     "kill_time": "29.4s",
+     "max_pickles": 423,
+     "effective_hp": "8073202213356900.00Q",
+     "kill_time": "28.1s",
      "vs_held": "under max"
     }
    ]
@@ -548,12 +561,12 @@
    "idx": 5,
    "name": "Autistacular",
    "class": "WIND WALKER",
-   "map": 321,
-   "map_name": "Trench Precipice",
+   "map": 322,
+   "map_name": "The Glowing Underbelly",
    "pickles_held": 0,
-   "dps": 3.59034e+29,
+   "dps": 3.68973e+29,
    "dps_inputs": {
-    "effective_damage_per_attack": 3.59034e+28,
+    "effective_damage_per_attack": 3.68973e+28,
     "map_hit_chance_pct": 100,
     "action_wait_s": 0.1
    },
@@ -564,16 +577,16 @@
      "base_hp": 10000,
      "max_pickles": 653,
      "effective_hp": "10700976450700486.00Q",
-     "kill_time": "29.8s",
+     "kill_time": "29.0s",
      "vs_held": "under max"
     },
     {
      "miniboss": "Dr Defecaus",
      "world": "W2",
      "base_hp": 750000,
-     "max_pickles": 607,
-     "effective_hp": "10009702142759820.00Q",
-     "kill_time": "27.9s",
+     "max_pickles": 608,
+     "effective_hp": "11010672357035802.00Q",
+     "kill_time": "29.8s",
      "vs_held": "under max"
     },
     {
@@ -582,7 +595,7 @@
      "base_hp": 150000,
      "max_pickles": 624,
      "effective_hp": "10118748408441944.00Q",
-     "kill_time": "28.2s",
+     "kill_time": "27.4s",
      "vs_held": "under max"
     },
     {
@@ -591,7 +604,7 @@
      "base_hp": 800000,
      "max_pickles": 607,
      "effective_hp": "10677015618943808.00Q",
-     "kill_time": "29.7s",
+     "kill_time": "28.9s",
      "vs_held": "under max"
     },
     {
@@ -600,7 +613,7 @@
      "base_hp": 3000000,
      "max_pickles": 593,
      "effective_hp": "10543469681932788.00Q",
-     "kill_time": "29.4s",
+     "kill_time": "28.6s",
      "vs_held": "under max"
     },
     {
@@ -609,7 +622,7 @@
      "base_hp": 12500000,
      "max_pickles": 578,
      "effective_hp": "10516761727581382.00Q",
-     "kill_time": "29.3s",
+     "kill_time": "28.5s",
      "vs_held": "under max"
     },
     {
@@ -618,7 +631,7 @@
      "base_hp": 120000000,
      "max_pickles": 554,
      "effective_hp": "10250117024267662.00Q",
-     "kill_time": "28.5s",
+     "kill_time": "27.8s",
      "vs_held": "under max"
     },
     {
@@ -627,7 +640,7 @@
      "base_hp": 1000000000,
      "max_pickles": 532,
      "effective_hp": "10493213375751944.00Q",
-     "kill_time": "29.2s",
+     "kill_time": "28.4s",
      "vs_held": "under max"
     },
     {
@@ -636,7 +649,7 @@
      "base_hp": 25000000000000,
      "max_pickles": 426,
      "effective_hp": "10745432145978036.00Q",
-     "kill_time": "29.9s",
+     "kill_time": "29.1s",
      "vs_held": "under max"
     }
    ]
@@ -648,9 +661,9 @@
    "map": 309,
    "map_name": "Pinpoint Summit",
    "pickles_held": 0,
-   "dps": 1.05657e+27,
+   "dps": 1.088e+27,
    "dps_inputs": {
-    "effective_damage_per_attack": 1.05657e+26,
+    "effective_damage_per_attack": 1.088e+26,
     "map_hit_chance_pct": 100,
     "action_wait_s": 0.1
    },
@@ -659,9 +672,9 @@
      "miniboss": "Glunko The Massive",
      "world": "W1",
      "base_hp": 10000,
-     "max_pickles": 591,
-     "effective_hp": "29045371024608.23Q",
-     "kill_time": "27.5s",
+     "max_pickles": 592,
+     "effective_hp": "31949908127069.06Q",
+     "kill_time": "29.4s",
      "vs_held": "under max"
     },
     {
@@ -670,7 +683,7 @@
      "base_hp": 750000,
      "max_pickles": 546,
      "effective_hp": "29885970248964.33Q",
-     "kill_time": "28.3s",
+     "kill_time": "27.5s",
      "vs_held": "under max"
     },
     {
@@ -679,16 +692,16 @@
      "base_hp": 150000,
      "max_pickles": 563,
      "effective_hp": "30211549712314.68Q",
-     "kill_time": "28.6s",
+     "kill_time": "27.8s",
      "vs_held": "under max"
     },
     {
      "miniboss": "Biggie Hours",
      "world": "W2",
      "base_hp": 800000,
-     "max_pickles": 545,
-     "effective_hp": "28980334786874.50Q",
-     "kill_time": "27.4s",
+     "max_pickles": 546,
+     "effective_hp": "31878368265561.95Q",
+     "kill_time": "29.3s",
      "vs_held": "under max"
     },
     {
@@ -697,7 +710,7 @@
      "base_hp": 3000000,
      "max_pickles": 532,
      "effective_hp": "31479640127255.83Q",
-     "kill_time": "29.8s",
+     "kill_time": "28.9s",
      "vs_held": "under max"
     },
     {
@@ -706,7 +719,7 @@
      "base_hp": 12500000,
      "max_pickles": 517,
      "effective_hp": "31399898181114.68Q",
-     "kill_time": "29.7s",
+     "kill_time": "28.9s",
      "vs_held": "under max"
     },
     {
@@ -715,7 +728,7 @@
      "base_hp": 120000000,
      "max_pickles": 493,
      "effective_hp": "30603777022200.70Q",
-     "kill_time": "29.0s",
+     "kill_time": "28.1s",
      "vs_held": "under max"
     },
     {
@@ -724,16 +737,16 @@
      "base_hp": 1000000000,
      "max_pickles": 471,
      "effective_hp": "31329589861031.87Q",
-     "kill_time": "29.7s",
+     "kill_time": "28.8s",
      "vs_held": "under max"
     },
     {
      "miniboss": "Demented Spiritlord",
      "world": "W6",
      "base_hp": 25000000000000,
-     "max_pickles": 364,
-     "effective_hp": "29166035916213.42Q",
-     "kill_time": "27.6s",
+     "max_pickles": 365,
+     "effective_hp": "32082639507834.77Q",
+     "kill_time": "29.5s",
      "vs_held": "under max"
     }
    ]
@@ -745,9 +758,9 @@
    "map": 321,
    "map_name": "Trench Precipice",
    "pickles_held": 0,
-   "dps": 2.54441e+29,
+   "dps": 2.61838e+29,
    "dps_inputs": {
-    "effective_damage_per_attack": 2.54441e+28,
+    "effective_damage_per_attack": 2.61838e+28,
     "map_hit_chance_pct": 100,
     "action_wait_s": 0.1
    },
@@ -758,7 +771,7 @@
      "base_hp": 10000,
      "max_pickles": 649,
      "effective_hp": "7308910901373185.00Q",
-     "kill_time": "28.7s",
+     "kill_time": "27.9s",
      "vs_held": "under max"
     },
     {
@@ -767,7 +780,7 @@
      "base_hp": 750000,
      "max_pickles": 604,
      "effective_hp": "7520437372471689.00Q",
-     "kill_time": "29.6s",
+     "kill_time": "28.7s",
      "vs_held": "under max"
     },
     {
@@ -776,7 +789,7 @@
      "base_hp": 150000,
      "max_pickles": 621,
      "effective_hp": "7602365445861715.00Q",
-     "kill_time": "29.9s",
+     "kill_time": "29.0s",
      "vs_held": "under max"
     },
     {
@@ -785,7 +798,7 @@
      "base_hp": 800000,
      "max_pickles": 603,
      "effective_hp": "7292545330881637.00Q",
-     "kill_time": "28.7s",
+     "kill_time": "27.9s",
      "vs_held": "under max"
     },
     {
@@ -794,7 +807,7 @@
      "base_hp": 3000000,
      "max_pickles": 589,
      "effective_hp": "7201331658993775.00Q",
-     "kill_time": "28.3s",
+     "kill_time": "27.5s",
      "vs_held": "under max"
     },
     {
@@ -803,16 +816,16 @@
      "base_hp": 12500000,
      "max_pickles": 574,
      "effective_hp": "7183089766806487.00Q",
-     "kill_time": "28.2s",
+     "kill_time": "27.4s",
      "vs_held": "under max"
     },
     {
      "miniboss": "Mutated Mush",
      "world": "W4",
      "base_hp": 120000000,
-     "max_pickles": 550,
-     "effective_hp": "7000967846641389.00Q",
-     "kill_time": "27.5s",
+     "max_pickles": 551,
+     "effective_hp": "7701064631305529.00Q",
+     "kill_time": "29.4s",
      "vs_held": "under max"
     },
     {
@@ -821,7 +834,7 @@
      "base_hp": 1000000000,
      "max_pickles": 528,
      "effective_hp": "7167005925655311.00Q",
-     "kill_time": "28.2s",
+     "kill_time": "27.4s",
      "vs_held": "under max"
     },
     {
@@ -830,7 +843,7 @@
      "base_hp": 25000000000000,
      "max_pickles": 422,
      "effective_hp": "7339274739415364.00Q",
-     "kill_time": "28.8s",
+     "kill_time": "28.0s",
      "vs_held": "under max"
     }
    ]
@@ -842,9 +855,9 @@
    "map": 321,
    "map_name": "Trench Precipice",
    "pickles_held": 0,
-   "dps": 2.81448e+28,
+   "dps": 2.84214e+28,
    "dps_inputs": {
-    "effective_damage_per_attack": 2.81448e+27,
+    "effective_damage_per_attack": 2.84214e+27,
     "map_hit_chance_pct": 100,
     "action_wait_s": 0.1
    },
@@ -855,7 +868,7 @@
      "base_hp": 10000,
      "max_pickles": 626,
      "effective_hp": "816245704947650.13Q",
-     "kill_time": "29.0s",
+     "kill_time": "28.7s",
      "vs_held": "under max"
     },
     {
@@ -864,16 +877,16 @@
      "base_hp": 750000,
      "max_pickles": 581,
      "effective_hp": "839868591564649.25Q",
-     "kill_time": "29.8s",
+     "kill_time": "29.6s",
      "vs_held": "under max"
     },
     {
      "miniboss": "Baba Yaga",
      "world": "W2",
      "base_hp": 150000,
-     "max_pickles": 597,
-     "effective_hp": "771834698065890.13Q",
-     "kill_time": "27.4s",
+     "max_pickles": 598,
+     "effective_hp": "849018167872479.13Q",
+     "kill_time": "29.9s",
      "vs_held": "under max"
     },
     {
@@ -882,7 +895,7 @@
      "base_hp": 800000,
      "max_pickles": 580,
      "effective_hp": "814418028183902.25Q",
-     "kill_time": "28.9s",
+     "kill_time": "28.7s",
      "vs_held": "under max"
     },
     {
@@ -891,7 +904,7 @@
      "base_hp": 3000000,
      "max_pickles": 566,
      "effective_hp": "804231453341816.88Q",
-     "kill_time": "28.6s",
+     "kill_time": "28.3s",
      "vs_held": "under max"
     },
     {
@@ -900,7 +913,7 @@
      "base_hp": 12500000,
      "max_pickles": 551,
      "effective_hp": "802194232427659.25Q",
-     "kill_time": "28.5s",
+     "kill_time": "28.2s",
      "vs_held": "under max"
     },
     {
@@ -909,7 +922,7 @@
      "base_hp": 120000000,
      "max_pickles": 527,
      "effective_hp": "781855191889670.13Q",
-     "kill_time": "27.8s",
+     "kill_time": "27.5s",
      "vs_held": "under max"
     },
     {
@@ -918,7 +931,7 @@
      "base_hp": 1000000000,
      "max_pickles": 505,
      "effective_hp": "800398018677640.63Q",
-     "kill_time": "28.4s",
+     "kill_time": "28.2s",
      "vs_held": "under max"
     },
     {
@@ -927,7 +940,7 @@
      "base_hp": 25000000000000,
      "max_pickles": 399,
      "effective_hp": "819636682443763.63Q",
-     "kill_time": "29.1s",
+     "kill_time": "28.8s",
      "vs_held": "under max"
     }
    ]
@@ -939,9 +952,9 @@
    "map": 321,
    "map_name": "Trench Precipice",
    "pickles_held": 0,
-   "dps": 1.31247e+29,
+   "dps": 1.35028e+29,
    "dps_inputs": {
-    "effective_damage_per_attack": 1.31247e+28,
+    "effective_damage_per_attack": 1.35028e+28,
     "map_hit_chance_pct": 100,
     "action_wait_s": 0.1
    },
@@ -952,7 +965,7 @@
      "base_hp": 10000,
      "max_pickles": 642,
      "effective_hp": "3750626964464561.00Q",
-     "kill_time": "28.6s",
+     "kill_time": "27.8s",
      "vs_held": "under max"
     },
     {
@@ -961,7 +974,7 @@
      "base_hp": 750000,
      "max_pickles": 597,
      "effective_hp": "3859173490329450.50Q",
-     "kill_time": "29.4s",
+     "kill_time": "28.6s",
      "vs_held": "under max"
     },
     {
@@ -970,7 +983,7 @@
      "base_hp": 150000,
      "max_pickles": 614,
      "effective_hp": "3901215546300542.50Q",
-     "kill_time": "29.7s",
+     "kill_time": "28.9s",
      "vs_held": "under max"
     },
     {
@@ -979,7 +992,7 @@
      "base_hp": 800000,
      "max_pickles": 596,
      "effective_hp": "3742228839107345.50Q",
-     "kill_time": "28.5s",
+     "kill_time": "27.7s",
      "vs_held": "under max"
     },
     {
@@ -988,7 +1001,7 @@
      "base_hp": 3000000,
      "max_pickles": 582,
      "effective_hp": "3695421802884457.50Q",
-     "kill_time": "28.2s",
+     "kill_time": "27.4s",
      "vs_held": "under max"
     },
     {
@@ -997,25 +1010,25 @@
      "base_hp": 12500000,
      "max_pickles": 567,
      "effective_hp": "3686060827816660.50Q",
-     "kill_time": "28.1s",
+     "kill_time": "27.3s",
      "vs_held": "under max"
     },
     {
      "miniboss": "Mutated Mush",
      "world": "W4",
      "base_hp": 120000000,
-     "max_pickles": 543,
-     "effective_hp": "3592603485976176.00Q",
-     "kill_time": "27.4s",
+     "max_pickles": 544,
+     "effective_hp": "3951863834573794.50Q",
+     "kill_time": "29.3s",
      "vs_held": "under max"
     },
     {
      "miniboss": "Domeo Magmus",
      "world": "W5",
      "base_hp": 1000000000,
-     "max_pickles": 521,
-     "effective_hp": "3677807274157601.00Q",
-     "kill_time": "28.0s",
+     "max_pickles": 522,
+     "effective_hp": "4045588001573362.00Q",
+     "kill_time": "30.0s",
      "vs_held": "under max"
     },
     {
@@ -1024,7 +1037,7 @@
      "base_hp": 25000000000000,
      "max_pickles": 415,
      "effective_hp": "3766208414456546.00Q",
-     "kill_time": "28.7s",
+     "kill_time": "27.9s",
      "vs_held": "under max"
     }
    ]

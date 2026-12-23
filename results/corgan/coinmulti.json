@@ -1,11 +1,11 @@
 {
  "account": "zack",
- "snapshot": "20261222T1325",
- "save_utc": "2026-12-22T13:25:51.828000+00:00",
- "corgan_commit": "572304c599cbb36eb184f3de3973abb2432c6041",
+ "snapshot": "20261222T1356",
+ "save_utc": "2026-12-22T13:56:08.828000+00:00",
+ "corgan_commit": "63bc886a445ffb3d7ebad9fbc501597cfa1427b5",
  "corgan_fallback": false,
- "ran_utc": "2026-12-22T13:57:38.512Z",
- "seconds": 0.911,
+ "ran_utc": "2026-12-23T15:53:29.438Z",
+ "seconds": 0.896,
  "rule": "his page per character: current map, saved AFK target, overkill clamp 1..51",
  "missing_metadata": [],
  "characters": [
@@ -13,21 +13,21 @@
    "idx": 0,
    "name": "Autiszemo",
    "class": "DEATH BRINGER",
-   "map": 0,
-   "map_name": "Blunder Hills",
-   "afk_target": "Nothing",
-   "afk_target_name": "Nothing",
-   "monster_hp": 42,
-   "max_damage": 3.88045e+25,
-   "overkill_tier": 49,
-   "overkill_exponent": 2,
+   "map": 316,
+   "map_name": "Minefield",
+   "afk_target": "w7b2",
+   "afk_target_name": "Boomy Mine",
+   "monster_hp": 4e+23,
+   "max_damage": 4.11366e+25,
+   "overkill_tier": 2,
+   "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 16632300000000000000,
+   "coin_multi_x": 9678920000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 16632300000000000000,
+    "val": 9678920000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
@@ -55,42 +55,42 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1683.85,
+      "val": 1714.78,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 139809,
+        "val": 142796,
         "fmt": "raw",
-        "note": "STR 830850, bubble value 42.1"
+        "note": "STR 848594, bubble value 42.1"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 14856.8,
+        "val": 14919.7,
         "fmt": "raw",
-        "note": "WIS 236414, bubble value 15.7"
+        "note": "WIS 237288, bubble value 15.7"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 13619.2,
+        "val": 13662,
         "fmt": "raw",
-        "note": "AGI 238580, bubble value 14.3"
+        "note": "AGI 239488, bubble value 14.3"
        }
       ]
      },
      {
       "name": "Meals, Maneki Kat, Poppy, and Voting",
-      "val": 243.613,
+      "val": 244.598,
       "fmt": "x",
       "children": [
        {
         "name": "Artifact: Maneki Kat",
-        "val": 13272,
+        "val": 13344,
         "fmt": "raw"
        },
        {
         "name": "Meals: Monster Cash",
-        "val": 10044.3,
+        "val": 10070.8,
         "fmt": "raw"
        },
        {
@@ -101,8 +101,26 @@
       ]
      },
      {
+      "name": "Divinity and Crop Scientist",
+      "val": 141.389,
+      "fmt": "x",
+      "children": [
+       {
+        "name": "Crop Scientist: Cash",
+        "val": 12803.6,
+        "fmt": "raw",
+        "note": "294 crops"
+       },
+       {
+        "name": "Divinity Minor: Harriep",
+        "val": 1235.3,
+        "fmt": "raw"
+       }
+      ]
+     },
+     {
       "name": "Other Additive Sources",
-      "val": 144.072,
+      "val": 138.929,
       "fmt": "x",
       "children": [
        {
@@ -119,7 +137,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 1850.46,
+        "val": 1854.91,
         "fmt": "raw"
        },
        {
@@ -138,12 +156,6 @@
         "val": 688.5,
         "fmt": "raw",
         "note": "kill-count tier 9"
-       },
-       {
-        "name": "Talent: Coins For Charon",
-        "val": 582.517,
-        "fmt": "raw",
-        "note": "scales with overkill tier"
        },
        {
         "name": "Talent: American Tipper",
@@ -170,6 +182,24 @@
         "name": "Talent: Cash Money",
         "val": 46.6667,
         "fmt": "raw"
+       },
+       {
+        "name": "Guild: Coin Supercharger x map",
+        "val": 46.6667,
+        "fmt": "raw",
+        "children": [
+         {
+          "name": "Map Factor",
+          "val": 7,
+          "fmt": "x",
+          "note": "map=316"
+         },
+         {
+          "name": "Guild Base",
+          "val": 6.66667,
+          "fmt": "raw"
+         }
+        ]
        },
        {
         "name": "Card: Molti",
@@ -205,51 +235,21 @@
         "fmt": "raw"
        },
        {
+        "name": "Talent: Coins For Charon",
+        "val": 23.7762,
+        "fmt": "raw",
+        "note": "scales with overkill tier"
+       },
+       {
         "name": "Box Rewards: Monster Cash",
         "val": 23.4,
-        "fmt": "raw"
-       },
-       {
-        "name": "Guild: Coin Supercharger x map",
-        "val": 6.66667,
-        "fmt": "raw",
-        "children": [
-         {
-          "name": "Guild Base",
-          "val": 6.66667,
-          "fmt": "raw"
-         },
-         {
-          "name": "Map Factor",
-          "val": 1,
-          "fmt": "x",
-          "note": "map=0"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "name": "Divinity and Crop Scientist",
-      "val": 141.383,
-      "fmt": "x",
-      "children": [
-       {
-        "name": "Crop Scientist: Cash",
-        "val": 12803.6,
-        "fmt": "raw",
-        "note": "294 crops"
-       },
-       {
-        "name": "Divinity Minor: Harriep",
-        "val": 1234.67,
         "fmt": "raw"
        }
       ]
      },
      {
       "name": "Pet Arena, Friends, and Pecunia",
-      "val": 112.616,
+      "val": 66.4609,
       "fmt": "x",
       "children": [
        {
@@ -259,11 +259,6 @@
         "note": "Statue bonus 6349.5"
        },
        {
-        "name": "Friend Bonus: Monster Cash",
-        "val": 46.6208,
-        "fmt": "raw"
-       },
-       {
         "name": "Pet Arena: Cash II",
         "val": 1,
         "fmt": "raw"
@@ -271,6 +266,11 @@
        {
         "name": "Pet Arena: Cash I",
         "val": 0.5,
+        "fmt": "raw"
+       },
+       {
+        "name": "Friend Bonus: Monster Cash",
+        "val": 0.466208,
         "fmt": "raw"
        }
       ]
@@ -306,7 +306,7 @@
      },
      {
       "name": "Gambit: Coins from monsters",
-      "val": 1.63494,
+      "val": 1.635,
       "fmt": "x",
       "note": "63.5%"
      },
@@ -422,25 +422,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1683.85,
+     "value": 1714.78,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 139809,
+     "value": 142796,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 13619.2,
+     "value": 13662,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 14856.8,
+     "value": 14919.7,
      "format": "raw"
     },
     {
@@ -530,7 +530,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Gambit: Coins from monsters",
-     "value": 1.63494,
+     "value": 1.635,
      "format": "x"
     },
     {
@@ -560,19 +560,19 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting",
-     "value": 243.613,
+     "value": 244.598,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting > Meals: Monster Cash",
-     "value": 10044.3,
+     "value": 10070.8,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting > Artifact: Maneki Kat",
-     "value": 13272,
+     "value": 13344,
      "format": "raw"
     },
     {
@@ -584,13 +584,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Pet Arena, Friends, and Pecunia",
-     "value": 112.616,
+     "value": 66.4609,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Pet Arena, Friends, and Pecunia > Friend Bonus: Monster Cash",
-     "value": 46.6208,
+     "value": 0.466208,
      "format": "raw"
     },
     {
@@ -674,13 +674,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Divinity and Crop Scientist",
-     "value": 141.383,
+     "value": 141.389,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Divinity and Crop Scientist > Divinity Minor: Harriep",
-     "value": 1234.67,
+     "value": 1235.3,
      "format": "raw"
     },
     {
@@ -692,7 +692,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 144.072,
+     "value": 138.929,
      "format": "x"
     },
     {
@@ -734,7 +734,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Guild: Coin Supercharger x map",
-     "value": 6.66667,
+     "value": 46.6667,
      "format": "raw"
     },
     {
@@ -746,13 +746,13 @@
     {
      "depth": 2,
      "path": "Coin Multiplier > Other Additive Sources > Guild: Coin Supercharger x map > Map Factor",
-     "value": 1,
+     "value": 7,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Talent: Coins For Charon",
-     "value": 582.517,
+     "value": 23.7762,
      "format": "raw"
     },
     {
@@ -764,7 +764,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 1850.46,
+     "value": 1854.91,
      "format": "raw"
     },
     {
@@ -833,21 +833,21 @@
    "idx": 1,
    "name": "Autistocat",
    "class": "ARCANE CULTIST",
-   "map": 309,
-   "map_name": "Pinpoint Summit",
-   "afk_target": "w7a9",
-   "afk_target_name": "Demonblub",
-   "monster_hp": 5e+23,
-   "max_damage": 1.99576e+25,
+   "map": 316,
+   "map_name": "Minefield",
+   "afk_target": "w7b2",
+   "afk_target_name": "Boomy Mine",
+   "monster_hp": 4e+23,
+   "max_damage": 2.05495e+25,
    "overkill_tier": 2,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 16335600000000000000,
+   "coin_multi_x": 9733020000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 16335600000000000000,
+    "val": 9733020000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
@@ -875,42 +875,42 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1747.08,
+      "val": 1756.02,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 145186,
+        "val": 145979,
         "fmt": "raw",
-        "note": "WIS 823531, bubble value 44.1"
+        "note": "WIS 828006, bubble value 44.1"
        },
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 15589.3,
+        "val": 15646.2,
         "fmt": "raw",
-        "note": "STR 274117, bubble value 14.2"
+        "note": "STR 275044, bubble value 14.2"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 13833.3,
+        "val": 13876.1,
         "fmt": "raw",
-        "note": "AGI 242286, bubble value 14.3"
+        "note": "AGI 243200, bubble value 14.3"
        }
       ]
      },
      {
       "name": "Meals, Maneki Kat, Poppy, and Voting",
-      "val": 243.613,
+      "val": 244.598,
       "fmt": "x",
       "children": [
        {
         "name": "Artifact: Maneki Kat",
-        "val": 13272,
+        "val": 13344,
         "fmt": "raw"
        },
        {
         "name": "Meals: Monster Cash",
-        "val": 10044.3,
+        "val": 10070.8,
         "fmt": "raw"
        },
        {
@@ -922,7 +922,7 @@
      },
      {
       "name": "Divinity and Crop Scientist",
-      "val": 141.383,
+      "val": 141.389,
       "fmt": "x",
       "children": [
        {
@@ -933,14 +933,14 @@
        },
        {
         "name": "Divinity Minor: Harriep",
-        "val": 1234.67,
+        "val": 1235.3,
         "fmt": "raw"
        }
       ]
      },
      {
       "name": "Other Additive Sources",
-      "val": 136.381,
+      "val": 136.425,
       "fmt": "x",
       "children": [
        {
@@ -957,7 +957,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 1824.28,
+        "val": 1828.73,
         "fmt": "raw"
        },
        {
@@ -1012,7 +1012,7 @@
           "name": "Map Factor",
           "val": 7,
           "fmt": "x",
-          "note": "map=309"
+          "note": "map=316"
          },
          {
           "name": "Guild Base",
@@ -1069,7 +1069,7 @@
      },
      {
       "name": "Pet Arena, Friends, and Pecunia",
-      "val": 112.616,
+      "val": 66.4609,
       "fmt": "x",
       "children": [
        {
@@ -1079,11 +1079,6 @@
         "note": "Statue bonus 6349.5"
        },
        {
-        "name": "Friend Bonus: Monster Cash",
-        "val": 46.6208,
-        "fmt": "raw"
-       },
-       {
         "name": "Pet Arena: Cash II",
         "val": 1,
         "fmt": "raw"
@@ -1091,6 +1086,11 @@
        {
         "name": "Pet Arena: Cash I",
         "val": 0.5,
+        "fmt": "raw"
+       },
+       {
+        "name": "Friend Bonus: Monster Cash",
+        "val": 0.466208,
         "fmt": "raw"
        }
       ]
@@ -1126,7 +1126,7 @@
      },
      {
       "name": "Gambit: Coins from monsters",
-      "val": 1.63494,
+      "val": 1.635,
       "fmt": "x",
       "note": "63.5%"
      },
@@ -1242,25 +1242,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1747.08,
+     "value": 1756.02,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 15589.3,
+     "value": 15646.2,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 13833.3,
+     "value": 13876.1,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 145186,
+     "value": 145979,
      "format": "raw"
     },
     {
@@ -1350,7 +1350,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Gambit: Coins from monsters",
-     "value": 1.63494,
+     "value": 1.635,
      "format": "x"
     },
     {
@@ -1380,19 +1380,19 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting",
-     "value": 243.613,
+     "value": 244.598,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting > Meals: Monster Cash",
-     "value": 10044.3,
+     "value": 10070.8,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting > Artifact: Maneki Kat",
-     "value": 13272,
+     "value": 13344,
      "format": "raw"
     },
     {
@@ -1404,13 +1404,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Pet Arena, Friends, and Pecunia",
-     "value": 112.616,
+     "value": 66.4609,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Pet Arena, Friends, and Pecunia > Friend Bonus: Monster Cash",
-     "value": 46.6208,
+     "value": 0.466208,
      "format": "raw"
     },
     {
@@ -1494,13 +1494,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Divinity and Crop Scientist",
-     "value": 141.383,
+     "value": 141.389,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Divinity and Crop Scientist > Divinity Minor: Harriep",
-     "value": 1234.67,
+     "value": 1235.3,
      "format": "raw"
     },
     {
@@ -1512,7 +1512,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 136.381,
+     "value": 136.425,
      "format": "x"
     },
     {
@@ -1584,7 +1584,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 1824.28,
+     "value": 1828.73,
      "format": "raw"
     },
     {
@@ -1653,21 +1653,21 @@
    "idx": 2,
    "name": "Autisticles",
    "class": "SIEGE BREAKER",
-   "map": 308,
-   "map_name": "Puffpuff Overpass",
-   "afk_target": "w7a8",
-   "afk_target_name": "Pufferblob",
-   "monster_hp": 2e+22,
-   "max_damage": 1.63473e+25,
-   "overkill_tier": 4,
+   "map": 315,
+   "map_name": "Deep End of the Koipond",
+   "afk_target": "w7b1",
+   "afk_target_name": "Trench Fish",
+   "monster_hp": 5e+21,
+   "max_damage": 1.68004e+25,
+   "overkill_tier": 5,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 17336900000000000000,
+   "coin_multi_x": 10346900000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 17336900000000000000,
+    "val": 10346900000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
@@ -1695,42 +1695,42 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1833.92,
+      "val": 1844.81,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 153658,
+        "val": 154657,
         "fmt": "raw",
-        "note": "AGI 960904, bubble value 40.0"
+        "note": "AGI 967172, bubble value 40.0"
        },
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 15390.1,
+        "val": 15432.8,
         "fmt": "raw",
-        "note": "STR 270538, bubble value 14.2"
+        "note": "STR 271451, bubble value 14.2"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 14243.7,
+        "val": 14290.9,
         "fmt": "raw",
-        "note": "WIS 226598, bubble value 15.7"
+        "note": "WIS 227447, bubble value 15.7"
        }
       ]
      },
      {
       "name": "Meals, Maneki Kat, Poppy, and Voting",
-      "val": 243.613,
+      "val": 244.598,
       "fmt": "x",
       "children": [
        {
         "name": "Artifact: Maneki Kat",
-        "val": 13272,
+        "val": 13344,
         "fmt": "raw"
        },
        {
         "name": "Meals: Monster Cash",
-        "val": 10044.3,
+        "val": 10070.8,
         "fmt": "raw"
        },
        {
@@ -1742,7 +1742,7 @@
      },
      {
       "name": "Divinity and Crop Scientist",
-      "val": 141.383,
+      "val": 141.389,
       "fmt": "x",
       "children": [
        {
@@ -1753,14 +1753,14 @@
        },
        {
         "name": "Divinity Minor: Harriep",
-        "val": 1234.67,
+        "val": 1235.3,
         "fmt": "raw"
        }
       ]
      },
      {
       "name": "Other Additive Sources",
-      "val": 137.999,
+      "val": 138.163,
       "fmt": "x",
       "children": [
        {
@@ -1777,7 +1777,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 1815.24,
+        "val": 1819.69,
         "fmt": "raw"
        },
        {
@@ -1820,7 +1820,7 @@
        },
        {
         "name": "Talent: Coins For Charon",
-        "val": 47.5524,
+        "val": 59.4406,
         "fmt": "raw",
         "note": "scales with overkill tier"
        },
@@ -1838,7 +1838,7 @@
           "name": "Map Factor",
           "val": 7,
           "fmt": "x",
-          "note": "map=308"
+          "note": "map=315"
          },
          {
           "name": "Guild Base",
@@ -1889,7 +1889,7 @@
      },
      {
       "name": "Pet Arena, Friends, and Pecunia",
-      "val": 112.616,
+      "val": 66.4609,
       "fmt": "x",
       "children": [
        {
@@ -1899,11 +1899,6 @@
         "note": "Statue bonus 6349.5"
        },
        {
-        "name": "Friend Bonus: Monster Cash",
-        "val": 46.6208,
-        "fmt": "raw"
-       },
-       {
         "name": "Pet Arena: Cash II",
         "val": 1,
         "fmt": "raw"
@@ -1911,6 +1906,11 @@
        {
         "name": "Pet Arena: Cash I",
         "val": 0.5,
+        "fmt": "raw"
+       },
+       {
+        "name": "Friend Bonus: Monster Cash",
+        "val": 0.466208,
         "fmt": "raw"
        }
       ]
@@ -1946,7 +1946,7 @@
      },
      {
       "name": "Gambit: Coins from monsters",
-      "val": 1.63494,
+      "val": 1.635,
       "fmt": "x",
       "note": "63.5%"
      },
@@ -2062,25 +2062,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1833.92,
+     "value": 1844.81,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 15390.1,
+     "value": 15432.8,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 153658,
+     "value": 154657,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 14243.7,
+     "value": 14290.9,
      "format": "raw"
     },
     {
@@ -2170,7 +2170,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Gambit: Coins from monsters",
-     "value": 1.63494,
+     "value": 1.635,
      "format": "x"
     },
     {
@@ -2200,19 +2200,19 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting",
-     "value": 243.613,
+     "value": 244.598,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting > Meals: Monster Cash",
-     "value": 10044.3,
+     "value": 10070.8,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting > Artifact: Maneki Kat",
-     "value": 13272,
+     "value": 13344,
      "format": "raw"
     },
     {
@@ -2224,13 +2224,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Pet Arena, Friends, and Pecunia",
-     "value": 112.616,
+     "value": 66.4609,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Pet Arena, Friends, and Pecunia > Friend Bonus: Monster Cash",
-     "value": 46.6208,
+     "value": 0.466208,
      "format": "raw"
     },
     {
@@ -2314,13 +2314,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Divinity and Crop Scientist",
-     "value": 141.383,
+     "value": 141.389,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Divinity and Crop Scientist > Divinity Minor: Harriep",
-     "value": 1234.67,
+     "value": 1235.3,
      "format": "raw"
     },
     {
@@ -2332,7 +2332,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 137.999,
+     "value": 138.163,
      "format": "x"
     },
     {
@@ -2392,7 +2392,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Talent: Coins For Charon",
-     "value": 47.5524,
+     "value": 59.4406,
      "format": "raw"
     },
     {
@@ -2404,7 +2404,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 1815.24,
+     "value": 1819.69,
      "format": "raw"
     },
     {
@@ -2478,16 +2478,16 @@
    "afk_target": "w7b4",
    "afk_target_name": "Eggroll",
    "monster_hp": 4e+26,
-   "max_damage": 1.03758e+25,
+   "max_damage": 1.06875e+25,
    "overkill_tier": 1,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 139662000000000000000,
+   "coin_multi_x": 83204000000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 139662000000000000000,
+    "val": 83204000000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
@@ -2515,42 +2515,42 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 2050.32,
+      "val": 2059.93,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 174940,
+        "val": 175782,
         "fmt": "raw",
-        "note": "STR 1039653, bubble value 42.1"
+        "note": "STR 1044557, bubble value 42.1"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 15501.4,
+        "val": 15564.3,
         "fmt": "raw",
-        "note": "WIS 246592, bubble value 15.7"
+        "note": "WIS 247507, bubble value 15.7"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 14490,
+        "val": 14547.1,
         "fmt": "raw",
-        "note": "AGI 253885, bubble value 14.3"
+        "note": "AGI 254844, bubble value 14.3"
        }
       ]
      },
      {
       "name": "Meals, Maneki Kat, Poppy, and Voting",
-      "val": 243.613,
+      "val": 244.598,
       "fmt": "x",
       "children": [
        {
         "name": "Artifact: Maneki Kat",
-        "val": 13272,
+        "val": 13344,
         "fmt": "raw"
        },
        {
         "name": "Meals: Monster Cash",
-        "val": 10044.3,
+        "val": 10070.8,
         "fmt": "raw"
        },
        {
@@ -2562,7 +2562,7 @@
      },
      {
       "name": "Other Additive Sources",
-      "val": 163.416,
+      "val": 163.52,
       "fmt": "x",
       "children": [
        {
@@ -2573,7 +2573,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 4352.96,
+        "val": 4363.43,
         "fmt": "raw"
        },
        {
@@ -2691,7 +2691,7 @@
      },
      {
       "name": "Divinity and Crop Scientist",
-      "val": 141.383,
+      "val": 141.389,
       "fmt": "x",
       "children": [
        {
@@ -2702,14 +2702,14 @@
        },
        {
         "name": "Divinity Minor: Harriep",
-        "val": 1234.67,
+        "val": 1235.3,
         "fmt": "raw"
        }
       ]
      },
      {
       "name": "Pet Arena, Friends, and Pecunia",
-      "val": 112.616,
+      "val": 66.4609,
       "fmt": "x",
       "children": [
        {
@@ -2719,11 +2719,6 @@
         "note": "Statue bonus 6349.5"
        },
        {
-        "name": "Friend Bonus: Monster Cash",
-        "val": 46.6208,
-        "fmt": "raw"
-       },
-       {
         "name": "Pet Arena: Cash II",
         "val": 1,
         "fmt": "raw"
@@ -2731,6 +2726,11 @@
        {
         "name": "Pet Arena: Cash I",
         "val": 0.5,
+        "fmt": "raw"
+       },
+       {
+        "name": "Friend Bonus: Monster Cash",
+        "val": 0.466208,
         "fmt": "raw"
        }
       ]
@@ -2778,7 +2778,7 @@
      },
      {
       "name": "Gambit: Coins from monsters",
-      "val": 1.63494,
+      "val": 1.635,
       "fmt": "x",
       "note": "63.5%"
      },
@@ -2889,25 +2889,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 2050.32,
+     "value": 2059.93,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 174940,
+     "value": 175782,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 14490,
+     "value": 14547.1,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 15501.4,
+     "value": 15564.3,
      "format": "raw"
     },
     {
@@ -3003,7 +3003,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Gambit: Coins from monsters",
-     "value": 1.63494,
+     "value": 1.635,
      "format": "x"
     },
     {
@@ -3033,19 +3033,19 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting",
-     "value": 243.613,
+     "value": 244.598,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting > Meals: Monster Cash",
-     "value": 10044.3,
+     "value": 10070.8,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting > Artifact: Maneki Kat",
-     "value": 13272,
+     "value": 13344,
      "format": "raw"
     },
     {
@@ -3057,13 +3057,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Pet Arena, Friends, and Pecunia",
-     "value": 112.616,
+     "value": 66.4609,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Pet Arena, Friends, and Pecunia > Friend Bonus: Monster Cash",
-     "value": 46.6208,
+     "value": 0.466208,
      "format": "raw"
     },
     {
@@ -3147,13 +3147,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Divinity and Crop Scientist",
-     "value": 141.383,
+     "value": 141.389,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Divinity and Crop Scientist > Divinity Minor: Harriep",
-     "value": 1234.67,
+     "value": 1235.3,
      "format": "raw"
     },
     {
@@ -3165,7 +3165,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 163.416,
+     "value": 163.52,
      "format": "x"
     },
     {
@@ -3237,7 +3237,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 4352.96,
+     "value": 4363.43,
      "format": "raw"
     },
     {
@@ -3310,17 +3310,17 @@
    "map_name": "Trench Precipice",
    "afk_target": "w7b7",
    "afk_target_name": "Mantaray",
-   "monster_hp": 1e+31,
-   "max_damage": 3.88245e+25,
+   "monster_hp": 5e+29,
+   "max_damage": 4.11002e+25,
    "overkill_tier": 1,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 16351700000000000000,
+   "coin_multi_x": 9874640000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 16351700000000000000,
+    "val": 9874640000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
@@ -3348,42 +3348,42 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1778.11,
+      "val": 1804.07,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 149329,
+        "val": 151797,
         "fmt": "raw",
-        "note": "WIS 847217, bubble value 44.1"
+        "note": "WIS 861015, bubble value 44.1"
        },
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 15205.2,
+        "val": 15262.1,
         "fmt": "raw",
-        "note": "STR 267298, bubble value 14.2"
+        "note": "STR 268460, bubble value 14.2"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 13176.6,
+        "val": 13248,
         "fmt": "raw",
-        "note": "AGI 230982, bubble value 14.3"
+        "note": "AGI 232114, bubble value 14.3"
        }
       ]
      },
      {
       "name": "Meals, Maneki Kat, Poppy, and Voting",
-      "val": 243.613,
+      "val": 244.598,
       "fmt": "x",
       "children": [
        {
         "name": "Artifact: Maneki Kat",
-        "val": 13272,
+        "val": 13344,
         "fmt": "raw"
        },
        {
         "name": "Meals: Monster Cash",
-        "val": 10044.3,
+        "val": 10070.8,
         "fmt": "raw"
        },
        {
@@ -3395,7 +3395,7 @@
      },
      {
       "name": "Divinity and Crop Scientist",
-      "val": 141.383,
+      "val": 141.389,
       "fmt": "x",
       "children": [
        {
@@ -3406,14 +3406,14 @@
        },
        {
         "name": "Divinity Minor: Harriep",
-        "val": 1234.67,
+        "val": 1235.3,
         "fmt": "raw"
        }
       ]
      },
      {
       "name": "Other Additive Sources",
-      "val": 134.243,
+      "val": 134.288,
       "fmt": "x",
       "children": [
        {
@@ -3430,7 +3430,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 1815.24,
+        "val": 1819.72,
         "fmt": "raw"
        },
        {
@@ -3525,7 +3525,7 @@
      },
      {
       "name": "Pet Arena, Friends, and Pecunia",
-      "val": 112.616,
+      "val": 66.4609,
       "fmt": "x",
       "children": [
        {
@@ -3535,11 +3535,6 @@
         "note": "Statue bonus 6349.5"
        },
        {
-        "name": "Friend Bonus: Monster Cash",
-        "val": 46.6208,
-        "fmt": "raw"
-       },
-       {
         "name": "Pet Arena: Cash II",
         "val": 1,
         "fmt": "raw"
@@ -3547,6 +3542,11 @@
        {
         "name": "Pet Arena: Cash I",
         "val": 0.5,
+        "fmt": "raw"
+       },
+       {
+        "name": "Friend Bonus: Monster Cash",
+        "val": 0.466208,
         "fmt": "raw"
        }
       ]
@@ -3564,12 +3564,12 @@
      },
      {
       "name": "Talent: Dustwalker and Cooking Level",
-      "val": 3.00072,
+      "val": 3.01291,
       "fmt": "x",
       "children": [
        {
         "name": "Talent: Dustwalker",
-        "val": 17.3524,
+        "val": 17.4582,
         "fmt": "raw"
        },
        {
@@ -3582,7 +3582,7 @@
      },
      {
       "name": "Gambit: Coins from monsters",
-      "val": 1.63494,
+      "val": 1.635,
       "fmt": "x",
       "note": "63.5%"
      },
@@ -3698,25 +3698,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1778.11,
+     "value": 1804.07,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 15205.2,
+     "value": 15262.1,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 13176.6,
+     "value": 13248,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 149329,
+     "value": 151797,
      "format": "raw"
     },
     {
@@ -3806,7 +3806,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Gambit: Coins from monsters",
-     "value": 1.63494,
+     "value": 1.635,
      "format": "x"
     },
     {
@@ -3818,13 +3818,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Talent: Dustwalker and Cooking Level",
-     "value": 3.00072,
+     "value": 3.01291,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Talent: Dustwalker and Cooking Level > Talent: Dustwalker",
-     "value": 17.3524,
+     "value": 17.4582,
      "format": "raw"
     },
     {
@@ -3836,19 +3836,19 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting",
-     "value": 243.613,
+     "value": 244.598,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting > Meals: Monster Cash",
-     "value": 10044.3,
+     "value": 10070.8,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting > Artifact: Maneki Kat",
-     "value": 13272,
+     "value": 13344,
      "format": "raw"
     },
     {
@@ -3860,13 +3860,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Pet Arena, Friends, and Pecunia",
-     "value": 112.616,
+     "value": 66.4609,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Pet Arena, Friends, and Pecunia > Friend Bonus: Monster Cash",
-     "value": 46.6208,
+     "value": 0.466208,
      "format": "raw"
     },
     {
@@ -3950,13 +3950,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Divinity and Crop Scientist",
-     "value": 141.383,
+     "value": 141.389,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Divinity and Crop Scientist > Divinity Minor: Harriep",
-     "value": 1234.67,
+     "value": 1235.3,
      "format": "raw"
     },
     {
@@ -3968,7 +3968,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 134.243,
+     "value": 134.288,
      "format": "x"
     },
     {
@@ -4022,7 +4022,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 1815.24,
+     "value": 1819.72,
      "format": "raw"
     },
     {
@@ -4091,21 +4091,21 @@
    "idx": 5,
    "name": "Autistacular",
    "class": "WIND WALKER",
-   "map": 321,
-   "map_name": "Trench Precipice",
-   "afk_target": "w7b7",
-   "afk_target_name": "Mantaray",
+   "map": 322,
+   "map_name": "The Glowing Underbelly",
+   "afk_target": "w7b8",
+   "afk_target_name": "Glowfish",
    "monster_hp": 1e+31,
-   "max_damage": 9.7479e+24,
+   "max_damage": 1.00177e+25,
    "overkill_tier": 1,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 13260000000000000000,
+   "coin_multi_x": 7901210000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 13260000000000000000,
+    "val": 7901210000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
@@ -4133,42 +4133,42 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1402.79,
+      "val": 1410.09,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 113194,
+        "val": 113834,
         "fmt": "raw",
-        "note": "AGI 707952, bubble value 40.0"
+        "note": "AGI 711897, bubble value 40.0"
        },
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 13967.7,
+        "val": 14010.4,
         "fmt": "raw",
-        "note": "STR 245560, bubble value 14.2"
+        "note": "STR 246369, bubble value 14.2"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 13017.4,
+        "val": 13064.6,
         "fmt": "raw",
-        "note": "WIS 207203, bubble value 15.7"
+        "note": "WIS 207958, bubble value 15.7"
        }
       ]
      },
      {
       "name": "Meals, Maneki Kat, Poppy, and Voting",
-      "val": 243.613,
+      "val": 244.598,
       "fmt": "x",
       "children": [
        {
         "name": "Artifact: Maneki Kat",
-        "val": 13272,
+        "val": 13344,
         "fmt": "raw"
        },
        {
         "name": "Meals: Monster Cash",
-        "val": 10044.3,
+        "val": 10070.8,
         "fmt": "raw"
        },
        {
@@ -4180,7 +4180,7 @@
      },
      {
       "name": "Divinity and Crop Scientist",
-      "val": 141.383,
+      "val": 141.389,
       "fmt": "x",
       "children": [
        {
@@ -4191,14 +4191,14 @@
        },
        {
         "name": "Divinity Minor: Harriep",
-        "val": 1234.67,
+        "val": 1235.3,
         "fmt": "raw"
        }
       ]
      },
      {
       "name": "Other Additive Sources",
-      "val": 137.874,
+      "val": 137.918,
       "fmt": "x",
       "children": [
        {
@@ -4215,7 +4215,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 1815.25,
+        "val": 1819.7,
         "fmt": "raw"
        },
        {
@@ -4270,7 +4270,7 @@
           "name": "Map Factor",
           "val": 7,
           "fmt": "x",
-          "note": "map=321"
+          "note": "map=322"
          },
          {
           "name": "Guild Base",
@@ -4327,7 +4327,7 @@
      },
      {
       "name": "Pet Arena, Friends, and Pecunia",
-      "val": 112.616,
+      "val": 66.4609,
       "fmt": "x",
       "children": [
        {
@@ -4337,11 +4337,6 @@
         "note": "Statue bonus 6349.5"
        },
        {
-        "name": "Friend Bonus: Monster Cash",
-        "val": 46.6208,
-        "fmt": "raw"
-       },
-       {
         "name": "Pet Arena: Cash II",
         "val": 1,
         "fmt": "raw"
@@ -4349,6 +4344,11 @@
        {
         "name": "Pet Arena: Cash I",
         "val": 0.5,
+        "fmt": "raw"
+       },
+       {
+        "name": "Friend Bonus: Monster Cash",
+        "val": 0.466208,
         "fmt": "raw"
        }
       ]
@@ -4384,7 +4384,7 @@
      },
      {
       "name": "Gambit: Coins from monsters",
-      "val": 1.63494,
+      "val": 1.635,
       "fmt": "x",
       "note": "63.5%"
      },
@@ -4500,25 +4500,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1402.79,
+     "value": 1410.09,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 13967.7,
+     "value": 14010.4,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 113194,
+     "value": 113834,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 13017.4,
+     "value": 13064.6,
      "format": "raw"
     },
     {
@@ -4608,7 +4608,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Gambit: Coins from monsters",
-     "value": 1.63494,
+     "value": 1.635,
      "format": "x"
     },
     {
@@ -4638,19 +4638,19 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting",
-     "value": 243.613,
+     "value": 244.598,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting > Meals: Monster Cash",
-     "value": 10044.3,
+     "value": 10070.8,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting > Artifact: Maneki Kat",
-     "value": 13272,
+     "value": 13344,
      "format": "raw"
     },
     {
@@ -4662,13 +4662,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Pet Arena, Friends, and Pecunia",
-     "value": 112.616,
+     "value": 66.4609,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Pet Arena, Friends, and Pecunia > Friend Bonus: Monster Cash",
-     "value": 46.6208,
+     "value": 0.466208,
      "format": "raw"
     },
     {
@@ -4752,13 +4752,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Divinity and Crop Scientist",
-     "value": 141.383,
+     "value": 141.389,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Divinity and Crop Scientist > Divinity Minor: Harriep",
-     "value": 1234.67,
+     "value": 1235.3,
      "format": "raw"
     },
     {
@@ -4770,7 +4770,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 137.874,
+     "value": 137.918,
      "format": "x"
     },
     {
@@ -4842,7 +4842,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 1815.25,
+     "value": 1819.7,
      "format": "raw"
     },
     {
@@ -4916,16 +4916,16 @@
    "afk_target": "w7a9",
    "afk_target_name": "Demonblub",
    "monster_hp": 5e+23,
-   "max_damage": 5.33291e+23,
+   "max_damage": 5.49155e+23,
    "overkill_tier": 1,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 4089230000000000000,
+   "coin_multi_x": 2433860000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 4089230000000000000,
+    "val": 2433860000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
@@ -4953,42 +4953,42 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 435.733,
+      "val": 437.502,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 15674.6,
+        "val": 15731.5,
         "fmt": "raw",
-        "note": "STR 275603, bubble value 14.2"
+        "note": "STR 276539, bubble value 14.2"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 14322.3,
+        "val": 14385.2,
         "fmt": "raw",
-        "note": "WIS 227893, bubble value 15.7"
+        "note": "WIS 228756, bubble value 15.7"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 13476.4,
+        "val": 13533.5,
         "fmt": "raw",
-        "note": "AGI 236200, bubble value 14.3"
+        "note": "AGI 237110, bubble value 14.3"
        }
       ]
      },
      {
       "name": "Meals, Maneki Kat, Poppy, and Voting",
-      "val": 243.613,
+      "val": 244.598,
       "fmt": "x",
       "children": [
        {
         "name": "Artifact: Maneki Kat",
-        "val": 13272,
+        "val": 13344,
         "fmt": "raw"
        },
        {
         "name": "Meals: Monster Cash",
-        "val": 10044.3,
+        "val": 10070.8,
         "fmt": "raw"
        },
        {
@@ -5000,7 +5000,7 @@
      },
      {
       "name": "Divinity and Crop Scientist",
-      "val": 141.383,
+      "val": 141.389,
       "fmt": "x",
       "children": [
        {
@@ -5011,14 +5011,14 @@
        },
        {
         "name": "Divinity Minor: Harriep",
-        "val": 1234.67,
+        "val": 1235.3,
         "fmt": "raw"
        }
       ]
      },
      {
       "name": "Other Additive Sources",
-      "val": 138.625,
+      "val": 138.669,
       "fmt": "x",
       "children": [
        {
@@ -5035,7 +5035,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 1815.17,
+        "val": 1819.62,
         "fmt": "raw"
        },
        {
@@ -5152,7 +5152,7 @@
      },
      {
       "name": "Pet Arena, Friends, and Pecunia",
-      "val": 112.616,
+      "val": 66.4609,
       "fmt": "x",
       "children": [
        {
@@ -5162,11 +5162,6 @@
         "note": "Statue bonus 6349.5"
        },
        {
-        "name": "Friend Bonus: Monster Cash",
-        "val": 46.6208,
-        "fmt": "raw"
-       },
-       {
         "name": "Pet Arena: Cash II",
         "val": 1,
         "fmt": "raw"
@@ -5174,6 +5169,11 @@
        {
         "name": "Pet Arena: Cash I",
         "val": 0.5,
+        "fmt": "raw"
+       },
+       {
+        "name": "Friend Bonus: Monster Cash",
+        "val": 0.466208,
         "fmt": "raw"
        }
       ]
@@ -5209,7 +5209,7 @@
      },
      {
       "name": "Gambit: Coins from monsters",
-      "val": 1.63494,
+      "val": 1.635,
       "fmt": "x",
       "note": "63.5%"
      },
@@ -5325,25 +5325,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 435.733,
+     "value": 437.502,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 15674.6,
+     "value": 15731.5,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 13476.4,
+     "value": 13533.5,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 14322.3,
+     "value": 14385.2,
      "format": "raw"
     },
     {
@@ -5433,7 +5433,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Gambit: Coins from monsters",
-     "value": 1.63494,
+     "value": 1.635,
      "format": "x"
     },
     {
@@ -5463,19 +5463,19 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting",
-     "value": 243.613,
+     "value": 244.598,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting > Meals: Monster Cash",
-     "value": 10044.3,
+     "value": 10070.8,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting > Artifact: Maneki Kat",
-     "value": 13272,
+     "value": 13344,
      "format": "raw"
     },
     {
@@ -5487,13 +5487,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Pet Arena, Friends, and Pecunia",
-     "value": 112.616,
+     "value": 66.4609,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Pet Arena, Friends, and Pecunia > Friend Bonus: Monster Cash",
-     "value": 46.6208,
+     "value": 0.466208,
      "format": "raw"
     },
     {
@@ -5577,13 +5577,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Divinity and Crop Scientist",
-     "value": 141.383,
+     "value": 141.389,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Divinity and Crop Scientist > Divinity Minor: Harriep",
-     "value": 1234.67,
+     "value": 1235.3,
      "format": "raw"
     },
     {
@@ -5595,7 +5595,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 138.625,
+     "value": 138.669,
      "format": "x"
     },
     {
@@ -5673,7 +5673,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 1815.17,
+     "value": 1819.62,
      "format": "raw"
     },
     {
@@ -5746,17 +5746,17 @@
    "map_name": "Trench Precipice",
    "afk_target": "w7b7",
    "afk_target_name": "Mantaray",
-   "monster_hp": 1e+31,
-   "max_damage": 9.43597e+24,
+   "monster_hp": 5e+29,
+   "max_damage": 9.71029e+24,
    "overkill_tier": 1,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 14895100000000000000,
+   "coin_multi_x": 8870990000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 14895100000000000000,
+    "val": 8870990000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
@@ -5784,42 +5784,42 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1567.1,
+      "val": 1574.45,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 129375,
+        "val": 130006,
         "fmt": "raw",
-        "note": "STR 768790, bubble value 42.1"
+        "note": "STR 772611, bubble value 42.1"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 14086.5,
+        "val": 14133.6,
         "fmt": "raw",
-        "note": "WIS 224027, bubble value 15.7"
+        "note": "WIS 224878, bubble value 15.7"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 13148.1,
+        "val": 13205.2,
         "fmt": "raw",
-        "note": "AGI 230452, bubble value 14.3"
+        "note": "AGI 231344, bubble value 14.3"
        }
       ]
      },
      {
       "name": "Meals, Maneki Kat, Poppy, and Voting",
-      "val": 243.613,
+      "val": 244.598,
       "fmt": "x",
       "children": [
        {
         "name": "Artifact: Maneki Kat",
-        "val": 13272,
+        "val": 13344,
         "fmt": "raw"
        },
        {
         "name": "Meals: Monster Cash",
-        "val": 10044.3,
+        "val": 10070.8,
         "fmt": "raw"
        },
        {
@@ -5831,7 +5831,7 @@
      },
      {
       "name": "Divinity and Crop Scientist",
-      "val": 141.383,
+      "val": 141.389,
       "fmt": "x",
       "children": [
        {
@@ -5842,14 +5842,14 @@
        },
        {
         "name": "Divinity Minor: Harriep",
-        "val": 1234.67,
+        "val": 1235.3,
         "fmt": "raw"
        }
       ]
      },
      {
       "name": "Other Additive Sources",
-      "val": 138.637,
+      "val": 138.681,
       "fmt": "x",
       "children": [
        {
@@ -5866,7 +5866,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 1850.54,
+        "val": 1854.99,
         "fmt": "raw"
        },
        {
@@ -5978,7 +5978,7 @@
      },
      {
       "name": "Pet Arena, Friends, and Pecunia",
-      "val": 112.616,
+      "val": 66.4609,
       "fmt": "x",
       "children": [
        {
@@ -5988,11 +5988,6 @@
         "note": "Statue bonus 6349.5"
        },
        {
-        "name": "Friend Bonus: Monster Cash",
-        "val": 46.6208,
-        "fmt": "raw"
-       },
-       {
         "name": "Pet Arena: Cash II",
         "val": 1,
         "fmt": "raw"
@@ -6000,6 +5995,11 @@
        {
         "name": "Pet Arena: Cash I",
         "val": 0.5,
+        "fmt": "raw"
+       },
+       {
+        "name": "Friend Bonus: Monster Cash",
+        "val": 0.466208,
         "fmt": "raw"
        }
       ]
@@ -6035,7 +6035,7 @@
      },
      {
       "name": "Gambit: Coins from monsters",
-      "val": 1.63494,
+      "val": 1.635,
       "fmt": "x",
       "note": "63.5%"
      },
@@ -6151,25 +6151,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1567.1,
+     "value": 1574.45,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 129375,
+     "value": 130006,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 13148.1,
+     "value": 13205.2,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 14086.5,
+     "value": 14133.6,
      "format": "raw"
     },
     {
@@ -6259,7 +6259,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Gambit: Coins from monsters",
-     "value": 1.63494,
+     "value": 1.635,
      "format": "x"
     },
     {
@@ -6289,19 +6289,19 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting",
-     "value": 243.613,
+     "value": 244.598,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting > Meals: Monster Cash",
-     "value": 10044.3,
+     "value": 10070.8,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting > Artifact: Maneki Kat",
-     "value": 13272,
+     "value": 13344,
      "format": "raw"
     },
     {
@@ -6313,13 +6313,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Pet Arena, Friends, and Pecunia",
-     "value": 112.616,
+     "value": 66.4609,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Pet Arena, Friends, and Pecunia > Friend Bonus: Monster Cash",
-     "value": 46.6208,
+     "value": 0.466208,
      "format": "raw"
     },
     {
@@ -6403,13 +6403,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Divinity and Crop Scientist",
-     "value": 141.383,
+     "value": 141.389,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Divinity and Crop Scientist > Divinity Minor: Harriep",
-     "value": 1234.67,
+     "value": 1235.3,
      "format": "raw"
     },
     {
@@ -6421,7 +6421,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 138.637,
+     "value": 138.681,
      "format": "x"
     },
     {
@@ -6493,7 +6493,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 1850.54,
+     "value": 1854.99,
      "format": "raw"
     },
     {
@@ -6566,17 +6566,17 @@
    "map_name": "Trench Precipice",
    "afk_target": "w7b7",
    "afk_target_name": "Mantaray",
-   "monster_hp": 1e+31,
-   "max_damage": 8.30531e+24,
+   "monster_hp": 5e+29,
+   "max_damage": 8.38874e+24,
    "overkill_tier": 1,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 14893200000000000000,
+   "coin_multi_x": 8779150000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 14893200000000000000,
+    "val": 8779150000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
@@ -6604,42 +6604,42 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1569.67,
+      "val": 1565.98,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 128613,
+        "val": 128173,
         "fmt": "raw",
-        "note": "WIS 729645, bubble value 44.1"
+        "note": "WIS 727040, bubble value 44.1"
        },
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 15105.7,
+        "val": 15148.3,
         "fmt": "raw",
-        "note": "STR 265624, bubble value 14.2"
+        "note": "STR 266330, bubble value 14.2"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 13148.1,
+        "val": 13176.6,
         "fmt": "raw",
-        "note": "AGI 230277, bubble value 14.3"
+        "note": "AGI 230971, bubble value 14.3"
        }
       ]
      },
      {
       "name": "Meals, Maneki Kat, Poppy, and Voting",
-      "val": 243.613,
+      "val": 244.598,
       "fmt": "x",
       "children": [
        {
         "name": "Artifact: Maneki Kat",
-        "val": 13272,
+        "val": 13344,
         "fmt": "raw"
        },
        {
         "name": "Meals: Monster Cash",
-        "val": 10044.3,
+        "val": 10070.8,
         "fmt": "raw"
        },
        {
@@ -6651,7 +6651,7 @@
      },
      {
       "name": "Divinity and Crop Scientist",
-      "val": 141.383,
+      "val": 141.389,
       "fmt": "x",
       "children": [
        {
@@ -6662,14 +6662,14 @@
        },
        {
         "name": "Divinity Minor: Harriep",
-        "val": 1234.67,
+        "val": 1235.3,
         "fmt": "raw"
        }
       ]
      },
      {
       "name": "Other Additive Sources",
-      "val": 137.944,
+      "val": 137.988,
       "fmt": "x",
       "children": [
        {
@@ -6686,7 +6686,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 1815.27,
+        "val": 1819.7,
         "fmt": "raw"
        },
        {
@@ -6798,7 +6798,7 @@
      },
      {
       "name": "Pet Arena, Friends, and Pecunia",
-      "val": 112.616,
+      "val": 66.4609,
       "fmt": "x",
       "children": [
        {
@@ -6808,11 +6808,6 @@
         "note": "Statue bonus 6349.5"
        },
        {
-        "name": "Friend Bonus: Monster Cash",
-        "val": 46.6208,
-        "fmt": "raw"
-       },
-       {
         "name": "Pet Arena: Cash II",
         "val": 1,
         "fmt": "raw"
@@ -6820,6 +6815,11 @@
        {
         "name": "Pet Arena: Cash I",
         "val": 0.5,
+        "fmt": "raw"
+       },
+       {
+        "name": "Friend Bonus: Monster Cash",
+        "val": 0.466208,
         "fmt": "raw"
        }
       ]
@@ -6837,12 +6837,12 @@
      },
      {
       "name": "Talent: Dustwalker and Cooking Level",
-      "val": 3.01291,
+      "val": 3.00317,
       "fmt": "x",
       "children": [
        {
         "name": "Talent: Dustwalker",
-        "val": 17.4582,
+        "val": 17.3737,
         "fmt": "raw"
        },
        {
@@ -6855,7 +6855,7 @@
      },
      {
       "name": "Gambit: Coins from monsters",
-      "val": 1.63494,
+      "val": 1.635,
       "fmt": "x",
       "note": "63.5%"
      },
@@ -6971,25 +6971,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1569.67,
+     "value": 1565.98,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 15105.7,
+     "value": 15148.3,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 13148.1,
+     "value": 13176.6,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 128613,
+     "value": 128173,
      "format": "raw"
     },
     {
@@ -7079,7 +7079,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Gambit: Coins from monsters",
-     "value": 1.63494,
+     "value": 1.635,
      "format": "x"
     },
     {
@@ -7091,13 +7091,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Talent: Dustwalker and Cooking Level",
-     "value": 3.01291,
+     "value": 3.00317,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Talent: Dustwalker and Cooking Level > Talent: Dustwalker",
-     "value": 17.4582,
+     "value": 17.3737,
      "format": "raw"
     },
     {
@@ -7109,19 +7109,19 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting",
-     "value": 243.613,
+     "value": 244.598,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting > Meals: Monster Cash",
-     "value": 10044.3,
+     "value": 10070.8,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting > Artifact: Maneki Kat",
-     "value": 13272,
+     "value": 13344,
      "format": "raw"
     },
     {
@@ -7133,13 +7133,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Pet Arena, Friends, and Pecunia",
-     "value": 112.616,
+     "value": 66.4609,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Pet Arena, Friends, and Pecunia > Friend Bonus: Monster Cash",
-     "value": 46.6208,
+     "value": 0.466208,
      "format": "raw"
     },
     {
@@ -7223,13 +7223,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Divinity and Crop Scientist",
-     "value": 141.383,
+     "value": 141.389,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Divinity and Crop Scientist > Divinity Minor: Harriep",
-     "value": 1234.67,
+     "value": 1235.3,
      "format": "raw"
     },
     {
@@ -7241,7 +7241,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 137.944,
+     "value": 137.988,
      "format": "x"
     },
     {
@@ -7313,7 +7313,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 1815.27,
+     "value": 1819.7,
      "format": "raw"
     },
     {
@@ -7386,17 +7386,17 @@
    "map_name": "Trench Precipice",
    "afk_target": "w7b7",
    "afk_target_name": "Mantaray",
-   "monster_hp": 1e+31,
-   "max_damage": 6.90903e+24,
+   "monster_hp": 5e+29,
+   "max_damage": 7.10809e+24,
    "overkill_tier": 1,
    "overkill_exponent": 5,
    "overkill_partial": false,
-   "coin_multi_x": 15939100000000000000,
+   "coin_multi_x": 9495580000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 15939100000000000000,
+    "val": 9495580000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
@@ -7424,42 +7424,42 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 1671.79,
+      "val": 1680.14,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 139683,
+        "val": 140398,
         "fmt": "raw",
-        "note": "STR 830230, bubble value 42.1"
+        "note": "STR 834492, bubble value 42.1"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 14290.9,
+        "val": 14353.7,
         "fmt": "raw",
-        "note": "WIS 227412, bubble value 15.7"
+        "note": "WIS 228263, bubble value 15.7"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 13105.2,
+        "val": 13162.3,
         "fmt": "raw",
-        "note": "AGI 229710, bubble value 14.3"
+        "note": "AGI 230595, bubble value 14.3"
        }
       ]
      },
      {
       "name": "Meals, Maneki Kat, Poppy, and Voting",
-      "val": 243.613,
+      "val": 244.598,
       "fmt": "x",
       "children": [
        {
         "name": "Artifact: Maneki Kat",
-        "val": 13272,
+        "val": 13344,
         "fmt": "raw"
        },
        {
         "name": "Meals: Monster Cash",
-        "val": 10044.3,
+        "val": 10070.8,
         "fmt": "raw"
        },
        {
@@ -7471,7 +7471,7 @@
      },
      {
       "name": "Divinity and Crop Scientist",
-      "val": 141.383,
+      "val": 141.389,
       "fmt": "x",
       "children": [
        {
@@ -7482,14 +7482,14 @@
        },
        {
         "name": "Divinity Minor: Harriep",
-        "val": 1234.67,
+        "val": 1235.3,
         "fmt": "raw"
        }
       ]
      },
      {
       "name": "Other Additive Sources",
-      "val": 138.95,
+      "val": 138.994,
       "fmt": "x",
       "children": [
        {
@@ -7506,7 +7506,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 1850.99,
+        "val": 1855.44,
         "fmt": "raw"
        },
        {
@@ -7618,7 +7618,7 @@
      },
      {
       "name": "Pet Arena, Friends, and Pecunia",
-      "val": 112.616,
+      "val": 66.4609,
       "fmt": "x",
       "children": [
        {
@@ -7628,11 +7628,6 @@
         "note": "Statue bonus 6349.5"
        },
        {
-        "name": "Friend Bonus: Monster Cash",
-        "val": 46.6208,
-        "fmt": "raw"
-       },
-       {
         "name": "Pet Arena: Cash II",
         "val": 1,
         "fmt": "raw"
@@ -7640,6 +7635,11 @@
        {
         "name": "Pet Arena: Cash I",
         "val": 0.5,
+        "fmt": "raw"
+       },
+       {
+        "name": "Friend Bonus: Monster Cash",
+        "val": 0.466208,
         "fmt": "raw"
        }
       ]
@@ -7675,7 +7675,7 @@
      },
      {
       "name": "Gambit: Coins from monsters",
-      "val": 1.63494,
+      "val": 1.635,
       "fmt": "x",
       "note": "63.5%"
      },
@@ -7791,25 +7791,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 1671.79,
+     "value": 1680.14,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 139683,
+     "value": 140398,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 13105.2,
+     "value": 13162.3,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 14290.9,
+     "value": 14353.7,
      "format": "raw"
     },
     {
@@ -7899,7 +7899,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Gambit: Coins from monsters",
-     "value": 1.63494,
+     "value": 1.635,
      "format": "x"
     },
     {
@@ -7929,19 +7929,19 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting",
-     "value": 243.613,
+     "value": 244.598,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting > Meals: Monster Cash",
-     "value": 10044.3,
+     "value": 10070.8,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting > Artifact: Maneki Kat",
-     "value": 13272,
+     "value": 13344,
      "format": "raw"
     },
     {
@@ -7953,13 +7953,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Pet Arena, Friends, and Pecunia",
-     "value": 112.616,
+     "value": 66.4609,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Pet Arena, Friends, and Pecunia > Friend Bonus: Monster Cash",
-     "value": 46.6208,
+     "value": 0.466208,
      "format": "raw"
     },
     {
@@ -8043,13 +8043,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Divinity and Crop Scientist",
-     "value": 141.383,
+     "value": 141.389,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Divinity and Crop Scientist > Divinity Minor: Harriep",
-     "value": 1234.67,
+     "value": 1235.3,
      "format": "raw"
     },
     {
@@ -8061,7 +8061,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 138.95,
+     "value": 138.994,
      "format": "x"
     },
     {
@@ -8133,7 +8133,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 1850.99,
+     "value": 1855.44,
      "format": "raw"
     },
     {
@@ -8207,16 +8207,16 @@
    "afk_target": "Nothing",
    "afk_target_name": "Nothing",
    "monster_hp": 42,
-   "max_damage": 2.9764e+23,
+   "max_damage": 3.05234e+23,
    "overkill_tier": 49,
    "overkill_exponent": 2,
    "overkill_partial": false,
-   "coin_multi_x": 3973820000000000000,
+   "coin_multi_x": 2363060000000000000,
    "partial": false,
    "partial_reasons": [],
    "tree": {
     "name": "Coin Multiplier",
-    "val": 3973820000000000000,
+    "val": 2363060000000000000,
     "children": [
      {
       "name": "Mainframe and Vault Progress",
@@ -8244,42 +8244,42 @@
      },
      {
       "name": "Cash Bubbles from Main Stats",
-      "val": 278.243,
+      "val": 279.127,
       "fmt": "x",
       "children": [
        {
         "name": "Bubble: Penny Of Strength",
-        "val": 10170,
+        "val": 10198.4,
         "fmt": "raw",
-        "note": "STR 178757, bubble value 14.2"
+        "note": "STR 179286, bubble value 14.2"
        },
        {
         "name": "Bubble: Nickel Of Wisdom",
-        "val": 9259.97,
+        "val": 9291.42,
         "fmt": "raw",
-        "note": "WIS 147469, bubble value 15.7"
+        "note": "WIS 147959, bubble value 15.7"
        },
        {
         "name": "Bubble: Dollar Of Agility",
-        "val": 8294.28,
+        "val": 8322.83,
         "fmt": "raw",
-        "note": "AGI 145356, bubble value 14.3"
+        "note": "AGI 145868, bubble value 14.3"
        }
       ]
      },
      {
       "name": "Meals, Maneki Kat, Poppy, and Voting",
-      "val": 243.613,
+      "val": 244.598,
       "fmt": "x",
       "children": [
        {
         "name": "Artifact: Maneki Kat",
-        "val": 13272,
+        "val": 13344,
         "fmt": "raw"
        },
        {
         "name": "Meals: Monster Cash",
-        "val": 10044.3,
+        "val": 10070.8,
         "fmt": "raw"
        },
        {
@@ -8291,7 +8291,7 @@
      },
      {
       "name": "Other Additive Sources",
-      "val": 144.401,
+      "val": 144.446,
       "fmt": "x",
       "children": [
        {
@@ -8308,7 +8308,7 @@
        },
        {
         "name": "Golden Food: Monster Cash",
-        "val": 1822.68,
+        "val": 1827.13,
         "fmt": "raw"
        },
        {
@@ -8420,7 +8420,7 @@
      },
      {
       "name": "Divinity and Crop Scientist",
-      "val": 141.383,
+      "val": 141.389,
       "fmt": "x",
       "children": [
        {
@@ -8431,14 +8431,14 @@
        },
        {
         "name": "Divinity Minor: Harriep",
-        "val": 1234.67,
+        "val": 1235.3,
         "fmt": "raw"
        }
       ]
      },
      {
       "name": "Pet Arena, Friends, and Pecunia",
-      "val": 112.616,
+      "val": 66.4609,
       "fmt": "x",
       "children": [
        {
@@ -8448,11 +8448,6 @@
         "note": "Statue bonus 6349.5"
        },
        {
-        "name": "Friend Bonus: Monster Cash",
-        "val": 46.6208,
-        "fmt": "raw"
-       },
-       {
         "name": "Pet Arena: Cash II",
         "val": 1,
         "fmt": "raw"
@@ -8460,6 +8455,11 @@
        {
         "name": "Pet Arena: Cash I",
         "val": 0.5,
+        "fmt": "raw"
+       },
+       {
+        "name": "Friend Bonus: Monster Cash",
+        "val": 0.466208,
         "fmt": "raw"
        }
       ]
@@ -8495,7 +8495,7 @@
      },
      {
       "name": "Gambit: Coins from monsters",
-      "val": 1.63494,
+      "val": 1.635,
       "fmt": "x",
       "note": "63.5%"
      },
@@ -8611,25 +8611,25 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats",
-     "value": 278.243,
+     "value": 279.127,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Penny Of Strength",
-     "value": 10170,
+     "value": 10198.4,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Dollar Of Agility",
-     "value": 8294.28,
+     "value": 8322.83,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Cash Bubbles from Main Stats > Bubble: Nickel Of Wisdom",
-     "value": 9259.97,
+     "value": 9291.42,
      "format": "raw"
     },
     {
@@ -8719,7 +8719,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Gambit: Coins from monsters",
-     "value": 1.63494,
+     "value": 1.635,
      "format": "x"
     },
     {
@@ -8749,19 +8749,19 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting",
-     "value": 243.613,
+     "value": 244.598,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting > Meals: Monster Cash",
-     "value": 10044.3,
+     "value": 10070.8,
      "format": "raw"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Meals, Maneki Kat, Poppy, and Voting > Artifact: Maneki Kat",
-     "value": 13272,
+     "value": 13344,
      "format": "raw"
     },
     {
@@ -8773,13 +8773,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Pet Arena, Friends, and Pecunia",
-     "value": 112.616,
+     "value": 66.4609,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Pet Arena, Friends, and Pecunia > Friend Bonus: Monster Cash",
-     "value": 46.6208,
+     "value": 0.466208,
      "format": "raw"
     },
     {
@@ -8863,13 +8863,13 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Divinity and Crop Scientist",
-     "value": 141.383,
+     "value": 141.389,
      "format": "x"
     },
     {
      "depth": 1,
      "path": "Coin Multiplier > Divinity and Crop Scientist > Divinity Minor: Harriep",
-     "value": 1234.67,
+     "value": 1235.3,
      "format": "raw"
     },
     {
@@ -8881,7 +8881,7 @@
     {
      "depth": 0,
      "path": "Coin Multiplier > Other Additive Sources",
-     "value": 144.401,
+     "value": 144.446,
      "format": "x"
     },
     {
@@ -8953,7 +8953,7 @@
     {
      "depth": 1,
      "path": "Coin Multiplier > Other Additive Sources > Golden Food: Monster Cash",
-     "value": 1822.68,
+     "value": 1827.13,
      "format": "raw"
     },
     {
