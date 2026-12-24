@@ -301,6 +301,11 @@
    "upgraded": false
   },
   {
+   "name": "Boomy Mine",
+   "effect": "20x total Spelunking POW, and 2x Minehead Currency Gain!",
+   "upgraded": false
+  },
+  {
    "name": "Mantaray",
    "effect": "All bonuses from The Button in W7 are 1.50x bigger",
    "upgraded": false
@@ -418,7 +423,6 @@
   "Coralcave Crab",
   "Coralcave Guardian",
   "Trench Fish",
-  "Boomy Mine",
   "Pirate Underling",
   "Eggroll",
   "Kelpfish",
@@ -485,6 +489,7 @@
   "Giftmas Hedgehog Pack",
   "Giftmas Panda Pack",
   "Santa's Little Helper Pack",
+  "Heavy Armor Pack",
   "Crystal Glunko Pack",
   "Armadillo Pack",
   "Dig Dug Pack",
@@ -499,7 +504,6 @@
   "Valenslime Day Pack",
   "The Robot Pack",
   "Glimbo Pack",
-  "Heavy Armor Pack",
   "Vanillie Pack",
   "Potluck Pack",
   "Eggroll Pack",
@@ -1408,7 +1412,7 @@
   },
   {
    "name": "Midusian Appetite",
-   "lv": 0,
+   "lv": 3,
    "max": 3,
    "effect": "+{% total Golden Food bonus. This bonus is additive, not a multiplier."
   },
@@ -1744,112 +1748,112 @@
  "family_bonuses": [
   {
    "class": "Journeyman",
-   "level": 1036,
+   "level": 1039,
    "value": null
   },
   {
    "class": "Maestro",
-   "level": 1036,
-   "value": 5.457994579945799
+   "level": 1039,
+   "value": 5.45945945945946
   },
   {
    "class": "Voidwalker",
-   "level": 1036,
+   "level": 1039,
    "value": null
   },
   {
    "class": "Warrior",
-   "level": 1103,
+   "level": 1109,
    "value": null
   },
   {
    "class": "Barbarian",
-   "level": 1083,
+   "level": 1109,
    "value": null
   },
   {
    "class": "Squire",
-   "level": 1103,
+   "level": 1109,
    "value": null
   },
   {
    "class": "Blood Berserker",
-   "level": 1083,
+   "level": 1109,
    "value": null
   },
   {
    "class": "Death Bringer",
-   "level": 1083,
+   "level": 1109,
    "value": null
   },
   {
    "class": "Divine Knight",
-   "level": 1103,
+   "level": 1109,
    "value": null
   },
   {
    "class": "Royal Guardian",
-   "level": 1103,
-   "value": 5.490417136414882
+   "level": 1109,
+   "value": 5.50561797752809
   },
   {
    "class": "Archer",
-   "level": 1112,
+   "level": 1118,
    "value": null
   },
   {
    "class": "Bowman",
-   "level": 1062,
+   "level": 1063,
    "value": null
   },
   {
    "class": "Hunter",
-   "level": 1112,
+   "level": 1118,
    "value": null
   },
   {
    "class": "Siege Breaker",
-   "level": 1062,
+   "level": 1063,
    "value": null
   },
   {
    "class": "Wind Walker",
-   "level": 1112,
+   "level": 1118,
    "value": null
   },
   {
    "class": "Beast Master",
-   "level": 1112,
+   "level": 1118,
    "value": null
   },
   {
    "class": "Mage",
-   "level": 1055,
+   "level": 1074,
    "value": null
   },
   {
    "class": "Wizard",
-   "level": 1055,
-   "value": 172
+   "level": 1074,
+   "value": 175
   },
   {
    "class": "Shaman",
-   "level": 1045,
-   "value": 1.36415770609319
+   "level": 1047,
+   "value": 1.364221824686941
   },
   {
    "class": "Elemental Sorcerer",
-   "level": 1055,
-   "value": 14.760479041916168
+   "level": 1074,
+   "value": 14.833948339483396
   },
   {
    "class": "Bubonic Conjuror",
-   "level": 1045,
+   "level": 1047,
    "value": null
   },
   {
    "class": "Arcane Cultist",
-   "level": 1045,
+   "level": 1047,
    "value": null
   }
  ],
@@ -1857,15 +1861,15 @@
   {
    "name": "Archlord of the Pirates",
    "type": "Drop Rate and Class EXP",
-   "kills": 25349,
-   "value": 19.806753248860243,
+   "kills": 25352,
+   "value": 21.067797373916353,
    "how": "Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day"
   },
   {
    "name": "King of the Remembered",
    "type": "Printer Output",
-   "kills": 3876155,
-   "value": 24.288187101207807,
+   "kills": 3878497,
+   "value": 24.289154162419347,
    "how": "Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from"
   },
   {
@@ -2001,7 +2005,6 @@
    "Tome Elite Nametag",
    "Tome Pro Nametag",
    "Tome Master Nametag",
-   "Reliquarium Nametag",
    "Sweet Chocolate Nametag",
    "Pot of Gold Nametag",
    "Emerald Nametag",

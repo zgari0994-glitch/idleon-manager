@@ -1,6 +1,6 @@
 {
- "snapshot": "20261222T1356",
- "upgrades_snapshot": "20261222T1325",
+ "snapshot": "20261224T0244",
+ "upgrades_snapshot": "20261222T1356",
  "rule": "T267b/T267c: biggest measured push that takes real time (charge, beat a boss); quick buys = to-dos; get-item rows never; my read on cross-stat compare",
  "pick": {
   "system": "sigils",
@@ -15,8 +15,8 @@
   "hours": 75.8743,
   "kind": "timed",
   "also": [
-   "+1.942% credited-kills-per-hour on Topher",
-   "+1.942% class-exp-per-hour on Topher"
+   "+1.718% credited-kills-per-hour on Tacular",
+   "+1.718% class-exp-per-hour on Tacular"
   ]
  },
  "top": [
@@ -33,8 +33,8 @@
    "hours": 75.8743,
    "kind": "timed",
    "also": [
-    "+1.942% credited-kills-per-hour on Topher",
-    "+1.942% class-exp-per-hour on Topher"
+    "+1.718% credited-kills-per-hour on Tacular",
+    "+1.718% class-exp-per-hour on Tacular"
    ]
   },
   {
@@ -42,18 +42,18 @@
    "action": "EMOJI VEGGIE (#14) to 1",
    "lever": "charge in Alchemy sigils (~41.57 one-character hours; nobody charging now)",
    "doable_now": true,
-   "gain_pct": 1.656,
+   "gain_pct": 1.704,
    "stat": "class-exp-per-hour",
-   "char": "Matic",
+   "char": "Bish",
    "source": "upgrade engine",
    "needs": null,
    "hours": 41.5738,
    "kind": "timed",
    "also": [
-    "+1.374% skill-efficiency on Totle",
-    "+1.335% credited-kills-per-hour on Matic",
-    "+1.179% damage on Totle",
-    "+0.052% drop-rate on Naut"
+    "+1.385% credited-kills-per-hour on Bish",
+    "+1.371% skill-efficiency on Totle",
+    "+0.955% damage on Totle",
+    "+0.051% drop-rate on Naut"
    ]
   },
   {
@@ -61,31 +61,13 @@
    "action": "GOOD FORTUNE (#3) to 1",
    "lever": "charge in Alchemy sigils (~0.33 one-character hours; nobody charging now)",
    "doable_now": true,
-   "gain_pct": 0.528,
+   "gain_pct": 0.369,
    "stat": "damage",
    "char": "Totle",
    "source": "upgrade engine",
    "needs": null,
    "hours": 0.328711,
    "kind": "timed"
-  },
-  {
-   "system": "sigils",
-   "action": "BIG MUSCLE (#0) to 1",
-   "lever": "charge in Alchemy sigils (~0.13 one-character hours; nobody charging now)",
-   "doable_now": true,
-   "gain_pct": 0.5,
-   "stat": "credited-kills-per-hour",
-   "char": "Matic",
-   "source": "upgrade engine",
-   "needs": null,
-   "hours": 0.12533,
-   "kind": "timed",
-   "also": [
-    "+0.5% class-exp-per-hour on Matic",
-    "+0.3% skill-efficiency on Naut",
-    "+0.18% damage on Matic"
-   ]
   },
   {
    "system": "sigils",
@@ -105,17 +87,37 @@
   },
   {
    "system": "sigils",
+   "action": "BIG MUSCLE (#0) to 1",
+   "lever": "charge in Alchemy sigils (~0.13 one-character hours; nobody charging now)",
+   "doable_now": true,
+   "gain_pct": 0.3,
+   "stat": "skill-efficiency",
+   "char": "Naut",
+   "source": "upgrade engine",
+   "needs": null,
+   "hours": 0.12533,
+   "kind": "timed",
+   "also": [
+    "+0.195% credited-kills-per-hour on Topher",
+    "+0.195% class-exp-per-hour on Topher",
+    "+0.18% damage on Topher"
+   ]
+  },
+  {
+   "system": "sigils",
    "action": "ODD LITEARTURE (#2) to 1",
    "lever": "charge in Alchemy sigils (~0.25 one-character hours; nobody charging now)",
    "doable_now": true,
-   "gain_pct": 0.209,
-   "stat": "damage",
+   "gain_pct": 0.224,
+   "stat": "credited-kills-per-hour",
    "char": "Naut",
    "source": "upgrade engine",
    "needs": null,
    "hours": 0.254163,
    "kind": "timed",
    "also": [
+    "+0.224% class-exp-per-hour on Naut",
+    "+0.204% damage on Naut",
     "+0.055% skill-efficiency on Tastic"
    ]
   },
@@ -152,7 +154,7 @@
    "action": "Midusian Appetite to 1",
    "lever": "buy now",
    "doable_now": true,
-   "gain_pct": 12.287,
+   "gain_pct": 9.063,
    "stat": "class-exp-per-hour",
    "char": "Bish",
    "source": "upgrade engine",
@@ -160,21 +162,21 @@
    "hours": null,
    "kind": "quick",
    "also": [
-    "+10.362% credited-kills-per-hour on Bish",
-    "+7.702% skill-efficiency on Totle",
-    "+5.646% damage on Totle",
-    "+0.287% drop-rate on Naut",
-    "+5.523% coin-multi on Tastic",
+    "+7.685% skill-efficiency on Totle",
+    "+7.194% credited-kills-per-hour on Bish",
+    "+5.304% damage on Bish",
+    "+0.286% drop-rate on Naut",
+    "+1.77% monster-exp on Ticles",
+    "+5.524% coin-multi on Tastic",
     "+0.012% crit-chance on Totle",
     "+0.004% crit-damage on Tachio",
-    "+9.995% max-hp on Tastic",
-    "+9.997% accuracy on Naut",
-    "+5.554% defence on Totle",
-    "+1.994% skill-exp on Tacular",
-    "+2.552% skill-afk on Zemo",
-    "+1.772% monster-exp on Ticles",
-    "+1.953% fighting-afk on Tastic",
-    "+8.333% raw-combat-kills-per-hour on Bish"
+    "+2.403% fighting-afk on Zemo",
+    "+9.975% max-hp on Tastic",
+    "+9.982% accuracy on Naut",
+    "+5.541% defence on Totle",
+    "+1.992% skill-exp on Tacular",
+    "+2.548% skill-afk on Zemo",
+    "+5.226% raw-combat-kills-per-hour on Bish"
    ]
   },
   {
@@ -190,19 +192,19 @@
    "hours": null,
    "kind": "quick",
    "also": [
-    "+1.008% class-exp-per-hour on Topher",
-    "+0.971% credited-kills-per-hour on Topher",
-    "+0.747% damage on Zemo",
-    "+1.125% coin-multi on Zemo",
-    "+1.617% crit-chance on Bish",
-    "+0.446% crit-damage on Totle",
-    "+0.36% max-hp on Tachio",
-    "+4.756% accuracy on Tacular",
-    "+0.622% defence on Matic",
-    "+1.852% movement-speed on Ticles",
-    "+1.431% skill-exp on Totle",
+    "+0.746% damage on Zemo",
+    "+0.417% class-exp-per-hour on Bish",
+    "+0.348% credited-kills-per-hour on Bish",
     "+0.069% monster-exp on Bish",
-    "+0.971% raw-combat-kills-per-hour on Topher"
+    "+1.906% coin-multi on Zemo",
+    "+1.616% crit-chance on Bish",
+    "+0.446% crit-damage on Totle",
+    "+0.359% max-hp on Tachio",
+    "+4.756% accuracy on Tacular",
+    "+0.621% defence on Matic",
+    "+1.852% movement-speed on Ticles",
+    "+1.43% skill-exp on Totle",
+    "+0.348% raw-combat-kills-per-hour on Bish"
    ]
   },
   {
@@ -218,7 +220,7 @@
    "hours": null,
    "kind": "quick",
    "also": [
-    "+1.351% skill-exp on Tastic"
+    "+1.266% skill-exp on Tacular"
    ]
   },
   {
@@ -247,8 +249,7 @@
    "hours": null,
    "kind": "quick",
    "also": [
-    "+0.003% drop-rate on Naut",
-    "+1.351% skill-exp on Tastic"
+    "+0.003% drop-rate on Naut"
    ]
   },
   {
@@ -264,22 +265,8 @@
    "hours": null,
    "kind": "quick",
    "also": [
-    "+0.003% drop-rate on Naut",
-    "+1.351% skill-exp on Tastic"
+    "+0.003% drop-rate on Naut"
    ]
-  },
-  {
-   "system": "legend_talents",
-   "action": "+1 Slab to 1",
-   "lever": "buy now",
-   "doable_now": true,
-   "gain_pct": 0.262,
-   "stat": "damage",
-   "char": "Totle",
-   "source": "upgrade engine",
-   "needs": null,
-   "hours": null,
-   "kind": "quick"
   },
   {
    "system": "stamps",
@@ -295,11 +282,29 @@
    "kind": "quick"
   },
   {
+   "system": "legend_talents",
+   "action": "+1 Slab to 1",
+   "lever": "buy now",
+   "doable_now": true,
+   "gain_pct": 0.21,
+   "stat": "damage",
+   "char": "Tachio",
+   "source": "upgrade engine",
+   "needs": null,
+   "hours": null,
+   "kind": "quick",
+   "also": [
+    "+0.049% credited-kills-per-hour on Topher",
+    "+0.049% class-exp-per-hour on Topher",
+    "+0.049% raw-combat-kills-per-hour on Topher"
+   ]
+  },
+  {
    "system": "stamps",
    "action": "Conjocharmo Stamp to 91",
    "lever": "buy now",
    "doable_now": true,
-   "gain_pct": 0.083,
+   "gain_pct": 0.066,
    "stat": "damage",
    "char": "Totle",
    "source": "upgrade engine",
@@ -308,28 +313,24 @@
    "kind": "quick"
   },
   {
-   "system": "grimoire",
-   "action": "Superior Crop Research to 75",
+   "system": "islands",
+   "action": "Shimmer Skill Eff to 3",
    "lever": "buy now",
    "doable_now": true,
-   "gain_pct": 0.08,
-   "stat": "damage",
-   "char": "Totle",
+   "gain_pct": 0.057,
+   "stat": "skill-efficiency",
+   "char": "Zemo",
    "source": "upgrade engine",
    "needs": null,
    "hours": null,
-   "kind": "quick",
-   "also": [
-    "+0.038% drop-rate on Naut",
-    "+0.608% coin-multi on Zemo"
-   ]
+   "kind": "quick"
   },
   {
    "system": "compass",
    "action": "Moon of Experience to 131",
    "lever": "buy now",
    "doable_now": true,
-   "gain_pct": 0.058,
+   "gain_pct": 0.057,
    "stat": "class-exp-per-hour",
    "char": "Tastic",
    "source": "upgrade engine",
@@ -337,25 +338,35 @@
    "hours": null,
    "kind": "quick",
    "also": [
-    "+0.058% monster-exp on Tastic"
+    "+0.057% monster-exp on Tastic"
    ]
   },
   {
    "system": "stamps",
-   "action": "Sashe Sidestamp to 71",
+   "action": "Golden Apple Stamp to 81",
    "lever": "buy now",
    "doable_now": true,
-   "gain_pct": 0.054,
-   "stat": "skill-efficiency",
+   "gain_pct": 0.056,
+   "stat": "class-exp-per-hour",
    "char": "Topher",
    "source": "upgrade engine",
    "needs": null,
    "hours": null,
    "kind": "quick",
    "also": [
-    "+0.03% damage on Tacular",
-    "+0.066% coin-multi on Totle",
-    "+0.364% accuracy on Naut"
+    "+0.052% credited-kills-per-hour on Topher",
+    "+0.019% damage on Totle",
+    "+0.015% skill-efficiency on Totle",
+    "+0.001% drop-rate on Naut",
+    "+0.004% monster-exp on Ticles",
+    "+0.027% coin-multi on Topher",
+    "+0.005% fighting-afk on Zemo",
+    "+0.02% max-hp on Tacular",
+    "+0.021% accuracy on Tacular",
+    "+0.011% defence on Totle",
+    "+0.004% skill-exp on Tacular",
+    "+0.005% skill-afk on Zemo",
+    "+0.049% raw-combat-kills-per-hour on Topher"
    ]
   }
  ],
@@ -365,18 +376,18 @@
    "action": "Bladed Rucksack to 1",
    "lever": "acquire (cape)",
    "doable_now": null,
-   "gain_pct": 158.826,
-   "stat": "class-exp-per-hour",
-   "char": "Bish",
+   "gain_pct": 152.248,
+   "stat": "damage",
+   "char": "Tacular",
    "source": "upgrade engine",
    "needs": null,
    "hours": null,
    "kind": "item",
    "also": [
-    "+158.358% credited-kills-per-hour on Bish",
-    "+152.244% damage on Tacular",
+    "+150.991% class-exp-per-hour on Tacular",
+    "+150.539% credited-kills-per-hour on Tacular",
     "+0.07% drop-rate on Naut",
-    "+0.012% skill-efficiency on Ticles"
+    "+0.029% skill-efficiency on Ticles"
    ]
   },
   {
@@ -384,7 +395,7 @@
    "action": "Lovely Day Nametag to 1",
    "lever": "acquire (nametag (not owned))",
    "doable_now": null,
-   "gain_pct": 102.055,
+   "gain_pct": 102.05,
    "stat": "damage",
    "char": "Cat",
    "source": "upgrade engine",
@@ -392,9 +403,9 @@
    "hours": null,
    "kind": "item",
    "also": [
-    "+97.88% credited-kills-per-hour on Tacular",
-    "+97.88% class-exp-per-hour on Tacular",
-    "+0.167% skill-efficiency on Ticles"
+    "+97.594% credited-kills-per-hour on Tacular",
+    "+97.594% class-exp-per-hour on Tacular",
+    "+0.166% skill-efficiency on Ticles"
    ]
   },
   {
@@ -402,7 +413,7 @@
    "action": "Singed Nametag to 1",
    "lever": "acquire (nametag (not owned))",
    "doable_now": null,
-   "gain_pct": 98.438,
+   "gain_pct": 98.354,
    "stat": "credited-kills-per-hour",
    "char": "Tacular",
    "source": "upgrade engine",
@@ -411,7 +422,7 @@
    "kind": "item",
    "also": [
     "+81.564% damage on Cat",
-    "+77.739% class-exp-per-hour on Tacular"
+    "+77.663% class-exp-per-hour on Tacular"
    ]
   },
   {
@@ -419,18 +430,18 @@
    "action": "Beeg Egg to 1",
    "lever": "acquire (cape)",
    "doable_now": null,
-   "gain_pct": 95.461,
+   "gain_pct": 93.445,
    "stat": "class-exp-per-hour",
-   "char": "Bish",
+   "char": "Tacular",
    "source": "upgrade engine",
    "needs": null,
    "hours": null,
    "kind": "item",
    "also": [
-    "+95.108% credited-kills-per-hour on Bish",
-    "+90.573% damage on Tacular",
+    "+93.096% credited-kills-per-hour on Tacular",
+    "+90.576% damage on Tacular",
     "+0.07% drop-rate on Naut",
-    "+0.012% skill-efficiency on Ticles"
+    "+0.029% skill-efficiency on Ticles"
    ]
   },
   {
@@ -438,17 +449,17 @@
    "action": "Grand Egg Nametag to 1",
    "lever": "acquire (nametag (not owned))",
    "doable_now": null,
-   "gain_pct": 85.628,
+   "gain_pct": 82.013,
    "stat": "credited-kills-per-hour",
-   "char": "Bish",
+   "char": "Tacular",
    "source": "upgrade engine",
    "needs": null,
    "hours": null,
    "kind": "item",
    "also": [
-    "+85.628% class-exp-per-hour on Bish",
-    "+49.19% damage on Cat",
-    "+0.831% skill-efficiency on Ticles"
+    "+82.013% class-exp-per-hour on Tacular",
+    "+49.18% damage on Cat",
+    "+0.827% skill-efficiency on Ticles"
    ]
   },
   {
@@ -456,18 +467,18 @@
    "action": "Dragonroll Mantlepiece to 1",
    "lever": "acquire (cape)",
    "doable_now": null,
-   "gain_pct": 72.35,
+   "gain_pct": 69.24,
    "stat": "credited-kills-per-hour",
-   "char": "Bish",
+   "char": "Tacular",
    "source": "upgrade engine",
    "needs": null,
    "hours": null,
    "kind": "item",
    "also": [
-    "+33.587% class-exp-per-hour on Bish",
-    "+31.193% damage on Tacular",
+    "+31.196% damage on Tacular",
+    "+31.176% class-exp-per-hour on Tacular",
     "+0.07% drop-rate on Naut",
-    "+0.012% skill-efficiency on Ticles"
+    "+0.029% skill-efficiency on Ticles"
    ]
   },
   {
@@ -475,7 +486,7 @@
    "action": "Spectacular 4th Year Nametag to 1",
    "lever": "acquire (nametag (not owned))",
    "doable_now": null,
-   "gain_pct": 60.632,
+   "gain_pct": 60.432,
    "stat": "class-exp-per-hour",
    "char": "Tastic",
    "source": "upgrade engine",
@@ -483,9 +494,9 @@
    "hours": null,
    "kind": "item",
    "also": [
-    "+5.501% credited-kills-per-hour on Tacular",
-    "+1.102% damage on Ticles",
-    "+0.084% skill-efficiency on Ticles"
+    "+5.581% credited-kills-per-hour on Bish",
+    "+1.101% damage on Ticles",
+    "+0.083% skill-efficiency on Ticles"
    ]
   },
   {
@@ -493,17 +504,17 @@
    "action": "Time Traveler Top Hat to 1",
    "lever": "acquire (premium hat)",
    "doable_now": null,
-   "gain_pct": 45.431,
+   "gain_pct": 45.572,
    "stat": "credited-kills-per-hour",
-   "char": "Tastic",
+   "char": "Topher",
    "source": "upgrade engine",
    "needs": null,
    "hours": null,
    "kind": "item",
    "also": [
-    "+10.784% class-exp-per-hour on Tastic",
-    "+0.573% skill-efficiency on Topher",
-    "+0.093% damage on Tacular",
+    "+10.857% class-exp-per-hour on Topher",
+    "+0.572% skill-efficiency on Topher",
+    "+0.094% damage on Tacular",
     "+0.025% drop-rate on Naut"
    ]
   },
@@ -512,7 +523,7 @@
    "action": "Golden Peanut to 2",
    "lever": "acquire (Golden Peanut)",
    "doable_now": null,
-   "gain_pct": 43.031,
+   "gain_pct": 43.036,
    "stat": "skill-efficiency",
    "char": "Topher",
    "source": "upgrade engine",
@@ -521,11 +532,11 @@
    "kind": "item"
   },
   {
-   "system": "ribbons",
-   "action": "Yumi Peachring to 20",
-   "lever": "acquire (meal ribbons (daily shelf, combine to rank up))",
+   "system": "hat_rack",
+   "action": "Warlock Hat to 1",
+   "lever": "acquire (premium hat)",
    "doable_now": null,
-   "gain_pct": 42.046,
+   "gain_pct": 36.518,
    "stat": "class-exp-per-hour",
    "char": "Bish",
    "source": "upgrade engine",
@@ -533,10 +544,10 @@
    "hours": null,
    "kind": "item",
    "also": [
-    "+33.541% credited-kills-per-hour on Bish",
-    "+28.872% skill-efficiency on Totle",
-    "+20.074% damage on Totle",
-    "+1.048% drop-rate on Naut"
+    "+16.098% damage on Bish",
+    "+16.065% credited-kills-per-hour on Bish",
+    "+0.572% skill-efficiency on Topher",
+    "+0.025% drop-rate on Naut"
    ]
   }
  ],
@@ -549,33 +560,33 @@
    "gain_pct": null,
    "stat": null,
    "char": "Cat",
-   "gain": "next level costs 65,376,616 Green, you have 10,135,949,316; gain of the level itself not measured",
+   "gain": "next level costs 317,587,827 Green, you have 10,135,949,316; gain of the level itself not measured",
    "source": "tesseract.json",
    "kind": "quick"
   },
   {
    "system": "tesseract",
    "action": "Parallel Statues 37 -> 38 (toward Tier 5, needs 40)",
-   "lever": "buy now",
-   "doable_now": true,
+   "lever": "farm Green tachyons on Cat (active play in Arcanist form only; AFK earned 0 over 8 saves Dec 14-20; short 119,391,278)",
+   "doable_now": false,
    "gain_pct": null,
    "stat": null,
    "char": "Cat",
-   "gain": "next level costs 2,111,099,381 Green, you have 10,135,949,316; gain of the level itself not measured",
+   "gain": "next level costs 10,255,340,595 Green, you have 10,135,949,316; gain of the level itself not measured",
    "source": "tesseract.json",
-   "kind": "quick"
+   "kind": "farm"
   },
   {
    "system": "tesseract",
    "action": "Parallel Golden Food 30 -> 31 (toward Tier 5, needs 40)",
-   "lever": "buy now",
-   "doable_now": true,
+   "lever": "farm Red tachyons on Cat (active play in Arcanist form only; AFK earned 0 over 8 saves Dec 14-20; short 152,272,672)",
+   "doable_now": false,
    "gain_pct": null,
    "stat": null,
    "char": "Cat",
-   "gain": "next level costs 518,801,066 Red, you have 2,367,969,474; gain of the level itself not measured",
+   "gain": "next level costs 2,520,242,146 Red, you have 2,367,969,474; gain of the level itself not measured",
    "source": "tesseract.json",
-   "kind": "quick"
+   "kind": "farm"
   },
   {
    "system": "tesseract",
@@ -585,7 +596,7 @@
    "gain_pct": null,
    "stat": null,
    "char": "Cat",
-   "gain": "next level costs 26,217,207 Red, you have 2,367,969,474; gain of the level itself not measured",
+   "gain": "next level costs 127,358,470 Red, you have 2,367,969,474; gain of the level itself not measured",
    "source": "tesseract.json",
    "kind": "quick"
   },
@@ -597,7 +608,7 @@
    "gain_pct": null,
    "stat": null,
    "char": "Cat",
-   "gain": "next level costs 201,716,737 Silver, you have 1,385,694,605; gain of the level itself not measured",
+   "gain": "next level costs 979,903,582 Silver, you have 1,385,694,605; gain of the level itself not measured",
    "source": "tesseract.json",
    "kind": "quick"
   },
