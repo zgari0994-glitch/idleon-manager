@@ -1,28 +1,21 @@
 {
  "account": "zack",
- "snapshot": "20261222T1356",
- "save_utc": "2026-12-22T13:56:08.828000+00:00",
- "ran_utc": "2026-12-23T15:53:37.025Z",
+ "snapshot": "20261224T0244",
+ "save_utc": "2026-12-24T02:44:49.131650+00:00",
+ "ran_utc": "2026-12-24T15:24:23.778Z",
  "engine": "deathnote v1",
- "seconds": 0.151,
+ "seconds": 0.099,
  "rift_level": 67,
  "note": "Kills = all characters summed (kill req - kills left per map). Ranks 1,2,3,4,5,7,10 at 25k/100k/250k/500k/1M/5M/100M; Eclipse = 20 at over 1B with rift 20+. Minibosses: 1-10 at 100/250/1k/5k/25k/100k/1M. Raw list, no pick; closest lists are sorted by kills needed only.",
  "totals": {
-  "rank_sum": 1958,
+  "rank_sum": 1988,
   "mobs": 104,
-  "eclipsed": 96
+  "eclipsed": 98
  },
  "closest_next": [
   {
    "world": 7,
    "name": "Dreadnaught Captain",
-   "rank": 0,
-   "next_rank": 1,
-   "kills_to_next": 25000
-  },
-  {
-   "world": 7,
-   "name": "Glowfish",
    "rank": 0,
    "next_rank": 1,
    "kills_to_next": 25000
@@ -43,10 +36,17 @@
   },
   {
    "world": 7,
-   "name": "Boomy Mine",
+   "name": "Trench Fish",
+   "rank": 10,
+   "next_rank": 20,
+   "kills_to_next": 19987963
+  },
+  {
+   "world": 7,
+   "name": "Glowfish",
    "rank": 7,
    "next_rank": 10,
-   "kills_to_next": 5695263
+   "kills_to_next": 21675120
   },
   {
    "world": 7,
@@ -54,23 +54,15 @@
    "rank": 10,
    "next_rank": 20,
    "kills_to_next": 164163936
-  },
-  {
-   "world": 7,
-   "name": "Demonblub",
-   "rank": 10,
-   "next_rank": 20,
-   "kills_to_next": 171214503
-  },
-  {
-   "world": 7,
-   "name": "Trench Fish",
-   "rank": 10,
-   "next_rank": 20,
-   "kills_to_next": 605086080
   }
  ],
  "closest_eclipse": [
+  {
+   "world": 7,
+   "name": "Trench Fish",
+   "kills": 980012039,
+   "kills_to_eclipse": 19987963
+  },
   {
    "world": 7,
    "name": "Pirate Deckhand",
@@ -79,31 +71,13 @@
   },
   {
    "world": 7,
-   "name": "Demonblub",
-   "kills": 828785498,
-   "kills_to_eclipse": 171214503
-  },
-  {
-   "world": 7,
-   "name": "Trench Fish",
-   "kills": 394913922,
-   "kills_to_eclipse": 605086080
-  },
-  {
-   "world": 7,
-   "name": "Boomy Mine",
-   "kills": 94304738,
-   "kills_to_eclipse": 905695264
+   "name": "Glowfish",
+   "kills": 78324880,
+   "kills_to_eclipse": 921675121
   },
   {
    "world": 7,
    "name": "Dreadnaught Captain",
-   "kills": 0,
-   "kills_to_eclipse": 1000000001
-  },
-  {
-   "world": 7,
-   "name": "Glowfish",
    "kills": 0,
    "kills_to_eclipse": 1000000001
   },
@@ -2491,9 +2465,9 @@
   },
   {
    "world": 7,
-   "rank_sum": 357,
+   "rank_sum": 387,
    "mobs": 24,
-   "eclipsed": 16,
+   "eclipsed": 18,
    "rows": [
     {
      "world": 7,
@@ -2501,7 +2475,7 @@
      "name": "Equinox Broadbass",
      "map": "uAquaA1",
      "map_idx": 301,
-     "kills": 1458300820,
+     "kills": 1458505870,
      "rank": 20,
      "next_rank": null,
      "next_at": null,
@@ -2516,7 +2490,7 @@
       },
       {
        "name": "Autiszemo",
-       "kills": 120288270
+       "kills": 120493320
       },
       {
        "name": "Autistastic",
@@ -2530,7 +2504,7 @@
      "name": "Doodlefish",
      "map": "uAquaA2",
      "map_idx": 302,
-     "kills": 1277796808,
+     "kills": 1277937846,
      "rank": 20,
      "next_rank": null,
      "next_at": null,
@@ -2545,7 +2519,7 @@
       },
       {
        "name": "Autiszemo",
-       "kills": 100874507
+       "kills": 101015545
       },
       {
        "name": "Autistronaut",
@@ -2559,7 +2533,7 @@
      "name": "Eamsy Earl",
      "map": "uAquaA3",
      "map_idx": 303,
-     "kills": 1535018975,
+     "kills": 1535168541,
      "rank": 20,
      "next_rank": null,
      "next_at": null,
@@ -2646,7 +2620,7 @@
      "name": "Noble Clam",
      "map": "uAquaA6",
      "map_idx": 306,
-     "kills": 2487497856,
+     "kills": 2487503332,
      "rank": 20,
      "next_rank": null,
      "next_at": null,
@@ -2675,7 +2649,7 @@
      "name": "Litterfish",
      "map": "uAquaA7",
      "map_idx": 307,
-     "kills": 2642446809,
+     "kills": 2642533325,
      "rank": 20,
      "next_rank": null,
      "next_at": null,
@@ -2733,13 +2707,13 @@
      "name": "Demonblub",
      "map": "uAquaA9",
      "map_idx": 309,
-     "kills": 828785498,
-     "rank": 10,
-     "next_rank": 20,
-     "next_at": 1000000001,
-     "kills_to_next": 171214503,
-     "eclipsed": false,
-     "kills_to_eclipse": 171214503,
+     "kills": 1332384131,
+     "rank": 20,
+     "next_rank": null,
+     "next_at": null,
+     "kills_to_next": null,
+     "eclipsed": true,
+     "kills_to_eclipse": 0,
      "eclipse_needs_rift20": false,
      "top_killers": [
       {
@@ -2747,12 +2721,12 @@
        "kills": 804792741
       },
       {
-       "name": "Autistopher",
-       "kills": 10723543
+       "name": "Autistotle",
+       "kills": 505605286
       },
       {
-       "name": "Autisticles",
-       "kills": 9571097
+       "name": "Autistopher",
+       "kills": 10723543
       }
      ]
     },
@@ -2762,7 +2736,7 @@
      "name": "Spearfish",
      "map": "uAquaA10",
      "map_idx": 310,
-     "kills": 5153362127,
+     "kills": 5153580008,
      "rank": 20,
      "next_rank": null,
      "next_at": null,
@@ -2777,7 +2751,7 @@
       },
       {
        "name": "Autiszemo",
-       "kills": 535169791
+       "kills": 535387672
       },
       {
        "name": "Autistronaut",
@@ -2791,7 +2765,7 @@
      "name": "Coralcave Crab",
      "map": "uAquaA11",
      "map_idx": 311,
-     "kills": 11145181438,
+     "kills": 11145270651,
      "rank": 20,
      "next_rank": null,
      "next_at": null,
@@ -2820,7 +2794,7 @@
      "name": "Coralcave Guardian",
      "map": "uAquaA12",
      "map_idx": 312,
-     "kills": 6060297742,
+     "kills": 6060308894,
      "rank": 20,
      "next_rank": null,
      "next_at": null,
@@ -2831,7 +2805,7 @@
      "top_killers": [
       {
        "name": "Autiszemo",
-       "kills": 4388253048
+       "kills": 4388264199
       },
       {
        "name": "Autistacular",
@@ -2849,15 +2823,19 @@
      "name": "Trench Fish",
      "map": "uAquaB1",
      "map_idx": 315,
-     "kills": 394913922,
+     "kills": 980012039,
      "rank": 10,
      "next_rank": 20,
      "next_at": 1000000001,
-     "kills_to_next": 605086080,
+     "kills_to_next": 19987963,
      "eclipsed": false,
-     "kills_to_eclipse": 605086080,
+     "kills_to_eclipse": 19987963,
      "eclipse_needs_rift20": false,
      "top_killers": [
+      {
+       "name": "Autisticles",
+       "kills": 622453413
+      },
       {
        "name": "Autistocat",
        "kills": 94469595
@@ -2865,10 +2843,6 @@
       {
        "name": "Autistastic",
        "kills": 43216758
-      },
-      {
-       "name": "Autistacular",
-       "kills": 40858409
       }
      ]
     },
@@ -2878,26 +2852,26 @@
      "name": "Boomy Mine",
      "map": "uAquaB2",
      "map_idx": 316,
-     "kills": 94304738,
-     "rank": 7,
-     "next_rank": 10,
-     "next_at": 100000000,
-     "kills_to_next": 5695263,
-     "eclipsed": false,
-     "kills_to_eclipse": 905695264,
+     "kills": 2063719982,
+     "rank": 20,
+     "next_rank": null,
+     "next_at": null,
+     "kills_to_next": null,
+     "eclipsed": true,
+     "kills_to_eclipse": 0,
      "eclipse_needs_rift20": false,
      "top_killers": [
       {
+       "name": "Autistocat",
+       "kills": 1326813258
+      },
+      {
+       "name": "Autiszemo",
+       "kills": 659706791
+      },
+      {
        "name": "Autistachio",
        "kills": 16923915
-      },
-      {
-       "name": "Autisticles",
-       "kills": 12813384
-      },
-      {
-       "name": "Autistocat",
-       "kills": 10214374
       }
      ]
     },
@@ -2981,7 +2955,7 @@
      "name": "Eggroll",
      "map": "uAquaB4",
      "map_idx": 318,
-     "kills": 3858225224,
+     "kills": 4170139361,
      "rank": 20,
      "next_rank": null,
      "next_at": null,
@@ -2992,7 +2966,7 @@
      "top_killers": [
       {
        "name": "Autistastic",
-       "kills": 2646634708
+       "kills": 2958548845
       },
       {
        "name": "Autistocat",
@@ -3068,7 +3042,7 @@
      "name": "Mantaray",
      "map": "uAquaB7",
      "map_idx": 321,
-     "kills": 1307912810,
+     "kills": 2609510566,
      "rank": 20,
      "next_rank": null,
      "next_at": null,
@@ -3078,16 +3052,16 @@
      "eclipse_needs_rift20": false,
      "top_killers": [
       {
-       "name": "Autistacular",
-       "kills": 590098573
-      },
-      {
        "name": "Autistopher",
-       "kills": 295796500
+       "kills": 855199902
       },
       {
        "name": "Autistomatic",
-       "kills": 236776651
+       "kills": 816917662
+      },
+      {
+       "name": "Autistacular",
+       "kills": 590098573
       }
      ]
     },
@@ -3097,15 +3071,28 @@
      "name": "Glowfish",
      "map": "uAquaB8",
      "map_idx": 322,
-     "kills": 0,
-     "rank": 0,
-     "next_rank": 1,
-     "next_at": 25000,
-     "kills_to_next": 25000,
+     "kills": 78324880,
+     "rank": 7,
+     "next_rank": 10,
+     "next_at": 100000000,
+     "kills_to_next": 21675120,
      "eclipsed": false,
-     "kills_to_eclipse": 1000000001,
+     "kills_to_eclipse": 921675121,
      "eclipse_needs_rift20": false,
-     "top_killers": []
+     "top_killers": [
+      {
+       "name": "Autistacular",
+       "kills": 43133690
+      },
+      {
+       "name": "Autistomatic",
+       "kills": 20095491
+      },
+      {
+       "name": "Autistopher",
+       "kills": 15095699
+      }
+     ]
     },
     {
      "world": 7,
