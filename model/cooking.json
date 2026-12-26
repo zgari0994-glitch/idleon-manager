@@ -1,43 +1,19 @@
 {
- "snapshot": "20261224T0244",
+ "snapshot": "20261226T1418",
  "cap": 150,
  "cap_parts": {},
  "cap_missing": [],
  "meals_open": [
   {
    "name": "Giga Chip",
-   "lv": 97,
+   "lv": 100,
    "bonus": "+{% Research EXP",
    "next_h": null,
    "next": null,
    "ladles": null,
-   "short": 5.852206264676626e+79,
-   "work": 5.852206264676626e+143,
-   "cost": 5.852387708298037e+79,
-   "walled": false
-  },
-  {
-   "name": "Singing Seed",
-   "lv": 98,
-   "bonus": "+{% Amber from Spelunking",
-   "next_h": null,
-   "next": null,
-   "ladles": null,
-   "short": 4.855804488249001e+80,
-   "work": 4.855804488249001e+139,
-   "cost": 8.09542809442604e+80,
-   "walled": false
-  },
-  {
-   "name": "Tasty Treat",
-   "lv": 99,
-   "bonus": "+{% Polymer Refinery Spd",
-   "next_h": null,
-   "next": null,
-   "ladles": null,
-   "short": 1.1304156798685281e+82,
-   "work": 1.130415679868528e+143,
-   "cost": 1.1306219980417152e+82,
+   "short": 1.5941429854602595e+83,
+   "work": 1.5941429854602595e+147,
+   "cost": 1.5941435277363114e+83,
    "walled": false
   },
   {
@@ -47,33 +23,57 @@
    "next_h": null,
    "next": null,
    "ladles": null,
-   "short": 1.5941435273950197e+83,
-   "work": 1.5941435273950197e+149,
+   "short": 1.5941435224953395e+83,
+   "work": 1.5941435224953394e+149,
    "cost": 1.5941435277363114e+83,
    "walled": false
   },
   {
+   "name": "Singing Seed",
+   "lv": 102,
+   "bonus": "+{% Amber from Spelunking",
+   "next_h": null,
+   "next": null,
+   "ladles": null,
+   "short": 3.259328910119456e+85,
+   "work": 3.259328910119456e+144,
+   "cost": 3.2598223762953854e+85,
+   "walled": false
+  },
+  {
+   "name": "Tasty Treat",
+   "lv": 102,
+   "bonus": "+{% Polymer Refinery Spd",
+   "next_h": null,
+   "next": null,
+   "ladles": null,
+   "short": 3.259818804731918e+85,
+   "work": 3.259818804731918e+146,
+   "cost": 3.2598223762953854e+85,
+   "walled": false
+  },
+  {
    "name": "Cookies",
-   "lv": 103,
+   "lv": 104,
    "bonus": "+{% Spelunking POW",
    "next_h": null,
    "next": null,
    "ladles": null,
-   "short": 4.5757508674275405e+86,
-   "work": 4.067293431038992e+140,
-   "cost": 4.726904442098692e+86,
+   "short": 6.6727597904588265e+87,
+   "work": 5.9312827225430424e+141,
+   "cost": 6.917429969178756e+87,
    "walled": false
   },
   {
    "name": "Woahtermelon",
-   "lv": 107,
+   "lv": 108,
    "bonus": "+{% lower Spelunk costs",
    "next_h": null,
    "next": null,
    "ladles": null,
-   "short": 1.8751692904539375e+91,
-   "work": 9.375846452269687e+139,
-   "cost": 2.2888092603847644e+91,
+   "short": 2.8517793585155605e+92,
+   "work": 1.4258896792577802e+141,
+   "cost": 3.4719332879803687e+92,
    "walled": false
   },
   {
@@ -897,23 +897,23 @@
   {
    "k": 1,
    "meal": "Singing Seed",
-   "meal_lv": 98,
+   "meal_lv": 102,
    "spice": "Grasslands",
    "rate": null,
    "speed": [
     419,
     null,
-    2174.342764270235
+    1864.4844644255616
    ],
    "fire": [
     433,
     null,
-    2983.8749504354764
+    2558.599850719877
    ],
    "luck": [
     333,
     null,
-    301.07425047973277
+    258.2919988214051
    ],
    "speed_ok": true
   },
@@ -926,132 +926,132 @@
    "speed": [
     411,
     null,
-    1813.521805622283
+    1555.1065503967225
    ],
    "fire": [
     423,
     null,
-    2380.446600835822
+    2041.2036197344298
    ],
    "luck": [
     160,
     null,
-    4.917934381692312
+    4.359345784268836
    ],
    "speed_ok": true
   },
   {
    "k": 3,
    "meal": "Woahtermelon",
-   "meal_lv": 107,
+   "meal_lv": 108,
    "spice": "Stinky Sewers",
    "rate": null,
    "speed": [
     387,
     null,
-    1049.2767880432718
+    899.8216405857604
    ],
    "fire": [
     404,
     null,
-    1547.1229565665888
+    1326.6887763035375
    ],
    "luck": [
     168,
     null,
-    5.887743921729698
+    5.190887426490282
    ],
    "speed_ok": true
   },
   {
    "k": 4,
    "meal": "Tasty Treat",
-   "meal_lv": 99,
+   "meal_lv": 102,
    "spice": "Beach Docks",
    "rate": null,
    "speed": [
     378,
     null,
-    853.900674997873
+    732.3007334534684
    ],
    "fire": [
     392,
     null,
-    1176.7295380953556
+    1009.1031692866057
    ],
    "luck": [
-    45,
+    47,
     null,
-    1.0827621745881078
+    1.0767000858756033
    ],
    "speed_ok": true
   },
   {
    "k": 5,
    "meal": "Cookies",
-   "meal_lv": 103,
+   "meal_lv": 104,
    "spice": "Twilight Desert",
    "rate": null,
    "speed": [
     367,
     null,
-    662.7659164811397
+    568.4164815245
    ],
    "fire": [
     379,
     null,
-    873.4730163762683
+    749.0826026968688
    ],
    "luck": [
     106,
     null,
-    1.7781763817112202
+    1.6672300484496636
    ],
    "speed_ok": true
   },
   {
    "k": 6,
    "meal": "Giga Chip",
-   "meal_lv": 97,
+   "meal_lv": 100,
    "spice": "Frosty Peaks",
    "rate": null,
    "speed": [
     359,
     null,
-    550.9817269111529
+    472.5696118743654
    ],
    "fire": [
     369,
     null,
-    694.0301187971324
+    595.2232771511774
    ],
    "luck": [
     75,
     null,
-    1.2563821600430116
+    1.2198291866568243
    ],
    "speed_ok": true
   },
   {
    "k": 7,
    "meal": "Cookies",
-   "meal_lv": 103,
+   "meal_lv": 104,
    "spice": "Crystal Caverns",
    "rate": null,
    "speed": [
     340,
     null,
-    354.61172189852107
+    304.1965141577327
    ],
    "fire": [
     352,
     null,
-    468.684424876864
+    402.00561878212505
    ],
    "luck": [
     59,
     null,
-    1.1313183055934903
+    1.1125959634122997
    ],
    "speed_ok": true
   },
@@ -1064,17 +1064,17 @@
    "speed": [
     326,
     null,
-    255.67467622867034
+    219.36514259824648
    ],
    "fire": [
     332,
     null,
-    294.2211107301831
+    252.415926410843
    ],
    "luck": [
-    45,
+    47,
     null,
-    1.0827621745881078
+    1.0767000858756033
    ],
    "speed_ok": true
   },
@@ -1087,40 +1087,40 @@
    "speed": [
     317,
     null,
-    206.8998080088268
+    177.5442155561184
    ],
    "fire": [
     325,
     null,
-    249.66307133057816
+    214.2106255482767
    ],
    "luck": [
-    46,
+    48,
     null,
-    1.086561857638518
+    1.0799988190410714
    ],
    "speed_ok": true
   },
   {
    "k": 10,
    "meal": "Giga Chip",
-   "meal_lv": 97,
+   "meal_lv": 100,
    "spice": "Smokey Lake",
    "rate": null,
    "speed": [
     294,
     null,
-    120.16653829148757
+    103.17670053537361
    ],
    "fire": [
     302,
     null,
-    145.27234887201413
+    124.70311999978395
    ],
    "luck": [
-    43,
+    46,
     null,
-    1.0761734145390973
+    1.074220541542309
    ],
    "speed_ok": true
   }
@@ -1140,7 +1140,7 @@
  "speed_x1": [],
  "causticolumn": [
   "Causticolumn Omnipotent->Transcendent",
-  790
+  637
  ],
  "wall": null,
  "kitchen_targets": [

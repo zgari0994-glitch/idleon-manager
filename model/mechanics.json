@@ -151,6 +151,11 @@
    "upgraded": false
   },
   {
+   "name": "Wild Boar",
+   "effect": "+15% Hat Rack Bonus Multi",
+   "upgraded": false
+  },
+  {
    "name": "Whale",
    "effect": "2.5x Class EXP gain and 2.5x All Skill EXP gain",
    "upgraded": true
@@ -301,6 +306,11 @@
    "upgraded": false
   },
   {
+   "name": "Royal Egg",
+   "effect": "2x LVs for Monuments Bonuses when selecting Rewards!",
+   "upgraded": false
+  },
+  {
    "name": "Boomy Mine",
    "effect": "20x total Spelunking POW, and 2x Minehead Currency Gain!",
    "upgraded": false
@@ -322,8 +332,8 @@
   },
   {
    "name": "Crystal Glunko",
-   "effect": "1.50x Damage, 1.40x Class EXP, 1.30x Drop Rate, and 1.20x extra Kills",
-   "upgraded": false
+   "effect": "1.75x Damage, 1.60x Class EXP, 1.45x Drop Rate, and 1.30x extra Kills",
+   "upgraded": true
   },
   {
    "name": "Armadillo",
@@ -343,7 +353,6 @@
  ],
  "companions_missing": [
   "Glunko Supreme",
-  "Wild Boar",
   "Magni Pufferfin",
   "Bubba Supreme",
   "Nutto",
@@ -415,7 +424,6 @@
   "Lantern Spirit",
   "Ceramic Spirit",
   "Skydoggie Spirit",
-  "Royal Egg",
   "Minichief Spirit",
   "Doodlefish",
   "Noble Clam",
@@ -490,7 +498,9 @@
   "Giftmas Panda Pack",
   "Santa's Little Helper Pack",
   "Heavy Armor Pack",
+  "Beeg Egg Pack",
   "Crystal Glunko Pack",
+  "Boaring Pack",
   "Armadillo Pack",
   "Dig Dug Pack",
   "Ore Muncher Pack",
@@ -509,9 +519,7 @@
   "Eggroll Pack",
   "Wicker Spirit Anniversary Pack",
   "Time Traveler Pack",
-  "Beeg Egg Pack",
   "Spooker Pack",
-  "Boaring Pack",
   "Coralcave Guardian Pack",
   "Daydreamer Pack",
   "Gelatinous Pack",
@@ -620,7 +628,7 @@
   },
   {
    "name": "Biggy Arcade Balls",
-   "lv": 9,
+   "lv": 11,
    "max": 100000,
    "section": "Usables"
   },
@@ -739,6 +747,12 @@
    "section": "Bonuses"
   },
   {
+   "name": "Console Chip",
+   "lv": 7,
+   "max": 7,
+   "section": "Bonuses"
+  },
+  {
    "name": "Mainframe Jewel",
    "lv": 2,
    "max": 2,
@@ -808,12 +822,6 @@
    "name": "Plot Of Land",
    "lv": 12,
    "max": 12,
-   "section": "Bonuses"
-  },
-  {
-   "name": "Pristine Charm",
-   "lv": 2,
-   "max": 2,
    "section": "Bonuses"
   },
   {
@@ -1763,97 +1771,97 @@
   },
   {
    "class": "Warrior",
-   "level": 1109,
+   "level": 1163,
    "value": null
   },
   {
    "class": "Barbarian",
-   "level": 1109,
+   "level": 1163,
    "value": null
   },
   {
    "class": "Squire",
-   "level": 1109,
+   "level": 1156,
    "value": null
   },
   {
    "class": "Blood Berserker",
-   "level": 1109,
+   "level": 1163,
    "value": null
   },
   {
    "class": "Death Bringer",
-   "level": 1109,
+   "level": 1163,
    "value": null
   },
   {
    "class": "Divine Knight",
-   "level": 1109,
+   "level": 1156,
    "value": null
   },
   {
    "class": "Royal Guardian",
-   "level": 1109,
-   "value": 5.50561797752809
+   "level": 1156,
+   "value": 5.621237000547345
   },
   {
    "class": "Archer",
-   "level": 1118,
+   "level": 1167,
    "value": null
   },
   {
    "class": "Bowman",
-   "level": 1063,
+   "level": 1131,
    "value": null
   },
   {
    "class": "Hunter",
-   "level": 1118,
+   "level": 1167,
    "value": null
   },
   {
    "class": "Siege Breaker",
-   "level": 1063,
+   "level": 1131,
    "value": null
   },
   {
    "class": "Wind Walker",
-   "level": 1118,
+   "level": 1167,
    "value": null
   },
   {
    "class": "Beast Master",
-   "level": 1118,
+   "level": 1167,
    "value": null
   },
   {
    "class": "Mage",
-   "level": 1074,
+   "level": 1143,
    "value": null
   },
   {
    "class": "Wizard",
-   "level": 1074,
-   "value": 175
+   "level": 1143,
+   "value": 186
   },
   {
    "class": "Shaman",
-   "level": 1047,
-   "value": 1.364221824686941
+   "level": 1116,
+   "value": 1.3663016006739679
   },
   {
    "class": "Elemental Sorcerer",
-   "level": 1074,
-   "value": 14.833948339483396
+   "level": 1143,
+   "value": 15.084269662921349
   },
   {
    "class": "Bubonic Conjuror",
-   "level": 1047,
+   "level": 1116,
    "value": null
   },
   {
    "class": "Arcane Cultist",
-   "level": 1047,
+   "level": 1116,
    "value": null
   }
  ],
@@ -1862,21 +1870,21 @@
    "name": "Archlord of the Pirates",
    "type": "Drop Rate and Class EXP",
    "kills": 25352,
-   "value": 21.067797373916353,
+   "value": 21.075025740544334,
    "how": "Farm more Plunder Kills with Siege Breaker for Drop Rate Crystal Setup at W5 Citringes for ~20k per day"
   },
   {
    "name": "King of the Remembered",
    "type": "Printer Output",
-   "kills": 3878497,
-   "value": 24.289154162419347,
+   "kills": 3920752,
+   "value": 24.32164288235029,
    "how": "Farm more Orb stacks with Divine Knight for Printer Output Crystal Setup at any world you need Crystal loot from"
   },
   {
    "name": "Wormhole Emperor",
    "type": "Damage",
    "kills": 784595,
-   "value": 6.709646536549261,
+   "value": 6.713069173667641,
    "how": "Farm more Wormhole kills with Elemental Sorcerer for Damage Generally alongside farming Rare Drops, such as Dark Lanterns"
   }
  ],
@@ -1969,14 +1977,13 @@
   "Penta Defence"
  ],
  "hats_owned": 45,
- "capes_deposited": 16,
+ "capes_deposited": 17,
  "capes_missing": [
   "Easter Egg Backpack",
   "Giant Rose",
   "Giant Violet",
   "Giant Starflower",
   "Dragonroll Mantlepiece",
-  "Beeg Egg",
   "Bladed Rucksack",
   "Lovely Balloon"
  ],
@@ -2010,7 +2017,6 @@
    "Emerald Nametag",
    "5th Anniversary IdleOn Nametag",
    "Wonderful 5th Year Nametag",
-   "Grand Egg Nametag",
    "All That Glitters Nametag",
    "Singed Nametag",
    "Spooky Scary Nametag"

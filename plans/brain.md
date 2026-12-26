@@ -1,8 +1,8 @@
-# Layer 2 brain v1, save 20261224T0244
-Main goal: Spelunking (its next 4 caves unlock things other systems are waiting on (Teal Summoning, +30 meal levels, Ethereal Sigils))
+# Layer 2 brain v1, save 20261226T1418
+Main goal: Spelunking (its next 3 caves unlock things other systems are waiting on (Teal Summoning, +30 meal levels, Ethereal Sigils))
 Active goals: sailing_boats_400_600
 - goal sailing_boats_400_600: 2 sailing lines first (2 moved up); efficiency gap: 5 higher-ranked lines pushed back, biggest Ticles: Craft Brimstone Launcher (Anvil) (need 0); % cost not computed (target is not an optimizer input)
-Not read yet (adapters to build): Stat engine: last run 2026-12-05 on save 20261205T1917 (18.3 days older than the latest save, STALE: ask to rerun before using it). On demand only., cooking yellow points (goal pick = Zack), spec 2 Super Talents where-to-spend, spec 20 wish ranking, spec 21 Slab shortest grinds, spec 22 land rank reset compare + bean trade lose/get/buy-after, spec 25 Beanstalk drop maps, spec 45 card parks, spec 47 Storage sources, spec 51 new cogs, spec 8/15/39 earnable list + golden vine
+Not read yet (adapters to build): Stat engine: last run 2026-12-05 on save 20261205T1917 (20.8 days older than the latest save, STALE: ask to rerun before using it). On demand only., cooking yellow points (goal pick = Zack), spec 2 Super Talents where-to-spend, spec 20 wish ranking, spec 21 Slab shortest grinds, spec 22 land rank reset compare + bean trade lose/get/buy-after, spec 25 Beanstalk drop maps, spec 45 card parks, spec 47 Storage sources, spec 51 new cogs, spec 8/15/39 earnable list + golden vine
 
 ## Main-goal chain: Spelunking
 - how: All characters on the final cavern (after the Pit of Pages fix) [Pulse 2026-11-01 7EkdEAkWYng 00:05:39]
@@ -16,15 +16,7 @@ Not read yet (adapters to build): Stat engine: last run 2026-12-05 on save 20261
     - how: Then Better Button 1 and Tiny Cogs (A) [Pulse 2026-09-22]
 
 ## Global
-- T0 Menagerie: 2 things to do () [gates breeding: Crucible rounds 0 -> 250]
-    - Claim Victories (mission done)
-    - Closest shell missions (closest by percent done, not by time)
-    -   Account LV: 11.8K of 12K
-    -   Crops Discovered: 294 of 300
-    -   Best Waves: 1.21K of 1.3K
-    -   Turkey Meal LVs: 111 of 120
-    -   Successful Operations: 22 of 26
-- T0 Refinery: what to do with each salt (no salt runs dry in the next day) [feeds salt lick: salts pay for Salt Lick levels]
+- T0 Refinery: what to do with each salt (no salt runs dry in the next day) [feeds salt lick: salts pay for Salt Lick levels] [save 59.6h older]
     - Redox Salts: let it fill, then rank up
     - Explosive Salts: let it fill, then rank up
     - Spontaneity Salts: let it fill, then rank up
@@ -32,94 +24,101 @@ Not read yet (adapters to build): Stat engine: last run 2026-12-05 on save 20261
     - Purple Salt: let it fill, then rank up
     - Nullo Salt: let it fill, then rank up
     - Crosslink Salt: let it fill, then rank up
-- T0 Equinox: 2 things to do ()
+- T0 Equinox: 2 things to do () [save 59.6h older]
     - Bar is full, spend it (a full bar stops filling)
     - Open dream needs dungeons: Defeat the Caustic Glaciaxus (last W3 dungeon boss) (0/1 done; clears it for +25% Equinox Bar fill rate; 216 boosted dungeon runs banked)
-- T2 Stamps: 7 things to do ()
+- T2 Stamps: 8 things to do () [save 59.6h older]
     - Level Multitool Stamp 200 -> 201 (+1.02% Laboratory EXP on Tacular, +0.39% Laboratory efficiency on Totle, +0.12% Trapping efficiency on Naut, costs 1.01e+20 coins)
+    - 1 Gilded Stamp unused (use it on the Multitool Stamp max raise: 95% off cuts 48.4B Dust Mote to ~2.42B (you have 747M); +1 level = +1.02% EXP on Tacular (stamp ranking from save 20261224T0244))
     - Level Maxo Slappo Stamp 105 -> 106 (+0.32% accuracy on Totle, +0.12% max-hp on Totle, costs 3.28e+19 coins)
     - Level Intellectostampo 21 -> 22 (+0.37% accuracy on Matic, costs 27.8B coins)
     - Level Summoner Stone Stamp 8 -> 9 (+0.39% Summoning EXP on Zemo, costs 78.7B coins)
     - Level Ladle Stamp 160 -> 161 (+0.24% Cooking efficiency on Naut, costs 1.77Q coins)
     - Level Skelefish Stamp 22 -> 23 (+0.51% Fishing efficiency on Totle, costs 4.99Q coins)
     - Level Sashe Sidestamp 70 -> 71 (+0.35% accuracy on Naut, costs 11.8Q coins)
-- T2 Atom Collider: 2 things to do ()
-    - Level Helium - Talent Power Stacker (#1) 10 -> 11 (+4.34% Worship efficiency on Bish, +4.33% Trapping efficiency on Tacular, +4.05% Catching efficiency on Ticles, costs 32.9B particles, you have 46.6B)
-    - Level Aluminium - Stamp Supercharger (#12) 9 -> 10 (+1.02% Laboratory EXP on Tacular, +0.31% Laboratory efficiency on Totle, +0.2% Cooking efficiency on Naut, costs 18.6M particles, you have 13.7B)
-- T2 Clamworks: buy Multi-Scalping (110K), Lucky Day (439K), Encystation Up (27.8M), Pearl Value (3.8M) (corgan rank on Tastic (best pearls/hr): Multi-Scalping +1% pearls/kill, Lucky Day +2% pearls/kill, Encystation Up +10% pearls/kill, Pearl Value +1% pearls/kill; 262M pearls owned)
-- T2 Cooking: 2 things to do ()
+- T2 Cooking: 2 things to do () [save 59.6h older]
     - Spend all 28.7K ladles on Wild Boar (corgan plan: +186 levels; next 30 days: +90 meal levels from No Meal Left Behind, +244 from kitchens/ladles/jelly; 244 buys in plan)
     - Cooking mastery: set Salty 8 to 6, Sweet 1 to 5 (corgan optimal points: 5.58K to 19K mastery/hr (+241%))
+- T2 Alchemy: 200 particle bubble upgrades left today (unused ones are lost at the daily reset; put them on Call Me Ash (+0.41% efficiency on Zemo, ~227 particles a level); Fmj (+0.17% defence on Zemo, ~1.23K particles a level); Dollar Of Agility (+0.15% coins on Ticles, ~994 particles a level) (bubble ranking from save 20261224T0244))
+- T2 Atom Collider: 2 things to do () [save 59.6h older]
+    - Level Helium - Talent Power Stacker (#1) 10 -> 11 (+4.34% Worship efficiency on Bish, +4.33% Trapping efficiency on Tacular, +4.05% Catching efficiency on Ticles, costs 32.9B particles, you have 46.6B)
+    - Level Aluminium - Stamp Supercharger (#12) 9 -> 10 (+1.02% Laboratory EXP on Tacular, +0.31% Laboratory efficiency on Totle, +0.2% Cooking efficiency on Naut, costs 18.6M particles, you have 13.7B)
+- T2 Clamworks: buy Multi-Scalping (110K), Lucky Day (439K), Encystation Up (27.8M), Pearl Value (3.8M) (corgan rank on Tastic (best pearls/hr): Multi-Scalping +1% pearls/kill, Lucky Day +2% pearls/kill, Encystation Up +10% pearls/kill, Pearl Value +1% pearls/kill; 262M pearls owned) [save 59.6h older]
 - T2 Dungeons: 216 boosted runs unused (boosted runs are banked; spend them on dungeon runs for credits/flurbos)
-- T2 Legend Talents: 2 things to do ()
+- T2 Legend Talents: 2 things to do () [save 59.6h older]
     - Level Reduced Jail Sentence 0 -> 1 (+150% Laboratory EXP on Zemo, costs 1 Legend Points, you have 2)
     - Level +1 Slab 0 -> 1 (+0.16% damage on Tachio, costs 1 Legend Points, you have 1)
-- T2 Obols: 24 things to do ()
-    - Glacial Guild: W3 Overpass of Sound, Fri 10am ET (Knight obol for the Slab drops there (Ice Guard, 1 in 60, Griffy))
-    -   W3 The Stache Split, Sun 3am ET
+- T2 Obols: 22 things to do ()
+    - Glacial Guild: W3 The Stache Split, Sun 3am ET (Knight obol for the Slab drops there (Ice Guard, 1 in 60, Griffy))
     -   W3 Overpass of Sound, Sun 10am ET
     -   W3 Cryo Catacombs, Mon 12am ET
+    -   W3 Thermonuclear Climb, Mon 4pm ET
+    -   W3 Wam Wonderland, Mon 10pm ET
     - Retool Silver Obol of Pop Pop (+3 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
     - Retool 10x Silver Obol of Pop Pop (+2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
     - Retool 4x Golden Obol of Triple Sixes (+3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread))
     - Retool Silver Obol of Pop Pop (+1 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
     - Retool 3x Platinum Obol of Yahtzee Sixes (+4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread))
     - Retool Magma Obol of Big Time Domeo (+1 % DROP RATE still open (retool range unsourced for this obol (no tier in the wiki table)))
-    - Platinum Mining (needs 2 gold Mining (1 gold Mining in storage); or from Marvelous Obol Stack; Slab 92 of 109)
-    - Dementia Mining (needs 2 platinum Mining (1 gold Mining in storage); or from Marvelous Obol Stack; Slab 92 of 109)
-    - Dementia Fishing (needs 2 platinum Fishing (1 platinum Fishing in storage); or from Marvelous Obol Stack; Slab 92 of 109)
-    - Dementia Catching (needs 2 platinum Catching (1 platinum Catching in storage); or from Marvelous Obol Stack; Slab 92 of 109)
-    - Gold Pop (needs 2 silver Pop (none in storage); Slab 92 of 109)
-    - Platinum Card (needs 2 gold Card (1 gold Card in storage); or from Marvelous Obol Stack; Slab 92 of 109)
-    - Dementia Card (needs 2 platinum Card (1 gold Card in storage); or from Marvelous Obol Stack; Slab 92 of 109)
-    - Platinum Worship (needs 2 gold Worship (1 bronze Worship in storage); Slab 92 of 109)
-    - Grumpy Obol of the Grandfrogger (from Grandfrogger; Slab 92 of 109)
-    - Vigilant Obol of Ice Guard (from Ice Guard (Glacial Guard world event; Griffy: 1 in 60); Slab 92 of 109)
-    - Hyper Obol of Lucky Rolls (from Hyper Obol Stack, or Gem Shop Limited Specials (Random Hyper Obol); Slab 92 of 109)
-    - Hyper Obol of Stragiwisluk (from Hyper Obol Stack; Slab 92 of 109)
-    - Hyper Obol of Supa Damagio (from Hyper Obol Stack; Slab 92 of 109)
-    - Hyper Obol of Destruction (from Hyper Obol Stack; Slab 92 of 109)
-    - Hyper Obol of Rare Drops (from Hyper Obol Stack Square Edition; Slab 92 of 109)
-    - Hyper Obol of All Statisticals (from Hyper Obol Stack Square Edition; Slab 92 of 109)
-    - Hyper Obol of Mega Damagio (from Hyper Obol Stack Square Edition; Slab 92 of 109)
-- T2 The Hole: next 10 opals go to Engineer (has 40, corgan's best split is 44)
-- T2 Zenith Market: level TRUE ZEN 10 -> 11 (+5.23% accuracy on Tacular, +4.55% Fishing efficiency on Tachio, +4.54% Catching efficiency on Tachio, costs 13 Zenith Clusters, you have 16)
-- T3 Death Note: 3 of 6 eclipses left, quickest first (corgan's AFK kill credit, not yet checked against a real claim; 3 have no safe AFK map yet)
+    - Dementia Mining (needs 2 platinum Mining (1 platinum Mining in storage); or from Marvelous Obol Stack; Slab 94 of 109)
+    - Upgrade 2 platinum Fishing into dementia Fishing (2 in storage, 14% per try; Slab 94 of 109)
+    - Dementia Catching (needs 2 platinum Catching (1 platinum Catching in storage); or from Marvelous Obol Stack; Slab 94 of 109)
+    - Gold Pop (needs 2 silver Pop (none in storage); Slab 94 of 109)
+    - Dementia Card (needs 2 platinum Card (1 platinum Card in storage); or from Marvelous Obol Stack; Slab 94 of 109)
+    - Platinum Worship (needs 2 gold Worship (1 bronze Worship in storage); Slab 94 of 109)
+    - Grumpy Obol of the Grandfrogger (from Grandfrogger; Slab 94 of 109)
+    - Vigilant Obol of Ice Guard (from Ice Guard (Glacial Guard world event; Griffy: 1 in 60); Slab 94 of 109)
+    - Hyper Obol of Lucky Rolls (from Hyper Obol Stack, or Gem Shop Limited Specials (Random Hyper Obol); Slab 94 of 109)
+    - Hyper Obol of Stragiwisluk (from Hyper Obol Stack; Slab 94 of 109)
+    - Hyper Obol of Supa Damagio (from Hyper Obol Stack; Slab 94 of 109)
+    - Hyper Obol of Destruction (from Hyper Obol Stack; Slab 94 of 109)
+    - Hyper Obol of Rare Drops (from Hyper Obol Stack Square Edition; Slab 94 of 109)
+    - Hyper Obol of All Statisticals (from Hyper Obol Stack Square Edition; Slab 94 of 109)
+    - Hyper Obol of Mega Damagio (from Hyper Obol Stack Square Edition; Slab 94 of 109)
+- T2 The Hole: next 10 opals go to Engineer (has 40, corgan's best split is 44) [save 59.6h older]
+- T2 Zenith Market: level TRUE ZEN 10 -> 11 (+5.23% accuracy on Tacular, +4.55% Fishing efficiency on Tachio, +4.54% Catching efficiency on Tachio, costs 13 Zenith Clusters, you have 16) [save 59.6h older]
+- T3 Death Note: 3 of 6 eclipses left, quickest first (corgan's AFK kill credit, not yet checked against a real claim; 3 have no safe AFK map yet) [save 59.6h older]
     - Trench Fish (W7 Deep End of the Koipond): Zemo, 8 days, 20M kills left
     - Pirate Deckhand (W7 Pirate Mess Hall): Topher, 644 days, 164M kills left
     - Glowfish (W7 The Glowing Underbelly): Topher, 5971 days, 922M kills left
-- T3 Beanstalk: 5 golden foods still need deposits (amount left for each tier)
+- T3 Menagerie: closest shell missions (closest by percent done, not by time) [gates breeding: Crucible rounds 0 -> 250]
+    - Crops Discovered: 294 of 300
+    - Best Waves: 1.21K of 1.3K
+    - Turkey Meal LVs: 111 of 120
+    - Successful Operations: 23 of 26
+    - Account LV: 12.3K of 14K
+- T3 Ribbons: put today's shelf ribbons on Yumi Peachring (19 -> 20) (daily ribbon check; top pick (Griffy 2026-08-03 ypb7kpQov30 08:21, to T20). Full order on the meals page) [boosts cooking: shelf ribbons on Yumi Peachring (T20), then cauliflower T8-9] [save 59.6h older]
+- T3 Armor Smithy: finish the Prehistoric set (reminder: 2.00x EXP Gain in all World 7 Skills)
+- T3 Beanstalk: 5 golden foods still need deposits (amount left for each tier) [save 59.6h older]
     - Golden Peanut (Mining Efficiency): 100K + 1M = 1.1M
     - Golden Bread (Coins from Monsters): 100K + 1M = 1.1M
     - Golden Cake (Drop Rate): 100K + 1M = 1.1M
     - Golden Saltwater Taffy (Spelunking EXP): 100K + 1M = 1.1M
     - Golden Sugar Cookie (Drop Rate): 10K + 100K + 1M = 1.11M
-- T3 Armor Smithy: finish the Prehistoric set (reminder: 2.00x EXP Gain in all World 7 Skills)
-- T3 Cogs: rearrange the board for construction EXP (36 moves) (+33% construction EXP, build speed drops 52%)
+- T3 Cogs: rearrange the board for construction EXP (36 moves) (+33% construction EXP, build speed drops 52%) [save 59.6h older]
 - T3 Coral Reef: next Dancing Coral is +3% Research EXP (1.4K of 2.97K Neon Coral)
 - T3 Gaming: bits and palette plan (palette order is my read)
-    - Next Superbit: Slabby Research, 3e67 bits, you have 2.2e66 (14x short)
+    - Next Superbit: Slabby Research, 3e67 bits, you have 2e67 (2x short)
     - Days left can't be read yet: bits only bank when you harvest
     - Bits sources giving nothing yet: Log Game (needs the Pro Log Flipper Superbit), Lamp, DJ Musto palette color, Meritocracy
     - Palette, run these 4: Lilac Purple, Babby Blue, Heather Purple, Pastel Yellow (most bonus gained per plant)
     - Running now: Neon Tree, Periwinkle, Honey Yellow, Creamy Orange
     - Best Black Star picks: Minty Blue, Pair Green, Offwhite
-    - Missing colors closest to dropping: Chartreuse (1 in 2,537 plants), Lime Green (1 in 2,790 plants), Ocean Blue (1 in 3,805 plants)
-    - Palette luck is 39x. Sources still at 0: Gamer Luck, Lucky Snail, Exotic shop, Arcade
-- T3 Jar: make 1 more Master Rupie (to 1) (corgan next-tier pick, ~1 min on all slots, bonus 0 -> 5)
-- T3 Jelly: save for Another Unlock (56B bloodcells) (corgan step 1; 9.98B free now, ~3.6 days of his projected wait; boss 22 clear ~22 days out)
-- T3 Ribbons: put today's shelf ribbons on Yumi Peachring (19 -> 20) (daily ribbon check; top pick (Griffy 2026-08-03 ypb7kpQov30 08:21, to T20). Full order on the meals page)
+    - Missing colors closest to dropping: Chartreuse (1 in 2,373 plants), Lime Green (1 in 2,611 plants), Ocean Blue (1 in 3,560 plants)
+    - Palette luck is 42x. Sources still at 0: Gamer Luck, Lucky Snail, Exotic shop, Arcade
+- T3 Jar: make 1 more Master Rupie (to 1) (corgan next-tier pick, ~1 min on all slots, bonus 0 -> 5) [save 59.6h older]
+- T3 Jelly: save for Another Unlock (56B bloodcells) (corgan step 1; 9.98B free now, ~3.6 days of his projected wait; boss 22 clear ~22 days out) [save 59.6h older]
 - T3 Rift 68: Defeat the mega monster, who can self heal, on 4 chars. (2 of 4 characters done)
 - T3 Sushi: buy these for bucks per hour (39% more bucks an hour, each pays itself back within 2 days)
-    - 1. Sushi Tier Vision 141 -> 176
-    - 2. Customer Surcharge II 162 -> 200
-    - 3. Customer Surcharge I 232 -> 274
-    - 4. Hourly Wage Meter 416 -> 483
-    - 5. Customer Surcharge III 93 -> 109
-    - Also affordable, they don't raise bucks per hour directly so they can't be ranked: Fastburn Fuel II, Fastburn Fuel I, Shake N' Bake, Quickpay Fee, Fuel Capacity III, Milktoast Slot, Superior Sushi Skillz, Fastburn Fuel III, Wholesale Pricing, Fuel Capacity II, Quality Freshness, Hot Slot, Fuel Capacity I, Bottomless Shakers, Fastburn Fuel IV, Charcoal Fireplace, 2nd Degree Searing, Fuel Capacity IV
-    - Locked by Research (you're at 57): Saffron Shaker at 58, Cold Slot at 60, Fastburn Fuel V at 61
-- T3 The Button: Have a total Palette Multi of 47x or higher in Gaming (you have 39.4)
-- T3 Tome: 41,007 points, 7,033 to the next bracket (Top 25%; 158 pts/day over 2 days, Top 10% cut-off rising 0/day, 7,033 short: ~45 days at this pace; closest to their next step)
+    - 1. Sushi Tier Vision 146 -> 179
+    - 2. Customer Surcharge II 166 -> 204
+    - 3. Hourly Wage Meter 419 -> 491
+    - 4. Customer Surcharge I 238 -> 279
+    - 5. Customer Surcharge III 93 -> 112
+    - Also affordable, they don't raise bucks per hour directly so they can't be ranked: Fastburn Fuel II, Fastburn Fuel I, Quickpay Fee, Fuel Capacity III, Superior Sushi Skillz, Fastburn Fuel III, Fuel Capacity II, Wholesale Pricing, Hot Slot, Shake N' Bake, Quality Freshness, Fuel Capacity I, Bottomless Shakers, Fastburn Fuel IV, Milktoast Slot, Charcoal Fireplace, 2nd Degree Searing, Fuel Capacity IV, Sushi Slot
+    - Locked by Research (you're at 58): Cold Slot at 60, Fastburn Fuel V at 61, Sasaphrax Saffron at 63
+- T3 The Button: Have a total Palette Multi of 47x or higher in Gaming (you have 42.1)
+- T3 Tome: 41,489 points, 6,615 to the next bracket (Top 25%; 180 pts/day over 4 days, Top 10% cut-off rising 16/day, 6,615 short: ~40 days at this pace; closest to their next step) [save 59.6h older]
     - Total Cooking Meals LV: 8.15K of 8.16K
     - Highest Killroy Score on a Warrior: 1.09K of 1.09K
     - Unique Sushi Created: 31 of 32
@@ -138,12 +137,13 @@ Not read yet (adapters to build): Stat engine: last run 2026-12-05 on save 20261
     - 10. Monster Tax to 516
 
 ## Zemo
+- T2 Super Talents: you have 3 points to spend (unspent on the save)
 - T3 Grimoire: spend your bones, 5 levels (+1% form damage, +0% bones)
     - 1. Wraith Damage IV 127 -> 129
     - 2. Wraith Destruction IV 76 -> 77
     - 3. Wraith Damage III 156 -> 158
     - Next unlock: Death of the Atom Price at 7,500 total levels (now 7,288)
-- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 41 talents can't be scored)
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 41 talents can't be scored) [save 59.6h older]
     - #23 Strength In Numbers, book to 364: +5.28% damage (other preset), takes 134 points
     - #30 Built Different, book to 364: +2.61% coins (other preset), takes 184 points
     - #43 Symbols Of Beyond ~r, book to 364: +1.22% damage (other preset), takes 69 points
@@ -157,14 +157,15 @@ Not read yet (adapters to build): Stat engine: last run 2026-12-05 on save 20261
 - Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (1.96M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Cat
-- T2 Emperor: 7 of 11 fights banked () [feeds the tesseract: Emperor tachyons bonus]
-- T2 Craft Brimstone Aegistaff (Anvil) (damage +53.9% over your Magnifique Godcaster, coins +1.9%; needs 1 Magnifique Godcaster, 2,000 Deepsea Soul, 100,000 Scaled Fragment; a material is gear worn on your account: unequip it first; 1 more craft over +5% for this character (base stats, my read on the trade))
-- T2 Prisma: make Warriors Rule prismatic (tops 21 stats in corgan's calc: +244% Mining efficiency, +226% coins, +216% damage; 36 fragments = 3 Prisma) [save 82.9h older]
+- T2 Emperor: 7 of 11 fights banked () [feeds the tesseract: Emperor tachyons bonus] [save 59.6h older]
+- T2 Craft Brimstone Aegistaff (Anvil) (damage +53.9% over your Magnifique Godcaster, coins +1.9%; needs 1 Magnifique Godcaster, 2,000 Deepsea Soul, 100,000 Scaled Fragment; a material is gear worn on your account: unequip it first; 1 more craft over +5% for this character (crafts from save 20261224T0244, 60h older than latest) (base stats, my read on the trade)) [save 59.6h older]
+- T2 Prisma: make Warriors Rule prismatic (tops 21 stats in corgan's calc: +244% Mining efficiency, +226% coins, +216% damage; 36 fragments = 3 Prisma) [save 142.5h older]
+- T2 Super Talents: you have 1 point to spend (unspent on the save)
 - T3 Lab: 2 jewels not owned yet (target list with what each needs; not scored (no jewel gain adapter))
     - Pure Opal Rhombol (Bolsters 'Depot Studies PhD'): needs 5K Tottoise (have 8.36K), 100M Bill Jack Pep, 10K Lullaby Airway spice
     - Eternal Energy Jewel (Boosts entire Lab): needs 1K Dark Lantern (have 1.23M), 10M Sticky Bun, 10K Bamboo Forest spice
-- T3 Lab: swap Chocolatey Chip for Poker Chip (+11.1% damage while fighting, nothing that counts drops; spare chip from the Repository)
-- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 41 talents can't be scored)
+- T3 Lab: swap Chocolatey Chip for Poker Chip (+11.1% damage while fighting, nothing that counts drops; spare chip from the Repository) [save 59.6h older]
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 41 talents can't be scored) [save 59.6h older]
     - #12 Unt'wis'ted Robes, book to 364: +12.4% coins (other preset), takes 120 points
     - #13 Knowledge Is Power, book to 364: +12.1% damage (other preset), takes 136 points
     - #26 Power Overwhelming, book to 364: +3.66% damage (other preset), takes 25 points
@@ -174,32 +175,32 @@ Not read yet (adapters to build): Stat engine: last run 2026-12-05 on save 20261
 - T3 Retool 12x Silver Obol of Pop Pop (+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
 - T3 Retool 2x Platinum Obol of Yahtzee Sixes (+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread))
 - T3 Retool Molten Obol of Dead Divine (+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table)))
-- T3 Summoning: buy these for the next Teal fight (Maple and her Nostalgic Spearfish, win = 18.50x Total DMG) (army health 34.3T to 52.2T, damage 400T to 406T, all affordable now)
-    - 1. Glombolic Units 89 -> 114
-    - 2. Unit Wellness 213 -> 248
-    - 3. Infinite Health 159 -> 176
-    - 4. Unit Hitpoints 265 -> 292
-    - 5. Unit Ache Pea 207 -> 230
-    - 6. Undying Units 155 -> 171
-- T3 Tesseract: spend your tachyons, 32 levels (+7% form damage, +6% tachyons)
+- T3 Summoning: buy these for the next Teal fight (Mr. K and his Crusty Crabs, win = 1.81x Artifact Find) (army health 27.6T to 43.7T, damage 118T to 123T, all affordable now)
+    - 1. Unit Hitpoints 265 -> 315
+    - 2. Unit Wellness 213 -> 261
+    - 3. Unit Ache Pea 207 -> 238
+    - 4. Infinite Health 159 -> 179
+    - 5. Glombolic Units 89 -> 111
+    - 6. Unit Health 251 -> 282
+- T3 Tesseract: spend your tachyons, 34 levels (+7% form damage, +5% tachyons)
     - 1. Verdon Hoarding 43 -> 46
     - 2. Arcanist Cataclysm III 70 -> 78
-    - 3. Arcanist Damage III 125 -> 133
+    - 3. Arcanist Damage III 125 -> 134
     - 4. Ripple in Spacetime 58 -> 61
     - 5. Fractal Tesseract 12 -> 13
-    - 6. Arcanist Damage IV 202 -> 211
+    - 6. Arcanist Damage IV 202 -> 212
     - Next unlock: Astrology Cultism at 2,850 total levels (now 2,773)
 - Park AFK: W7 Balloon Bay, nothing finishes here, stay parked (449K credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Ticles
-- T1 Sailing: re-send the fleet (corgan's boat/captain/island plan, 20 captain swaps) (artifact finds x2.6, treasure 2.05B -> 1.67B/hr, all to island 16)
-- T1 Sailing: buy 7 boat upgrades (cheapest first) (all affordable now across 6 currencies (56.1B gold bars); loot = more treasure, speed = more trips)
-- T2 Craft Brimstone Launcher (Anvil) (damage +52.7% over your Doublestring Godshooter, coins +1.2%; needs 1 Doublestring Godshooter, 2,000 Deepsea Soul, 100,000 Cracked Shell; a material is gear worn on your account: unequip it first; 1 more craft over +5% for this character (base stats, my read on the trade))
-- T2 Glimbo: trade Char Coral for Monster Tax x6 (143 owned covers 6 trades (next 15))
-- T2 Minehead: buy Base Damage II to 26, Golden Tiles to 2, Big Hit Combos to 4 (corgan path: avg damage 35.9K -> 50.6K vs Clownhead 154K HP, win 0.0% -> 0.0%; uses 9.92K of 10.5K)
-- T2 Statues: stop depositing Coral, build the 20,000 stack here (13,120 / 20,000 owned (11,664 on this character); Onyx needs one exact stack, deposits eat it)
-- T2 Super Talents: you have 2 points to spend (unspent on the save)
-- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 26 talents can't be scored)
+- T1 Sailing: re-send the fleet (corgan's boat/captain/island plan, 20 captain swaps) (artifact finds x2.6, treasure 2.05B -> 1.67B/hr, all to island 16) [save 59.6h older]
+- T1 Sailing: buy 7 boat upgrades (cheapest first) (all affordable now across 6 currencies (56.1B gold bars); loot = more treasure, speed = more trips) [save 59.6h older]
+- T2 Craft Brimstone Launcher (Anvil) (damage +52.7% over your Doublestring Godshooter, coins +1.2%; needs 1 Doublestring Godshooter, 2,000 Deepsea Soul, 100,000 Cracked Shell; a material is gear worn on your account: unequip it first; 1 more craft over +5% for this character (crafts from save 20261224T0244, 60h older than latest) (base stats, my read on the trade)) [save 59.6h older]
+- T2 Glimbo: trade Char Coral for Monster Tax x6 (143 owned covers 6 trades (next 15)) [save 59.6h older]
+- T2 Minehead: buy Base Damage II to 26, Golden Tiles to 2, Big Hit Combos to 4 (corgan path: avg damage 35.9K -> 50.6K vs Clownhead 154K HP, win 0.0% -> 0.0%; uses 9.92K of 10.5K) [save 59.6h older]
+- T2 Statues: stop depositing Coral, build the 20,000 stack here (16,676 / 20,000 owned (12,938 on this character); Onyx needs one exact stack, deposits eat it)
+- T2 Super Talents: you have 3 points to spend (unspent on the save)
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 26 talents can't be scored) [save 59.6h older]
     - #25 High Polymer Limbs, book to 364: +3.79% damage (other preset), takes 25 points
     - #41 Symbols Of Beyond ~g, book to 364: +1.33% damage (other preset), takes 95 points
     - #46 Veins Of The Infernal, book to 364: +0.944% damage (other preset), takes 116 points
@@ -212,11 +213,10 @@ Not read yet (adapters to build): Stat engine: last run 2026-12-05 on save 20261
 - Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (471K credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Tastic
-- T0 Spelunking: dive W7 Bizarrio (sim avg depth 77 from 1 (record 1), 76 new depths, ~1.20e+26 amber; next: Pebble Cove 48 new depths; stamina full, regen is wasted; stamina refills in ~50h)
-- T2 Refinery: use Refinery Throttle (daily, your call) [feeds salt lick: salts pay for Salt Lick levels]
-- T2 Craft Brimstone Warraxe (Anvil) (damage +45.5% over your Massive Godbreaker, coins +0.5%; needs 1 Massive Godbreaker, 2,000 Deepsea Soul, 100,000 Earl Tail; a material is gear worn on your account: unequip it first (base stats, my read on the trade))
-- T2 Super Talents: you have 3 points to spend (unspent on the save)
-- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 33 talents can't be scored)
+- T0 Spelunking: dive W7 Bizarrio (sim avg depth 77 from 1 (record 1), 76 new depths, ~1.20e+26 amber; next: Pebble Cove 48 new depths; stamina full, regen is wasted; stamina refills in ~50h) [save 59.6h older]
+- T2 Refinery: use Refinery Throttle (daily, your call) [feeds salt lick: salts pay for Salt Lick levels] [save 59.6h older]
+- T2 Craft Brimstone Warraxe (Anvil) (damage +45.5% over your Massive Godbreaker, coins +0.5%; needs 1 Massive Godbreaker, 2,000 Deepsea Soul, 100,000 Earl Tail; a material is gear worn on your account: unequip it first (crafts from save 20261224T0244, 60h older than latest) (base stats, my read on the trade)) [save 59.6h older]
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 33 talents can't be scored) [save 59.6h older]
     - #4 'str'ess Tested Garb, book to 364: +17.8% coins, takes 141 points
     - #6 Carry A Big Stick, book to 364: +16.3% damage (other preset), takes 97 points
     - #19 Strength In Numbers, book to 364: +6.78% damage (other preset), takes 137 points
@@ -228,7 +228,7 @@ Not read yet (adapters to build): Stat engine: last run 2026-12-05 on save 20261
 - T3 Retool Golden Obol of Triple Sixes (+4 LUK still open (about 1 in 211 retools for the best roll, my read on the spread))
 - T3 Retool 2x Silver Obol of Pop Pop (+1 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
 - T3 Retool Platinum Obol of Yahtzee Sixes (+4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread))
-- T3 Royal Guardian: corgan's low-attention plan, 4 check-ins a day (about 64M currency over 24h)
+- T3 Royal Guardian: corgan's low-attention plan, 4 check-ins a day (about 64M currency over 24h) [save 59.6h older]
     - Now: set the layout (list below)
     - 3h later: collect, change 10 outposts
     - 12h later: collect, change 38 outposts
@@ -237,21 +237,22 @@ Not read yet (adapters to build): Stat engine: last run 2026-12-05 on save 20261
 - Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (520K credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Bish
-- T2 Worship: run corgan's 'Glublin 230 hold + boss DPS' plan on Glublin - Forest Outskirts (souls 46.5M -> 51M/hr (+10%), best wave 197.5) [gates breeding: Menagerie rank 6 -> 7 needs 3 shells]
-- T2 Craft Brimstone Aegistaff (Anvil) (damage +18.9% over your Magnifique Godcaster, coins +1.4%; trade: drop rate -0.2%; needs 1 Magnifique Godcaster, 2,000 Deepsea Soul, 100,000 Scaled Fragment; a material is gear worn on your account: unequip it first (base stats, my read on the trade))
-- T2 Divinity: level Snehebatu blessing 140 -> 141 (now +364% Divinity PTS Gain; costs 1.86e+35 bits, you have 2.16e+66)
-- T2 Divinity: level Arctis blessing 140 -> 141 (now +546% Divinity PTS Gain; costs 3.62B gold, you have 114B)
-- T2 Divinity: level Nobisect blessing 168 -> 169 (now +8,400 All Skill Efficiency; costs 3.30e+63 bits, you have 2.16e+66)
-- T2 Divinity: level Goharut blessing 138 -> 139 (now +718% Sailing Speed; costs 4.80e+63 bits, you have 2.16e+66)
-- T2 Divinity: level Omniphau blessing 140 -> 141 (now +728% Divinity PTS Gain; costs 43.5M particles, you have 46.6B)
-- T2 Divinity: level Purrmep blessing 199 -> 200 (now +776% Sailing Speed; costs 1.17e+35 coins, you have 1.49e+38)
-- T2 Divinity: level Flutterbis blessing 130 -> 131 (now +169% Total Damage; costs 894M particles, you have 46.6B)
-- T2 Divinity: level Kattlekruk blessing 114 -> 115 (now +148% Total Damage; costs 7.40e+63 bits, you have 2.16e+66)
-- T2 Divinity: level Bagur blessing 80 -> 81 (now +520% Sailing Speed; costs 13.3M particles, you have 46.6B)
-- T2 God Rank: make offering 1 for rank 7, 4.71B points a try at 1% (a sure rank costs 471B; you have 56B above corgan's spiral reserve (393B kept); rank up = +3.3% class factor)
-- T2 Killroy: run W3 Thermonuclear Climb this week (Mage slot) (sim ~721 kills, ~43 skulls (best of 3 eligible; next best Naut 605))
-- T3 Coral Kid: buy Class EXP 5 -> 6 (+3.2% claim; costs 580M points, you have 56B above the spiral reserve)
-- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored)
+- T2 Worship: run corgan's 'Glublin 230 hold + boss DPS' plan on Glublin - Forest Outskirts (souls 46.5M -> 51M/hr (+10%), best wave 197.5) [gates breeding: Menagerie rank 6 -> 7 needs 3 shells] [save 59.6h older]
+- T2 Craft Brimstone Aegistaff (Anvil) (damage +18.9% over your Magnifique Godcaster, coins +1.4%; trade: drop rate -0.2%; needs 1 Magnifique Godcaster, 2,000 Deepsea Soul, 100,000 Scaled Fragment; a material is gear worn on your account: unequip it first (crafts from save 20261224T0244, 60h older than latest) (base stats, my read on the trade)) [save 59.6h older]
+- T2 Divinity: level Snehebatu blessing 140 -> 141 (now +364% Divinity PTS Gain; costs 1.86e+35 bits, you have 1.96e+67)
+- T2 Divinity: level Arctis blessing 140 -> 141 (now +546% Divinity PTS Gain; costs 3.62B gold, you have 2.78T)
+- T2 Divinity: level Nobisect blessing 168 -> 169 (now +8,400 All Skill Efficiency; costs 3.30e+63 bits, you have 1.96e+67)
+- T2 Divinity: level Goharut blessing 138 -> 139 (now +718% Sailing Speed; costs 4.80e+63 bits, you have 1.96e+67)
+- T2 Divinity: level Omniphau blessing 140 -> 141 (now +728% Divinity PTS Gain; costs 43.5M particles, you have 70.1B)
+- T2 Divinity: level Purrmep blessing 199 -> 200 (now +776% Sailing Speed; costs 1.17e+35 coins, you have 1.62e+40)
+- T2 Divinity: level Flutterbis blessing 130 -> 131 (now +169% Total Damage; costs 894M particles, you have 70.1B)
+- T2 Divinity: level Kattlekruk blessing 114 -> 115 (now +148% Total Damage; costs 7.40e+63 bits, you have 1.96e+67)
+- T2 Divinity: level Bagur blessing 80 -> 81 (now +520% Sailing Speed; costs 13.3M particles, you have 70.1B)
+- T2 God Rank: make offering 1 for rank 7, 4.71B points a try at 1% (a sure rank costs 471B; you have 56B above corgan's spiral reserve (393B kept); rank up = +3.3% class factor) [save 59.6h older]
+- T2 Killroy: run W3 Thermonuclear Climb this week (Mage slot) (sim ~721 kills, ~43 skulls (best of 3 eligible; next best Naut 605)) [save 59.6h older]
+- T2 Super Talents: you have 1 point to spend (unspent on the save)
+- T3 Coral Kid: buy Class EXP 5 -> 6 (+3.2% claim; costs 580M points, you have 56B above the spiral reserve) [save 59.6h older]
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 29 talents can't be scored) [save 59.6h older]
     - #9 Unt'wis'ted Robes, book to 364: +14.2% coins, takes 130 points
     - #16 Knowledge Is Power, book to 364: +11.2% damage (other preset), takes 120 points
     - #34 Symbols Of Beyond ~p, book to 364: +1.98% damage (other preset), takes 90 points
@@ -260,25 +261,23 @@ Not read yet (adapters to build): Stat engine: last run 2026-12-05 on save 20261
 - Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (518K credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Tacular
-- T1 W7 Meritocracy: vote shiny critters (+700%), then short boxes on shiny targets (rare shiny week; every trap already hits the shiny cap, so the multiplier is pure gain per collection)
-- T2 Breeding: put Quenchie on the shiny fence (next level is +3% shiny speed for 24.1K EXP; Wode Board (26 on the fence) needs 45.5K for the same. After that: Crescent Spud (27.9K), Wode Board (45.5K))
-- T2 Craft Brimstone Launcher (Anvil) (damage +49.8% over your Doublestring Godshooter, kills/hr +48.9%, coins +0.5%; needs 1 Doublestring Godshooter, 2,000 Deepsea Soul, 100,000 Cracked Shell; a material is gear worn on your account: unequip it first; 2 more crafts over +5% for this character (base stats, my read on the trade))
-- T2 Killroy: run W1 The Base Of The Bark this week (Archer slot) (sim ~1.45K kills, ~59 skulls (best of 2 eligible; next best Ticles 211))
+- T1 Level Bunny Brew 12 -> 13 now (W2 alchemy) (you hold 1.05B Bunny, it needs 1B) [save 59.6h older]
+- T1 Level Goosey Glug 12 -> 13 now (W2 alchemy) (you hold 1.05B Honker, it needs 1B) [save 59.6h older]
+- T2 Breeding: put Quenchie on the shiny fence (next level is +3% shiny speed for 24.1K EXP; Wode Board (26 on the fence) needs 45.5K for the same. After that: Crescent Spud (27.9K), Wode Board (45.5K)) [save 59.6h older]
+- T2 Craft Brimstone Launcher (Anvil) (damage +49.8% over your Doublestring Godshooter, kills/hr +48.9%, coins +0.5%; needs 1 Doublestring Godshooter, 2,000 Deepsea Soul, 100,000 Cracked Shell; a material is gear worn on your account: unequip it first; 2 more crafts over +5% for this character (crafts from save 20261224T0244, 60h older than latest) (base stats, my read on the trade)) [save 59.6h older]
+- T2 Killroy: run W1 The Base Of The Bark this week (Archer slot) (sim ~1.45K kills, ~59 skulls (best of 2 eligible; next best Ticles 211)) [save 59.6h older]
 - T2 Super Talents: you have 1 point to spend (unspent on the save)
-- T2 Put 1 trap on Bunny (10h) for Bunny Brew 8 -> 9 (needs 622k more, one 10h box of 1 covers it)
-- T2 Put 1 trap on Honker (10h) for Goosey Glug 8 -> 9 (needs 960k more, one 10h box of 1 covers it)
-- T2 Put 2 traps on Mousey (10h) for Bubonic Burp 12 -> 13 (needs 889M more, one 10h box of 2 covers it)
-- T3 Compass: spend your dust, 479 levels (+40% form damage, +18% dust)
-    - 1. Tempest Damage 168 -> 215
-    - 2. Tempest Damage III 162 -> 267
-    - 3. Mountains of Dust 33 -> 55
-    - 4. De Dust I 184 -> 229
+- T3 Compass: spend your dust, 497 levels (+42% form damage, +19% dust)
+    - 1. Tempest Damage 168 -> 216
+    - 2. Tempest Damage III 162 -> 268
+    - 3. Mountains of Dust 33 -> 56
+    - 4. De Dust I 184 -> 230
     - 5. Abomination Slayer I 210 -> 249
     - 6. Abomination Slayer XIX 37 -> 52
-- T3 Dead DNA: trash every pet you don't keep, 9 to 11 DNA each (game code: Rock Tumbler +6 per trash, Crucible x1; about 8 trashes for Grand Martial 56. Biggest lever: Crucible wave 5 (you're at 0) makes it 11 to 14 (Crucible opens from Luminous Menagerie))
-- T3 Breeding: 3 territory pet swaps, about +5.0% spice (Dr. Def, phD MD: Stilted Seeker (165K) out, stored Stilted Seeker (Borger gene, 270K) in; Branchial Heirarchy: Mafioso (189K) out, stored Mafioso (Forager gene, 370K) in; The Beach Boys: Stilted Seeker (171K) out, stored Stilted Seeker (Borger gene, 309K) in (Toolbox forage formula; spice per bar fill is my read))
+- T3 Dead DNA: trash every pet you don't keep, 9 to 11 DNA each (game code: Rock Tumbler +6 per trash, Crucible x1; about 25 trashes for Grand Martial 58. Biggest lever: Crucible wave 5 (you're at 0) makes it 11 to 14 (Crucible opens from Luminous Menagerie))
+- T3 Breeding: 3 territory pet swaps, about +2.4% spice (The Beach Boys: Stilted Seeker (171K) out, stored Stilted Seeker (Borger gene, 270K) in; The Beach Boys: Mafioso (198K) out, stored Gelatinous Cuboid (Flashy gene, 382K) in; The Sands of Time: Stilted Seeker (175K) out, stored Crescent Spud (Monolithic gene, 456K) in (Toolbox forage formula; spice per bar fill is my read))
 - T3 Breeding: to push it, kill actively with Whale Wallop (about 2,400 active kills = 1 extra hour on the fence, eggs and spices (idleon.wiki). AFK and candy kills don't count)
-- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 35 talents can't be scored)
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 35 talents can't be scored) [save 59.6h older]
     - #2 High Polymer Limbs, book to 364: +21.8% damage, takes 124 points
     - #10 Garb Of Un'agi'ng Quality, book to 364: +13.5% coins, takes 126 points
     - #20 Bear Trap, book to 364: +6.16% kills, takes 152 points
@@ -288,15 +287,14 @@ Not read yet (adapters to build): Stat engine: last run 2026-12-05 on save 20261
 - T3 Retool 12x Silver Obol of Pop Pop (+1 % DROP RATE and +2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
 - T3 Retool 2x Platinum Obol of Yahtzee Sixes (+1 % DROP RATE and +4 LUK still open (about 1 in 307 retools for the best roll, my read on the spread))
 - T3 Retool Molten Obol of Dead Divine (+1 % ALL AFK GAIN still open (retool range unsourced for this obol (no tier in the wiki table)))
-- T3 Traps for Poison Tincture 6 -> 7: 32.5k more shiny Froge (all 88 traps on it at 10h: 11 days; 20-min boxes: 9h (re-placed by hand))
-- T3 Traps on Honker for Gargantuan Critta Pouch (anvil craft, not on your Slab yet) (needs 1.5M Honker (hold 39.8k))
+- T3 Traps for Poison Tincture 6 -> 7: 32.5k more shiny Froge (all 88 traps on it at 10h: 11 days; 20-min boxes: 9h (re-placed by hand)) [save 59.6h older]
 - Park AFK: W7 The Clamworks, nothing finishes here, stay parked (101K credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Totle
-- T2 Craft Brimstone Armament (Anvil) (damage +5.8% over your Mining Overalls, coins +2.8%; needs 1 Emperor Sokutai Ho, 2,000,000 Litterbug, 100,000 Prehistrium Bar (base stats, my read on the trade))
+- T2 Craft Brimstone Armament (Anvil) (damage +5.8% over your Mining Overalls, coins +2.8%; needs 1 Emperor Sokutai Ho, 2,000,000 Litterbug, 100,000 Prehistrium Bar (crafts from save 20261224T0244, 60h older than latest) (base stats, my read on the trade)) [save 59.6h older]
 - T2 Super Talents: you have 2 points to spend (unspent on the save)
-- T3 Research: move 13 shapes/lenses (corgan +36.3% research exp/hr; level 57, 3.65M -> 4.98M exp/hr; next level in ~21.4h) [gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)]
-- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored)
+- T3 Research: move 13 shapes/lenses (corgan +36.3% research exp/hr; level 57, 3.65M -> 4.98M exp/hr; next level in ~21.4h) [gates spelunking: Griffy high-tier sushi strategy (tier 54, Perfectos)] [save 59.6h older]
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored) [save 59.6h older]
     - #8 Lucky Hit, book to 364: +14.7% damage (other preset), takes 219 points
     - #15 Voodoo Statufication, book to 364: +12% Spelunking EXP, takes 84 points
     - #27 F'luk'ey Fabrics, book to 364: +3.59% damage (other preset), takes 174 points
@@ -305,10 +303,10 @@ Not read yet (adapters to build): Stat engine: last run 2026-12-05 on save 20261
 - Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (337K credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Matic
-- T2 Refinery: use Refinery Throttle (daily, your call) [feeds salt lick: salts pay for Salt Lick levels]
-- T2 Craft Brimstone Warraxe (Anvil) (damage +53.3% over your Massive Godbreaker, coins +0.9%; needs 1 Massive Godbreaker, 2,000 Deepsea Soul, 100,000 Earl Tail; a material is gear worn on your account: unequip it first; 3 more crafts over +5% for this character (base stats, my read on the trade))
-- T2 Super Talents: you have 3 points to spend (unspent on the save)
-- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored)
+- T2 Refinery: use Refinery Throttle (daily, your call) [feeds salt lick: salts pay for Salt Lick levels] [save 59.6h older]
+- T2 Craft Brimstone Warraxe (Anvil) (damage +53.3% over your Massive Godbreaker, coins +0.9%; needs 1 Massive Godbreaker, 2,000 Deepsea Soul, 100,000 Earl Tail; a material is gear worn on your account: unequip it first; 3 more crafts over +5% for this character (crafts from save 20261224T0244, 60h older than latest) (base stats, my read on the trade)) [save 59.6h older]
+- T2 Super Talents: you have 1 point to spend (unspent on the save)
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored) [save 59.6h older]
     - #1 'str'ess Tested Garb, book to 364: +23.2% coins, takes 204 points
     - #7 Carry A Big Stick, book to 364: +14.9% damage (other preset), takes 87 points
     - #17 Strength In Numbers, book to 364: +7.48% damage (other preset), takes 161 points
@@ -321,9 +319,9 @@ Not read yet (adapters to build): Stat engine: last run 2026-12-05 on save 20261
 - Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (497K credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Naut
-- T2 Craft Brimstone Aegistaff (Anvil) (damage +54.2% over your Magnifique Godcaster, coins +2.1%; trade: drop rate -0.2%; needs 1 Magnifique Godcaster, 2,000 Deepsea Soul, 100,000 Scaled Fragment; a material is gear worn on your account: unequip it first; 2 more crafts over +5% for this character (base stats, my read on the trade))
+- T2 Craft Brimstone Aegistaff (Anvil) (damage +54.2% over your Magnifique Godcaster, coins +2.1%; trade: drop rate -0.2%; needs 1 Magnifique Godcaster, 2,000 Deepsea Soul, 100,000 Scaled Fragment; a material is gear worn on your account: unequip it first; 2 more crafts over +5% for this character (crafts from save 20261224T0244, 60h older than latest) (base stats, my read on the trade)) [save 59.6h older]
 - T2 Super Talents: you have 1 point to spend (unspent on the save)
-- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 28 talents can't be scored)
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 28 talents can't be scored) [save 59.6h older]
     - #11 Unt'wis'ted Robes, book to 364: +13.4% coins (other preset), takes 125 points
     - #14 Knowledge Is Power, book to 364: +12% damage (other preset), takes 135 points
     - #35 Believer Strength, book to 364: +1.78% damage (other preset), takes 264 points
@@ -332,10 +330,10 @@ Not read yet (adapters to build): Stat engine: last run 2026-12-05 on save 20261
 - Park AFK: W7 Balloon Bay, nothing finishes here, stay parked (343K credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Topher
-- T2 Craft Brimstone Warraxe (Anvil) (damage +26.1% over your Massive Godbreaker, coins +0.5%; needs 1 Massive Godbreaker, 2,000 Deepsea Soul, 100,000 Earl Tail; a material is gear worn on your account: unequip it first (base stats, my read on the trade))
+- T2 Craft Brimstone Warraxe (Anvil) (damage +26.1% over your Massive Godbreaker, coins +0.5%; needs 1 Massive Godbreaker, 2,000 Deepsea Soul, 100,000 Earl Tail; a material is gear worn on your account: unequip it first (crafts from save 20261224T0244, 60h older than latest) (base stats, my read on the trade)) [save 59.6h older]
 - T2 Super Talents: you have 1 point to spend (Griffy/Pulse picks, in their order: preset 2 (skilling): Worming Undercover, Dank Ranks, Agricultural 'preciation)
-- T3 Lab: swap Conductive Processor for Silkrode Nanochip (+5.07% kills while fighting, nothing that counts drops; spare chip from the Repository)
-- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 35 talents can't be scored)
+- T3 Lab: swap Conductive Processor for Silkrode Nanochip (+5.07% kills while fighting, nothing that counts drops; spare chip from the Repository) [save 59.6h older]
+- T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 35 talents can't be scored) [save 59.6h older]
     - #3 Carry A Big Stick, book to 364: +21.5% damage, takes 124 points
     - #5 'str'ess Tested Garb, book to 364: +16.6% coins, takes 157 points
     - #18 Strength In Numbers, book to 364: +7.38% damage, takes 146 points
@@ -348,10 +346,11 @@ Not read yet (adapters to build): Stat engine: last run 2026-12-05 on save 20261
 - Park AFK: W7 The Clamworks, nothing finishes here, stay parked (119K credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Tachio
-- T2 Craft Marbiglass Netting (Anvil) (Catching efficiency +5.9% over your Copper Netted Net; needs 1 Dreadlo Matted Netting, 2,000,000 Dream Particulate; a material is gear worn on your account: unequip it first; 1 more craft over +5% for this character (base stats, my read on the trade))
+- T1 Claim AFK gains first: 21h unclaimed (over the 20h bar; on paying_respect at Justice)
+- T2 Craft Marbiglass Netting (Anvil) (Catching efficiency +5.9% over your Copper Netted Net; needs 1 Dreadlo Matted Netting, 2,000,000 Dream Particulate; a material is gear worn on your account: unequip it first; 1 more craft over +5% for this character (crafts from save 20261224T0244, 60h older than latest) (base stats, my read on the trade)) [save 59.6h older]
 - T2 Super Talents: you have 3 points to spend (unspent on the save)
 - T3 Lab: Tachio needs time in the lab (Lab 61, gets souped up at 75)
-- T3 Library: top 3 books (ranked out of 53 on the account, by what the full book gives once the points are in)
+- T3 Library: top 3 books (ranked out of 53 on the account, by what the full book gives once the points are in) [save 59.6h older]
     - #31 Sharpened Axe, book to 364: +2.32% damage (other preset), takes 264 points
     - #32 Gilded Sword, book to 364: +2.11% damage, takes 264 points
     - #44 Lucky Clover, book to 364: +1.19% damage (other preset), takes 264 points

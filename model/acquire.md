@@ -11,8 +11,7 @@ kind: in-game = obtainable by playing; paid = gem shop/bundle; event = limited-t
 - **Nine Dart Finish** [in-game] 9% Drop Rate Multi, 9% AFK Gains Multi · Throwy Darts minigame (9 bullseyes in a row)
 - **Ultra Unboxer** [in-game] 3% Drop Rate, +3 all stats · Guild Giftbox
 
-## Capes missing (8)
-- **Beeg Egg** [paid] 300% Bigger Damage, 10% AFK Gains Multi · Gem Shop
+## Capes missing (7)
 - **Bladed Rucksack** [paid] 500% Bigger Damage · Gem Shop
 - **Dragonroll Mantlepiece** [paid] 100% More Kills, 100% Bigger Damage · Gem Shop
 - **Easter Egg Backpack** [paid] 10% Total Damage · Bundle
@@ -21,7 +20,7 @@ kind: in-game = obtainable by playing; paid = gem shop/bundle; event = limited-t
 - **Giant Violet** [paid/event] 10% All Stats · Gem Shop, Choco Box
 - **Lovely Balloon** [paid] 250% Drop Rate · Gem Shop
 
-## Nametags missing (22)
+## Nametags missing (21)
 - **Tome Elite Nametag** [in-game] 12% Damage Multi, 12% Multikill per Tier · Tome rank reward (Tome score tiers)
 - **Tome Expert Nametag** [in-game] 10% Total Damage, 10% Mob Respawn · Tome rank reward (Tome score tiers)
 - **Tome Master Nametag** [in-game] 17% Bonus Kills, 17% All Stats · Tome rank reward (Tome score tiers)
@@ -33,7 +32,6 @@ kind: in-game = obtainable by playing; paid = gem shop/bundle; event = limited-t
 - **All That Glitters Nametag** [event] 250% Monster XP, 50% Class Exp Multi · Events
 - **Deadbones Nametag** [paid/event] 25% Drop Rate Multi, 35% Drop Rate · Events, Gem Shop, Summer Event
 - **Emerald Nametag** [event] 25% Kills in World 6 · Edible Coin, Events, Potluck
-- **Grand Egg Nametag** [paid] 25% AFK Gains Multi, 25% Bigger Damage · Gem Shop
 - **Lovely Day Nametag** [paid/event] 60% Damage, 200% Money · Events, Gem Shop
 - **Pot of Gold Nametag** [event] 30% Drop Rate Multi, 100% Money · Events, Potluck
 - **Singed Nametag** [event] 50% Damage, 10% Kills in World 7 · Events

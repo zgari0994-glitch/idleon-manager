@@ -1,22 +1,22 @@
 {
- "snapshot": "20261224T0244",
+ "snapshot": "20261226T1418",
  "ranking": [
   {
    "system": "The Hole",
-   "score": 2.02,
+   "score": 1.93,
    "weight": 3,
    "parts": [
     {
      "label": "Motherlode/Hive/Evertree layer (average)",
-     "now": 13,
+     "now": 15,
      "target": 25,
-     "gap": 0.48
+     "gap": 0.4
     },
     {
      "label": "monument hours (average)",
-     "now": 481,
+     "now": 784,
      "target": 24000,
-     "gap": 0.9799444444444444
+     "gap": 0.9673472222222222
     },
     {
      "label": "opals",
@@ -31,23 +31,6 @@
     "0NVSqow7ohc -",
     "RMrszbSnOts -",
     "glvAam8Mol8 00:04:26"
-   ]
-  },
-  {
-   "system": "Ore Munchers",
-   "score": 1.5,
-   "weight": 1.5,
-   "parts": [
-    {
-     "label": "Lunarite rank",
-     "now": 0,
-     "target": 5,
-     "gap": 1.0
-    }
-   ],
-   "why": "Pulse: AFK time is best spent here since the Dec 13 patch",
-   "cites": [
-    "hWKYgS0ALBk -"
    ]
   },
   {
@@ -82,14 +65,14 @@
   },
   {
    "system": "Cooking",
-   "score": 1.2,
+   "score": 1.0,
    "weight": 3,
    "parts": [
     {
      "label": "Cooking mastery",
-     "now": 9,
+     "now": 10,
      "target": 15,
-     "gap": 0.4
+     "gap": 0.33333333333333337
     }
    ],
    "why": "Pulse: one of the big four mechanics for progress",
@@ -193,44 +176,26 @@
   },
   {
    "system": "Alchemy",
-   "score": 0.69,
+   "score": 0.64,
    "weight": 3,
    "parts": [
     {
      "label": "% of scaling bubbles at 70%+",
-     "now": 84,
+     "now": 86,
      "target": 100,
-     "gap": 0.16393442622950816
+     "gap": 0.1393442622950819
     },
     {
      "label": "% of vials at 13",
-     "now": 70,
+     "now": 71,
      "target": 100,
-     "gap": 0.29885057471264365
+     "gap": 0.28735632183908033
     }
    ],
    "why": "Pulse: weak alchemy means a weak account",
    "cites": [
     "ZbaPEpGKh7I -",
     "YP8s3zN6tSM -"
-   ]
-  },
-  {
-   "system": "Stamps",
-   "score": 0.58,
-   "weight": 2,
-   "parts": [
-    {
-     "label": "total stamp levels",
-     "now": 10644,
-     "target": 15000,
-     "gap": 0.2904
-    }
-   ],
-   "why": "Will309's total for this stage",
-   "cites": [
-    "ZbaPEpGKh7I -",
-    "0NVSqow7ohc -"
    ]
   },
   {
@@ -251,38 +216,38 @@
    ]
   },
   {
+   "system": "Stamps",
+   "score": 0.57,
+   "weight": 2,
+   "parts": [
+    {
+     "label": "total stamp levels",
+     "now": 10735,
+     "target": 15000,
+     "gap": 0.2843333333333333
+    }
+   ],
+   "why": "Will309's total for this stage",
+   "cites": [
+    "ZbaPEpGKh7I -",
+    "0NVSqow7ohc -"
+   ]
+  },
+  {
    "system": "Greenstacks",
-   "score": 0.42,
+   "score": 0.4,
    "weight": 1,
    "parts": [
     {
      "label": "green stacks",
-     "now": 233,
+     "now": 242,
      "target": 400,
-     "gap": 0.4175
+     "gap": 0.395
     }
    ],
    "why": "Pulse: 400 should be achievable late",
    "cites": [
     "glvAam8Mol8 -"
-   ]
-  },
-  {
-   "system": "Summoning",
-   "score": 0.35,
-   "weight": 3,
-   "parts": [
-    {
-     "label": "Endless wins",
-     "now": 221,
-     "target": 250,
-     "gap": 0.11599999999999999
-    }
-   ],
-   "why": "Pulse calls Endless a cornerstone of a strong account",
-   "cites": [
-    "OdkqPy1Rxqw -",
-    "YP8s3zN6tSM -"
    ]
   },
   {
@@ -334,6 +299,41 @@
    "why": "Will309: tower defense",
    "cites": [
     "0NVSqow7ohc -"
+   ]
+  },
+  {
+   "system": "Summoning",
+   "score": 0.0,
+   "weight": 3,
+   "parts": [
+    {
+     "label": "Endless wins",
+     "now": 250,
+     "target": 250,
+     "gap": 0
+    }
+   ],
+   "why": "Pulse calls Endless a cornerstone of a strong account",
+   "cites": [
+    "OdkqPy1Rxqw -",
+    "YP8s3zN6tSM -"
+   ]
+  },
+  {
+   "system": "Ore Munchers",
+   "score": 0.0,
+   "weight": 1.5,
+   "parts": [
+    {
+     "label": "Lunarite rank",
+     "now": 10,
+     "target": 5,
+     "gap": 0
+    }
+   ],
+   "why": "Pulse: AFK time is best spent here since the Dec 13 patch",
+   "cites": [
+    "hWKYgS0ALBk -"
    ]
   },
   {

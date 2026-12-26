@@ -1,28 +1,29 @@
 {
- "save": "20261224T0244",
+ "save": "20261226T1418",
  "goal": {
-  "name": "Spelunking: lore boss 7/10 in cave 7 (boss at depth 70; cave 7 not entered yet; next unbroken object there needs POW 2,000,000,000,000,000,000,000 (you have 516,029,018,801,839,144,960)). Unlocks: Sigils can be upgraded a 4th time to Ethereal!; Each one also gives +0.2% Prisma Bubble Multi!",
-  "why": "Unlocks: Sigils can be upgraded a 4th time to Ethereal!; Each one also gives +0.2% Prisma Bubble Multi!",
-  "now": "6 of 10 lore bosses beaten. Next: Bizarrio (boss at depth 70, not entered yet)",
-  "target": "Bizarrio",
+  "name": "Spelunking: lore boss 8/10 in cave 8 (boss at depth 100; best depth 100; next unbroken object there needs POW 2,500,000,000,000,000,226,492,416 (you have 9,688,670,559,543,719,100,416)). Unlocks: Get a brand new Shape for your Research Grid!",
+  "why": "Unlocks: Get a brand new Shape for your Research Grid!",
+  "now": "7 of 10 lore bosses beaten. Next: Glitter End (boss at depth 100, your best there is 100)",
+  "target": "Glitter End",
   "prereqs": [
    {
     "who": "Autistomatic",
-    "do": "Get into Bizarrio (not entered yet). How the next cave opens isn't in the data: check in game and tell me"
+    "do": "Reach depth 100 in Glitter End (best 100) and beat its lore boss"
    }
   ],
   "levers": [],
   "unknown": [],
   "needs": [
-   "#1 Spelunking (Matic): its next 4 caves unlock things other systems are waiting on (Teal Summoning, +30 meal levels, Ethereal Sigils)",
+   "#1 Spelunking (Matic): its next 3 caves unlock things other systems are waiting on (Teal Summoning, +30 meal levels, Ethereal Sigils)",
    "#2 The Tesseract (Cat): still at tier 3 of 4, a stage behind the rest of the account",
    "#3 Compass (Tacular): still at tier 4 of 6, a stage behind the rest of the account"
   ],
   "flag": "",
   "weekly": [
-   "Bonus Ballot (W2): Boosts Divinity PTS gain by 1.60x and Divinity EXP Gain by +60% (x2.81)",
-   "Meritocracy (W7): Multiplies Feather and Fish production Rate by 174.25x for your friends Orion and Poppy (x1.75)",
-   "everyone: Divinity week: put spare characters on the Divinity platform (Pulse: end gamers sweat Divinity week (talent levels, class EXP, coral))"
+   "Bonus Ballot (W2): Boosts Divinity PTS gain by 1.60x and Divinity EXP Gain by +60% (x2.88)",
+   "Meritocracy (W7): All of your Statues give 1.91x higher bonuses than normal (x1.82)",
+   "everyone: Divinity week: put spare characters on the Divinity platform (Pulse: end gamers sweat Divinity week (talent levels, class EXP, coral))",
+   "Autistocat: Statue week: push Emperor showdowns now (Pulse)"
   ]
  },
  "chars": [
@@ -36,17 +37,17 @@
      "why": "Each one raises the chance to discover new crops. Lock them before bean trades so a trade can't empty them (Griffy does this)",
      "sub": [
       "Weakest families: Basic (20 of 21), Mushie (22 of 23), Sushi (22 of 23)",
+      "Spend 58 Land Rank points, Toolbox's optimizer puts them into the Evolution boosts",
       "Night Market (162 beans): buy Exp Gmo first",
       "Day Market is paid in crops and 1 upgrades are waiting on them",
-      "Farming: Stacks for Evolution Gmo (200 crops) (290 / 180) READY",
-      "Farming: Stacks for Speed Gmo (1000 crops) (290 / 180) READY"
+      "Farming: Stacks for Evolution Gmo (200 crops) (290 / 180) READY"
      ]
     },
     {
-     "do": "Cooking: push Level up the remaining 74 meals to 1502,948 remaining levels = 985 NMLB triggers to 74 (now 0)",
+     "do": "Cooking: push Level up the remaining 74 meals to 1502,936 remaining levels = 980 NMLB triggers to 74 (now 0)",
      "why": "meals are account-wide buffs",
      "sub": [
-      "Lowest meals: Giga Chip 97, Singing Seed 98, Tasty Treat 99, Divorce Cake 100 (cap 150)",
+      "Lowest meals: Giga Chip 100, Divorce Cake 100, Singing Seed 102, Tasty Treat 102 (cap 150)",
       "Kitchens on the cheapest next levels: Turkey of Thank 111, Egg 111, Salad 111, Pie 111, Frenk Fries 111, Spaghetti 111, Corn 111, Garlic Bread 111, Garlicles Bread 111, Pizza 111",
       "Speed affordable now on kitchens 1, 2, 3, 4, 5, 6, 7, 8, 9, 10: spend every spice on Speed, none on Fire or Luck (all recipes unlocked)",
       "Meals cap at level 150 (180 max)",
@@ -58,7 +59,7 @@
      "why": "bone upgrades are account buffs",
      "sub": [
       "212 more upgrade levels unlock Death of the Atom Price",
-      "Cheap and on AutoReview's list: Death of the Atom Price (1.6M Bovinae)",
+      "Cheap and on AutoReview's list: Death of the Atom Price (296K Bovinae)",
       "These also help other systems: Sacrifice of Harvest for Farming, Grey Tome Book for Talents, Superior Crop Research for Farming, Villager Extraciricular for The Hole, Talents for Me, not for Thee for Talents",
       "Push Grey Tome Book to 90 (now 81)",
       "Push Annihilation Stacks to 63 (now 57)"
@@ -68,7 +69,7 @@
      "do": "Fish prints: printing: Goldfish (26.7B), Kraken (2M) | samples held: Equinox Fish 2.2M, Goldfish 26.7B, Hermit Can 11.4B, Bloach 1.3B, Jellyfish 5.1B",
      "why": "prints feed resources while you sleep",
      "sub": [
-      "Gold Relic is at 15 of 140 days (2.05x print output)",
+      "Gold Relic is at 18 of 140 days (2.26x print output)",
       "Print day is when all 6 print buffs are done"
      ]
     },
@@ -81,8 +82,13 @@
      ]
     },
     {
-     "do": "Worship: worship level 98, charge full in 19d 9h",
+     "do": "Worship: worship level 98, charge full in 16d 23h",
      "why": "charge and souls keep worship moving",
+     "sub": []
+    },
+    {
+     "do": "Talents: switch to talent preset 1 (skilling) for where he is parked",
+     "why": "the other preset holds the wrong talents for this job",
      "sub": []
     },
     {
@@ -104,22 +110,20 @@
      "sub": []
     },
     {
-     "do": "ZOWs: 104 of 108 done. Closest:",
+     "do": "ZOWs: 106 of 108 done. Closest:",
      "why": "counted on your best Barbarian (him)",
      "sub": [
       "Dedotated Ram at Equinox Valley: 72K kills left",
-      "Glowfish at The Glowing Underbelly: 100K kills left",
-      "Pirate Deckhand at Pirate Mess Hall: 100K kills left"
+      "Pirate Deckhand at Pirate Mess Hall: 96K kills left"
      ]
     },
     {
-     "do": "CHOWs: 101 of 108 done. Closest:",
+     "do": "CHOWs: 103 of 108 done. Closest:",
      "why": "counted on your best Barbarian (him)",
      "sub": [
       "Spearfish at Pinpoint Summit: 64K kills left",
       "Dedotated Ram at Equinox Valley: 972K kills left",
-      "Glowfish at The Glowing Underbelly: 1M kills left",
-      "Pirate Deckhand at Pirate Mess Hall: 1M kills left"
+      "Pirate Deckhand at Pirate Mess Hall: 996K kills left"
      ]
     }
    ],
@@ -137,7 +141,7 @@
      "do": "Super talents: spend the open points",
      "why": "every pick is from Griffy or Pulse (resettable if needed)",
      "sub": [
-      "Talent preset 2 (fighting): 1 open, hold them (no sourced pick)"
+      "Talent preset 2 (fighting): 2 open, hold them (no sourced pick)"
      ]
     },
     {
@@ -146,7 +150,7 @@
      "sub": []
     },
     {
-     "do": "Cooking mastery level 10 (rank 3): ladles held for the Equinox dream (100K at once, 91,908 owned)",
+     "do": "Cooking mastery level 10 (rank 3): ladles held for the Equinox dream (100K at once, 91,155 owned)",
      "why": "mastery ranks unlock with ladles used and Divorce Cake levels; the Equinox dream comes first (Zack 2026-11-30)",
      "sub": [
       "After the dream: ladles one at a time on Divorce Cake, claiming each kitchen between (Griffy)",
@@ -175,13 +179,13 @@
    "class": "Arcane Cultist",
    "daily": [
     {
-     "do": "Alchemy: push Slabi Orefish to 540 (now 113)",
+     "do": "Alchemy: push Slabi Strength to 540 (now 124)",
      "why": "bubbles and vials are account-wide",
      "sub": [
       "Sigils are the weakest part of Alchemy (tier 1/8)",
-      "The Loot Pile sigil (more sailing chests) would take one character about 4 days",
+      "The Loot Pile sigil (more sailing chests) would take one character about 3 days",
       "Seats follow the biggest need: move someone onto sigils only while something is waiting on them, and never empty the cauldrons",
-      "Bubble goals: Slabi Orefish 113 -> 540; Slabi Strength 110 -> 540; Slabi Orefish 113 -> 1140; Slabi Strength 110 -> 1140",
+      "Bubble goals: Slabi Strength 124 -> 540; Slabi Orefish 546 -> 1140; Slabi Strength 124 -> 1140; Roid Ragin (Printing!) 5937 -> 10000",
       "Bubbles: CREATORS: Diamond Chef is the first must-have for any level of progression and Prisma on it explodes cooking. (Griffy)"
      ]
     },
@@ -193,20 +197,21 @@
      ]
     },
     {
-     "do": "Summoning: claim the familiar EXP (53.4M EXP, 0.0d of it)",
+     "do": "Summoning: claim the familiar EXP (531M EXP, 0.5d of it)",
      "why": "winner bonuses are big multipliers",
      "sub": [
-      "Teal battles: 9 of 18 won",
-      "Push Maple and her Nostalgic SpearfishReward to 10 (now 9)",
-      "Push Extra Time (2x HP)Reward to 222 (now 221)",
-      "Push 179.87x Total DMG to 455 (now 180)"
+      "1 upgrades are basically free right now: Familiar",
+      "Teal battles: 10 of 18 won",
+      "Push Mr",
+      "Push Zerg SurpriseReward to 251 (now 250)",
+      "Push 281.04x Total DMG to 460 (now 281)"
      ]
     },
     {
      "do": "Tesseract: push Total Tesseract Upgrades to 4000 (now 2773)",
      "why": "",
      "sub": [
-      "30 Tesseract upgrades are affordable, cheapest first: Arcanist Defence III, Arcanist Defence, Villager Indoctrination, Ripple in Spacetime, Eternal Stream",
+      "33 Tesseract upgrades are affordable, cheapest first: Arcanist Defence III, Arcanist Defence, Villager Indoctrination, Ripple in Spacetime, Eternal Stream",
       "77 more levels unlock Astrology Cultism",
       "CREATORS: Build up the Arcane Cultist drop rate crystal on Flombeige before Royal Guardian settles there. (Pulse)",
       "Push Ethereal Opals to 20 (now 19)",
@@ -214,7 +219,7 @@
      ]
     },
     {
-     "do": "Emperor showdowns: use your 7 Emperor attempts on Autistocat and push past showdown 94",
+     "do": "Emperor showdowns: use your 10 Emperor attempts on Autistocat and push past showdown 94",
      "why": "Pulse: stand on the small platform next to the boss and auto attack so the skulls bounce; Skull + Aura only, 2nd-page damage talents, boost foods. Big pushes are best saved for statue week",
      "sub": [
       "CREATORS: Emperor bonuses arcade pick has many strong bonuses within it; A tier. (Pulse)",
@@ -226,7 +231,7 @@
      "why": "weekly",
      "sub": [
       "Killroy: 2 rooms this week",
-      "Push Current Skull Ratio to 66.7% (now 25.9%)",
+      "Push Current Skull Ratio to 66.7% (now 33.3%)",
       "Push Artifact Find to 100% (now 50.8%)"
      ]
     },
@@ -239,13 +244,18 @@
      ]
     },
     {
-     "do": "Worship: worship level 130, charge full in 38d 18h",
+     "do": "Worship: worship level 130, charge full in 36d 10h",
      "why": "charge and souls keep worship moving",
      "sub": []
     },
     {
      "do": "3D Printer slots: printing: Oak Logs (1.2T), Oak Logs (1.2T) | samples held: Oak Logs 1.2T, Bleach Logs 2.5B, Jungle Logs 1.7B, Potty Rolls 514M, Wispy Lumber 241M",
      "why": "",
+     "sub": []
+    },
+    {
+     "do": "Talents: switch to talent preset 1 (skilling) for where he is parked",
+     "why": "the other preset holds the wrong talents for this job",
      "sub": []
     },
     {
@@ -312,13 +322,13 @@
      "sub": [
       "Sailing: switch Siege Breaker to the skilling preset before gathering treasure (sailing talents only count there)",
       "Sailing: boats at Lv 400: 1, 2",
-      "Sailing gold track: Boat 3 (Lv 360 -> 400): nothing affordable yet",
-      "Sailing island squad (Boats 5-20): all to Safari Island (island 1) until its treasures cover Lv 400 for Boats 5, 6 (T1 907B short, T2 16.9B short)",
-      "Sailing level now (speed first): Boat 5 +0 speed +2 loot; Boat 6 +1 speed +0 loot"
+      "Sailing gold track: Boat 4 (Lv 309 -> 400): buy 0 speed + 14 loot levels now",
+      "Sailing island squad (Boats 5-20): all to Safari Island (island 1) until its treasures cover Lv 400 for Boats 5, 6 (T1 895B short, T2 15.4B short)",
+      "Sailing level now (speed first): Boat 5 +0 speed +4 loot; Boat 6 +1 speed +0 loot"
      ]
     },
     {
-     "do": "Bug prints: push Sailing to 140 (now 15)",
+     "do": "Bug prints: push Sailing to 140 (now 18)",
      "why": "prints feed resources while you sleep",
      "sub": [
       "Printing: Fly (27.8B), Fly (27.8B) | samples held: Fly 27.8B, Butterfly 63.3M, Sentient Cereal 36M, Fruitfly 20.4M, Worker Bee 7.9M"
@@ -331,18 +341,18 @@
       "Statue goals:",
       "Before farming Onyx: Level 313/364 booked Orb of Remembrance talent (Divine Knight only) (313 -> 364); Startue Exp bubble",
       "CREATORS: Voodoo statuification raises all statue bonuses for all characters; fantastic later but weak at 67% now (Griffy)",
-      "Push Artifact - The Onyx Lantern to 7 (now 4)"
+      "Push Artifact - The Onyx Lantern to 7 (now 5)"
      ]
     },
     {
-     "do": "Luminous Menagerie (own intervention): claim 7 missions",
+     "do": "Luminous Menagerie (own intervention): claim 5 missions",
      "why": "",
      "sub": [
-      "Buy Research EXP gains, Cooking Speed, Max LV for all Shrines in Cons, Organic Labels with Lumi (you have 57,127)",
-      "Next rank unlocks: 1.00x cheaper summoning upgrades per 50 upg LVs (rank 10 required)",
-      "Missions in progress: Account LV 11,782 / 12,000, Sneaking Mastery 3 / 4, Total Depths, including Manic 581 / 1,000, Crops Discovered 294 / 300",
-      "Mission 5: Achieve 150 Endless Summoning victoriesReady to claim! (221 / 150) READY",
-      "Push Shells needed for Menagerie Rank 10 to 4 (now 3)"
+      "Buy Research EXP gains, Cooking Speed, Max LV for all Shrines in Cons, Organic Labels with Lumi (you have 29,538)",
+      "Next rank unlocks: +0 Minehead Upgrade Doublers (rank 12 required)",
+      "Missions in progress: Account LV 12,307 / 14,000, Sneaking Mastery 3 / 4, Total Depths, including Manic 751 / 1,000, Crops Discovered 294 / 300",
+      "Push Shells needed for Menagerie Rank 12 to 5 (now 0)",
+      "Push Mission 1 to 14000 (now 12307)"
      ]
     },
     {
@@ -351,13 +361,13 @@
      "sub": []
     },
     {
-     "do": "W7 minis: spend 2 Legend Talent points: Coral Restoration first (Griffy: +60% daily coral, an absolute must)",
+     "do": "W7 minis: spend 7 Legend Talent points: Coral Restoration first (Griffy: +60% daily coral, an absolute must)",
      "why": "Keep Blue Ribbon and Extended Database on hold",
      "sub": [
       "TOP dailies: use 6 Jelly operations, play 3 Minehead tries, spend Sushi fuel (nearly full)",
       "Cheap Sushi upgrades: Hourly Wage Meter, Fastburn Fuel I, Fuel Capacity I, Customer Surcharge I, Fastburn Fuel II",
       "Clam: buy Pearl Value (3.2M pearls), Clam Comrades (39.1M pearls), Lucky Day (293K pearls), Multi-Scalping (78,458 pearls), Frugality (42,592 pearls), Pure Pearls (937K pearls)",
-      "Minehead: buy Base Damage I, Bettah Numbahs, Mega Damage I, Extra Lives",
+      "Minehead: buy Base Damage I, Numbahs, Bettah Numbahs, Mega Damage I",
       "Beat Clownhead next: +3% extra afk gains for research"
      ]
     },
@@ -377,7 +387,7 @@
      ]
     },
     {
-     "do": "Worship: worship level 117, charge full in 24d 1h",
+     "do": "Worship: worship level 117, charge full in 21d 15h",
      "why": "charge and souls keep worship moving",
      "sub": []
     },
@@ -385,13 +395,13 @@
      "do": "Sushi: spend bucks in this order",
      "why": "new sushi types give bonuses",
      "sub": [
-      "Fuel 58.7M / 58.7M, 31 sushi types unlocked",
+      "Fuel 83.1M / 83.1M, 31 sushi types unlocked",
       "Then Fastburn Fuel I and II (fuel per hour)",
       "Then Hourly Wage Meter and Customer Surcharge I (more bucks)"
      ]
     },
     {
-     "do": "Legend talents (Whallamus): 2 points unspent, spend in this order",
+     "do": "Legend talents (Whallamus): 7 points unspent, spend in this order",
      "why": "sourced order, best first",
      "sub": [
       "Two Time Jelly Operation (0/6): Pulse: big progression but 12 points and needs Jelly unlocked",
@@ -423,7 +433,7 @@
    ],
    "house": [
     {
-     "do": "Arcade: 51 balls, 15479 gold balls. Spend gold balls in this order from the current rotation:",
+     "do": "Arcade: 229 balls, 3039 gold balls. Spend gold balls in this order from the current rotation:",
      "why": "arcade shop bonuses are account-wide",
      "sub": [
       "Griffy: wait for a gold-ball multiplier event before spending balls"
@@ -438,7 +448,7 @@
      "do": "Super talents: spend the open points",
      "why": "every pick is from Griffy or Pulse (resettable if needed)",
      "sub": [
-      "Talent preset 1 (skilling): 1 open, hold them (no sourced pick)"
+      "Talent preset 1 (skilling): 2 open, hold them (no sourced pick)"
      ]
     },
     {
@@ -461,12 +471,12 @@
       "#35 Symbols of Beyond G 269 -> 360 (AutoReview library priority)",
       "#44 Teleki-net-ic Logs 298 -> 364 (AutoReview library priority)",
       "#45 Briar Patch Runner 298 -> 364 (Griffy: Super Briar Patch Runner to increase agility's effect on catching efficiency.)",
-      "#48 Piercing Arrow 332 -> 358 (Griffy: Plan is to put talent points into piercing arrow and bear trap for the rest of the run.)"
+      "#48 Piercing Arrow 332 -> 357 (Griffy: Plan is to put talent points into piercing arrow and bear trap for the rest of the run.)"
      ]
     }
    ],
    "part": [],
-   "park": "[JOB] W1 / Green Mushroom map (Spore Meadows) / Green Mushroom. Why: Smelting Every Day = chance per kill (multi-kill counts) of instant forge progress, so the easiest mob = most bars; side goal, back to Spelunking when hit. Finish: Copper Bars (Barium Mixture vial) 60.6M / 1B (6%). Source: Griffy gWnmQ6u_2oY 03:03 (2024-08-01, map); mechanic Griffy ypb7kpQov30 01:31 (2026-08-03) + Pulse DWEVaYI4iWA 38:25 (2026-09-20). Gap: no 2026 creator names a map; vial level costs not in parser\nnow: Lunarite on Astronomer Passageway (MINING)"
+   "park": "[JOB] W1 / Green Mushroom map (Spore Meadows) / Green Mushroom. Why: Smelting Every Day = chance per kill (multi-kill counts) of instant forge progress, so the easiest mob = most bars; side goal, back to Spelunking when hit. Finish: Copper Bars (Barium Mixture vial) 60.6M / 1B (6%). Source: Griffy gWnmQ6u_2oY 03:03 (2024-08-01, map); mechanic Griffy ypb7kpQov30 01:31 (2026-08-03) + Pulse DWEVaYI4iWA 38:25 (2026-09-20). Gap: no 2026 creator names a map; vial level costs not in parser\nnow:   on Magma Rivertown (Nothing)"
   },
   {
    "name": "Autistastic",
@@ -487,7 +497,7 @@
       "The salts use 2 Dune Soul per cycle and 5 Frigid Soul per cycle and 2 Breezy Soul per cycle",
       "Salt Lick Refinery Speed is 80/100, Autistopher can buy 5 more now",
       "Push Kraken Cosplayer to 240 (now 114)",
-      "Push Voidinator to 240 (now 77)",
+      "Push Voidinator to 240 (now 78)",
       "Push Nomadic-17: Atomic Potential: +14 Max LV for all atoms in the Atom Collider(1 to 20 (now 14)"
      ]
     },
@@ -497,31 +507,32 @@
      "sub": []
     },
     {
-     "do": "Gaming: push Current Snail Rank to 49 (now 18)",
-     "why": "bits and nuggets",
+     "do": "Gaming: the garden is full, harvest it",
+     "why": "Nothing new grows until you do",
      "sub": [
-      "the garden is full, harvest it",
-      "Dig with the shovel and collect the squirrel's acorns, neither has been touched in 7d",
-      "Snail is level 18 of 30 (59% success, 12% reset chance)",
-      "Next superbit: Slabby Research at 3.0e67 bits (you have 2.2e66)"
+      "Dig with the shovel and collect the squirrel's acorns, neither has been touched in 34h",
+      "Snail is level 18 of 30 (64% success, 10% reset chance)",
+      "Next superbit: Slabby Research at 3.0e67 bits (you have 2.0e67)",
+      "Step 2: Choose a safety level. 90.0% safety = 18 unspent mail (7 / 18) READY",
+      "Step 2: Choose a safety level. 95.0% safety = 30 unspent mail (7 / 30) READY"
      ]
     },
     {
-     "do": "Royal Guardian #1 (top unlock): push Royal Talent Points I to 200 (now 103)",
+     "do": "Royal Guardian #1 (top unlock): push Royal Talent Points I to 200 (now 114)",
      "why": "",
      "sub": [
       "Next Royal statue to build: Ymir the Frostborne",
       "Armory upgrades to push: Royal Talent Points I, Solo Militia Status, Blunder Outpost PTS",
-      "Affordable Armory upgrades: Resource Replenish, Yumyum Outpost PTS, Prismatic Guardian",
-      "Armory levels 503 / 520 for the next shelf",
-      "Next unlock at 520 armory levels (have 503): Super Talent Unban costs 518K RGres13 (have 3.2M)"
+      "Affordable Armory upgrades: Resource Replenish, Solo Militia Status, Prismatic Guardian, Parchment Surplus, Blunder Outpost PTS",
+      "Armory levels 578 / 590 for the next shelf",
+      "Next unlock at 590 armory levels (have 578): Weekly Skull Stipend costs 254K RGres15 (have 3.5M)"
      ]
     },
     {
      "do": "Islands: push 1.25x Dungeon Credits and Flurbos gained to 200 (now 132)",
      "why": "",
      "sub": [
-      "Islands: collect 29 garbage",
+      "Islands: collect 56 garbage",
       "Push Grumbie the Hatchet Hammer (Mega Grumblo) to 1 (now 0)"
      ]
     },
@@ -530,7 +541,7 @@
      "why": "",
      "sub": [
       "18 of 19 armor sets done",
-      "Prehistoric set (6 / 14 parts) gives 2.00x EXP Gain in all World 7 Skills",
+      "Prehistoric set (7 / 14 parts) gives 2.00x EXP Gain in all World 7 Skills",
       "Push Prehistoric Battlehair to 1 (now 0)",
       "Push Prehistoric Set to 1 (now 0)"
      ]
@@ -546,7 +557,7 @@
      "sub": []
     },
     {
-     "do": "Kilroy (weekly, warrior line): push Current Skull Ratio to 66.7% (now 25.9%)",
+     "do": "Kilroy (weekly, warrior line): push Current Skull Ratio to 66.7% (now 33.3%)",
      "why": "weekly",
      "sub": [
       "Push Artifact Find to 100% (now 50.8%)"
@@ -571,13 +582,18 @@
      ]
     },
     {
-     "do": "Worship: worship level 109, charge full in 19d 21h",
+     "do": "Worship: worship level 129, charge full in 24d 23h",
      "why": "charge and souls keep worship moving",
      "sub": []
     },
     {
      "do": "3D Printer slots: printing: Copper Ore (2T), Copper Ore (2T) | samples held: Copper Ore 2T, Iron Ore 714M, Gold Ore 340B, Dementia Ore 97.2M, Void Ore 70.4M",
      "why": "",
+     "sub": []
+    },
+    {
+     "do": "Talents: switch to talent preset 1 (skilling) for where he is parked",
+     "why": "the other preset holds the wrong talents for this job",
      "sub": []
     },
     {
@@ -605,17 +621,6 @@
      "why": "every pick is from Griffy or Pulse (resettable if needed)",
      "sub": [
       "Talent preset 1 (skilling): 2 open, hold them (no sourced pick)"
-     ]
-    },
-    {
-     "do": "Royal Guardian super talents: locked, 17 more Royal Armory upgrade levels (close, line up the points)",
-     "why": "Griffy + Pulse: RG talents can only be supered after that shelf. Hold these picks for it",
-     "sub": [
-      "Pit of Pages: Pulse: a 5-6x true multi, 100% worth a super on the scaling setup (feeds the POW goal)",
-      "Marble talent: Pulse: 100% worth a super",
-      "Orb talent: Pulse: 100% worth a super, probably top five",
-      "Regal Intervention: Pulse: one point gives most of it",
-      "Warbound Politics: Pulse: worth it on the main or second RG"
      ]
     },
     {
@@ -660,16 +665,17 @@
      ]
     },
     {
-     "do": "The Hole (all 15 caverns + villagers): shallow Caverns: Ore remaining to break Layer 11: -6.7K (100.0% / 100%) READY",
+     "do": "The Hole (all 15 caverns + villagers): shallow Caverns: Next Opal trade: 21.03B Gravel (100.0+% / 100%) READY",
      "why": "",
      "sub": [
-      "Glowshroom Tunnels: Level 4 More Wishes: Unlock the next Wish Type (148 / 25) READY",
-      "Glowshroom Tunnels: Level 1 Another Try: Reset investments for Opals, Conjuror PTS, Jar Collectible  (148 / 6) READY",
-      "Underground Overgrowth: Logs remaining to break Layer 13: -829.0K (100.0% / 100%) READY"
+      "Shallow Caverns: Gravel: 48 expansions28.34B owned28.34B to expand (100.0% / 100%) READY",
+      "Glowshroom Tunnels: Level 4 More Wishes: Unlock the next Wish Type (204 / 25) READY",
+      "Glowshroom Tunnels: Level 1 Another Try: Reset investments for Opals, Conjuror PTS, Jar Collectible  (204 / 6) READY",
+      "Underground Overgrowth: Logs remaining to break Layer 13: -843.1K (100.0% / 100%) READY"
      ]
     },
     {
-     "do": "Slab: slab: 356 items you've never picked up",
+     "do": "Slab: slab: 346 items you've never picked up",
      "why": "Each new one raises the slab bonus",
      "sub": []
     },
@@ -707,7 +713,7 @@
      "do": "Worship: charges much faster than the rest, probably from mage worship talents (my read)",
      "why": "charge and souls keep worship moving",
      "sub": [
-      "Worship level 166, charge full in 22d 12h"
+      "Worship level 166, charge full in 20d 1h"
      ]
     },
     {
@@ -775,24 +781,22 @@
    "class": "Wind Walker",
    "daily": [
     {
-     "do": "Sneaking: use today's charm rolls (36 symbol, 81 pristine left)",
+     "do": "Sneaking: use today's charm rolls (75 symbol, 120 pristine left)",
      "why": "They don't carry over",
      "sub": [
-      "Jade Emporium buys you can afford: Depth Charge Disposal (ninja upgrade costs are website-only, check in game)",
-      "Autistachio is behind on floors (everyone else is on 3)",
-      "Push Wind Walker Tab 5 to 487 (now 418)",
-      "Push Depth Charge Disposal:All Minehead opponents in Mr",
-      "Push Each regular Charm found today lowers this, from 0.1% down to 0% at 120 found ( to 23 (now 21)"
+      "Autistachio is behind on floors (everyone else is on 7)",
+      "Push Wind Walker Tab 5 to 488 (now 419)",
+      "Push Optimal Optometry:Your Optical Monocles give 1.35x more Insight EXP/hr, and your to 1 (now 0)"
      ]
     },
     {
-     "do": "Breeding: spend Dead DNA on Grand Martial of Shinytown first (faster shiny levels; Pulse: faster shinies are priority one)",
-     "why": "Other buys, cheapest first (no creator order): Grand Martial of Shinytown 53/300, Paint Bucket 1/100",
+     "do": "Breeding: push Bonuses from All Meals to 13 (now 5)",
+     "why": "pets and shinies",
      "sub": [
+      "Dead DNA buys, cheapest first (no creator order): Paint Bucket 1/100, Paint Bucket 1/100, Breedability Mobs 6/10",
       "Eggs are full",
       "Quickest shiny goals: Walking Stick for base critters per trap, Choccie for drop rate, Mashed Potato for base efficiency for all skills",
       "The Crucible (big cooking speed) opens through the Menagerie on Autisticles",
-      "Push Bonuses from All Meals to 13 (now 5)",
       "Push Farming Crop Depot - Crayon:+6,710/7532.1% Mobs to 330 (now 294)"
      ]
     },
@@ -806,22 +810,22 @@
      "why": "It's abomination #26 and it lets Tempest Form into the W3 town",
      "sub": [
       "Next Compass tier needs: Elemental Path 19 -> 20",
-      "Elemental Path's next level costs 9.33B stardust, you have 1.65T: buy it",
-      "59 upgrades cost almost nothing right now, just buy them: Sneaky Sale II, Tempest Defence, Tempest Defence I, Tempest Defence II, Sneaky Sale I, Abomination Slayer XII",
-      "Your call: Exalted Stamps (4.15T stardust) gives one more stamp exalt, but it delays Elemental Path by the same amount (you have 1.65T)",
-      "Print day: Moon of Print is 200 of 200, next level 95.3M stardust"
+      "Elemental Path's next level costs 1.72B stardust, you have 1.65T: buy it",
+      "85 upgrades cost almost nothing right now, just buy them: Sneaky Sale II, Tempest Defence, Tempest Defence I, Tempest Defence II, Sneaky Sale I, Abomination Slayer XII",
+      "Exalted Stamps (765B) + Elemental Path (1.72B) = 766B stardust, you have 1.65T: buy both, no trade-off",
+      "Print day: Moon of Print is 200 of 200, next level 17.6M stardust"
      ]
     },
     {
-     "do": "Worship totems (waves): use charge from Autistopher and Autistomatic first, they fill up soonest",
+     "do": "Worship totems (waves): use charge from Autistachio and Autistacular first, they fill up soonest",
      "why": "charge and souls keep worship moving",
      "sub": [
-      "Worship level 133, charge full in 14d 13h",
+      "Worship level 133, charge full in 12d 3h",
       "Runs the totems: spend charge on the prayer-unlock waves first, then the lowest totem"
      ]
     },
     {
-     "do": "Kilroy (weekly, archer line): push Current Skull Ratio to 66.7% (now 25.9%)",
+     "do": "Kilroy (weekly, archer line): push Current Skull Ratio to 66.7% (now 33.3%)",
      "why": "weekly",
      "sub": [
       "Push Artifact Find to 100% (now 50.8%)"
@@ -847,7 +851,7 @@
      "do": "Worship: runs the totems: spend charge on the prayer-unlock waves first, then the lowest totem",
      "why": "charge and souls keep worship moving",
      "sub": [
-      "Worship level 133, charge full in 14d 13h"
+      "Worship level 133, charge full in 12d 3h"
      ]
     },
     {
@@ -876,7 +880,7 @@
    ],
    "house": [
     {
-     "do": "Compass: Elemental Path's next level costs 9.33B stardust, you have 1.65T: buy it. Your call: Exalted Stamps (4.15T stardust) gives one more stamp exalt, but it delays Elemental Path by the same amount (you have 1.65T). Griffy uses moons for an extra exalt.",
+     "do": "Compass: Elemental Path's next level costs 1.72B stardust, you have 1.65T: buy it. Exalted Stamps (765B) + Elemental Path (1.72B) = 766B stardust, you have 1.65T: buy both, no trade-off.",
      "why": "Elemental Path is the Compass tier gate (save)",
      "sub": []
     },
@@ -923,7 +927,7 @@
      "sub": []
     }
    ],
-   "park": "[MASTERCLASS] W6 Yolkrock Basin (Royal Egg), Fighting AFK, no candy. Use Aethermoons while standing here. Why: Compass is the #3 need; every next level toward To reach Tier 5 is affordable now, Stardust is the biggest spend (next-level costs only, my read). Best Stardust map he can hold: most AFK kills x Stardust per kill, 2.1x the next best (Above the Clouds) (AFK sim on save 20261222T1356, my read). idleon.wiki Wind Walker (fan wiki, flagged): dust + medallions drop only while ACTIVE in Tempest Form. AFK banks Aethermoons only from non-candy FIGHTING AFK, and only after 1000 Aether Fragments; 1 moon = 1h of dust at the AFK Info rate of the map he stands on when used (1 moon per 2h vs per 1h AFK: UNCONFIRMED). Spelunking AFK = 0 moons. Finish: Compass AutoReview 4/10 (To reach Tier 5); medallions 54; next abomination #26. Source: idleon.wiki Wind Walker (fan wiki, flagged) + save + corgan AFK sim"
+   "park": "[MASTERCLASS] W6 Yolkrock Basin (Royal Egg), Fighting AFK, no candy. Use Aethermoons while standing here. Why: Compass is the #3 need; every next level toward To reach Tier 5 is affordable now, Stardust is the biggest spend (next-level costs only, my read). Best Stardust map he can hold: most AFK kills x Stardust per kill, 2.1x the next best (Above the Clouds) (AFK sim on save 20261224T0244, my read). idleon.wiki Wind Walker (fan wiki, flagged): dust + medallions drop only while ACTIVE in Tempest Form. AFK banks Aethermoons only from non-candy FIGHTING AFK, and only after 1000 Aether Fragments; 1 moon = 1h of dust at the AFK Info rate of the map he stands on when used (1 moon per 2h vs per 1h AFK: UNCONFIRMED). Spelunking AFK = 0 moons. Finish: Compass AutoReview 4/10 (To reach Tier 5); medallions 54; next abomination #26. Source: idleon.wiki Wind Walker (fan wiki, flagged) + save + corgan AFK sim"
   },
   {
    "name": "Autistotle",
@@ -948,7 +952,7 @@
      "do": "Secret Class Path (Vman): push Autistotle is tied for best in Catching.Right Hand buff only applies if they're to 138 (now 137)",
      "why": "",
      "sub": [
-      "Push Autistopher can level Mining to 289 (now 280)"
+      "Push Autiszemo can level Mining to 377 (now 322)"
      ]
     },
     {
@@ -960,9 +964,10 @@
      "do": "Research: level 60 unlocks Posty Note: you now get an additional grid point every 10 research levels",
      "why": "research unlocks W7 upgrades",
      "sub": [
-      "Research is level 57, next level in 85% of the level left",
+      "Research is level 58, next level in 65% of the level left",
+      "Use today's 9 observation rolls (26 found)",
       "Push Jelly Operator Linguistics (H3):You can now speak to the Jelly found in the Jell to 4 (now 1)",
-      "Push Space Drip (Standstill Plains)Found in World 4, flowing from one region into ano to 1 (now 0)",
+      "Push Coralcave Coral (Coralcave Outskirts)Found in World 7, at the outskirts of a cru to 1 (now 0)",
       "Push You now get an additional Grid Point every 10 Research Levels! to 1 (now 0)"
      ]
     },
@@ -970,9 +975,9 @@
      "do": "Greenstacks: buy the daily vendor items that are closest to a greenstack: Potent Speed Potion, Potent Strength Potion, Potent EXP Potion, Potent Life Potion, Average Life Potion",
      "why": "greenstacks count for Equinox",
      "sub": [
-      "Close to a greenstack, don't spend these: Armor Upgrade Stone I (89%), Golden Meat Pie (86%), Equinox Mirror (81%)",
+      "Close to a greenstack, don't spend these: Golden Jam (86%), Golden Meat Pie (86%), Equinox Mirror (81%), Average Strength Potion (80%)",
       "8 quest items still need greenstacks while you can still get them",
-      "Push Collect 250 Greenstacks to 250 (now 233)",
+      "Push Collect 250 Greenstacks to 250 (now 242)",
       "Push Potent Speed Potion (W4 Town) to 100% (now 72%)",
       "Push Potent Strength Potion (W4 Town) to 100% (now 71%)"
      ]
@@ -981,7 +986,7 @@
      "do": "Gem / Event shops + votes: push Opal (Caverns) to 8 (now 0)",
      "why": "",
      "sub": [
-      "This week's Ballot bonus: Boosts Divinity PTS gain by 1.60x and Divinity EXP Gain by +60% (x2.808653846153846)",
+      "This week's Ballot bonus: Boosts Divinity PTS gain by 1.60x and Divinity EXP Gain by +60% (x2.8786538461538465)",
       "Push Daily Teleports (Dailies N' Resets) to 10 (now 0)",
       "Push Dragonic Liquid Cauldron (Limited Specials) to 4 (now 1)",
       "Event Shop: CREATORS: Earn event points by playing the ticket game; code MerryXmas gives six free event plays. (Pulse)",
@@ -1002,7 +1007,7 @@
      ]
     },
     {
-     "do": "Worship: worship level 135, charge full in 20d 14h",
+     "do": "Worship: worship level 135, charge full in 18d 3h",
      "why": "charge and souls keep worship moving",
      "sub": []
     },
@@ -1015,9 +1020,9 @@
      "do": "Greenstacks: your closest five you can farm yourself",
      "why": "each one counts for Equinox",
      "sub": [
-      "Mantacakes (70%): farm the monster",
+      "Guardian Mace (65%): farm the monster",
+      "Tuft of Kelp (61%): farm the monster",
       "Jelly Cube (55%): farm the monster",
-      "Guardian Mace (52%): farm the monster",
       "Pufferflesh (50%): farm the monster",
       "Pirate Mark II (43%): farm the monster"
      ]
@@ -1070,9 +1075,9 @@
       "Boosts Sneaking Stealth by 1.65x and EXP Gain by +65% for all your Ninja Twins (70% now). needs checking",
       "Increases Lab EXP gain by +90% (15% now). needs checking",
       "Meritocracy, on the ballot now:",
-      "Multiplies how many Shiny Critters you get from Trapping by 8.00x (14% now). for: a shiny week; the shiny Tottoise greenstack is the hardest, so this is when to farm it (switch traps to shiny). against: no vial needs a shiny now",
-      "Multiplies your total Palette Luck in Gaming by 4.50x (38% now). needs checking",
-      "All of your Statues give 1.88x higher bonuses than normal (48% now). needs checking"
+      "Kattlekruk gives 4.65x more Bubble LVs than normal each day (44% now). needs checking",
+      "Multiplies your Total Damage dealt to monsters by 4.65x (17% now). needs checking",
+      "Multiplies Skill EXP gain by 3.28x (39% now). needs checking"
      ]
     },
     {
@@ -1081,14 +1086,14 @@
      "sub": [
       "#1 Gimme Gimme 179 -> 364 (Griffy: Book Gimme Gimme to increase the chance of double drops; his level-133 book produces a fif)",
       "#2 Cmon Out Crystals 185 -> 364 (AutoReview library priority)",
-      "#22 Printer Go Brrr 217 -> 332 (Griffy: Printer Go Brrr grants printer progress with a cooldown-reset chance; both scale, reaching)",
+      "#22 Printer Go Brrr 217 -> 331 (Griffy: Printer Go Brrr grants printer progress with a cooldown-reset chance; both scale, reaching)",
       "#24 Void Radius 252 -> 364 (Griffy: Speed run: use Void Radius in the highest world you can, then clear early worlds while it )",
       "#43 Blood Marrow 291 -> 364 (Griffy: Cooking speed can reach about 1E42 from blood marrow alone later)"
      ]
     }
    ],
    "part": [],
-   "park": "[JOB] Maestro: AFK his worst-ranked skill (see finish). Why: Maestro: #1 in every skill. Finish: worst: character rank 10 (L1039); not #1 in 14 skill(s): alchemy #4, breeding #6, character #10, construction #5, cooking #3, divinity #2. Source: zack  [STALE CHECK: Zack line is 27 days old: still true?]"
+   "park": "[JOB] Maestro: AFK his worst-ranked skill (see finish). Why: Maestro: #1 in every skill. Finish: worst: gaming rank 11 (L320); not #1 in 14 skill(s): alchemy #4, breeding #7, character #10, construction #5, cooking #3, divinity #4. Source: zack  [STALE CHECK: Zack line is 29 days old: still true?]"
   },
   {
    "name": "Autistomatic",
@@ -1121,11 +1126,12 @@
      "sub": []
     },
     {
-     "do": "Spelunking: push Level 128 to 100% (now 11.3%)",
+     "do": "Spelunking: push Glitter End:Get a brand new Shape for your Research Grid! to 1 (now 0)",
      "why": "Spelunking is the account goal",
      "sub": [
       "Spelunking is the biggest thing holding the account back",
-      "Amber buys in sourced order (you have 1.6e+06QQ amber): Overpow Technique 1 -> 2: 45.6B amber (can buy)"
+      "Amber buys in sourced order (you have 1.91e+08QQ amber): Overpow Technique 1 -> 2: 41.3B amber (can buy)",
+      "Push Level 128 to 100% (now 11.3%)"
      ]
     },
     {
@@ -1150,8 +1156,13 @@
      ]
     },
     {
-     "do": "Worship: worship level 87, charge full in 11d 14h",
+     "do": "Worship: worship level 87, charge full in 9d 3h",
      "why": "charge and souls keep worship moving",
+     "sub": []
+    },
+    {
+     "do": "Talents: switch to talent preset 2 (skilling) for where he is parked",
+     "why": "the other preset holds the wrong talents for this job",
      "sub": []
     },
     {
@@ -1175,7 +1186,7 @@
    ],
    "house": [
     {
-     "do": "Amber spend: Overpow Technique 1 -> 2: 45.6B amber (can buy). Griffy (Apr 2026): POW upgrades first | Depthing the POW 286 -> 287: 587QQ amber (can buy). Griffy (Apr 2026): POW upgrades first | Discovering the POW 388 -> 389: 531QQ amber (can buy). Griffy (Apr 2026): POW upgrades first; Toolbox optimizer top POW buy | Amber on the Brain 368 -> 369: 564QQ amber (can buy). Griffy: useful early upgrade",
+     "do": "Amber spend: Overpow Technique 1 -> 2: 41.3B amber (can buy). Griffy (Apr 2026): POW upgrades first | Depthing the POW 286 -> 287: 531QQ amber (can buy). Griffy (Apr 2026): POW upgrades first | Discovering the POW 388 -> 389: 480QQ amber (can buy). Griffy (Apr 2026): POW upgrades first; Toolbox optimizer top POW buy | Amber on the Brain 368 -> 369: 510QQ amber (can buy). Griffy: useful early upgrade",
      "why": "POW upgrades first (Griffy)",
      "sub": []
     },
@@ -1192,17 +1203,6 @@
      "sub": []
     },
     {
-     "do": "Royal Guardian super talents: locked, 17 more Royal Armory upgrade levels (close, line up the points)",
-     "why": "Griffy + Pulse: RG talents can only be supered after that shelf. Hold these picks for it",
-     "sub": [
-      "Pit of Pages: Pulse: a 5-6x true multi, 100% worth a super on the scaling setup (feeds the POW goal)",
-      "Marble talent: Pulse: 100% worth a super",
-      "Orb talent: Pulse: 100% worth a super, probably top five",
-      "Regal Intervention: Pulse: one point gives most of it",
-      "Warbound Politics: Pulse: worth it on the main or second RG"
-     ]
-    },
-    {
      "do": "Talents to level next (Library checkouts)",
      "why": "ranked across all 11 characters",
      "sub": [
@@ -1216,7 +1216,7 @@
    ],
    "part": [
     {
-     "do": "Get into Bizarrio (not entered yet). How the next cave opens isn't in the data: check in game and tell me",
+     "do": "Reach depth 100 in Glitter End (best 100) and beat its lore boss",
      "why": "account goal",
      "sub": []
     }
@@ -1237,7 +1237,7 @@
      "do": "Cards: CREATORS: Chaotic Cheese Orb card gives 4.5% all stat and is best in slot for skill efficiency; costs lots of keys (Griffy)",
      "why": "",
      "sub": [
-      "Lever on Autistopher: Stamps - Card Stamp: +665% Card Drop Rate"
+      "Lever on Autistopher: Stamps - Card Stamp: +724.1% Card Drop Rate"
      ]
     },
     {
@@ -1275,8 +1275,13 @@
      "do": "Worship: charges much faster than the rest, probably from mage worship talents (my read)",
      "why": "charge and souls keep worship moving",
      "sub": [
-      "Worship level 84, charge full in 7d 1h"
+      "Worship level 84, charge full in 4d 13h"
      ]
+    },
+    {
+     "do": "Talents: switch to talent preset 2 (skilling) for where he is parked",
+     "why": "the other preset holds the wrong talents for this job",
+     "sub": []
     },
     {
      "do": "Cards: presets 3 not built to plan yet (card build session).",
@@ -1293,6 +1298,13 @@
     }
    ],
    "house": [
+    {
+     "do": "Super talents: spend the open points",
+     "why": "every pick is from Griffy or Pulse (resettable if needed)",
+     "sub": [
+      "Talent preset 2 (skilling): 1 open, hold them (no sourced pick)"
+     ]
+    },
     {
      "do": "Missing bag: Inventory Bag D: 2 slots (Quest)",
      "why": "",
@@ -1324,7 +1336,7 @@
     }
    ],
    "part": [],
-   "park": "no park line (hole)\nretired: W5 Divinity altar, Mindful style (corgan SAFE: buy Divinity Points lv 1 -> 2 (14.26B pts) on Bish's card (save 20261222T1356, 37h older than latest)): target hit, removed"
+   "park": "no park line (hole)\nretired: W5 Divinity altar, Mindful style (corgan SAFE: buy Divinity Points lv 1 -> 2 (14.26B pts) on Bish's card (save 20261224T0244, 2d older than latest)): target hit, removed"
   },
   {
    "name": "Autistopher",
@@ -1337,35 +1349,35 @@
      "sub": [
       "Max-level raises still short: Multitool (166B more Dust Mote), Potion (750 more Icing Ironbite), Matty Bag (203 more Cramped Material Pouch)",
       "If a stamp material is also used by another system, the card flags it",
-      "Push Total Stamp Levels to 11000 (now 10644)",
+      "Push Total Stamp Levels to 11000 (now 10735)",
       "Push Skill to 180 (now 160)",
       "Push Skill to 1 (now 0)"
      ]
     },
     {
-     "do": "Upgrade Vault: buy Wicked Smart first: 454 -> 497",
-     "why": "Autistomatic has the coins for about 1 levels",
+     "do": "Upgrade Vault: buy Wicked Smart first: 487 -> 497",
+     "why": "Autiszemo has the coins for about 1 levels",
      "sub": [
-      "Then Kitchen Dream-mare 371 -> 438",
-      "Then Teh TOM 290 -> 352",
-      "Then Cooking Knowledge 450 -> 500",
-      "Then Go Go Bubba the Seal 266 -> 345",
-      "Then Mega Bits 275 -> 300"
+      "Then Kitchen Dream-mare 400 -> 438",
+      "Then Teh TOM 315 -> 352",
+      "Then Go Go Bubba the Seal 308 -> 345",
+      "Then Raw Damage 137 -> 150",
+      "Then 24 Karat Foods 33 -> 37"
      ]
     },
     {
-     "do": "Equinox: spend the Equinox bar (it is full)",
-     "why": "It refills in about 99 minutes, so spend it every time you're on",
+     "do": "Equinox: spend the Equinox bar",
+     "why": "It refills in about 105 minutes, so spend it every time you're on",
      "sub": [
-      "Faster bar: Defeat the Caustic Glaciaxus (0 / 1) gives +25% fill; Get 2000 kills in a single Killroy run (1517 / 2000) gives +35% fill",
+      "Faster bar: Defeat the Caustic Glaciaxus (0 / 1) gives +25% fill; Get 2000 kills in a single Killroy run (1563 / 2000) gives +35% fill",
       "Locked: Nonstop Studies, Hmm... (unlocks: Nightmare 1 (unlock with Research: Equinox Nightmares); Complete all 76 possible Dreams; Nonstop Studies (Recommended))",
       "CREATORS: Prioritize clearing dreams to unlock more upgrades over Shades of K. (Griffy)",
       "Push Complete all 76 possible Dreams to 76 (now 31)",
-      "Push Equinox Symbols to 38 (now 0)"
+      "Push Equinox Symbols to 40 (now 0)"
      ]
     },
     {
-     "do": "Salt Lick: buy Salt Lick levels: Refinery Speed +5, Total Damage dealt. +23, Cooking Mastery EXP gain, a feature unlo +8",
+     "do": "Salt Lick: buy Salt Lick levels: Refinery Speed +5, Total Damage dealt. +19, Cooking Mastery EXP gain, a feature unlo +8",
      "why": "",
      "sub": [
       "Still to max: Refinery Speed 80/100, Total Damage dealt. 205/250, Cooking Mastery EXP gain, a feature unlo 37/100",
@@ -1391,7 +1403,7 @@
      ]
     },
     {
-     "do": "Tome (account-wide): tome is at 41,007 points, 7,033 short of the next bracket",
+     "do": "Tome (account-wide): tome is at 41,489 points, 6,615 short of the next bracket",
      "why": "Every other card raises it",
      "sub": []
     },
@@ -1416,7 +1428,7 @@
      "sub": []
     },
     {
-     "do": "Worship: worship level 74, charge full in 11d 11h",
+     "do": "Worship: worship level 74, charge full in 9d 0h",
      "why": "charge and souls keep worship moving",
      "sub": []
     },
@@ -1444,7 +1456,7 @@
      "sub": []
     },
     {
-     "do": "Super CHOWs: 45 of 53 done. Closest:",
+     "do": "Super CHOWs: 47 of 53 done. Closest:",
      "why": "only his own kills count, account buff tier",
      "sub": [
       "Eggroll at Sushi Perimeter: 37M kills left",
@@ -1488,7 +1500,7 @@
     }
    ],
    "part": [],
-   "park": "[NEED] Death Note Super CHOW maps. Why: only he does this: Super CHOWs only count on him (cooking speed 1.1x each). Finish: Eggroll at Sushi Perimeter: 37M kills left (45 of 53 Super CHOWs). Source: griffy"
+   "park": "[NEED] Death Note Super CHOW maps. Why: only he does this: Super CHOWs only count on him (cooking speed 1.1x each). Finish: Eggroll at Sushi Perimeter: 37M kills left (47 of 53 Super CHOWs). Source: griffy"
   },
   {
    "name": "Autistachio",
@@ -1523,7 +1535,7 @@
       "Reef Coral level 255: +2% Daily Reef Coral",
       "Vibrant Coral level 247: +5% Spelunking POW",
       "Glowing Coral level 268: +3% Spelunking Amber gain",
-      "Char Coral level 238: 1.04x Class EXP gain"
+      "Char Coral level 248: 1.04x Class EXP gain"
      ]
     },
     {
@@ -1547,7 +1559,7 @@
      "do": "Worship: lowest worship level on the account, sit at a totem for a few hours to catch up (my read)",
      "why": "charge and souls keep worship moving",
      "sub": [
-      "Worship level 70, charge full in 13d 16h"
+      "Worship level 70, charge full in 11d 5h"
      ]
     },
     {
