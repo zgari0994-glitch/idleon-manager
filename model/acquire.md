@@ -101,7 +101,7 @@ kind: in-game = obtainable by playing; paid = gem shop/bundle; event = limited-t
 - **Witch Hat (Halloween 2026)** [event] 1% Class Exp Multi · Halloween Treat, Halloween Grave
 - **Yellow Beanie** [event] 2% Bonus Kills · Summer Cooler, Summer Spirit
 
-## Achievements open (43)
+## Achievements open (42)
 - **Hitting the Mark**: Chop 15 yellow sections in a row during the Choppin' Minigame → +5% Chopping EXP for all characters
 - **Minecart Maniac**: Slam on a yellow ore vein in the Mining Minigame, which gives 3 points! → +5% Mining EXP Bonus for all characters
 - **Spike Minigame Master**: Get a score of 13 in the spike minigame. Remember to say 'If u love me let me go' → 20 Gem , 4 HR Time Candy (Score means winning at least 13 Gems, not getting to round 13.)
@@ -143,5 +143,4 @@ kind: in-game = obtainable by playing; paid = gem shop/bundle; event = limited-t
 - **Hug from Timmy**: The lil' fella REALLY likes icecream! → 10% Monument AFK (Complete Little Timmy's four Ice Cream Justice encounters.)
 - **That's MY Crown**: Have a stack of exactly 100000000 Royal Headpiece in your Storage Chest. → " >30px|link= Dharma Mesa BG
 - **Legumulucky**: Make a crop trade with the Legumulyte worth exactly 777 magic beans. → +2% Damage for all characters
-- **Yellow Belt**: Find a +50 Yellow Belt Sneaking Charm. Yes exactly +50. → +10% Sneaking EXP gain
 - **Penta Defence**: Reach Wave 50 in Breezy Battle without placing more than 5 Towers in total. → " >30px|link= Lullaby Airways BG
