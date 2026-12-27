@@ -1,31 +1,25 @@
 {
  "account": "zack",
- "snapshot": "20261226T1418",
- "save_utc": "2026-12-26T14:18:10.880000+00:00",
+ "snapshot": "20261226T2323",
+ "save_utc": "2026-12-26T23:23:43.213000+00:00",
  "corgan_commit": "63bc886a445ffb3d7ebad9fbc501597cfa1427b5",
  "corgan_fallback": false,
- "ran_utc": "2026-12-26T14:38:54.413Z",
+ "ran_utc": "2026-12-27T05:16:04.282Z",
  "boss": 23,
  "progress": {
   "obstruction": 23,
-  "tries": 6,
-  "bloodcells": 49971380987.4277,
-  "bestDps": 1622639.32433232,
+  "tries": 0,
+  "bloodcells": 19160344451.8384,
+  "bestDps": 2436997.59714805,
   "fever": 1,
-  "bestBloodcells": 5532763196.89247
+  "bestBloodcells": 9478816906.14182
  },
  "levels_now": {
-  "8": 7,
+  "8": 8,
   "17": 4,
-  "20": 0
+  "20": 5
  },
  "next_steps": [
-  {
-   "step": 1,
-   "id": 8,
-   "name": "Another Unlock",
-   "cost": 56020000000
-  },
   {
    "step": 2,
    "id": 8,
@@ -37,36 +31,6 @@
    "id": 17,
    "name": "Cell Mutilation",
    "cost": 316456000000
-  },
-  {
-   "step": 4,
-   "id": 20,
-   "name": "Cell Destruction III",
-   "cost": 1482830000
-  },
-  {
-   "step": 5,
-   "id": 20,
-   "name": "Cell Destruction III",
-   "cost": 2239080000
-  },
-  {
-   "step": 6,
-   "id": 20,
-   "name": "Cell Destruction III",
-   "cost": 3381010000
-  },
-  {
-   "step": 7,
-   "id": 20,
-   "name": "Cell Destruction III",
-   "cost": 5105320000
-  },
-  {
-   "step": 8,
-   "id": 20,
-   "name": "Cell Destruction III",
-   "cost": 7709040000
   },
   {
    "step": 9,
@@ -830,42 +794,21 @@
    }
   ],
   "note": "Purchases may save until an upgrade is affordable, using limited daily attempts and passive Bloodcells to estimate calendar time. Candidates are ranked by benefit delivered over the planning horizon, with proxy screening, shared-seed adaptive simulation, bounded lookahead, and final bounded layout re-optimization. Slot-token upgrades automatically select their best screened section.",
-  "seconds": 592.66
+  "seconds": 592.66,
+  "locked": "boss 23 not beaten yet; plan from save 20261226T1418"
  },
  "layout_plan": {
   "objective": "dps",
-  "score": 39060300,
-  "savedScore": 38773500,
-  "gain_pct": 0.74,
-  "moves": [
-   {
-    "action": "remove",
-    "anchor": 0,
-    "type": 1,
-    "name": "Plasmid"
-   },
-   {
-    "action": "place",
-    "anchor": 0,
-    "type": 0,
-    "name": "Amoeba"
-   },
-   {
-    "action": "place",
-    "anchor": 1,
-    "type": 0,
-    "name": "Amoeba"
-   }
-  ],
+  "score": 66439300,
+  "savedScore": 66439300,
+  "gain_pct": 0,
+  "moves": [],
   "layout": {
-   "0": 0,
-   "1": 0,
-   "2": 0,
-   "3": 0,
+   "0": 1,
+   "2": 1,
    "4": 0,
    "36": 1,
-   "38": 0,
-   "39": 0,
+   "38": 1,
    "40": 0,
    "54": 0,
    "56": 0,
@@ -881,19 +824,24 @@
    "95": 0,
    "96": 0,
    "108": 1,
-   "110": 1,
+   "110": 0,
+   "111": 0,
    "112": 0,
-   "113": 0,
-   "114": 0,
-   "126": 1,
+   "113": 1,
+   "126": 0,
+   "127": 0,
    "129": 0,
-   "130": 0,
+   "130": 1,
+   "132": 1,
+   "134": 0,
+   "135": 0,
    "144": 0,
    "146": 3,
    "148": 0,
    "162": 1,
-   "165": 1
+   "165": 0,
+   "166": 0
   },
-  "seconds": 77.704
+  "seconds": 80.376
  }
 }

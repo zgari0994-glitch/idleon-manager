@@ -1,11 +1,11 @@
 {
  "account": "zack",
- "snapshot": "20261226T1418",
- "save_utc": "2026-12-26T14:18:10.880000+00:00",
+ "snapshot": "20261226T2323",
+ "save_utc": "2026-12-26T23:23:43.213000+00:00",
  "corgan_commit": "63bc886a445ffb3d7ebad9fbc501597cfa1427b5",
  "corgan_fallback": false,
- "ran_utc": "2026-12-26T14:47:39.739Z",
- "seconds": 1.009,
+ "ran_utc": "2026-12-27T05:24:14.950Z",
+ "seconds": 0.853,
  "map_rule": "current map per character (page default)",
  "characters": [
   {
@@ -16,17 +16,17 @@
    "map_name": "Molten Edge",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1778.3,
+    "total_x": 1782.13,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1778.3,
+     "val": 1782.13,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 7222.57,
+       "val": 7240.78,
        "fmt": "+",
        "children": [
         {
@@ -101,12 +101,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 1041.11,
+         "val": 1041.48,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 1041.11,
+           "val": 1041.48,
            "fmt": "raw",
            "children": [
             {
@@ -128,7 +128,7 @@
           },
           {
            "name": "GFood Multi",
-           "val": 226.785,
+           "val": 226.866,
            "fmt": "x",
            "children": [
             {
@@ -194,7 +194,7 @@
             },
             {
              "name": "Bubble: Shimmeron",
-             "val": 590.32,
+             "val": 596.816,
              "fmt": "raw",
              "children": [
               {
@@ -210,7 +210,7 @@
               },
               {
                "name": "Opassz ×",
-               "val": 8.19211,
+               "val": 8.28225,
                "fmt": "x",
                "note": "Warrior class 14",
                "children": [
@@ -222,7 +222,7 @@
                 },
                 {
                  "name": "WR Prisma ×",
-                 "val": 2.76952,
+                 "val": 2.8,
                  "fmt": "x"
                 }
                ]
@@ -393,17 +393,17 @@
             },
             {
              "name": "Family: Gold Food",
-             "val": 1.3663,
+             "val": 1.36639,
              "fmt": "raw",
              "children": [
               {
                "name": "Char Level",
-               "val": 1116,
+               "val": 1119,
                "fmt": "raw"
               },
               {
                "name": "Effective Lv",
-               "val": 1087,
+               "val": 1090,
                "fmt": "raw",
                "note": "lv - 29"
               },
@@ -705,21 +705,8 @@
          ]
         },
         {
-         "name": "Smithing: Efaunt Set",
-         "val": 25,
-         "fmt": "+",
-         "note": "set efaunt",
-         "children": [
-          {
-           "name": "Unlocked",
-           "val": 0,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Friend Bonus",
-         "val": 22.4899,
+         "val": 40.3277,
          "fmt": "+",
          "note": "friend 3",
          "children": [
@@ -729,13 +716,13 @@
            "fmt": "raw"
           },
           {
-           "name": "IdleOnLech",
-           "val": 11.2449,
+           "name": "IdleOnLechIX",
+           "val": 20.1639,
            "fmt": "+",
            "children": [
             {
              "name": "Score",
-             "val": 1844,
+             "val": 7079,
              "fmt": "raw"
             }
            ]
@@ -744,6 +731,19 @@
            "name": "Companion Multiplier",
            "val": 2,
            "fmt": "x"
+          }
+         ]
+        },
+        {
+         "name": "Smithing: Efaunt Set",
+         "val": 25,
+         "fmt": "+",
+         "note": "set efaunt",
+         "children": [
+          {
+           "name": "Unlocked",
+           "val": 0,
+           "fmt": "raw"
           }
          ]
         },
@@ -1035,7 +1035,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3176.9,
+       "val": 3180.8,
        "fmt": "+",
        "children": [
         {
@@ -1939,7 +1939,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 41503,
+           "val": 41551,
            "fmt": "raw"
           },
           {
@@ -2166,7 +2166,7 @@
         },
         {
          "name": "Stamp: Golden Sixes",
-         "val": 88.6136,
+         "val": 92.5114,
          "fmt": "+",
          "note": "stamp A38",
          "children": [
@@ -2183,18 +2183,23 @@
           },
           {
            "name": "Exalted ×",
-           "val": 2.785,
+           "val": 2.9075,
            "fmt": "x",
            "children": [
             {
              "name": "StampDoubler",
-             "val": 178.5,
+             "val": 190.75,
              "fmt": "raw",
              "children": [
               {
                "name": "Base Doubler",
                "val": 100,
                "fmt": "raw"
+              },
+              {
+               "name": "Atom: Aluminium - Stamp Supercharger",
+               "val": 20,
+               "fmt": "+"
               },
               {
                "name": "Pristine: Jellypick",
@@ -2212,19 +2217,14 @@
                "fmt": "+"
               },
               {
-               "name": "Atom: Aluminium - Stamp Supercharger",
-               "val": 9,
-               "fmt": "+"
-              },
-              {
                "name": "Palette: Honey Yellow",
-               "val": 5.5,
+               "val": 6.75,
                "fmt": "+",
                "note": "palette 23",
                "children": [
                 {
                  "name": "Palette Level",
-                 "val": 11,
+                 "val": 15,
                  "fmt": "raw"
                 }
                ]
@@ -2584,13 +2584,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 106.105,
+       "val": 106.326,
        "fmt": "x",
-       "note": "(1.11 + 10399.5/100 + 1)"
+       "note": "(1.11 + 10421.6/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 16.7598,
+       "val": 16.761,
        "fmt": "x",
        "children": [
         {
@@ -2852,7 +2852,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.62124,
+         "val": 5.63319,
          "fmt": "+"
         },
         {
@@ -3057,12 +3057,12 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1143,
+                 "val": 1154,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1143 - 69)",
-                 "val": 1074,
+                 "name": "N = max(0, 1154 - 69)",
+                 "val": 1085,
                  "fmt": "raw"
                 }
                ]
@@ -3347,22 +3347,22 @@
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.793091,
+       "val": 0.793093,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 445232,
+         "val": 445451,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 7252.12,
+         "val": 7328.4,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 6932.12,
+           "val": 7008.4,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
@@ -3378,7 +3378,7 @@
             },
             {
              "name": "Prisma Multi",
-             "val": 2.76952,
+             "val": 2.8,
              "fmt": "x"
             }
            ]
@@ -4342,17 +4342,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 64.2446,
+         "val": 64.2656,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 6237,
+           "val": 6239.1,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 5446.89,
+             "val": 5448.84,
              "fmt": "raw"
             },
             {
@@ -4448,19 +4448,19 @@
             },
             {
              "name": "Alchemy Vials: All Stats",
-             "val": 12.7,
+             "val": 12.9,
              "fmt": "raw",
              "children": [
               {
                "name": "PEARL_SELTZER Lv5",
-               "val": 12.7,
+               "val": 12.9,
                "fmt": "raw",
                "children": [
                 {
                  "name": "Vault: Vial Overtune",
                  "val": 30,
                  "fmt": "raw",
-                 "note": "DNzz=154"
+                 "note": "DNzz=158"
                 },
                 {
                  "name": "Base",
@@ -4519,7 +4519,7 @@
             },
             {
              "name": "Family Bonus: All Stats",
-             "val": 4.2665,
+             "val": 4.26829,
              "fmt": "raw"
             },
             {
@@ -4613,9 +4613,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.793091,
+         "val": 0.793093,
          "fmt": "raw",
-         "note": "(445232-1000)/(445232+2500)*0.5+0.297"
+         "note": "(445451-1000)/(445451+2500)*0.5+0.297"
         }
        ]
       },
@@ -4637,48 +4637,48 @@
     }
    },
    "damage": {
-    "max": 1.73487e+29,
-    "min": 8.67654e+28,
+    "max": 3.35866e+29,
+    "min": 1.67975e+29,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 10901200,
-    "pct_mult": 19175900,
+    "base": 15397800,
+    "pct_mult": 19686800,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.73487e+29,
+     "val": 3.35866e+29,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.73487e+29,
+       "val": 3.35866e+29,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 8.67654e+28,
+       "val": 1.67975e+29,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 829928000000000,
+       "val": 1107980000000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 19175900,
+       "val": 19686800,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
-       "name": "Primary Stat (STR)",
-       "val": 13101100,
-       "fmt": "raw",
-       "note": "raw=2477125"
+       "name": "Base Damage (with softcap)",
+       "val": 15397800,
+       "fmt": "raw"
       },
       {
-       "name": "Base Damage (with softcap)",
-       "val": 10901200,
-       "fmt": "raw"
+       "name": "Primary Stat (STR)",
+       "val": 13216200,
+       "fmt": "raw",
+       "note": "raw=2490412"
       },
       {
        "name": "Mastery (min/max ratio)",
@@ -4720,17 +4720,17 @@
    "map_name": "The Glowing Underbelly",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1799.27,
+    "total_x": 1803.12,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1799.27,
+     "val": 1803.12,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 7192.73,
+       "val": 7210.57,
        "fmt": "+",
        "children": [
         {
@@ -5055,17 +5055,17 @@
             },
             {
              "name": "Family: Gold Food",
-             "val": 1.7869,
+             "val": 1.78701,
              "fmt": "raw",
              "children": [
               {
                "name": "Char Level",
-               "val": 1116,
+               "val": 1119,
                "fmt": "raw"
               },
               {
                "name": "Effective Lv",
-               "val": 1087,
+               "val": 1090,
                "fmt": "raw",
                "note": "lv - 29"
               },
@@ -5367,21 +5367,8 @@
          ]
         },
         {
-         "name": "Smithing: Efaunt Set",
-         "val": 25,
-         "fmt": "+",
-         "note": "set efaunt",
-         "children": [
-          {
-           "name": "Unlocked",
-           "val": 0,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Friend Bonus",
-         "val": 22.4899,
+         "val": 40.3277,
          "fmt": "+",
          "note": "friend 3",
          "children": [
@@ -5391,13 +5378,13 @@
            "fmt": "raw"
           },
           {
-           "name": "IdleOnLech",
-           "val": 11.2449,
+           "name": "IdleOnLechIX",
+           "val": 20.1639,
            "fmt": "+",
            "children": [
             {
              "name": "Score",
-             "val": 1844,
+             "val": 7079,
              "fmt": "raw"
             }
            ]
@@ -5406,6 +5393,19 @@
            "name": "Companion Multiplier",
            "val": 2,
            "fmt": "x"
+          }
+         ]
+        },
+        {
+         "name": "Smithing: Efaunt Set",
+         "val": 25,
+         "fmt": "+",
+         "note": "set efaunt",
+         "children": [
+          {
+           "name": "Unlocked",
+           "val": 0,
+           "fmt": "raw"
           }
          ]
         },
@@ -5697,7 +5697,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3092.7,
+       "val": 3096.6,
        "fmt": "+",
        "children": [
         {
@@ -6643,7 +6643,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 41503,
+           "val": 41551,
            "fmt": "raw"
           },
           {
@@ -6843,7 +6843,7 @@
         },
         {
          "name": "Stamp: Golden Sixes",
-         "val": 88.6136,
+         "val": 92.5114,
          "fmt": "+",
          "note": "stamp A38",
          "children": [
@@ -6860,18 +6860,23 @@
           },
           {
            "name": "Exalted ×",
-           "val": 2.785,
+           "val": 2.9075,
            "fmt": "x",
            "children": [
             {
              "name": "StampDoubler",
-             "val": 178.5,
+             "val": 190.75,
              "fmt": "raw",
              "children": [
               {
                "name": "Base Doubler",
                "val": 100,
                "fmt": "raw"
+              },
+              {
+               "name": "Atom: Aluminium - Stamp Supercharger",
+               "val": 20,
+               "fmt": "+"
               },
               {
                "name": "Pristine: Jellypick",
@@ -6889,19 +6894,14 @@
                "fmt": "+"
               },
               {
-               "name": "Atom: Aluminium - Stamp Supercharger",
-               "val": 9,
-               "fmt": "+"
-              },
-              {
                "name": "Palette: Honey Yellow",
-               "val": 5.5,
+               "val": 6.75,
                "fmt": "+",
                "note": "palette 23",
                "children": [
                 {
                  "name": "Palette Level",
-                 "val": 11,
+                 "val": 15,
                  "fmt": "raw"
                 }
                ]
@@ -7289,13 +7289,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 104.965,
+       "val": 105.182,
        "fmt": "x",
-       "note": "(1.11 + 10285.4/100 + 1)"
+       "note": "(1.11 + 10307.2/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 17.1417,
+       "val": 17.1428,
        "fmt": "x",
        "children": [
         {
@@ -7569,7 +7569,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.62124,
+         "val": 5.63319,
          "fmt": "+"
         },
         {
@@ -7774,12 +7774,12 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1143,
+                 "val": 1154,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1143 - 69)",
-                 "val": 1074,
+                 "name": "N = max(0, 1154 - 69)",
+                 "val": 1085,
                  "fmt": "raw"
                 }
                ]
@@ -8069,17 +8069,17 @@
        "children": [
         {
          "name": "Computed Total",
-         "val": 440276,
+         "val": 440366,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 7252.12,
+         "val": 7328.4,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 6932.12,
+           "val": 7008.4,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
@@ -8095,7 +8095,7 @@
             },
             {
              "name": "Prisma Multi",
-             "val": 2.76952,
+             "val": 2.8,
              "fmt": "x"
             }
            ]
@@ -9065,17 +9065,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 61.6146,
+         "val": 61.6166,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 5972.7,
+           "val": 5972.9,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 5181.27,
+             "val": 5181.28,
              "fmt": "raw"
             },
             {
@@ -9171,19 +9171,19 @@
             },
             {
              "name": "Alchemy Vials: All Stats",
-             "val": 12.7,
+             "val": 12.9,
              "fmt": "raw",
              "children": [
               {
                "name": "PEARL_SELTZER Lv5",
-               "val": 12.7,
+               "val": 12.9,
                "fmt": "raw",
                "children": [
                 {
                  "name": "Vault: Vial Overtune",
                  "val": 30,
                  "fmt": "raw",
-                 "note": "DNzz=154"
+                 "note": "DNzz=158"
                 },
                 {
                  "name": "Base",
@@ -9224,7 +9224,7 @@
             },
             {
              "name": "Family Bonus: All Stats",
-             "val": 5.57988,
+             "val": 5.58222,
              "fmt": "raw"
             },
             {
@@ -9338,7 +9338,7 @@
          "name": "Over-1000 curve",
          "val": 0.793048,
          "fmt": "raw",
-         "note": "(440276-1000)/(440276+2500)*0.5+0.297"
+         "note": "(440366-1000)/(440366+2500)*0.5+0.297"
         }
        ]
       },
@@ -9360,47 +9360,47 @@
     }
    },
    "damage": {
-    "max": 1.14301e+27,
-    "min": 5.71647e+26,
+    "max": 1.57317e+27,
+    "min": 7.86782e+26,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 809306,
-    "pct_mult": 12634900,
+    "base": 814532,
+    "pct_mult": 12983000,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.14301e+27,
+     "val": 1.57317e+27,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.14301e+27,
+       "val": 1.57317e+27,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 5.71647e+26,
+       "val": 7.86782e+26,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 111781000000000,
+       "val": 148762000000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 12634900,
+       "val": 12983000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (WIS)",
-       "val": 10226500,
+       "val": 10229400,
        "fmt": "raw",
-       "note": "raw=1475835"
+       "note": "raw=1476257"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 809306,
+       "val": 814532,
        "fmt": "raw"
       },
       {
@@ -9439,21 +9439,21 @@
    "idx": 2,
    "name": "Autisticles",
    "class": "SIEGE BREAKER",
-   "map": 200,
-   "map_name": "Magma Rivertown",
+   "map": 322,
+   "map_name": "The Glowing Underbelly",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1755.57,
+    "total_x": 1759.33,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1755.57,
+     "val": 1759.33,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 7189.9,
+       "val": 7207.74,
        "fmt": "+",
        "children": [
         {
@@ -9778,17 +9778,17 @@
             },
             {
              "name": "Family: Gold Food",
-             "val": 1.3663,
+             "val": 1.36639,
              "fmt": "raw",
              "children": [
               {
                "name": "Char Level",
-               "val": 1116,
+               "val": 1119,
                "fmt": "raw"
               },
               {
                "name": "Effective Lv",
-               "val": 1087,
+               "val": 1090,
                "fmt": "raw",
                "note": "lv - 29"
               },
@@ -10090,21 +10090,8 @@
          ]
         },
         {
-         "name": "Smithing: Efaunt Set",
-         "val": 25,
-         "fmt": "+",
-         "note": "set efaunt",
-         "children": [
-          {
-           "name": "Unlocked",
-           "val": 0,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Friend Bonus",
-         "val": 22.4899,
+         "val": 40.3277,
          "fmt": "+",
          "note": "friend 3",
          "children": [
@@ -10114,13 +10101,13 @@
            "fmt": "raw"
           },
           {
-           "name": "IdleOnLech",
-           "val": 11.2449,
+           "name": "IdleOnLechIX",
+           "val": 20.1639,
            "fmt": "+",
            "children": [
             {
              "name": "Score",
-             "val": 1844,
+             "val": 7079,
              "fmt": "raw"
             }
            ]
@@ -10129,6 +10116,19 @@
            "name": "Companion Multiplier",
            "val": 2,
            "fmt": "x"
+          }
+         ]
+        },
+        {
+         "name": "Smithing: Efaunt Set",
+         "val": 25,
+         "fmt": "+",
+         "note": "set efaunt",
+         "children": [
+          {
+           "name": "Unlocked",
+           "val": 0,
+           "fmt": "raw"
           }
          ]
         },
@@ -10420,7 +10420,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3071.72,
+       "val": 3075.61,
        "fmt": "+",
        "children": [
         {
@@ -11324,7 +11324,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 41503,
+           "val": 41551,
            "fmt": "raw"
           },
           {
@@ -11524,7 +11524,7 @@
         },
         {
          "name": "Stamp: Golden Sixes",
-         "val": 88.6136,
+         "val": 92.5114,
          "fmt": "+",
          "note": "stamp A38",
          "children": [
@@ -11541,18 +11541,23 @@
           },
           {
            "name": "Exalted ×",
-           "val": 2.785,
+           "val": 2.9075,
            "fmt": "x",
            "children": [
             {
              "name": "StampDoubler",
-             "val": 178.5,
+             "val": 190.75,
              "fmt": "raw",
              "children": [
               {
                "name": "Base Doubler",
                "val": 100,
                "fmt": "raw"
+              },
+              {
+               "name": "Atom: Aluminium - Stamp Supercharger",
+               "val": 20,
+               "fmt": "+"
               },
               {
                "name": "Pristine: Jellypick",
@@ -11570,19 +11575,14 @@
                "fmt": "+"
               },
               {
-               "name": "Atom: Aluminium - Stamp Supercharger",
-               "val": 9,
-               "fmt": "+"
-              },
-              {
                "name": "Palette: Honey Yellow",
-               "val": 5.5,
+               "val": 6.75,
                "fmt": "+",
                "note": "palette 23",
                "children": [
                 {
                  "name": "Palette Level",
-                 "val": 11,
+                 "val": 15,
                  "fmt": "raw"
                 }
                ]
@@ -11795,12 +11795,12 @@
              "children": [
               {
                "name": "Best Mage Lv",
-               "val": 1143,
+               "val": 1154,
                "fmt": "raw"
               },
               {
-               "name": "N = max(0, 1143 - 69)",
-               "val": 1074,
+               "name": "N = max(0, 1154 - 69)",
+               "val": 1085,
                "fmt": "raw"
               }
              ]
@@ -12055,13 +12055,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 104.726,
+       "val": 104.944,
        "fmt": "x",
-       "note": "(1.11 + 10261.6/100 + 1)"
+       "note": "(1.11 + 10283.4/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 16.7634,
+       "val": 16.7645,
        "fmt": "x",
        "children": [
         {
@@ -12323,7 +12323,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.62124,
+         "val": 5.63319,
          "fmt": "+"
         },
         {
@@ -12511,12 +12511,12 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1143,
+                 "val": 1154,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1143 - 69)",
-                 "val": 1074,
+                 "name": "N = max(0, 1154 - 69)",
+                 "val": 1085,
                  "fmt": "raw"
                 }
                ]
@@ -12718,11 +12718,28 @@
         {
          "name": "Arcane Map Bonus",
          "val": 0,
+         "fmt": "+",
+         "note": "arcane map",
          "children": [
           {
-           "name": "Map data row is incomplete",
-           "val": 1,
+           "name": "Cap",
+           "val": 45.2355,
            "fmt": "raw"
+          },
+          {
+           "name": "Map Kills",
+           "val": 0,
+           "fmt": "raw"
+          },
+          {
+           "name": "Raw Bonus",
+           "val": 0,
+           "fmt": "+"
+          },
+          {
+           "name": "Capped Bonus",
+           "val": 0,
+           "fmt": "+"
           }
          ]
         },
@@ -12795,28 +12812,28 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.11025,
+       "val": 1.11044,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.793033,
+       "val": 0.793169,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 438605,
+         "val": 454285,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 7252.12,
+         "val": 7328.4,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 6932.12,
+           "val": 7008.4,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
@@ -12832,7 +12849,7 @@
             },
             {
              "name": "Prisma Multi",
-             "val": 2.76952,
+             "val": 2.8,
              "fmt": "x"
             }
            ]
@@ -12851,7 +12868,7 @@
         },
         {
          "name": "Flat Add",
-         "val": 3754.64,
+         "val": 4009.64,
          "fmt": "raw",
          "children": [
           {
@@ -12920,6 +12937,23 @@
            ]
           },
           {
+           "name": "Talent: Quest Chungus Quest Scaling",
+           "val": 297,
+           "fmt": "raw",
+           "children": [
+            {
+             "name": "Completed Quests",
+             "val": 297,
+             "fmt": "raw"
+            },
+            {
+             "name": "Talent: Quest Chungus Eff",
+             "val": 297,
+             "fmt": "raw"
+            }
+           ]
+          },
+          {
            "name": "Family Bonus: LUK",
            "val": 207,
            "fmt": "raw"
@@ -12977,26 +13011,15 @@
            ]
           },
           {
-           "name": "Talent: Quest Chungus Quest Scaling",
-           "val": 92,
-           "fmt": "raw",
-           "children": [
-            {
-             "name": "Completed Quests",
-             "val": 297,
-             "fmt": "raw"
-            },
-            {
-             "name": "Talent: Quest Chungus Eff",
-             "val": 92,
-             "fmt": "raw"
-            }
-           ]
-          },
-          {
            "name": "Sigil: Good Fortune",
            "val": 60,
            "fmt": "raw"
+          },
+          {
+           "name": "Talent: Will Of The Eldest",
+           "val": 50,
+           "fmt": "raw",
+           "note": "Capped by highest class level"
           },
           {
            "name": "Shared Base Stats",
@@ -13034,12 +13057,6 @@
            "name": "Breeding: Base LUK",
            "val": 42,
            "fmt": "raw"
-          },
-          {
-           "name": "Talent: Will Of The Eldest",
-           "val": 0,
-           "fmt": "raw",
-           "note": "Capped by highest class level"
           },
           {
            "name": "Cards: Base LUK",
@@ -13807,12 +13824,12 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 61.1336,
+         "val": 61.1356,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 5950.9,
+           "val": 5951.1,
            "fmt": "raw",
            "children": [
             {
@@ -13913,19 +13930,19 @@
             },
             {
              "name": "Alchemy Vials: All Stats",
-             "val": 12.7,
+             "val": 12.9,
              "fmt": "raw",
              "children": [
               {
                "name": "PEARL_SELTZER Lv5",
-               "val": 12.7,
+               "val": 12.9,
                "fmt": "raw",
                "children": [
                 {
                  "name": "Vault: Vial Overtune",
                  "val": 30,
                  "fmt": "raw",
-                 "note": "DNzz=154"
+                 "note": "DNzz=158"
                 },
                 {
                  "name": "Base",
@@ -13984,7 +14001,7 @@
             },
             {
              "name": "Family Bonus: All Stats",
-             "val": 4.2665,
+             "val": 4.26829,
              "fmt": "raw"
             },
             {
@@ -14078,9 +14095,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.793033,
+         "val": 0.793169,
          "fmt": "raw",
-         "note": "(438605-1000)/(438605+2500)*0.5+0.297"
+         "note": "(454285-1000)/(454285+2500)*0.5+0.297"
         }
        ]
       },
@@ -14102,47 +14119,47 @@
     }
    },
    "damage": {
-    "max": 2.93796e+26,
-    "min": 2.26361e+26,
+    "max": 2.4495e+27,
+    "min": 1.88726e+27,
     "mastery_pct": 77.0469,
     "mastery_cap_pct": 80,
-    "base": 267525,
-    "pct_mult": 9735290,
+    "base": 712862,
+    "pct_mult": 21237400,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 2.93796e+26,
+     "val": 2.4495e+27,
      "children": [
       {
        "name": "Max Damage",
-       "val": 2.93796e+26,
+       "val": 2.4495e+27,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 2.26361e+26,
+       "val": 1.88726e+27,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 112806000000000,
+       "val": 161797000000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 9735290,
+       "val": 21237400,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (AGI)",
-       "val": 3754040,
+       "val": 3885340,
        "fmt": "raw",
-       "note": "raw=1811528"
+       "note": "raw=1874888"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 267525,
+       "val": 712862,
        "fmt": "raw"
       },
       {
@@ -14181,21 +14198,21 @@
    "idx": 3,
    "name": "Autistastic",
    "class": "ROYAL GUARDIAN",
-   "map": 321,
-   "map_name": "Trench Precipice",
+   "map": 322,
+   "map_name": "The Glowing Underbelly",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 3823.41,
+    "total_x": 3833,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 3823.41,
+     "val": 3833,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 8598.75,
+       "val": 8617.45,
        "fmt": "+",
        "children": [
         {
@@ -14218,12 +14235,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 2416.45,
+         "val": 2417.32,
          "fmt": "+",
          "children": [
           {
            "name": "Equipped: Golden Cake",
-           "val": 1375.26,
+           "val": 1375.75,
            "fmt": "raw",
            "children": [
             {
@@ -14245,7 +14262,7 @@
           },
           {
            "name": "Emporium: Golden Cake",
-           "val": 1041.19,
+           "val": 1041.56,
            "fmt": "raw",
            "children": [
             {
@@ -14267,7 +14284,7 @@
           },
           {
            "name": "GFood Multi",
-           "val": 226.803,
+           "val": 226.884,
            "fmt": "x",
            "children": [
             {
@@ -14333,7 +14350,7 @@
             },
             {
              "name": "Bubble: Shimmeron",
-             "val": 590.32,
+             "val": 596.816,
              "fmt": "raw",
              "children": [
               {
@@ -14349,7 +14366,7 @@
               },
               {
                "name": "Opassz ×",
-               "val": 8.19211,
+               "val": 8.28225,
                "fmt": "x",
                "note": "Warrior class 16",
                "children": [
@@ -14361,7 +14378,7 @@
                 },
                 {
                  "name": "WR Prisma ×",
-                 "val": 2.76952,
+                 "val": 2.8,
                  "fmt": "x"
                 }
                ]
@@ -14532,17 +14549,17 @@
             },
             {
              "name": "Family: Gold Food",
-             "val": 1.3663,
+             "val": 1.36639,
              "fmt": "raw",
              "children": [
               {
                "name": "Char Level",
-               "val": 1116,
+               "val": 1119,
                "fmt": "raw"
               },
               {
                "name": "Effective Lv",
-               "val": 1087,
+               "val": 1090,
                "fmt": "raw",
                "note": "lv - 29"
               },
@@ -14896,21 +14913,8 @@
          ]
         },
         {
-         "name": "Smithing: Efaunt Set",
-         "val": 25,
-         "fmt": "+",
-         "note": "set efaunt",
-         "children": [
-          {
-           "name": "Unlocked",
-           "val": 0,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Friend Bonus",
-         "val": 22.4899,
+         "val": 40.3277,
          "fmt": "+",
          "note": "friend 3",
          "children": [
@@ -14920,13 +14924,13 @@
            "fmt": "raw"
           },
           {
-           "name": "IdleOnLech",
-           "val": 11.2449,
+           "name": "IdleOnLechIX",
+           "val": 20.1639,
            "fmt": "+",
            "children": [
             {
              "name": "Score",
-             "val": 1844,
+             "val": 7079,
              "fmt": "raw"
             }
            ]
@@ -14935,6 +14939,19 @@
            "name": "Companion Multiplier",
            "val": 2,
            "fmt": "x"
+          }
+         ]
+        },
+        {
+         "name": "Smithing: Efaunt Set",
+         "val": 25,
+         "fmt": "+",
+         "note": "set efaunt",
+         "children": [
+          {
+           "name": "Unlocked",
+           "val": 0,
+           "fmt": "raw"
           }
          ]
         },
@@ -15226,7 +15243,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3132.7,
+       "val": 3136.6,
        "fmt": "+",
        "children": [
         {
@@ -16172,7 +16189,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 41503,
+           "val": 41551,
            "fmt": "raw"
           },
           {
@@ -16372,7 +16389,7 @@
         },
         {
          "name": "Stamp: Golden Sixes",
-         "val": 88.6136,
+         "val": 92.5114,
          "fmt": "+",
          "note": "stamp A38",
          "children": [
@@ -16389,18 +16406,23 @@
           },
           {
            "name": "Exalted ×",
-           "val": 2.785,
+           "val": 2.9075,
            "fmt": "x",
            "children": [
             {
              "name": "StampDoubler",
-             "val": 178.5,
+             "val": 190.75,
              "fmt": "raw",
              "children": [
               {
                "name": "Base Doubler",
                "val": 100,
                "fmt": "raw"
+              },
+              {
+               "name": "Atom: Aluminium - Stamp Supercharger",
+               "val": 20,
+               "fmt": "+"
               },
               {
                "name": "Pristine: Jellypick",
@@ -16418,19 +16440,14 @@
                "fmt": "+"
               },
               {
-               "name": "Atom: Aluminium - Stamp Supercharger",
-               "val": 9,
-               "fmt": "+"
-              },
-              {
                "name": "Palette: Honey Yellow",
-               "val": 5.5,
+               "val": 6.75,
                "fmt": "+",
                "note": "palette 23",
                "children": [
                 {
                  "name": "Palette Level",
-                 "val": 11,
+                 "val": 15,
                  "fmt": "raw"
                 }
                ]
@@ -16840,13 +16857,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 119.425,
+       "val": 119.651,
        "fmt": "x",
-       "note": "(1.11 + 11731.4/100 + 1)"
+       "note": "(1.11 + 11754.0/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 32.0151,
+       "val": 32.0348,
        "fmt": "x",
        "children": [
         {
@@ -17172,7 +17189,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 7.17873,
+         "val": 7.2484,
          "fmt": "+"
         },
         {
@@ -17377,12 +17394,12 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1143,
+                 "val": 1154,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1143 - 69)",
-                 "val": 1074,
+                 "name": "N = max(0, 1154 - 69)",
+                 "val": 1085,
                  "fmt": "raw"
                 }
                ]
@@ -17662,22 +17679,22 @@
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.7934,
+       "val": 0.793402,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 483666,
+         "val": 483900,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 7252.12,
+         "val": 7328.4,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 6932.12,
+           "val": 7008.4,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
@@ -17693,7 +17710,7 @@
             },
             {
              "name": "Prisma Multi",
-             "val": 2.76952,
+             "val": 2.8,
              "fmt": "x"
             }
            ]
@@ -18663,17 +18680,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 66.5036,
+         "val": 66.5256,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 6451.6,
+           "val": 6453.8,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 5661.09,
+             "val": 5663.12,
              "fmt": "raw"
             },
             {
@@ -18769,19 +18786,19 @@
             },
             {
              "name": "Alchemy Vials: All Stats",
-             "val": 12.7,
+             "val": 12.9,
              "fmt": "raw",
              "children": [
               {
                "name": "PEARL_SELTZER Lv5",
-               "val": 12.7,
+               "val": 12.9,
                "fmt": "raw",
                "children": [
                 {
                  "name": "Vault: Vial Overtune",
                  "val": 30,
                  "fmt": "raw",
-                 "note": "DNzz=154"
+                 "note": "DNzz=158"
                 },
                 {
                  "name": "Base",
@@ -18840,7 +18857,7 @@
             },
             {
              "name": "Family Bonus: All Stats",
-             "val": 4.2665,
+             "val": 4.26829,
              "fmt": "raw"
             },
             {
@@ -18934,9 +18951,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.7934,
+         "val": 0.793402,
          "fmt": "raw",
-         "note": "(483666-1000)/(483666+2500)*0.5+0.297"
+         "note": "(483900-1000)/(483900+2500)*0.5+0.297"
         }
        ]
       },
@@ -18958,47 +18975,47 @@
     }
    },
    "damage": {
-    "max": 3.55192e+27,
-    "min": 2.34685e+27,
+    "max": 4.81384e+27,
+    "min": 3.18064e+27,
     "mastery_pct": 66.0728,
     "mastery_cap_pct": 80,
-    "base": 1330470,
-    "pct_mult": 19457100,
+    "base": 1350840,
+    "pct_mult": 20014800,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 3.55192e+27,
+     "val": 4.81384e+27,
      "children": [
       {
        "name": "Max Damage",
-       "val": 3.55192e+27,
+       "val": 4.81384e+27,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 2.34685e+27,
+       "val": 3.18064e+27,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 137208000000000,
+       "val": 178048000000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 19457100,
+       "val": 20014800,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 12243400,
+       "val": 12355400,
        "fmt": "raw",
-       "note": "raw=2318229"
+       "note": "raw=2331506"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 1330470,
+       "val": 1350840,
        "fmt": "raw"
       },
       {
@@ -19041,17 +19058,17 @@
    "map_name": "The Glowing Underbelly",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1790.78,
+    "total_x": 1794.55,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1790.78,
+     "val": 1794.55,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 7189.9,
+       "val": 7207.74,
        "fmt": "+",
        "children": [
         {
@@ -19376,17 +19393,17 @@
             },
             {
              "name": "Family: Gold Food",
-             "val": 1.3663,
+             "val": 1.36639,
              "fmt": "raw",
              "children": [
               {
                "name": "Char Level",
-               "val": 1116,
+               "val": 1119,
                "fmt": "raw"
               },
               {
                "name": "Effective Lv",
-               "val": 1087,
+               "val": 1090,
                "fmt": "raw",
                "note": "lv - 29"
               },
@@ -19688,21 +19705,8 @@
          ]
         },
         {
-         "name": "Smithing: Efaunt Set",
-         "val": 25,
-         "fmt": "+",
-         "note": "set efaunt",
-         "children": [
-          {
-           "name": "Unlocked",
-           "val": 0,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Friend Bonus",
-         "val": 22.4899,
+         "val": 40.3277,
          "fmt": "+",
          "note": "friend 3",
          "children": [
@@ -19712,13 +19716,13 @@
            "fmt": "raw"
           },
           {
-           "name": "IdleOnLech",
-           "val": 11.2449,
+           "name": "IdleOnLechIX",
+           "val": 20.1639,
            "fmt": "+",
            "children": [
             {
              "name": "Score",
-             "val": 1844,
+             "val": 7079,
              "fmt": "raw"
             }
            ]
@@ -19727,6 +19731,19 @@
            "name": "Companion Multiplier",
            "val": 2,
            "fmt": "x"
+          }
+         ]
+        },
+        {
+         "name": "Smithing: Efaunt Set",
+         "val": 25,
+         "fmt": "+",
+         "note": "set efaunt",
+         "children": [
+          {
+           "name": "Unlocked",
+           "val": 0,
+           "fmt": "raw"
           }
          ]
         },
@@ -20018,7 +20035,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3286.3,
+       "val": 3290.2,
        "fmt": "+",
        "children": [
         {
@@ -20965,7 +20982,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 41503,
+           "val": 41551,
            "fmt": "raw"
           },
           {
@@ -21192,7 +21209,7 @@
         },
         {
          "name": "Stamp: Golden Sixes",
-         "val": 88.6136,
+         "val": 92.5114,
          "fmt": "+",
          "note": "stamp A38",
          "children": [
@@ -21209,18 +21226,23 @@
           },
           {
            "name": "Exalted ×",
-           "val": 2.785,
+           "val": 2.9075,
            "fmt": "x",
            "children": [
             {
              "name": "StampDoubler",
-             "val": 178.5,
+             "val": 190.75,
              "fmt": "raw",
              "children": [
               {
                "name": "Base Doubler",
                "val": 100,
                "fmt": "raw"
+              },
+              {
+               "name": "Atom: Aluminium - Stamp Supercharger",
+               "val": 20,
+               "fmt": "+"
               },
               {
                "name": "Pristine: Jellypick",
@@ -21238,19 +21260,14 @@
                "fmt": "+"
               },
               {
-               "name": "Atom: Aluminium - Stamp Supercharger",
-               "val": 9,
-               "fmt": "+"
-              },
-              {
                "name": "Palette: Honey Yellow",
-               "val": 5.5,
+               "val": 6.75,
                "fmt": "+",
                "note": "palette 23",
                "children": [
                 {
                  "name": "Palette Level",
-                 "val": 11,
+                 "val": 15,
                  "fmt": "raw"
                 }
                ]
@@ -21610,13 +21627,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 106.872,
+       "val": 107.089,
        "fmt": "x",
-       "note": "(1.11 + 10476.2/100 + 1)"
+       "note": "(1.11 + 10497.9/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 16.7563,
+       "val": 16.7575,
        "fmt": "x",
        "children": [
         {
@@ -21878,7 +21895,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.62124,
+         "val": 5.63319,
          "fmt": "+"
         },
         {
@@ -22066,12 +22083,12 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1143,
+                 "val": 1154,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1143 - 69)",
-                 "val": 1074,
+                 "name": "N = max(0, 1154 - 69)",
+                 "val": 1085,
                  "fmt": "raw"
                 }
                ]
@@ -22373,22 +22390,22 @@
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.792879,
+       "val": 0.79288,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 422129,
+         "val": 422219,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 7252.12,
+         "val": 7328.4,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 6932.12,
+           "val": 7008.4,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
@@ -22404,7 +22421,7 @@
             },
             {
              "name": "Prisma Multi",
-             "val": 2.76952,
+             "val": 2.8,
              "fmt": "x"
             }
            ]
@@ -23356,17 +23373,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 61.1536,
+         "val": 61.1556,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 5949.9,
+           "val": 5950.1,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 5160.02,
+             "val": 5160.03,
              "fmt": "raw"
             },
             {
@@ -23462,19 +23479,19 @@
             },
             {
              "name": "Alchemy Vials: All Stats",
-             "val": 12.7,
+             "val": 12.9,
              "fmt": "raw",
              "children": [
               {
                "name": "PEARL_SELTZER Lv5",
-               "val": 12.7,
+               "val": 12.9,
                "fmt": "raw",
                "children": [
                 {
                  "name": "Vault: Vial Overtune",
                  "val": 30,
                  "fmt": "raw",
-                 "note": "DNzz=154"
+                 "note": "DNzz=158"
                 },
                 {
                  "name": "Base",
@@ -23533,7 +23550,7 @@
             },
             {
              "name": "Family Bonus: All Stats",
-             "val": 4.2665,
+             "val": 4.26829,
              "fmt": "raw"
             },
             {
@@ -23627,9 +23644,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.792879,
+         "val": 0.79288,
          "fmt": "raw",
-         "note": "(422129-1000)/(422129+2500)*0.5+0.297"
+         "note": "(422219-1000)/(422219+2500)*0.5+0.297"
         }
        ]
       },
@@ -23651,47 +23668,47 @@
     }
    },
    "damage": {
-    "max": 2.79189e+27,
-    "min": 1.39629e+27,
+    "max": 3.84755e+27,
+    "min": 1.92425e+27,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 860134,
-    "pct_mult": 12369300,
+    "base": 865569,
+    "pct_mult": 12723700,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 2.79189e+27,
+     "val": 3.84755e+27,
      "children": [
       {
        "name": "Max Damage",
-       "val": 2.79189e+27,
+       "val": 3.84755e+27,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 1.39629e+27,
+       "val": 1.92425e+27,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 262414000000000,
+       "val": 349356000000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 12369300,
+       "val": 12723700,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (WIS)",
-       "val": 9477080,
+       "val": 9482140,
        "fmt": "raw",
-       "note": "raw=1324672"
+       "note": "raw=1325379"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 860134,
+       "val": 865569,
        "fmt": "raw"
       },
       {
@@ -23734,17 +23751,17 @@
    "map_name": "Ancient Fissure",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1775.15,
+    "total_x": 1778.92,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1775.15,
+     "val": 1778.92,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 7190.32,
+       "val": 7208.16,
        "fmt": "+",
        "children": [
         {
@@ -23846,7 +23863,7 @@
           },
           {
            "name": "GFood Multi",
-           "val": 219.76,
+           "val": 219.761,
            "fmt": "x",
            "children": [
             {
@@ -24069,17 +24086,17 @@
             },
             {
              "name": "Family: Gold Food",
-             "val": 1.3663,
+             "val": 1.36639,
              "fmt": "raw",
              "children": [
               {
                "name": "Char Level",
-               "val": 1116,
+               "val": 1119,
                "fmt": "raw"
               },
               {
                "name": "Effective Lv",
-               "val": 1087,
+               "val": 1090,
                "fmt": "raw",
                "note": "lv - 29"
               },
@@ -24381,21 +24398,8 @@
          ]
         },
         {
-         "name": "Smithing: Efaunt Set",
-         "val": 25,
-         "fmt": "+",
-         "note": "set efaunt",
-         "children": [
-          {
-           "name": "Unlocked",
-           "val": 0,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Friend Bonus",
-         "val": 22.4899,
+         "val": 40.3277,
          "fmt": "+",
          "note": "friend 3",
          "children": [
@@ -24405,13 +24409,13 @@
            "fmt": "raw"
           },
           {
-           "name": "IdleOnLech",
-           "val": 11.2449,
+           "name": "IdleOnLechIX",
+           "val": 20.1639,
            "fmt": "+",
            "children": [
             {
              "name": "Score",
-             "val": 1844,
+             "val": 7079,
              "fmt": "raw"
             }
            ]
@@ -24420,6 +24424,19 @@
            "name": "Companion Multiplier",
            "val": 2,
            "fmt": "x"
+          }
+         ]
+        },
+        {
+         "name": "Smithing: Efaunt Set",
+         "val": 25,
+         "fmt": "+",
+         "note": "set efaunt",
+         "children": [
+          {
+           "name": "Unlocked",
+           "val": 0,
+           "fmt": "raw"
           }
          ]
         },
@@ -24711,7 +24728,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3189.96,
+       "val": 3193.86,
        "fmt": "+",
        "children": [
         {
@@ -25658,7 +25675,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 41503,
+           "val": 41551,
            "fmt": "raw"
           },
           {
@@ -25858,7 +25875,7 @@
         },
         {
          "name": "Stamp: Golden Sixes",
-         "val": 88.6136,
+         "val": 92.5114,
          "fmt": "+",
          "note": "stamp A38",
          "children": [
@@ -25875,18 +25892,23 @@
           },
           {
            "name": "Exalted ×",
-           "val": 2.785,
+           "val": 2.9075,
            "fmt": "x",
            "children": [
             {
              "name": "StampDoubler",
-             "val": 178.5,
+             "val": 190.75,
              "fmt": "raw",
              "children": [
               {
                "name": "Base Doubler",
                "val": 100,
                "fmt": "raw"
+              },
+              {
+               "name": "Atom: Aluminium - Stamp Supercharger",
+               "val": 20,
+               "fmt": "+"
               },
               {
                "name": "Pristine: Jellypick",
@@ -25904,19 +25926,14 @@
                "fmt": "+"
               },
               {
-               "name": "Atom: Aluminium - Stamp Supercharger",
-               "val": 9,
-               "fmt": "+"
-              },
-              {
                "name": "Palette: Honey Yellow",
-               "val": 5.5,
+               "val": 6.75,
                "fmt": "+",
                "note": "palette 23",
                "children": [
                 {
                  "name": "Palette Level",
-                 "val": 11,
+                 "val": 15,
                  "fmt": "raw"
                 }
                ]
@@ -26127,12 +26144,12 @@
              "children": [
               {
                "name": "Best Mage Lv",
-               "val": 1143,
+               "val": 1154,
                "fmt": "raw"
               },
               {
-               "name": "N = max(0, 1143 - 69)",
-               "val": 1074,
+               "name": "N = max(0, 1154 - 69)",
+               "val": 1085,
                "fmt": "raw"
               }
              ]
@@ -26389,13 +26406,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 105.913,
+       "val": 106.131,
        "fmt": "x",
-       "note": "(1.11 + 10380.3/100 + 1)"
+       "note": "(1.11 + 10402.0/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 16.7604,
+       "val": 16.7616,
        "fmt": "x",
        "children": [
         {
@@ -26657,7 +26674,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.62124,
+         "val": 5.63319,
          "fmt": "+"
         },
         {
@@ -26862,12 +26879,12 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1143,
+                 "val": 1154,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1143 - 69)",
-                 "val": 1074,
+                 "name": "N = max(0, 1154 - 69)",
+                 "val": 1085,
                  "fmt": "raw"
                 }
                ]
@@ -27152,22 +27169,22 @@
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.793254,
+       "val": 0.793255,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 464723,
+         "val": 464814,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 7252.12,
+         "val": 7328.4,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 6932.12,
+           "val": 7008.4,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
@@ -27183,7 +27200,7 @@
             },
             {
              "name": "Prisma Multi",
-             "val": 2.76952,
+             "val": 2.8,
              "fmt": "x"
             }
            ]
@@ -28176,12 +28193,12 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 61.3486,
+         "val": 61.3506,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 5959.4,
+           "val": 5959.6,
            "fmt": "raw",
            "children": [
             {
@@ -28282,19 +28299,19 @@
             },
             {
              "name": "Alchemy Vials: All Stats",
-             "val": 12.7,
+             "val": 12.9,
              "fmt": "raw",
              "children": [
               {
                "name": "PEARL_SELTZER Lv5",
-               "val": 12.7,
+               "val": 12.9,
                "fmt": "raw",
                "children": [
                 {
                  "name": "Vault: Vial Overtune",
                  "val": 30,
                  "fmt": "raw",
-                 "note": "DNzz=154"
+                 "note": "DNzz=158"
                 },
                 {
                  "name": "Base",
@@ -28353,7 +28370,7 @@
             },
             {
              "name": "Family Bonus: All Stats",
-             "val": 4.2665,
+             "val": 4.26829,
              "fmt": "raw"
             },
             {
@@ -28447,9 +28464,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.793254,
+         "val": 0.793255,
          "fmt": "raw",
-         "note": "(464723-1000)/(464723+2500)*0.5+0.297"
+         "note": "(464814-1000)/(464814+2500)*0.5+0.297"
         }
        ]
       },
@@ -28479,47 +28496,47 @@
     }
    },
    "damage": {
-    "max": 8.2572e+26,
-    "min": 6.36191e+26,
+    "max": 1.26939e+27,
+    "min": 9.78029e+26,
     "mastery_pct": 77.0469,
     "mastery_cap_pct": 80,
-    "base": 506365,
-    "pct_mult": 24764200,
+    "base": 545760,
+    "pct_mult": 25960600,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 8.2572e+26,
+     "val": 1.26939e+27,
      "children": [
       {
        "name": "Max Damage",
-       "val": 8.2572e+26,
+       "val": 1.26939e+27,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 6.36191e+26,
+       "val": 9.78029e+26,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 65848200000000,
+       "val": 89594400000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 24764200,
+       "val": 25960600,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (AGI)",
-       "val": 2927590,
+       "val": 2928020,
        "fmt": "raw",
-       "note": "raw=1412722"
+       "note": "raw=1412929"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 506365,
+       "val": 545760,
        "fmt": "raw"
       },
       {
@@ -28558,21 +28575,21 @@
    "idx": 6,
    "name": "Autistotle",
    "class": "VOIDWALKER",
-   "map": 33,
-   "map_name": "Dwarven Upper Village",
+   "map": 25,
+   "map_name": "Astronomer Passageway",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1740.99,
+    "total_x": 1744.75,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1740.99,
+     "val": 1744.75,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 7183.86,
+       "val": 7201.7,
        "fmt": "+",
        "children": [
         {
@@ -28897,17 +28914,17 @@
             },
             {
              "name": "Family: Gold Food",
-             "val": 1.3663,
+             "val": 1.36639,
              "fmt": "raw",
              "children": [
               {
                "name": "Char Level",
-               "val": 1116,
+               "val": 1119,
                "fmt": "raw"
               },
               {
                "name": "Effective Lv",
-               "val": 1087,
+               "val": 1090,
                "fmt": "raw",
                "note": "lv - 29"
               },
@@ -29197,21 +29214,8 @@
          ]
         },
         {
-         "name": "Smithing: Efaunt Set",
-         "val": 25,
-         "fmt": "+",
-         "note": "set efaunt",
-         "children": [
-          {
-           "name": "Unlocked",
-           "val": 0,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Friend Bonus",
-         "val": 22.4899,
+         "val": 40.3277,
          "fmt": "+",
          "note": "friend 3",
          "children": [
@@ -29221,13 +29225,13 @@
            "fmt": "raw"
           },
           {
-           "name": "IdleOnLech",
-           "val": 11.2449,
+           "name": "IdleOnLechIX",
+           "val": 20.1639,
            "fmt": "+",
            "children": [
             {
              "name": "Score",
-             "val": 1844,
+             "val": 7079,
              "fmt": "raw"
             }
            ]
@@ -29236,6 +29240,19 @@
            "name": "Companion Multiplier",
            "val": 2,
            "fmt": "x"
+          }
+         ]
+        },
+        {
+         "name": "Smithing: Efaunt Set",
+         "val": 25,
+         "fmt": "+",
+         "note": "set efaunt",
+         "children": [
+          {
+           "name": "Unlocked",
+           "val": 0,
+           "fmt": "raw"
           }
          ]
         },
@@ -29527,7 +29544,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 2997.84,
+       "val": 3001.74,
        "fmt": "+",
        "children": [
         {
@@ -30425,7 +30442,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 41503,
+           "val": 41551,
            "fmt": "raw"
           },
           {
@@ -30625,7 +30642,7 @@
         },
         {
          "name": "Stamp: Golden Sixes",
-         "val": 88.6136,
+         "val": 92.5114,
          "fmt": "+",
          "note": "stamp A38",
          "children": [
@@ -30642,18 +30659,23 @@
           },
           {
            "name": "Exalted ×",
-           "val": 2.785,
+           "val": 2.9075,
            "fmt": "x",
            "children": [
             {
              "name": "StampDoubler",
-             "val": 178.5,
+             "val": 190.75,
              "fmt": "raw",
              "children": [
               {
                "name": "Base Doubler",
                "val": 100,
                "fmt": "raw"
+              },
+              {
+               "name": "Atom: Aluminium - Stamp Supercharger",
+               "val": 20,
+               "fmt": "+"
               },
               {
                "name": "Pristine: Jellypick",
@@ -30671,19 +30693,14 @@
                "fmt": "+"
               },
               {
-               "name": "Atom: Aluminium - Stamp Supercharger",
-               "val": 9,
-               "fmt": "+"
-              },
-              {
                "name": "Palette: Honey Yellow",
-               "val": 5.5,
+               "val": 6.75,
                "fmt": "+",
                "note": "palette 23",
                "children": [
                 {
                  "name": "Palette Level",
-                 "val": 11,
+                 "val": 15,
                  "fmt": "raw"
                 }
                ]
@@ -30785,12 +30802,12 @@
              "children": [
               {
                "name": "Best Mage Lv",
-               "val": 1143,
+               "val": 1154,
                "fmt": "raw"
               },
               {
-               "name": "N = max(0, 1143 - 69)",
-               "val": 1074,
+               "name": "N = max(0, 1154 - 69)",
+               "val": 1085,
                "fmt": "raw"
               }
              ]
@@ -31139,13 +31156,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 103.929,
+       "val": 104.147,
        "fmt": "x",
-       "note": "(1.11 + 10181.7/100 + 1)"
+       "note": "(1.11 + 10203.4/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 16.7517,
+       "val": 16.7529,
        "fmt": "x",
        "children": [
         {
@@ -31407,7 +31424,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.62124,
+         "val": 5.63319,
          "fmt": "+"
         },
         {
@@ -31595,12 +31612,12 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1143,
+                 "val": 1154,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1143 - 69)",
-                 "val": 1074,
+                 "name": "N = max(0, 1154 - 69)",
+                 "val": 1085,
                  "fmt": "raw"
                 }
                ]
@@ -31890,17 +31907,17 @@
        "children": [
         {
          "name": "Computed Total",
-         "val": 665384,
+         "val": 665481,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 7252.12,
+         "val": 7328.4,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 6932.12,
+           "val": 7008.4,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
@@ -31916,7 +31933,7 @@
             },
             {
              "name": "Prisma Multi",
-             "val": 2.76952,
+             "val": 2.8,
              "fmt": "x"
             }
            ]
@@ -32898,17 +32915,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 61.9536,
+         "val": 61.9556,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 6032.9,
+           "val": 6033.1,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 5246.04,
+             "val": 5246.05,
              "fmt": "raw"
             },
             {
@@ -33004,19 +33021,19 @@
             },
             {
              "name": "Alchemy Vials: All Stats",
-             "val": 12.7,
+             "val": 12.9,
              "fmt": "raw",
              "children": [
               {
                "name": "PEARL_SELTZER Lv5",
-               "val": 12.7,
+               "val": 12.9,
                "fmt": "raw",
                "children": [
                 {
                  "name": "Vault: Vial Overtune",
                  "val": 30,
                  "fmt": "raw",
-                 "note": "DNzz=154"
+                 "note": "DNzz=158"
                 },
                 {
                  "name": "Base",
@@ -33075,7 +33092,7 @@
             },
             {
              "name": "Family Bonus: All Stats",
-             "val": 4.2665,
+             "val": 4.26829,
              "fmt": "raw"
             },
             {
@@ -33171,7 +33188,7 @@
          "name": "Over-1000 curve",
          "val": 0.79438,
          "fmt": "raw",
-         "note": "(665384-1000)/(665384+2500)*0.5+0.297"
+         "note": "(665481-1000)/(665481+2500)*0.5+0.297"
         }
        ]
       },
@@ -33193,47 +33210,47 @@
     }
    },
    "damage": {
-    "max": 5.00106e+25,
-    "min": 2.50115e+25,
+    "max": 7.5692e+25,
+    "min": 3.78555e+25,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 140705,
-    "pct_mult": 8232420,
+    "base": 148617,
+    "pct_mult": 8758490,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 5.00106e+25,
+     "val": 7.5692e+25,
      "children": [
       {
        "name": "Max Damage",
-       "val": 5.00106e+25,
+       "val": 7.5692e+25,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 2.50115e+25,
+       "val": 3.78555e+25,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 43174400000000,
+       "val": 58150400000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 8232420,
+       "val": 8758490,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (LUK)",
-       "val": 1206940,
+       "val": 1207110,
        "fmt": "raw",
-       "note": "raw=665384"
+       "note": "raw=665481"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 140705,
+       "val": 148617,
        "fmt": "raw"
       },
       {
@@ -33276,17 +33293,17 @@
    "map_name": "Ancient Fissure",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1784.05,
+    "total_x": 1788.01,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1784.05,
+     "val": 1788.01,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 7222.59,
+       "val": 7240.8,
        "fmt": "+",
        "children": [
         {
@@ -33361,12 +33378,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 1041.13,
+         "val": 1041.5,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 1041.13,
+           "val": 1041.5,
            "fmt": "raw",
            "children": [
             {
@@ -33388,7 +33405,7 @@
           },
           {
            "name": "GFood Multi",
-           "val": 226.789,
+           "val": 226.871,
            "fmt": "x",
            "children": [
             {
@@ -33454,7 +33471,7 @@
             },
             {
              "name": "Bubble: Shimmeron",
-             "val": 590.32,
+             "val": 596.816,
              "fmt": "raw",
              "children": [
               {
@@ -33470,7 +33487,7 @@
               },
               {
                "name": "Opassz ×",
-               "val": 8.19211,
+               "val": 8.28225,
                "fmt": "x",
                "note": "Warrior class 16",
                "children": [
@@ -33482,7 +33499,7 @@
                 },
                 {
                  "name": "WR Prisma ×",
-                 "val": 2.76952,
+                 "val": 2.8,
                  "fmt": "x"
                 }
                ]
@@ -33653,17 +33670,17 @@
             },
             {
              "name": "Family: Gold Food",
-             "val": 1.3663,
+             "val": 1.36639,
              "fmt": "raw",
              "children": [
               {
                "name": "Char Level",
-               "val": 1116,
+               "val": 1119,
                "fmt": "raw"
               },
               {
                "name": "Effective Lv",
-               "val": 1087,
+               "val": 1090,
                "fmt": "raw",
                "note": "lv - 29"
               },
@@ -33965,21 +33982,8 @@
          ]
         },
         {
-         "name": "Smithing: Efaunt Set",
-         "val": 25,
-         "fmt": "+",
-         "note": "set efaunt",
-         "children": [
-          {
-           "name": "Unlocked",
-           "val": 0,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Friend Bonus",
-         "val": 22.4899,
+         "val": 40.3277,
          "fmt": "+",
          "note": "friend 3",
          "children": [
@@ -33989,13 +33993,13 @@
            "fmt": "raw"
           },
           {
-           "name": "IdleOnLech",
-           "val": 11.2449,
+           "name": "IdleOnLechIX",
+           "val": 20.1639,
            "fmt": "+",
            "children": [
             {
              "name": "Score",
-             "val": 1844,
+             "val": 7079,
              "fmt": "raw"
             }
            ]
@@ -34004,6 +34008,19 @@
            "name": "Companion Multiplier",
            "val": 2,
            "fmt": "x"
+          }
+         ]
+        },
+        {
+         "name": "Smithing: Efaunt Set",
+         "val": 25,
+         "fmt": "+",
+         "note": "set efaunt",
+         "children": [
+          {
+           "name": "Unlocked",
+           "val": 0,
+           "fmt": "raw"
           }
          ]
         },
@@ -34295,7 +34312,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3028.9,
+       "val": 3032.8,
        "fmt": "+",
        "children": [
         {
@@ -35205,7 +35222,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 41503,
+           "val": 41551,
            "fmt": "raw"
           },
           {
@@ -35405,7 +35422,7 @@
         },
         {
          "name": "Stamp: Golden Sixes",
-         "val": 88.6136,
+         "val": 92.5114,
          "fmt": "+",
          "note": "stamp A38",
          "children": [
@@ -35422,18 +35439,23 @@
           },
           {
            "name": "Exalted ×",
-           "val": 2.785,
+           "val": 2.9075,
            "fmt": "x",
            "children": [
             {
              "name": "StampDoubler",
-             "val": 178.5,
+             "val": 190.75,
              "fmt": "raw",
              "children": [
               {
                "name": "Base Doubler",
                "val": 100,
                "fmt": "raw"
+              },
+              {
+               "name": "Atom: Aluminium - Stamp Supercharger",
+               "val": 20,
+               "fmt": "+"
               },
               {
                "name": "Pristine: Jellypick",
@@ -35451,19 +35473,14 @@
                "fmt": "+"
               },
               {
-               "name": "Atom: Aluminium - Stamp Supercharger",
-               "val": 9,
-               "fmt": "+"
-              },
-              {
                "name": "Palette: Honey Yellow",
-               "val": 5.5,
+               "val": 6.75,
                "fmt": "+",
                "note": "palette 23",
                "children": [
                 {
                  "name": "Palette Level",
-                 "val": 11,
+                 "val": 15,
                  "fmt": "raw"
                 }
                ]
@@ -35851,13 +35868,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 104.625,
+       "val": 104.846,
        "fmt": "x",
-       "note": "(1.11 + 10251.5/100 + 1)"
+       "note": "(1.11 + 10273.6/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 17.0519,
+       "val": 17.0536,
        "fmt": "x",
        "children": [
         {
@@ -36119,7 +36136,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 7.43057,
+         "val": 7.44637,
          "fmt": "+"
         },
         {
@@ -36324,12 +36341,12 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1143,
+                 "val": 1154,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1143 - 69)",
-                 "val": 1074,
+                 "name": "N = max(0, 1154 - 69)",
+                 "val": 1085,
                  "fmt": "raw"
                 }
                ]
@@ -36614,22 +36631,22 @@
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.792959,
+       "val": 0.792961,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 430516,
+         "val": 430728,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 7252.12,
+         "val": 7328.4,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 6932.12,
+           "val": 7008.4,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
@@ -36645,7 +36662,7 @@
             },
             {
              "name": "Prisma Multi",
-             "val": 2.76952,
+             "val": 2.8,
              "fmt": "x"
             }
            ]
@@ -37591,17 +37608,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 62.3256,
+         "val": 62.3456,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 6067.1,
+           "val": 6069.1,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 5276.96,
+             "val": 5278.85,
              "fmt": "raw"
             },
             {
@@ -37697,19 +37714,19 @@
             },
             {
              "name": "Alchemy Vials: All Stats",
-             "val": 12.7,
+             "val": 12.9,
              "fmt": "raw",
              "children": [
               {
                "name": "PEARL_SELTZER Lv5",
-               "val": 12.7,
+               "val": 12.9,
                "fmt": "raw",
                "children": [
                 {
                  "name": "Vault: Vial Overtune",
                  "val": 30,
                  "fmt": "raw",
-                 "note": "DNzz=154"
+                 "note": "DNzz=158"
                 },
                 {
                  "name": "Base",
@@ -37768,7 +37785,7 @@
             },
             {
              "name": "Family Bonus: All Stats",
-             "val": 4.2665,
+             "val": 4.26829,
              "fmt": "raw"
             },
             {
@@ -37862,9 +37879,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.792959,
+         "val": 0.792961,
          "fmt": "raw",
-         "note": "(430516-1000)/(430516+2500)*0.5+0.297"
+         "note": "(430728-1000)/(430728+2500)*0.5+0.297"
         }
        ]
       },
@@ -37886,47 +37903,47 @@
     }
    },
    "damage": {
-    "max": 1.56034e+27,
-    "min": 1.02974e+27,
+    "max": 2.22579e+27,
+    "min": 1.4689e+27,
     "mastery_pct": 65.9945,
     "mastery_cap_pct": 80,
-    "base": 1245710,
-    "pct_mult": 12996600,
+    "base": 1311960,
+    "pct_mult": 13427800,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 1.56034e+27,
+     "val": 2.22579e+27,
      "children": [
       {
        "name": "Max Damage",
-       "val": 1.56034e+27,
+       "val": 2.22579e+27,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 1.02974e+27,
+       "val": 1.4689e+27,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 96376800000000,
+       "val": 126345000000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 12996600,
+       "val": 13427800,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 8917370,
+       "val": 9010230,
        "fmt": "raw",
-       "note": "raw=1753198"
+       "note": "raw=1765215"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 1245710,
+       "val": 1311960,
        "fmt": "raw"
       },
       {
@@ -37965,21 +37982,21 @@
    "idx": 8,
    "name": "Autistronaut",
    "class": "ELEMENTAL SORCERER",
-   "map": 322,
-   "map_name": "The Glowing Underbelly",
+   "map": 325,
+   "map_name": "Pirate Mess Hall",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1749.4,
+    "total_x": 1753.17,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1749.4,
+     "val": 1753.17,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 7192,
+       "val": 7209.83,
        "fmt": "+",
        "children": [
         {
@@ -38304,17 +38321,17 @@
             },
             {
              "name": "Family: Gold Food",
-             "val": 1.3663,
+             "val": 1.36639,
              "fmt": "raw",
              "children": [
               {
                "name": "Char Level",
-               "val": 1116,
+               "val": 1119,
                "fmt": "raw"
               },
               {
                "name": "Effective Lv",
-               "val": 1087,
+               "val": 1090,
                "fmt": "raw",
                "note": "lv - 29"
               },
@@ -38616,21 +38633,8 @@
          ]
         },
         {
-         "name": "Smithing: Efaunt Set",
-         "val": 25,
-         "fmt": "+",
-         "note": "set efaunt",
-         "children": [
-          {
-           "name": "Unlocked",
-           "val": 0,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Friend Bonus",
-         "val": 22.4899,
+         "val": 40.3277,
          "fmt": "+",
          "note": "friend 3",
          "children": [
@@ -38640,13 +38644,13 @@
            "fmt": "raw"
           },
           {
-           "name": "IdleOnLech",
-           "val": 11.2449,
+           "name": "IdleOnLechIX",
+           "val": 20.1639,
            "fmt": "+",
            "children": [
             {
              "name": "Score",
-             "val": 1844,
+             "val": 7079,
              "fmt": "raw"
             }
            ]
@@ -38655,6 +38659,19 @@
            "name": "Companion Multiplier",
            "val": 2,
            "fmt": "x"
+          }
+         ]
+        },
+        {
+         "name": "Smithing: Efaunt Set",
+         "val": 25,
+         "fmt": "+",
+         "note": "set efaunt",
+         "children": [
+          {
+           "name": "Unlocked",
+           "val": 0,
+           "fmt": "raw"
           }
          ]
         },
@@ -38946,7 +38963,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3028.9,
+       "val": 3032.8,
        "fmt": "+",
        "children": [
         {
@@ -39856,7 +39873,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 41503,
+           "val": 41551,
            "fmt": "raw"
           },
           {
@@ -40056,7 +40073,7 @@
         },
         {
          "name": "Stamp: Golden Sixes",
-         "val": 88.6136,
+         "val": 92.5114,
          "fmt": "+",
          "note": "stamp A38",
          "children": [
@@ -40073,18 +40090,23 @@
           },
           {
            "name": "Exalted ×",
-           "val": 2.785,
+           "val": 2.9075,
            "fmt": "x",
            "children": [
             {
              "name": "StampDoubler",
-             "val": 178.5,
+             "val": 190.75,
              "fmt": "raw",
              "children": [
               {
                "name": "Base Doubler",
                "val": 100,
                "fmt": "raw"
+              },
+              {
+               "name": "Atom: Aluminium - Stamp Supercharger",
+               "val": 20,
+               "fmt": "+"
               },
               {
                "name": "Pristine: Jellypick",
@@ -40102,19 +40124,14 @@
                "fmt": "+"
               },
               {
-               "name": "Atom: Aluminium - Stamp Supercharger",
-               "val": 9,
-               "fmt": "+"
-              },
-              {
                "name": "Palette: Honey Yellow",
-               "val": 5.5,
+               "val": 6.75,
                "fmt": "+",
                "note": "palette 23",
                "children": [
                 {
                  "name": "Palette Level",
-                 "val": 11,
+                 "val": 15,
                  "fmt": "raw"
                 }
                ]
@@ -40502,13 +40519,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 104.319,
+       "val": 104.536,
        "fmt": "x",
-       "note": "(1.11 + 10220.9/100 + 1)"
+       "note": "(1.11 + 10242.6/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 16.7697,
+       "val": 16.7709,
        "fmt": "x",
        "children": [
         {
@@ -40770,7 +40787,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.62124,
+         "val": 5.63319,
          "fmt": "+"
         },
         {
@@ -40953,12 +40970,12 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1143,
+                 "val": 1154,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1143 - 69)",
-                 "val": 1074,
+                 "name": "N = max(0, 1154 - 69)",
+                 "val": 1085,
                  "fmt": "raw"
                 }
                ]
@@ -41265,22 +41282,22 @@
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.792908,
+       "val": 0.792909,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 425183,
+         "val": 425273,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 7252.12,
+         "val": 7328.4,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 6932.12,
+           "val": 7008.4,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
@@ -41296,7 +41313,7 @@
             },
             {
              "name": "Prisma Multi",
-             "val": 2.76952,
+             "val": 2.8,
              "fmt": "x"
             }
            ]
@@ -42248,17 +42265,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 61.3956,
+         "val": 61.3976,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 5974.1,
+           "val": 5974.3,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 5183.2,
+             "val": 5183.21,
              "fmt": "raw"
             },
             {
@@ -42354,19 +42371,19 @@
             },
             {
              "name": "Alchemy Vials: All Stats",
-             "val": 12.7,
+             "val": 12.9,
              "fmt": "raw",
              "children": [
               {
                "name": "PEARL_SELTZER Lv5",
-               "val": 12.7,
+               "val": 12.9,
                "fmt": "raw",
                "children": [
                 {
                  "name": "Vault: Vial Overtune",
                  "val": 30,
                  "fmt": "raw",
-                 "note": "DNzz=154"
+                 "note": "DNzz=158"
                 },
                 {
                  "name": "Base",
@@ -42425,7 +42442,7 @@
             },
             {
              "name": "Family Bonus: All Stats",
-             "val": 4.2665,
+             "val": 4.26829,
              "fmt": "raw"
             },
             {
@@ -42519,9 +42536,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.792908,
+         "val": 0.792909,
          "fmt": "raw",
-         "note": "(425183-1000)/(425183+2500)*0.5+0.297"
+         "note": "(425273-1000)/(425273+2500)*0.5+0.297"
         }
        ]
       },
@@ -42543,47 +42560,47 @@
     }
    },
    "damage": {
-    "max": 6.1539e+26,
-    "min": 3.07772e+26,
+    "max": 9.20834e+26,
+    "min": 4.60532e+26,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 757387,
-    "pct_mult": 12284700,
+    "base": 807799,
+    "pct_mult": 12641100,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 6.1539e+26,
+     "val": 9.20834e+26,
      "children": [
       {
        "name": "Max Damage",
-       "val": 6.1539e+26,
+       "val": 9.20834e+26,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 3.07772e+26,
+       "val": 4.60532e+26,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 66140800000000,
+       "val": 90176400000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 12284700,
+       "val": 12641100,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (WIS)",
-       "val": 9223720,
+       "val": 9228640,
        "fmt": "raw",
-       "note": "raw=1316868"
+       "note": "raw=1317570"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 757387,
+       "val": 807799,
        "fmt": "raw"
       },
       {
@@ -42626,17 +42643,17 @@
    "map_name": "Ancient Fissure",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1754.2,
+    "total_x": 1758.03,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1754.2,
+     "val": 1758.03,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 7223.13,
+       "val": 7241.34,
        "fmt": "+",
        "children": [
         {
@@ -42711,12 +42728,12 @@
         },
         {
          "name": "Golden Food: Drop Rate",
-         "val": 1041.25,
+         "val": 1041.62,
          "fmt": "+",
          "children": [
           {
            "name": "Emporium: Golden Cake",
-           "val": 1041.25,
+           "val": 1041.62,
            "fmt": "raw",
            "children": [
             {
@@ -42738,7 +42755,7 @@
           },
           {
            "name": "GFood Multi",
-           "val": 226.815,
+           "val": 226.897,
            "fmt": "x",
            "children": [
             {
@@ -42804,7 +42821,7 @@
             },
             {
              "name": "Bubble: Shimmeron",
-             "val": 590.32,
+             "val": 596.816,
              "fmt": "raw",
              "children": [
               {
@@ -42820,7 +42837,7 @@
               },
               {
                "name": "Opassz ×",
-               "val": 8.19211,
+               "val": 8.28225,
                "fmt": "x",
                "note": "Warrior class 14",
                "children": [
@@ -42832,7 +42849,7 @@
                 },
                 {
                  "name": "WR Prisma ×",
-                 "val": 2.76952,
+                 "val": 2.8,
                  "fmt": "x"
                 }
                ]
@@ -43003,17 +43020,17 @@
             },
             {
              "name": "Family: Gold Food",
-             "val": 1.3663,
+             "val": 1.36639,
              "fmt": "raw",
              "children": [
               {
                "name": "Char Level",
-               "val": 1116,
+               "val": 1119,
                "fmt": "raw"
               },
               {
                "name": "Effective Lv",
-               "val": 1087,
+               "val": 1090,
                "fmt": "raw",
                "note": "lv - 29"
               },
@@ -43315,21 +43332,8 @@
          ]
         },
         {
-         "name": "Smithing: Efaunt Set",
-         "val": 25,
-         "fmt": "+",
-         "note": "set efaunt",
-         "children": [
-          {
-           "name": "Unlocked",
-           "val": 0,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Friend Bonus",
-         "val": 22.4899,
+         "val": 40.3277,
          "fmt": "+",
          "note": "friend 3",
          "children": [
@@ -43339,13 +43343,13 @@
            "fmt": "raw"
           },
           {
-           "name": "IdleOnLech",
-           "val": 11.2449,
+           "name": "IdleOnLechIX",
+           "val": 20.1639,
            "fmt": "+",
            "children": [
             {
              "name": "Score",
-             "val": 1844,
+             "val": 7079,
              "fmt": "raw"
             }
            ]
@@ -43354,6 +43358,19 @@
            "name": "Companion Multiplier",
            "val": 2,
            "fmt": "x"
+          }
+         ]
+        },
+        {
+         "name": "Smithing: Efaunt Set",
+         "val": 25,
+         "fmt": "+",
+         "note": "set efaunt",
+         "children": [
+          {
+           "name": "Unlocked",
+           "val": 0,
+           "fmt": "raw"
           }
          ]
         },
@@ -43645,7 +43662,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3028.9,
+       "val": 3032.8,
        "fmt": "+",
        "children": [
         {
@@ -44555,7 +44572,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 41503,
+           "val": 41551,
            "fmt": "raw"
           },
           {
@@ -44755,7 +44772,7 @@
         },
         {
          "name": "Stamp: Golden Sixes",
-         "val": 88.6136,
+         "val": 92.5114,
          "fmt": "+",
          "note": "stamp A38",
          "children": [
@@ -44772,18 +44789,23 @@
           },
           {
            "name": "Exalted ×",
-           "val": 2.785,
+           "val": 2.9075,
            "fmt": "x",
            "children": [
             {
              "name": "StampDoubler",
-             "val": 178.5,
+             "val": 190.75,
              "fmt": "raw",
              "children": [
               {
                "name": "Base Doubler",
                "val": 100,
                "fmt": "raw"
+              },
+              {
+               "name": "Atom: Aluminium - Stamp Supercharger",
+               "val": 20,
+               "fmt": "+"
               },
               {
                "name": "Pristine: Jellypick",
@@ -44801,19 +44823,14 @@
                "fmt": "+"
               },
               {
-               "name": "Atom: Aluminium - Stamp Supercharger",
-               "val": 9,
-               "fmt": "+"
-              },
-              {
                "name": "Palette: Honey Yellow",
-               "val": 5.5,
+               "val": 6.75,
                "fmt": "+",
                "note": "palette 23",
                "children": [
                 {
                  "name": "Palette Level",
-                 "val": 11,
+                 "val": 15,
                  "fmt": "raw"
                 }
                ]
@@ -45201,13 +45218,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 104.631,
+       "val": 104.852,
        "fmt": "x",
-       "note": "(1.11 + 10252.0/100 + 1)"
+       "note": "(1.11 + 10274.1/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 16.7657,
+       "val": 16.7668,
        "fmt": "x",
        "children": [
         {
@@ -45469,7 +45486,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.62124,
+         "val": 5.63319,
          "fmt": "+"
         },
         {
@@ -45674,12 +45691,12 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1143,
+                 "val": 1154,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1143 - 69)",
-                 "val": 1074,
+                 "name": "N = max(0, 1154 - 69)",
+                 "val": 1085,
                  "fmt": "raw"
                 }
                ]
@@ -45958,28 +45975,28 @@
       },
       {
        "name": "LUK Contribution (1.4×)",
-       "val": 1.11027,
+       "val": 1.11028,
        "fmt": "raw",
        "note": "1.4 × Drop Rate from Total LUK"
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.793052,
+       "val": 0.793054,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 440752,
+         "val": 440973,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 7252.12,
+         "val": 7328.4,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 6932.12,
+           "val": 7008.4,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
@@ -45995,7 +46012,7 @@
             },
             {
              "name": "Prisma Multi",
-             "val": 2.76952,
+             "val": 2.8,
              "fmt": "x"
             }
            ]
@@ -46947,17 +46964,17 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 62.7426,
+         "val": 62.7636,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 6104.8,
+           "val": 6106.9,
            "fmt": "raw",
            "children": [
             {
              "name": "Golden Food: All Stats",
-             "val": 5314.49,
+             "val": 5316.4,
              "fmt": "raw"
             },
             {
@@ -47053,19 +47070,19 @@
             },
             {
              "name": "Alchemy Vials: All Stats",
-             "val": 12.7,
+             "val": 12.9,
              "fmt": "raw",
              "children": [
               {
                "name": "PEARL_SELTZER Lv5",
-               "val": 12.7,
+               "val": 12.9,
                "fmt": "raw",
                "children": [
                 {
                  "name": "Vault: Vial Overtune",
                  "val": 30,
                  "fmt": "raw",
-                 "note": "DNzz=154"
+                 "note": "DNzz=158"
                 },
                 {
                  "name": "Base",
@@ -47124,7 +47141,7 @@
             },
             {
              "name": "Family Bonus: All Stats",
-             "val": 4.2665,
+             "val": 4.26829,
              "fmt": "raw"
             },
             {
@@ -47218,9 +47235,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.793052,
+         "val": 0.793054,
          "fmt": "raw",
-         "note": "(440752-1000)/(440752+2500)*0.5+0.297"
+         "note": "(440973-1000)/(440973+2500)*0.5+0.297"
         }
        ]
       },
@@ -47242,47 +47259,47 @@
     }
    },
    "damage": {
-    "max": 2.50545e+27,
-    "min": 1.25304e+27,
+    "max": 3.44271e+27,
+    "min": 1.72179e+27,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 1069080,
-    "pct_mult": 12980600,
+    "base": 1087260,
+    "pct_mult": 13368400,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 2.50545e+27,
+     "val": 3.44271e+27,
      "children": [
       {
        "name": "Max Damage",
-       "val": 2.50545e+27,
+       "val": 3.44271e+27,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 1.25304e+27,
+       "val": 1.72179e+27,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 180544000000000,
+       "val": 236857000000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 12980600,
+       "val": 13368400,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (STR)",
-       "val": 10155000,
+       "val": 10254700,
        "fmt": "raw",
-       "note": "raw=1950508"
+       "note": "raw=1962879"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 1069080,
+       "val": 1087260,
        "fmt": "raw"
       },
       {
@@ -47325,17 +47342,17 @@
    "map_name": "The Hole",
    "dungeon": false,
    "drop_rate": {
-    "total_x": 1821.83,
+    "total_x": 1825.6,
     "partial": false,
     "unavailable": false,
     "reason": null,
     "tree": {
      "name": "Drop Rate",
-     "val": 1821.83,
+     "val": 1825.6,
      "children": [
       {
        "name": "Additional Drop Rate Bonuses",
-       "val": 7183.21,
+       "val": 7201.05,
        "fmt": "+",
        "children": [
         {
@@ -47660,17 +47677,17 @@
             },
             {
              "name": "Family: Gold Food",
-             "val": 1.3663,
+             "val": 1.36639,
              "fmt": "raw",
              "children": [
               {
                "name": "Char Level",
-               "val": 1116,
+               "val": 1119,
                "fmt": "raw"
               },
               {
                "name": "Effective Lv",
-               "val": 1087,
+               "val": 1090,
                "fmt": "raw",
                "note": "lv - 29"
               },
@@ -47960,21 +47977,8 @@
          ]
         },
         {
-         "name": "Smithing: Efaunt Set",
-         "val": 25,
-         "fmt": "+",
-         "note": "set efaunt",
-         "children": [
-          {
-           "name": "Unlocked",
-           "val": 0,
-           "fmt": "raw"
-          }
-         ]
-        },
-        {
          "name": "Friend Bonus",
-         "val": 22.4899,
+         "val": 40.3277,
          "fmt": "+",
          "note": "friend 3",
          "children": [
@@ -47984,13 +47988,13 @@
            "fmt": "raw"
           },
           {
-           "name": "IdleOnLech",
-           "val": 11.2449,
+           "name": "IdleOnLechIX",
+           "val": 20.1639,
            "fmt": "+",
            "children": [
             {
              "name": "Score",
-             "val": 1844,
+             "val": 7079,
              "fmt": "raw"
             }
            ]
@@ -47999,6 +48003,19 @@
            "name": "Companion Multiplier",
            "val": 2,
            "fmt": "x"
+          }
+         ]
+        },
+        {
+         "name": "Smithing: Efaunt Set",
+         "val": 25,
+         "fmt": "+",
+         "note": "set efaunt",
+         "children": [
+          {
+           "name": "Unlocked",
+           "val": 0,
+           "fmt": "raw"
           }
          ]
         },
@@ -48290,7 +48307,7 @@
       },
       {
        "name": "Core Drop Rate Bonuses",
-       "val": 3496.96,
+       "val": 3500.86,
        "fmt": "+",
        "children": [
         {
@@ -49239,7 +49256,7 @@
            "children": [
             {
              "name": "Card Qty",
-             "val": 35508700,
+             "val": 35514300,
              "fmt": "raw"
             },
             {
@@ -49426,7 +49443,7 @@
          "children": [
           {
            "name": "Tome Score",
-           "val": 41503,
+           "val": 41551,
            "fmt": "raw"
           },
           {
@@ -49626,7 +49643,7 @@
         },
         {
          "name": "Stamp: Golden Sixes",
-         "val": 88.6136,
+         "val": 92.5114,
          "fmt": "+",
          "note": "stamp A38",
          "children": [
@@ -49643,18 +49660,23 @@
           },
           {
            "name": "Exalted ×",
-           "val": 2.785,
+           "val": 2.9075,
            "fmt": "x",
            "children": [
             {
              "name": "StampDoubler",
-             "val": 178.5,
+             "val": 190.75,
              "fmt": "raw",
              "children": [
               {
                "name": "Base Doubler",
                "val": 100,
                "fmt": "raw"
+              },
+              {
+               "name": "Atom: Aluminium - Stamp Supercharger",
+               "val": 20,
+               "fmt": "+"
               },
               {
                "name": "Pristine: Jellypick",
@@ -49672,19 +49694,14 @@
                "fmt": "+"
               },
               {
-               "name": "Atom: Aluminium - Stamp Supercharger",
-               "val": 9,
-               "fmt": "+"
-              },
-              {
                "name": "Palette: Honey Yellow",
-               "val": 5.5,
+               "val": 6.75,
                "fmt": "+",
                "note": "palette 23",
                "children": [
                 {
                  "name": "Palette Level",
-                 "val": 11,
+                 "val": 15,
                  "fmt": "raw"
                 }
                ]
@@ -50069,13 +50086,13 @@
       },
       {
        "name": "Base Drop Rate",
-       "val": 108.908,
+       "val": 109.126,
        "fmt": "x",
-       "note": "(1.11 + 10680.2/100 + 1)"
+       "note": "(1.11 + 10701.9/100 + 1)"
       },
       {
        "name": "Final Drop Rate Modifiers (Applied in Order)",
-       "val": 16.7281,
+       "val": 16.7293,
        "fmt": "x",
        "children": [
         {
@@ -50337,7 +50354,7 @@
         },
         {
          "name": "Family Bonus 32",
-         "val": 5.62124,
+         "val": 5.63319,
          "fmt": "+"
         },
         {
@@ -50520,12 +50537,12 @@
                "children": [
                 {
                  "name": "Best Mage Lv",
-                 "val": 1143,
+                 "val": 1154,
                  "fmt": "raw"
                 },
                 {
-                 "name": "N = max(0, 1143 - 69)",
-                 "val": 1074,
+                 "name": "N = max(0, 1154 - 69)",
+                 "val": 1085,
                  "fmt": "raw"
                 }
                ]
@@ -50798,22 +50815,22 @@
       },
       {
        "name": "Drop Rate from Total LUK",
-       "val": 0.790339,
+       "val": 0.790342,
        "fmt": "raw",
        "children": [
         {
          "name": "Computed Total",
-         "val": 260239,
+         "val": 260330,
          "fmt": "full"
         },
         {
          "name": "Top Level",
-         "val": 7252.12,
+         "val": 7328.4,
          "fmt": "raw",
          "children": [
           {
            "name": "Bubble: Lotto Skills",
-           "val": 6932.12,
+           "val": 7008.4,
            "fmt": "raw",
            "note": "LOTTO_SKILLS",
            "children": [
@@ -50829,7 +50846,7 @@
             },
             {
              "name": "Prisma Multi",
-             "val": 2.76952,
+             "val": 2.8,
              "fmt": "x"
             }
            ]
@@ -51793,12 +51810,12 @@
         },
         {
          "name": "Total Stat Multiplier",
-         "val": 35.0713,
+         "val": 35.0733,
          "fmt": "x",
          "children": [
           {
            "name": "All Stats Percentage",
-           "val": 3299.1,
+           "val": 3299.3,
            "fmt": "raw",
            "children": [
             {
@@ -51899,19 +51916,19 @@
             },
             {
              "name": "Alchemy Vials: All Stats",
-             "val": 12.7,
+             "val": 12.9,
              "fmt": "raw",
              "children": [
               {
                "name": "PEARL_SELTZER Lv5",
-               "val": 12.7,
+               "val": 12.9,
                "fmt": "raw",
                "children": [
                 {
                  "name": "Vault: Vial Overtune",
                  "val": 30,
                  "fmt": "raw",
-                 "note": "DNzz=154"
+                 "note": "DNzz=158"
                 },
                 {
                  "name": "Base",
@@ -51970,7 +51987,7 @@
             },
             {
              "name": "Family Bonus: All Stats",
-             "val": 4.2665,
+             "val": 4.26829,
              "fmt": "raw"
             },
             {
@@ -52064,9 +52081,9 @@
         },
         {
          "name": "Over-1000 curve",
-         "val": 0.790339,
+         "val": 0.790342,
          "fmt": "raw",
-         "note": "(260239-1000)/(260239+2500)*0.5+0.297"
+         "note": "(260330-1000)/(260330+2500)*0.5+0.297"
         }
        ]
       },
@@ -52088,47 +52105,47 @@
     }
    },
    "damage": {
-    "max": 2.14943e+25,
-    "min": 1.07498e+25,
+    "max": 3.27185e+25,
+    "min": 1.63634e+25,
     "mastery_pct": 50.0125,
     "mastery_cap_pct": 80,
-    "base": 135124,
-    "pct_mult": 7656690,
+    "base": 143157,
+    "pct_mult": 8254600,
     "tree": {
      "name": "Damage (Normal)",
-     "val": 2.14943e+25,
+     "val": 3.27185e+25,
      "children": [
       {
        "name": "Max Damage",
-       "val": 2.14943e+25,
+       "val": 3.27185e+25,
        "fmt": "raw"
       },
       {
        "name": "Min Damage",
-       "val": 1.07498e+25,
+       "val": 1.63634e+25,
        "fmt": "raw"
       },
       {
        "name": "Multiplicative Damage Bonuses",
-       "val": 20775500000000,
+       "val": 27687600000000,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Percentage Damage Multiplier",
-       "val": 7656690,
+       "val": 8254600,
        "fmt": "x",
        "note": "after softcaps"
       },
       {
        "name": "Primary Stat (LUK)",
-       "val": 472046,
+       "val": 472211,
        "fmt": "raw",
-       "note": "raw=260239"
+       "note": "raw=260330"
       },
       {
        "name": "Base Damage (with softcap)",
-       "val": 135124,
+       "val": 143157,
        "fmt": "raw"
       },
       {
