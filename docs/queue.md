@@ -3,6 +3,7 @@
 Part of the plan of record: PLAN.md (Project doc, top level of the old Idleon project) holds the locked rules; this file holds the queue and the handoff so they can be patched in place. Full detail of every DONE item lives in docs/decisions.md (search the thread number).
 
 ## Last handoff
+- Run watch 2026-12-27: runner run 52061347637 red (two cogs runs on save 20261226T2323 overlapped, last-run.json rebase conflict broke the push steps; all 34 systems had run and published). Fixed cogs.yml (runner 6595c3b): conflict re-records the stamp on fresh main, later steps clear a stuck rebase. Reran clamworks.
 Thread 277, 2026-12-22 (A: Zack "Continue T276, batch 5. Build it, no plan needed"). Save 20261222T1325, no new pull. Runs green at start.
 - Batch 5 live, and it's the last one: every line on every card is reviewed (model/batch5_review.py, brain/review.yaml). New decisions: Traps, Refinery, Royal Guardian, Emperor, Killroy, Coral Kid, Prisma, Menagerie, Equinox, Atom Collider, Clamworks, Minehead, Legend Talents. Agreed with the optimizer as is: Library, Jelly, Zenith Market, Anvil, Dungeons, Super Talents, Obols, Beanstalk, Sushi, Vault, Advice Fish, Tome, Fountain, Jar, Coral Reef, Rift, The Button, Armor Smithy, AFK.
 - review.py: `keeps_raw` = the optimizer's own lines stay and count as reviewed (also set on Stamps, Alchemy, Statues, Summoning, The Hole, Divinity), `drop_items` = regex for list items that clash, `fold` = many one-step lines become one.

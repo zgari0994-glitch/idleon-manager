@@ -1,0 +1,12 @@
+{
+ "runs": {
+  "52061347637": {
+   "repo": "idleon-runner",
+   "status": "fixed",
+   "date": "2026-12-27",
+   "what": "overlapping cogs runs on save 20261226T2323 conflicted on state/last-run.json; workflow now re-records on fresh main",
+   "fix_commit": "idleon-runner 6595c3b",
+   "rerun": "clamworks"
+  }
+ }
+}
