@@ -44,8 +44,8 @@ Park: Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked
 9. Spelunking: before diving, spend amber on Uncanny Ability to Find Narrow Passages 5 -> 6, Deep Pockets 18 -> 24, Free Refills 14 -> 19 (Spelunk, not rated: Pulse maxes these first. The passages one makes the next hole easier to find, so you get deeper)
 10. Spelunking: then half of what's left on power: The Reliable Mace 273 -> 317, The Sturdy Mallet 139 -> 171, The Risque Flail 89 -> 115, The Unaffiliated Warhammer 50 -> 73, Discovering the POW 388 -> 465, Depthing the POW 286 -> 353, Hauling the POW 264 -> 337, Learning the POW 121 -> 142 (Spelunk, not rated: about 191% more power for the dive. Half and half is my read)
 11. Spelunking: and the other half on: Overstim Meter 114 -> 142, Rope Subsidy 48 -> 63, Jobs All Done 67 -> 98, Critical Impact 128 -> 178 (Spelunk, not rated: the four Pulse pushes furthest)
-12. Spelunking: dive W7 Chucklemire with Tastic, Bish, Totle (Spelunk, not rated: all three are full on stamina and Overstim is at 7. The sim reaches about depth 139 and pays about 0x the amber you hold. Every cave also pays a share of its best haul daily, so daily amber goes up about 2x. Simulated, not checked in game)
-13. Spelunking: same day, dive Sedimeadow with Tacular, Naut, Cat (about +38 depths); then Pebble Cove with Zemo, Topher, Tachio (about +38 depths) (Spelunk, not rated: they're full too. All the dives together add about 107 depths, worth 11% more power for good)
+12. Spelunking: dive W7 Chucklemire with Tastic, Bish, Totle (Spelunk, not rated: all three are full on stamina and Overstim is at 7. The sim reaches about depth 140 and pays about 0x the amber you hold. Every cave also pays a share of its best haul daily, so daily amber goes up about 2x. Simulated, not checked in game)
+13. Spelunking: same day, dive Pebble Cove with Tacular, Naut, Cat (about +43 depths); then Sedimeadow with Zemo, Topher, Tachio (about +36 depths) (Spelunk, not rated: they're full too. All the dives together add about 112 depths, worth 12% more power for good)
 Park: Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked
 
 ## Bish
@@ -54,7 +54,6 @@ Park: Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked
 3. Coral Kid: after the God Rank offering and before you transmute, buy Coral Kid's Class EXP 5 to 6 (Coral Kid, not rated: 580M points, 0.1% of what you have now, for 3.3% to 3.9% class EXP per God Rank on everyone)
 4. Library, in this order: #9 Unt'wis'ted Robes, book to 364: +16% coins, takes 130 points; #19 Knowledge Is Power, book to 364: +8.21% damage (other preset), takes 120 points; #28 Floor Is Lava, book to 364: +5.93% kills, takes 147 points; #32 Energy Bolt, book to 364: +5.5% kills, takes 140 points; #34 Lightning Barrage, book to 364: +4.96% kills, takes 130 points (Library, not rated: ranked out of 53 on the account, by what the full book gives once the points are in; 22 talents can't be scored)
 5. Super Talents: you have 1 point to spend (Super Talents, not rated: unspent on the save)
-6. Worship: run corgan's 'Tower refinement: wall:5:4' plan on Glublin - Forest Outskirts (Worship, not rated: souls 76M -> 81.2M/hr (+7%), best wave 195)
 Park: Park AFK: W5 The Hole, Justice monument, until Justice hits 2,000 hours (~54h with 2 here)
 
 ## Tacular

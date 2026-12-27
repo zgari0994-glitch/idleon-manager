@@ -7886,13 +7886,13 @@
     {
      "who": "Tastic",
      "text": "Spelunking: dive W7 Chucklemire with Tastic, Bish, Totle",
-     "why": "all three are full on stamina and Overstim is at 7. The sim reaches about depth 139 and pays about 0x the amber you hold. Every cave also pays a share of its best haul daily, so daily amber goes up about 2x. Simulated, not checked in game",
+     "why": "all three are full on stamina and Overstim is at 7. The sim reaches about depth 140 and pays about 0x the amber you hold. Every cave also pays a share of its best haul daily, so daily amber goes up about 2x. Simulated, not checked in game",
      "gain_rank": 3
     },
     {
      "who": "Tastic",
-     "text": "Spelunking: same day, dive Sedimeadow with Tacular, Naut, Cat (about +38 depths); then Pebble Cove with Zemo, Topher, Tachio (about +38 depths)",
-     "why": "they're full too. All the dives together add about 107 depths, worth 11% more power for good",
+     "text": "Spelunking: same day, dive Pebble Cove with Tacular, Naut, Cat (about +43 depths); then Sedimeadow with Zemo, Topher, Tachio (about +36 depths)",
+     "why": "they're full too. All the dives together add about 112 depths, worth 12% more power for good",
      "gain_rank": 4
     }
    ],
@@ -8773,136 +8773,6 @@
      "text": "Tome: Total Summoning Upgrades LV: 14.3K of 14.8K",
      "why": "Top 25%; 175 pts/day over 4 days, Top 10% cut-off rising 15/day, 6,569 short: ~41 days at this pace; closest to their next step",
      "gain_rank": 9
-    }
-   ],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
-   "key": "worship",
-   "owners": [
-    "Autistabish"
-   ],
-   "behind": {
-    "rated": false,
-    "stage": null,
-    "account_stage": "Mid W7",
-    "stage_gap": null,
-    "score": 0,
-    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
-   },
-   "creators": [
-    {
-     "stage": "Mid W6",
-     "label": "Breezy Battle wave 14 (souls start dropping there), Nocturne Breezy setup",
-     "note": "Ladder r1; totem 7 = Breezy is my read",
-     "source": "Griffy + Nocturne",
-     "date": "2026-10-28",
-     "drivers": [
-      {
-       "name": "Breezy Battle best wave (totem 7, my read)",
-       "data": "account.totems.6.maxWave",
-       "target": 14
-      },
-      {
-       "name": "Puffpuff Overpass totem best wave",
-       "data": "account.totems.7.maxWave"
-      }
-     ]
-    },
-    {
-     "stage": "Late W6",
-     "label": "Citric Conflict: push as far as the setup allows; wave 28 finish line = my read",
-     "note": "Ladder r2",
-     "source": "Nocturne",
-     "date": "2026-11-28",
-     "drivers": [
-      {
-       "name": "Citric Conflict best wave",
-       "data": "account.totems[name=Tower_Defence_6].maxWave",
-       "target": 28
-      }
-     ]
-    },
-    {
-     "stage": "Late W6",
-     "label": "Goblin Gorefest wave 10 (Big Brain Time), 25 (Skilled Dimwit), 81 (Shiny Snitch)",
-     "note": "Ladder r3; 10 and 25 fan source, verify in game",
-     "source": "Griffy",
-     "date": "2026-11-07",
-     "drivers": [
-      {
-       "name": "Goblin Gorefest best wave",
-       "data": "account.totems[name=Goblin_Gorefest].maxWave",
-       "target": 81
-      }
-     ]
-    },
-    {
-     "stage": "Late W7",
-     "label": "Worship 500+ on the characters Equinox/Menagerie need",
-     "note": "Ladder r4, my read",
-     "source": "my_read",
-     "date": "2026-11-27",
-     "drivers": [
-      {
-       "name": "Bish Worship level",
-       "data": "characters.4.skillsInfo.worship.level",
-       "target": 500
-      },
-      {
-       "name": "Tacular Worship level",
-       "data": "characters.5.skillsInfo.worship.level",
-       "target": 500
-      }
-     ]
-    }
-   ],
-   "creator_gap": false,
-   "data": [
-    {
-     "driver": "Breezy Battle best wave (totem 7, my read)",
-     "now": 110,
-     "target": 14,
-     "note": null
-    },
-    {
-     "driver": "Puffpuff Overpass totem best wave",
-     "now": 100,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Citric Conflict best wave",
-     "now": 140,
-     "target": 28,
-     "note": null
-    },
-    {
-     "driver": "Goblin Gorefest best wave",
-     "now": 190,
-     "target": 81,
-     "note": null
-    },
-    {
-     "driver": "Bish Worship level",
-     "now": 166,
-     "target": 500,
-     "note": null
-    },
-    {
-     "driver": "Tacular Worship level",
-     "now": 133,
-     "target": 500,
-     "note": null
-    }
-   ],
-   "steps": [
-    {
-     "who": "Bish",
-     "text": "Worship: run corgan's 'Tower refinement: wall:5:4' plan on Glublin - Forest Outskirts",
-     "why": "souls 76M -> 81.2M/hr (+7%), best wave 195",
-     "gain_rank": 0
     }
    ],
    "dropped_non_moves": [],
@@ -13492,6 +13362,129 @@
      "driver": "Bish AFK map",
      "now": 322,
      "target": null,
+     "note": null
+    }
+   ],
+   "steps": [],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
+   "key": "worship",
+   "owners": [
+    "Autistabish"
+   ],
+   "behind": {
+    "rated": false,
+    "stage": null,
+    "account_stage": "Mid W7",
+    "stage_gap": null,
+    "score": 0,
+    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
+   },
+   "creators": [
+    {
+     "stage": "Mid W6",
+     "label": "Breezy Battle wave 14 (souls start dropping there), Nocturne Breezy setup",
+     "note": "Ladder r1; totem 7 = Breezy is my read",
+     "source": "Griffy + Nocturne",
+     "date": "2026-10-28",
+     "drivers": [
+      {
+       "name": "Breezy Battle best wave (totem 7, my read)",
+       "data": "account.totems.6.maxWave",
+       "target": 14
+      },
+      {
+       "name": "Puffpuff Overpass totem best wave",
+       "data": "account.totems.7.maxWave"
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Citric Conflict: push as far as the setup allows; wave 28 finish line = my read",
+     "note": "Ladder r2",
+     "source": "Nocturne",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Citric Conflict best wave",
+       "data": "account.totems[name=Tower_Defence_6].maxWave",
+       "target": 28
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Goblin Gorefest wave 10 (Big Brain Time), 25 (Skilled Dimwit), 81 (Shiny Snitch)",
+     "note": "Ladder r3; 10 and 25 fan source, verify in game",
+     "source": "Griffy",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Goblin Gorefest best wave",
+       "data": "account.totems[name=Goblin_Gorefest].maxWave",
+       "target": 81
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Worship 500+ on the characters Equinox/Menagerie need",
+     "note": "Ladder r4, my read",
+     "source": "my_read",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Bish Worship level",
+       "data": "characters.4.skillsInfo.worship.level",
+       "target": 500
+      },
+      {
+       "name": "Tacular Worship level",
+       "data": "characters.5.skillsInfo.worship.level",
+       "target": 500
+      }
+     ]
+    }
+   ],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Breezy Battle best wave (totem 7, my read)",
+     "now": 110,
+     "target": 14,
+     "note": null
+    },
+    {
+     "driver": "Puffpuff Overpass totem best wave",
+     "now": 100,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Citric Conflict best wave",
+     "now": 140,
+     "target": 28,
+     "note": null
+    },
+    {
+     "driver": "Goblin Gorefest best wave",
+     "now": 190,
+     "target": 81,
+     "note": null
+    },
+    {
+     "driver": "Bish Worship level",
+     "now": 166,
+     "target": 500,
+     "note": null
+    },
+    {
+     "driver": "Tacular Worship level",
+     "now": 133,
+     "target": 500,
      "note": null
     }
    ],

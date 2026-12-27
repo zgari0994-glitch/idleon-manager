@@ -1,4 +1,4 @@
-# Brief, save 20261226T2323 (6.9 h old at build)
+# Brief, save 20261226T2323 (7.0 h old at build)
 
 Main goal: The Hole (reviewed). biggest gap to what creators say you need. Layers: Motherlode 17, Hive 15, Evertree 13 (they want 25, then 30+). Monument hours: Bravery 715, Justice 1,029, Wisdom 802 (they want 24,000 each)
 Next: sigils: DUSTER STUDS (#17) to 1 [charge in Alchemy sigils (~31.29 one-character hours; no…; sigils: EMOJI VEGGIE (#14) to 1 [charge in Alchemy sigils (~17.14 one-character hours; no…; sigils: GOOD FORTUNE (#3) to 1 [charge in Alchemy sigils (~0.14 one-character hours; nobo…
@@ -21,7 +21,7 @@ Timers: Defecaus killed; Baba back Sun 4:43 PM ET
 - Cat (11 to do): Prisma: use 2 of your 3 Prisma: Warriors Rule and Doubl | Emperor: it's Statues week: craft and equip your best s | Emperor: craft the Brimstone Aegistaff before you fight || Park AFK: W5 The Hole, Bravery monument
 - Ticles (11 to do): Minehead: save for Final Round Fury (29.9K) | Minehead: use your 3 Minehead tries. Fish for additive  | Glimbo: make these cheap trades, about 93 in total: Dee || Park AFK: W7 Coralcave Perimeter
 - Tastic (13 to do): Royal Guardian: outpost points: get every outpost to Ex | Royal Guardian: check these first, they have the most p | Royal Guardian: put the points at Firespark Gulch into  || Park AFK: W7 Coralcave Perimeter
-- Bish (8 to do): Coral Kid: do the altar trip below this week, before th | Coral Kid: after the God Rank offering and before you t | Divinity: put Naut on the W5 Divinity altar for about 4 || Park AFK: W5 The Hole, Justice monument
+- Bish (7 to do): Coral Kid: do the altar trip below this week, before th | Coral Kid: after the God Rank offering and before you t | Divinity: put Naut on the W5 Divinity altar for about 4 || Park AFK: W5 The Hole, Justice monument
 - Tacular (13 to do): Breeding: move the Wode Board slots on the shiny fence  | Breeding: fence order: Quenchie, Crescent Spud, then Sh | Breeding: make these 3 territory pet swaps, about +4.8% || Park AFK: W5 The Hole, Justice monument
 - Totle (5 to do): Research: use the optimizer's Research layout (16 moves | Research: use your 9 observation rolls | Research: when you hit Research 59, put the point in Or || Park AFK: W7 Coralcave Perimeter
 - Matic (4 to do): Refinery: use Refinery Throttle | Craft Brimstone Warraxe (Anvil) | Super Talents: you have 1 point to spend || Park AFK: W7 Coralcave Perimeter

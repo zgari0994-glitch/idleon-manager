@@ -202,7 +202,7 @@ Not read yet (adapters to build): Stat engine: last run 2026-12-05 on save 20261
 ## Tastic
 - T2 Refinery: use Refinery Throttle (daily, your call) [feeds salt lick: salts pay for Salt Lick levels]
 - T2 Craft Brimstone Fullhelm (Anvil) (class EXP/hr +10.0% over your Emperor Kabuto, damage +1.8%, drop rate +0.4%; needs 1 Emperor Kabuto, 150,000 Prehistrium Bar; a material is gear worn on your account: unequip it first; 5 more crafts over +5% for this character (base stats, my read on the trade))
-- T3 Spelunking: dive W7 Sedimeadow (sim avg depth 144 from 100 (record 106), 38 new depths, ~1.98e+24 amber; next: Pebble Cove 38 new depths; stamina refills in ~45h)
+- T3 Spelunking: dive W7 Pebble Cove (sim avg depth 94 from 50 (record 51), 43 new depths, ~1.22e+23 amber; next: Sedimeadow 36 new depths; stamina refills in ~45h)
 - T3 Library: top 5 books (ranked out of 53 on the account, by what the full book gives once the points are in; 31 talents can't be scored)
     - #6 'str'ess Tested Garb, book to 364: +18% coins (other preset), takes 141 points
     - #8 Carry A Big Stick, book to 364: +16.2% damage, takes 97 points
@@ -218,7 +218,6 @@ Not read yet (adapters to build): Stat engine: last run 2026-12-05 on save 20261
 - Park AFK: W7 Coralcave Perimeter, nothing finishes here, stay parked (526M credited kills per 8h; map progress opens Spelunking caves (later W7 maps), highest world it clears safely)
 
 ## Bish
-- T2 Worship: run corgan's 'Tower refinement: wall:5:4' plan on Glublin - Forest Outskirts (souls 76M -> 81.2M/hr (+7%), best wave 195) [gates breeding: Menagerie rank 6 -> 7 needs 3 shells]
 - T2 Craft Brimstone Aegistaff (Anvil) (class EXP/hr +28.5% over your Magnifique Godcaster, damage +18.6%, kills/hr +18.6%; trade: drop rate -0.2%; needs 1 Magnifique Godcaster, 2,000 Deepsea Soul, 100,000 Scaled Fragment; a material is gear worn on your account: unequip it first; 6 more crafts over +5% for this character (base stats, my read on the trade))
 - T2 Divinity: level Snehebatu blessing 140 -> 141 (now +364% Divinity PTS Gain; costs 1.86e+35 bits, you have 1.78e+67)
 - T2 Divinity: level Arctis blessing 140 -> 141 (now +546% Divinity PTS Gain; costs 3.62B gold, you have 125B)
