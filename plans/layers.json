@@ -5,7 +5,7 @@
  "creator_gaps": 12,
  "unmatched_action_systems": {
   "Cglunko": 1,
-  "Anvil": 8
+  "Anvil": 9
  },
  "systems": [
   {
@@ -758,12 +758,6 @@
     }
    ],
    "steps": [
-    {
-     "who": "Zemo",
-     "text": "Death Note: before the park spot, sit on W7 Deep End of the Koipond for about 1 hours to Eclipse Trench Fish, then go to the park spot",
-     "why": "100 of 104 are done and each Eclipse multiplies damage by about 5% (Will309). Kill rate is the optimizer's, not checked against a real claim. After this: Pirate Deckhand (1h), Magni Pufferfin (17h)",
-     "gain_rank": 0
-    },
     {
      "who": "Topher",
      "text": "Death Note: when you have time to play actively, farm Glunko in W1 with Bone Joe Pickles in your bag",
@@ -1627,19 +1621,19 @@
     {
      "who": "Ticles",
      "text": "Sailing: send Boat 2 to The Edge with captain H, and Boat 1 to Rocky Peaks with captain P. Leave the other 18 alone",
-     "why": "Boat 1 should find an artifact about every 1h there (Arrowhead, 10 AD Tablet, Ashen Urn), 18x what it finds at The Maw. Your two level 400 boats make 50% of all treasure, so swapping the rest isn't worth the clicks",
+     "why": "Boat 1 should find an artifact about every 1h there (Arrowhead, 10 AD Tablet, Ashen Urn), 14x what it finds at The Maw. Your two level 400 boats make 67% of all treasure, so swapping the rest isn't worth the clicks",
      "gain_rank": 0
     },
     {
      "who": "Ticles",
      "text": "Sailing: between Wed Dec 30 1 AM and 7 AM ET, load into a map, open the trader and take the blue ring trade 5 times (The Edge common loot) for about 10.3T gold. Then put 3 loot levels on Boat 3",
-     "why": "82x the gold you have banked. The trade only updates when you load into a map, and you can repeat it until the loot runs out. Until then don't upgrade boats 4, 5: they'd spend what this needs",
+     "why": "82x the gold you have banked. The trade only updates when you load into a map, and you can repeat it until the loot runs out. Until then don't upgrade boats 4: they'd spend what this needs",
      "gain_rank": 2
     },
     {
      "who": "Ticles",
-     "text": "Sailing: push Boat 3 to 400 next (now 386): loot to 225, speed to 175",
-     "why": "400 gives it 3x treasure, speed and artifact chance (Pulse). About 6 days at best, if Boat 2 moves now and you collect every 8h. Keep Boat 2 at The Edge until the None ET trade, then move it to Safari Island",
+     "text": "Sailing: push Boat 3 to 400 next (now 386): loot to 228, speed to 172",
+     "why": "400 gives it 3x treasure, speed and artifact chance (Pulse). About 13 days at best, if Boat 2 moves now and you collect every 8h. Keep Boat 2 at The Edge until the Thu Dec 31 1 AM ET trade, which should pay for the last levels",
      "gain_rank": 3
     }
    ],
@@ -1647,14 +1641,14 @@
     {
      "who": "Ticles",
      "text": "Sailing: lower the minimum chest one step",
-     "why": "keeps about 37% of your loot instead of 80%, and the pile still won't fill in 8h",
+     "why": "keeps about 39% of your loot instead of 85%, and the pile still won't fill in 8h",
      "gain_rank": 1
     }
    ],
    "consider": [
     {
      "kind": "active goal cost",
-     "text": "active goal pushes back 2 lines, biggest: Ticles: Glimbo: trade Char Coral for Monster Tax x6"
+     "text": "active goal pushes back 2 lines, biggest: Ticles: Craft Brimstone Fullhelm (Anvil)"
     }
    ]
   },
@@ -4743,8 +4737,8 @@
    "steps": [
     {
      "who": "Global",
-     "text": "Cogs: switch the cog board to the construction EXP layout (36 moves, list on the Cogs page)",
-     "why": "+33% construction EXP. Build speed drops 52%, and Pulse takes that trade because levels pay back more",
+     "text": "Cogs: switch the cog board to the construction EXP layout (35 moves, list on the Cogs page)",
+     "why": "+31% construction EXP. Build speed drops 52%, and Pulse takes that trade because levels pay back more",
      "gain_rank": 0
     }
    ],
@@ -4889,7 +4883,7 @@
     {
      "who": "Global",
      "text": "Cooking: if the game lets you take mastery points back out, set it to Salty 6, Sweet 5",
-     "why": "about 19,032 an hour, next rank in 50 hours. Not checked in game whether points can be moved",
+     "why": "about 19,037 an hour, next rank in 50 hours. Not checked in game whether points can be moved",
      "gain_rank": 1
     },
     {
@@ -5492,6 +5486,133 @@
    "consider": []
   },
   {
+   "key": "farming",
+   "owners": [
+    "Autiszemo"
+   ],
+   "behind": {
+    "rated": true,
+    "stage": "Mid W7",
+    "account_stage": "Mid W7",
+    "stage_gap": 0,
+    "tier": 8,
+    "next_tier": 9,
+    "next_stage": "Late W7",
+    "score": 0,
+    "days_to_next_tier": null,
+    "time_weight": "no tier movement in 13.0 days: unweighted",
+    "sections": [
+     "Farming"
+    ]
+   },
+   "creators": [
+    {
+     "stage": "Early W7",
+     "label": "Crop discoveries to unlock OG",
+     "note": "Before Overgrowth, focus on crop discoveries (ladder r1, done: OG unlocked)",
+     "source": "Griffy 2026-10-16 yxgmoZQ59mY 00:22:14",
+     "date": "2026-10-16",
+     "drivers": [
+      {
+       "name": "Overgrowth unlocked",
+       "data": "account.farming.market.8.level",
+       "target": 1
+      },
+      {
+       "name": "Crops found",
+       "data": "account.farming.cropsFound"
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Rank Boost + More Beenz to 100",
+     "note": "Rank Boost = more land rank XP; production caps at 100x (ladder r2)",
+     "source": "Nocturne 2024-07-25 MgLk7zP1vh8 00:01:32",
+     "date": "2024-07-25",
+     "drivers": [
+      {
+       "name": "Rank Boost level",
+       "data": "account.farming.market.7.level",
+       "target": 100
+      },
+      {
+       "name": "More Beenz level",
+       "data": "account.farming.market.6.level",
+       "target": 100
+      }
+     ]
+    },
+    {
+     "stage": "Mid W7",
+     "label": "Nutritious Soil, Stronger Vines",
+     "note": "Both help, Nutritious Soil is the main focus; Stronger Vines 170 (ladder r3, target my read)",
+     "source": "Griffy 2026-11-07 __0_dvPFI_E 00:17:48",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Nutritious Soil level",
+       "data": "account.farming.market.2.level"
+      },
+      {
+       "name": "Stronger Vines level",
+       "data": "account.farming.market.1.level",
+       "target": 170
+      }
+     ]
+    }
+   ],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Overgrowth unlocked",
+     "now": 1,
+     "target": 1,
+     "note": null
+    },
+    {
+     "driver": "Crops found",
+     "now": 294,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Rank Boost level",
+     "now": 92,
+     "target": 100,
+     "note": null
+    },
+    {
+     "driver": "More Beenz level",
+     "now": 123,
+     "target": 100,
+     "note": null
+    },
+    {
+     "driver": "Nutritious Soil level",
+     "now": 175,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Stronger Vines level",
+     "now": 178,
+     "target": 170,
+     "note": null
+    }
+   ],
+   "steps": [
+    {
+     "who": "Global",
+     "text": "Farming: spend 61 land rank points: Soil EXP Megaboost +61",
+     "why": "+8% rank EXP on every plot. The next crop is about 72 days away as things stand, so points in evolution would do nothing yet",
+     "gain_rank": 0
+    }
+   ],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
    "key": "glimbo",
    "owners": [
     "Autisticles"
@@ -5754,9 +5875,9 @@
    "steps": [
     {
      "who": "Global",
-     "text": "Jelly: save for Another Unlock (56B bloodcells)",
-     "why": "corgan step 1; 50B free now, ~0.1 days of his projected wait; boss 23 clear ~16 days out",
-     "gain_rank": 1
+     "text": "Jelly: save for Another Unlock (644B bloodcells)",
+     "why": "corgan step 2; 19.2B free now, ~10.8 days of his projected wait; boss 23 clear ~16 days out",
+     "gain_rank": 2
     }
    ],
    "dropped_non_moves": [],
@@ -7246,8 +7367,8 @@
    "steps": [
     {
      "who": "Totle",
-     "text": "Research: use the optimizer's Research layout (15 moves, list on the Research page)",
-     "why": "+85% research EXP an hour, next level in about 19 hours",
+     "text": "Research: use the optimizer's Research layout (16 moves, list on the Research page)",
+     "why": "+86% research EXP an hour, next level in about 15 hours",
      "gain_rank": 0
     },
     {
@@ -7407,34 +7528,34 @@
     },
     {
      "who": "Tastic",
-     "text": "Royal Guardian: 3h later: collect, change 34 outposts",
-     "why": "about 115M currency over 24h",
+     "text": "Royal Guardian: 3h later: collect, change 35 outposts",
+     "why": "about 104M currency over 24h",
      "gain_rank": 0
     },
     {
      "who": "Tastic",
-     "text": "Royal Guardian: 12h later: collect, change 12 outposts",
-     "why": "about 115M currency over 24h",
+     "text": "Royal Guardian: 12h later: collect, change 4 outposts",
+     "why": "about 104M currency over 24h",
      "gain_rank": 0
     },
     {
      "who": "Tastic",
      "text": "Royal Guardian: 24h later: collect",
-     "why": "about 115M currency over 24h",
+     "why": "about 104M currency over 24h",
      "gain_rank": 0
     }
    ],
    "dropped_non_moves": [
     {
      "who": "Tastic",
-     "text": "Royal Guardian: check these first, they have the most points saved: Djonnuttown (14), Sands of Time (12), Jar Bridge (11)",
+     "text": "Royal Guardian: check these first, they have the most points saved: Djonnuttown (15), Sands of Time (13), Jar Bridge (12)",
      "why": "enough saved that something should be buyable",
      "gain_rank": 1
     },
     {
      "who": "Tastic",
      "text": "Royal Guardian: Now: set the layout (list below)",
-     "why": "about 115M currency over 24h",
+     "why": "about 104M currency over 24h",
      "gain_rank": 0
     }
    ],
@@ -7764,14 +7885,14 @@
     },
     {
      "who": "Tastic",
-     "text": "Spelunking: dive W7 Bizarrio with Tastic, Bish, Totle",
-     "why": "all three are full on stamina and Overstim is at 7. The sim reaches about depth 84 and pays about 0x the amber you hold. Every cave also pays a share of its best haul daily, so daily amber goes up about 1x. Simulated, not checked in game",
+     "text": "Spelunking: dive W7 Chucklemire with Tastic, Bish, Totle",
+     "why": "all three are full on stamina and Overstim is at 7. The sim reaches about depth 139 and pays about 0x the amber you hold. Every cave also pays a share of its best haul daily, so daily amber goes up about 2x. Simulated, not checked in game",
      "gain_rank": 3
     },
     {
      "who": "Tastic",
-     "text": "Spelunking: same day, dive Pebble Cove with Tacular, Naut, Cat (about +39 depths); then Rustbelt 03 with Zemo, Topher, Tachio (about +32 depths)",
-     "why": "they're full too. All the dives together add about 84 depths, worth 9% more power for good",
+     "text": "Spelunking: same day, dive Sedimeadow with Tacular, Naut, Cat (about +38 depths); then Pebble Cove with Zemo, Topher, Tachio (about +38 depths)",
+     "why": "they're full too. All the dives together add about 107 depths, worth 11% more power for good",
      "gain_rank": 4
     }
    ],
@@ -8652,6 +8773,136 @@
      "text": "Tome: Total Summoning Upgrades LV: 14.3K of 14.8K",
      "why": "Top 25%; 175 pts/day over 4 days, Top 10% cut-off rising 15/day, 6,569 short: ~41 days at this pace; closest to their next step",
      "gain_rank": 9
+    }
+   ],
+   "dropped_non_moves": [],
+   "consider": []
+  },
+  {
+   "key": "worship",
+   "owners": [
+    "Autistabish"
+   ],
+   "behind": {
+    "rated": false,
+    "stage": null,
+    "account_stage": "Mid W7",
+    "stage_gap": null,
+    "score": 0,
+    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
+   },
+   "creators": [
+    {
+     "stage": "Mid W6",
+     "label": "Breezy Battle wave 14 (souls start dropping there), Nocturne Breezy setup",
+     "note": "Ladder r1; totem 7 = Breezy is my read",
+     "source": "Griffy + Nocturne",
+     "date": "2026-10-28",
+     "drivers": [
+      {
+       "name": "Breezy Battle best wave (totem 7, my read)",
+       "data": "account.totems.6.maxWave",
+       "target": 14
+      },
+      {
+       "name": "Puffpuff Overpass totem best wave",
+       "data": "account.totems.7.maxWave"
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Citric Conflict: push as far as the setup allows; wave 28 finish line = my read",
+     "note": "Ladder r2",
+     "source": "Nocturne",
+     "date": "2026-11-28",
+     "drivers": [
+      {
+       "name": "Citric Conflict best wave",
+       "data": "account.totems[name=Tower_Defence_6].maxWave",
+       "target": 28
+      }
+     ]
+    },
+    {
+     "stage": "Late W6",
+     "label": "Goblin Gorefest wave 10 (Big Brain Time), 25 (Skilled Dimwit), 81 (Shiny Snitch)",
+     "note": "Ladder r3; 10 and 25 fan source, verify in game",
+     "source": "Griffy",
+     "date": "2026-11-07",
+     "drivers": [
+      {
+       "name": "Goblin Gorefest best wave",
+       "data": "account.totems[name=Goblin_Gorefest].maxWave",
+       "target": 81
+      }
+     ]
+    },
+    {
+     "stage": "Late W7",
+     "label": "Worship 500+ on the characters Equinox/Menagerie need",
+     "note": "Ladder r4, my read",
+     "source": "my_read",
+     "date": "2026-11-27",
+     "drivers": [
+      {
+       "name": "Bish Worship level",
+       "data": "characters.4.skillsInfo.worship.level",
+       "target": 500
+      },
+      {
+       "name": "Tacular Worship level",
+       "data": "characters.5.skillsInfo.worship.level",
+       "target": 500
+      }
+     ]
+    }
+   ],
+   "creator_gap": false,
+   "data": [
+    {
+     "driver": "Breezy Battle best wave (totem 7, my read)",
+     "now": 110,
+     "target": 14,
+     "note": null
+    },
+    {
+     "driver": "Puffpuff Overpass totem best wave",
+     "now": 100,
+     "target": null,
+     "note": null
+    },
+    {
+     "driver": "Citric Conflict best wave",
+     "now": 140,
+     "target": 28,
+     "note": null
+    },
+    {
+     "driver": "Goblin Gorefest best wave",
+     "now": 190,
+     "target": 81,
+     "note": null
+    },
+    {
+     "driver": "Bish Worship level",
+     "now": 166,
+     "target": 500,
+     "note": null
+    },
+    {
+     "driver": "Tacular Worship level",
+     "now": 133,
+     "target": 500,
+     "note": null
+    }
+   ],
+   "steps": [
+    {
+     "who": "Bish",
+     "text": "Worship: run corgan's 'Tower refinement: wall:5:4' plan on Glublin - Forest Outskirts",
+     "why": "souls 76M -> 81.2M/hr (+7%), best wave 195",
+     "gain_rank": 0
     }
    ],
    "dropped_non_moves": [],
@@ -10677,126 +10928,6 @@
      "driver": "Royal Guardian family value",
      "now": 5.626025150355385,
      "target": null,
-     "note": null
-    }
-   ],
-   "steps": [],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
-   "key": "farming",
-   "owners": [
-    "Autiszemo"
-   ],
-   "behind": {
-    "rated": true,
-    "stage": "Mid W7",
-    "account_stage": "Mid W7",
-    "stage_gap": 0,
-    "tier": 8,
-    "next_tier": 9,
-    "next_stage": "Late W7",
-    "score": 0,
-    "days_to_next_tier": null,
-    "time_weight": "no tier movement in 13.0 days: unweighted",
-    "sections": [
-     "Farming"
-    ]
-   },
-   "creators": [
-    {
-     "stage": "Early W7",
-     "label": "Crop discoveries to unlock OG",
-     "note": "Before Overgrowth, focus on crop discoveries (ladder r1, done: OG unlocked)",
-     "source": "Griffy 2026-10-16 yxgmoZQ59mY 00:22:14",
-     "date": "2026-10-16",
-     "drivers": [
-      {
-       "name": "Overgrowth unlocked",
-       "data": "account.farming.market.8.level",
-       "target": 1
-      },
-      {
-       "name": "Crops found",
-       "data": "account.farming.cropsFound"
-      }
-     ]
-    },
-    {
-     "stage": "Mid W7",
-     "label": "Rank Boost + More Beenz to 100",
-     "note": "Rank Boost = more land rank XP; production caps at 100x (ladder r2)",
-     "source": "Nocturne 2024-07-25 MgLk7zP1vh8 00:01:32",
-     "date": "2024-07-25",
-     "drivers": [
-      {
-       "name": "Rank Boost level",
-       "data": "account.farming.market.7.level",
-       "target": 100
-      },
-      {
-       "name": "More Beenz level",
-       "data": "account.farming.market.6.level",
-       "target": 100
-      }
-     ]
-    },
-    {
-     "stage": "Mid W7",
-     "label": "Nutritious Soil, Stronger Vines",
-     "note": "Both help, Nutritious Soil is the main focus; Stronger Vines 170 (ladder r3, target my read)",
-     "source": "Griffy 2026-11-07 __0_dvPFI_E 00:17:48",
-     "date": "2026-11-07",
-     "drivers": [
-      {
-       "name": "Nutritious Soil level",
-       "data": "account.farming.market.2.level"
-      },
-      {
-       "name": "Stronger Vines level",
-       "data": "account.farming.market.1.level",
-       "target": 170
-      }
-     ]
-    }
-   ],
-   "creator_gap": false,
-   "data": [
-    {
-     "driver": "Overgrowth unlocked",
-     "now": 1,
-     "target": 1,
-     "note": null
-    },
-    {
-     "driver": "Crops found",
-     "now": 294,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Rank Boost level",
-     "now": 92,
-     "target": 100,
-     "note": null
-    },
-    {
-     "driver": "More Beenz level",
-     "now": 123,
-     "target": 100,
-     "note": null
-    },
-    {
-     "driver": "Nutritious Soil level",
-     "now": 175,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Stronger Vines level",
-     "now": 178,
-     "target": 170,
      "note": null
     }
    ],
@@ -13361,129 +13492,6 @@
      "driver": "Bish AFK map",
      "now": 322,
      "target": null,
-     "note": null
-    }
-   ],
-   "steps": [],
-   "dropped_non_moves": [],
-   "consider": []
-  },
-  {
-   "key": "worship",
-   "owners": [
-    "Autistabish"
-   ],
-   "behind": {
-    "rated": false,
-    "stage": null,
-    "account_stage": "Mid W7",
-    "stage_gap": null,
-    "score": 0,
-    "note": "AutoReview does not rate it: needs a creator ladder in the stages block, else my read"
-   },
-   "creators": [
-    {
-     "stage": "Mid W6",
-     "label": "Breezy Battle wave 14 (souls start dropping there), Nocturne Breezy setup",
-     "note": "Ladder r1; totem 7 = Breezy is my read",
-     "source": "Griffy + Nocturne",
-     "date": "2026-10-28",
-     "drivers": [
-      {
-       "name": "Breezy Battle best wave (totem 7, my read)",
-       "data": "account.totems.6.maxWave",
-       "target": 14
-      },
-      {
-       "name": "Puffpuff Overpass totem best wave",
-       "data": "account.totems.7.maxWave"
-      }
-     ]
-    },
-    {
-     "stage": "Late W6",
-     "label": "Citric Conflict: push as far as the setup allows; wave 28 finish line = my read",
-     "note": "Ladder r2",
-     "source": "Nocturne",
-     "date": "2026-11-28",
-     "drivers": [
-      {
-       "name": "Citric Conflict best wave",
-       "data": "account.totems[name=Tower_Defence_6].maxWave",
-       "target": 28
-      }
-     ]
-    },
-    {
-     "stage": "Late W6",
-     "label": "Goblin Gorefest wave 10 (Big Brain Time), 25 (Skilled Dimwit), 81 (Shiny Snitch)",
-     "note": "Ladder r3; 10 and 25 fan source, verify in game",
-     "source": "Griffy",
-     "date": "2026-11-07",
-     "drivers": [
-      {
-       "name": "Goblin Gorefest best wave",
-       "data": "account.totems[name=Goblin_Gorefest].maxWave",
-       "target": 81
-      }
-     ]
-    },
-    {
-     "stage": "Late W7",
-     "label": "Worship 500+ on the characters Equinox/Menagerie need",
-     "note": "Ladder r4, my read",
-     "source": "my_read",
-     "date": "2026-11-27",
-     "drivers": [
-      {
-       "name": "Bish Worship level",
-       "data": "characters.4.skillsInfo.worship.level",
-       "target": 500
-      },
-      {
-       "name": "Tacular Worship level",
-       "data": "characters.5.skillsInfo.worship.level",
-       "target": 500
-      }
-     ]
-    }
-   ],
-   "creator_gap": false,
-   "data": [
-    {
-     "driver": "Breezy Battle best wave (totem 7, my read)",
-     "now": 110,
-     "target": 14,
-     "note": null
-    },
-    {
-     "driver": "Puffpuff Overpass totem best wave",
-     "now": 100,
-     "target": null,
-     "note": null
-    },
-    {
-     "driver": "Citric Conflict best wave",
-     "now": 140,
-     "target": 28,
-     "note": null
-    },
-    {
-     "driver": "Goblin Gorefest best wave",
-     "now": 190,
-     "target": 81,
-     "note": null
-    },
-    {
-     "driver": "Bish Worship level",
-     "now": 166,
-     "target": 500,
-     "note": null
-    },
-    {
-     "driver": "Tacular Worship level",
-     "now": 133,
-     "target": 500,
      "note": null
     }
    ],
