@@ -4,7 +4,7 @@
  "save_utc": "2026-12-26T23:23:43.213000+00:00",
  "corgan_commit": "63bc886a445ffb3d7ebad9fbc501597cfa1427b5",
  "corgan_fallback": false,
- "ran_utc": "2026-12-27T05:14:43.298Z",
+ "ran_utc": "2026-12-27T05:54:07.595Z",
  "iterations": 500000,
  "runs": 3,
  "buffer_pct": 2,
@@ -107,6 +107,12 @@
     "Replace Flaggy T3 with Build T2 in tiny slot 9",
     "Replace Flaggy T4 with Build T2 in tiny slot 10",
     "Replace Flaggy T4 with Build T1 in tiny slot 11"
+   ],
+   "kept": "same board as save 20261226T2323; best of 3 new runs (12.6%) not >2% better than kept plan (12.6%)",
+   "runs_gain_pct_latest": [
+    12.6,
+    12.6,
+    12.6
    ]
   },
   "conexp": {
@@ -165,6 +171,12 @@
     "Replace Flaggy T3 with ConXP T1 in tiny slot 7",
     "Replace Flaggy T3 with ConXP T1 in tiny slot 8",
     "Replace Flaggy T3 with ConXP T1 in tiny slot 9"
+   ],
+   "kept": "same board as save 20261226T2323; best of 3 new runs (31%) not >2% better than kept plan (31%)",
+   "runs_gain_pct_latest": [
+    31,
+    31,
+    31
    ]
   },
   "flaggy": {
@@ -248,7 +260,13 @@
     "col 11 row 8: put CogCry0 here, replacing Cog3A00 (take it from col 0 row 0)",
     "col 12 row 8: put CogCry1 here, replacing Cog3B0 (take it from col 0 row 0)"
    ],
-   "tiny_moves": []
+   "tiny_moves": [],
+   "kept": "same board as save 20261226T2323; best of 3 new runs (0%) not >2% better than kept plan (0%)",
+   "runs_gain_pct_latest": [
+    0,
+    0,
+    0
+   ]
   },
   "weighted": {
    "after": {
@@ -350,6 +368,12 @@
     "Replace Flaggy T3 with ConXP T1 in tiny slot 7",
     "Replace Flaggy T3 with ConXP T1 in tiny slot 8",
     "Replace Flaggy T3 with ConXP T1 in tiny slot 9"
+   ],
+   "kept": "same board as save 20261226T2323; best of 3 new runs (9.82%) not >2% better than kept plan (9.82%)",
+   "runs_gain_pct_latest": [
+    9.82,
+    9.82,
+    9.82
    ]
   }
  }
