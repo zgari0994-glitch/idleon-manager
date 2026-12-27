@@ -1,4 +1,4 @@
-# Brief, save 20261226T2323 (6.4 h old at build)
+# Brief, save 20261226T2323 (6.9 h old at build)
 
 Main goal: The Hole (reviewed). biggest gap to what creators say you need. Layers: Motherlode 17, Hive 15, Evertree 13 (they want 25, then 30+). Monument hours: Bravery 715, Justice 1,029, Wisdom 802 (they want 24,000 each)
 Next: sigils: DUSTER STUDS (#17) to 1 [charge in Alchemy sigils (~31.29 one-character hours; no…; sigils: EMOJI VEGGIE (#14) to 1 [charge in Alchemy sigils (~17.14 one-character hours; no…; sigils: GOOD FORTUNE (#3) to 1 [charge in Alchemy sigils (~0.14 one-character hours; nobo…
