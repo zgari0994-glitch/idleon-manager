@@ -49,11 +49,10 @@ Not read yet (adapters to build): Stat engine: last run 2026-12-05 on save 20261
     - Level +1 Slab 0 -> 1 (+0.14% damage on Tachio, +0.11% raw-combat-kills-per-hour on Bish, +0.11% kills on Bish, costs 1 Legend Points, you have 7)
     - Level Reduced Jail Sentence 0 -> 1 (+150% Laboratory EXP on Zemo, costs 1 Legend Points, you have 6)
 - T2 Obols: 22 things to do ()
-    - Glacial Guild: W3 The Stache Split, Sun 3am ET (Knight obol for the Slab drops there (Ice Guard, 1 in 60, Griffy))
-    -   W3 Overpass of Sound, Sun 10am ET
-    -   W3 Cryo Catacombs, Mon 12am ET
+    - Glacial Guild: W3 Cryo Catacombs, Mon 12am ET (Knight obol for the Slab drops there (Ice Guard, 1 in 60, Griffy))
     -   W3 Thermonuclear Climb, Mon 4pm ET
     -   W3 Wam Wonderland, Mon 10pm ET
+    -   W3 Overpass of Sound, Tue 4am ET
     - Retool Silver Obol of Pop Pop (+3 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
     - Retool 10x Silver Obol of Pop Pop (+2 LUK still open (about 1 in 169 retools for the best roll, my read on the spread))
     - Retool 4x Golden Obol of Triple Sixes (+3 LUK still open (about 1 in 211 retools for the best roll, my read on the spread))
