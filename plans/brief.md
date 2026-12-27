@@ -1,8 +1,8 @@
 # Brief, save 20261226T2323 (6.4 h old at build)
 
 Main goal: The Hole (reviewed). biggest gap to what creators say you need. Layers: Motherlode 17, Hive 15, Evertree 13 (they want 25, then 30+). Monument hours: Bravery 715, Justice 1,029, Wisdom 802 (they want 24,000 each)
-Next: sigils: DUSTER STUDS (#17) to 1 [charge in Alchemy sigils (~32.90 one-character hours; no…; sigils: EMOJI VEGGIE (#14) to 1 [charge in Alchemy sigils (~18.03 one-character hours; no…; sigils: GOOD FORTUNE (#3) to 1 [charge in Alchemy sigils (~0.14 one-character hours; nobo…
-To-dos (quick buys): zenith_market: TRUE ZEN to 11 [buy now] +5.156% skill-efficiency on Tachio; atom_collider: Helium - Talent Power Stacker (#1) to 11 [buy now] +4.33% skill-efficiency…; stamps: Skelefish Stamp to 23 [buy now] +0.512% skill-efficiency on Totle; stamps: Multitool Stamp to 201 [buy now] +0.396% skill-efficiency on Totle; atom_collider: Aluminium - Stamp Supercharger (#12) to 10 [buy now] +0.284% skill-efficie…
+Next: sigils: DUSTER STUDS (#17) to 1 [charge in Alchemy sigils (~31.29 one-character hours; no…; sigils: EMOJI VEGGIE (#14) to 1 [charge in Alchemy sigils (~17.14 one-character hours; no…; sigils: GOOD FORTUNE (#3) to 1 [charge in Alchemy sigils (~0.14 one-character hours; nobo…
+To-dos (quick buys): zenith_market: TRUE ZEN to 11 [buy now] +5.22% skill-efficiency on Tachio; stamps: Skelefish Stamp to 23 [buy now] +0.512% skill-efficiency on Totle; stamps: Multitool Stamp to 201 [buy now] +0.399% skill-efficiency on Totle; atom_collider: Aluminium - Stamp Supercharger (#12) to 21 [buy now] +0.275% skill-efficie…; stamps: Ladle Stamp to 161 [buy now] +0.22% skill-efficiency on Totle
 Timers: Defecaus killed; Baba back Sun 4:43 PM ET
 
 ## Global (43 to do, any character)
