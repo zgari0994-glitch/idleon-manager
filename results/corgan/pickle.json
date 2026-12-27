@@ -1,0 +1,1104 @@
+{
+ "account": "zack",
+ "snapshot": "20261226T1418",
+ "save_utc": "2026-12-26T14:18:10.880000+00:00",
+ "corgan_commit": "63bc886a445ffb3d7ebad9fbc501597cfa1427b5",
+ "corgan_fallback": false,
+ "ran_utc": "2026-12-26T15:05:51.243Z",
+ "seconds": 0.753,
+ "rule": "his page per character, Max Time to Kill = his default 30s; DPS = my read stand-in (his AFK attack model, hit chance removed), not a dummy reading",
+ "mechanic": {
+  "hp_per_pickle": 1.1,
+  "stacks": true,
+  "deathnote_kill_per_pickle_in_inventory": true,
+  "revenge_of_the_pickle_owned": true,
+  "source": "game data in corgan repo (items BoneJoePickle, JadeUpg Revenge_of_the_Pickle)"
+ },
+ "pickles_in_storage": 69,
+ "his_minibosses": [
+  {
+   "code": "slimeB",
+   "name": "Glunko The Massive",
+   "hp": 10000,
+   "world": "W1"
+  },
+  {
+   "code": "poopBig",
+   "name": "Dr Defecaus",
+   "hp": 750000,
+   "world": "W2"
+  },
+  {
+   "code": "babayaga",
+   "name": "Baba Yaga",
+   "hp": 150000,
+   "world": "W2"
+  },
+  {
+   "code": "babaHour",
+   "name": "Biggie Hours",
+   "hp": 800000,
+   "world": "W2"
+  },
+  {
+   "code": "babaMummy",
+   "name": "King Doot",
+   "hp": 3000000,
+   "world": "W2"
+  },
+  {
+   "code": "mini3a",
+   "name": "Dilapidated Slush",
+   "hp": 12500000,
+   "world": "W3"
+  },
+  {
+   "code": "mini4a",
+   "name": "Mutated Mush",
+   "hp": 120000000,
+   "world": "W4"
+  },
+  {
+   "code": "mini5a",
+   "name": "Domeo Magmus",
+   "hp": 1000000000,
+   "world": "W5"
+  },
+  {
+   "code": "mini6a",
+   "name": "Demented Spiritlord",
+   "hp": 25000000000000,
+   "world": "W6"
+  }
+ ],
+ "characters": [
+  {
+   "idx": 0,
+   "name": "Autiszemo",
+   "class": "DEATH BRINGER",
+   "map": 324,
+   "map_name": "Molten Edge",
+   "pickles_held": 0,
+   "dps": 3.40784e+33,
+   "dps_inputs": {
+    "effective_damage_per_attack": 3.40784e+32,
+    "map_hit_chance_pct": 100,
+    "action_wait_s": 0.1
+   },
+   "rows": [
+    {
+     "miniboss": "Glunko The Massive",
+     "world": "W1",
+     "base_hp": 10000,
+     "max_pickles": 749,
+     "effective_hp": "100721267758125645824.00Q",
+     "kill_time": "29.6s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Dr Defecaus",
+     "world": "W2",
+     "base_hp": 750000,
+     "max_pickles": 703,
+     "effective_hp": "94214756414495227904.00Q",
+     "kill_time": "27.6s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Baba Yaga",
+     "world": "W2",
+     "base_hp": 150000,
+     "max_pickles": 720,
+     "effective_hp": "95241137340982919168.00Q",
+     "kill_time": "27.9s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Biggie Hours",
+     "world": "W2",
+     "base_hp": 800000,
+     "max_pickles": 703,
+     "effective_hp": "100495740175461580800.00Q",
+     "kill_time": "29.5s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "King Doot",
+     "world": "W2",
+     "base_hp": 3000000,
+     "max_pickles": 689,
+     "effective_hp": "99238759923083198464.00Q",
+     "kill_time": "29.1s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Dilapidated Slush",
+     "world": "W3",
+     "base_hp": 12500000,
+     "max_pickles": 674,
+     "effective_hp": "98987375478505340928.00Q",
+     "kill_time": "29.0s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Mutated Mush",
+     "world": "W4",
+     "base_hp": 120000000,
+     "max_pickles": 650,
+     "effective_hp": "96477623898126041088.00Q",
+     "kill_time": "28.3s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Domeo Magmus",
+     "world": "W5",
+     "base_hp": 1000000000,
+     "max_pickles": 628,
+     "effective_hp": "98765730298665697280.00Q",
+     "kill_time": "29.0s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Demented Spiritlord",
+     "world": "W6",
+     "base_hp": 25000000000000,
+     "max_pickles": 522,
+     "effective_hp": "101139700039334051840.00Q",
+     "kill_time": "29.7s",
+     "vs_held": "under max"
+    }
+   ]
+  },
+  {
+   "idx": 1,
+   "name": "Autistocat",
+   "class": "ARCANE CULTIST",
+   "map": 322,
+   "map_name": "The Glowing Underbelly",
+   "pickles_held": 0,
+   "dps": 5.24617e+30,
+   "dps_inputs": {
+    "effective_damage_per_attack": 5.24617e+29,
+    "map_hit_chance_pct": 100,
+    "action_wait_s": 0.1
+   },
+   "rows": [
+    {
+     "miniboss": "Glunko The Massive",
+     "world": "W1",
+     "base_hp": 10000,
+     "max_pickles": 681,
+     "effective_hp": "154318713023267328.00Q",
+     "kill_time": "29.4s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Dr Defecaus",
+     "world": "W2",
+     "base_hp": 750000,
+     "max_pickles": 635,
+     "effective_hp": "144349850645248544.00Q",
+     "kill_time": "27.5s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Baba Yaga",
+     "world": "W2",
+     "base_hp": 150000,
+     "max_pickles": 652,
+     "effective_hp": "145922406145915680.00Q",
+     "kill_time": "27.8s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Biggie Hours",
+     "world": "W2",
+     "base_hp": 800000,
+     "max_pickles": 635,
+     "effective_hp": "153973174021598432.00Q",
+     "kill_time": "29.3s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "King Doot",
+     "world": "W2",
+     "base_hp": 3000000,
+     "max_pickles": 621,
+     "effective_hp": "152047308917234304.00Q",
+     "kill_time": "29.0s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Dilapidated Slush",
+     "world": "W3",
+     "base_hp": 12500000,
+     "max_pickles": 606,
+     "effective_hp": "151662153678179072.00Q",
+     "kill_time": "28.9s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Mutated Mush",
+     "world": "W4",
+     "base_hp": 120000000,
+     "max_pickles": 582,
+     "effective_hp": "147816872115378304.00Q",
+     "kill_time": "28.2s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Domeo Magmus",
+     "world": "W5",
+     "base_hp": 1000000000,
+     "max_pickles": 560,
+     "effective_hp": "151322563046905408.00Q",
+     "kill_time": "28.8s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Demented Spiritlord",
+     "world": "W6",
+     "base_hp": 25000000000000,
+     "max_pickles": 454,
+     "effective_hp": "154959808320821920.00Q",
+     "kill_time": "29.5s",
+     "vs_held": "under max"
+    }
+   ]
+  },
+  {
+   "idx": 2,
+   "name": "Autisticles",
+   "class": "SIEGE BREAKER",
+   "map": 200,
+   "map_name": "Magma Rivertown",
+   "pickles_held": 0,
+   "dps": null,
+   "dps_reason": "The selected map is not a normal fighting context.",
+   "rows": [
+    {
+     "miniboss": "Glunko The Massive",
+     "world": "W1",
+     "base_hp": 10000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "Dr Defecaus",
+     "world": "W2",
+     "base_hp": 750000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "Baba Yaga",
+     "world": "W2",
+     "base_hp": 150000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "Biggie Hours",
+     "world": "W2",
+     "base_hp": 800000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "King Doot",
+     "world": "W2",
+     "base_hp": 3000000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "Dilapidated Slush",
+     "world": "W3",
+     "base_hp": 12500000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "Mutated Mush",
+     "world": "W4",
+     "base_hp": 120000000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "Domeo Magmus",
+     "world": "W5",
+     "base_hp": 1000000000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "Demented Spiritlord",
+     "world": "W6",
+     "base_hp": 25000000000000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    }
+   ]
+  },
+  {
+   "idx": 3,
+   "name": "Autistastic",
+   "class": "ROYAL GUARDIAN",
+   "map": 321,
+   "map_name": "Trench Precipice",
+   "pickles_held": 0,
+   "dps": 6.76455e+31,
+   "dps_inputs": {
+    "effective_damage_per_attack": 6.76455e+30,
+    "map_hit_chance_pct": 100,
+    "action_wait_s": 0.1
+   },
+   "rows": [
+    {
+     "miniboss": "Glunko The Massive",
+     "world": "W1",
+     "base_hp": 10000,
+     "max_pickles": 708,
+     "effective_hp": "2023117431374783488.00Q",
+     "kill_time": "29.9s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Dr Defecaus",
+     "world": "W2",
+     "base_hp": 750000,
+     "max_pickles": 662,
+     "effective_hp": "1892425703503095040.00Q",
+     "kill_time": "28.0s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Baba Yaga",
+     "world": "W2",
+     "base_hp": 150000,
+     "max_pickles": 679,
+     "effective_hp": "1913041896982652672.00Q",
+     "kill_time": "28.3s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Biggie Hours",
+     "world": "W2",
+     "base_hp": 800000,
+     "max_pickles": 662,
+     "effective_hp": "2018587417069967872.00Q",
+     "kill_time": "29.8s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "King Doot",
+     "world": "W2",
+     "base_hp": 3000000,
+     "max_pickles": 648,
+     "effective_hp": "1993339336738141184.00Q",
+     "kill_time": "29.5s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Dilapidated Slush",
+     "world": "W3",
+     "base_hp": 12500000,
+     "max_pickles": 633,
+     "effective_hp": "1988289953791301632.00Q",
+     "kill_time": "29.4s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Mutated Mush",
+     "world": "W4",
+     "base_hp": 120000000,
+     "max_pickles": 609,
+     "effective_hp": "1937878334838301440.00Q",
+     "kill_time": "28.6s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Domeo Magmus",
+     "world": "W5",
+     "base_hp": 1000000000,
+     "max_pickles": 587,
+     "effective_hp": "1983837922587816448.00Q",
+     "kill_time": "29.3s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Demented Spiritlord",
+     "world": "W6",
+     "base_hp": 25000000000000,
+     "max_pickles": 480,
+     "effective_hp": "1846838351819929344.00Q",
+     "kill_time": "27.3s",
+     "vs_held": "under max"
+    }
+   ]
+  },
+  {
+   "idx": 4,
+   "name": "Autistabish",
+   "class": "ELEMENTAL SORCERER",
+   "map": 322,
+   "map_name": "The Glowing Underbelly",
+   "pickles_held": 0,
+   "dps": 1.34802e+31,
+   "dps_inputs": {
+    "effective_damage_per_attack": 1.34802e+30,
+    "map_hit_chance_pct": 100,
+    "action_wait_s": 0.1
+   },
+   "rows": [
+    {
+     "miniboss": "Glunko The Massive",
+     "world": "W1",
+     "base_hp": 10000,
+     "max_pickles": 691,
+     "effective_hp": "400262998356435584.00Q",
+     "kill_time": "29.7s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Dr Defecaus",
+     "world": "W2",
+     "base_hp": 750000,
+     "max_pickles": 645,
+     "effective_hp": "374406336727674816.00Q",
+     "kill_time": "27.8s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Baba Yaga",
+     "world": "W2",
+     "base_hp": 150000,
+     "max_pickles": 662,
+     "effective_hp": "378485140700618944.00Q",
+     "kill_time": "28.1s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Biggie Hours",
+     "world": "W2",
+     "base_hp": 800000,
+     "max_pickles": 645,
+     "effective_hp": "399366759176186496.00Q",
+     "kill_time": "29.6s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "King Doot",
+     "world": "W2",
+     "base_hp": 3000000,
+     "max_pickles": 631,
+     "effective_hp": "394371561082572224.00Q",
+     "kill_time": "29.3s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Dilapidated Slush",
+     "world": "W3",
+     "base_hp": 12500000,
+     "max_pickles": 616,
+     "effective_hp": "393372567585304768.00Q",
+     "kill_time": "29.2s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Mutated Mush",
+     "world": "W4",
+     "base_hp": 120000000,
+     "max_pickles": 592,
+     "effective_hp": "383398897524828672.00Q",
+     "kill_time": "28.4s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Domeo Magmus",
+     "world": "W5",
+     "base_hp": 1000000000,
+     "max_pickles": 570,
+     "effective_hp": "392491756945918144.00Q",
+     "kill_time": "29.1s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Demented Spiritlord",
+     "world": "W6",
+     "base_hp": 25000000000000,
+     "max_pickles": 464,
+     "effective_hp": "401925834450673408.00Q",
+     "kill_time": "29.8s",
+     "vs_held": "under max"
+    }
+   ]
+  },
+  {
+   "idx": 5,
+   "name": "Autistacular",
+   "class": "WIND WALKER",
+   "map": 323,
+   "map_name": "Ancient Fissure",
+   "pickles_held": 0,
+   "dps": 4.38291e+31,
+   "dps_inputs": {
+    "effective_damage_per_attack": 4.38291e+30,
+    "map_hit_chance_pct": 100,
+    "action_wait_s": 0.1
+   },
+   "rows": [
+    {
+     "miniboss": "Glunko The Massive",
+     "world": "W1",
+     "base_hp": 10000,
+     "max_pickles": 703,
+     "effective_hp": "1256196752193269760.00Q",
+     "kill_time": "28.7s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Dr Defecaus",
+     "world": "W2",
+     "base_hp": 750000,
+     "max_pickles": 658,
+     "effective_hp": "1292552218771323392.00Q",
+     "kill_time": "29.5s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Baba Yaga",
+     "world": "W2",
+     "base_hp": 150000,
+     "max_pickles": 675,
+     "effective_hp": "1306633356316270592.00Q",
+     "kill_time": "29.8s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Biggie Hours",
+     "world": "W2",
+     "base_hp": 800000,
+     "max_pickles": 657,
+     "effective_hp": "1253383969717646848.00Q",
+     "kill_time": "28.6s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "King Doot",
+     "world": "W2",
+     "base_hp": 3000000,
+     "max_pickles": 643,
+     "effective_hp": "1237706898273305088.00Q",
+     "kill_time": "28.2s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Dilapidated Slush",
+     "world": "W3",
+     "base_hp": 12500000,
+     "max_pickles": 628,
+     "effective_hp": "1234571628733321216.00Q",
+     "kill_time": "28.2s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Mutated Mush",
+     "world": "W4",
+     "base_hp": 120000000,
+     "max_pickles": 604,
+     "effective_hp": "1203269979595470336.00Q",
+     "kill_time": "27.5s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Domeo Magmus",
+     "world": "W5",
+     "base_hp": 1000000000,
+     "max_pickles": 582,
+     "effective_hp": "1231807267628152576.00Q",
+     "kill_time": "28.1s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Demented Spiritlord",
+     "world": "W6",
+     "base_hp": 25000000000000,
+     "max_pickles": 476,
+     "effective_hp": "1261415444177261568.00Q",
+     "kill_time": "28.8s",
+     "vs_held": "under max"
+    }
+   ]
+  },
+  {
+   "idx": 6,
+   "name": "Autistotle",
+   "class": "VOIDWALKER",
+   "map": 33,
+   "map_name": "Dwarven Upper Village",
+   "pickles_held": 0,
+   "dps": null,
+   "dps_reason": "The selected map is not a normal fighting context.",
+   "rows": [
+    {
+     "miniboss": "Glunko The Massive",
+     "world": "W1",
+     "base_hp": 10000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "Dr Defecaus",
+     "world": "W2",
+     "base_hp": 750000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "Baba Yaga",
+     "world": "W2",
+     "base_hp": 150000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "Biggie Hours",
+     "world": "W2",
+     "base_hp": 800000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "King Doot",
+     "world": "W2",
+     "base_hp": 3000000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "Dilapidated Slush",
+     "world": "W3",
+     "base_hp": 12500000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "Mutated Mush",
+     "world": "W4",
+     "base_hp": 120000000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "Domeo Magmus",
+     "world": "W5",
+     "base_hp": 1000000000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "Demented Spiritlord",
+     "world": "W6",
+     "base_hp": 25000000000000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    }
+   ]
+  },
+  {
+   "idx": 7,
+   "name": "Autistomatic",
+   "class": "ROYAL GUARDIAN",
+   "map": 323,
+   "map_name": "Ancient Fissure",
+   "pickles_held": 0,
+   "dps": 4.20817e+31,
+   "dps_inputs": {
+    "effective_damage_per_attack": 4.20817e+30,
+    "map_hit_chance_pct": 100,
+    "action_wait_s": 0.1
+   },
+   "rows": [
+    {
+     "miniboss": "Glunko The Massive",
+     "world": "W1",
+     "base_hp": 10000,
+     "max_pickles": 703,
+     "effective_hp": "1256196752193269760.00Q",
+     "kill_time": "29.9s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Dr Defecaus",
+     "world": "W2",
+     "base_hp": 750000,
+     "max_pickles": 657,
+     "effective_hp": "1175047471610293760.00Q",
+     "kill_time": "27.9s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Baba Yaga",
+     "world": "W2",
+     "base_hp": 150000,
+     "max_pickles": 674,
+     "effective_hp": "1187848505742064128.00Q",
+     "kill_time": "28.2s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Biggie Hours",
+     "world": "W2",
+     "base_hp": 800000,
+     "max_pickles": 657,
+     "effective_hp": "1253383969717646848.00Q",
+     "kill_time": "29.8s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "King Doot",
+     "world": "W2",
+     "base_hp": 3000000,
+     "max_pickles": 643,
+     "effective_hp": "1237706898273305088.00Q",
+     "kill_time": "29.4s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Dilapidated Slush",
+     "world": "W3",
+     "base_hp": 12500000,
+     "max_pickles": 628,
+     "effective_hp": "1234571628733321216.00Q",
+     "kill_time": "29.3s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Mutated Mush",
+     "world": "W4",
+     "base_hp": 120000000,
+     "max_pickles": 604,
+     "effective_hp": "1203269979595470336.00Q",
+     "kill_time": "28.6s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Domeo Magmus",
+     "world": "W5",
+     "base_hp": 1000000000,
+     "max_pickles": 582,
+     "effective_hp": "1231807267628152576.00Q",
+     "kill_time": "29.3s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Demented Spiritlord",
+     "world": "W6",
+     "base_hp": 25000000000000,
+     "max_pickles": 476,
+     "effective_hp": "1261415444177261568.00Q",
+     "kill_time": "30.0s",
+     "vs_held": "under max"
+    }
+   ]
+  },
+  {
+   "idx": 8,
+   "name": "Autistronaut",
+   "class": "ELEMENTAL SORCERER",
+   "map": 322,
+   "map_name": "The Glowing Underbelly",
+   "pickles_held": 0,
+   "dps": 2.78365e+30,
+   "dps_inputs": {
+    "effective_damage_per_attack": 2.78365e+29,
+    "map_hit_chance_pct": 100,
+    "action_wait_s": 0.1
+   },
+   "rows": [
+    {
+     "miniboss": "Glunko The Massive",
+     "world": "W1",
+     "base_hp": 10000,
+     "max_pickles": 674,
+     "effective_hp": "79189900382804272.00Q",
+     "kill_time": "28.4s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Dr Defecaus",
+     "world": "W2",
+     "base_hp": 750000,
+     "max_pickles": 629,
+     "effective_hp": "81481727496399200.00Q",
+     "kill_time": "29.3s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Baba Yaga",
+     "world": "W2",
+     "base_hp": 150000,
+     "max_pickles": 646,
+     "effective_hp": "82369394080088480.00Q",
+     "kill_time": "29.6s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Biggie Hours",
+     "world": "W2",
+     "base_hp": 800000,
+     "max_pickles": 628,
+     "effective_hp": "79012584238932560.00Q",
+     "kill_time": "28.4s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "King Doot",
+     "world": "W2",
+     "base_hp": 3000000,
+     "max_pickles": 614,
+     "effective_hp": "78024310926010848.00Q",
+     "kill_time": "28.0s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Dilapidated Slush",
+     "world": "W3",
+     "base_hp": 12500000,
+     "max_pickles": 599,
+     "effective_hp": "77826665388310592.00Q",
+     "kill_time": "28.0s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Mutated Mush",
+     "world": "W4",
+     "base_hp": 120000000,
+     "max_pickles": 576,
+     "effective_hp": "83438770731224160.00Q",
+     "kill_time": "30.0s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Domeo Magmus",
+     "world": "W5",
+     "base_hp": 1000000000,
+     "max_pickles": 553,
+     "effective_hp": "77652401698997424.00Q",
+     "kill_time": "27.9s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Demented Spiritlord",
+     "world": "W6",
+     "base_hp": 25000000000000,
+     "max_pickles": 447,
+     "effective_hp": "79518883639303936.00Q",
+     "kill_time": "28.6s",
+     "vs_held": "under max"
+    }
+   ]
+  },
+  {
+   "idx": 9,
+   "name": "Autistopher",
+   "class": "DEATH BRINGER",
+   "map": 323,
+   "map_name": "Ancient Fissure",
+   "pickles_held": 0,
+   "dps": 5.26146e+31,
+   "dps_inputs": {
+    "effective_damage_per_attack": 5.26146e+30,
+    "map_hit_chance_pct": 100,
+    "action_wait_s": 0.1
+   },
+   "rows": [
+    {
+     "miniboss": "Glunko The Massive",
+     "world": "W1",
+     "base_hp": 10000,
+     "max_pickles": 705,
+     "effective_hp": "1519998070153856768.00Q",
+     "kill_time": "28.9s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Dr Defecaus",
+     "world": "W2",
+     "base_hp": 750000,
+     "max_pickles": 660,
+     "effective_hp": "1563988184713301248.00Q",
+     "kill_time": "29.7s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Baba Yaga",
+     "world": "W2",
+     "base_hp": 150000,
+     "max_pickles": 676,
+     "effective_hp": "1437296691947897856.00Q",
+     "kill_time": "27.3s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Biggie Hours",
+     "world": "W2",
+     "base_hp": 800000,
+     "max_pickles": 659,
+     "effective_hp": "1516594603358352640.00Q",
+     "kill_time": "28.8s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "King Doot",
+     "world": "W2",
+     "base_hp": 3000000,
+     "max_pickles": 645,
+     "effective_hp": "1497625346910699264.00Q",
+     "kill_time": "28.5s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Dilapidated Slush",
+     "world": "W3",
+     "base_hp": 12500000,
+     "max_pickles": 630,
+     "effective_hp": "1493831670767318784.00Q",
+     "kill_time": "28.4s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Mutated Mush",
+     "world": "W4",
+     "base_hp": 120000000,
+     "max_pickles": 606,
+     "effective_hp": "1455956675310519040.00Q",
+     "kill_time": "27.7s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Domeo Magmus",
+     "world": "W5",
+     "base_hp": 1000000000,
+     "max_pickles": 584,
+     "effective_hp": "1490486793830064640.00Q",
+     "kill_time": "28.3s",
+     "vs_held": "under max"
+    },
+    {
+     "miniboss": "Demented Spiritlord",
+     "world": "W6",
+     "base_hp": 25000000000000,
+     "max_pickles": 478,
+     "effective_hp": "1526312687454486528.00Q",
+     "kill_time": "29.0s",
+     "vs_held": "under max"
+    }
+   ]
+  },
+  {
+   "idx": 10,
+   "name": "Autistachio",
+   "class": "BEGINNER",
+   "map": 216,
+   "map_name": "The Hole",
+   "pickles_held": 0,
+   "dps": null,
+   "dps_reason": "The selected map is not a normal fighting context.",
+   "rows": [
+    {
+     "miniboss": "Glunko The Massive",
+     "world": "W1",
+     "base_hp": 10000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "Dr Defecaus",
+     "world": "W2",
+     "base_hp": 750000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "Baba Yaga",
+     "world": "W2",
+     "base_hp": 150000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "Biggie Hours",
+     "world": "W2",
+     "base_hp": 800000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "King Doot",
+     "world": "W2",
+     "base_hp": 3000000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "Dilapidated Slush",
+     "world": "W3",
+     "base_hp": 12500000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "Mutated Mush",
+     "world": "W4",
+     "base_hp": 120000000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "Domeo Magmus",
+     "world": "W5",
+     "base_hp": 1000000000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    },
+    {
+     "miniboss": "Demented Spiritlord",
+     "world": "W6",
+     "base_hp": 25000000000000,
+     "max_pickles": null,
+     "effective_hp": "—",
+     "kill_time": "—"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,697 @@
+{
+ "account": "zack",
+ "snapshot": "20261226T1418",
+ "save_utc": "2026-12-26T14:18:10.880000+00:00",
+ "corgan_commit": "63bc886a445ffb3d7ebad9fbc501597cfa1427b5",
+ "corgan_fallback": false,
+ "ran_utc": "2026-12-26T14:39:19.894Z",
+ "goal": "jade",
+ "evaluated": 256,
+ "proven": false,
+ "seconds": 6.494,
+ "saved_jade_hr": 0,
+ "best_jade_hr": 2.77821e+55,
+ "gain_pct": null,
+ "winner_label": "1 farmers with mark on Floor 7",
+ "twin_index": "0-based",
+ "move_gains": [
+  {
+   "kind": "gear",
+   "twins": [
+    6,
+    10
+   ],
+   "merged": true,
+   "gain_pct": null,
+   "changes": [
+    {
+     "twin": 6,
+     "slot": 0,
+     "from": "Wood Nunchaku",
+     "from_level": 765,
+     "to": "Thundergloves",
+     "to_level": 562
+    },
+    {
+     "twin": 6,
+     "slot": 1,
+     "from": "Lotus Flower",
+     "from_level": 326,
+     "to": "Black Belt",
+     "to_level": 85
+    },
+    {
+     "twin": 10,
+     "slot": 0,
+     "from": "Thundergloves",
+     "from_level": 562,
+     "to": "Wood Nunchaku",
+     "to_level": 765
+    },
+    {
+     "twin": 10,
+     "slot": 2,
+     "from": "Black Belt",
+     "from_level": 85,
+     "to": "Lotus Flower",
+     "to_level": 326
+    }
+   ]
+  },
+  {
+   "kind": "floor",
+   "twin": 10,
+   "from": 0,
+   "to": 7,
+   "gain_pct": null
+  }
+ ],
+ "move_gains_error": null,
+ "floor_moves": [
+  {
+   "twin": 10,
+   "from": 0,
+   "to": 7
+  }
+ ],
+ "gear_moves": [
+  {
+   "twin": 6,
+   "slot": 0,
+   "key": "NjGl2",
+   "name": "Thundergloves",
+   "level": 562,
+   "from": "Wood Nunchaku"
+  },
+  {
+   "twin": 6,
+   "slot": 1,
+   "key": "NjTr19",
+   "name": "Black Belt",
+   "level": 85,
+   "from": "Lotus Flower"
+  },
+  {
+   "twin": 10,
+   "slot": 0,
+   "key": "NjWep0",
+   "name": "Wood Nunchaku",
+   "level": 765,
+   "from": "Thundergloves"
+  },
+  {
+   "twin": 10,
+   "slot": 2,
+   "key": "NjTr16",
+   "name": "Lotus Flower",
+   "level": 326,
+   "from": "Black Belt"
+  }
+ ],
+ "saved": {
+  "floors": [
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   0
+  ],
+  "slots": [
+   {
+    "twin": 0,
+    "slot": 0,
+    "key": "NjWep6",
+    "name": "Charcoal Nunchaku",
+    "level": 762
+   },
+   {
+    "twin": 0,
+    "slot": 1,
+    "key": "NjTr16",
+    "name": "Lotus Flower",
+    "level": 286
+   },
+   {
+    "twin": 0,
+    "slot": 2,
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1025
+   },
+   {
+    "twin": 1,
+    "slot": 0,
+    "key": "NjWep5",
+    "name": "Bamboo Nunchaku",
+    "level": 691
+   },
+   {
+    "twin": 1,
+    "slot": 1,
+    "key": "NjTr16",
+    "name": "Lotus Flower",
+    "level": 341
+   },
+   {
+    "twin": 1,
+    "slot": 2,
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1011
+   },
+   {
+    "twin": 2,
+    "slot": 0,
+    "key": "NjWep8",
+    "name": "Spiral Nunchaku",
+    "level": 564
+   },
+   {
+    "twin": 2,
+    "slot": 1,
+    "key": "NjTr16",
+    "name": "Lotus Flower",
+    "level": 326
+   },
+   {
+    "twin": 2,
+    "slot": 2,
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1015
+   },
+   {
+    "twin": 3,
+    "slot": 0,
+    "key": "NjWep6",
+    "name": "Charcoal Nunchaku",
+    "level": 708
+   },
+   {
+    "twin": 3,
+    "slot": 1,
+    "key": "NjTr16",
+    "name": "Lotus Flower",
+    "level": 299
+   },
+   {
+    "twin": 3,
+    "slot": 2,
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1127
+   },
+   {
+    "twin": 4,
+    "slot": 0,
+    "key": "NjWep6",
+    "name": "Charcoal Nunchaku",
+    "level": 729
+   },
+   {
+    "twin": 4,
+    "slot": 1,
+    "key": "NjTr16",
+    "name": "Lotus Flower",
+    "level": 323
+   },
+   {
+    "twin": 4,
+    "slot": 2,
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1079
+   },
+   {
+    "twin": 5,
+    "slot": 0,
+    "key": "NjWep0",
+    "name": "Wood Nunchaku",
+    "level": 807
+   },
+   {
+    "twin": 5,
+    "slot": 1,
+    "key": "NjTr16",
+    "name": "Lotus Flower",
+    "level": 335
+   },
+   {
+    "twin": 5,
+    "slot": 2,
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1131
+   },
+   {
+    "twin": 6,
+    "slot": 0,
+    "key": "NjWep0",
+    "name": "Wood Nunchaku",
+    "level": 765
+   },
+   {
+    "twin": 6,
+    "slot": 1,
+    "key": "NjTr16",
+    "name": "Lotus Flower",
+    "level": 326
+   },
+   {
+    "twin": 6,
+    "slot": 2,
+    "key": "NjTr7",
+    "name": "Scroll of Power",
+    "level": 1282
+   },
+   {
+    "twin": 7,
+    "slot": 0,
+    "key": "NjWep5",
+    "name": "Bamboo Nunchaku",
+    "level": 720
+   },
+   {
+    "twin": 7,
+    "slot": 1,
+    "key": "NjTr16",
+    "name": "Lotus Flower",
+    "level": 343
+   },
+   {
+    "twin": 7,
+    "slot": 2,
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1092
+   },
+   {
+    "twin": 8,
+    "slot": 0,
+    "key": "NjWep7",
+    "name": "Ignited Nunchaku",
+    "level": 579
+   },
+   {
+    "twin": 8,
+    "slot": 1,
+    "key": "NjTr16",
+    "name": "Lotus Flower",
+    "level": 319
+   },
+   {
+    "twin": 8,
+    "slot": 2,
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1060
+   },
+   {
+    "twin": 9,
+    "slot": 0,
+    "key": "NjWep5",
+    "name": "Bamboo Nunchaku",
+    "level": 753
+   },
+   {
+    "twin": 9,
+    "slot": 1,
+    "key": "NjTr16",
+    "name": "Lotus Flower",
+    "level": 301
+   },
+   {
+    "twin": 9,
+    "slot": 2,
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1005
+   },
+   {
+    "twin": 10,
+    "slot": 0,
+    "key": "NjGl2",
+    "name": "Thundergloves",
+    "level": 562
+   },
+   {
+    "twin": 10,
+    "slot": 1,
+    "key": "NjTr5",
+    "name": "Meteorite",
+    "level": 1231
+   },
+   {
+    "twin": 10,
+    "slot": 2,
+    "key": "NjTr19",
+    "name": "Black Belt",
+    "level": 85
+   }
+  ]
+ },
+ "best": {
+  "floors": [
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7
+  ],
+  "slots": [
+   {
+    "twin": 0,
+    "slot": 0,
+    "key": "NjWep6",
+    "name": "Charcoal Nunchaku",
+    "level": 762
+   },
+   {
+    "twin": 0,
+    "slot": 1,
+    "key": "NjTr16",
+    "name": "Lotus Flower",
+    "level": 286
+   },
+   {
+    "twin": 0,
+    "slot": 2,
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1025
+   },
+   {
+    "twin": 1,
+    "slot": 0,
+    "key": "NjWep5",
+    "name": "Bamboo Nunchaku",
+    "level": 691
+   },
+   {
+    "twin": 1,
+    "slot": 1,
+    "key": "NjTr16",
+    "name": "Lotus Flower",
+    "level": 341
+   },
+   {
+    "twin": 1,
+    "slot": 2,
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1011
+   },
+   {
+    "twin": 2,
+    "slot": 0,
+    "key": "NjWep8",
+    "name": "Spiral Nunchaku",
+    "level": 564
+   },
+   {
+    "twin": 2,
+    "slot": 1,
+    "key": "NjTr16",
+    "name": "Lotus Flower",
+    "level": 326
+   },
+   {
+    "twin": 2,
+    "slot": 2,
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1015
+   },
+   {
+    "twin": 3,
+    "slot": 0,
+    "key": "NjWep6",
+    "name": "Charcoal Nunchaku",
+    "level": 708
+   },
+   {
+    "twin": 3,
+    "slot": 1,
+    "key": "NjTr16",
+    "name": "Lotus Flower",
+    "level": 299
+   },
+   {
+    "twin": 3,
+    "slot": 2,
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1127
+   },
+   {
+    "twin": 4,
+    "slot": 0,
+    "key": "NjWep6",
+    "name": "Charcoal Nunchaku",
+    "level": 729
+   },
+   {
+    "twin": 4,
+    "slot": 1,
+    "key": "NjTr16",
+    "name": "Lotus Flower",
+    "level": 323
+   },
+   {
+    "twin": 4,
+    "slot": 2,
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1079
+   },
+   {
+    "twin": 5,
+    "slot": 0,
+    "key": "NjWep0",
+    "name": "Wood Nunchaku",
+    "level": 807
+   },
+   {
+    "twin": 5,
+    "slot": 1,
+    "key": "NjTr16",
+    "name": "Lotus Flower",
+    "level": 335
+   },
+   {
+    "twin": 5,
+    "slot": 2,
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1131
+   },
+   {
+    "twin": 6,
+    "slot": 0,
+    "key": "NjGl2",
+    "name": "Thundergloves",
+    "level": 562
+   },
+   {
+    "twin": 6,
+    "slot": 1,
+    "key": "NjTr19",
+    "name": "Black Belt",
+    "level": 85
+   },
+   {
+    "twin": 6,
+    "slot": 2,
+    "key": "NjTr7",
+    "name": "Scroll of Power",
+    "level": 1282
+   },
+   {
+    "twin": 7,
+    "slot": 0,
+    "key": "NjWep5",
+    "name": "Bamboo Nunchaku",
+    "level": 720
+   },
+   {
+    "twin": 7,
+    "slot": 1,
+    "key": "NjTr16",
+    "name": "Lotus Flower",
+    "level": 343
+   },
+   {
+    "twin": 7,
+    "slot": 2,
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1092
+   },
+   {
+    "twin": 8,
+    "slot": 0,
+    "key": "NjWep7",
+    "name": "Ignited Nunchaku",
+    "level": 579
+   },
+   {
+    "twin": 8,
+    "slot": 1,
+    "key": "NjTr16",
+    "name": "Lotus Flower",
+    "level": 319
+   },
+   {
+    "twin": 8,
+    "slot": 2,
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1060
+   },
+   {
+    "twin": 9,
+    "slot": 0,
+    "key": "NjWep5",
+    "name": "Bamboo Nunchaku",
+    "level": 753
+   },
+   {
+    "twin": 9,
+    "slot": 1,
+    "key": "NjTr16",
+    "name": "Lotus Flower",
+    "level": 301
+   },
+   {
+    "twin": 9,
+    "slot": 2,
+    "key": "NjTr17",
+    "name": "Rosaries",
+    "level": 1005
+   },
+   {
+    "twin": 10,
+    "slot": 0,
+    "key": "NjWep0",
+    "name": "Wood Nunchaku",
+    "level": 765
+   },
+   {
+    "twin": 10,
+    "slot": 1,
+    "key": "NjTr5",
+    "name": "Meteorite",
+    "level": 1231
+   },
+   {
+    "twin": 10,
+    "slot": 2,
+    "key": "NjTr16",
+    "name": "Lotus Flower",
+    "level": 326
+   }
+  ],
+  "twins": [
+   {
+    "idx": 0,
+    "floor": 7,
+    "mode": "door",
+    "hitChance": 1,
+    "hitsPerHour": 9.40519,
+    "expRecipient": null
+   },
+   {
+    "idx": 1,
+    "floor": 7,
+    "mode": "door",
+    "hitChance": 1,
+    "hitsPerHour": 9.40519,
+    "expRecipient": null
+   },
+   {
+    "idx": 2,
+    "floor": 7,
+    "mode": "door",
+    "hitChance": 1,
+    "hitsPerHour": 9.40519,
+    "expRecipient": null
+   },
+   {
+    "idx": 3,
+    "floor": 7,
+    "mode": "door",
+    "hitChance": 1,
+    "hitsPerHour": 9.40519,
+    "expRecipient": null
+   },
+   {
+    "idx": 4,
+    "floor": 7,
+    "mode": "door",
+    "hitChance": 1,
+    "hitsPerHour": 9.40519,
+    "expRecipient": null
+   },
+   {
+    "idx": 5,
+    "floor": 7,
+    "mode": "door",
+    "hitChance": 1,
+    "hitsPerHour": 9.40519,
+    "expRecipient": null
+   },
+   {
+    "idx": 6,
+    "floor": 7,
+    "mode": "normal",
+    "hitChance": 1,
+    "hitsPerHour": 10.3554,
+    "expRecipient": 6
+   },
+   {
+    "idx": 7,
+    "floor": 7,
+    "mode": "door",
+    "hitChance": 1,
+    "hitsPerHour": 9.40519,
+    "expRecipient": null
+   },
+   {
+    "idx": 8,
+    "floor": 7,
+    "mode": "door",
+    "hitChance": 1,
+    "hitsPerHour": 9.40519,
+    "expRecipient": null
+   },
+   {
+    "idx": 9,
+    "floor": 7,
+    "mode": "door",
+    "hitChance": 1,
+    "hitsPerHour": 9.40519,
+    "expRecipient": null
+   },
+   {
+    "idx": 10,
+    "floor": 7,
+    "mode": "door",
+    "hitChance": 0.122361,
+    "hitsPerHour": 0.891694,
+    "expRecipient": null
+   }
+  ]
+ }
+}
