@@ -142,7 +142,7 @@ One line per spot that keeps producing jargon/padding (count = lines this build,
 - Next goal: You now (1x): Next goal: You now get an additional Grid Point every 10 Research Levels! 0 -> 1
 - Your call on the (1x): Your call on the free exalt: Pulse says the vendor shop stamp, AutoReview says Summoner Stone.
 - Greenstacks: Next goal: Collect (1x): Greenstacks: Next goal: Collect 250 Greenstacks 244 -> 250
-- Endangered Greenstacks: Next goal: (1x): Endangered Greenstacks: Next goal: Strange Rock- Stiltzcho: No Stone Unturned 0% -> 100%
+- Endangered Greenstacks: Next goal: (1x): Endangered Greenstacks: Next goal: Time Thingy- Funguy: Partycrastination 0% -> 100%
 - Event Shop: Golden Tome: (1x): Event Shop: Golden Tome: Adds a new DMG Multi bonus type to the Tome in World 4 (276 / 35) READY
 - Bonus Ballot: Next goal: (1x): Bonus Ballot: Next goal: Equinox: Voter Rights: +0/61% Ballot Bonus 0 -> 61
 - Amber buys in sourced (1x): Amber buys in sourced order (you have 1.91e+08QQ amber): Overpow Technique 1 -> 2: 41.3B amber (can buy). Griffy (Apr 2026): POW upgrades first | Depthing the P
